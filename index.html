@@ -595,6 +595,9 @@ var SEED = [
    sum:'흑돼지와 고기국수, 동문시장 야식까지. 제주 사람이 먹는 맛만 골랐습니다.',sumEn:'Black pork, gogi-guksu noodles and Dongmun market — the food locals actually eat.',
    it:['1일차 제주 도착, 동문재래시장·흑돼지 거리','2일차 고기국수·빙떡, 서귀포 올레시장 → 귀국'],
    inc:['왕복 항공','호텔 1박(조식)','전용 차량','미식 3식','시장 투어 가이드'],exc:['주류','개인 경비']},
+  {code:'MTA-GF09',ko:'제주 골프 2박3일',en:'Jeju Golf 3D2N',region:'jeju',theme:'golf',days:3,nights:2,price:849000,photo:'images/golf-jeju-3.webp',badge:'골프',min:4,
+   it:['36홀 라운드','리조트 2박','카트·캐디 포함'],
+   inc:['36홀 그린피','리조트 2박','카트·캐디','왕복 항공'],exc:['클럽 하우스 식사','개인 경비']},
   {code:'MTA-GF-DM1',ko:'평창·원주 명문 골프 1박2일',en:'Pyeongchang · Wonju Golf 2D1N',region:'korea',theme:'golf',days:2,nights:1,price:399000,photo:'images/golf-pyeongchang.webp',badge:'골프',min:4,
    sum:'산자락 명문 코스에서 36홀. 리조트 1박과 카트·캐디까지 한 번에.',sumEn:'36 holes on mountain courses with resort stay, cart and caddie included.',
    it:['1일차 18홀 라운드, 리조트 체크인','2일차 18홀 라운드 후 귀경'],
@@ -664,9 +667,6 @@ var SEED = [
   {code:'MTA-OB-HNL6',ko:'하와이 4박6일',en:'Hawaii 6D4N',region:'america',days:6,nights:4,price:3290000,photo:'images/outbound-hawaii.webp',badge:'',
    it:['와이키키 비치','노스쇼어','쇼핑·자유 일정'],
    inc:['왕복 항공','4성급 호텔 4박','공항 픽업','렌터카 1일'],exc:['개인 경비','리조트 피']},
-  {code:'MTA-GF09',ko:'제주 골프 2박3일',en:'Jeju Golf 3D2N',region:'jeju',theme:'golf',days:3,nights:2,price:849000,photo:'images/golf-jeju-3.webp',badge:'골프',min:4,
-   it:['36홀 라운드','리조트 2박','카트·캐디 포함'],
-   inc:['36홀 그린피','리조트 2박','카트·캐디','왕복 항공'],exc:['클럽 하우스 식사','개인 경비']},
   {code:'MTA-GF16',ko:'가고시마 골프 3박4일',en:'Kagoshima Golf 4D3N',region:'japan',theme:'golf',days:4,nights:3,price:1390000,photo:'images/golf-kagoshima.webp',badge:'골프',
    it:['사쿠라지마 뷰 36홀','4성급 호텔 3박','전용 차량'],
    inc:['36홀 그린피','4성급 호텔 3박','전용 차량','왕복 항공'],exc:['식사','개인 경비']}
@@ -717,6 +717,12 @@ function regionLabel(r) {
 }
 function regionName(r) { for (var i = 0; i < REGIONS.length; i++) if (REGIONS[i][0] === r) return REGIONS[i][1]; return r || ''; }
 function todayISO() { var d = new Date(); return d.toISOString().slice(0, 10); }
+function durLabel(p) {
+  var d = p.days || (p.nights ? p.nights + 2 : 3);
+  var n = p.nights || 0;
+  if (lang === 'en') return d + (d === 1 ? ' day' : ' days') + (n ? ' · ' + n + (n === 1 ? ' night' : ' nights') : '');
+  return d + '일' + (n ? ' · ' + n + '박' : '');
+}
 function toast(msg) { var el = $('#toast'); el.textContent = msg; el.classList.add('on'); clearTimeout(el._t); el._t = setTimeout(function () { el.classList.remove('on'); }, 2600); }
 function save(k, v) { try { localStorage.setItem('mm_' + k, JSON.stringify(v)); } catch (e) {} }
 function load(k, d) { try { var v = localStorage.getItem('mm_' + k); return v ? JSON.parse(v) : d; } catch (e) { return d; } }
@@ -773,6 +779,14 @@ function loadProducts() {
       });
       /* Supabase 에 없는 내장 상품은 뒤에 붙입니다 */
       SEED.forEach(function (p) { if (!seen[p.code]) out.push(p); });
+      /* 표시 순서는 내장 상품(SEED) 순서를 기준으로 — DB 전용 상품은 뒤로 */
+      var ord = {};
+      SEED.forEach(function (p, i) { ord[p.code] = i; });
+      out.sort(function (a, b) {
+        var ia = ord[a.code] == null ? 1e6 : ord[a.code];
+        var ib = ord[b.code] == null ? 1e6 : ord[b.code];
+        return ia - ib;
+      });
       PRODUCTS = out;
       sbState = 'on';
     })
@@ -841,7 +855,7 @@ function cardHTML(p) {
     (p.badge ? '<span class="badge">' + esc(p.badge) + '</span>' : '') + '</div>' +
     '<div class="bd"><span class="rg">' + esc(regionLabel(p.region)) + ' · ' + esc(p.code || '') + '</span>' +
     '<h3>' + esc(name) + '</h3>' +
-    '<div class="meta">' + t('days', { d: p.days || (p.nights ? p.nights + 2 : 3) }) + (p.nights ? ' · ' + p.nights + (lang === 'en' ? ' nights' : '박') : '') + '</div>' +
+    '<div class="meta">' + durLabel(p) + '</div>' +
     '<div class="pr"><small>' + t('from') + '</small><b>' + money(p.price) + '</b><small>원~</small></div>' +
     '<div class="cta" data-act="book" data-code="' + esc(p.code) + '">' + t('book') + '</div>' +
     '</div></article>';
@@ -901,7 +915,7 @@ function openProduct(code) {
     '<div class="body"><span class="rg" style="font-size:11px;font-weight:800;color:var(--muted);letter-spacing:.06em">' + esc(regionLabel(p.region)) + ' · ' + esc(p.code) + '</span>' +
     '<h3>' + esc(name) + '</h3>' +
     (p.sum ? '<p style="margin:6px 0 2px;font-size:12.8px;color:var(--ink2);line-height:1.6">' + esc(lang === 'en' && p.sumEn ? p.sumEn : p.sum) + '</p>' : '') +
-    '<div class="pill-row"><span class="pill">' + (p.days ? p.days + (lang === 'en' ? ' days' : '일') : '') + (p.nights ? ' · ' + p.nights + (lang === 'en' ? ' nights' : '박') : '') + '</span>' +
+    '<div class="pill-row"><span class="pill">' + durLabel(p) + '</span>' +
     '<span class="pill">' + (lang === 'en' ? 'Min ' + (p.min || 4) + ' pax' : '최소 ' + (p.min || 4) + '명 출발') + '</span><span class="pill">한국어 가이드</span>' + (p.badge ? '<span class="pill">' + esc(p.badge) + '</span>' : '') + '</div>' +
     '<div class="price-box"><div><b>' + money(p.price) + '</b> <small style="display:inline">원</small><small>' + t('from') + '</small></div>' +
     '<button class="btn btn-primary" data-act="book" data-code="' + esc(p.code) + '">' + t('book') + '</button></div>' +

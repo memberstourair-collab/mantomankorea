@@ -208,6 +208,58 @@ ul.list li:before{content:"";position:absolute;left:2px;top:8px;width:5px;height
   padding:11px 16px;border-radius:999px;opacity:0;pointer-events:none;transition:.22s;z-index:80;max-width:88vw;text-align:center}
 #toast.on{opacity:1;transform:translate(-50%,0)}
 
+/* ---------- live FX strip (genie-api /api/rates) ---------- */
+.fxbar{display:flex;align-items:center;gap:7px;margin-top:10px;padding:8px 12px;background:#fff;border:1px solid var(--teal-line);
+  border-radius:999px;font-size:11.5px;color:var(--ink2);font-weight:600;overflow-x:auto;white-space:nowrap;scrollbar-width:none}
+.fxbar::-webkit-scrollbar{display:none}
+.fxbar b{color:var(--teal-deep)}
+.fxbar i{font-style:normal;color:var(--muted);font-weight:700}
+
+/* ---------- 지니 AI 위젯 ---------- */
+.genie-fab{position:fixed;right:14px;bottom:calc(84px + var(--safe-b));z-index:58;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;
+  width:62px;height:62px;border-radius:22px;background:linear-gradient(180deg,#12AFAB,#0B8F8C);color:#fff;
+  box-shadow:0 14px 30px rgba(11,143,140,.36);transition:transform .12s}
+.genie-fab:active{transform:scale(.96)}
+.genie-fab span{font-size:20px;line-height:1}
+.genie-fab b{font-size:9px;font-weight:800;letter-spacing:-.02em}
+.genie-panel{position:fixed;left:10px;right:10px;bottom:calc(74px + var(--safe-b));z-index:59;display:none;
+  background:var(--paper);border:1px solid var(--teal-line);border-radius:22px;box-shadow:var(--shadow-lg);overflow:hidden}
+.genie-panel.open{display:flex;flex-direction:column;max-height:min(76vh,560px);animation:up .22s cubic-bezier(.2,.8,.2,1)}
+.genie-panel header{display:flex;align-items:center;gap:8px;padding:11px 12px 11px 14px;background:linear-gradient(135deg,#0B8F8C,#12AFAB);color:#fff}
+.genie-panel header .g-h{flex:1;min-width:0}
+.genie-panel header b{font-size:14.5px;letter-spacing:-.03em;display:block}
+.genie-panel header small{font-size:10.5px;opacity:.85}
+.genie-panel header select{height:28px;border-radius:8px;border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.16);color:#fff;font-size:11px;font-weight:700;padding:0 4px}
+.genie-panel header select option{color:#123230}
+.genie-panel header button{width:28px;height:28px;border-radius:50%;background:rgba(255,255,255,.18);color:#fff;font-size:13px;font-weight:800}
+.genie-msgs{flex:1;overflow-y:auto;padding:12px;display:flex;flex-direction:column;gap:9px;background:var(--ivory);min-height:180px}
+.gm{max-width:86%;font-size:13px;line-height:1.55;padding:9px 12px;border-radius:14px;word-break:break-word;white-space:pre-wrap}
+.gm.bot{background:#fff;border:1px solid var(--line);border-top-left-radius:5px;align-self:flex-start;color:var(--ink)}
+.gm.me{background:var(--teal);color:#fff;border-top-right-radius:5px;align-self:flex-end}
+.gm.sys{background:#FFF6E5;border:1px solid #F6E3B4;color:#7A5A10;font-size:12px;align-self:stretch;max-width:100%}
+.gm a{font-weight:800;text-decoration:underline}
+.genie-form{display:flex;gap:8px;padding:9px 10px 6px;border-top:1px solid var(--line);background:#fff}
+.genie-form input{flex:1;height:42px;border:1px solid var(--line);border-radius:12px;padding:0 12px;font-size:13.5px;min-width:0}
+.genie-form button{width:44px;height:42px;border-radius:12px;background:var(--teal);color:#fff;font-size:17px;font-weight:800}
+.genie-note{margin:0;padding:0 12px 10px;font-size:10px;color:var(--muted);background:#fff;text-align:center}
+.genie-quick{display:flex;gap:6px;overflow-x:auto;padding:0 10px 8px;background:#fff;scrollbar-width:none}
+.genie-quick::-webkit-scrollbar{display:none}
+.genie-quick button{flex:none;font-size:11px;font-weight:700;color:var(--teal-deep);background:var(--teal-soft);border-radius:999px;padding:6px 11px}
+
+/* ---------- 실시간 항공 (sheet) ---------- */
+.fl-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.fl-grid .full{grid-column:1/-1}
+.fl-grid label{font-size:11.5px;font-weight:800;color:var(--ink2);display:block;margin-bottom:3px}
+.fl-grid input,.fl-grid select{width:100%;height:44px;border:1px solid var(--line);border-radius:12px;padding:0 12px;font-size:14px;background:#fff;color:var(--ink)}
+.fl-row{display:flex;align-items:center;gap:10px;padding:11px 0;border-bottom:1px dashed var(--line)}
+.fl-row .fl-a{flex:1;min-width:0}
+.fl-row .fl-a b{display:block;font-size:13.5px;letter-spacing:-.02em}
+.fl-row .fl-a small{display:block;font-size:11px;color:var(--muted)}
+.fl-row .fl-t{font-size:12.5px;font-weight:800;color:var(--ink);white-space:nowrap}
+.fl-row .fl-p{font-size:14px;font-weight:800;color:var(--teal-deep);white-space:nowrap;text-align:right}
+.fl-row .fl-p small{display:block;font-size:9.5px;color:var(--muted);font-weight:700}
+.fl-live{display:inline-flex;align-items:center;gap:5px;font-size:10.5px;font-weight:800;color:#0A7F7D;background:var(--teal-soft);border-radius:999px;padding:4px 9px;margin-bottom:8px}
+
 /* ---------- desktop ---------- */
 @media(min-width:760px){
   .trust div{font-size:12px}
@@ -276,6 +328,7 @@ ul.list li:before{content:"";position:absolute;left:2px;top:8px;width:5px;height
           <div><b>실시간</b> 항공·호텔</div>
           <div><b>안전</b> 예약·환불 규정</div>
         </div>
+        <div class="fxbar" id="fxBar" hidden></div>
       </div>
       <div class="hero-art" aria-hidden="true">
         <img src="images/hero-seoul.webp" alt="">
@@ -367,6 +420,33 @@ ul.list li:before{content:"";position:absolute;left:2px;top:8px;width:5px;height
   <a class="tab" href="#" data-act="mybookings"><span>🎫</span>내 예약</a>
   <a class="tab" href="#" data-act="inquiry"><span>💬</span>문의</a>
 </nav>
+
+<div class="genie" id="genieWidget">
+  <button class="genie-fab" id="genieFab" aria-controls="geniePanel" aria-expanded="false" aria-label="지니 AI 상담"><span>🤖</span><b>지니 AI</b></button>
+  <section class="genie-panel" id="geniePanel" aria-hidden="true">
+    <header>
+      <div class="g-h"><b>지니 AI</b><small>상품 추천 · 일정 상담 · 7개 국어</small></div>
+      <select id="genieLang" aria-label="언어">
+        <option value="ko">한국어</option><option value="en">EN</option><option value="zh">中文</option>
+        <option value="ja">日本語</option><option value="ru">RU</option><option value="es">ES</option><option value="vi">VI</option>
+      </select>
+      <button type="button" id="genieClose" aria-label="닫기">✕</button>
+    </header>
+    <div class="genie-msgs" id="genieMsgs" aria-live="polite"></div>
+    <div class="genie-quick" id="genieQuick">
+      <button type="button" data-gq="일본 3박4일 추천해줘">일본 3박4일</button>
+      <button type="button" data-gq="베트남 다낭 가족여행 견적">다낭 가족</button>
+      <button type="button" data-gq="골프 3박4일 상품 있어?">골프</button>
+      <button type="button" data-gq="20명 단체 견적 가능해?">단체 20명</button>
+      <button type="button" data-gq="예약금과 취소 규정 알려줘">예약·취소</button>
+    </div>
+    <form class="genie-form" id="genieForm" autocomplete="off">
+      <input id="genieInput" maxlength="400" placeholder="일정·요금 무엇이든 물어보세요" aria-label="메시지">
+      <button type="submit" aria-label="보내기">↑</button>
+    </form>
+    <p class="genie-note">AI 안내입니다 · 확정 일정·요금은 담당자가 확인합니다</p>
+  </section>
+</div>
 
 <div class="sheet" id="sheet" role="dialog" aria-modal="true"><div class="dim" data-act="close-sheet"></div><div class="panel" id="panel"></div></div>
 <div id="toast" role="status"></div>
@@ -563,8 +643,8 @@ var state = { region: 'all' };
 
 function renderChannels() {
   var ch = [
-    { ico: '✈️', title: '항공권', sub: 'Trip.com 실시간 최저가', tag: '최저가',
-      links: [{ label: '트립닷컴 항공', href: tp(AFF.trip, AFF.flights) }] },
+    { ico: '✈️', title: '항공권', sub: '구글 플라이트 실시간 최저가', tag: '실시간',
+      act: 'flights' },
     { ico: '🏨', title: '호텔', sub: 'Trip.com · Booking.com', tag: '',
       links: [{ label: '트립닷컴', href: tp(AFF.trip, AFF.hotels) },
               { label: '부킹닷컴', href: AFF.booking }] },
@@ -930,6 +1010,286 @@ function refreshProducts() {
   loadProducts().then(function () { renderAll(); });
 }
 
+/* ============================================================================
+   지니 AI 상담 위젯 · 구글 플라이트 실시간 항공 · 실환율 — 2026-12-02
+   멤버스투어와 같은 워커(genie-api)를 씁니다. API 키는 워커 시크릿에만 있고
+   이 파일에는 없습니다. 워커가 응답하지 않으면 위젯은 전화·메일 안내로,
+   항공 검색은 안내 문구로 조용히 돌아갑니다.
+   ========================================================================== */
+var GW = {
+  url: 'https://genie-api.memberstourair.workers.dev',
+  req: function (path, opt, ms) {
+    var ctrl = (typeof AbortController !== 'undefined') ? new AbortController() : null;
+    var timer = ctrl ? setTimeout(function () { ctrl.abort(); }, ms || 15000) : null;
+    var o = opt || {};
+    if (ctrl) o.signal = ctrl.signal;
+    return fetch(GW.url + path, o).then(function (r) {
+      if (timer) clearTimeout(timer);
+      return r.text().then(function (t) {
+        var d = null;
+        try { d = JSON.parse(t); } catch (e) { d = null; }
+        if (!r.ok || !d) {
+          var err = new Error((d && d.error) || ('HTTP ' + r.status));
+          err.status = r.status;
+          throw err;
+        }
+        return d;
+      });
+    }, function (e) {
+      if (timer) clearTimeout(timer);
+      throw e;
+    });
+  }
+};
+/* 테스트·이전 환경에서 주소를 바꾸고 싶을 때만: localStorage.mm_genie_api */
+try {
+  var gwOverride = localStorage.getItem('mm_genie_api');
+  if (gwOverride) GW.url = String(gwOverride).replace(/\/+$/, '');
+} catch (e) { /* private mode */ }
+var RATES = { per: {}, at: 0, source: '' };
+var FX_SHOW = ['USD', 'JPY', 'EUR', 'CNY', 'VND'];
+function paintFxBar() {
+  var el = $('#fxBar');
+  if (!el || !RATES.per.USD) return;
+  var txt = FX_SHOW.map(function (code) {
+    var v = Number(RATES.per[code]);
+    if (!v) return '';
+    var dp = v >= 100 ? 0 : 2;
+    return code + ' ' + v.toLocaleString('en-US', { minimumFractionDigits: dp, maximumFractionDigits: dp }) + '원';
+  }).filter(Boolean).join(' · ');
+  var d = new Date(RATES.at || Date.now());
+  var p2 = function (n) { return String(n).padStart(2, '0'); };
+  el.innerHTML = '<b>실시간 환율</b><i>' + esc(txt) + '</i><i>' +
+    p2(d.getMonth() + 1) + '/' + p2(d.getDate()) + ' ' + p2(d.getHours()) + ':' + p2(d.getMinutes()) + ' 기준</i>';
+  el.hidden = false;
+}
+function loadRatesMM() {
+  var c = load('rates', null);
+  if (c && c.per && Date.now() - (c.at || 0) < 6 * 3600 * 1000) {
+    RATES.per = c.per; RATES.source = c.source || ''; RATES.at = c.at || 0;
+    paintFxBar();
+  }
+  return GW.req('/api/rates', { method: 'GET' }, 12000).then(function (d) {
+    if (!d || !d.krw_per) return;
+    RATES.per = d.krw_per; RATES.source = d.source || ''; RATES.at = Date.now();
+    save('rates', { per: d.krw_per, source: d.source, updated: d.updated, at: RATES.at });
+    paintFxBar();
+  }).catch(function () {});
+}
+
+/* ---- 지니 AI 위젯 --- */
+var GENIE = { open: false, busy: false, msgs: [], lang: 'ko' };
+var GENIE_TEXT = {
+  ko: {
+    hi: '안녕하세요, 맨투맨 지니입니다. 상품 추천·일정·요금·단체 견적 바로 도와드릴게요. 어느 지역을 생각하고 계세요?',
+    offline: '지금 AI 연결이 잠시 지연되고 있어요. 070-7547-5947 또는 memberstour@kakao.com 으로 문의해 주세요.',
+    typing: '답변을 준비하고 있어요…'
+  },
+  en: {
+    hi: 'Hi, this is Genie from MAN TO MAN. I can help with products, itineraries, prices and group quotes. Which destination are you thinking of?',
+    offline: 'The AI link is busy right now. Please call 070-7547-5947 or email memberstour@kakao.com.',
+    typing: 'Thinking…'
+  }
+};
+function gT(k) { return (GENIE_TEXT[GENIE.lang] || GENIE_TEXT.en)[k] || GENIE_TEXT.en[k]; }
+function genieCatalog() {
+  var rows = PRODUCTS.slice(0, 24).map(function (p) {
+    return p.code + ' | ' + (p.ko || '') + (p.en ? ' / ' + p.en : '') + ' | ' + regionLabel(p.region) +
+      ' | ' + (p.days || '') + 'D' + (p.nights ? p.nights + 'N' : '') + ' | ' + money(p.price) + '원~';
+  });
+  rows.push('contact | 070-7547-5947 | memberstour@kakao.com | mantomankorea.com');
+  rows.push('예약 문의는 상품 카드의 예약 문의 또는 지니 AI 전화 상담으로 연결됩니다. 확정 요금은 상담에서 안내합니다.');
+  return rows.join('\n');
+}
+function genieSetText(el, text) {
+  el.textContent = '';
+  String(text == null ? '' : text).split('\n').forEach(function (line, i) {
+    if (i) el.appendChild(document.createTextNode('\n'));
+    line.split(/\*\*([^*]+)\*\*/).forEach(function (part, k) {
+      if (!part) return;
+      if (k % 2 === 1) {
+        var s = document.createElement('strong');
+        s.textContent = part;
+        el.appendChild(s);
+      } else {
+        el.appendChild(document.createTextNode(k === 0
+          ? part.replace(/^#{1,6}\s+/, '').replace(/^\s*[-*•]\s+/, '• ')
+          : part));
+      }
+    });
+  });
+}
+function genieRender() {
+  var box = $('#genieMsgs');
+  if (!box) return;
+  box.innerHTML = '';
+  GENIE.msgs.forEach(function (m) {
+    var d = document.createElement('div');
+    d.className = 'gm ' + (m.role === 'user' ? 'me' : m.role === 'sys' ? 'sys' : 'bot');
+    genieSetText(d, m.text);
+    box.appendChild(d);
+  });
+  if (GENIE.busy) {
+    var t = document.createElement('div');
+    t.className = 'gm bot';
+    t.textContent = gT('typing');
+    box.appendChild(t);
+  }
+  box.scrollTop = box.scrollHeight;
+}
+function geniePush(role, text) { GENIE.msgs.push({ role: role, text: String(text || '') }); genieRender(); }
+function genieOpen(v) {
+  GENIE.open = (v === undefined) ? !GENIE.open : !!v;
+  var panel = $('#geniePanel'), fab = $('#genieFab');
+  if (!panel) return;
+  panel.classList.toggle('open', GENIE.open);
+  panel.setAttribute('aria-hidden', GENIE.open ? 'false' : 'true');
+  if (fab) fab.setAttribute('aria-expanded', GENIE.open ? 'true' : 'false');
+  if (GENIE.open) {
+    if (!GENIE.msgs.length) {
+      GENIE.msgs.push({ role: 'bot', text: gT('hi') });
+    }
+    genieRender();
+    setTimeout(function () { var i = $('#genieInput'); if (i && window.innerWidth > 760) i.focus(); }, 220);
+  }
+}
+function genieSend(text) {
+  text = String(text || '').trim();
+  if (!text || GENIE.busy) return;
+  geniePush('user', text);
+  GENIE.busy = true;
+  genieRender();
+  var hist = GENIE.msgs.filter(function (m) { return m.role !== 'sys'; }).slice(-10).map(function (m) {
+    return { role: m.role === 'user' ? 'user' : 'assistant', content: m.text };
+  });
+  GW.req('/api/chat', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      messages: hist,
+      lang: GENIE.lang,
+      currency: 'KRW',
+      site: 'MAN TO MAN',
+      catalogSummary: genieCatalog(),
+      scope: '맨투맨코리아(mantomankorea.com)의 상품·일정·요금·예약 안내만 답합니다. 범위 밖 질문은 정중히 거절하고 상담으로 안내합니다.'
+    })
+  }, 45000).then(function (d) {
+    GENIE.busy = false;
+    geniePush('bot', (d && d.reply) ? d.reply : gT('offline'));
+  }).catch(function () {
+    GENIE.busy = false;
+    geniePush('sys', gT('offline'));
+  });
+}
+function genieBoot() {
+  var fab = $('#genieFab');
+  if (!fab) return;
+  fab.addEventListener('click', function () { genieOpen(); });
+  var cl = $('#genieClose');
+  if (cl) cl.addEventListener('click', function () { genieOpen(false); });
+  var lg = $('#genieLang');
+  if (lg) {
+    lg.value = GENIE.lang;
+    lg.addEventListener('change', function () {
+      GENIE.lang = lg.value;
+      GENIE.msgs = [];
+      GENIE.msgs.push({ role: 'bot', text: gT('hi') });
+      genieRender();
+    });
+  }
+  var q = $('#genieQuick');
+  if (q) q.addEventListener('click', function (e) {
+    var b = e.target.closest('button[data-gq]');
+    if (!b) return;
+    var i = $('#genieInput');
+    if (i) i.value = '';
+    genieSend(b.getAttribute('data-gq'));
+  });
+  genieRender();
+}
+
+/* ---- 구글 플라이트 실시간 항공 검색 --- */
+var FL = { rows: null, busy: false, err: '', ggl: '' };
+var FL_AIR = [
+  ['ICN', '인천'], ['GMP', '김포'], ['PUS', '부산'], ['CJU', '제주'], ['TAE', '대구'], ['CJJ', '청주'],
+  ['NRT', '도쿄 나리타'], ['HND', '도쿄 하네다'], ['KIX', '오사카'], ['FUK', '후쿠오카'], ['CTS', '삿포로'],
+  ['DAD', '다낭'], ['HAN', '하노이'], ['SGN', '호치민'], ['BKK', '방콕'], ['TPE', '타이베이'],
+  ['HKG', '홍콩'], ['PVG', '상해'], ['CEQ', '푸껫'], ['SIN', '싱가포르'], ['CDG', '파리'], ['JFK', '뉴욕']
+];
+function flDate(def) {
+  var d = new Date(); d.setDate(d.getDate() + (def || 14));
+  return d.toISOString().slice(0, 10);
+}
+function flHHMM(s) { var m = /(\d{2}):(\d{2})/.exec(String(s || '')); return m ? m[1] + ':' + m[2] : ''; }
+function flDay(a, b) {
+  var d1 = Date.parse(String(a || '').replace(' ', 'T')), d2 = Date.parse(String(b || '').replace(' ', 'T'));
+  if (isNaN(d1) || isNaN(d2)) return 0;
+  return Math.max(0, Math.round((d2 - d1) / 86400000));
+}
+function mmFlightsSheet() {
+  var air = FL_AIR.map(function (a) { return '<option value="' + a[0] + '">' + a[0] + ' ' + a[1] + '</option>'; }).join('');
+  var pax = '';
+  for (var i = 1; i <= 9; i++) pax += '<option value="' + i + '"' + (i === 2 ? ' selected' : '') + '>' + i + '명</option>';
+  var html = '<button class="close" data-act="close-sheet" aria-label="닫기">✕</button>' +
+    '<div class="body" style="padding-top:20px"><h3>항공권 실시간 최저가</h3>' +
+    '<p class="note" style="margin-top:2px">구글 플라이트에서 지금 바로 조회합니다. 요금은 1인·세금 포함 기준입니다.</p>' +
+    '<form class="fl-grid" id="mmFlForm" style="margin-top:12px">' +
+    '<div><label for="flFrom">출발</label><select id="flFrom">' + air + '</select></div>' +
+    '<div><label for="flTo">도착</label><select id="flTo">' + air + '</select></div>' +
+    '<div><label for="flDate">가는 날</label><input id="flDate" type="date" min="' + todayISO() + '" value="' + flDate(14) + '"></div>' +
+    '<div><label for="flPax">인원</label><select id="flPax">' + pax + '</select></div>' +
+    '<div class="full"><button class="btn btn-primary btn-full" type="submit">실시간 최저가 검색</button></div>' +
+    '</form>' +
+    '<div id="mmFlOut" style="margin-top:12px"></div>' +
+    '<p class="note">발권·좌석 확정은 상담으로 진행합니다. 070-7547-5947 · memberstour@kakao.com</p>' +
+    '<div style="padding:4px 0 10px"><a class="btn btn-line btn-full" href="' + tp(AFF.trip, AFF.flights) + '" target="_blank" rel="noopener sponsored">트립닷컴에서 호텔·항공 함께 보기</a></div>' +
+    '</div>';
+  showSheet(html);
+  $('#flFrom').value = 'ICN';
+  $('#flTo').value = 'NRT';
+  if (FL.rows) mmFlightsPaint();
+}
+function mmFlightsRun() {
+  var from = ($('#flFrom') || {}).value || 'ICN';
+  var to = ($('#flTo') || {}).value || 'NRT';
+  var date = ($('#flDate') || {}).value || flDate(14);
+  var pax = parseInt(($('#flPax') || {}).value, 10) || 1;
+  var out = $('#mmFlOut');
+  if (!out) return;
+  if (from === to) { out.innerHTML = '<p class="note">출발과 도착 공항이 같습니다.</p>'; return; }
+  FL.busy = true; FL.err = ''; FL.rows = null;
+  out.innerHTML = '<p class="note">구글 플라이트에서 최저가를 찾고 있습니다…</p>';
+  var q = 'departure_id=' + encodeURIComponent(from) + '&arrival_id=' + encodeURIComponent(to) +
+          '&outbound_date=' + encodeURIComponent(date) + '&adults=' + pax + '&currency=KRW&hl=ko';
+  GW.req('/api/flights?' + q, { method: 'GET' }, 30000).then(function (d) {
+    FL.busy = false;
+    FL.rows = (d.best || []).concat(d.other || []).slice(0, 8);
+    FL.ggl = d.google_flights_url || '';
+    mmFlightsPaint();
+  }).catch(function () {
+    FL.busy = false;
+    FL.err = '지금 실시간 조회가 잠시 지연되고 있어요. 트립닷컴 링크로 보시거나 070-7547-5947 로 문의해 주세요.';
+    mmFlightsPaint();
+  });
+}
+function mmFlightsPaint() {
+  var out = $('#mmFlOut');
+  if (!out) return;
+  if (FL.err) { out.innerHTML = '<p class="note" style="color:#B4413A">' + esc(FL.err) + '</p>'; return; }
+  if (!FL.rows || !FL.rows.length) { out.innerHTML = '<p class="note">해당 날짜의 항공편을 찾지 못했습니다.</p>'; return; }
+  var rows = FL.rows.map(function (f) {
+    var gap = flDay(f.depart, f.arrive);
+    var price = Math.round(Number(f.per_adult || f.price || 0));
+    return '<div class="fl-row"><div class="fl-a"><b>' + esc(f.airline || '') + '</b>' +
+      '<small>' + esc((f.flight_numbers || []).join(' / ')) + ' · ' + (Number(f.stops) ? Number(f.stops) + '회 경유' : '직항') +
+      (f.duration_min ? ' · ' + Math.floor(f.duration_min / 60) + '시간 ' + (f.duration_min % 60) + '분' : '') + '</small></div>' +
+      '<div class="fl-t">' + flHHMM(f.depart) + ' → ' + flHHMM(f.arrive) + (gap ? '<sup style="color:#B4413A">+' + gap + '</sup>' : '') + '</div>' +
+      '<div class="fl-p">' + money(price) + '원<small>1인</small></div></div>';
+  }).join('');
+  out.innerHTML = '<span class="fl-live">● 실시간 · 구글 플라이트</span>' + rows +
+    (FL.ggl ? '<div style="padding:10px 0 0"><a class="btn btn-light btn-full" style="height:40px" href="' + esc(FL.ggl) + '" target="_blank" rel="noopener sponsored">구글 플라이트에서 전체 보기</a></div>' : '');
+}
+
 /* ---- sheet plumbing ----------------------------------------------------- */
 function showSheet(html) {
   $('#panel').innerHTML = html;
@@ -958,11 +1318,18 @@ document.addEventListener('click', function (e) {
   else if (act === 'partner-inquiry') { openInquiry('partner'); }
   else if (act === 'search') { $('#products').scrollIntoView({ behavior: 'smooth' }); }
   else if (act === 'all') { state.region = 'all'; renderAll(); }
+  else if (act === 'flights') { mmFlightsSheet(); }
 });
 
 document.addEventListener('submit', function (e) {
   if (e.target.id === 'bookForm') { e.preventDefault(); submitBooking(e.target); }
   if (e.target.id === 'talkForm') { e.preventDefault(); postTalk($('#talkBody').value); }
+  if (e.target.id === 'mmFlForm') { e.preventDefault(); mmFlightsRun(); }
+  if (e.target.id === 'genieForm') {
+    e.preventDefault();
+    var gi = $('#genieInput');
+    if (gi && gi.value.trim()) { genieSend(gi.value); gi.value = ''; }
+  }
 });
 
 /* 카드 전체 클릭도 상세로 */
@@ -1010,6 +1377,8 @@ function boot() {
   loadProducts().then(function () { renderAll(); if (sbState === 'on') console.log('[mm] products synced from Supabase'); });
   startRealtime();
   setLang(lang);
+  genieBoot();
+  loadRatesMM();
   if ('serviceWorker' in navigator) {
     navigator.serviceWorker.register('sw.js').catch(function () {});
   }

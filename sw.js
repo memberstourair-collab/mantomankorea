@@ -1,10 +1,10 @@
 /* 맨투맨코리아 PWA 서비스워커 — 셸은 캐시, HTML은 네트워크 우선 */
-var CACHE = 'mantoman-v2';
+var CACHE = 'mantoman-v3';
 var SHELL = [
   './', './index.html', './manifest.json',
   './images/logo-mark.png', './images/mantoman-logo.png', './images/logo-mark-96.png',
   './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png',
-  './images/hero-seoul.webp', './images/outbound-kyushu.webp', './images/outbound-danang.webp'
+  './images/hero-seoul.webp', './images/outbound-kyushu.webp', './images/outbound-danang.webp', './images/dom-jeju-signature.webp'
 ];
 
 self.addEventListener('install', function (e) {

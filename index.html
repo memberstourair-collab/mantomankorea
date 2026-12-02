@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>맨투맨코리아 | 여행은 여기 다 있다</title>
-<meta name="description" content="사람과 사람을 이어주는 매칭 여행, 맨투맨코리아. 해외여행·골프·단체 맞춤까지 한 곳에서. 항공·호텔·입장권 실시간 예약.">
+<meta name="description" content="사람과 사람을 이어주는 매칭 여행, 맨투맨코리아. 국내여행·해외여행·골프·스키캠프·맛집투어·단체 맞춤까지 한 곳에서. 항공·호텔·입장권 실시간 예약.">
 <meta name="theme-color" content="#0FA3A0">
 <meta property="og:title" content="맨투맨코리아 — 여행은 여기 다 있다">
 <meta property="og:description" content="사람과 사람을 이어주는 매칭 여행 · 새로운 만남, 설레는 만남">
@@ -72,9 +72,14 @@ a{color:inherit;text-decoration:none}
 .hero-art img{width:100%;height:100%;object-fit:cover;border-radius:16px;box-shadow:var(--shadow)}
 .hero-art img:first-child{grid-row:span 2;height:100%}
 .search{margin-top:18px;background:#fff;border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);padding:12px}
-.search-row{display:flex;gap:8px;align-items:center}
+.search-row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 .search select,.search input{height:46px;border:1px solid var(--line);border-radius:12px;padding:0 12px;font-size:14px;background:#fff;color:var(--ink);min-width:0}
 .search select{flex:1.1}.search input{flex:1}
+@media(max-width:520px){
+  .search select{flex:1 1 calc(50% - 4px);padding:0 10px;font-size:13.5px}
+  .search input{flex:1 1 calc(50% - 4px);padding:0 10px;font-size:13.5px}
+  .search .btn-primary{flex:1 1 100%}
+}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;font-weight:800;border-radius:999px;transition:transform .12s,box-shadow .12s,background .12s}
 .btn:active{transform:scale(.98)}
 .btn-primary{background:linear-gradient(180deg,#12AFAB,#0B8F8C);color:#fff;box-shadow:0 10px 22px rgba(11,143,140,.28);padding:0 20px;height:48px;font-size:15px}
@@ -124,6 +129,28 @@ a{color:inherit;text-decoration:none}
 .card .pr small{font-size:10.5px;color:var(--muted)}
 .card .cta{margin-top:8px;height:38px;border-radius:11px;background:var(--teal-soft);color:var(--teal-deep);font-size:12.5px;font-weight:800;display:grid;place-items:center}
 
+/* ---------- 국내 테마 묶음 · 가로 레일 ---------- */
+.grid-host{display:block}
+.theme-block{margin-top:18px}
+.theme-block:first-child{margin-top:2px}
+.theme-head{display:flex;align-items:center;gap:7px;margin:0 0 9px}
+.theme-head .em{font-size:14px;line-height:1}
+.theme-head b{font-size:14.5px;letter-spacing:-.03em}
+.theme-head span{font-size:11px;font-weight:800;color:var(--muted)}
+.theme-head .railhint{margin-left:auto;font-size:10.5px;font-weight:800;color:var(--teal-deep);background:var(--teal-soft);border-radius:999px;padding:3px 9px;display:none}
+.empty{background:#fff;border:1px dashed var(--line);border-radius:16px;padding:22px;text-align:center;color:var(--muted);font-size:13px}
+@media(max-width:759px){
+  .channels{display:flex;flex-wrap:nowrap;overflow-x:auto;gap:10px;margin:0 -18px;padding:2px 18px 6px;scroll-snap-type:x mandatory;scrollbar-width:none}
+  .channels::-webkit-scrollbar{display:none}
+  .ch{flex:0 0 63%;min-height:116px;scroll-snap-align:start}
+  .grid{display:flex;flex-wrap:nowrap;overflow-x:auto;gap:12px;margin:0 -18px;padding:2px 18px 8px;scroll-snap-type:x mandatory;scrollbar-width:none;align-items:stretch}
+  .grid::-webkit-scrollbar{display:none}
+  .grid .card{flex:0 0 72%;scroll-snap-align:start;min-width:0}
+  .grid .card .ph{aspect-ratio:16/10}
+  .grid .card h3{font-size:14.5px}
+  .theme-head .railhint{display:inline-block}
+}
+
 /* ---------- talk ---------- */
 .talk{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:14px;box-shadow:var(--shadow)}
 .talk-top{display:flex;align-items:center;gap:8px;margin-bottom:10px}
@@ -162,9 +189,9 @@ footer{background:#fff;border-top:1px solid var(--line);margin-top:10px;padding:
 .disclosure{background:var(--ivory);border:1px dashed var(--line);border-radius:12px;padding:10px 12px;font-size:11px;color:var(--ink2);margin-top:12px}
 
 /* ---------- tab bar ---------- */
-.tabbar{position:fixed;left:0;right:0;bottom:0;z-index:45;background:rgba(255,255,255,.96);backdrop-filter:blur(14px);border-top:1px solid var(--line);padding:6px 0 calc(6px + var(--safe-b))}
+.tabbar{position:fixed;left:0;right:0;bottom:0;z-index:45;background:rgba(255,255,255,.96);backdrop-filter:blur(14px);border-top:1px solid var(--line);padding:6px 6px calc(6px + var(--safe-b));display:flex;align-items:stretch;justify-content:center;gap:2px}
 .tabbar .wrap{display:flex;justify-content:space-between;max-width:520px}
-.tab{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 0;font-size:10.5px;font-weight:700;color:var(--muted)}
+.tab{flex:1 1 0;max-width:104px;display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 0;font-size:10.5px;font-weight:700;color:var(--muted)}
 .tab.on{color:var(--teal-deep)}
 .tab span{font-size:19px;line-height:1}
 
@@ -213,6 +240,7 @@ ul.list li:before{content:"";position:absolute;left:2px;top:8px;width:5px;height
   border-radius:999px;font-size:11.5px;color:var(--ink2);font-weight:600;overflow-x:auto;white-space:nowrap;scrollbar-width:none}
 .fxbar::-webkit-scrollbar{display:none}
 .fxbar b{color:var(--teal-deep)}
+.fxbar[hidden]{display:none}
 .fxbar i{font-style:normal;color:var(--muted);font-weight:700}
 
 /* ---------- 지니 AI 위젯 ---------- */
@@ -341,6 +369,7 @@ ul.list li:before{content:"";position:absolute;left:2px;top:8px;width:5px;height
           </div>
           <div class="mini-search" id="quickChips">
             <button data-q="all" class="on">전체</button>
+            <button data-q="korea">국내</button>
             <button data-q="japan">일본</button>
             <button data-q="vietnam">베트남</button>
             <button data-q="china">중국</button>
@@ -382,7 +411,7 @@ ul.list li:before{content:"";position:absolute;left:2px;top:8px;width:5px;height
         <a class="more" href="#products" data-act="all">전체 보기 →</a>
       </div>
       <div class="chips" id="chips"></div>
-      <div class="grid" id="grid"></div>
+      <div class="grid-host" id="grid"></div>
       <p class="note" id="gridNote"></p>
     </div>
   </section>
@@ -513,6 +542,80 @@ function tp(program, target) {
 
 /* ---- 내장 상품 (Supabase 가 비어 있을 때 쓰는 기본값) ------------------ */
 var SEED = [
+  /* ---- 국내여행 라인업 (2026-12-03 · 가격은 예시 단가) -------------------- */
+  {code:'MTA-DM-JEJ3',ko:'제주 시그니처 2박3일',en:'Jeju Signature 3D2N',region:'jeju',theme:'jeju',days:3,nights:2,price:689000,photo:'images/dom-jeju-signature.webp',badge:'베스트',min:2,
+   sum:'한라산과 성산일출봉, 우도까지 제주를 한 번에. 이동이 편한 전용 차량 일정.',sumEn:'Hallasan, Seongsan Ilchulbong and Udo in one easy 3-day loop with a private van.',
+   it:['1일차 인천·김포 → 제주, 협재 해변·오설록 티뮤지엄','2일차 한라산 어리목~윗세오름, 성산일출봉 일몰','3일차 우도 자전거·봉까페, 제주공항 → 인천'],
+   inc:['왕복 항공','3성급 호텔 2박(조식)','전용 차량·기사','성산일출봉·우도 도선','한국어 가이드'],exc:['점심·저녁 식사','개인 경비','여행자 보험']},
+  {code:'MTA-DM-JEJF',ko:'제주 자유여행 2박3일',en:'Jeju Free & Easy 3D2N',region:'jeju',theme:'jeju',days:3,nights:2,price:429000,photo:'images/dom-jeju-free.webp',badge:'자유여행',min:2,
+   sum:'항공+호텔+렌터카만 묶은 자유여행. 원하는 곳에서 원하는 만큼.',sumEn:'Flight, hotel and rental car only — explore Jeju at your own pace.',
+   it:['1일차 제주 도착, 렌터카 인수 후 숙소 체크인','2일차 자유 일정 (애월·서귀포 드라이브 추천)','3일차 렌터카 반납 후 귀국'],
+   inc:['왕복 항공','리조트·호텔 2박','렌터카 2일(완전 자차 보험)','공항 픽업 안내'],exc:['주유비·주차비','식사','입장료·액티비티']},
+  {code:'MTA-DM-SEL1',ko:'서울 고궁·북촌·한강 데이투어',en:'Seoul Palace · Bukchon · Han River Day Tour',region:'korea',theme:'city',days:1,nights:0,price:99000,photo:'images/dom-seoul-day.webp',badge:'당일',min:4,
+   sum:'경복궁과 북촌 한옥마을, 남산과 한강 야경까지 하루에 담는 서울 시티 데이투어.',sumEn:'Gyeongbokgung, Bukchon hanok alleys, Namsan and a Han River night cruise in one day.',
+   it:['09:30 경복궁·국립고궁박물관','12:00 광장시장 점심(선택)','13:30 북촌 한옥마을·인사동','16:00 남산 N서울타워','18:30 한강 유람선 야경'],
+   inc:['전용 차량·기사','한국어 가이드','경복궁 입장료','한강 유람선 승선권'],exc:['점심 식사','개인 경비','여행자 보험']},
+  {code:'MTA-DM-BUS2',ko:'부산·해운대·감천 KTX 1박2일',en:'Busan · Haeundae · Gamcheon by KTX 2D1N',region:'korea',theme:'city',days:2,nights:1,price:329000,photo:'images/dom-busan.webp',badge:'KTX',min:2,
+   sum:'KTX로 다녀오는 부산 핵심 코스. 감천문화마을과 해운대, 광안리 야경.',sumEn:'Busan highlights by KTX — Gamcheon village, Haeundae beach and Gwangan night views.',
+   it:['1일차 서울역 KTX → 부산, 감천문화마을·송도 해상케이블카, 해운대·광안리 야경','2일차 흰여울문화마을·자갈치시장, KTX 귀경'],
+   inc:['KTX 왕복','3성급 호텔 1박(조식)','전용 차량','감천·케이블카 입장','한국어 가이드'],exc:['점심·저녁 식사','개인 경비']},
+  {code:'MTA-DM-GJU2',ko:'경주·포항 천년고도 1박2일',en:'Gyeongju · Pohang Heritage 2D1N',region:'korea',theme:'city',days:2,nights:1,price:299000,photo:'images/dom-gyeongju.webp',badge:'',min:2,
+   sum:'불국사·석굴암과 첨성대 야경, 포항 호미곶까지 천년고도와 동해를 함께.',sumEn:'Bulguksa, Seokguram, Cheomseongdae at night and Pohang’s Homigot sunrise point.',
+   it:['1일차 불국사·석굴암, 황리단길, 첨성대·동궁과 월지 야경','2일차 포항 호미곶·스페이스워크, 죽도시장 → 귀경'],
+   inc:['전용 차량','한옥·3성급 1박(조식)','불국사·석굴암 입장','한국어 가이드'],exc:['점심·저녁 식사','개인 경비']},
+  {code:'MTA-DM-AND2',ko:'안동 하회마을·도산서원 1박2일',en:'Andong Hahoe · Dosan 2D1N',region:'korea',theme:'city',days:2,nights:1,price:269000,photo:'images/dom-andong.webp',badge:'',min:2,
+   sum:'하회마을과 도산서원, 한옥스테이에서 하룻밤. 조용한 한국의 정서.',sumEn:'Hahoe folk village, Dosan Seowon and a night in a traditional hanok stay.',
+   it:['1일차 안동 도착, 하회마을·부용대, 한옥스테이 체크인','2일차 도산서원·퇴계종택, 안동찜닭 점심 → 귀경'],
+   inc:['전용 차량','한옥스테이 1박(조식)','하회마을 입장','한국어 가이드'],exc:['점심·저녁 식사','개인 경비']},
+  {code:'MTA-DM-GNG2',ko:'강릉·속초·설악산 힐링 1박2일',en:'Gangneung · Sokcho · Seoraksan 2D1N',region:'korea',theme:'nature',days:2,nights:1,price:289000,photo:'images/dom-gangneung.webp',badge:'',min:2,
+   sum:'안목 커피거리와 경포대, 설악산 케이블카로 쉬어가는 동해안 힐링 코스.',sumEn:'Coffee street, Gyeongpo beach and the Seoraksan cable car — a calm east coast break.',
+   it:['1일차 안목해변 커피거리, 경포대, 속초 중앙시장','2일차 설악산 케이블카·권금성, 낙산사 → 귀경'],
+   inc:['전용 차량','3성급 호텔 1박(조식)','설악산 케이블카 왕복','한국어 가이드'],exc:['식사','개인 경비']},
+  {code:'MTA-DM-YEO2',ko:'여수 밤바다·순천만국가정원 1박2일',en:'Yeosu Night Sea · Suncheon Bay 2D1N',region:'korea',theme:'nature',days:2,nights:1,price:279000,photo:'images/dom-yeosu.webp',badge:'',min:2,
+   sum:'여수 밤바다와 낭만포차, 순천만 갈대밭까지 남해안 대표 야경 코스.',sumEn:'Yeosu’s night sea and Suncheon Bay reed fields — the south coast’s best night views.',
+   it:['1일차 여수 해상케이블카, 밤바다 낭만포차','2일차 순천만국가정원·갈대밭 → 귀경'],
+   inc:['전용 차량','호텔 1박(조식)','케이블카·국가정원 입장','한국어 가이드'],exc:['식사','개인 경비']},
+  {code:'MTA-DM-ULD3',ko:'울릉도·독도 2박3일',en:'Ulleungdo · Dokdo 3D2N',region:'korea',theme:'nature',days:3,nights:2,price:749000,photo:'images/dom-ulleungdo.webp',badge:'독도',min:4,
+   sum:'배로만 갈 수 있는 울릉도와 독도. 3일 동안 섬 전체를 천천히.',sumEn:'Ulleungdo and Dokdo by ferry — three unhurried days across the island.',
+   it:['1일차 묵호·포항 출항 → 울릉도, 저동 촛대바위','2일차 독도 입도, 관음도·삼선암','3일차 성인봉·봉래폭포 → 귀항'],
+   inc:['왕복 여객선','울릉도 숙박 2박(조식)','독도 입도선','섬 투어 차량','한국어 가이드'],exc:['식사','입도료 일부','개인 경비']},
+  {code:'MTA-DM-FOD1',ko:'전주·담양·남원 미식 1박2일',en:'Jeonju · Damyang · Namwon Food Tour 2D1N',region:'korea',theme:'food',days:2,nights:1,price:279000,photo:'images/dom-food-jeonju.webp',badge:'미식',min:2,
+   sum:'비빔밥·떡갈비·한정식·전통시장까지, 전라도 대표 맛을 제대로 먹는 미식투어.',sumEn:'Bibimbap, tteokgalbi, hanjeongsik and traditional markets — a proper Jeolla food tour.',
+   it:['1일차 전주 한옥마을·경기전, 남부시장 야시장 (비빔밥·콩나물국밥)','2일차 담양 죽녹원·떡갈비, 남원 춘향테마파크·추어탕'],
+   inc:['전용 차량','한옥스테이 1박','조식','미식 4식(비빔밥·떡갈비·한정식·추어탕)','시장 투어 가이드'],exc:['주류','개인 경비']},
+  {code:'MTA-DM-FOD2',ko:'부산·통영 해산물·야시장 미식 1박2일',en:'Busan · Tongyeong Seafood Tour 2D1N',region:'korea',theme:'food',days:2,nights:1,price:319000,photo:'images/dom-food-tongyeong.webp',badge:'미식',min:2,
+   sum:'통영 중앙시장부터 자갈치·깡통야시장까지, 남해안 해산물을 하루 두 번.',sumEn:'Tongyeong market seafood and Busan’s Jagalchi and night markets in one weekend.',
+   it:['1일차 통영 중앙시장·서호시장, 굴·멍게 해산물 한 상','2일차 부산 자갈치시장·깡통야시장, 밀면·돼지국밥'],
+   inc:['전용 차량','호텔 1박(조식)','미식 3식','시장 쿠폰','시장 투어 가이드'],exc:['주류','개인 경비']},
+  {code:'MTA-DM-FOD3',ko:'강릉·속초 대게·중앙시장 미식 1박2일',en:'Gangneung · Sokcho Crab & Market Tour 2D1N',region:'korea',theme:'food',days:2,nights:1,price:299000,photo:'images/dom-food-gangneung.webp',badge:'미식',min:2,
+   sum:'속초 대게와 홍게, 강릉 초당순두부와 안목 커피까지 동해안 미식 한 바퀴.',sumEn:'Sokcho snow crab, Gangneung soft tofu and Anmok coffee — an east coast food loop.',
+   it:['1일차 강릉 중앙시장·안목 커피거리, 초당순두부','2일차 속초 중앙시장 대게·홍게, 아바이마을 → 귀경'],
+   inc:['전용 차량','호텔 1박(조식)','대게 정식 1회','시장 투어 가이드'],exc:['주류','개인 경비']},
+  {code:'MTA-DM-JEJT',ko:'제주 미식 1박2일',en:'Jeju Food Tour 2D1N',region:'jeju',theme:'food',days:2,nights:1,price:259000,photo:'images/dom-food-jeju.webp',badge:'미식',min:2,
+   sum:'흑돼지와 고기국수, 동문시장 야식까지. 제주 사람이 먹는 맛만 골랐습니다.',sumEn:'Black pork, gogi-guksu noodles and Dongmun market — the food locals actually eat.',
+   it:['1일차 제주 도착, 동문재래시장·흑돼지 거리','2일차 고기국수·빙떡, 서귀포 올레시장 → 귀국'],
+   inc:['왕복 항공','호텔 1박(조식)','전용 차량','미식 3식','시장 투어 가이드'],exc:['주류','개인 경비']},
+  {code:'MTA-GF-DM1',ko:'평창·원주 명문 골프 1박2일',en:'Pyeongchang · Wonju Golf 2D1N',region:'korea',theme:'golf',days:2,nights:1,price:399000,photo:'images/golf-pyeongchang.webp',badge:'골프',min:4,
+   sum:'산자락 명문 코스에서 36홀. 리조트 1박과 카트·캐디까지 한 번에.',sumEn:'36 holes on mountain courses with resort stay, cart and caddie included.',
+   it:['1일차 18홀 라운드, 리조트 체크인','2일차 18홀 라운드 후 귀경'],
+   inc:['36홀 그린피','리조트 1박(조식)','카트·캐디','전용 차량'],exc:['클럽하우스 식사','개인 경비']},
+  {code:'MTA-GF-DM2',ko:'태안·서해안 36홀 1박2일',en:'Taean West Coast Golf 2D1N',region:'korea',theme:'golf',days:2,nights:1,price:349000,photo:'images/golf-taean.webp',badge:'골프',min:4,
+   sum:'바다를 끼고 도는 서해안 코스에서 36홀. 차로 가까운 주말 골프.',sumEn:'36 holes on seaside west coast courses — an easy weekend golf trip.',
+   it:['1일차 18홀 라운드, 리조트 체크인','2일차 18홀 라운드 후 귀경'],
+   inc:['36홀 그린피','리조트 1박(조식)','카트·캐디','전용 차량'],exc:['클럽하우스 식사','개인 경비']},
+  {code:'MTA-GF-DM3',ko:'여수·남해 36홀 2박3일',en:'Yeosu · Namhae Golf 3D2N',region:'korea',theme:'golf',days:3,nights:2,price:649000,photo:'images/golf-yeosu.webp',badge:'골프',min:4,
+   sum:'남해 바다를 보며 36홀, 여수 밤바다까지 여유 있게 2박.',sumEn:'36 holes over the South Sea with two nights and Yeosu’s night sea.',
+   it:['1일차 이동 후 18홀 라운드','2일차 18홀 라운드, 남해 독일마을','3일차 여수 밤바다 → 귀경'],
+   inc:['36홀 그린피','리조트 2박(조식)','카트·캐디','전용 차량'],exc:['클럽하우스 식사','개인 경비']},
+  {code:'MTA-SK-PYE2',ko:'평창 용평 스키캠프 1박2일',en:'Yongpyong Ski Camp 2D1N',region:'korea',theme:'ski',days:2,nights:1,price:249000,photo:'images/dom-ski-yongpyong.webp',badge:'스키',min:4,
+   sum:'리프트권·장비 렌탈·강습까지 한 번에. 초보 가족도 첫날부터 서는 스키캠프.',sumEn:'Lift pass, rental and lessons in one — a ski camp beginners can enjoy from day one.',
+   it:['1일차 용평 도착, 장비 렌탈·기초 강습, 야간 리프트','2일차 오전 강습·자유 활강 후 귀경'],
+   inc:['리조트 1박(조식)','리프트권 2일','스키·보드 장비 렌탈','그룹 강습 2회','전용 차량'],exc:['식사','헬멧·고글 등 보호장비','개인 경비']},
+  {code:'MTA-SK-HWY3',ko:'정선 하이원 스키캠프 2박3일',en:'High1 Ski Camp 3D2N',region:'korea',theme:'ski',days:3,nights:2,price:459000,photo:'images/dom-ski-high1.webp',badge:'스키',min:4,
+   sum:'리프트 3일과 강습 3회. 2박 3일이면 초보도 제법 내려옵니다.',sumEn:'Three days of lift passes and lessons — beginners will be skiing down by day three.',
+   it:['1일차 하이원 도착, 장비 렌탈·기초 강습','2일차 오전 강습, 오후 자유 활강, 야간 스키','3일차 강습·정선 아리랑시장 → 귀경'],
+   inc:['리조트 2박(조식)','리프트권 3일','스키·보드 장비 렌탈','그룹 강습 3회','전용 차량'],exc:['식사','헬멧·고글 등 보호장비','개인 경비']},
+  /* ---- 해외여행 ---------------------------------------------------------- */
   {code:'MTA-OB-SAP3',ko:'하노이·사파·판시판 4박5일',en:'Hanoi · Sapa · Fansipan 5D4N',region:'vietnam',days:5,nights:3,price:790000,photo:'images/outbound-danang.webp',badge:'인기',
    it:['1일차 인천 → 하노이, 호안끼엠 야경','2일차 사파 이동, 카트카트 마을','3일차 판시판 3,143m 케이블카','4일차 사파 계곡 트레킹 후 하노이','5일차 하노이 시내 → 인천'],
    inc:['왕복 항공','4성급 호텔 3박','판시판 케이블카','한국어 가이드','전 일정 식사'],exc:['개인 경비','가이드·기사 팁','여행자 보험']},
@@ -561,20 +664,36 @@ var SEED = [
   {code:'MTA-OB-HNL6',ko:'하와이 4박6일',en:'Hawaii 6D4N',region:'america',days:6,nights:4,price:3290000,photo:'images/outbound-hawaii.webp',badge:'',
    it:['와이키키 비치','노스쇼어','쇼핑·자유 일정'],
    inc:['왕복 항공','4성급 호텔 4박','공항 픽업','렌터카 1일'],exc:['개인 경비','리조트 피']},
-  {code:'MTA-GF09',ko:'제주 골프 2박3일',en:'Jeju Golf 3D2N',region:'jeju',days:3,nights:2,price:849000,photo:'images/golf-jeju-3.webp',badge:'골프',
+  {code:'MTA-GF09',ko:'제주 골프 2박3일',en:'Jeju Golf 3D2N',region:'jeju',theme:'golf',days:3,nights:2,price:849000,photo:'images/golf-jeju-3.webp',badge:'골프',min:4,
    it:['36홀 라운드','리조트 2박','카트·캐디 포함'],
    inc:['36홀 그린피','리조트 2박','카트·캐디','왕복 항공'],exc:['클럽 하우스 식사','개인 경비']},
-  {code:'MTA-GF16',ko:'가고시마 골프 3박4일',en:'Kagoshima Golf 4D3N',region:'japan',days:4,nights:3,price:1390000,photo:'images/golf-kagoshima.webp',badge:'골프',
+  {code:'MTA-GF16',ko:'가고시마 골프 3박4일',en:'Kagoshima Golf 4D3N',region:'japan',theme:'golf',days:4,nights:3,price:1390000,photo:'images/golf-kagoshima.webp',badge:'골프',
    it:['사쿠라지마 뷰 36홀','4성급 호텔 3박','전용 차량'],
    inc:['36홀 그린피','4성급 호텔 3박','전용 차량','왕복 항공'],exc:['식사','개인 경비']}
 ];
 
 var PRODUCTS = SEED.slice();
 var REGIONS = [
-  ['all','전체','All'],['japan','일본','Japan'],['vietnam','베트남','Vietnam'],['china','중국','China'],
+  ['all','전체','All'],['korea','국내','Korea'],['jeju','제주','Jeju'],['japan','일본','Japan'],['vietnam','베트남','Vietnam'],['china','중국','China'],
   ['thailand','태국','Thailand'],['taiwan','대만','Taiwan'],['europe','유럽','Europe'],
-  ['oceania','남태평양','South Pacific'],['america','미주','Americas'],['jeju','제주','Jeju']
+  ['oceania','남태평양','South Pacific'],['america','미주','Americas']
 ];
+/* 국내여행 테마 묶음 — '국내' 필터에서 테마별 가로 레일로 보여 줍니다 */
+var THEMES = [
+  {key:'jeju',   ko:'제주',            en:'Jeju',              em:'🍊'},
+  {key:'city',   ko:'도시·역사',       en:'City & History',    em:'🏛️'},
+  {key:'nature', ko:'자연·힐링',       en:'Nature & Healing',  em:'🌿'},
+  {key:'food',   ko:'미식·맛집투어',   en:'Food Tours',        em:'🍽️'},
+  {key:'golf',   ko:'국내 골프',       en:'Korea Golf',        em:'⛳'},
+  {key:'ski',    ko:'스키캠프',        en:'Ski Camp',          em:'🎿'}
+];
+function themeOf(p) {
+  if (p.theme) return p.theme;
+  if (p.region === 'jeju') return 'jeju';
+  return '';
+}
+function isDomestic(p) { return p.region === 'korea' || p.region === 'jeju'; }
+function isFood(p) { return themeOf(p) === 'food'; }
 var L = {
   ko:{'ch.title':'한 번에 예약','ch.sub':'항공·호텔·입장권을 파트너 최저가로','pr.title':'지금 인기 있는 여행','pr.sub':'1인 기준 판매가 · 출발일과 인원에 따라 달라질 수 있어요',
       'tk.title':'맨투맨 여행 톡','tk.sub':'여행자와 현지 담당자가 7개 국어로 이야기해요',
@@ -695,43 +814,76 @@ function renderChips() {
   $('#chips').innerHTML = REGIONS.map(function (r) {
     return '<button data-r="' + r[0] + '"' + (state.region === r[0] ? ' class="on"' : '') + '>' + regionLabel(r[0]) + '</button>';
   }).join('');
-  /* 골프 칩은 지역이 아니라 상품 성격이라 뒤에 따로 */
-  if (!$('#chips [data-r="golf"]')) {
+  /* 골프·스키 칩은 지역이 아니라 상품 성격이라 뒤에 따로 */
+  [{ r: 'golf', ko: '골프', en: 'Golf' }, { r: 'ski', ko: '스키', en: 'Ski' }].forEach(function (c) {
+    if ($('#chips [data-r="' + c.r + '"]')) return;
     var b = document.createElement('button');
-    b.dataset.r = 'golf'; b.textContent = lang === 'en' ? 'Golf' : '골프';
-    if (state.region === 'golf') b.className = 'on';
+    b.dataset.r = c.r; b.textContent = lang === 'en' ? c.en : c.ko;
+    if (state.region === c.r) b.className = 'on';
     $('#chips').appendChild(b);
-  }
+  });
 }
 
 function filtered() {
   return PRODUCTS.filter(function (p) {
     if (state.region === 'all') return true;
+    if (state.region === 'korea') return isDomestic(p);
     if (state.region === 'golf') return /^MTA-GF/.test(p.code || '');
+    if (state.region === 'ski') return /^MTA-SK/.test(p.code || '');
     return p.region === state.region;
   });
+}
+
+function cardHTML(p) {
+  var name = lang === 'en' && p.en ? p.en : p.ko;
+  return '<article class="card" data-code="' + esc(p.code) + '">' +
+    '<div class="ph"><img loading="lazy" src="' + esc(p.photo || 'images/outbound-danang.webp') + '" alt="' + esc(name) + '">' +
+    (p.badge ? '<span class="badge">' + esc(p.badge) + '</span>' : '') + '</div>' +
+    '<div class="bd"><span class="rg">' + esc(regionLabel(p.region)) + ' · ' + esc(p.code || '') + '</span>' +
+    '<h3>' + esc(name) + '</h3>' +
+    '<div class="meta">' + t('days', { d: p.days || (p.nights ? p.nights + 2 : 3) }) + (p.nights ? ' · ' + p.nights + (lang === 'en' ? ' nights' : '박') : '') + '</div>' +
+    '<div class="pr"><small>' + t('from') + '</small><b>' + money(p.price) + '</b><small>원~</small></div>' +
+    '<div class="cta" data-act="book" data-code="' + esc(p.code) + '">' + t('book') + '</div>' +
+    '</div></article>';
+}
+
+function blockHTML(label, em, list) {
+  return '<div class="theme-block"><div class="theme-head">' +
+    (em ? '<span class="em">' + em + '</span>' : '') +
+    '<b>' + esc(label) + '</b><span>' + list.length + (lang === 'en' ? ' tours' : '개') + '</span>' +
+    '<span class="railhint">' + (lang === 'en' ? 'swipe →' : '옆으로 →') + '</span></div>' +
+    '<div class="grid">' + list.map(cardHTML).join('') + '</div></div>';
 }
 
 function renderGrid() {
   var list = filtered();
   var note = $('#gridNote');
+  var host = $('#grid');
   if (!list.length) {
-    $('#grid').innerHTML = '<div style="grid-column:1/-1;background:#fff;border:1px dashed var(--line);border-radius:16px;padding:22px;text-align:center;color:var(--muted);font-size:13px">' + t('noRes') + '</div>';
+    host.innerHTML = '<div class="empty">' + t('noRes') + '</div>';
     note.textContent = '';
     return;
   }
-  $('#grid').innerHTML = list.map(function (p) {
-    var name = lang === 'en' && p.en ? p.en : p.ko;
-    return '<article class="card" data-code="' + esc(p.code) + '">' +
-      '<div class="ph"><img loading="lazy" src="' + esc(p.photo || 'images/outbound-danang.webp') + '" alt="' + esc(name) + '">' +
-      (p.badge ? '<span class="badge">' + esc(p.badge) + '</span>' : '') + '</div>' +
-      '<div class="bd"><span class="rg">' + esc(regionLabel(p.region)) + ' · ' + esc(p.code || '') + '</span>' +
-      '<h3>' + esc(name) + '</h3>' +
-      '<div class="meta">' + t('days', { d: p.days || (p.nights ? p.nights + 2 : 3) }) + (p.nights ? ' · ' + p.nights + (lang === 'en' ? ' nights' : '박') : '') + '</div>' +
-      '<div class="pr"><small>' + t('from') + '</small><b>' + money(p.price) + '</b><small>원~</small></div>' +
-      '<div class="cta" data-act="book" data-code="' + esc(p.code) + '">' + t('book') + '</div>' +
-      '</div></article>';
-  }).join('');
+  var html = '';
+  if (state.region === 'korea') {
+    /* 국내는 테마별 가로 레일로 한눈에 */
+    THEMES.forEach(function (th) {
+      var g = list.filter(function (p) { return themeOf(p) === th.key; });
+      if (g.length) html += blockHTML(lang === 'en' ? th.en : th.ko, th.em, g);
+    });
+    var rest = list.filter(function (p) {
+      return !THEMES.some(function (th) { return th.key === themeOf(p); });
+    });
+    if (rest.length) html += blockHTML(lang === 'en' ? 'More' : '그 외', '🗺️', rest);
+  } else if (state.region === 'all') {
+    var dom = list.filter(isDomestic);
+    var abroad = list.filter(function (p) { return !isDomestic(p); });
+    if (dom.length) html += blockHTML(lang === 'en' ? 'Korea' : '국내여행', '🇰🇷', dom);
+    if (abroad.length) html += blockHTML(lang === 'en' ? 'Overseas' : '해외여행', '✈️', abroad);
+  } else {
+    html = '<div class="grid">' + list.map(cardHTML).join('') + '</div>';
+  }
+  host.innerHTML = html;
   note.textContent = t('all', { n: list.length }) + ' · ' + (lang === 'en' ? 'Final price is confirmed with our staff.' : '실제 확정 요금은 상담에서 안내합니다.');
 }
 
@@ -748,8 +900,9 @@ function openProduct(code) {
     '<img class="hero-img" src="' + esc(p.photo || 'images/outbound-danang.webp') + '" alt="' + esc(name) + '">' +
     '<div class="body"><span class="rg" style="font-size:11px;font-weight:800;color:var(--muted);letter-spacing:.06em">' + esc(regionLabel(p.region)) + ' · ' + esc(p.code) + '</span>' +
     '<h3>' + esc(name) + '</h3>' +
+    (p.sum ? '<p style="margin:6px 0 2px;font-size:12.8px;color:var(--ink2);line-height:1.6">' + esc(lang === 'en' && p.sumEn ? p.sumEn : p.sum) + '</p>' : '') +
     '<div class="pill-row"><span class="pill">' + (p.days ? p.days + (lang === 'en' ? ' days' : '일') : '') + (p.nights ? ' · ' + p.nights + (lang === 'en' ? ' nights' : '박') : '') + '</span>' +
-    '<span class="pill">최소 4명 출발</span><span class="pill">한국어 가이드</span>' + (p.badge ? '<span class="pill">' + esc(p.badge) + '</span>' : '') + '</div>' +
+    '<span class="pill">' + (lang === 'en' ? 'Min ' + (p.min || 4) + ' pax' : '최소 ' + (p.min || 4) + '명 출발') + '</span><span class="pill">한국어 가이드</span>' + (p.badge ? '<span class="pill">' + esc(p.badge) + '</span>' : '') + '</div>' +
     '<div class="price-box"><div><b>' + money(p.price) + '</b> <small style="display:inline">원</small><small>' + t('from') + '</small></div>' +
     '<button class="btn btn-primary" data-act="book" data-code="' + esc(p.code) + '">' + t('book') + '</button></div>' +
     (p.it && p.it.length ? '<h4 class="s">일정</h4><ul class="list">' + p.it.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>' : '') +
@@ -1589,7 +1742,7 @@ function setLang(l) {
       REGIONS.filter(function (r) { return r[0] !== 'all'; }).map(function (r) { return '<option value="' + r[0] + '">' + regionLabel(r[0]) + '</option>'; }).join('');
     selEl.value = keep;
   }
-  var qmap = { all: ['전체', 'All'], japan: ['일본', 'Japan'], vietnam: ['베트남', 'Vietnam'], china: ['중국', 'China'],
+  var qmap = { all: ['전체', 'All'], korea: ['국내', 'Korea'], jeju: ['제주', 'Jeju'], japan: ['일본', 'Japan'], vietnam: ['베트남', 'Vietnam'], china: ['중국', 'China'],
     thailand: ['태국', 'Thailand'], europe: ['유럽', 'Europe'], golf: ['골프', 'Golf'] };
   $$('#quickChips button').forEach(function (b) {
     var m = qmap[b._q || b.dataset.q];

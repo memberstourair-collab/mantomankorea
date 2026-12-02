@@ -213,8 +213,8 @@ def js_entries():
     return '\n'.join(out)
 
 def sql_array(xs):
-    # PostgreSQL text[] literal
-    return 'ARRAY[' + ', '.join(q(x).replace("'", "''" ) for x in xs) + ']::text[]'
+    # PostgreSQL text[] literal — q() 가 작은따옴표를 ’ 로 바꾸므로 추가 이스케이프 불필요
+    return 'ARRAY[' + ', '.join(q(x) for x in xs) + ']::text[]'
 
 def sql_file():
     lines = []

@@ -617,7 +617,7 @@ function renderGrid() {
     return '<article class="card" data-code="' + esc(p.code) + '">' +
       '<div class="ph"><img loading="lazy" src="' + esc(p.photo || 'images/outbound-danang.webp') + '" alt="' + esc(name) + '">' +
       (p.badge ? '<span class="badge">' + esc(p.badge) + '</span>' : '') + '</div>' +
-      '<div class="bd"><span class="rg">' + esc(regionName(p.region)) + ' · ' + esc(p.code || '') + '</span>' +
+      '<div class="bd"><span class="rg">' + esc(regionLabel(p.region)) + ' · ' + esc(p.code || '') + '</span>' +
       '<h3>' + esc(name) + '</h3>' +
       '<div class="meta">' + t('days', { d: p.days || (p.nights ? p.nights + 2 : 3) }) + (p.nights ? ' · ' + p.nights + (lang === 'en' ? ' nights' : '박') : '') + '</div>' +
       '<div class="pr"><small>' + t('from') + '</small><b>' + money(p.price) + '</b><small>원~</small></div>' +
@@ -638,7 +638,7 @@ function openProduct(code) {
   var name = lang === 'en' && p.en ? p.en : p.ko;
   var html = '<button class="close" data-act="close-sheet" aria-label="닫기">✕</button>' +
     '<img class="hero-img" src="' + esc(p.photo || 'images/outbound-danang.webp') + '" alt="' + esc(name) + '">' +
-    '<div class="body"><span class="rg" style="font-size:11px;font-weight:800;color:var(--muted);letter-spacing:.06em">' + esc(regionName(p.region)) + ' · ' + esc(p.code) + '</span>' +
+    '<div class="body"><span class="rg" style="font-size:11px;font-weight:800;color:var(--muted);letter-spacing:.06em">' + esc(regionLabel(p.region)) + ' · ' + esc(p.code) + '</span>' +
     '<h3>' + esc(name) + '</h3>' +
     '<div class="pill-row"><span class="pill">' + (p.days ? p.days + (lang === 'en' ? ' days' : '일') : '') + (p.nights ? ' · ' + p.nights + (lang === 'en' ? ' nights' : '박') : '') + '</span>' +
     '<span class="pill">최소 4명 출발</span><span class="pill">한국어 가이드</span>' + (p.badge ? '<span class="pill">' + esc(p.badge) + '</span>' : '') + '</div>' +
@@ -648,7 +648,7 @@ function openProduct(code) {
     (p.inc && p.inc.length ? '<h4 class="s">포함 사항</h4><ul class="list">' + p.inc.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>' : '') +
     (p.exc && p.exc.length ? '<h4 class="s">불포함</h4><ul class="list">' + p.exc.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>' : '') +
     '<p class="note">요금은 1인 기준 예시이며, 출발일·인원·항공 좌석에 따라 달라집니다. 예약 문의를 남겨 주시면 확정 요금으로 안내해 드립니다.</p>' +
-    '<div style="padding:6px 0 10px"><a class="btn btn-line btn-full" href="' + AFF.klook + '?query=' + encodeURIComponent(regionName(p.region) + ' ' + (p.en || p.ko || '')) + '" target="_blank" rel="noopener sponsored">현지 입장권·액티비티 보기 (Klook)</a></div>' +
+    '<div style="padding:6px 0 10px"><a class="btn btn-line btn-full" href="' + AFF.klook + '?query=' + encodeURIComponent((lang === 'en' ? '' : regionName(p.region) + ' ') + (p.en || p.ko || '')) + '" target="_blank" rel="noopener sponsored">현지 입장권·액티비티 보기 (Klook)</a></div>' +
     '</div>';
   showSheet(html);
 }
@@ -982,6 +982,12 @@ function setLang(l) {
       REGIONS.filter(function (r) { return r[0] !== 'all'; }).map(function (r) { return '<option value="' + r[0] + '">' + regionLabel(r[0]) + '</option>'; }).join('');
     selEl.value = keep;
   }
+  var qmap = { all: ['전체', 'All'], japan: ['일본', 'Japan'], vietnam: ['베트남', 'Vietnam'], china: ['중국', 'China'],
+    thailand: ['태국', 'Thailand'], europe: ['유럽', 'Europe'], golf: ['골프', 'Golf'] };
+  $$('#quickChips button').forEach(function (b) {
+    var m = qmap[b._q || b.dataset.q];
+    if (m) b.textContent = lang === 'en' ? m[1] : m[0];
+  });
   renderAll(); loadTalk();
 }
 

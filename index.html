@@ -280,6 +280,41 @@ ul.list li:before{content:"";position:absolute;left:2px;top:8px;width:5px;height
 .genie-quick::-webkit-scrollbar{display:none}
 .genie-quick button{flex:none;font-size:11px;font-weight:700;color:var(--teal-deep);background:var(--teal-soft);border-radius:999px;padding:6px 11px}
 
+/* ---------- 내 키링 비서 (지니 AI 안 탭) ---------- */
+.gk-tabs{display:flex;gap:5px;padding:7px 8px;background:#fff;border-bottom:1px solid var(--line)}
+.gk-tabs button{flex:1;height:32px;border-radius:10px;background:#F1FAF8;color:var(--muted);font-size:12px;font-weight:800;letter-spacing:-.02em}
+.gk-tabs button.on{background:var(--teal);color:#fff;box-shadow:0 4px 12px rgba(15,163,160,.28)}
+.gk-view{flex:1;min-height:0;display:flex;flex-direction:column}
+.gk-view[hidden]{display:none}
+.gk-body{flex:1;overflow-y:auto;padding:10px 11px 12px;background:var(--ivory);display:flex;flex-direction:column;gap:9px;-webkit-overflow-scrolling:touch}
+.gk-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:11px 12px}
+.gk-card>h4{margin:0;font-size:12.5px;letter-spacing:-.02em;display:flex;align-items:center;gap:6px}
+.gk-card>h4 em{margin-left:auto;font-style:normal;font-size:10px;font-weight:800;color:var(--teal-deep);background:var(--teal-soft);border-radius:999px;padding:2px 7px;white-space:nowrap}
+.gk-lab{font-size:10.5px;font-weight:800;color:var(--ink2);margin:9px 0 0;display:block}
+.gk-row{display:flex;flex-wrap:wrap;gap:5px;margin-top:4px}
+.gk-chip{border:1px solid var(--teal-line);background:#fff;color:var(--ink2);border-radius:999px;padding:5px 10px;font-size:11.5px;font-weight:700}
+.gk-chip.on{background:var(--teal);border-color:var(--teal);color:#fff}
+.gk-in{width:100%;height:38px;border:1px solid var(--line);border-radius:10px;padding:0 10px;font-size:13px;background:#fff;color:var(--ink);margin-top:4px;font-family:inherit}
+.gk-in.ta{height:auto;min-height:60px;padding:8px 10px;resize:vertical;line-height:1.45}
+.gk-two{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+.gk-btn{width:100%;height:38px;border-radius:10px;background:var(--teal);color:#fff;font-size:12.5px;font-weight:800;margin-top:9px}
+.gk-btn.line{background:#fff;border:1px solid var(--teal-line);color:var(--teal-deep)}
+.gk-btn:disabled{opacity:.55}
+.gk-sum{font-size:11.5px;color:var(--ink2);background:var(--teal-soft);border-radius:9px;padding:7px 9px;margin-top:7px;line-height:1.5}
+.gk-dday{display:flex;align-items:center;gap:9px}
+.gk-dday b{font-size:22px;letter-spacing:-.04em;color:var(--teal-deep);line-height:1}
+.gk-dday .d{font-size:11px;color:var(--muted);font-weight:700;line-height:1.35}
+.gk-check{display:flex;align-items:flex-start;gap:8px;padding:6px 0;border-top:1px dashed var(--line);font-size:12px;line-height:1.4;cursor:pointer}
+.gk-check:first-of-type{border-top:0}
+.gk-check input{width:17px;height:17px;accent-color:var(--teal);margin:1px 0 0;flex:none}
+.gk-check.done span{color:var(--muted);text-decoration:line-through}
+.gk-meta{font-size:11px;color:var(--muted);line-height:1.5;margin-top:6px}
+.gk-meta b{color:var(--ink2)}
+.gk-mini{display:flex;gap:6px;margin-top:8px}
+.gk-mini button{flex:1;text-align:center;font-size:11.5px;font-weight:800;padding:8px 0;border-radius:9px;background:var(--teal-soft);color:var(--teal-deep);border:0}
+.gk-mini a{flex:1;text-align:center;font-size:11.5px;font-weight:800;padding:8px 0;border-radius:9px;background:var(--teal-soft);color:var(--teal-deep)}
+.gk-fab-d{position:absolute;top:-5px;right:-5px;min-width:20px;height:20px;border-radius:999px;background:var(--sun);color:#fff;font-size:10px;font-weight:800;display:flex;align-items:center;justify-content:center;padding:0 4px;border:2px solid #fff}
+
 /* ---------- 실시간 항공 (sheet) ---------- */
 .fl-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .fl-grid .full{grid-column:1/-1}
@@ -512,6 +547,11 @@ ul.list li:before{content:"";position:absolute;left:2px;top:8px;width:5px;height
       </select>
       <button type="button" id="genieClose" aria-label="닫기">✕</button>
     </header>
+    <div class="gk-tabs" id="gkTabs" role="tablist" aria-label="지니 AI 메뉴">
+      <button type="button" class="on" data-gktab="chat" role="tab" aria-selected="true">💬 지니 AI</button>
+      <button type="button" data-gktab="keyring" role="tab" aria-selected="false">🔑 내 키링</button>
+    </div>
+    <div class="gk-view" id="gkChat">
     <div class="genie-msgs" id="genieMsgs" aria-live="polite"></div>
     <div class="genie-quick" id="genieQuick">
       <button type="button" data-gq="일본 3박4일 추천해줘">일본 3박4일</button>
@@ -525,6 +565,10 @@ ul.list li:before{content:"";position:absolute;left:2px;top:8px;width:5px;height
       <button type="submit" aria-label="보내기">↑</button>
     </form>
     <p class="genie-note">AI 안내입니다 · 확정 일정·요금은 담당자가 확인합니다</p>
+    </div>
+    <div class="gk-view" id="gkKey" hidden>
+      <div class="gk-body" id="gkBody"></div>
+    </div>
   </section>
 </div>
 
@@ -1292,6 +1336,7 @@ function loadRatesMM() {
     RATES.per = d.krw_per; RATES.source = d.source || ''; RATES.at = Date.now();
     save('rates', { per: d.krw_per, source: d.source, updated: d.updated, at: RATES.at });
     paintFxBar();
+    try { var krfx = $('#gkFx'); if (krfx) krfx.innerHTML = krFxText(KR.dep ? KR.dep.dest : ''); } catch (e) {}
   }).catch(function () {});
 }
 
@@ -1388,7 +1433,7 @@ function genieSend(text) {
       lang: GENIE.lang,
       currency: 'KRW',
       site: 'MAN TO MAN',
-      catalogSummary: genieCatalog(),
+      catalogSummary: genieCatalog() + (krProfileLine() ? '\n' + krProfileLine() : ''),
       scope: '맨투맨코리아(mantomankorea.com)의 상품·일정·요금·예약 안내만 답합니다. 범위 밖 질문은 정중히 거절하고 상담으로 안내합니다.'
     })
   }, 45000).then(function (d) {
@@ -1425,6 +1470,452 @@ function genieBoot() {
   });
   genieRender();
 }
+
+/* ---- 내 키링 비서 (Keyring concierge) ----------------------------------
+   지니 AI 드로어 안의 '내 키링' 탭.
+   ① 취향 기억 — 좌석·출발 공항·여행 스타일·동행 인원을 localStorage 에
+      저장하고, 지니 AI 상담(catalogSummary)에 자동으로 실어 보냅니다.
+   ② 출발 체크 — 출발일을 등록하면 D-7·D-3·D-1·D-DAY 체크리스트와 실시간
+      환율·현지 날씨(Open-Meteo)를 먼저 띄웁니다.
+   ③ 대리 예약 — "식당/투어/항공 잡아줘"를 조건 카드로 정리해 접수합니다
+      (Supabase inquiries → 실패하면 기기 저장 + 전화·메일 링크).
+   저장 키: mm_keyring_prefs · mm_keyring_dep · mm_keyring_checks ·
+            mm_keyring_reqs · mm_keyring_who
+   ---------------------------------------------------------------------- */
+var KR = {
+  prefs: load('keyring_prefs', { seat: '', airport: '', style: '', pax: 2 }),
+  dep: load('keyring_dep', null),
+  checks: load('keyring_checks', {}),
+  reqs: load('keyring_reqs', []),
+  who: load('keyring_who', { name: '', phone: '' }),
+  tab: 'chat',
+  wx: null,
+  draft: null,
+  edit: false
+};
+var KR_SEAT = [['window', '창가'], ['aisle', '복도'], ['any', '상관없음']];
+var KR_AIR = [['ICN', '인천 ICN'], ['GMP', '김포 GMP'], ['PUS', '부산 PUS'], ['CJU', '제주 CJU']];
+var KR_STYLE = [['food', '미식'], ['rest', '휴양'], ['active', '액티비티'], ['shopping', '쇼핑'], ['golf', '골프'], ['family', '가족']];
+var KR_PAX = [1, 2, 3, 4, 5, 6, 8, 10];
+var KR_KIND = ['식당', '투어', '항공', '호텔', '기타'];
+var KR_DEST = [
+  { code: 'sapa', ko: '사파·하노이', lat: 22.336, lon: 103.844, cur: 'VND' },
+  { code: 'fukuoka', ko: '후쿠오카·규슈', lat: 33.59, lon: 130.4, cur: 'JPY' },
+  { code: 'osaka', ko: '오사카·교토', lat: 34.69, lon: 135.5, cur: 'JPY' },
+  { code: 'danang', ko: '다낭·호이안', lat: 16.05, lon: 108.2, cur: 'VND' },
+  { code: 'bangkok', ko: '방콕·파타야', lat: 13.75, lon: 100.5, cur: 'THB' },
+  { code: 'taipei', ko: '타이베이', lat: 25.03, lon: 121.56, cur: 'TWD' },
+  { code: 'hongkong', ko: '홍콩·마카오', lat: 22.32, lon: 114.17, cur: 'HKD' },
+  { code: 'haikou', ko: '하이커우', lat: 20.04, lon: 110.34, cur: 'CNY' },
+  { code: 'guam', ko: '괌', lat: 13.44, lon: 144.79, cur: 'USD' },
+  { code: 'hawaii', ko: '하와이', lat: 21.3, lon: -157.85, cur: 'USD' },
+  { code: 'sydney', ko: '시드니', lat: -33.87, lon: 151.21, cur: 'AUD' },
+  { code: 'paris', ko: '유럽(파리)', lat: 48.86, lon: 2.35, cur: 'EUR' },
+  { code: 'other', ko: '그 밖의 지역', lat: null, lon: null, cur: 'USD' }
+];
+var KR_STAGE = [
+  { d: 7, t: 'D-7', head: '한 주 전 — 여권·비자·보험', items: [
+    ['passport', '여권 유효기간 6개월 이상 확인'],
+    ['visa', '비자·전자여행허가(ETA) 확인'],
+    ['flight', '항공편명·좌석·수하물 규정 확인'],
+    ['fx', '환전·해외결제 카드 준비'],
+    ['ins', '여행자 보험 가입'],
+    ['roam', '로밍·eSIM 준비']
+  ] },
+  { d: 3, t: 'D-3', head: '사흘 전 — 짐·날씨·집결', items: [
+    ['wx', '현지 날씨 보고 옷·신발 정하기'],
+    ['bag', '위탁 23kg·기내 10kg 무게 재기'],
+    ['med', '상비약·충전기·보조배터리(기내 100Wh 이하)'],
+    ['meet', '집결 시간·집결지·인솔자 연락처 확인'],
+    ['cash', '현지 통화 소액권 준비']
+  ] },
+  { d: 1, t: 'D-1', head: '하루 전 — 체크인·최종 확인', items: [
+    ['online', '온라인 체크인·좌석 지정'],
+    ['doc', '여권·지갑·티켓 한곳에 모으기'],
+    ['liquid', '액체류 100ml·기내 가방 정리'],
+    ['alarm', '공항 도착 시간 역산해 알람 맞추기']
+  ] },
+  { d: 0, t: 'D-DAY', head: '출발일 — 여권·탑승구', items: [
+    ['passport2', '여권·탑승권 챙기기'],
+    ['gate', '탑승구·탑승 시각 확인'],
+    ['meet2', '집결지 도착·인솔자에게 연락']
+  ] }
+];
+
+function krProfileText() {
+  var p = KR.prefs, out = [];
+  for (var i = 0; i < KR_SEAT.length; i++) if (p.seat === KR_SEAT[i][0]) out.push(KR_SEAT[i][1]);
+  if (p.airport) out.push(p.airport);
+  for (var j = 0; j < KR_STYLE.length; j++) if (p.style === KR_STYLE[j][0]) out.push(KR_STYLE[j][1]);
+  if (p.pax) out.push(p.pax + '명');
+  return out.join(' · ');
+}
+/* 지니 AI 상담에 자동으로 실어 보내는 취향 한 줄 */
+function krProfileLine() {
+  var txt = krProfileText();
+  if (!txt) return '';
+  return '고객 취향(내 키링에 저장됨) | ' + txt +
+    ' — 상품 추천·좌석·일정 상담에 반영하고, 저장된 값이 없거나 다르면 먼저 물어보세요.';
+}
+function krDaysLeft(iso) {
+  if (!iso) return null;
+  var p = String(iso).split('-');
+  if (p.length < 3) return null;
+  var t = new Date(); t.setHours(0, 0, 0, 0);
+  var d = new Date(Number(p[0]), Number(p[1]) - 1, Number(p[2]));
+  return Math.round((d - t) / 86400000);
+}
+function krDLabel(left) {
+  if (left == null) return '';
+  if (left === 0) return 'D-DAY';
+  return left > 0 ? 'D-' + left : 'D+' + Math.abs(left);
+}
+function krStage(left) {
+  if (left == null) return null;
+  if (left <= 0) return KR_STAGE[3];
+  if (left <= 1) return KR_STAGE[2];
+  if (left <= 3) return KR_STAGE[1];
+  if (left <= 7) return KR_STAGE[0];
+  return null;
+}
+function krDest(code) {
+  for (var i = 0; i < KR_DEST.length; i++) if (KR_DEST[i].code === code) return KR_DEST[i];
+  return null;
+}
+function krWmo(c) {
+  var m = [[0, '맑음 ☀️'], [1, '대체로 맑음 🌤️'], [2, '구름 조금 ⛅'], [3, '흐림 ☁️'], [45, '안개 🌫️'], [48, '안개 🌫️'],
+    [51, '이슬비 🌦️'], [53, '이슬비 🌦️'], [55, '이슬비 🌦️'], [61, '비 🌧️'], [63, '비 🌧️'], [65, '강한 비 🌧️'],
+    [71, '눈 🌨️'], [73, '눈 🌨️'], [75, '폭설 🌨️'], [80, '소나기 🌦️'], [81, '소나기 🌦️'], [82, '강한 소나기 ⛈️'],
+    [95, '뇌우 ⛈️'], [96, '뇌우 ⛈️'], [99, '뇌우 ⛈️']];
+  for (var i = 0; i < m.length; i++) if (m[i][0] === c) return m[i][1];
+  return '날씨 확인';
+}
+
+/* ---- render ------------------------------------------------------------- */
+function krRender() {
+  var box = $('#gkBody');
+  if (!box) return;
+  box.innerHTML = krPrefsHTML() + krDepHTML() + krReqHTML();
+  krPaintWx();
+  krPaintConfirm();
+}
+function krPrefsHTML() {
+  var p = KR.prefs;
+  var chips = function (kind, list, cur) {
+    return '<div class="gk-row">' + list.map(function (x) {
+      return '<button type="button" class="gk-chip' + (cur === x[0] ? ' on' : '') + '" data-kr="' + kind + ':' + x[0] + '">' + x[1] + '</button>';
+    }).join('') + '</div>';
+  };
+  return '<div class="gk-card"><h4>🧭 내 취향 <em>' + esc(krProfileText() || '저장 전') + '</em></h4>' +
+    '<span class="gk-lab">선호 좌석</span>' + chips('seat', KR_SEAT, p.seat) +
+    '<span class="gk-lab">출발 공항</span>' + chips('airport', KR_AIR, p.airport) +
+    '<span class="gk-lab">여행 스타일</span>' + chips('style', KR_STYLE, p.style) +
+    '<span class="gk-lab">동행 인원</span>' + chips('pax', KR_PAX.map(function (n) { return [String(n), n + '명']; }), String(p.pax || '')) +
+    '<p class="gk-meta">한 번 눌러 저장되고, 지니 상담·상품 추천에 자동으로 반영됩니다. 이 기기에만 저장됩니다.</p></div>';
+}
+function krDepHTML() {
+  var d = KR.dep;
+  if (!d || !d.date || KR.edit) {
+    var seed = d || {};
+    return '<div class="gk-card"><h4>🚩 출발 체크 <em>' + (d && d.date ? '수정' : '출발일 등록') + '</em></h4>' +
+      '<span class="gk-lab">출발일</span><input class="gk-in" type="date" id="krDate" value="' + esc(seed.date || todayISO()) + '">' +
+      '<span class="gk-lab">여행지</span><select class="gk-in" id="krDest">' +
+      KR_DEST.map(function (x) { return '<option value="' + x.code + '"' + (seed.dest === x.code ? ' selected' : '') + '>' + esc(x.ko) + '</option>'; }).join('') +
+      '</select>' +
+      '<span class="gk-lab">여행 이름 (선택)</span><input class="gk-in" id="krTitle" maxlength="40" placeholder="예: 사파 4박5일" value="' + esc(seed.title || '') + '">' +
+      '<button type="button" class="gk-btn" data-krb="dep-save">출발일 등록</button>' +
+      (d && d.date ? '<button type="button" class="gk-btn line" data-krb="dep-cancel">수정 취소</button>' : '') +
+      '<p class="gk-meta">등록하면 D-7·D-3·D-1·당일에 여권·수하물·환율·날씨를 먼저 챙겨 드립니다.</p></div>';
+  }
+  var left = krDaysLeft(d.date), st = krStage(left), dd = left <= 0 ? 0 : left;
+  var head = '<div class="gk-dday"><b>' + krDLabel(left) + '</b><div class="d">' + esc(d.date) + (d.title ? ' · ' + esc(d.title) : '') +
+    '<br>' + esc((krDest(d.dest) || {}).ko || '') + '</div></div>';
+  var body = '';
+  if (st) {
+    var done = 0, total = st.items.length;
+    var rows = st.items.map(function (it) {
+      var key = d.date + '|' + it[0];
+      var on = !!KR.checks[key];
+      if (on) done++;
+      return '<label class="gk-check' + (on ? ' done' : '') + '"><input type="checkbox" data-krchk="' + key + '"' + (on ? ' checked' : '') + '><span>' + esc(it[1]) + '</span></label>';
+    }).join('');
+    body = '<span class="gk-lab">' + st.t + ' 지금 챙길 것 · ' + done + '/' + total + '</span>' +
+      '<p class="gk-meta" style="margin:2px 0 4px"><b>' + esc(st.head) + '</b></p>' + rows;
+  } else {
+    var rows7 = KR_STAGE[0].items.map(function (it) {
+      var key = d.date + '|' + it[0];
+      var on = !!KR.checks[key];
+      return '<label class="gk-check' + (on ? ' done' : '') + '"><input type="checkbox" data-krchk="' + key + '"' + (on ? ' checked' : '') + '><span>' + esc(it[1]) + '</span></label>';
+    }).join('');
+    body = '<span class="gk-lab">미리 준비해 두면 좋아요</span><p class="gk-meta" style="margin:2px 0 4px"><b>' +
+      krDLabel(left) + ' · D-7(' + esc(krMinus7(d.date)) + ')부터 매일 챙겨 드릴게요.</b></p>' + rows7;
+  }
+  return '<div class="gk-card"><h4>🚩 출발 체크 <em>' + krDLabel(left) + '</em></h4>' + head + body +
+    '<div id="gkFx" class="gk-meta">' + krFxText(d.dest) + '</div>' +
+    '<div id="gkWx" class="gk-meta">현지 날씨 불러오는 중…</div>' +
+    '<div class="gk-mini" style="margin-top:10px">' +
+    '<button type="button" class="gk-minb" data-krb="dep-edit">출발일 변경</button>' +
+    '<button type="button" class="gk-minb" data-krb="dep-del">출발일 지우기</button></div></div>';
+}
+function krMinus7(iso) {
+  var p = String(iso).split('-');
+  var t = new Date(Number(p[0]), Number(p[1]) - 1, Number(p[2]));
+  t.setDate(t.getDate() - 7);
+  var mm = String(t.getMonth() + 1), dd2 = String(t.getDate());
+  return t.getFullYear() + '-' + (mm.length < 2 ? '0' + mm : mm) + '-' + (dd2.length < 2 ? '0' + dd2 : dd2);
+}
+function krFxText(dest) {
+  if (!RATES.per || !RATES.per.USD) return '<b>오늘 환율</b> · <a href="https://www.google.com/search?q=' + encodeURIComponent('원 달러 환율') + '" target="_blank" rel="noopener" style="color:var(--teal-deep);font-weight:800">실시간 환율 보기</a>';
+  var cur = (krDest(dest) || {}).cur || 'USD';
+  var out = [];
+  out.push('1 USD = ' + money(Math.round(RATES.per.USD)) + '원');
+  if (cur !== 'USD' && RATES.per[cur]) {
+    var v = RATES.per[cur];
+    var per = (cur === 'JPY' || cur === 'VND') ? 100 : 1;
+    out.push(per + ' ' + cur + ' = ' + money(Math.round(v * per * 100) / 100) + '원');
+  }
+  var at = RATES.at ? new Date(RATES.at) : null;
+  var when = at ? ' · ' + String(at.getMonth() + 1) + '/' + String(at.getDate()) + ' ' + String(at.getHours()).padStart(2, '0') + ':' + String(at.getMinutes()).padStart(2, '0') : '';
+  return '<b>오늘 환율</b> · ' + out.join(' · ') + '<span style="color:var(--muted)">' + when + ' 기준</span>' +
+    ' <a href="' + 'https://www.google.com/search?q=' + encodeURIComponent('1 USD KRW') + '" target="_blank" rel="noopener" style="color:var(--teal-deep);font-weight:800">더 보기</a>';
+}
+function krPaintWx() {
+  var el = $('#gkWx');
+  if (!el || !KR.dep || !KR.dep.date) return;
+  var dst = krDest(KR.dep.dest);
+  if (!dst || !dst.lat) { el.innerHTML = '<b>현지 날씨</b> · 여행지를 고르면 날씨를 확인합니다.'; return; }
+  el.innerHTML = '<b>현지 날씨 · ' + esc(dst.ko) + '</b> · 불러오는 중…';
+  var key = dst.code + ':' + todayISO();
+  if (KR.wx && KR.wx.key === key) {
+    if (KR.wx.err) { el.innerHTML = '<b>현지 날씨</b> · 지금은 확인이 어려워요. <a href="https://weather.naver.com/" target="_blank" rel="noopener" style="color:var(--teal-deep);font-weight:800">날씨 보기</a>'; return; }
+    el.innerHTML = '<b>현지 날씨 · ' + esc(dst.ko) + '</b> · ' + krWmo(KR.wx.code) + ' ' + Math.round(KR.wx.t) + '°C' +
+      (KR.wx.tmax != null ? ' <span style="color:var(--muted)">(최고 ' + Math.round(KR.wx.tmax) + '° / 최저 ' + Math.round(KR.wx.tmin) + '°' + (KR.wx.rain != null ? ' · 강수 ' + KR.wx.rain + '%' : '') + ')</span>' : '') +
+      ' <span style="color:var(--muted)">· 옷차림·우산 챙기세요</span>';
+    return;
+  }
+  if (KR.wx && KR.wx.busy && KR.wx.key === key) return;
+  KR.wx = { key: key, busy: true };
+  var u = 'https://api.open-meteo.com/v1/forecast?latitude=' + dst.lat + '&longitude=' + dst.lon +
+    '&current=temperature_2m,weather_code&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=auto&forecast_days=1';
+  fetch(u).then(function (r) { return r.json(); }).then(function (j) {
+    var c = (j && j.current) || {};
+    var dl = (j && j.daily) || {};
+    if (c.temperature_2m == null) throw new Error('wx');
+    KR.wx = { key: key, t: c.temperature_2m, code: c.weather_code,
+      tmax: dl.temperature_2m_max ? dl.temperature_2m_max[0] : null,
+      tmin: dl.temperature_2m_min ? dl.temperature_2m_min[0] : null,
+      rain: dl.precipitation_probability_max ? dl.precipitation_probability_max[0] : null };
+    krPaintWx();
+  }).catch(function () { KR.wx = { key: key, err: 1 }; krPaintWx(); });
+}
+function krReqHTML() {
+  var chips = [['식당 예약', '식당 예약 잡아줘'], ['투어·입장권', '투어 예약 잡아줘'], ['항공', '항공 좌석 잡아줘'], ['호텔', '호텔 예약 잡아줘']];
+  var last = KR.reqs[0];
+  return '<div class="gk-card"><h4>🎫 대리 예약·문의 <em>지니가 접수</em></h4>' +
+    '<span class="gk-lab">무엇을 잡아 드릴까요?</span>' +
+    '<input class="gk-in" id="krAsk" maxlength="200" placeholder="예: 사파 5성 호텔 2박, 12/12, 2명">' +
+    '<div class="gk-row">' + chips.map(function (c) {
+      return '<button type="button" class="gk-chip" data-krask="' + esc(c[1]) + '">' + esc(c[0]) + '</button>';
+    }).join('') + '</div>' +
+    '<button type="button" class="gk-btn" data-krb="parse">조건 정리하기</button>' +
+    '<div id="krConfirm"></div>' +
+    (last ? '<p class="gk-meta">최근 요청 <b>' + esc(last.code) + '</b> · ' + esc(last.kind) + ' ' + esc(last.dest || '') + ' · ' + esc(last.state === 'db' ? '접수 완료' : '기기에 접수') + '</p>' : '') +
+    '</div>';
+}
+function krConfirmHTML() {
+  var d = KR.draft;
+  if (!d) return '';
+  return '<div class="gk-sum" style="background:#fff;border:1px solid var(--teal-line)">' +
+    '<b style="font-size:12px">지니가 정리한 조건 — 확인하고 접수하세요</b>' +
+    '<div class="gk-two" style="margin-top:7px">' +
+    '<div><span class="gk-lab" style="margin-top:0">종류</span><select class="gk-in" id="krcKind">' +
+    KR_KIND.map(function (k) { return '<option' + (d.kind === k ? ' selected' : '') + '>' + k + '</option>'; }).join('') + '</select></div>' +
+    '<div><span class="gk-lab" style="margin-top:0">인원</span><input class="gk-in" id="krcPax" type="number" min="1" max="60" value="' + esc(d.pax) + '"></div></div>' +
+    '<span class="gk-lab">여행지·업체</span><input class="gk-in" id="krcDest" maxlength="40" value="' + esc(d.dest) + '">' +
+    '<span class="gk-lab">희망 날짜</span><input class="gk-in" id="krcDate" type="date" value="' + esc(d.date) + '">' +
+    '<span class="gk-lab">요청 내용</span><textarea class="gk-in ta" id="krcNote" maxlength="300">' + esc(d.note) + '</textarea>' +
+    '<div class="gk-two"><div><span class="gk-lab">이름</span><input class="gk-in" id="krcName" maxlength="40" value="' + esc(KR.who.name || '') + '"></div>' +
+    '<div><span class="gk-lab">연락처</span><input class="gk-in" id="krcPhone" inputmode="tel" maxlength="30" value="' + esc(KR.who.phone || '') + '"></div></div>' +
+    '<button type="button" class="gk-btn" data-krb="send">이대로 접수하기</button>' +
+    '<p class="gk-meta">담당자가 확인 후 연락드립니다. 결제는 확정 후 안내합니다.</p></div>';
+}
+function krPaintConfirm() {
+  var box = $('#krConfirm');
+  if (box) box.innerHTML = krConfirmHTML();
+}
+function krReceiptHTML(code) {
+  return '<div class="gk-sum" style="background:#fff;border:1px solid var(--teal-line)">' +
+    '<b style="font-size:12px">요청이 접수되었습니다</b>' +
+    '<div style="font-size:16px;font-weight:800;letter-spacing:-.02em;margin:6px 0 2px">' + esc(code) + '</div>' +
+    '<p class="gk-meta">담당자가 확인 후 연락드립니다. 급하면 전화로 알려 주세요.</p>' +
+    '<div class="gk-mini"><a href="tel:+827075475947">📞 전화 상담</a>' +
+    '<a href="mailto:memberstour@kakao.com?subject=' + encodeURIComponent('[맨투맨] 키링 요청 ' + code) + '">✉️ 메일</a></div></div>';
+}
+
+/* ---- actions ------------------------------------------------------------ */
+function krChip(spec) {
+  var p = String(spec || '').split(':'), kind = p[0], v = p[1];
+  if (kind === 'seat') KR.prefs.seat = KR.prefs.seat === v ? '' : v;
+  else if (kind === 'airport') KR.prefs.airport = KR.prefs.airport === v ? '' : v;
+  else if (kind === 'style') KR.prefs.style = KR.prefs.style === v ? '' : v;
+  else if (kind === 'pax') KR.prefs.pax = Number(v) || 2;
+  save('keyring_prefs', KR.prefs);
+  krRender();
+}
+function krParse(text) {
+  var s = String(text || '');
+  var kind = '기타';
+  if (/식당|맛집|레스토랑|미식/.test(s)) kind = '식당';
+  else if (/투어|액티비티|입장권|티켓/.test(s)) kind = '투어';
+  else if (/항공|비행기|좌석|발권/.test(s)) kind = '항공';
+  else if (/호텔|숙소|리조트|펜션/.test(s)) kind = '호텔';
+  var pax = (KR.prefs.pax || 2);
+  var mp = s.match(/(\d+)\s*(명|인)/);
+  if (mp) pax = parseInt(mp[1], 10) || pax;
+  var date = '';
+  var md = s.match(/(\d{1,2})\s*[\/월\.]\s*(\d{1,2})/);
+  if (md) {
+    var y = new Date().getFullYear();
+    var mm = parseInt(md[1], 10), dd = parseInt(md[2], 10);
+    if (mm >= 1 && mm <= 12 && dd >= 1 && dd <= 31) {
+      var cand = new Date(y, mm - 1, dd);
+      var t = new Date(); t.setHours(0, 0, 0, 0);
+      if (cand < t) cand = new Date(y + 1, mm - 1, dd);
+      date = cand.getFullYear() + '-' + String(cand.getMonth() + 1).padStart(2, '0') + '-' + String(cand.getDate()).padStart(2, '0');
+    }
+  } else if (KR.dep && KR.dep.date) { date = KR.dep.date; }
+  var dest = '';
+  for (var i = 0; i < KR_DEST.length - 1; i++) {
+    var ko = KR_DEST[i].ko.split('·')[0];
+    if (ko && s.indexOf(ko) >= 0) { dest = KR_DEST[i].ko; break; }
+  }
+  if (!dest && KR.dep && KR.dep.dest) dest = (krDest(KR.dep.dest) || {}).ko || '';
+  if (!dest) { var mk = s.match(/([가-힣]{2,8})\s*(?:호텔|투어|식당|리조트)/); if (mk) dest = mk[1]; }
+  KR.draft = { kind: kind, pax: pax, date: date, dest: dest, note: s.trim() || (kind + ' 예약 요청') };
+  krPaintConfirm();
+  var box = $('#krConfirm');
+  if (box && box.scrollIntoView) box.scrollIntoView({ block: 'nearest' });
+}
+function krSend() {
+  var d = KR.draft;
+  if (!d) return;
+  var g = function (id, fallback) { var el = $(id); return el ? String(el.value || '').trim() : fallback; };
+  var kind = g('#krcKind', d.kind), pax = parseInt(g('#krcPax', String(d.pax)), 10) || 1;
+  var dest = g('#krcDest', d.dest), date = g('#krcDate', d.date), note = g('#krcNote', d.note);
+  var name = g('#krcName', KR.who.name), phone = g('#krcPhone', KR.who.phone);
+  if (!name) { toast('이름을 적어 주세요.'); return; }
+  KR.who = { name: name, phone: phone }; save('keyring_who', KR.who);
+  var code = 'KR-' + String(new Date().getFullYear()).slice(2) + String(new Date().getMonth() + 1).padStart(2, '0') + String(new Date().getDate()).padStart(2, '0') + '-' +
+    (function () { var s = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789', r = ''; for (var i = 0; i < 4; i++) r += s[Math.floor(Math.random() * s.length)]; return r; })();
+  var prof = krProfileText();
+  var msg = '[키링 대리 요청 ' + code + '] ' + kind + ' · ' + (dest || '지역 미정') + ' · ' + (date || '날짜 미정') + ' · ' + pax + '명\n' + (note || '') + (prof ? '\n취향: ' + prof : '');
+  var rec = { code: code, kind: kind, dest: dest, date: date, pax: pax, note: note, name: name, phone: phone, at: new Date().toISOString(), state: 'local' };
+  KR.reqs.unshift(rec); KR.reqs = KR.reqs.slice(0, 20); save('keyring_reqs', KR.reqs);
+  var local = load('inquiries', []); local.unshift({ kind: 'keyring', name: name, phone: phone, email: '', message: msg, lang: lang, status: 'new', site: 'mantoman' });
+  save('inquiries', local.slice(0, 30));
+  var after = function (state) {
+    rec.state = state; save('keyring_reqs', KR.reqs);
+    KR.draft = null;
+    var box = $('#krConfirm');
+    if (box) box.innerHTML = krReceiptHTML(code);
+    var ask = $('#krAsk'); if (ask) ask.value = '';
+    toast('요청이 접수되었습니다 · ' + code);
+    // 지니 AI 대화에도 한 줄 남겨 상담이 이어지게
+    if (!GENIE.msgs.length) GENIE.msgs.push({ role: 'bot', text: gT('hi') });
+    GENIE.msgs.push({ role: 'user', text: msg });
+    GENIE.msgs.push({ role: 'sys', text: '요청 접수 ' + code + ' — 담당자가 확인 후 연락드립니다. 같은 조건으로 다른 날짜·인원도 바꿔 볼 수 있어요.' });
+    genieRender();
+  };
+  if (sbOn()) {
+    sbFetch('inquiries', { method: 'POST', body: { kind: 'general', name: name, phone: phone, email: '', message: msg, lang: lang, status: 'new', site: 'mantoman' }, headers: { 'Prefer': 'return=minimal' } })
+      .then(function () { after('db'); })
+      .catch(function () { after('local'); });
+  } else { after('local'); }
+}
+function krAct(a) {
+  if (a === 'dep-save') {
+    var el = $('#krDate'), ds = $('#krDest'), ti = $('#krTitle');
+    var date = el ? el.value : '';
+    if (!date) { toast('출발일을 골라 주세요.'); return; }
+    KR.dep = { date: date, dest: ds ? ds.value : 'other', title: ti ? String(ti.value || '').trim() : '', at: new Date().toISOString() };
+    KR.edit = false; KR.wx = null;
+    save('keyring_dep', KR.dep);
+    krRender(); krNudge();
+    toast('출발일을 등록했습니다 · ' + krDLabel(krDaysLeft(date)));
+  } else if (a === 'dep-edit') {
+    KR.edit = true; krRender();
+  } else if (a === 'dep-cancel') {
+    KR.edit = false; krRender();
+  } else if (a === 'dep-del') {
+    KR.dep = null; KR.edit = false; KR.wx = null; save('keyring_dep', null);
+    var b = $('.gk-fab-d'); if (b && b.parentNode) b.parentNode.removeChild(b);
+    krRender(); toast('출발일을 지웠습니다.');
+  } else if (a === 'parse') {
+    var ask = $('#krAsk');
+    var t = ask ? ask.value : '';
+    if (!String(t || '').trim()) { toast('무엇을 잡아 드릴지 적어 주세요.'); return; }
+    krParse(t);
+  } else if (a === 'send') {
+    krSend();
+  }
+}
+function krNudge() {
+  if (!KR.dep || !KR.dep.date) return;
+  var left = krDaysLeft(KR.dep.date);
+  if (left == null || left > 7) return;
+  var fab = $('#genieFab');
+  if (fab && !$('.gk-fab-d', fab)) {
+    var b = document.createElement('span');
+    b.className = 'gk-fab-d';
+    b.textContent = left <= 0 ? 'D' : String(left);
+    fab.appendChild(b);
+  }
+  var seen = load('keyring_nudge', '');
+  if (seen !== todayISO()) {
+    save('keyring_nudge', todayISO());
+    setTimeout(function () { toast('🔑 출발 ' + krDLabel(left) + ' · 여권·수하물·환율 챙길게요'); }, 1600);
+  }
+}
+function krTab(name) {
+  KR.tab = (name === 'keyring') ? 'keyring' : 'chat';
+  $$('#gkTabs button').forEach(function (b) {
+    var on = b.getAttribute('data-gktab') === KR.tab;
+    b.classList.toggle('on', on);
+    b.setAttribute('aria-selected', on ? 'true' : 'false');
+  });
+  var c = $('#gkChat'), k = $('#gkKey');
+  if (c) c.hidden = KR.tab !== 'chat';
+  if (k) k.hidden = KR.tab !== 'keyring';
+  if (KR.tab === 'keyring') { krRender(); if (KR.dep && KR.dep.date) krPaintWx(); }
+}
+function krBoot() {
+  var tabs = $('#gkTabs');
+  if (tabs) tabs.addEventListener('click', function (e) {
+    var b = e.target.closest('button[data-gktab]');
+    if (b) krTab(b.getAttribute('data-gktab'));
+  });
+  var body = $('#gkBody');
+  if (!body) return;
+  body.addEventListener('click', function (e) {
+    var chip = e.target.closest('[data-kr]');
+    if (chip) { krChip(chip.getAttribute('data-kr')); return; }
+    var ask = e.target.closest('[data-krask]');
+    if (ask) { var i = $('#krAsk'); if (i) { i.value = ask.getAttribute('data-krask'); krParse(i.value); } return; }
+    var btn = e.target.closest('[data-krb]');
+    if (btn) krAct(btn.getAttribute('data-krb'));
+  });
+  body.addEventListener('change', function (e) {
+    var c = e.target.closest('input[type=checkbox][data-krchk]');
+    if (!c) return;
+    KR.checks[c.getAttribute('data-krchk')] = c.checked;
+    save('keyring_checks', KR.checks);
+    var row = c.closest('.gk-check');
+    if (row) row.classList.toggle('done', c.checked);
+  });
+  krRender();
+  krNudge();
+}
+
 
 /* ---- 구글 플라이트 실시간 항공 검색 ----------------------------------
    공항은 3,200여 곳(정기운항 공항 전부). 도시명·공항명·국가명·별칭·IATA 코드로
@@ -1808,6 +2299,7 @@ function boot() {
   startRealtime();
   setLang(lang);
   genieBoot();
+  krBoot();
   loadRatesMM();
   if ('serviceWorker' in navigator) {
     navigator.serviceWorker.register('sw.js').catch(function () {});

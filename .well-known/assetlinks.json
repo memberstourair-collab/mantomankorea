@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.mantomankorea.app",
+      "sha256_cert_fingerprints": [
+        "07:C6:B7:9F:A0:E5:90:CA:3B:72:73:D9:5D:D3:C5:57:9D:5B:F7:0C:4E:BD:1B:49:27:BE:98:D6:CA:D4:C6:8D"
+      ]
+    }
+  }
+]

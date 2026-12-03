@@ -339,6 +339,22 @@ ul.list li:before{content:"";position:absolute;left:2px;top:8px;width:5px;height
   body{padding-bottom:0}
 }
 @media(min-width:1040px){ .grid{grid-template-columns:repeat(4,1fr)} }
+
+/* ---------- 모바일 히어로 가로 넘침 수정 (2026-12-03) ----------
+   .hero-grid 칸이 min-width:auto 때문에 내용 최소폭(520px)으로 벌어져
+   폰에서 헤드라인·검색이 오른쪽에서 잘리던 문제. 760px 이상 데스크톱 2단 배치는 그대로. */
+@media(max-width:759px){
+  .hero-grid{grid-template-columns:minmax(0,1fr)}
+  .hero-grid > *{min-width:0}
+  .search-row{flex-wrap:wrap}
+}
+/* 좁은 폰(430px 이하) 상단바: 브랜드 부제 숨기고 언어·내 예약 버튼 한 줄 유지 */
+@media(max-width:430px){
+  .brand span{display:none}
+  .brand b{white-space:nowrap;font-size:15.5px}
+  .lang button{white-space:nowrap;padding:0 9px;font-size:12px}
+  .top-actions .ghost{white-space:nowrap;padding:0 10px;font-size:12.5px}
+}
 </style>
 </head>
 <body>

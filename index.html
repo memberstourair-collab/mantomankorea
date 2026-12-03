@@ -1595,7 +1595,7 @@ function krWmo(c) {
 function krRender() {
   var box = $('#gkBody');
   if (!box) return;
-  box.innerHTML = krPrefsHTML() + krDepHTML() + krReqHTML();
+  box.innerHTML = krPrefsHTML() + krDepHTML() + krPassHTML() + krReqHTML();
   krPaintWx();
   krPaintConfirm();
 }
@@ -1707,6 +1707,12 @@ function krPaintWx() {
       rain: dl.precipitation_probability_max ? dl.precipitation_probability_max[0] : null };
     krPaintWx();
   }).catch(function () { KR.wx = { key: key, err: 1 }; krPaintWx(); });
+}
+function krPassHTML() {
+  return '<div class="gk-card"><h4>🔑 여행 키링 패스 <em>NFC · QR</em></h4>' +
+    '<p class="gk-meta" style="margin-top:4px">손님이 키링을 대거나 QR 을 찍으면 오늘 일정·집결·인솔자 연락처·환율·준비물·Tax-Free 가 한 화면에 열립니다.</p>' +
+    '<a class="gk-btn" href="#keyring=demo" style="display:flex;align-items:center;justify-content:center;text-decoration:none">데모 패스 열어보기</a>' +
+    '<a class="gk-btn line" href="#keyring=admin" style="display:flex;align-items:center;justify-content:center;text-decoration:none">인솔자 모드 · 패스 만들기</a></div>';
 }
 function krReqHTML() {
   var chips = [['식당 예약', '식당 예약 잡아줘'], ['투어·입장권', '투어 예약 잡아줘'], ['항공', '항공 좌석 잡아줘'], ['호텔', '호텔 예약 잡아줘']];
@@ -2308,5 +2314,6 @@ function boot() {
 boot();
 </script>
 <script defer src="https://tpembars.com/NjA1ODYw.js?t=605860"></script>
+<script defer src="keyring/pass.js?v=20261204a"></script>
 </body>
 </html>

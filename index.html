@@ -459,6 +459,8 @@ ul.list li:before{content:"";position:absolute;left:2px;top:8px;width:5px;height
 .mmgb-card>footer a{color:#0A7F7D;font-weight:800;text-decoration:none}
 html.mmmn-lock,html.mmmn-lock body{overflow:hidden!important}
 </style>
+<!-- 🛒 MK MART (멤버스코리아 마트) — self-contained shop module, see mkmart.css / mkmart.js -->
+<link rel="stylesheet" href="mkmart.css?v=20261206">
 </head>
 <body>
 
@@ -610,6 +612,10 @@ html.mmmn-lock,html.mmmn-lock body{overflow:hidden!important}
     <button type="button" class="mmmn-x" id="mmMenuClose" aria-label="메뉴 닫기">✕</button>
   </div>
   <div class="mmmn-body">
+    <div class="mmmn-g">
+      <h4>쇼핑 · 유통</h4>
+      <a class="mmmn-i" href="#mkmart" data-mmmn-go="#mkmart"><span class="ic">🛒</span><span class="tx"><b>MK MART</b><small>멤버스코리아 마트 · 직구/유통</small></span><span class="go">›</span></a>
+    </div>
     <div class="mmmn-g">
       <h4>여행 상품</h4>
       <a class="mmmn-i" href="#products" data-mmmn-go="#products"><span class="ic">🧳</span><span class="tx"><b>상품 둘러보기</b><small>국내 · 일본 · 베트남 · 태국 · 유럽 · 골프</small></span><span class="go">›</span></a>
@@ -1051,6 +1057,8 @@ var state = { region: 'all' };
 
 function renderChannels() {
   var ch = [
+    { ico: '🛒', title: 'MK MART', sub: '멤버스코리아 마트 · 해외직구/국내유통/수출입 도매', tag: 'NEW',
+      act: 'mkmart', cls: 'mkmart' },
     { ico: '✈️', title: '항공권', sub: '구글 플라이트 실시간 최저가', tag: '실시간',
       act: 'flights' },
     { ico: '🏨', title: '호텔', sub: 'Trip.com · Booking.com', tag: '',
@@ -1063,7 +1071,7 @@ function renderChannels() {
   $('#channelsGrid').innerHTML = ch.map(function (c) {
     var inner = '<div class="ico">' + c.ico + '</div>' + (c.tag ? '<span class="tag">' + c.tag + '</span>' : '') +
       '<b>' + c.title + '</b><small>' + c.sub + '</small>';
-    if (c.act) return '<button class="ch" data-act="' + c.act + '" style="text-align:left">' + inner + '<span class="go">바로가기 →</span></button>';
+    if (c.act) return '<button class="ch' + (c.cls ? ' ' + c.cls : '') + '" data-act="' + c.act + '" style="text-align:left">' + inner + '<span class="go">바로가기 →</span></button>';
     if (c.links.length === 1) return '<a class="ch" href="' + c.links[0].href + '" target="_blank" rel="noopener sponsored">' + inner + '<span class="go">바로가기 →</span></a>';
     return '<div class="ch">' + inner + '<div class="ch-links">' + c.links.map(function (l) {
       return '<a href="' + l.href + '" target="_blank" rel="noopener sponsored">' + l.label + ' →</a>';
@@ -2426,6 +2434,7 @@ document.addEventListener('click', function (e) {
   else if (act === 'search') { $('#products').scrollIntoView({ behavior: 'smooth' }); }
   else if (act === 'all') { state.region = 'all'; renderAll(); }
   else if (act === 'flights') { mmFlightsSheet(); }
+  else if (act === 'mkmart') { e.preventDefault(); if (window.MKMART) MKMART.open(); }
 });
 
 document.addEventListener('submit', function (e) {
@@ -2495,6 +2504,7 @@ boot();
 </script>
 <script defer src="https://tpembars.com/NjA1ODYw.js?t=605860"></script>
 <script defer src="keyring/pass.js?v=20261204c"></script>
+<script src="mkmart.js?v=20261206"></script>
 <script id="mm-menu-script">
 /* ---- ☰ 메뉴 — drawer, guidebook, keyboard & focus handling ---- */
 (function () {

@@ -510,6 +510,87 @@ html.mmmn-lock,html.mmmn-lock body{overflow:hidden!important}
 .frow small{display:block;font-size:11.5px;color:#5E7C79;margin-top:2px;line-height:1.4}
 .frow .fg{margin-left:auto;font-size:12px;font-weight:800;color:#089490;white-space:nowrap}
 </style>
+<style id="champagne-gold-2026-12-07">
+/* =====================================================================
+   샴페인 골드 포인트 톤 (2026-12-07)
+   화이트 바탕과 청록 공식 로고는 그대로 두고, 상단 배지 · 주요 버튼(CTA) ·
+   선택된 탭/폴더 테두리 · 섹션 구분 · 가격/혜택 배지에만 샴페인 골드
+   (#C59B27 · #D4AF37 · #FDF8EC)를 얹는다. 원색 노랑은 쓰지 않는다.
+   ===================================================================== */
+:root{
+  --cg:#C59B27; --cg-bright:#D4AF37; --cg-deep:#8A6A15; --cg-ink:#3B2A05;
+  --cg-tint:#FDF8EC; --cg-line:#EADBB4;
+  --sun:#C59B27;
+}
+/* ---- 상단 배지 · 히어로 ---- */
+.kicker{background:linear-gradient(135deg,#FFFDF6 0%,#FBF1D6 100%);border-color:var(--cg-line);color:#7E5F0F;
+  box-shadow:0 4px 12px -8px rgba(176,134,26,.55)}
+.kicker i{background:linear-gradient(135deg,#EBD48A,#C59B27)}
+.hero:before{background:radial-gradient(60% 60% at 20% 30%,rgba(15,163,160,.15),transparent 70%),
+  radial-gradient(50% 50% at 85% 10%,rgba(212,175,55,.20),transparent 70%)}
+.hero h1 em:after{background:linear-gradient(90deg,rgba(212,175,55,.42),rgba(197,155,39,.22))}
+.search{border-color:#EFE4C9;box-shadow:0 16px 36px -22px rgba(160,120,30,.5),0 2px 6px rgba(10,90,88,.04)}
+.topbar{border-bottom-color:#EFE3C6}
+/* ---- 주요 버튼(CTA) : 샴페인 골드 + 어두운 잉크 글자 ---- */
+.btn-primary{background:linear-gradient(180deg,#F7E7B5 0%,#E6CC77 48%,#CCA637 100%);color:var(--cg-ink);
+  box-shadow:0 10px 22px -10px rgba(176,134,26,.60),inset 0 1px 0 rgba(255,255,255,.65);
+  text-shadow:0 1px 0 rgba(255,255,255,.30)}
+.btn-primary:disabled{box-shadow:none}
+.mmmn-btn{background:linear-gradient(135deg,#E7CE7B 0%,#C59B27 100%);color:var(--cg-ink);
+  box-shadow:0 10px 20px -12px rgba(150,112,20,.9)}
+.mmmn-btn:focus-visible{outline-color:#E9D08A}
+.mini-search button.on{background:linear-gradient(160deg,#F7E9B8 0%,#E2C56A 55%,#CBA435 100%);color:var(--cg-ink);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.6),0 10px 20px -12px rgba(176,134,26,.8)}
+/* ---- 섹션 구분 포인트 ---- */
+.sec-h h2{padding-bottom:9px;
+  background:linear-gradient(90deg,#DCC06A 0%,#C59B27 60%,#EBD48A 100%) left bottom/34px 3px no-repeat}
+.sec-h .more{color:var(--cg-deep)}
+/* ---- 선택된 탭(칩) ---- */
+.chips button.on{background:linear-gradient(160deg,#F7E9B8 0%,#E2C56A 55%,#CBA435 100%);color:var(--cg-ink);border-color:transparent;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.6),0 12px 22px -12px rgba(176,134,26,.85)}
+.theme-head .railhint{color:var(--cg-deep);background:var(--cg-tint)}
+/* ---- 홈 폴더 8개 : 샴페인 테두리 + 골드 아이콘 타일 ---- */
+.ch{background:linear-gradient(180deg,#FFFFFF 0%,#FFFDF6 100%);border-color:#E7DCC1;
+  box-shadow:0 10px 24px -16px rgba(160,120,30,.38),0 2px 6px rgba(10,90,88,.04)}
+.ch:hover{border-color:#D9BE7B;box-shadow:0 18px 34px -18px rgba(170,128,30,.55),0 2px 6px rgba(10,90,88,.05)}
+.ch .ico{background:linear-gradient(140deg,#FFFDF6 0%,#F8EDCF 100%);color:#9C7412;
+  box-shadow:inset 0 0 0 1px rgba(197,155,39,.24)}
+.ch .tag{color:#5E4708;background:linear-gradient(135deg,#F8E8B4 0%,#E5C563 100%);
+  box-shadow:0 4px 10px -4px rgba(176,134,26,.6)}
+/* ---- 상품 카드 : 배지 · 가격 ---- */
+.card .ph .badge{background:rgba(253,248,236,.96);color:#7E5F0F;
+  box-shadow:inset 0 0 0 1px rgba(197,155,39,.38),0 4px 10px -8px rgba(60,40,0,.4)}
+.card .pr b{color:#7A5B12}
+/* ---- 라운지 LIVE · 하단 탭 활성 ---- */
+.talk-top .live{color:#7E5F0F;background:#FBF1D6;box-shadow:inset 0 0 0 1px rgba(197,155,39,.30)}
+.tab{position:relative}
+.tab.on{color:var(--cg-deep)}
+.tab.on:before{content:"";position:absolute;left:50%;top:0;transform:translateX(-50%);width:24px;height:3px;
+  border-radius:0 0 3px 3px;background:linear-gradient(90deg,#EBD48A,#C59B27)}
+.tabbar{border-top-color:#EFE3C6}
+/* ---- 폴더 안쪽 시트 ---- */
+.frow:hover{border-color:#D9BE7B;background:#FFFDF7}
+.frow .fi{background:linear-gradient(140deg,#FFFDF6,#F8EDCF);box-shadow:inset 0 0 0 1px rgba(197,155,39,.18)}
+.frow .fg{color:var(--cg-deep)}
+/* ---- 시트 : 가격 박스 · 선택 탭 · 직항 필터 ---- */
+.price-box{background:linear-gradient(180deg,#FFFDF7 0%,#FFF8E7 100%);border:1px solid var(--cg-line);
+  border-radius:14px;padding:12px 14px}
+.tabs button.on{background:linear-gradient(160deg,#F7E9B8 0%,#E2C56A 55%,#CBA435 100%);color:var(--cg-ink)}
+.fl-filter button.on{background:linear-gradient(160deg,#F7E9B8 0%,#E2C56A 55%,#CBA435 100%);border-color:transparent;color:var(--cg-ink)}
+/* ---- 나도 여행사다 : 다크 청록 위의 골드 포인트 ---- */
+.partner:before{content:"";position:absolute;left:-60px;bottom:-100px;width:230px;height:230px;border-radius:50%;
+  background:radial-gradient(circle,rgba(212,175,55,.22),transparent 66%);pointer-events:none}
+.partner .step i{background:linear-gradient(135deg,#EBD48A,#C59B27);color:var(--cg-ink)}
+.partner .btn-primary{background:linear-gradient(180deg,#F7E7B5 0%,#DCBB55 55%,#C39B28 100%);color:var(--cg-ink);
+  box-shadow:0 14px 30px -14px rgba(212,175,55,.7)}
+.partner .step{border-color:rgba(212,175,55,.22);background:rgba(212,175,55,.06)}
+.mmmn-i:hover,.mmmn-i:focus-visible{background:#FDF8EC}
+.mmmn-hd{border-bottom-color:#EFE3C6}
+.mmgb-card>header{background:linear-gradient(180deg,#FFFDF6,#fff);border-bottom-color:#EFE3C6}
+/* ---- 키링 알림 배지 · 푸터 고지 ---- */
+.gk-fab-d{background:linear-gradient(135deg,#EBD48A,#C59B27);color:var(--cg-ink)}
+.disclosure{border-color:var(--cg-line);background:#FFFDF6}
+</style>
 </head>
 <body>
 
@@ -759,7 +840,7 @@ html.mmmn-lock,html.mmmn-lock body{overflow:hidden!important}
     <footer>
       <a href="/privacy.html">개인정보처리방침</a>
       <span>맨투맨코리아 · MAN TO MAN</span>
-      <span style="margin-left:auto">v2026.12.06d</span>
+      <span style="margin-left:auto">v2026.12.07a</span>
     </footer>
   </div>
 </div>

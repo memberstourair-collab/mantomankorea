@@ -677,7 +677,7 @@ html.mmmn-lock,html.mmmn-lock body{overflow:hidden!important}
       <button type="button" class="mmmn-i" data-mmmn-act="flights"><span class="ic">✈️</span><span class="tx"><b>실시간 항공권 검색</b><small>구글 플라이트 최저가</small></span><span class="go">›</span></button>
       <button type="button" class="mmmn-i" data-mmmn-act="mybookings"><span class="ic">🎫</span><span class="tx"><b>내 예약</b><small>예약·견적 진행 상황</small></span><span class="go">›</span></button>
       <a class="mmmn-i" href="?keyring=demo" data-mmmn-go="?keyring=demo"><span class="ic">🔑</span><span class="tx"><b>AI 키링 비서 · 여행 패스</b><small>키링 데모 보기</small></span><span class="go">›</span></a>
-      <a class="mmmn-i" href="https://memberstourkorea.com/#map" target="_blank" rel="noopener" data-mmmn-go="https://memberstourkorea.com/#map"><span class="ic">🗺️</span><span class="tx"><b>여행 지도 · 동선</b><small>멤버스투어 지도에서 확인</small></span><span class="go">↗</span></a>
+      <a class="mmmn-i" href="https://memberstourkorea.com/#map" target="_blank" rel="noopener" data-mmmn-go="https://memberstourkorea.com/#map"><span class="ic">🗺️</span><span class="tx"><b>여행 지도 · 동선</b><small>일정표 업로드 · 동선 · 길찾기</small></span><span class="go">↗</span></a>
       <button type="button" class="mmmn-i" data-mmmn-act="genie"><span class="ic">✨</span><span class="tx"><b>지니 AI 상담</b><small>상품 추천 · 일정 상담</small></span><span class="go">›</span></button>
     </div>
     <div class="mmmn-g">
@@ -737,7 +737,8 @@ html.mmmn-lock,html.mmmn-lock body{overflow:hidden!important}
         <ol>
           <li>상품 상세의 <b>일정</b>에서 하루 순서와 이동 구간을 먼저 확인합니다.</li>
           <li>지도로 보려면 메뉴의 <b>여행 지도 · 동선</b>을 누릅니다 — 멤버스투어 <b>지도(Map)</b> 화면이 열립니다.</li>
-          <li>상품과 일정(1일차·2일차…)을 고르고 <b>일정 / 구간 / 집결·맛집</b> 탭을 바꿔 동선을 봅니다.</li>
+          <li>상품과 일정(1일차·2일차…)을 고르고 <b>일정 / 구간 / 길찾기 / 집결·맛집</b> 탭을 바꿔 동선을 봅니다.</li>
+          <li>내 일정표(엑셀·PDF·워드·PPT·CSV)를 올리면 일차별 동선이 그려지고, 관광지 이름을 누르면 소개·사진이 나옵니다.</li>
           <li><b>차 · 대중교통 · 도보</b>로 이동 시간을 비교하고, 필요하면 구글 지도로도 엽니다.</li>
         </ol>
         <a class="mmgb-go" href="https://memberstourkorea.com/#map" target="_blank" rel="noopener" data-mmmn-go="https://memberstourkorea.com/#map">지도 열기 ↗</a>
@@ -1122,7 +1123,7 @@ function renderChannels() {
     { ico: SVG.globe, title: '해외', en: 'Overseas', sub: '일본 · 베트남 · 태국 · 유럽 · 미주', acts: 'fold-overseas' },
     { ico: SVG.plane, title: '항공', en: 'Flights', sub: '구글 플라이트 실시간 최저가', tag: '실시간', acts: 'flights' },
     { ico: SVG.bed, title: '호텔', en: 'Hotels', sub: '트립닷컴 · 부킹닷컴 최저가', acts: 'fold-hotels' },
-    { ico: SVG.map, title: '지도', en: 'Map', sub: '투어 동선 · 집결지 · 맛집', href: 'https://memberstourkorea.com/#map' },
+    { ico: SVG.map, title: '지도', en: 'Map', sub: '일정표 올리면 동선·길찾기', subEn: 'Upload a file · route · directions', href: 'https://memberstourkorea.com/#map' },
     { ico: SVG.cart, title: 'MK 쇼핑', en: 'MK Shopping', sub: '멤버스코리아 마트 · 직구/유통', tag: 'NEW', acts: 'mkmart' },
     { ico: SVG.van, title: '지상', en: 'Ground', sub: '픽업 · 단체 · 입장권 · 보험', acts: 'fold-ground' },
     { ico: SVG.spark, title: 'AI 문의', en: 'AI', sub: '지니 AI · 내 키링 · 여행 톡', acts: 'fold-ai' }
@@ -1130,7 +1131,7 @@ function renderChannels() {
   $('#channelsGrid').innerHTML = ch.map(function (c) {
     var label = lang === 'en' ? c.en : c.title;
     var inner = '<div class="ico">' + c.ico + '</div>' + (c.tag ? '<span class="tag">' + c.tag + '</span>' : '') +
-      '<b>' + label + '</b><small>' + c.sub + '</small>' +
+      '<b>' + label + '</b><small>' + ((lang === 'en' && c.subEn) ? c.subEn : c.sub) + '</small>' +
       '<span class="go">' + t('f.open') + ' →</span>';
     if (c.href) return '<a class="ch" href="' + c.href + '" target="_blank" rel="noopener">' + inner + '</a>';
     return '<button class="ch' + (c.cls ? ' ' + c.cls : '') + '" data-act="' + c.acts + '" style="text-align:left">' + inner + '</button>';

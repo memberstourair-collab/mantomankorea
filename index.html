@@ -663,7 +663,7 @@ html.mmmn-lock,html.mmmn-lock body{overflow:hidden!important}
   <div class="mmmn-body">
     <div class="mmmn-g">
       <h4>쇼핑 · 유통</h4>
-      <a class="mmmn-i" href="#mkmart" data-mmmn-go="#mkmart"><span class="ic">🛒</span><span class="tx"><b>MK 쇼핑</b><small>멤버스코리아 마트 · 직구/유통</small></span><span class="go">›</span></a>
+      <a class="mmmn-i" href="#mkmart" data-mmmn-act="mkmart"><span class="ic">🛒</span><span class="tx"><b>MK 쇼핑</b><small>멤버스코리아 마트 · 직구/유통</small></span><span class="go">›</span></a>
     </div>
     <div class="mmmn-g">
       <h4>여행 상품</h4>
@@ -2772,6 +2772,7 @@ boot();
       setTimeout(function () {
         var hit = null;
         if (kind === 'flights') hit = document.querySelector('#channelsGrid [data-act="flights"]');
+        else if (kind === 'mkmart') hit = document.querySelector('#channelsGrid [data-act="mkmart"]');
         else if (kind === 'mybookings') hit = document.querySelector('[data-act="mybookings"]');
         else if (kind === 'inquiry') hit = document.querySelector('[data-act="inquiry"]');
         else if (kind === 'genie') hit = document.getElementById('genieFab');

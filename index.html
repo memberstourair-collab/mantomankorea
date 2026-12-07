@@ -3176,8 +3176,19 @@ function faOpen(pre) {
   }
   faPaintMine();
   if (pre.mine) {
-    var box = $('#faMineBox'), panel = $('#panel');
-    if (box && panel) setTimeout(function () { panel.scrollTop = Math.max(0, box.offsetTop - 80); }, 60);
+    /* '내 알림' 으로 열었을 때 — 신청 폼은 잠그고 내 목록만 먼저 보여 줍니다 */
+    var f = $('#faForm'); if (f) f.hidden = true;
+    var box = $('#faMineBox');
+    if (box && box.parentNode) {
+      var nf = document.createElement('button');
+      nf.type = 'button'; nf.className = 'btn btn-primary btn-full';
+      nf.style.marginTop = '14px'; nf.style.height = '46px';
+      nf.textContent = '🔔 새 알림 신청';
+      nf.addEventListener('click', function () { faOpen({}); });
+      box.parentNode.insertBefore(nf, box);
+    }
+    var panel = $('#panel');
+    if (panel) setTimeout(function () { panel.scrollTop = 0; }, 40);
   }
 }
 function faCheckContact(ch, v) {

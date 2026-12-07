@@ -649,6 +649,105 @@ html.mmmn-lock,html.mmmn-lock body{overflow:hidden!important}
   .ch .ch-photo,.ch:hover .ch-photo{transform:none;transition:none}
 }
 </style>
+<style id="fare-alert-2026-12-07">
+/* =====================================================================
+   🔔 항공 특가 · 가격 하락 알림 (2026-12-07)
+   - 샴페인 골드(--cg) + 화이트 + 청록. 폴더 8개·상품 카드·시트 톤 그대로.
+   - 가격은 '조회'를 눌렀을 때만 실제 조회값을 쓴다. 조회 전에는 금액을 쓰지 않는다.
+   ===================================================================== */
+#fareAlert{padding-top:6px;padding-bottom:10px}
+#fareAlert .fa-call{display:grid;grid-template-columns:1fr 1.06fr;gap:14px;min-width:0;align-items:start}
+.fa-call-l{position:relative;overflow:hidden;min-width:0;padding:22px 20px 20px;border-radius:22px;border:1px solid var(--cg-line);
+  background:linear-gradient(150deg,#FFFDF8 0%,#FBF0D4 48%,#F0FAF8 100%);
+  box-shadow:0 18px 38px -28px rgba(160,120,30,.6),0 2px 8px rgba(10,90,88,.05)}
+.fa-call-l:before{content:"";position:absolute;right:-46px;top:-56px;width:170px;height:170px;border-radius:50%;
+  background:radial-gradient(circle,rgba(212,175,55,.30),transparent 68%);pointer-events:none}
+.fa-kick{display:inline-flex;align-items:center;gap:7px;background:#fff;border:1px solid var(--cg-line);border-radius:999px;
+  padding:5px 11px;font-size:11px;font-weight:800;color:#7E5F0F;letter-spacing:.02em}
+.fa-kick i{font-style:normal;font-size:12px;line-height:1}
+.fa-call-l h2{margin:12px 0 0;font-size:clamp(19px,4.6vw,24px);line-height:1.26;letter-spacing:-.035em;word-break:keep-all;position:relative}
+.fa-call-l h2 em{font-style:normal;position:relative;white-space:nowrap}
+.fa-call-l h2 em:after{content:"";position:absolute;left:0;right:0;bottom:1px;height:8px;z-index:-1;border-radius:3px;
+  background:linear-gradient(90deg,rgba(212,175,55,.42),rgba(197,155,39,.20))}
+.fa-lead{margin:9px 0 0;font-size:12.8px;line-height:1.6;color:#4A4030;max-width:40ch;word-break:keep-all;position:relative}
+.fa-btns{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:14px;position:relative}
+.fa-btn{height:46px;padding:0 18px;font-size:14px}
+.fa-mine{height:46px;padding:0 15px;border-radius:999px;border:1px solid var(--cg-line);background:rgba(255,255,255,.88);
+  font-size:12.5px;font-weight:800;color:#7E5F0F;white-space:nowrap}
+.fa-mine b{color:#8A6A15}
+.fa-mine.has{background:#FFF6DF;box-shadow:inset 0 0 0 1px rgba(197,155,39,.25)}
+.fa-how{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 0;position:relative;list-style:none;padding:0}
+.fa-how li{display:inline-flex;align-items:center;gap:5px;padding:5px 9px 5px 5px;border-radius:10px;
+  background:rgba(255,255,255,.78);border:1px solid rgba(197,155,39,.30);font-size:11px;font-weight:700;color:#6B5525;line-height:1.3}
+.fa-how li b{width:16px;height:16px;border-radius:50%;display:grid;place-items:center;flex:0 0 16px;
+  background:linear-gradient(135deg,#F0DC9B,#C59B27);color:#3B2A05;font-size:9.5px;font-weight:800}
+/* ---- 최저가 워치 ---- */
+.fa-watch{min-width:0;padding:16px 16px 12px;border-radius:22px;border:1px solid #E9DEC5;background:#fff;
+  box-shadow:0 14px 32px -26px rgba(160,120,30,.5),0 2px 8px rgba(10,90,88,.04)}
+.fa-watch-h{display:flex;align-items:baseline;justify-content:space-between;gap:8px;padding-bottom:8px;border-bottom:1px solid #F2EAD6}
+.fa-watch-h b{font-size:13.5px;letter-spacing:-.02em}
+.fa-watch-h span{font-size:10.5px;color:var(--muted);white-space:nowrap}
+.fa-rows{display:grid;gap:2px;margin-top:6px}
+.fa-wr{display:flex;align-items:center;gap:8px;padding:6px 4px;border-radius:12px;min-width:0}
+.fa-wr:hover{background:#FFFDF6}
+.fa-wr-t{flex:1 1 auto;min-width:0;text-align:left;padding:0}
+.fa-wr-t b{display:block;font-size:13px;font-weight:800;letter-spacing:-.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--ink)}
+.fa-wr-t small{display:block;font-size:10.5px;color:var(--muted);margin-top:1px;letter-spacing:.01em}
+.fa-wr-t:hover b{color:var(--cg-deep)}
+.fa-wr-p{flex:0 0 auto;text-align:right;line-height:1.25}
+.fa-wr-p b{display:block;font-size:12.5px;font-weight:800;color:#7A5B12;white-space:nowrap}
+.fa-wr-p b.fa-none{color:#A79E8A;font-weight:700}
+.fa-wr-p small{display:block;font-size:9.8px;color:var(--muted);white-space:nowrap}
+.fa-wr-b{flex:0 0 auto;height:30px;padding:0 11px;border-radius:999px;border:1px solid var(--cg-line);background:#FFFDF6;
+  font-size:11px;font-weight:800;color:#7E5F0F;white-space:nowrap}
+.fa-wr-b:hover{background:#FBF1D6}
+.fa-wr-b:disabled{opacity:.6}
+.fa-note{margin:8px 0 0;font-size:10.5px;line-height:1.55;color:var(--muted)}
+@media (max-width:860px){
+  #fareAlert .fa-call{grid-template-columns:1fr}
+  .fa-call-l{padding:18px 16px}
+}
+/* ---- 알림 신청 시트 ---- */
+.fa-sh-h{display:flex;gap:11px;align-items:flex-start}
+.fa-sh-i{flex:0 0 40px;width:40px;height:40px;border-radius:14px;display:grid;place-items:center;font-size:19px;
+  background:linear-gradient(135deg,#FBEEC8,#E7CF83);box-shadow:inset 0 0 0 1px rgba(197,155,39,.35)}
+.fa-sh-h h3{margin:0;font-size:17px;letter-spacing:-.03em}
+.fa-sh-h p{margin:3px 0 0;font-size:11.5px;color:var(--muted);line-height:1.5}
+.fa-form .fa-lab em{font-style:normal;font-weight:600;color:var(--muted);font-size:10.5px;margin-left:2px}
+.fa-form[hidden]{display:none}
+.fa-pills{display:flex;flex-wrap:wrap;gap:6px}
+.fa-pills button{height:34px;padding:0 11px;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:12px;font-weight:700;color:var(--ink2);white-space:nowrap}
+.fa-pills button em{font-style:normal;font-size:10px;color:var(--muted);margin-left:2px}
+.fa-pills button.on{background:linear-gradient(160deg,#F9EDC4 0%,#E4C86E 55%,#CBA435 100%);color:var(--cg-ink);border-color:transparent;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.6),0 8px 16px -12px rgba(176,134,26,.85)}
+.fa-pills button.on em{color:#6B4F0B}
+.fa-money{position:relative}
+.fa-money input{width:100%;height:44px;border:1px solid var(--line);border-radius:12px;padding:0 34px 0 12px;font-size:14px;background:#fff;color:var(--ink)}
+.fa-money span{position:absolute;right:12px;top:50%;transform:translateY(-50%);font-size:12px;font-weight:700;color:var(--muted)}
+.fa-mini{display:flex;gap:5px;margin-top:6px}
+.fa-mini button{flex:1 1 0;height:28px;border-radius:9px;border:1px solid var(--cg-line);background:#FFFDF6;color:#7E5F0F;font-size:11px;font-weight:800}
+.fa-ok{margin:14px 0 0;padding:14px;border-radius:16px;border:1px solid var(--cg-line);background:linear-gradient(160deg,#FFFDF7,#FCF3DC)}
+.fa-ok b{display:block;font-size:14.5px;color:#6B4F0B;letter-spacing:-.02em}
+.fa-ok p{margin:5px 0 0;font-size:11.5px;line-height:1.55;color:#5C4B22;word-break:keep-all}
+.fa-ok .fa-net{display:block;margin-top:6px;font-size:10.5px;color:#8A7A55}
+.fa-ok-btns{display:flex;gap:6px;margin-top:10px;flex-wrap:wrap}
+.fa-ok-btns .btn{height:38px;font-size:12px;padding:0 13px}
+.fa-mine-h{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin:18px 0 2px;padding-top:14px;border-top:1px solid #F0E7D2}
+.fa-mine-h b{font-size:13px;letter-spacing:-.02em}
+.fa-mine-h span{font-size:10.5px;color:var(--muted)}
+.fa-item{display:flex;align-items:center;gap:9px;margin-top:7px;padding:9px 11px;border-radius:13px;border:1px solid #EEE3C9;background:#FFFDF7}
+.fa-item .fa-it{min-width:0;flex:1 1 auto}
+.fa-item b{display:block;font-size:12.5px;letter-spacing:-.02em}
+.fa-item small{display:block;font-size:10.5px;color:var(--muted);margin-top:2px;word-break:break-all}
+.fa-del{flex:0 0 28px;width:28px;height:28px;border-radius:999px;border:1px solid var(--cg-line);background:#fff;color:#9A7A2A;font-size:12px}
+.fa-inlink{display:flex;align-items:center;gap:10px;width:100%;margin-top:10px;padding:11px 13px;border-radius:14px;
+  border:1px solid var(--cg-line);background:linear-gradient(150deg,#FFFDF7,#FAF0D6);text-align:left}
+.fa-inlink .ic{font-size:16px;line-height:1}
+.fa-inlink b{display:block;font-size:12.5px;color:#6B4F0B;letter-spacing:-.02em}
+.fa-inlink small{display:block;font-size:10.5px;color:#8A7A55;margin-top:1px}
+.fa-inlink .go{margin-left:auto;color:#9A7A2A;font-weight:800;font-size:13px}
+</style>
 </head>
 <body>
 
@@ -722,6 +821,33 @@ html.mmmn-lock,html.mmmn-lock body{overflow:hidden!important}
         <div><h2 data-i18n="ch.title">한 번에 예약</h2><p data-i18n="ch.sub">항공·호텔·입장권을 파트너 최저가로</p></div>
       </div>
       <div class="channels" id="channelsGrid"></div>
+    </div>
+  </section>
+
+  <!-- ===== 🔔 항공 특가 · 가격 하락 알림 (2026-12-07) ===== -->
+  <section class="sec" id="fareAlert" aria-labelledby="faTitle">
+    <div class="wrap">
+      <div class="fa-call">
+        <div class="fa-call-l">
+          <span class="fa-kick"><i>🔔</i> FARE ALERT · 특가 알림</span>
+          <h2 id="faTitle">항공 특가, <em>가격이 떨어지면</em> 먼저 알려드려요</h2>
+          <p class="fa-lead">관심 노선과 목표가를 등록해 두면 카카오톡 · 문자 · 이메일로 특가를 먼저 쏘아 드립니다. 30초면 끝나요.</p>
+          <div class="fa-btns">
+            <button type="button" class="btn btn-primary fa-btn" data-act="fare-alert">🔔 특가 알림 신청</button>
+            <button type="button" class="fa-mine" id="faMineBtn" data-act="fare-alert" data-fa-mine="1">내 알림 <b id="faMineN">0</b>건</button>
+          </div>
+          <ul class="fa-how">
+            <li><b>1</b> 출발 공항 · 관심 도시</li>
+            <li><b>2</b> 목표 왕복가 (선택)</li>
+            <li><b>3</b> 카톡 · 문자 · 메일로 알림</li>
+          </ul>
+        </div>
+        <div class="fa-watch">
+          <div class="fa-watch-h"><b>최저가 워치</b><span>인기 노선 6곳 · 왕복 3~4박</span></div>
+          <div class="fa-rows" id="faWatch"></div>
+          <p class="fa-note">노선 이름을 누르면 그 노선으로 알림 신청이 열립니다. ‘조회’는 그 순간 구글 플라이트에서 찾은 실제 최저가이고, 표시가는 조회 시점 기준입니다 — 발권은 상담으로 확정합니다.</p>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -814,6 +940,7 @@ html.mmmn-lock,html.mmmn-lock body{overflow:hidden!important}
     <div class="mmmn-g">
       <h4>예약 · 서비스</h4>
       <button type="button" class="mmmn-i" data-mmmn-act="flights"><span class="ic">✈️</span><span class="tx"><b>실시간 항공권 검색</b><small>구글 플라이트 최저가</small></span><span class="go">›</span></button>
+      <button type="button" class="mmmn-i" data-mmmn-act="farealert"><span class="ic">🔔</span><span class="tx"><b>항공 특가 알림</b><small>관심 노선 가격이 떨어지면 알려드려요</small></span><span class="go">›</span></button>
       <button type="button" class="mmmn-i" data-mmmn-act="mybookings"><span class="ic">🎫</span><span class="tx"><b>내 예약</b><small>예약·견적 진행 상황</small></span><span class="go">›</span></button>
       <a class="mmmn-i" href="?keyring=demo" data-mmmn-go="?keyring=demo"><span class="ic">🔑</span><span class="tx"><b>AI 키링 비서 · 여행 패스</b><small>키링 데모 보기</small></span><span class="go">›</span></a>
       <a class="mmmn-i" href="https://memberstourkorea.com/#map" target="_blank" rel="noopener" data-mmmn-go="https://memberstourkorea.com/#map"><span class="ic">🗺️</span><span class="tx"><b>일정표 올려 동선 보기</b><small>멤버스투어 지도 · 길찾기 · 관광지 정보</small></span><span class="go">↗</span></a>
@@ -859,8 +986,10 @@ html.mmmn-lock,html.mmmn-lock body{overflow:hidden!important}
           <li><b>항공·호텔</b> 섹션의 <b>항공권</b> 카드(실시간)를 누릅니다.</li>
           <li>왕복/편도, 출발·도착 공항, 날짜, 인원, 좌석 등급을 고르고 <b>검색</b>을 누릅니다.</li>
           <li>구글 플라이트 <b>실시간 최저가</b>가 표시됩니다. 고른 운임은 담당자가 발권을 확정합니다.</li>
+          <li>원하는 노선이 있으면 <b>🔔 특가 알림</b>을 걸어 두세요 — 가격이 떨어질 때 카카오톡·문자·이메일로 먼저 알려 드립니다.</li>
         </ol>
         <button type="button" class="mmgb-go" data-mmmn-act="flights">항공권 검색 열기 →</button>
+        <button type="button" class="mmgb-go" data-mmmn-act="farealert">특가 알림 신청 →</button>
       </section>
       <section>
         <h5><i>3</i>AI 키링 비서 &amp; 여행 패스 <em>Keyring pass</em></h5>
@@ -898,7 +1027,7 @@ html.mmmn-lock,html.mmmn-lock body{overflow:hidden!important}
     <footer>
       <a href="/privacy.html">개인정보처리방침</a>
       <span>맨투맨코리아 · MAN TO MAN</span>
-      <span style="margin-left:auto">v2026.12.07c</span>
+      <span style="margin-left:auto">v2026.12.07d</span>
     </footer>
   </div>
 </div>
@@ -2526,6 +2655,7 @@ function mmFlightsSheet() {
     '</form>' +
     '<p class="note" style="margin-top:8px">도시명·공항명·국가명·공항코드 아무거나 입력하세요. 예: 장가계, 해구, 중국, HAK</p>' +
     '<div id="mmFlOut" style="margin-top:12px"></div>' +
+    '<button type="button" class="fa-inlink" data-act="fare-alert"><span class="ic">🔔</span><span><b>이 노선 특가 알림 받기</b><small>가격이 떨어지면 카카오톡·문자·메일로 먼저 알려드립니다</small></span><span class="go">›</span></button>' +
     '<p class="note">발권·좌석 확정은 상담으로 진행합니다. 070-7547-5947 · memberstour@kakao.com</p>' +
     '<div style="padding:4px 0 10px"><a class="btn btn-line btn-full" href="' + tp(AFF.trip, AFF.flights) + '" target="_blank" rel="noopener sponsored">트립닷컴에서 호텔·항공 함께 보기</a></div>' +
     '</div>';
@@ -2557,6 +2687,7 @@ function mmFlightsRun() {
     FL.busy = false;
     FL.rows = (d.best || []).concat(d.other || []).slice(0, 8);
     FL.ggl = d.google_flights_url || '';
+    faCacheSearch(from, to, FL.rows, date);
     mmFlightsPaint();
   }).catch(function () {
     FL.busy = false;
@@ -2717,6 +2848,15 @@ document.addEventListener('click', function (e) {
   else if (act === 'search') { $('#products').scrollIntoView({ behavior: 'smooth' }); }
   else if (act === 'all') { state.region = 'all'; renderAll(); }
   else if (act === 'flights') { mmFlightsSheet(); }
+  else if (act === 'fare-alert') {
+    e.preventDefault();
+    var faPre = { from: el.getAttribute('data-fa-from') || '', to: el.getAttribute('data-fa-to') || '', mine: el.hasAttribute('data-fa-mine') };
+    if ((!faPre.from || !faPre.to) && $('#flFrom') && $('#flTo')) {
+      faPre.from = flResolve($('#flFrom').value, 'ICN');
+      faPre.to = flResolve($('#flTo').value, 'NRT');
+    }
+    faOpen(faPre);
+  }
   else if (act === 'mkmart') { e.preventDefault(); if (window.MKMART) MKMART.open(); }
   /* ---- 홈 8개 폴더 ---- */
   else if (act === 'fold-domestic') { mmFolderSheet('domestic'); }
@@ -2790,7 +2930,309 @@ function boot() {
     navigator.serviceWorker.register('sw.js').catch(function () {});
   }
 }
+
+/* ============================================================================
+   🔔 항공 특가 · 가격 하락 알림 — 2026-12-07
+   · 신청 → Supabase inquiries (kind='fare_alert', 기존 컬럼 그대로:
+     kind · product_code · name · phone · email · message · lang · status · site)
+     + localStorage(mm_fare_alerts)에 '내 알림' 목록 — 다시 와도 내 신청을 볼 수 있게
+   · 가격은 '조회'를 누를 때만 genie-api /api/flights 에서 실제로 받아 옵니다.
+     조회 전에는 금액을 표시하지 않습니다 (가짜 시세 없음).
+   ========================================================================== */
+var FA_FROM = [
+  { code: 'ICN', ko: '인천' }, { code: 'GMP', ko: '김포' }, { code: 'PUS', ko: '부산' }, { code: 'CJU', ko: '제주' }
+];
+var FA_DEST = [
+  { code: 'KIX', ko: '오사카' }, { code: 'NRT', ko: '도쿄' }, { code: 'DAD', ko: '다낭' }, { code: 'BKK', ko: '방콕' },
+  { code: 'PVG', ko: '상해' }, { code: 'TPE', ko: '타이베이' }, { code: 'CEB', ko: '세부' }, { code: 'FUK', ko: '후쿠오카' },
+  { code: 'CDG', ko: '파리' }, { code: 'BCN', ko: '바르셀로나' }, { code: 'LHR', ko: '런던' }, { code: 'FCO', ko: '로마' }
+];
+var FA_CH = [
+  { k: 'kakao', ko: '카카오톡', lab: '알림 받을 곳 · 카카오톡 ID', ph: '예: mantoman_travel' },
+  { k: 'sms', ko: '문자', lab: '알림 받을 곳 · 휴대폰 번호', ph: '010-0000-0000' },
+  { k: 'email', ko: '이메일', lab: '알림 받을 곳 · 이메일', ph: 'you@example.com' }
+];
+var FA_WATCH = [
+  { from: 'ICN', to: 'KIX', nights: 3 }, { from: 'ICN', to: 'NRT', nights: 3 },
+  { from: 'ICN', to: 'DAD', nights: 4 }, { from: 'ICN', to: 'BKK', nights: 4 },
+  { from: 'ICN', to: 'TPE', nights: 3 }, { from: 'PUS', to: 'FUK', nights: 2 }
+];
+var FA_S = { from: 'ICN', to: '', ch: 'kakao' };
+
+function faCity(code) {
+  var c = String(code || '').toUpperCase();
+  for (var i = 0; i < FA_FROM.length; i++) if (FA_FROM[i].code === c) return FA_FROM[i].ko;
+  for (var j = 0; j < FA_DEST.length; j++) if (FA_DEST[j].code === c) return FA_DEST[j].ko;
+  var a = flAir(c); return a ? (a.ko || a.city || c) : c;
+}
+function faChObj(k) { for (var i = 0; i < FA_CH.length; i++) if (FA_CH[i].k === k) return FA_CH[i]; return FA_CH[0]; }
+function faChLabel(k) { return faChObj(k).ko; }
+function faD(iso) {
+  var d = new Date(iso || Date.now()); if (isNaN(d.getTime())) return '';
+  var p = function (n) { return String(n).padStart(2, '0'); };
+  return p(d.getMonth() + 1) + '/' + p(d.getDate()) + ' ' + p(d.getHours()) + ':' + p(d.getMinutes());
+}
+function faYMD(d) { var p = function (n) { return String(n).padStart(2, '0'); }; return d.getFullYear() + '-' + p(d.getMonth() + 1) + '-' + p(d.getDate()); }
+function faMineList() { var l = load('fare_alerts', []); return Array.isArray(l) ? l : []; }
+
+function faPaintMineCount() {
+  var n = faMineList().length;
+  var el = $('#faMineN'); if (el) el.textContent = n;
+  var btn = $('#faMineBtn'); if (btn) btn.classList.toggle('has', n > 0);
+}
+
+/* ---- 최저가 워치 ---------------------------------------------------------- */
+function faPaintWatch() {
+  var box = $('#faWatch'); if (!box) return;
+  var cache = load('fare_watch', {}) || {};
+  box.innerHTML = FA_WATCH.map(function (r, i) {
+    var c = cache[r.from + '-' + r.to];
+    var price;
+    if (c && c.price) {
+      price = '<b>' + money(c.price) + '원</b><small>' + (c.trip === 'round' ? '왕복' : '편도') + ' 최저 · ' + faD(c.at) + '</small>';
+    } else if (c && c.none) {
+      price = '<b class="fa-none">없음</b><small>' + faD(c.at) + ' 조회</small>';
+    } else {
+      price = '<b class="fa-none">조회 전</b><small>왕복 최저가</small>';
+    }
+    return '<div class="fa-wr" data-fa-row="' + i + '">' +
+      '<button type="button" class="fa-wr-t" data-faalert="1" data-fa-from="' + r.from + '" data-fa-to="' + r.to + '" title="이 노선 특가 알림 신청">' +
+      '<b>' + esc(faCity(r.from)) + ' → ' + esc(faCity(r.to)) + '</b>' +
+      '<small>' + r.from + '·' + r.to + ' · ' + r.nights + '박 · 🔔 알림</small></button>' +
+      '<div class="fa-wr-p">' + price + '</div>' +
+      '<button type="button" class="fa-wr-b" data-fawatch="' + i + '">' + (c && c.price ? '다시' : '조회') + '</button>' +
+      '</div>';
+  }).join('');
+}
+function faWatchRun(i) {
+  var r = FA_WATCH[i]; if (!r) return;
+  var key = r.from + '-' + r.to;
+  var row = document.querySelector('[data-fa-row="' + i + '"]');
+  if (row && row.dataset.busy === '1') return;
+  if (row) row.dataset.busy = '1';
+  var btn = row ? row.querySelector('.fa-wr-b') : null;
+  if (btn) { btn.disabled = true; btn.textContent = '조회중'; }
+  var d1 = new Date(); d1.setDate(d1.getDate() + 14);
+  var d2 = new Date(); d2.setDate(d2.getDate() + 14 + (r.nights || 3));
+  var dep = faYMD(d1), ret = faYMD(d2);
+  var q = 'departure_id=' + encodeURIComponent(r.from) + '&arrival_id=' + encodeURIComponent(r.to) +
+    '&outbound_date=' + dep + '&return_date=' + ret + '&adults=1&currency=KRW&hl=ko';
+  GW.req('/api/flights?' + q, { method: 'GET' }, 30000).then(function (d) {
+    var rows = (d.best || []).concat(d.other || []), best = 0;
+    for (var k = 0; k < rows.length; k++) {
+      var p = Math.round(Number(rows[k].per_adult || rows[k].price || 0));
+      if (p > 0 && (!best || p < best)) best = p;
+    }
+    var store = load('fare_watch', {}) || {};
+    store[key] = best
+      ? { price: best, trip: 'round', dep: dep, ret: ret, at: new Date().toISOString() }
+      : { price: 0, none: 1, dep: dep, ret: ret, at: new Date().toISOString() };
+    save('fare_watch', store);
+    if (row) delete row.dataset.busy;
+    faPaintWatch();
+  }).catch(function () {
+    if (row) delete row.dataset.busy;
+    if (btn) { btn.disabled = false; btn.textContent = '다시'; }
+    toast('실시간 조회가 잠시 지연되고 있어요. 잠시 뒤 다시 눌러 주세요.');
+  });
+}
+/* 항공권 시트에서 실제로 조회한 값도 워치에 기록 (편도) */
+function faCacheSearch(from, to, rows, date) {
+  if (!from || !to || !rows || !rows.length) return;
+  var best = 0;
+  for (var i = 0; i < rows.length; i++) {
+    var p = Math.round(Number(rows[i].per_adult || rows[i].price || 0));
+    if (p > 0 && (!best || p < best)) best = p;
+  }
+  if (!best) return;
+  var store = load('fare_watch', {}) || {};
+  store[from + '-' + to] = { price: best, trip: 'oneway', dep: date || '', ret: '', at: new Date().toISOString() };
+  save('fare_watch', store);
+  faPaintWatch();
+}
+
+/* ---- 내 알림 목록 --------------------------------------------------------- */
+function faPaintMine() {
+  var box = $('#faMineBox'); if (!box) return;
+  var list = faMineList();
+  if (!list.length) {
+    box.innerHTML = '<div class="fa-mine-h"><b>내 알림</b><span>아직 신청한 알림이 없습니다</span></div>';
+    return;
+  }
+  box.innerHTML = '<div class="fa-mine-h"><b>내 알림</b><span>' + list.length + '건 · 이 기기에 저장됨</span></div>' +
+    list.map(function (r, i) {
+      return '<div class="fa-item"><div class="fa-it"><b>' + esc(faCity(r.from)) + ' → ' + esc(faCity(r.to)) + '</b>' +
+        '<small>' + (r.target ? '목표 왕복 ' + money(r.target) + '원 · ' : '') + faChLabel(r.channel) + ' ' + esc(r.contact) +
+        (r.when ? ' · ' + esc(r.when) : '') + ' · ' + faD(r.at) + ' 신청</small></div>' +
+        '<button type="button" class="fa-del" data-fadel="' + i + '" aria-label="알림 삭제">✕</button></div>';
+    }).join('');
+  var dels = box.querySelectorAll('[data-fadel]');
+  for (var i = 0; i < dels.length; i++) {
+    dels[i].addEventListener('click', function () {
+      var idx = parseInt(this.getAttribute('data-fadel'), 10);
+      var l = faMineList(); l.splice(idx, 1); save('fare_alerts', l);
+      faPaintMine(); faPaintMineCount(); toast('알림을 삭제했습니다.');
+    });
+  }
+}
+
+/* ---- 신청 시트 ------------------------------------------------------------ */
+function faPillOn(sel, btn) {
+  var box = $(sel); if (!box) return;
+  var bs = box.querySelectorAll('button');
+  for (var i = 0; i < bs.length; i++) bs[i].classList.toggle('on', bs[i] === btn);
+}
+function faChLab() {
+  var c = faChObj(FA_S.ch);
+  var lab = $('#faContactLab'); if (lab) lab.textContent = c.lab;
+  var inp = $('#faContact');
+  if (inp) { inp.placeholder = c.ph; if (c.k === 'sms') inp.setAttribute('inputmode', 'tel'); else if (c.k === 'email') inp.setAttribute('inputmode', 'email'); else inp.removeAttribute('inputmode'); }
+}
+function faOpen(pre) {
+  pre = pre || {};
+  FA_S.from = String(pre.from || 'ICN').toUpperCase().slice(0, 3) || 'ICN';
+  FA_S.to = String(pre.to || '').toUpperCase().slice(0, 3);
+  FA_S.ch = 'kakao';
+  var fromPills = FA_FROM.map(function (f) {
+    return '<button type="button" data-fafrom="' + f.code + '"' + (f.code === FA_S.from ? ' class="on"' : '') + '>' + f.ko + ' <em>' + f.code + '</em></button>';
+  }).join('');
+  var destPills = FA_DEST.map(function (d) {
+    return '<button type="button" data-fatod="' + d.code + '"' + (d.code === FA_S.to ? ' class="on"' : '') + '>' + d.ko + '</button>';
+  }).join('');
+  var chPills = FA_CH.map(function (c) {
+    return '<button type="button" data-fach="' + c.k + '"' + (c.k === 'kakao' ? ' class="on"' : '') + '>' + c.ko + '</button>';
+  }).join('');
+  var whenOpts = ['1개월 내', '3개월 내', '6개월 내'].map(function (w) { return '<option value="' + w + '">' + w + '</option>'; }).join('');
+  showSheet(
+    '<button class="close" data-act="close-sheet" aria-label="닫기">✕</button>' +
+    '<div class="body" style="padding-top:20px">' +
+      '<div class="fa-sh-h"><span class="fa-sh-i">🔔</span><div><h3>항공 특가 알림 신청</h3>' +
+      '<p>관심 노선을 등록해 두면 특가가 뜰 때 카카오톡·문자·이메일로 먼저 알려 드립니다.</p></div></div>' +
+      '<form class="form fa-form" id="faForm" style="margin-top:14px">' +
+        '<div><label class="fa-lab">출발 공항</label><div class="fa-pills" id="faFromP">' + fromPills + '</div></div>' +
+        '<div><label class="fa-lab">관심 도착지</label><div class="fa-pills" id="faDestP">' + destPills + '</div>' +
+          '<div class="ap-wrap" style="margin-top:8px"><input id="faTo" class="ap-x" type="text" inputmode="search" autocomplete="off" spellcheck="false" ' +
+          'placeholder="도시·공항·코드 검색 (예: 오사카, 다낭, CDG)" value="' + esc(FA_S.to ? flText(FA_S.to) : '') + '"><div class="ap-list"></div></div></div>' +
+        '<div class="two">' +
+          '<div><label class="fa-lab">목표 왕복가 <em>선택</em></label><div class="fa-money"><input id="faTarget" inputmode="numeric" autocomplete="off" placeholder="예: 250,000"><span>원</span></div>' +
+            '<div class="fa-mini"><button type="button" data-fat="250000">25만</button><button type="button" data-fat="350000">35만</button><button type="button" data-fat="500000">50만</button></div></div>' +
+          '<div><label class="fa-lab">여행 시기 <em>선택</em></label><select id="faWhen"><option value="">정하지 않았어요</option>' + whenOpts + '</select></div>' +
+        '</div>' +
+        '<div><label class="fa-lab" id="faContactLab">' + faChObj('kakao').lab + '</label><div class="fa-pills" id="faChP">' + chPills + '</div>' +
+          '<input id="faContact" style="margin-top:8px" autocomplete="off" placeholder="' + faChObj('kakao').ph + '"></div>' +
+        '<div><label class="fa-lab">이름 <em>선택</em></label><input id="faName" maxlength="40" placeholder="홍길동" autocomplete="name"></div>' +
+        '<button class="btn btn-primary btn-full" type="submit">🔔 특가 알림 신청하기</button>' +
+        '<p class="note" style="margin-top:2px">적어 주신 연락처는 특가 안내에만 씁니다 · <a href="/privacy.html" target="_blank" rel="noopener" style="color:var(--teal-deep);font-weight:700">개인정보처리방침</a></p>' +
+      '</form>' +
+      '<div id="faMineBox"></div>' +
+    '</div>'
+  );
+  var form = $('#faForm');
+  if (form) {
+    form.addEventListener('submit', function (e) { e.preventDefault(); faSubmit(); });
+    form.addEventListener('click', function (e) {
+      var b = e.target.closest ? e.target.closest('button') : null;
+      if (!b || b.type === 'submit') return;
+      var d = b.dataset;
+      if (d.fafrom) { FA_S.from = d.fafrom; faPillOn('#faFromP', b); }
+      else if (d.fatod) { FA_S.to = d.fatod; var ti = $('#faTo'); if (ti) ti.value = flText(d.fatod); faPillOn('#faDestP', b); flCloseAll(); }
+      else if (d.fach) { FA_S.ch = d.fach; faPillOn('#faChP', b); faChLab(); }
+      else if (d.fat) { var t = $('#faTarget'); if (t) t.value = Number(d.fat).toLocaleString('en-US'); }
+    });
+    var tg = $('#faTarget');
+    if (tg) tg.addEventListener('input', function () {
+      var v = tg.value.replace(/[^0-9]/g, '').slice(0, 9);
+      tg.value = v ? Number(v).toLocaleString('en-US') : '';
+    });
+  }
+  faPaintMine();
+  if (pre.mine) {
+    var box = $('#faMineBox'), panel = $('#panel');
+    if (box && panel) setTimeout(function () { panel.scrollTop = Math.max(0, box.offsetTop - 80); }, 60);
+  }
+}
+function faCheckContact(ch, v) {
+  var c = faChObj(ch);
+  if (!v) return c.ko + ' 정보를 적어 주세요 (' + c.ph + ')';
+  if (ch === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)) return '이메일 주소를 다시 확인해 주세요.';
+  if (ch === 'sms' && v.replace(/[^0-9]/g, '').length < 9) return '휴대폰 번호를 다시 확인해 주세요.';
+  return '';
+}
+function faMsg(r) {
+  return '[특가 알림 신청] ' + faCity(r.from) + '(' + r.from + ') → ' + faCity(r.to) + '(' + r.to + ')' +
+    (r.target ? ' · 목표 왕복 ' + money(r.target) + '원' : '') +
+    (r.when ? ' · 희망 시기 ' + r.when : '') +
+    ' · 알림 ' + faChLabel(r.channel) + ' ' + r.contact +
+    (r.name ? ' · ' + r.name : '');
+}
+function faSubmit() {
+  var from = FA_S.from || 'ICN';
+  var to = flResolve(($('#faTo') || {}).value || '', FA_S.to);
+  if (!to) { toast('도착 도시를 고르거나 공항코드 3자리를 입력해 주세요.'); return; }
+  if (to === from) { toast('출발과 도착이 같습니다. 도착 도시를 바꿔 주세요.'); return; }
+  var target = parseInt(String(($('#faTarget') || {}).value || '').replace(/[^0-9]/g, ''), 10) || 0;
+  var when = ($('#faWhen') || {}).value || '';
+  var contact = String(($('#faContact') || {}).value || '').trim().slice(0, 80);
+  var name = String(($('#faName') || {}).value || '').trim().slice(0, 40);
+  var bad = faCheckContact(FA_S.ch, contact);
+  if (bad) { toast(bad); var ci = $('#faContact'); if (ci) ci.focus(); return; }
+  var rec = { id: 'fa' + Date.now().toString(36), from: from, to: to, target: target, when: when, channel: FA_S.ch, contact: contact, name: name, at: new Date().toISOString() };
+  var list = faMineList(); list.unshift(rec); save('fare_alerts', list.slice(0, 20));
+  var payload = {
+    kind: 'fare_alert', product_code: from + '-' + to, name: name || '특가 알림 신청',
+    phone: FA_S.ch === 'sms' ? contact : '', email: FA_S.ch === 'email' ? contact : '',
+    message: faMsg(rec), lang: (typeof lang !== 'undefined' ? lang : 'ko'), status: 'new', site: 'mantoman'
+  };
+  var mail = 'mailto:memberstour@kakao.com?subject=' + encodeURIComponent('[특가 알림] ' + faCity(from) + '→' + faCity(to)) +
+    '&body=' + encodeURIComponent(faMsg(rec));
+  faDone(rec, mail);
+  faPaintMine(); faPaintMineCount();
+  toast('🔔 특가 알림을 신청했습니다.');
+  if (sbOn()) {
+    sbFetch('inquiries', { method: 'POST', body: payload, headers: { 'Prefer': 'return=minimal' } })
+      .then(function () { var n = $('#faNet'); if (n) n.textContent = '담당자 접수 완료 · 노선 확인 후 연락드립니다'; })
+      .catch(function () { var n = $('#faNet'); if (n) n.textContent = '지금은 이 기기에만 저장됐습니다 — 아래 ‘메일로 사본 보내기’를 눌러 주세요'; });
+  }
+}
+function faDone(rec, mail) {
+  var form = $('#faForm'); if (!form || !form.parentNode) return;
+  form.hidden = true;
+  var old = $('#faOk'); if (old && old.parentNode) old.parentNode.removeChild(old);
+  var box = document.createElement('div');
+  box.className = 'fa-ok'; box.id = 'faOk';
+  box.innerHTML = '<b>🔔 특가 알림을 신청했어요</b>' +
+    '<p>' + esc(faCity(rec.from)) + ' → ' + esc(faCity(rec.to)) +
+      (rec.target ? ' · 목표 왕복 ' + money(rec.target) + '원' : '') + ' · ' + faChLabel(rec.channel) + ' ' + esc(rec.contact) + '</p>' +
+    '<p>특가가 뜨면 이 연락처로 먼저 알려 드립니다. 담당자가 노선과 시기를 함께 확인합니다.</p>' +
+    '<span class="fa-net" id="faNet">' + (sbOn() ? '담당자에게 전달하는 중…' : '이 기기에 저장했습니다') + '</span>' +
+    '<div class="fa-ok-btns">' +
+      '<a class="btn btn-line" href="' + esc(mail) + '">메일로 사본 보내기</a>' +
+      '<button type="button" class="btn btn-line" id="faAgain">하나 더 신청</button>' +
+      '<button type="button" class="btn btn-line" data-act="close-sheet">닫기</button>' +
+    '</div>';
+  form.parentNode.insertBefore(box, form);
+  var again = $('#faAgain');
+  if (again) again.addEventListener('click', function () { faOpen({ from: rec.from, to: rec.to }); });
+  var panel = $('#panel');
+  if (panel) setTimeout(function () { panel.scrollTop = 0; }, 60);
+}
+function faInit() {
+  faPaintWatch();
+  faPaintMineCount();
+  document.addEventListener('click', function (e) {
+    if (!e.target || !e.target.closest) return;
+    var w = e.target.closest('[data-fawatch]');
+    if (w) { e.preventDefault(); faWatchRun(parseInt(w.getAttribute('data-fawatch'), 10)); return; }
+    var a = e.target.closest('[data-faalert]');
+    if (a) {
+      e.preventDefault();
+      faOpen({ from: a.getAttribute('data-fa-from') || 'ICN', to: a.getAttribute('data-fa-to') || '' });
+    }
+  });
+}
+
 boot();
+faInit();
 </script>
 <script defer src="https://tpembars.com/NjA1ODYw.js?t=605860"></script>
 <script defer src="keyring/pass.js?v=20261204c"></script>
@@ -2913,6 +3355,7 @@ boot();
       setTimeout(function () {
         var hit = null;
         if (kind === 'flights') hit = document.querySelector('#channelsGrid [data-act="flights"]');
+        else if (kind === 'farealert') hit = document.querySelector('#fareAlert [data-act="fare-alert"]');
         else if (kind === 'mkmart') hit = document.querySelector('#channelsGrid [data-act="mkmart"]');
         else if (kind === 'mybookings') hit = document.querySelector('[data-act="mybookings"]');
         else if (kind === 'inquiry') hit = document.querySelector('[data-act="inquiry"]');

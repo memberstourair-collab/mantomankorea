@@ -722,11 +722,12 @@ html.mmmn-lock,html.mmmn-lock body{overflow:hidden!important}
 .fa-pills button.on{background:linear-gradient(160deg,#F9EDC4 0%,#E4C86E 55%,#CBA435 100%);color:var(--cg-ink);border-color:transparent;
   box-shadow:inset 0 1px 0 rgba(255,255,255,.6),0 8px 16px -12px rgba(176,134,26,.85)}
 .fa-pills button.on em{color:#6B4F0B}
-.fa-money{position:relative}
-.fa-money input{width:100%;height:44px;border:1px solid var(--line);border-radius:12px;padding:0 34px 0 12px;font-size:14px;background:#fff;color:var(--ink)}
+.fa-money{position:relative}.fa-money input{width:100%;height:44px;border:1px solid var(--line);border-radius:12px;padding:0 34px 0 12px;font-size:14px;background:#fff;color:var(--ink)}
 .fa-money span{position:absolute;right:12px;top:50%;transform:translateY(-50%);font-size:12px;font-weight:700;color:var(--muted)}
 .fa-mini{display:flex;gap:5px;margin-top:6px}
 .fa-mini button{flex:1 1 0;height:28px;border-radius:9px;border:1px solid var(--cg-line);background:#FFFDF6;color:#7E5F0F;font-size:11px;font-weight:800}
+.fa-res{display:block;margin-top:5px;font-size:10.5px;line-height:1.45;font-weight:700;color:var(--teal-deep)}
+.fa-res.bad{color:#B4413A}
 .fa-ok{margin:14px 0 0;padding:14px;border-radius:16px;border:1px solid var(--cg-line);background:linear-gradient(160deg,#FFFDF7,#FCF3DC)}
 .fa-ok b{display:block;font-size:14.5px;color:#6B4F0B;letter-spacing:-.02em}
 .fa-ok p{margin:5px 0 0;font-size:11.5px;line-height:1.55;color:#5C4B22;word-break:keep-all}
@@ -3088,6 +3089,26 @@ function faChLab() {
   var inp = $('#faContact');
   if (inp) { inp.placeholder = c.ph; if (c.k === 'sms') inp.setAttribute('inputmode', 'tel'); else if (c.k === 'email') inp.setAttribute('inputmode', 'email'); else inp.removeAttribute('inputmode'); }
 }
+function faDestFromText(raw) {
+  var t = String(raw || '').trim();
+  if (!t) return '';
+  var m = /\(([A-Za-z]{3})\)\s*$/.exec(t);
+  var code = m ? m[1].toUpperCase() : (/^[A-Za-z]{3}$/.test(t) ? t.toUpperCase() : '');
+  if (code) return flAir(code) ? code : '';
+  for (var i = 0; i < FA_DEST.length; i++) if (FA_DEST[i].ko === t) return FA_DEST[i].code;
+  var hit = flFind(t);
+  return hit.length ? hit[0].code : '';
+}
+function faResolveHint() {
+  var el = $('#faRes'); if (!el) return;
+  var raw = String(($('#faTo') || {}).value || '').trim();
+  if (!raw) { el.className = 'fa-res'; el.textContent = '도시명 · 공항명 · 3자리 공항코드 아무거나 좋아요.'; return; }
+  var code = faDestFromText(raw);
+  if (!code) { el.className = 'fa-res bad'; el.textContent = '일치하는 도시가 없어요 — 위에서 도시를 고르거나 3자리 공항코드를 적어 주세요.'; return; }
+  var a = flAir(code);
+  el.className = 'fa-res';
+  el.textContent = '→ ' + faCity(code) + (a && a.ap ? ' ' + a.ap : '') + ' (' + code + ') 로 알림을 받습니다.';
+}
 function faOpen(pre) {
   pre = pre || {};
   FA_S.from = String(pre.from || 'ICN').toUpperCase().slice(0, 3) || 'ICN';
@@ -3111,9 +3132,9 @@ function faOpen(pre) {
       '<form class="form fa-form" id="faForm" style="margin-top:14px">' +
         '<div><label class="fa-lab">출발 공항</label><div class="fa-pills" id="faFromP">' + fromPills + '</div></div>' +
         '<div><label class="fa-lab">관심 도착지</label><div class="fa-pills" id="faDestP">' + destPills + '</div>' +
-          '<div class="ap-wrap" style="margin-top:8px"><input id="faTo" class="ap-x" type="text" inputmode="search" autocomplete="off" spellcheck="false" ' +
-          'placeholder="도시·공항·코드 검색 (예: 오사카, 다낭, CDG)" value="' + esc(FA_S.to ? flText(FA_S.to) : '') + '"><div class="ap-list"></div></div></div>' +
-        '<div class="two">' +
+          '<input id="faTo" style="margin-top:8px" type="text" autocomplete="off" spellcheck="false" ' +
+          'placeholder="도시·공항·코드 검색 (예: 오사카, 다낭, CDG)" value="' + esc(FA_S.to ? faCity(FA_S.to) + ' (' + FA_S.to + ')' : '') + '">' +
+          '<small class="fa-res" id="faRes"></small></div>' +        '<div class="two">' +
           '<div><label class="fa-lab">목표 왕복가 <em>선택</em></label><div class="fa-money"><input id="faTarget" inputmode="numeric" autocomplete="off" placeholder="예: 250,000"><span>원</span></div>' +
             '<div class="fa-mini"><button type="button" data-fat="250000">25만</button><button type="button" data-fat="350000">35만</button><button type="button" data-fat="500000">50만</button></div></div>' +
           '<div><label class="fa-lab">여행 시기 <em>선택</em></label><select id="faWhen"><option value="">정하지 않았어요</option>' + whenOpts + '</select></div>' +
@@ -3135,7 +3156,7 @@ function faOpen(pre) {
       if (!b || b.type === 'submit') return;
       var d = b.dataset;
       if (d.fafrom) { FA_S.from = d.fafrom; faPillOn('#faFromP', b); }
-      else if (d.fatod) { FA_S.to = d.fatod; var ti = $('#faTo'); if (ti) ti.value = flText(d.fatod); faPillOn('#faDestP', b); flCloseAll(); }
+      else if (d.fatod) { FA_S.to = d.fatod; var ti = $('#faTo'); if (ti) ti.value = faCity(d.fatod) + ' (' + d.fatod + ')'; faPillOn('#faDestP', b); faResolveHint(); }
       else if (d.fach) { FA_S.ch = d.fach; faPillOn('#faChP', b); faChLab(); }
       else if (d.fat) { var t = $('#faTarget'); if (t) t.value = Number(d.fat).toLocaleString('en-US'); }
     });
@@ -3144,6 +3165,14 @@ function faOpen(pre) {
       var v = tg.value.replace(/[^0-9]/g, '').slice(0, 9);
       tg.value = v ? Number(v).toLocaleString('en-US') : '';
     });
+    var tid = $('#faTo');
+    if (tid) tid.addEventListener('input', function () {
+      FA_S.to = '';
+      var dp = $('#faDestP');
+      if (dp) { var bs = dp.querySelectorAll('button'); for (var k = 0; k < bs.length; k++) bs[k].classList.remove('on'); }
+      faResolveHint();
+    });
+    faResolveHint();
   }
   faPaintMine();
   if (pre.mine) {
@@ -3167,7 +3196,7 @@ function faMsg(r) {
 }
 function faSubmit() {
   var from = FA_S.from || 'ICN';
-  var to = flResolve(($('#faTo') || {}).value || '', FA_S.to);
+  var to = faDestFromText(($('#faTo') || {}).value || '') || FA_S.to;
   if (!to) { toast('도착 도시를 고르거나 공항코드 3자리를 입력해 주세요.'); return; }
   if (to === from) { toast('출발과 도착이 같습니다. 도착 도시를 바꿔 주세요.'); return; }
   var target = parseInt(String(($('#faTarget') || {}).value || '').replace(/[^0-9]/g, ''), 10) || 0;

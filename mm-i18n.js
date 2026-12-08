@@ -1,0 +1,312 @@
+/* ============================================================================
+   MAN TO MAN KOREA — 12개 국어 UI 엔진 (2026-12-08)
+
+   · 한국어 화면을 원문으로 두고, 고른 언어에 맞춰 화면의 한국어 문구를 바꿔 줍니다.
+   · 사전: mm-i18n-data.js (window.MM_I18N_DATA)
+   · 상품 이름·요약은 기존 사이트 로직이 영어 필드로 보여 주고(ko/en 폴백),
+     메뉴·버튼·안내문·폼 라벨은 이 엔진이 12개 국어로 바꿉니다.
+   · 아랍어는 RTL(dir=rtl), 나머지 11개 국어는 LTR로 복원합니다.
+   ========================================================================== */
+(function () {
+  'use strict';
+  if (window.MM_I18N && window.MM_I18N.v === '20261208a') return;
+
+  var LANGS = [
+    { code: 'ko', label: '한국어', short: 'KO', locale: 'ko-KR' },
+    { code: 'en', label: 'English', short: 'EN', locale: 'en-US' },
+    { code: 'zh', label: '中文', short: 'ZH', locale: 'zh-CN' },
+    { code: 'zh-TW', label: '繁體中文', short: 'TW', locale: 'zh-TW' },
+    { code: 'ja', label: '日本語', short: 'JA', locale: 'ja-JP' },
+    { code: 'ru', label: 'Русский', short: 'RU', locale: 'ru-RU' },
+    { code: 'es', label: 'Español', short: 'ES', locale: 'es-ES' },
+    { code: 'vi', label: 'Tiếng Việt', short: 'VI', locale: 'vi-VN' },
+    { code: 'th', label: 'ไทย', short: 'TH', locale: 'th-TH' },
+    { code: 'id', label: 'Bahasa Indonesia', short: 'ID', locale: 'id-ID' },
+    { code: 'fr', label: 'Français', short: 'FR', locale: 'fr-FR' },
+    { code: 'ar', label: 'العربية', short: 'AR', locale: 'ar-SA' }
+  ];
+  var D = window.MM_I18N_DATA || {};
+  var HANGUL = /[가-힣]/;
+  var ATTRS = ['placeholder', 'aria-label', 'title', 'alt'];
+  var lang = 'ko';
+  var applying = false;
+  var ORIG_TEXT = new WeakMap();      // text node -> original korean text
+  var ORIG_ATTR = new WeakMap();      // element -> {attr: original}
+  var timer = null;
+
+  function norm(s) { return String(s).replace(/\s+/g, ' ').trim(); }
+  function langOf(code) { for (var i = 0; i < LANGS.length; i++) if (LANGS[i].code === code) return LANGS[i]; return LANGS[0]; }
+
+  /* ---- 숫자가 붙는 문구 규칙 ------------------------------------------------
+     사전에 담기 어려운 "전체 상품 19개", "최소 4명 출발", "10일 · 8박" 같은 조합 */
+  var RULES = [
+    { re: /^최소\s*(\d+)\s*명 출발$/, t: {
+      en: 'Min {n} pax', zh: '最少 {n} 人成行', 'zh-TW': '最少 {n} 人成行', ja: '最少催行 {n} 名', ru: 'Мин. {n} чел.',
+      es: 'Mín. {n} pers.', vi: 'Tối thiểu {n} khách', th: 'ขั้นต่ำ {n} ท่าน', id: 'Min. {n} orang',
+      fr: 'Dès {n} pers.', ar: 'الحد الأدنى {n} مسافر' } },
+    { re: /^전체 상품\s*([\d,]+)\s*개\s*·\s*실제 확정 요금은 상담에서 안내합니다\.$/, t: {
+      en: '{n} products · final price confirmed by our staff', zh: '共 {n} 个产品 · 最终价格由专员确认',
+      'zh-TW': '共 {n} 個產品 · 最終價格由專員確認', ja: '全 {n} 商品 · 確定料金は担当者がご案内します',
+      ru: 'Всего {n} · окончательную цену подтверждает наш сотрудник', es: '{n} productos · precio final confirmado por nuestro equipo',
+      vi: '{n} sản phẩm · giá cuối cùng do nhân viên xác nhận', th: '{n} สินค้า · ยืนยันราคาสุดท้ายโดยเจ้าหน้าที่',
+      id: '{n} produk · harga akhir dikonfirmasi staf kami', fr: '{n} produits · prix final confirmé par notre équipe',
+      ar: '{n} منتج · يؤكد فريقنا السعر النهائي' } },
+    { re: /^(\d+)\s*일\s*·\s*(\d+)\s*박$/, t: {
+      en: '{d} days · {n} nights', zh: '{d} 天 · {n} 晚', 'zh-TW': '{d} 天 · {n} 晚', ja: '{d}日 · {n}泊', ru: '{d} дн. · {n} ноч.',
+      es: '{d} días · {n} noches', vi: '{d} ngày · {n} đêm', th: '{d} วัน · {n} คืน', id: '{d} hari · {n} malam',
+      fr: '{d} jours · {n} nuits', ar: '{d} يوم · {n} ليلة' } },
+    { re: /^(\d+)\s*일$/, t: {
+      en: '{n} days', zh: '{n} 天', 'zh-TW': '{n} 天', ja: '{n}日', ru: '{n} дн.', es: '{n} días',
+      vi: '{n} ngày', th: '{n} วัน', id: '{n} hari', fr: '{n} jours', ar: '{n} يوم' } },
+    { re: /^(\d+)\s*박$/, t: {
+      en: '{n} nights', zh: '{n} 晚', 'zh-TW': '{n} 晚', ja: '{n}泊', ru: '{n} ноч.', es: '{n} noches',
+      vi: '{n} đêm', th: '{n} คืน', id: '{n} malam', fr: '{n} nuits', ar: '{n} ليلة' } },
+    { re: /^(\d+)\s*명$/, t: {
+      en: '{n} pax', zh: '{n} 人', 'zh-TW': '{n} 人', ja: '{n}名', ru: '{n} чел.', es: '{n} pers.',
+      vi: '{n} khách', th: '{n} ท่าน', id: '{n} orang', fr: '{n} pers.', ar: '{n} مسافر' } },
+    { re: /^(\d+)\s*개$/, t: {
+      en: '{n}', zh: '{n} 个', 'zh-TW': '{n} 個', ja: '{n}件', ru: '{n}', es: '{n}',
+      vi: '{n}', th: '{n} รายการ', id: '{n}', fr: '{n}', ar: '{n}' } },
+    { re: /^(\d+)\s*건$/, t: {
+      en: '{n}', zh: '{n} 件', 'zh-TW': '{n} 件', ja: '{n}件', ru: '{n}', es: '{n}',
+      vi: '{n}', th: '{n} รายการ', id: '{n}', fr: '{n}', ar: '{n}' } },
+    { re: /^(\d+)\s*만$/, f: function (m) { return '₩' + (parseInt(m[1], 10) * 10000).toLocaleString('en-US'); } }
+  ];
+
+  function translate(text) {
+    if (lang === 'ko') return null;
+    var key = norm(text);
+    if (!key) return null;
+    var row = D[key];
+    if (row && row[lang]) return row[lang];
+    // "상품명 · 담당자가 확인 후 연락드립니다."
+    var m2 = /^(.+?)\s*·\s*담당자가 확인 후 연락드립니다\.$/.exec(key);
+    if (m2) {
+      var r2 = D['담당자가 확인 후 연락드립니다.'];
+      if (r2 && r2[lang]) return m2[1] + ' · ' + r2[lang];
+    }
+    // "지역 · MTA-OB-GZ5" 처럼 지역명 + 상품코드
+    var m = /^(.+?)\s*·\s*(MTA-[A-Z0-9-]+)$/.exec(key);
+    if (m) {
+      var r = D[norm(m[1])];
+      if (r && r[lang]) return r[lang] + ' · ' + m[2];
+    }
+    for (var i = 0; i < RULES.length; i++) {
+      var rule = RULES[i];
+      var mm = rule.re.exec(key);
+      if (!mm) continue;
+      if (rule.f) return rule.f(mm);
+      var tpl = rule.t[lang];
+      if (!tpl) return null;
+      return tpl.replace(/\{n\}/g, mm[1] || '').replace(/\{d\}/g, mm[1] || '');
+    }
+    return null;
+  }
+
+  function setText(node, value) {
+    var raw = node.nodeValue;
+    var lead = (raw.match(/^\s*/) || [''])[0];
+    var trail = (raw.match(/\s*$/) || [''])[0];
+    var next = lead + value + trail;
+    if (next !== raw) node.nodeValue = next;
+  }
+
+  function applyText(node) {
+    var raw = node.nodeValue;
+    if (raw == null || !raw) return;
+    var saved = ORIG_TEXT.get(node);
+    if (lang === 'ko') {
+      if (saved != null && node.nodeValue !== saved) node.nodeValue = saved;
+      return;
+    }
+    /* 언어를 바꿔도 원문(한국어)을 기준으로 다시 번역한다 */
+    var base = (saved != null) ? saved : raw;
+    if (saved != null && node.nodeValue !== saved) node.nodeValue = saved;
+    if (!HANGUL.test(base)) return;
+    var out = translate(base);
+    if (out == null) return;
+    if (saved == null) ORIG_TEXT.set(node, raw);
+    setText(node, out);
+  }
+
+  function applyAttrs(el) {
+    var saved = ORIG_ATTR.get(el);
+    for (var i = 0; i < ATTRS.length; i++) {
+      var a = ATTRS[i];
+      var v = el.getAttribute && el.getAttribute(a);
+      if (v == null || !v) continue;
+      var base = (saved && saved[a] != null) ? saved[a] : v;
+      if (lang === 'ko') {
+        if (saved && saved[a] != null && v !== base) el.setAttribute(a, base);
+        continue;
+      }
+      if (saved && saved[a] != null && v !== base) el.setAttribute(a, base);
+      var out = translate(base);
+      if (out == null) continue;
+      if (!saved) { saved = {}; ORIG_ATTR.set(el, saved); }
+      if (saved[a] == null) saved[a] = base;
+      el.setAttribute(a, out);
+    }
+  }
+
+  function walk(root) {
+    if (!root) return;
+    if (root.nodeType === 3) { applyText(root); return; }
+    if (root.nodeType !== 1 && root.nodeType !== 9) return;
+    if (root.nodeType === 1) applyAttrs(root);
+    var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT | NodeFilter.SHOW_ELEMENT, null, false);
+    var n;
+    while ((n = walker.nextNode())) {
+      if (n.nodeType === 3) {
+        if (n.parentElement && /^(SCRIPT|STYLE|TEXTAREA)$/.test(n.parentElement.tagName)) continue;
+        applyText(n);
+      } else if (n.nodeType === 1) {
+        applyAttrs(n);
+      }
+    }
+  }
+
+  function applyAll() {
+    if (applying) return;
+    applying = true;
+    try {
+      var de = document.documentElement;
+      de.lang = langOf(lang).locale;
+      de.dir = (lang === 'ar') ? 'rtl' : 'ltr';
+      // 제목
+      var t = document.title;
+      if (lang === 'ko') {
+        if (titleOrig && document.title !== titleOrig) document.title = titleOrig;
+      } else {
+        if (titleOrig == null) titleOrig = document.title;
+        var tt = translate(titleOrig);
+        if (tt) document.title = tt;
+      }
+      walk(document.body);
+      paintMenu();
+    } finally {
+      applying = false;
+    }
+  }
+  var titleOrig = null;
+
+  function schedule(ms) {
+    if (timer) clearTimeout(timer);
+    timer = setTimeout(function () { timer = null; applyAll(); }, ms == null ? 60 : ms);
+  }
+
+  /* ---- 헤더 언어 메뉴 ------------------------------------------------------ */
+  function paintMenu() {
+    var menu = document.getElementById('mmLangMenu');
+    var label = document.getElementById('mmLangLabel');
+    var cur = langOf(lang);
+    if (label) label.textContent = cur.short;
+    if (!menu) return;
+    if (!menu.children.length) {
+      menu.innerHTML = LANGS.map(function (l) {
+        return '<button type="button" role="menuitem" data-lang="' + l.code + '">' +
+          '<span>' + l.label + '</span><span class="code">' + l.short + '</span></button>';
+      }).join('');
+    }
+    Array.prototype.forEach.call(menu.querySelectorAll('button'), function (b) {
+      b.classList.toggle('on', b.getAttribute('data-lang') === lang);
+      b.setAttribute('aria-checked', b.getAttribute('data-lang') === lang ? 'true' : 'false');
+    });
+  }
+
+  function setLang(code, opts) {
+    if (!langOf(code) || (LANGS.map(function (l) { return l.code; }).indexOf(code) < 0)) code = 'ko';
+    lang = code;
+    try { localStorage.setItem('mm_lang', code); } catch (e) { /* private mode */ }
+    applyAll();
+    if (!opts || !opts.silent) {
+      // 사이트 자체 setLang이 다시 그리는 화면까지 따라가기 위해 한 번 더
+      setTimeout(applyAll, 120);
+      setTimeout(applyAll, 480);
+    }
+  }
+
+  function openMenu() {
+    var menu = document.getElementById('mmLangMenu');
+    var btn = document.getElementById('mmLangBtn');
+    if (!menu || !btn) return;
+    menu.classList.add('open');
+    btn.setAttribute('aria-expanded', 'true');
+    paintMenu();
+    var r = btn.getBoundingClientRect();
+    var vw = window.innerWidth, vh = window.innerHeight;
+    var w = Math.min(vw - 16, 392);
+    var left = (lang === 'ar') ? Math.min(Math.max(8, r.left), vw - w - 8)
+                               : Math.min(Math.max(8, r.right - w), vw - w - 8);
+    var h = menu.scrollHeight || 320;
+    var top = r.bottom + 8;
+    if (top + h > vh - 8) top = Math.max(8, r.top - 8 - Math.min(h, vh - 24));
+    menu.style.position = 'fixed';
+    menu.style.width = w + 'px';
+    menu.style.left = left + 'px';
+    menu.style.right = 'auto';
+    menu.style.top = top + 'px';
+    menu.style.maxHeight = Math.min(vh - top - 8, 480) + 'px';
+  }
+
+  function closeMenu() {
+    var menu = document.getElementById('mmLangMenu');
+    var btn = document.getElementById('mmLangBtn');
+    if (menu) menu.classList.remove('open');
+    if (btn) btn.setAttribute('aria-expanded', 'false');
+  }
+
+  document.addEventListener('click', function (e) {
+    var el = e.target && e.target.closest ? e.target.closest('[data-lang], #mmLangBtn') : null;
+    if (el && el.id === 'mmLangBtn') {
+      var menu = document.getElementById('mmLangMenu');
+      if (!menu) return;
+      if (menu.classList.contains('open')) closeMenu(); else openMenu();
+      return;
+    }
+    if (el && el.getAttribute('data-lang')) {
+      var code = el.getAttribute('data-lang');
+      closeMenu();
+      // 사이트의 setLang이 먼저 실행되도록 한 박자 뒤에 적용
+      setTimeout(function () { setLang(code); }, 0);
+      return;
+    }
+    if (!e.target.closest || !e.target.closest('#mmLangMenu, #mmLangBtn')) closeMenu();
+  }, true);
+
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeMenu(); });
+  window.addEventListener('resize', function () {
+    var m = document.getElementById('mmLangMenu');
+    if (m && m.classList.contains('open')) openMenu();
+  });
+
+  /* ---- 처음 열 때 / 동적으로 그려지는 화면 --------------------------------- */
+  function boot() {
+    var saved = 'ko';
+    try { saved = localStorage.getItem('mm_lang') || 'ko'; } catch (e) { }
+    lang = saved;
+    if (lang !== 'ko') {
+      applyAll();
+      schedule(400);
+      schedule(1200);
+      schedule(2500);
+    } else {
+      paintMenu();
+    }
+    try {
+      new MutationObserver(function () { if (!applying) schedule(80); })
+        .observe(document.body, { childList: true, subtree: true });
+    } catch (e) { }
+  }
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
+  else boot();
+
+  window.MM_I18N = {
+    v: '20261208a',
+    langs: LANGS,
+    lang: function () { return lang; },
+    set: setLang,
+    apply: applyAll
+  };
+})();

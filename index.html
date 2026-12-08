@@ -390,6 +390,40 @@ ul.list li:before{content:"";position:absolute;left:2px;top:8px;width:5px;height
   .lang button{white-space:nowrap;padding:0 9px;font-size:12px}
   .top-actions .ghost{white-space:nowrap;padding:0 10px;font-size:12.5px}
 }
+
+
+
+/* ===== 12개 국어 선택 (2026-12-08) ===== */
+.lang{position:relative;border:0;background:none;overflow:visible}
+.topbar .brand{min-width:0;flex:0 1 auto;overflow:hidden}
+.topbar .brand b,.topbar .brand span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;display:block}
+.topbar .top-actions{flex:0 0 auto}
+.top-actions .ghost{max-width:36vw;overflow:hidden;text-overflow:ellipsis}
+.tabbar .tab{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:10px;padding:6px 2px}
+.tabbar .tab span{font-size:15px;line-height:1.1}
+.lang-btn{display:inline-flex;align-items:center;gap:5px;height:34px;padding:0 10px;border-radius:999px;background:#fff;border:1px solid var(--line);color:var(--ink);font-size:12px;font-weight:800;letter-spacing:.02em}
+.lang-btn svg{width:15px;height:15px;color:var(--teal)}
+.lang-menu{display:none;position:absolute;top:calc(100% + 8px);right:0;z-index:70;grid-template-columns:1fr 1fr;gap:2px;
+  width:min(94vw,392px);max-width:calc(100vw - 16px);max-height:min(70vh,480px);overflow-y:auto;overscroll-behavior:contain;
+  background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:0 18px 40px rgba(10,90,88,.18);padding:8px}
+.lang-menu.open{display:grid}
+.lang-menu button{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:40px;padding:8px 10px;border-radius:10px;font-size:13.5px;font-weight:700;color:var(--ink);text-align:left}
+.lang-menu button span:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lang-menu button .code{flex:0 0 auto;font-size:10.5px;font-weight:800;color:var(--muted);letter-spacing:.06em}
+.lang-menu button:hover{background:#F1FAF8}
+.lang-menu button.on{background:var(--teal-soft);color:var(--teal-deep)}
+@media (max-width:420px){
+  .lang-menu{right:auto;left:0;width:calc(100vw - 16px)}
+  .lang-menu button{min-height:38px;font-size:13px;padding:7px 9px}
+}
+/* ===== 아랍어 RTL ===== */
+html[dir="rtl"] body{direction:rtl}
+html[dir="rtl"] .lang-menu{right:auto;left:0}
+html[dir="rtl"] input,html[dir="rtl"] textarea,html[dir="rtl"] select{text-align:right}
+html[dir="rtl"] .more,html[dir="rtl"] .sec-h .more{margin-left:0;margin-right:auto}
+html[dir="rtl"] .card .cta,html[dir="rtl"] .btn .ar{transform:scaleX(-1)}
+html[dir="rtl"] .quick button,html[dir="rtl"] .chips button{direction:rtl}
+
 </style>
 <style id="mm-menu-style">
 /* ================= ☰ 메뉴 (2026-12-06) — self-contained ================= */
@@ -760,8 +794,11 @@ html.mmmn-lock,html.mmmn-lock body{overflow:hidden!important}
     </a>
     <div class="top-actions">
       <div class="lang" role="group" aria-label="Language">
-        <button data-lang="ko" class="on">한국어</button>
-        <button data-lang="en">EN</button>
+        <button type="button" class="lang-btn" id="mmLangBtn" aria-haspopup="true" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 2.5 15.4 0 18M12 3c-2.5 2.6-2.5 15.4 0 18"/></svg>
+          <span id="mmLangLabel">KO</span>
+        </button>
+        <div class="lang-menu" id="mmLangMenu" role="menu" aria-label="Language"></div>
       </div>
       <button class="ghost" data-act="mybookings">내 예약</button>
       <!-- ===== ☰ 메뉴 — every section of this site in one place (2026-12-06) ===== -->
@@ -801,7 +838,7 @@ html.mmmn-lock,html.mmmn-lock body{overflow:hidden!important}
         </div>
 
         <div class="trust">
-          <div><b>7개 국어</b> 응대</div>
+          <div><b>12개 국어</b> 응대</div>
           <div><b>24시간</b> 카톡 상담</div>
           <div><b>실시간</b> 항공·호텔</div>
           <div><b>안전</b> 예약·환불 규정</div>
@@ -867,7 +904,7 @@ html.mmmn-lock,html.mmmn-lock body{overflow:hidden!important}
   <section class="sec" id="talk">
     <div class="wrap">
       <div class="sec-h">
-        <div><h2 data-i18n="tk.title">맨투맨 여행 톡</h2><p data-i18n="tk.sub">여행자와 현지 담당자가 7개 국어로 이야기해요</p></div>
+        <div><h2 data-i18n="tk.title">맨투맨 여행 톡</h2><p data-i18n="tk.sub">여행자와 현지 담당자가 12개 국어로 이야기해요</p></div>
         <span class="more" id="talkState">연결 중…</span>
       </div>
       <div class="talk">
@@ -935,7 +972,7 @@ html.mmmn-lock,html.mmmn-lock body{overflow:hidden!important}
       <h4>여행 상품</h4>
       <a class="mmmn-i" href="#products" data-mmmn-go="#products"><span class="ic">🧳</span><span class="tx"><b>상품 둘러보기</b><small>국내 · 일본 · 베트남 · 태국 · 유럽 · 골프</small></span><span class="go">›</span></a>
       <a class="mmmn-i" href="#channels" data-mmmn-go="#channels"><span class="ic">🧭</span><span class="tx"><b>한 번에 예약</b><small>항공 · 호텔 · 입장권 · 단체</small></span><span class="go">›</span></a>
-      <a class="mmmn-i" href="#talk" data-mmmn-go="#talk"><span class="ic">💬</span><span class="tx"><b>여행 라운지 톡</b><small>현지 담당자와 7개 국어 상담</small></span><span class="go">›</span></a>
+      <a class="mmmn-i" href="#talk" data-mmmn-go="#talk"><span class="ic">💬</span><span class="tx"><b>여행 라운지 톡</b><small>현지 담당자와 12개 국어 상담</small></span><span class="go">›</span></a>
       <button type="button" class="mmmn-i" data-mmmn-act="inquiry"><span class="ic">📝</span><span class="tx"><b>단체 · 맞춤 문의</b><small>기업 · 골프 · 성지순례 · 학생단체</small></span><span class="go">›</span></button>
     </div>
     <div class="mmmn-g">
@@ -1045,7 +1082,7 @@ html.mmmn-lock,html.mmmn-lock body{overflow:hidden!important}
   <button class="genie-fab" id="genieFab" aria-controls="geniePanel" aria-expanded="false" aria-label="지니 AI 상담"><span>🤖</span><b>지니 AI</b></button>
   <section class="genie-panel" id="geniePanel" aria-hidden="true">
     <header>
-      <div class="g-h"><b>지니 AI</b><small>상품 추천 · 일정 상담 · 7개 국어</small></div>
+      <div class="g-h"><b>지니 AI</b><small>상품 추천 · 일정 상담 · 12개 국어</small></div>
       <select id="genieLang" aria-label="언어">
         <option value="ko">한국어</option><option value="en">EN</option><option value="zh">中文</option>
         <option value="ja">日本語</option><option value="ru">RU</option><option value="es">ES</option><option value="vi">VI</option>
@@ -1273,7 +1310,7 @@ function isDomestic(p) { return p.region === 'korea' || p.region === 'jeju'; }
 function isFood(p) { return themeOf(p) === 'food'; }
 var L = {
   ko:{'ch.title':'여행 폴더 8개','ch.sub':'한 번 누르면 바로 열립니다 — 상품부터 항공·호텔·지도·쇼핑·AI 상담까지','pr.title':'지금 인기 있는 여행','pr.sub':'1인 기준 판매가 · 출발일과 인원에 따라 달라질 수 있어요',
-      'tk.title':'맨투맨 여행 톡','tk.sub':'여행자와 현지 담당자가 7개 국어로 이야기해요',
+      'tk.title':'맨투맨 여행 톡','tk.sub':'여행자와 현지 담당자가 12개 국어로 이야기해요',
       'book':'예약 문의','from':'1인 기준','days':'{d}일','noRes':'해당 지역 상품이 곧 올라옵니다. 문의 주시면 맞춰 드려요.','f.open':'열기','all':'전체 상품 {n}개'},
   en:{'ch.title':'Eight travel folders','ch.sub':'One tap opens it — tours, flights, hotels, map, shopping and AI help','pr.title':'Popular right now','pr.sub':'Per-person selling price. Final price depends on date and party size',
       'tk.title':'MAN TO MAN Travel Talk','tk.sub':'Travellers and local staff, seven languages',
@@ -1490,7 +1527,7 @@ function filtered() {
 }
 
 function cardHTML(p) {
-  var name = lang === 'en' && p.en ? p.en : p.ko;
+  var name = lang !== 'ko' && p.en ? p.en : p.ko;
   return '<article class="card" data-code="' + esc(p.code) + '">' +
     '<div class="ph"><img loading="lazy" src="' + esc(p.photo || 'images/outbound-danang.webp') + '" alt="' + esc(name) + '">' +
     (p.badge ? '<span class="badge">' + esc(p.badge) + '</span>' : '') + '</div>' +
@@ -1550,12 +1587,12 @@ function findProduct(code) { for (var i = 0; i < PRODUCTS.length; i++) if (PRODU
 function openProduct(code) {
   var p = findProduct(code);
   if (!p) return;
-  var name = lang === 'en' && p.en ? p.en : p.ko;
+  var name = lang !== 'ko' && p.en ? p.en : p.ko;
   var html = '<button class="close" data-act="close-sheet" aria-label="닫기">✕</button>' +
     '<img class="hero-img" src="' + esc(p.photo || 'images/outbound-danang.webp') + '" alt="' + esc(name) + '">' +
     '<div class="body"><span class="rg" style="font-size:11px;font-weight:800;color:var(--muted);letter-spacing:.06em">' + esc(regionLabel(p.region)) + ' · ' + esc(p.code) + '</span>' +
     '<h3>' + esc(name) + '</h3>' +
-    (p.sum ? '<p style="margin:6px 0 2px;font-size:12.8px;color:var(--ink2);line-height:1.6">' + esc(lang === 'en' && p.sumEn ? p.sumEn : p.sum) + '</p>' : '') +
+    (p.sum ? '<p style="margin:6px 0 2px;font-size:12.8px;color:var(--ink2);line-height:1.6">' + esc(lang !== 'ko' && p.sumEn ? p.sumEn : p.sum) + '</p>' : '') +
     '<div class="pill-row"><span class="pill">' + durLabel(p) + '</span>' +
     '<span class="pill">' + (lang === 'en' ? 'Min ' + (p.min || 4) + ' pax' : '최소 ' + (p.min || 4) + '명 출발') + '</span><span class="pill">한국어 가이드</span>' + (p.badge ? '<span class="pill">' + esc(p.badge) + '</span>' : '') + '</div>' +
     '<div class="price-box"><div><b>' + money(p.price) + '</b> <small style="display:inline">원</small><small>' + t('from') + '</small></div>' +
@@ -1571,7 +1608,7 @@ function openProduct(code) {
 
 function bookingForm(code) {
   var p = findProduct(code) || {};
-  var name = lang === 'en' && p.en ? p.en : p.ko;
+  var name = lang !== 'ko' && p.en ? p.en : p.ko;
   var html = '<button class="close" data-act="close-sheet" aria-label="닫기">✕</button>' +
     '<div class="body" style="padding-top:20px"><h3>예약 문의</h3>' +
     '<p class="note" style="margin-top:2px">' + esc(name || '') + ' · 담당자가 확인 후 연락드립니다.</p>' +
@@ -3426,5 +3463,7 @@ faInit();
   });
 })();
 </script>
+<script src="mm-i18n-data.js?v=20261208a"></script>
+<script src="mm-i18n.js?v=20261208a" defer></script>
 </body>
 </html>

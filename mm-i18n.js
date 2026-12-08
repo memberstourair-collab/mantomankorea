@@ -1,15 +1,15 @@
 /* ============================================================================
-   MAN TO MAN KOREA — 12개 국어 UI 엔진 (2026-12-08)
+   MAN TO MAN KOREA — 13개 국어 UI 엔진 (2026-12-08)
 
    · 한국어 화면을 원문으로 두고, 고른 언어에 맞춰 화면의 한국어 문구를 바꿔 줍니다.
    · 사전: mm-i18n-data.js (window.MM_I18N_DATA)
    · 상품 이름·요약은 기존 사이트 로직이 영어 필드로 보여 주고(ko/en 폴백),
-     메뉴·버튼·안내문·폼 라벨은 이 엔진이 12개 국어로 바꿉니다.
+     메뉴·버튼·안내문·폼 라벨은 이 엔진이 13개 국어로 바꿉니다.
    · 아랍어는 RTL(dir=rtl), 나머지 11개 국어는 LTR로 복원합니다.
    ========================================================================== */
 (function () {
   'use strict';
-  if (window.MM_I18N && window.MM_I18N.v === '20261208a') return;
+  if (window.MM_I18N && window.MM_I18N.v === '20261208c') return;
 
   var LANGS = [
     { code: 'ko', label: '한국어', short: 'KO', locale: 'ko-KR' },
@@ -23,10 +23,12 @@
     { code: 'th', label: 'ไทย', short: 'TH', locale: 'th-TH' },
     { code: 'id', label: 'Bahasa Indonesia', short: 'ID', locale: 'id-ID' },
     { code: 'fr', label: 'Français', short: 'FR', locale: 'fr-FR' },
-    { code: 'ar', label: 'العربية', short: 'AR', locale: 'ar-SA' }
+    { code: 'ar', label: 'العربية', short: 'AR', locale: 'ar-SA' },
+    { code: 'hi', label: 'हिन्दी', short: 'HI', locale: 'hi-IN' }
   ];
   var D = window.MM_I18N_DATA || {};
   var HANGUL = /[가-힣]/;
+  var NOSPACE = { ko: 1, ja: 1, zh: 1, 'zh-TW': 1 };   /* 띄어쓰기를 쓰지 않는 언어 */
   var ATTRS = ['placeholder', 'aria-label', 'title', 'alt'];
   var lang = 'ko';
   var applying = false;
@@ -114,6 +116,10 @@
     var raw = node.nodeValue;
     var lead = (raw.match(/^\s*/) || [''])[0];
     var trail = (raw.match(/\s*$/) || [''])[0];
+    /* <b>브랜드</b>에 조사가 붙은 조각("이 항공·호텔…")을 번역하면
+       띄어쓰기 언어에서는 앞 단어와 붙어 버린다 — 앞이 요소면 한 칸 띄운다 */
+    if (!lead && !NOSPACE[lang] && value && !/^\s/.test(value) &&
+        node.previousSibling && node.previousSibling.nodeType === 1) lead = ' ';
     var next = lead + value + trail;
     if (next !== raw) node.nodeValue = next;
   }
@@ -310,7 +316,7 @@
   else boot();
 
   window.MM_I18N = {
-    v: '20261208a',
+    v: '20261208c',
     langs: LANGS,
     lang: function () { return lang; },
     set: setLang,

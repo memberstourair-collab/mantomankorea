@@ -91,6 +91,13 @@
       var r = D[norm(m[1])];
       if (r && r[lang]) return r[lang] + ' · ' + m[2];
     }
+    // 실시간 환율 줄: "USD 1,312원 · JPY 8.19원 …" → "USD ₩1,312 · JPY ₩8.19 …"
+    if (/^[A-Z]{3} [\d.,]+원( · [A-Z]{3} [\d.,]+원)+$/.test(key)) {
+      return key.replace(/([A-Z]{3}) ([\d.,]+)원/g, '$1 ₩$2');
+    }
+    // "12/08 18:37 기준" → "12/08 18:37 (KST)"
+    var md = /^(\d{2}\/\d{2} \d{2}:\d{2}) 기준$/.exec(key);
+    if (md) return md[1] + ' (KST)';
     for (var i = 0; i < RULES.length; i++) {
       var rule = RULES[i];
       var mm = rule.re.exec(key);

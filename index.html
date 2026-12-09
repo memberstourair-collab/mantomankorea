@@ -2183,6 +2183,17 @@ function $$(s, r) { return Array.prototype.slice.call((r || document).querySelec
 function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]; }); }
 function money(n) { return Number(n || 0).toLocaleString('ko-KR'); }
 function won(n) { return money(n) + '원'; }
+/* 13개 국어 사전(MM_I18N_DATA)에서 바로 찾는 짧은 문구 — 화면 언어가 한국어가 아니면 번역값 */
+function mmDict(ko) {
+  var l = (window.MM_I18N && window.MM_I18N.lang) ? window.MM_I18N.lang() : (typeof lang !== 'undefined' ? lang : 'ko');
+  if (l === 'ko') return ko;
+  var D = window.MM_I18N_DATA || {}, row = D[ko];
+  return (row && (row[l] || row.en)) || ko;
+}
+/* 요금이 아직 없는 상품(파트너 입력 전) — 카드·상세에서 금액 대신 이 문구만 */
+function priceTbdText() { return mmDict('가격 미정 · 파트너 입력 예정'); }
+function priceTbdShort() { return mmDict('가격 미정'); }
+function quoteAfterText() { return mmDict('견적 후 안내'); }
 function regionLabel(r) {
   for (var i = 0; i < REGIONS.length; i++) if (REGIONS[i][0] === r) return lang === 'en' ? (REGIONS[i][2] || REGIONS[i][1]) : REGIONS[i][1];
   return r || '';
@@ -2190,7 +2201,9 @@ function regionLabel(r) {
 function regionName(r) { for (var i = 0; i < REGIONS.length; i++) if (REGIONS[i][0] === r) return REGIONS[i][1]; return r || ''; }
 function todayISO() { var d = new Date(); return d.toISOString().slice(0, 10); }
 function durLabel(p) {
-  if (Number(p.price) === 0 && p.region === 'africa') return lang === 'en' ? 'Tailor-made' : '맞춤 일정';
+  /* 맞춤 일정은 요금이 아니라 상품 성격(코드·dur)으로 가롑니다 — 가격을 비워도
+     1박2일·당일 같은 기간 표기가 그대로 남아야 합니다 (2026-12-10). */
+  if (p.dur === 'custom' || p.code === 'MTA-AF-VIP') return lang === 'en' ? 'Tailor-made' : '맞춤 일정';
   var d = p.days || (p.nights ? p.nights + 2 : 3);
   var n = p.nights || 0;
   if (lang === 'en') return d + (d === 1 ? ' day' : ' days') + (n ? ' · ' + n + (n === 1 ? ' night' : ' nights') : '');
@@ -2449,7 +2462,9 @@ function cardHTML(p) {
     specHTML(p) +
     '<div class="pr">' + (Number(p.price) > 0
       ? '<small>' + t('from') + '</small><b>' + money(p.price) + '</b><small>원~</small>'
-      : '<b style="font-size:13px">' + (lang === 'en' ? 'Tailor-made quote' : '맞춤 견적') + '</b>') + '</div>' +
+      : (p.code === 'MTA-AF-VIP'
+        ? '<b style="font-size:13px">' + (lang === 'en' ? 'Tailor-made quote' : '맞춤 견적') + '</b>'
+        : '<b class="price-tbd" style="font-size:11.5px;color:var(--muted);font-weight:700;line-height:1.35">' + priceTbdText() + '</b>')) + '</div>' +
     (isDomestic(p) ? '' : '<div class="cta cta-cust" data-act="custom" data-code="' + esc(p.code) + '">이대로 맞춤 견적받기</div>') +
     '<div class="cta" data-act="book" data-code="' + esc(p.code) + '">' + t('book') + '</div>' +
     '</div></article>';
@@ -2513,7 +2528,9 @@ function openProduct(code) {
     '<span class="pill">' + (lang === 'en' ? 'Min ' + (p.min || 4) + ' pax' : '최소 ' + (p.min || 4) + '명 출발') + '</span><span class="pill">' + (p.region === 'africa' ? (lang === 'en' ? 'English-speaking local guide' : '현지 영어 가이드') : '한국어 가이드') + '</span>' + (p.badge ? '<span class="pill">' + esc(p.badge) + '</span>' : '') + '</div>' +
     '<div class="price-box"><div>' + (Number(p.price) > 0
       ? '<b>' + money(p.price) + '</b> <small style="display:inline">원</small><small>' + t('from') + '</small>'
-      : '<b style="font-size:14px">' + (lang === 'en' ? 'Tailor-made quote' : '맞춤 견적') + '</b><small>' + (lang === 'en' ? 'quoted to your plan' : '일정에 맞춰 견적') + '</small>') + '</div>' +
+      : (p.code === 'MTA-AF-VIP'
+        ? '<b style="font-size:14px">' + (lang === 'en' ? 'Tailor-made quote' : '맞춤 견적') + '</b><small>' + (lang === 'en' ? 'quoted to your plan' : '일정에 맞춰 견적') + '</small>'
+        : '<b class="price-tbd" style="font-size:12.5px;color:var(--muted);font-weight:700;line-height:1.4">' + priceTbdText() + '</b><small>' + (lang === 'en' ? 'partner will set the rate' : '파트너 요금 입력 전') + '</small>')) + '</div>' +
     '<button class="btn btn-primary" data-act="book" data-code="' + esc(p.code) + '">' + t('book') + '</button></div>' +
     (isDomestic(p) ? '' : '<div class="cq-cta"><button class="btn btn-light btn-full" data-act="custom" data-code="' + esc(p.code) + '">이대로 맞춤 견적받기</button>' +
       '<p class="note" style="margin-top:6px">상품명·지역·기본 조건이 그대로 채워집니다. 필요한 것만 바꿔 견적을 받아 보세요.</p></div>') +
@@ -2918,7 +2935,7 @@ function submitBooking(form) {
     pax: pax,
     note: noteBody,
     lang: lang,
-    amount: (Number(p.price) || 0) * adult,
+    amount: (Number(p.price) || 0) * adult || null,
     status: 'pending',
     site: 'mantoman'
   };
@@ -2953,7 +2970,7 @@ function finishBooking(b) {
     '<div class="sum"><span>상품</span><b style="font-size:13px">' + esc(b.product_title) + '</b></div>' +
     '<div class="sum"><span>출발일 · 인원</span><b style="font-size:13px">' + esc(b.tour_date || '-') + ' · ' + b.pax + '명</b></div>' +
     (b.adult || b.child || b.infant ? '<div class="sum"><span>' + mmWord('인원 구분') + '</span><b style="font-size:13px">' + mmWord('성인') + ' ' + (b.adult || 0) + ' · ' + mmWord('아동') + ' ' + (b.child || 0) + ' · ' + mmWord('유아') + ' ' + (b.infant || 0) + '</b></div>' : '') +
-    '<div class="sum"><span>예상 금액(1인 ' + money((b.amount || 0) / ((b.adult || b.pax) || 1)) + '원)</span><b>' + money(b.amount) + '원</b></div>' +
+    '<div class="sum"><span>' + (b.amount ? '예상 금액(1인 ' + money((b.amount || 0) / ((b.adult || b.pax) || 1)) + '원)' : '예상 금액') + '</span><b>' + (b.amount ? money(b.amount) + '원' : quoteAfterText()) + '</b></div>' +
     '<p class="note">아동·유아 요금은 담당자가 확정 안내합니다.</p>' +
     '<button class="btn btn-primary btn-full" data-act="mybookings">내 예약에서 확인</button>' +
     '<div style="height:8px"></div>' +
@@ -3268,7 +3285,7 @@ function gT(k) { return (GENIE_TEXT[GENIE.lang] || GENIE_TEXT.en)[k] || GENIE_TE
 function genieCatalog() {
   var rows = PRODUCTS.slice(0, 24).map(function (p) {
     return p.code + ' | ' + (p.ko || '') + (p.en ? ' / ' + p.en : '') + ' | ' + regionLabel(p.region) +
-      ' | ' + (p.days || '') + 'D' + (p.nights ? p.nights + 'N' : '') + ' | ' + money(p.price) + '원~';
+      ' | ' + (p.days || '') + 'D' + (p.nights ? p.nights + 'N' : '') + ' | ' + (Number(p.price) > 0 ? money(p.price) + '원~' : priceTbdShort());
   });
   rows.push('contact | 070-7547-5947 | memberstour@kakao.com | mantomankorea.com');
   rows.push('예약 문의는 상품 카드의 예약 문의 또는 지니 AI 전화 상담으로 연결됩니다. 확정 요금은 상담에서 안내합니다.');

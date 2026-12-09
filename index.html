@@ -2528,6 +2528,23 @@ function openProduct(code) {
 
 
 /* ---- 공급·책임 안내 (아프리카 랜드 상품) — 주최가 아니라 알선·중개임을 밝힙니다 ---- */
+var AF_SUP = {
+  'MTA-AF-CPT2': ['남아프리카공화국(예정)', 'South Africa (planned)'],
+  'MTA-AF-PEN1': ['남아프리카공화국(예정)', 'South Africa (planned)'],
+  'MTA-AF-VF3': ['짐바브웨(예정)', 'Zimbabwe (planned)'],
+  'MTA-AF-VF7': ['남아공·짐바브웨(예정)', 'South Africa / Zimbabwe (planned)'],
+  'MTA-AF-SOA11': ['남아공·나미비아(예정)', 'South Africa / Namibia (planned)'],
+  'MTA-AF-NAM4': ['나미비아(예정)', 'Namibia (planned)'],
+  'MTA-AF-ALL14': ['남아공·나미비아·케냐(예정)', 'South Africa / Namibia / Kenya (planned)'],
+  'MTA-AF-KT7': ['케냐·탄자니아(예정)', 'Kenya / Tanzania (planned)'],
+  'MTA-AF-SER4': ['탄자니아(예정)', 'Tanzania (planned)'],
+  'MTA-AF-SK7': ['탄자니아(예정)', 'Tanzania (planned)'],
+  'MTA-AF-KIL6': ['탄자니아(예정)', 'Tanzania (planned)'],
+  'MTA-AF-MDG8': ['마다가스카르(예정)', 'Madagascar (planned)'],
+  'MTA-AF-TRK20': ['남아공·나미비아(예정)', 'South Africa / Namibia (planned)'],
+  'MTA-AF-CPT30': ['남아프리카공화국(예정)', 'South Africa (planned)'],
+  'MTA-AF-VIP': ['지역별 상이(예정)', 'Varies by region (planned)']
+};
 function afResp(p) {
   if (p.region !== 'africa') return '';
   var en = lang === 'en';
@@ -2540,7 +2557,7 @@ function afResp(p) {
         en ? 'This product is operated by a local land operator; MAN TO MAN arranges the booking and guidance. (We are not the tour organiser.)'
            : '본 상품은 현지 랜드사가 운용하며, 맨투맨코리아는 예약·안내를 알선합니다. (주최·기획 아님)') +
     row(en ? 'Local supplier' : '현지 공급사',
-        (en ? 'Supplier not yet fixed (before contract)' : '공급사 미정(계약 전)') + ' · ' + (en ? 'Based in ' : '소재국 ') + (p.supCountry || (en ? 'to be confirmed' : '확정 예정'))) +
+        (en ? 'Supplier not yet fixed (before contract)' : '공급사 미정(계약 전)') + ' · ' + (en ? 'Based in ' : '소재국 ') + ((AF_SUP[p.code] ? AF_SUP[p.code][en ? 1 : 0] : '') || (en ? 'to be confirmed' : '확정 예정'))) +
     row(en ? 'Insurance' : '보험',
         en ? 'Travel insurance is arranged by the traveller. Liability cover for vehicles and safari sections is confirmed with the supplier at contract stage.'
            : '해외여행자보험 가입은 고객 준비사항입니다. 현지 차량·사파리 구간의 배상책임 보험 가입 여부는 계약 시 확인합니다.') +

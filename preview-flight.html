@@ -367,6 +367,9 @@ ul.list li:before{content:"";position:absolute;left:2px;top:8px;width:5px;height
 .fl-mact{display:grid;gap:8px;padding-top:4px}
 @media (max-width:420px){.fl-trip button{font-size:12.5px}}
 [dir="rtl"] .ap-list,[dir="rtl"] .ap-i{text-align:right}
+[dir="rtl"] .sheet .close{right:auto;left:14px}
+[dir="rtl"] .sheet h3{padding-inline-end:44px}
+[dir="rtl"] .fl-row .fl-p{text-align:left}
 [dir="rtl"] .fl-grid input,[dir="rtl"] .fl-grid select{padding:0 12px 0 12px}
 /* 공항 검색(자동완성) + 직항/경유 표기 */
 .ap-wrap{position:relative}
@@ -1107,7 +1110,7 @@ html[dir="rtl"] .mbg-card:hover .mbg-go i{transform:scaleX(-1) translateX(2px)}
     radial-gradient(640px 320px at 90% -20%, rgba(56,163,157,.40), transparent 64%),
     radial-gradient(520px 280px at 0% -24%, rgba(197,155,39,.24), transparent 62%),
     linear-gradient(96deg,#071D2A 0%,#0D3746 56%,#14495A 100%)}
-.ab-hero .kicker{color:#9FE3D7;background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.20)}
+.ab-hero .kicker{color:#9FE3D7;background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.20);width:max-content;max-width:100%}
 .ab-hero h2{margin:14px 0 8px;font-size:25px;line-height:1.24;letter-spacing:-.035em;color:#fff;max-width:22ch}
 .ab-hero p{margin:0;font-size:13.5px;line-height:1.66;color:#C9DDE4;max-width:56ch}
 .ab-slogans{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
@@ -1372,9 +1375,9 @@ html[dir="rtl"] .mbg-card:hover .mbg-go i{transform:scaleX(-1) translateX(2px)}
         <h2>사람과 사람의 만남으로 여행을 만드는 회사</h2>
         <p>사람이 사람을 만들고, 사람과 사람이 이어집니다. 그 만남이 모여 새로운 산업이 되는 곳.</p>
         <div class="ab-slogans">
-          <span class="ab-slogan">「만남이 사업이 된다」</span>
-          <span class="ab-slogan">「나도 국가대표 사업가다」</span>
-          <span class="ab-slogan">「한 사람에서 산업으로」</span>
+          <span class="ab-slogan">만남이 사업이 된다</span>
+          <span class="ab-slogan">나도 국가대표 사업가다</span>
+          <span class="ab-slogan">한 사람에서 산업으로</span>
         </div>
       </div>
       <div class="ab-defs">
@@ -3105,6 +3108,8 @@ function flAir(code) { return flPrep().by[String(code || '').toUpperCase()] || n
 function flLabel(a) {
   if (!a) return '';
   var ko = (typeof lang === 'undefined' || lang !== 'en');
+  /* 13개 국어 화면에서는 공항을 영어 도시명으로 (한국어만 남지 않게) */
+  if (window.MM_I18N && window.MM_I18N.lang && window.MM_I18N.lang() !== 'ko') ko = false;
   var city = ko ? (a.ko || a.city) : (a.city || a.ko);
   var ap = ko ? a.ap : '';
   return (city || a.code) + (ap ? ' ' + ap : '') + ' (' + a.code + ')';
@@ -3265,7 +3270,7 @@ function mmFlightsRun() {
     FL.ggl = d.google_flights_url || '';
     FL.sum = { from: from, to: to, date: FL.date, ret: FL.trip === 'round' ? FL.ret : '', trip: FL.trip,
                adults: FL.adults, children: FL.children, infants: FL.infants, cabin: FL.cabin, nonstop: !!FL.nonstop };
-    faCacheSearch(from, to, FL.rows, FL.date);
+    faCacheSearch(from, to, FL.rows, FL.date, FL.trip, FL.ret);
     mmFlightsPaint();
   }).catch(function () {
     FL.busy = false;
@@ -3457,6 +3462,9 @@ function flConsultUrl(legs) {
 }
 function flPartnerUrl(legs) {
   var s = (legs || []).map(function (l) { return l.from + flDdmm(l.date) + l.to; }).join('-');
+  /* 앞 구간이 끝난 공항에서 다음 구간이 시작하면 코드를 한 번만 씁니다
+     ICN2312NRT · NRT3112KIX → ICN2312NRT3112KIX */
+  while (/([A-Z]{3})-\1/.test(s)) s = s.replace(/([A-Z]{3})-\1/g, '$1');
   var pax = String(Math.max(1, FL.adults || 1)) + (FL.children ? String(FL.children) : '') + (FL.infants ? String(FL.infants) : '');
   return 'https://www.aviasales.com/search/' + s + (FL_AWCAB[FL.cabin] || '') + pax;
 }
@@ -4260,7 +4268,7 @@ function faWatchRun(i) {
   });
 }
 /* 항공권 시트에서 실제로 조회한 값도 워치에 기록 (편도) */
-function faCacheSearch(from, to, rows, date) {
+function faCacheSearch(from, to, rows, date, trip, ret) {
   if (!from || !to || !rows || !rows.length) return;
   var best = 0;
   for (var i = 0; i < rows.length; i++) {
@@ -4269,7 +4277,8 @@ function faCacheSearch(from, to, rows, date) {
   }
   if (!best) return;
   var store = load('fare_watch', {}) || {};
-  store[from + '-' + to] = { price: best, trip: 'oneway', dep: date || '', ret: '', at: new Date().toISOString() };
+  store[from + '-' + to] = { price: best, trip: (trip === 'round' ? 'round' : 'oneway'),
+    dep: date || '', ret: ret || '', at: new Date().toISOString() };
   save('fare_watch', store);
   faPaintWatch();
 }
@@ -4647,6 +4656,7 @@ faInit();
 })();
 </script>
 <script src="mm-i18n-data.js?v=20261209a"></script>
+<script src="brand-i18n.js?v=20261209"></script>
 <script src="mm-i18n.js?v=20261209a" defer></script>
 <div data-mtm-origin="MTM-ORIGIN-20261209-CAB98972" hidden aria-hidden="true"></div>
 </body>

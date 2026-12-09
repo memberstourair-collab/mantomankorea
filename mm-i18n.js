@@ -1,3 +1,10 @@
+/*
+  MAN TO MAN Korea / MEMBERS Tour — proprietary file: mm-i18n.js
+  Origin: MTM-ORIGIN-20261209-CAB98972
+  © 2026 MAN TO MAN Korea · MEMBERS Tour. All rights reserved.
+  Unauthorized reproduction, distribution or automated collection is prohibited.
+  https://mantomankorea.com/rights.html
+*/
 /* ============================================================================
    MAN TO MAN KOREA — 13개 국어 UI 엔진 (2026-12-08)
 

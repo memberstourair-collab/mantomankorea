@@ -4220,7 +4220,8 @@ function faPaintWatch() {
     var c = cache[r.from + '-' + r.to];
     var price;
     if (c && c.price) {
-      price = '<b>' + money(c.price) + '원</b><small>' + (c.trip === 'round' ? '왕복' : '편도') + ' 최저 · ' + faD(c.at) + '</small>';
+      price = '<b>' + money(c.price) + '원</b><small><span>' + (c.trip === 'round' ? '왕복 최저가' : '편도 최저가') +
+        '</span> · ' + faD(c.at) + '</small>';
     } else if (c && c.none) {
       price = '<b class="fa-none">없음</b><small>' + faD(c.at) + ' 조회</small>';
     } else {

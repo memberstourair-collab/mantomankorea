@@ -13,7 +13,7 @@ Object.assign(window.MM_I18N_DATA, {"상담 신청":{"en":"Get advice","zh":"获
 
 
 /* ✈️ 실시간 항공 조회 — 왕복·편도·다구간 폼·결과 문구 13개 국어 (2026-12-09) */
-Object.assign(window.MM_I18N_DATA, {
+Object.assign(window.MM_I18N_DATA, {"편도 최저가":{"en": "Lowest One-way Price", "zh": "单程最低价", "ja": "片道最安値", "ru": "Низшая цена в одну сторону", "es": "Mejor precio solo ida", "vi": "Giá một chiều thấp nhất", "th": "ราคาต่ำสุดเที่ยวเดียว", "id": "Harga Termurah Sekali Jalan", "zh-TW": "單程最低價", "fr": "Aller simple meilleur prix", "ar": "أقل سعر ذهاب فقط", "hi": "वन-वे सबसे कम कीमत"},
 "출발":{"en": "Departure", "zh": "出发", "zh-TW": "出發", "ja": "出発", "ru": "Вылет", "es": "Salida", "vi": "Khởi hành", "th": "ออกเดินทาง", "id": "Keberangkatan", "fr": "Départ", "ar": "المغادرة", "hi": "प्रस्थान"},
 "도착":{"en": "Arrival", "zh": "到达", "zh-TW": "到達", "ja": "到着", "ru": "Прибытие", "es": "Llegada", "vi": "Đến", "th": "ถึง", "id": "Kedatangan", "fr": "Arrivée", "ar": "الوصول", "hi": "आगमन"},
 "가는 날":{"en": "Departure Date", "zh": "出发日期", "zh-TW": "出發日期", "ja": "出発日", "ru": "Дата вылета", "es": "Fecha de ida", "vi": "Ngày đi", "th": "วันไป", "id": "Tanggal Keberangkatan", "fr": "Date de départ", "ar": "تاريخ المغادرة", "hi": "जाने की तारीख"},

@@ -217,6 +217,10 @@ a{color:inherit;text-decoration:none}
 .cmp-col.exc li:before{background:#E0B3A8}
 .cq-share{display:grid;gap:8px;margin:12px 0 4px}
 @media(max-width:430px){.cmp-grid{grid-template-columns:1fr}}
+/* 예약 폼: .form label{display:block} 이 식이 칩·인원 라벨을 깨뜨려 .form 안에서 되살림 (2026-12-09) */
+.form .tf-chip{display:inline-flex}
+.form .tf-chip input{position:absolute;opacity:0;width:1px;height:1px;pointer-events:none}
+.form .tf-pax{display:flex;flex-direction:column;gap:3px}
 
 /* ---------- talk ---------- */
 .talk{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:14px;box-shadow:var(--shadow)}

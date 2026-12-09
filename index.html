@@ -2188,6 +2188,7 @@ function regionLabel(r) {
 function regionName(r) { for (var i = 0; i < REGIONS.length; i++) if (REGIONS[i][0] === r) return REGIONS[i][1]; return r || ''; }
 function todayISO() { var d = new Date(); return d.toISOString().slice(0, 10); }
 function durLabel(p) {
+  if (Number(p.price) === 0 && p.region === 'africa') return lang === 'en' ? 'Tailor-made' : '맞춤 일정';
   var d = p.days || (p.nights ? p.nights + 2 : 3);
   var n = p.nights || 0;
   if (lang === 'en') return d + (d === 1 ? ' day' : ' days') + (n ? ' · ' + n + (n === 1 ? ' night' : ' nights') : '');
@@ -2444,7 +2445,9 @@ function cardHTML(p) {
     '<h3>' + esc(name) + '</h3>' +
     '<div class="meta">' + durLabel(p) + '</div>' +
     specHTML(p) +
-    '<div class="pr"><small>' + t('from') + '</small><b>' + money(p.price) + '</b><small>원~</small></div>' +
+    '<div class="pr">' + (Number(p.price) > 0
+      ? '<small>' + t('from') + '</small><b>' + money(p.price) + '</b><small>원~</small>'
+      : '<b style="font-size:13px">' + (lang === 'en' ? 'Tailor-made quote' : '맞춤 견적') + '</b>') + '</div>' +
     (isDomestic(p) ? '' : '<div class="cta cta-cust" data-act="custom" data-code="' + esc(p.code) + '">이대로 맞춤 견적받기</div>') +
     '<div class="cta" data-act="book" data-code="' + esc(p.code) + '">' + t('book') + '</div>' +
     '</div></article>';
@@ -2506,7 +2509,9 @@ function openProduct(code) {
     (p.sum ? '<p style="margin:6px 0 2px;font-size:12.8px;color:var(--ink2);line-height:1.6">' + esc(lang !== 'ko' && p.sumEn ? p.sumEn : p.sum) + '</p>' : '') +
     '<div class="pill-row"><span class="pill">' + durLabel(p) + '</span>' +
     '<span class="pill">' + (lang === 'en' ? 'Min ' + (p.min || 4) + ' pax' : '최소 ' + (p.min || 4) + '명 출발') + '</span><span class="pill">' + (p.region === 'africa' ? (lang === 'en' ? 'English-speaking local guide' : '현지 영어 가이드') : '한국어 가이드') + '</span>' + (p.badge ? '<span class="pill">' + esc(p.badge) + '</span>' : '') + '</div>' +
-    '<div class="price-box"><div><b>' + money(p.price) + '</b> <small style="display:inline">원</small><small>' + t('from') + '</small></div>' +
+    '<div class="price-box"><div>' + (Number(p.price) > 0
+      ? '<b>' + money(p.price) + '</b> <small style="display:inline">원</small><small>' + t('from') + '</small>'
+      : '<b style="font-size:14px">' + (lang === 'en' ? 'Tailor-made quote' : '맞춤 견적') + '</b><small>' + (lang === 'en' ? 'quoted to your plan' : '일정에 맞춰 견적') + '</small>') + '</div>' +
     '<button class="btn btn-primary" data-act="book" data-code="' + esc(p.code) + '">' + t('book') + '</button></div>' +
     (isDomestic(p) ? '' : '<div class="cq-cta"><button class="btn btn-light btn-full" data-act="custom" data-code="' + esc(p.code) + '">이대로 맞춤 견적받기</button>' +
       '<p class="note" style="margin-top:6px">상품명·지역·기본 조건이 그대로 채워집니다. 필요한 것만 바꿔 견적을 받아 보세요.</p></div>') +

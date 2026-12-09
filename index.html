@@ -1058,8 +1058,8 @@ body.lvh-lock{overflow:hidden}
 html[dir="rtl"] .hero-brand{border-left:0;border-right:2px solid var(--teal);padding:2px 11px 2px 0}
 
 .mbg{display:grid;gap:11px}
-#brand,#about{scroll-margin-top:76px}
-@media (min-width:760px){ #brand,#about{scroll-margin-top:84px} }
+#brand,#about,#bohun{scroll-margin-top:76px}
+@media (min-width:760px){ #brand,#about,#bohun{scroll-margin-top:84px} }
 .mbg-parent{position:relative;display:flex;align-items:center;gap:13px;padding:17px 16px;
   border-radius:20px;text-decoration:none;color:inherit;
   background:linear-gradient(150deg,#0B3B47 0%,#0F5B60 62%,#12716C 100%);
@@ -1424,6 +1424,59 @@ html[dir="rtl"] .mbg-card:hover .mbg-go i{transform:scaleX(-1) translateX(2px)}
   </section>
 
   <!-- 🏠 외국인 생활관 · Korea Living Hub — B2C 전용관 (2026-12-09) -->
+<style id="mm-bohun-style">
+/* ===== 🎖️ #bohun — 국가유공자·보훈대상자 우대 안내 (2026-12-09) ===== */
+#bohun .bhn-kick{display:inline-flex;align-items:center;gap:7px;padding:6px 12px;border-radius:999px;
+  background:#FFF8EA;border:1px solid #F1DCB4;color:#8A5B0E;font-size:12px;font-weight:800;letter-spacing:.01em}
+#bohun h2{margin:9px 0 0}
+#bohun .bhn-lead{margin:8px 0 0;font-size:14px;line-height:1.65;color:var(--ink2);max-width:72ch;
+  word-break:keep-all;overflow-wrap:anywhere}
+#bohun .bhn-grid{display:grid;gap:12px;margin-top:18px;grid-template-columns:1fr}
+@media(min-width:660px){#bohun .bhn-grid{grid-template-columns:1fr 1fr}}
+#bohun .bhn-c{background:var(--paper);border:1px solid var(--line);border-radius:var(--r-sm);padding:16px;
+  box-shadow:var(--shadow);min-width:0}
+#bohun .bhn-c .ic{display:inline-grid;place-items:center;width:36px;height:36px;border-radius:11px;
+  background:var(--teal-soft);font-size:18px;margin-bottom:9px;line-height:1}
+#bohun .bhn-c b{display:block;font-size:15px;letter-spacing:-.01em;word-break:keep-all;overflow-wrap:anywhere}
+#bohun .bhn-c p{margin:5px 0 0;font-size:13px;line-height:1.62;color:var(--ink2);
+  word-break:keep-all;overflow-wrap:anywhere}
+#bohun .bhn-cta{margin-top:16px;display:flex;flex-wrap:wrap;align-items:center;gap:12px;
+  background:linear-gradient(135deg,#F3FCFA 0%,#FFF9EC 100%);border:1px solid var(--teal-line);
+  border-radius:var(--r-sm);padding:16px}
+#bohun .bhn-cta .t{flex:1 1 240px;min-width:0}
+#bohun .bhn-cta b{display:block;font-size:15px}
+#bohun .bhn-cta small{display:block;margin-top:3px;font-size:12.5px;line-height:1.55;color:var(--muted);
+  word-break:keep-all;overflow-wrap:anywhere}
+#bohun .bhn-cta .btn{flex:0 0 auto;padding:0 18px;height:44px;font-size:14px;white-space:nowrap}
+#bohun .bhn-note{margin:12px 0 0;font-size:12px;line-height:1.6;color:var(--muted);
+  word-break:keep-all;overflow-wrap:anywhere}
+html[dir="rtl"] #bohun .bhn-cta .t{text-align:right}
+</style>
+
+  <!-- 🎖️ 국가유공자·보훈대상자 우대 안내 (2026-12-09) -->
+  <section class="sec" id="bohun">
+    <div class="wrap">
+      <div class="sec-h">
+        <div>
+          <span class="bhn-kick">🎖️ 보훈 · Veterans</span>
+          <h2>국가유공자 · 보훈대상자 우대 안내</h2>
+          <p class="bhn-lead">국가를 위해 헌신하신 분들과 그 가족의 여행을 함께 준비합니다. 항공·철도·공항 우대를 안내하고, 보훈단체 단체여행은 전담 담당자가 기획합니다.</p>
+        </div>
+      </div>
+      <div class="bhn-grid">
+        <div class="bhn-c"><span class="ic" aria-hidden="true">✈️</span><b>국내선 항공 보훈 할인</b><p>대한항공·아시아나 등 국내선은 국가유공자·보훈대상자 할인이 있습니다. 공항이용료 감면까지 예약 시 담당자가 확인해 드립니다.</p></div>
+        <div class="bhn-c"><span class="ic" aria-hidden="true">🚄</span><b>KTX · SRT 철도 우대</b><p>코레일 KTX·SRT와 지하철·공항철도에 국가유공자 우대가 있습니다. 무임·할인 조건은 예약 전에 담당자가 확인해 드립니다.</p></div>
+        <div class="bhn-c"><span class="ic" aria-hidden="true">🛫</span><b>공항 우대 출국 (패스트트랙)</b><p>인천공항 등 주요 공항에서 교통약자·국가유공자 우대 출구를 이용할 수 있습니다. 우선 주차구역도 함께 안내합니다.</p></div>
+        <div class="bhn-c"><span class="ic" aria-hidden="true">🎗️</span><b>보훈단체 · 전우회 맞춤 행사</b><p>국내·해외 단체투어와 성지순례·전적지 답사를 전담 기획합니다. 인원·일정에 맞춰 차량·가이드·숙소를 한 번에 준비합니다.</p></div>
+      </div>
+      <div class="bhn-cta">
+        <div class="t"><b>보훈 우대 상담</b><small>증빙 확인 · 할인 적용 · 단체 일정까지 한 번에 안내합니다.</small></div>
+        <button type="button" class="btn btn-primary" data-act="bohun-inquiry">보훈 우대 상담하기</button>
+      </div>
+      <p class="bhn-note">할인율과 적용 대상은 항공사·코레일·공항공사의 정책에 따라 달라질 수 있습니다. 예약 전에 담당자가 확인해 드립니다.</p>
+    </div>
+  </section>
+
   <section class="sec" id="livingHub" hidden aria-hidden="true"></section>
 </main>
 
@@ -1439,6 +1492,7 @@ html[dir="rtl"] .mbg-card:hover .mbg-go i{transform:scaleX(-1) translateX(2px)}
       <a href="#partner">파트너 제휴관</a>
       <a href="#about">브랜드 스토리</a>
       <a href="https://memberstourkorea.com" target="_blank" rel="noopener">멤버스투어 B2B</a>
+      <a href="#bohun">국가유공자 · 보훈 우대</a>
       <a href="/privacy.html">개인정보처리방침</a>
     </div>
     <div>운영: 멤버스투어 · 사업자등록번호 209-06-64087 · 대표 이승우</div>
@@ -1495,7 +1549,8 @@ html[dir="rtl"] .mbg-card:hover .mbg-go i{transform:scaleX(-1) translateX(2px)}
       <a class="mmmn-i" href="https://memberstourkorea.com" target="_blank" rel="noopener" data-mmmn-go="https://memberstourkorea.com"><span class="ic">🏢</span><span class="tx"><b>멤버스투어 B2B</b><small>memberstourkorea.com ↗</small></span><span class="go">↗</span></a>
     </div>
     <div class="mmmn-g">
-      <h4>도움말</h4>
+      <h4>도움말 · 보훈</h4>
+      <a class="mmmn-i" href="#bohun" data-mmmn-go="#bohun"><span class="ic">🎖️</span><span class="tx"><b>국가유공자 · 보훈 우대</b><small>항공·철도·공항 우대 · 보훈단체 맞춤</small></span><span class="go">›</span></a>
       <button type="button" class="mmmn-i" data-mmmn-act="guide"><span class="ic">📖</span><span class="tx"><b>이용 가이드북</b><small>사이트 사용법 한 번에</small></span><span class="go">›</span></button>
       <button type="button" class="mmmn-i" data-mmmn-act="inquiry"><span class="ic">💌</span><span class="tx"><b>문의하기</b><small>카톡 · 메일 · 전화</small></span><span class="go">›</span></button>
       <a class="mmmn-i" href="/privacy.html" data-mmmn-go="/privacy.html"><span class="ic">🔒</span><span class="tx"><b>개인정보처리방침</b><small>Privacy policy</small></span><span class="go">›</span></a>
@@ -2293,25 +2348,35 @@ function addExpense(e) {
 }
 
 /* ---- inquiry ------------------------------------------------------------ */
+var BOHUN_TAG = '[국가유공자·보훈 우대]';
 function openInquiry(kind) {
   kind = kind || 'general';
-  var title = kind === 'partner' ? '파트너 제휴관 문의' : '문의하기';
+  var title = kind === 'partner' ? '파트너 제휴관 문의'
+    : (kind === 'bohun' ? '국가유공자·보훈 우대 상담' : '문의하기');
+  var msgPh = kind === 'bohun'
+    ? '예: 12명 전우회 단체 — KTX·항공 보훈 할인 적용 상담'
+    : '예: 20명 단체 견적 / 파트너 제휴관 문의';
+  var msgPre = kind === 'bohun' ? BOHUN_TAG + ' ' : '';
   showSheet('<button class="close" data-act="close-sheet" aria-label="닫기">✕</button><div class="body" style="padding-top:22px">' +
     '<h3>' + title + '</h3><p class="note" style="margin-top:2px">남겨 주시면 담당자가 연락드립니다.</p>' +
     '<form class="form" id="inqForm" data-kind="' + kind + '">' +
     '<div><label>이름</label><input name="name" placeholder="홍길동" required maxlength="40"></div>' +
     '<div class="two"><div><label>연락처</label><input name="phone" placeholder="010-0000-0000" maxlength="30" inputmode="tel"></div>' +
     '<div><label>이메일</label><input name="email" type="email" placeholder="you@example.com" maxlength="80"></div></div>' +
-    '<div><label>내용</label><textarea name="message" placeholder="예: 20명 단체 견적 / 파트너 제휴관 문의" maxlength="800"></textarea></div>' +
+    '<div><label>내용</label><textarea name="message" placeholder="' + msgPh + '" maxlength="800">' + msgPre + '</textarea></div>' +
     '<button class="btn btn-primary btn-full" type="submit">보내기</button>' +
     '<p class="note">또는 070-7547-5947 · memberstour@kakao.com</p></form></div>');
   $('#inqForm').addEventListener('submit', function (e) {
     e.preventDefault();
     var d = new FormData(e.target);
+    var kd = e.target.dataset.kind;
+    var msg = String(d.get('message') || '').trim();
+    /* 보훈 우대 상담은 접두어가 반드시 붙는다 (손님이 지워도 다시 붙임) */
+    if (kd === 'bohun' && msg.indexOf(BOHUN_TAG) !== 0) msg = msg ? BOHUN_TAG + ' ' + msg : BOHUN_TAG;
     var payload = {
-      kind: e.target.dataset.kind, name: String(d.get('name') || '').trim(),
+      kind: kd, name: String(d.get('name') || '').trim(),
       phone: String(d.get('phone') || '').trim(), email: String(d.get('email') || '').trim(),
-      message: String(d.get('message') || '').trim(), lang: lang, status: 'new', site: 'mantoman'
+      message: msg, lang: lang, status: 'new', site: 'mantoman'
     };
     if (!payload.name) { toast('이름을 적어 주세요.'); return; }
     var local = load('inquiries', []); local.unshift(payload); save('inquiries', local.slice(0, 30));
@@ -4096,6 +4161,7 @@ document.addEventListener('click', function (e) {
   else if (act === 'mybookings') { e.preventDefault(); openMyBookings(); }
   else if (act === 'inquiry') { e.preventDefault(); openInquiry('general'); }
   else if (act === 'partner-inquiry') { openInquiry('partner'); }
+  else if (act === 'bohun-inquiry') { e.preventDefault(); openInquiry('bohun'); }
   else if (act === 'search') { $('#products').scrollIntoView({ behavior: 'smooth' }); }
   else if (act === 'all') { state.region = 'all'; renderAll(); }
   else if (act === 'flights') { mmFlightsSheet(); }
@@ -4676,7 +4742,7 @@ faInit();
   });
 })();
 </script>
-<script src="mm-i18n-data.js?v=20261209b"></script>
+<script src="mm-i18n-data.js?v=20261209c"></script>
 <script src="brand-i18n.js?v=20261209"></script>
 <script src="mm-i18n.js?v=20261209b" defer></script>
 <div data-mtm-origin="MTM-ORIGIN-20261209-CAB98972" hidden aria-hidden="true"></div>

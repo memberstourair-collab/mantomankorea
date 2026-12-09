@@ -524,6 +524,25 @@ html[dir="rtl"] .lang-menu{right:auto;left:0}
 html[dir="rtl"] input,html[dir="rtl"] textarea,html[dir="rtl"] select{text-align:right}
 html[dir="rtl"] .more,html[dir="rtl"] .sec-h .more{margin-left:0;margin-right:auto}
 html[dir="rtl"] .card .cta,html[dir="rtl"] .btn .ar{transform:scaleX(-1)}
+
+/* ---- 아프리카 전문관 (2026-12-10) ---- */
+.af-promo{display:flex;align-items:center;gap:12px;margin-top:12px;padding:14px 16px;border-radius:18px;
+  background:linear-gradient(135deg,#0E3B4C 0%,#14586B 58%,#B5762F 100%);color:#fff;text-decoration:none;
+  box-shadow:0 12px 26px -16px rgba(14,59,76,.6)}
+.af-promo-ic{font-size:24px;line-height:1}
+.af-promo-tx{flex:1 1 auto;min-width:0}
+.af-promo-tx b{display:block;font-size:15px;letter-spacing:-.02em}
+.af-promo-tx small{display:block;font-size:11.5px;color:#D6E6EA;line-height:1.45;margin-top:3px;white-space:normal}
+.af-promo-go{flex:0 0 auto;font-size:12px;font-weight:800;background:rgba(255,255,255,.16);padding:7px 11px;border-radius:999px}
+.af-res{margin:14px 0 6px;background:#FBF7EE;border:1px solid #EFE2C8;border-radius:14px;padding:14px}
+.af-res h4{margin:0 0 4px;font-size:14px;color:#7A5314}
+.af-res-sub{font-size:11.5px;color:#7A6A4A;line-height:1.5;margin:0 0 10px}
+.af-res-list{margin:0;display:flex;flex-direction:column;gap:9px}
+.af-res-row{display:grid;grid-template-columns:76px 1fr;gap:8px;font-size:12px;line-height:1.55}
+.af-res-row dt{font-weight:800;color:#6B4E15}
+.af-res-row dd{margin:0;color:#4A4235}
+.af-res-note{font-size:11px;color:#7A6A4A;line-height:1.55;margin:10px 0 0;padding-top:9px;border-top:1px dashed #E6D6B6}
+@media(max-width:420px){.af-res-row{grid-template-columns:1fr;gap:2px}}
 html[dir="rtl"] .quick button,html[dir="rtl"] .chips button{direction:rtl}
 
 </style>
@@ -1428,6 +1447,12 @@ html[dir="rtl"] .wfx-c-wx, html[dir="rtl"] .wfx-c-fx { text-align: right; }
         <div><h2 data-i18n="ch.title">한 번에 예약</h2><p data-i18n="ch.sub">항공·호텔·입장권을 파트너 최저가로</p></div>
       </div>
       <div class="channels" id="channelsGrid"></div>
+      <a class="af-promo" href="#products" data-fr="africa">
+        <span class="af-promo-ic" aria-hidden="true">🌍</span>
+        <span class="af-promo-tx"><b>아프리카 전문관</b>
+          <small>케이프타운 · 빅토리아 폴스 · 세렝게티 · 마다가스카르 15종 — 현지 랜드 상품, 국제선 항공료 불포함</small></span>
+        <span class="af-promo-go">열기</span>
+      </a>
       <!-- 🏠 외국인 생활관 · Korea Living Hub — 8대 폴더 아래 특별 전용관 배너 (2026-12-09) -->
       <div class="lvh-promo-wrap" id="livingBarWrap">
         <a class="lvh-promo" href="#living">
@@ -1723,6 +1748,7 @@ html[dir="rtl"] .tf-pax span,html[dir="rtl"] .cx-g b,html[dir="rtl"] .cx-g span{
       <a href="https://memberstourkorea.com" target="_blank" rel="noopener">멤버스투어 B2B</a>
       <a href="#bohun">국가유공자 · 보훈 우대</a>
       <a href="/privacy.html">개인정보처리방침</a>
+      <a href="/credits.html">사진 출처</a>
     </div>
     <div>운영: 멤버스투어 · 사업자등록번호 209-06-64087 · 대표 이승우</div>
     <div>서울특별시 중구 세종대로21길 49, 오양수산빌딩 별관 317호 · Tel 070-7547-5947 · memberstour@kakao.com</div>
@@ -1854,6 +1880,7 @@ html[dir="rtl"] .tf-pax span,html[dir="rtl"] .cx-g b,html[dir="rtl"] .cx-g span{
     </div>
     <footer>
       <a href="/privacy.html">개인정보처리방침</a>
+      <a href="/credits.html">사진 출처</a>
       <span>맨투맨코리아 · MAN TO MAN</span>
       <span style="margin-left:auto">v2026.12.07d</span>
     </footer>
@@ -2080,7 +2107,7 @@ var PRODUCTS = SEED.slice();
 var REGIONS = [
   ['all','전체','All'],['korea','국내','Korea'],['jeju','제주','Jeju'],['japan','일본','Japan'],['vietnam','베트남','Vietnam'],['china','중국','China'],
   ['thailand','태국','Thailand'],['taiwan','대만','Taiwan'],['europe','유럽','Europe'],
-  ['oceania','남태평양','South Pacific'],['america','미주','Americas']
+  ['oceania','남태평양','South Pacific'],['america','미주','Americas'],['africa','아프리카','Africa']
 ];
 /* 상품 마스터(products)는 멤버스투어와 같은 테이블입니다. 멤버스투어 쪽 #partner 에서
    등록한 국내 상품은 region 이 seoul·gangwon 처럼 시·도 단위로 들어오므로, 맨투맨의
@@ -2190,6 +2217,7 @@ function loadProducts() {
           badge: r.badge || base.badge, it: it.length ? it : base.it, inc: inc.length ? inc : base.inc, exc: exc.length ? exc : base.exc,
           sum: r.summary_ko || base.sum || '', sumEn: r.summary_en || base.sumEn || r.summary_ko || '',
           min: r.min_pax || base.min || 2,
+          three: normRegion(r.region) === 'africa' ? false : base.three,
           _db: true
         }));
       });
@@ -2319,7 +2347,7 @@ function renderChips() {
 }
 
 var OB_STYLES = [['all', '전체'], ['senior', '효도 · 여유일정'], ['family', '가족'], ['golf', '골프'], ['group', '모임 · 단체']];
-var OB_REGION_KEYS = { japan: 1, vietnam: 1, china: 1, thailand: 1, taiwan: 1, europe: 1, oceania: 1, america: 1 };
+var OB_REGION_KEYS = { japan: 1, vietnam: 1, china: 1, thailand: 1, taiwan: 1, europe: 1, oceania: 1, america: 1, africa: 1 };
 
 function styleOf(p) {
   if (p.style && p.style.length) return p.style;
@@ -2367,6 +2395,12 @@ function filtered() {
 /* 해외 상품의 프라이빗 배지 — 카드·상세 공용 (2026-12-09) */
 function specHTML(p) {
   if (isDomestic(p)) return '';
+  /* 아프리카 라인업 — 랜드 온리 · 현지 랜드 상품 (2026-12-10) */
+  if (p.region === 'africa') {
+    return '<div class="ob-badges"><span class="obb three">' +
+      (lang === 'en' ? 'International airfare not included' : '국제선 항공료 불포함') +
+      '</span><span class="obb priv">' + (lang === 'en' ? 'Local land package' : '현지 랜드 상품') + '</span></div>';
+  }
   var out = '';
   if (p.three !== false) out += '<span class="obb three">노쇼핑 · 노옵션 · 노팁</span>';
   if (p.priv) out += '<span class="obb priv">전용차량 · 전담가이드</span>';
@@ -2442,7 +2476,7 @@ function openProduct(code) {
     '<h3>' + esc(name) + '</h3>' +
     (p.sum ? '<p style="margin:6px 0 2px;font-size:12.8px;color:var(--ink2);line-height:1.6">' + esc(lang !== 'ko' && p.sumEn ? p.sumEn : p.sum) + '</p>' : '') +
     '<div class="pill-row"><span class="pill">' + durLabel(p) + '</span>' +
-    '<span class="pill">' + (lang === 'en' ? 'Min ' + (p.min || 4) + ' pax' : '최소 ' + (p.min || 4) + '명 출발') + '</span><span class="pill">한국어 가이드</span>' + (p.badge ? '<span class="pill">' + esc(p.badge) + '</span>' : '') + '</div>' +
+    '<span class="pill">' + (lang === 'en' ? 'Min ' + (p.min || 4) + ' pax' : '최소 ' + (p.min || 4) + '명 출발') + '</span><span class="pill">' + (p.region === 'africa' ? (lang === 'en' ? 'English-speaking local guide' : '현지 영어 가이드') : '한국어 가이드') + '</span>' + (p.badge ? '<span class="pill">' + esc(p.badge) + '</span>' : '') + '</div>' +
     '<div class="price-box"><div><b>' + money(p.price) + '</b> <small style="display:inline">원</small><small>' + t('from') + '</small></div>' +
     '<button class="btn btn-primary" data-act="book" data-code="' + esc(p.code) + '">' + t('book') + '</button></div>' +
     (isDomestic(p) ? '' : '<div class="cq-cta"><button class="btn btn-light btn-full" data-act="custom" data-code="' + esc(p.code) + '">이대로 맞춤 견적받기</button>' +
@@ -2451,10 +2485,41 @@ function openProduct(code) {
     specHTML(p) +
     cmpBlock(p) +
     shareRow(p) +
+    (p.region === 'africa' ? afResp(p) : '') +
     '<p class="note">요금은 1인 기준 예시이며, 출발일·인원·항공 좌석에 따라 달라집니다. 예약 문의를 남겨 주시면 확정 요금으로 안내해 드립니다.</p>' +
     '<div style="padding:6px 0 10px"><a class="btn btn-line btn-full" href="' + AFF.klook + '?query=' + encodeURIComponent((lang === 'en' ? '' : regionName(p.region) + ' ') + (p.en || p.ko || '')) + '" target="_blank" rel="noopener sponsored">현지 입장권·액티비티 보기 (Klook)</a></div>' +
     '</div>';
   showSheet(html);
+}
+
+
+/* ---- 공급·책임 안내 (아프리카 랜드 상품) — 주최가 아니라 알선·중개임을 밝힙니다 ---- */
+function afResp(p) {
+  if (p.region !== 'africa') return '';
+  var en = lang === 'en';
+  var row = function (k, v) { return '<div class="af-res-row"><dt>' + esc(k) + '</dt><dd>' + esc(v) + '</dd></div>'; };
+  return '<div class="af-res"><h4>🛡️ ' + (en ? 'Supplier & responsibility' : '공급 · 책임 안내') + '</h4>' +
+    '<p class="af-res-sub">' + (en ? 'Please read how this trip is operated and who is responsible before booking.'
+      : '예약 전에 여행 형태와 책임 범위를 확인해 주세요.') + '</p>' +
+    '<dl class="af-res-list">' +
+    row(en ? 'Arrangement' : '여행 형태',
+        en ? 'This product is operated by a local land operator; MAN TO MAN arranges the booking and guidance. (We are not the tour organiser.)'
+           : '본 상품은 현지 랜드사가 운용하며, 맨투맨코리아는 예약·안내를 알선합니다. (주최·기획 아님)') +
+    row(en ? 'Local supplier' : '현지 공급사',
+        (en ? 'Supplier not yet fixed (before contract)' : '공급사 미정(계약 전)') + ' · ' + (en ? 'Based in ' : '소재국 ') + (p.supCountry || (en ? 'to be confirmed' : '확정 예정'))) +
+    row(en ? 'Insurance' : '보험',
+        en ? 'Travel insurance is arranged by the traveller. Liability cover for vehicles and safari sections is confirmed with the supplier at contract stage.'
+           : '해외여행자보험 가입은 고객 준비사항입니다. 현지 차량·사파리 구간의 배상책임 보험 가입 여부는 계약 시 확인합니다.') +
+    row(en ? 'Cancellation & refund' : '취소 · 환불',
+        en ? "Cancellation follows the local operator's terms. Final terms are provided on confirmation. (Separate from this site's general cancellation policy.)"
+           : '현지 랜드사 규정을 따릅니다. 계약 확정 전이며, 확정 시 최종 규정을 안내합니다. (사이트 공통 취소규정과 별도 적용)') +
+    row(en ? 'Local emergency contact' : '현지 비상 연락',
+        en ? 'Provided when the booking is confirmed' : '예약 확정 시 안내') +
+    row(en ? 'Consular call centre' : '영사콜센터',
+        en ? 'Korea MFA consular call centre +82-2-3210-0404 (24 h)' : '외교부 영사콜센터 +82-2-3210-0404 (24시간)') +
+    '</dl>' +
+    '<p class="af-res-note">' + (en ? 'Flights, visas and vaccinations are not included; entry conditions follow each country\'s rules.'
+      : '항공·비자·백신은 포함되지 않으며, 입국 조건은 해당 국가 규정을 따릅니다.') + '</p></div>';
 }
 
 function cmpBlock(p) {

@@ -525,6 +525,23 @@ html[dir="rtl"] input,html[dir="rtl"] textarea,html[dir="rtl"] select{text-align
 html[dir="rtl"] .more,html[dir="rtl"] .sec-h .more{margin-left:0;margin-right:auto}
 html[dir="rtl"] .card .cta,html[dir="rtl"] .btn .ar{transform:scaleX(-1)}
 
+/* ---- 앱 출시 알림 띠 (2026-12-10) ---- */
+.appbar{display:flex;align-items:center;gap:8px;height:48px;padding:0 10px 0 12px;margin:0 0 12px;
+  border-radius:14px;background:linear-gradient(120deg,#0E3B4C 0%,#17607A 60%,#2A8C82 100%);
+  color:#fff;overflow:hidden}
+.appbar[hidden]{display:none}
+.appbar-ic{flex:0 0 20px;display:grid;place-items:center;color:#BFE9E2}
+.appbar-ic svg{width:18px;height:18px}
+.appbar-tx{flex:1 1 auto;min-width:0;color:#fff;font-size:12px;font-weight:700;letter-spacing:-.01em;
+  line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-decoration:none}
+.appbar-tx:hover{text-decoration:underline}
+.appbar-cta{flex:0 0 auto;height:30px;padding:0 11px;border-radius:999px;background:#fff;color:#0E5B66;
+  font-size:11.5px;font-weight:800;white-space:nowrap;border:0;cursor:pointer}
+.appbar-cta:active{transform:scale(.97)}
+.appbar-x{flex:0 0 26px;width:26px;height:26px;border-radius:50%;background:rgba(255,255,255,.14);
+  color:#fff;font-size:12px;line-height:1;border:0;cursor:pointer}
+@media(max-width:420px){.appbar{padding:0 8px 0 10px;gap:6px}.appbar-tx{font-size:11px}.appbar-cta{height:28px;padding:0 9px;font-size:11px}}
+
 /* ---- 아프리카 전문관 (2026-12-10) ---- */
 .af-promo{display:flex;align-items:center;gap:12px;margin-top:12px;padding:14px 16px;border-radius:18px;
   background:linear-gradient(135deg,#0E3B4C 0%,#14586B 58%,#B5762F 100%);color:#fff;text-decoration:none;
@@ -1446,6 +1463,16 @@ html[dir="rtl"] .wfx-c-wx, html[dir="rtl"] .wfx-c-fx { text-align: right; }
       <div class="sec-h">
         <div><h2 data-i18n="ch.title">한 번에 예약</h2><p data-i18n="ch.sub">항공·호텔·입장권을 파트너 최저가로</p></div>
       </div>
+      <!-- 앱 출시 알림 띠 (2026-12-10) — 앱은 아직 스토어 게시 전입니다.
+           스토어 URL 확정 시 아래 <a id="appBarLine" href="#"> 의 href 한 줄만 교체하세요. -->
+      <div class="appbar" id="appBar" hidden>
+        <span class="appbar-ic" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="6.5" y="2.6" width="11" height="18.8" rx="2.6"/><path d="M10.4 5.2h3.2M11 18.6h2"/></svg>
+        </span>
+        <a class="appbar-tx" id="appBarLine" href="#" aria-label="앱 출시 안내">앱으로 더 편하게 — App Store · Google Play 2026.12 출시 예정</a>
+        <button type="button" class="appbar-cta" id="appBarCta" data-act="app-alert">출시 알림 받기</button>
+        <button type="button" class="appbar-x" data-act="app-bar-close" aria-label="닫기">✕</button>
+      </div>
       <div class="channels" id="channelsGrid"></div>
       <a class="af-promo" href="#products" data-fr="africa">
         <span class="af-promo-ic" aria-hidden="true">🌍</span>
@@ -2138,10 +2165,12 @@ function isFood(p) { return themeOf(p) === 'food'; }
 var L = {
   ko:{'ch.title':'여행 폴더 8개','ch.sub':'한 번 누르면 바로 열립니다 — 상품부터 항공·호텔·지도·쇼핑·AI 상담까지','pr.title':'지금 인기 있는 여행','pr.sub':'1인 기준 판매가 · 출발일과 인원에 따라 달라질 수 있어요',
       'tk.title':'맨투맨 여행 톡','tk.sub':'여행자와 현지 담당자가 13개 국어로 이야기해요',
-      'book':'예약 문의','from':'1인 기준','days':'{d}일','noRes':'해당 지역 상품이 곧 올라옵니다. 문의 주시면 맞춰 드려요.','f.open':'열기','all':'전체 상품 {n}개'},
+      'book':'예약 문의','from':'1인 기준','days':'{d}일','noRes':'해당 지역 상품이 곧 올라옵니다. 문의 주시면 맞춰 드려요.','f.open':'열기','all':'전체 상품 {n}개',
+      'appbar.line':'앱으로 더 편하게 — App Store · Google Play 2026.12 출시 예정','appbar.cta':'출시 알림 받기'},
   en:{'ch.title':'Eight travel folders','ch.sub':'One tap opens it — tours, flights, hotels, map, shopping and AI help','pr.title':'Popular right now','pr.sub':'Per-person selling price. Final price depends on date and party size',
       'tk.title':'MAN TO MAN Travel Talk','tk.sub':'Travellers and local staff, seven languages',
-      'book':'Request','from':'per person','days':'{d} days','noRes':'No product in this region yet — ask us and we will tailor one.','f.open':'Open','all':'{n} products'}
+      'book':'Request','from':'per person','days':'{d} days','noRes':'No product in this region yet — ask us and we will tailor one.','f.open':'Open','all':'{n} products',
+      'appbar.line':'Get the app — App Store · Google Play, launching Dec 2026','appbar.cta':'Get launch alert'}
 };
 var lang = localStorage.getItem('mm_lang') || 'ko';
 function t(k, v) { var s = (L[lang] && L[lang][k]) || (L.ko[k] || k); return String(s).replace(/\{(\w+)\}/g, function (_, kk) { return v && v[kk] != null ? v[kk] : ''; }); }
@@ -2520,6 +2549,102 @@ function afResp(p) {
     '</dl>' +
     '<p class="af-res-note">' + (en ? 'Flights, visas and vaccinations are not included; entry conditions follow each country\'s rules.'
       : '항공·비자·백신은 포함되지 않으며, 입국 조건은 해당 국가 규정을 따릅니다.') + '</p></div>';
+}
+
+
+/* ---- 앱 출시 알림 띠 (2026-12-10) -------------------------------------
+   · 앱은 아직 스토어에 게시 전입니다 — 실제 스토어 링크·QR·설치 문구를 넣지 않습니다.
+   · 닫으면 이 브라우저에서 하루 동안 숨깁니다(localStorage).
+   · 「출시 알림 받기」는 기존 inquiries 저장 경로(kind='app_alert')를 그대로 씁니다.
+     서버 저장이 안 되면 이 기기에 백업해 두고 화면은 그대로 둡니다. */
+var APPROX_KEY = 'mm_appbar_off', APPALERT_KEY = 'mm_app_alerts';
+function appBarText() {
+  var ko = (typeof lang === 'undefined' || lang === 'ko');
+  var line = $('#appBarLine'), cta = $('#appBarCta');
+  if (line) {
+    line.textContent = ko ? '앱으로 더 편하게 — App Store · Google Play 2026.12 출시 예정'
+                          : 'Get the app — App Store · Google Play, launching Dec 2026';
+    line.title = line.textContent;
+  }
+  if (cta) cta.textContent = ko ? '출시 알림 받기' : 'Get launch alert';
+}
+function appBarInit() {
+  appBarText();
+  var bar = $('#appBar'); if (!bar) return;
+  var off = 0;
+  try { off = Number(localStorage.getItem(APPROX_KEY) || 0) || 0; } catch (e) { off = 0; }
+  bar.hidden = !!(off && (Date.now() - off) < 86400000);
+}
+function appBarClose() {
+  var bar = $('#appBar'); if (bar) bar.hidden = true;
+  try { localStorage.setItem(APPROX_KEY, String(Date.now())); } catch (e) {}
+  toast(lang === 'ko' ? '하루 동안 숨겼습니다.' : 'Hidden for a day.');
+}
+function appAlertMine() {
+  try { var v = JSON.parse(localStorage.getItem(APPALERT_KEY) || '[]'); return Array.isArray(v) ? v : []; }
+  catch (e) { return []; }
+}
+function appAlertSheet() {
+  var ko = (lang === 'ko');
+  showSheet('<button class="close" data-act="close-sheet" aria-label="닫기">✕</button>' +
+    '<div class="body" style="padding-top:20px">' +
+    '<span class="cq-code">APP · 2026.12</span>' +
+    '<h3>' + (ko ? '앱 출시 알림 받기' : 'Get the launch alert') + '</h3>' +
+    '<p class="note" style="margin-top:0">' +
+      (ko ? '어플리케이션은 2026년 12월 출시 예정입니다. 연락처를 남겨 주시면 출시될 때 한 번만 알려드립니다.'
+          : 'The app is due in December 2026. Leave a contact and we will send one message when it goes live.') + '</p>' +
+    '<form class="form" id="appAlertForm">' +
+    '<div class="two">' +
+      '<div><label>' + (ko ? '받는 방법' : 'Channel') + '</label>' +
+        '<select name="channel"><option value="email">' + (ko ? '이메일' : 'Email') + '</option>' +
+        '<option value="sms">' + (ko ? '휴대폰 문자' : 'SMS') + '</option></select></div>' +
+      '<div><label>' + (ko ? '연락처' : 'Contact') + '</label>' +
+        '<input name="contact" maxlength="80" placeholder="' + (ko ? '이메일 또는 휴대폰 번호' : 'Email or phone number') + '"></div>' +
+    '</div>' +
+    '<div><label>' + (ko ? '이름 (선택)' : 'Name (optional)') + '</label><input name="name" maxlength="40"></div>' +
+    '<button class="btn btn-primary btn-full" type="submit">' + (ko ? '출시 알림 신청' : 'Request the alert') + '</button>' +
+    '<p class="note">' + (ko ? '스토어 링크는 출시 후 이 화면과 문자·메일로 안내합니다.' : 'Store links follow once the app is live.') + '</p>' +
+    '</form></div>');
+}
+function submitAppAlert(form) {
+  var ko = (lang === 'ko');
+  var d = new FormData(form);
+  var ch = String(d.get('channel') || 'email');
+  var contact = String(d.get('contact') || '').trim().slice(0, 80);
+  var name = String(d.get('name') || '').trim().slice(0, 40);
+  if (!contact) { toast(ko ? '연락처를 적어 주세요.' : 'Please add a contact.'); return; }
+  if (ch === 'email' && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(contact)) {
+    toast(ko ? '이메일 주소를 확인해 주세요.' : 'Please check the email address.'); return;
+  }
+  if (ch === 'sms' && !/^[0-9+\-\s]{8,20}$/.test(contact)) {
+    toast(ko ? '휴대폰 번호를 확인해 주세요.' : 'Please check the phone number.'); return;
+  }
+  /* 1) 이 기기에 먼저 보관 — 서버가 안 되더라도 신청은 남습니다 */
+  try {
+    var list = appAlertMine();
+    list.unshift({ channel: ch, contact: contact, name: name, at: new Date().toISOString() });
+    localStorage.setItem(APPALERT_KEY, JSON.stringify(list.slice(0, 20)));
+  } catch (e) {}
+  /* 2) 기존 inquiries 저장 경로 (kind='app_alert') */
+  var payload = {
+    kind: 'app_alert', product_code: 'APP-2026', name: name || (ko ? '앱 출시 알림 신청' : 'App launch alert'),
+    phone: ch === 'sms' ? contact : '', email: ch === 'email' ? contact : '',
+    message: (ko ? '앱 출시 알림 신청 · 채널: ' : 'App launch alert · channel: ') + (ch === 'sms' ? (ko ? '휴대폰 문자' : 'SMS') : 'E-mail'),
+    lang: (typeof lang !== 'undefined' ? lang : 'ko'), status: 'new', site: 'mantoman'
+  };
+  var done = function (okNet) {
+    closeSheet();
+    toast(ko
+      ? (okNet ? '신청이 접수되었습니다. 출시되면 알려드릴게요.' : '이 기기에 신청을 보관했습니다. 연결되면 접수됩니다.')
+      : (okNet ? 'Request received. We will let you know at launch.' : 'Saved on this device; it will be sent when the connection returns.'));
+  };
+  if (window.sbOn && sbOn()) {
+    sbFetch('inquiries', { method: 'POST', body: payload, headers: { 'Prefer': 'return=minimal' } })
+      .then(function () { done(true); })
+      .catch(function () { done(false); });
+  } else {
+    done(false);
+  }
 }
 
 function cmpBlock(p) {
@@ -4753,11 +4878,14 @@ document.addEventListener('click', function (e) {
   else if (act === 'fold-hotels') { mmFolderSheet('hotels'); }
   else if (act === 'fold-ground') { mmFolderSheet('ground'); }
   else if (act === 'fold-ai') { e.preventDefault(); genieOpen(); }
+  else if (act === 'app-bar-close') { appBarClose(); }
+  else if (act === 'app-alert') { appAlertSheet(); }
 });
 
 document.addEventListener('submit', function (e) {
   if (e.target.id === 'bookForm') { e.preventDefault(); submitBooking(e.target); }
   if (e.target.id === 'cqForm') { e.preventDefault(); submitCustomQuote(e.target); }
+  if (e.target.id === 'appAlertForm') { e.preventDefault(); submitAppAlert(e.target); }
   if (e.target.id === 'talkForm') { e.preventDefault(); postTalk($('#talkBody').value); }
   if (e.target.id === 'mmFlForm') { e.preventDefault(); mmFlightsRun(); }
   if (e.target.id === 'genieForm') {
@@ -4791,11 +4919,13 @@ function setLang(l) {
     if (m) b.textContent = lang === 'en' ? m[1] : m[0];
   });
   renderChannels();
+  appBarText();
   renderAll(); loadTalk();
 }
 
 /* ---- boot --------------------------------------------------------------- */
 function boot() {
+  appBarInit();
   renderChannels();
   renderChips();
   renderGrid();

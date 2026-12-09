@@ -16,7 +16,7 @@
    ========================================================================== */
 (function () {
   'use strict';
-  if (window.MM_I18N && window.MM_I18N.v === '20261208c') return;
+  if (window.MM_I18N && window.MM_I18N.v === '20261209a') return;
 
   var LANGS = [
     { code: 'ko', label: '한국어', short: 'KO', locale: 'ko-KR' },
@@ -79,7 +79,23 @@
     { re: /^(\d+)\s*건$/, t: {
       en: '{n}', zh: '{n} 件', 'zh-TW': '{n} 件', ja: '{n}件', ru: '{n}', es: '{n}',
       vi: '{n}', th: '{n} รายการ', id: '{n}', fr: '{n}', ar: '{n}' } },
-    { re: /^(\d+)\s*만$/, f: function (m) { return '₩' + (parseInt(m[1], 10) * 10000).toLocaleString('en-US'); } }
+    { re: /^(\d+)\s*만$/, f: function (m) { return '₩' + (parseInt(m[1], 10) * 10000).toLocaleString('en-US'); } },
+    /* 항공 조회 결과: "12편", "2회 경유", "2시간 30분" */
+    { re: /^(\d+)\s*편$/, t: {
+      en: '{n} flights', zh: '{n} 个航班', 'zh-TW': '{n} 個航班', ja: '{n}便', ru: '{n} рейсов',
+      es: '{n} vuelos', vi: '{n} chuyến bay', th: '{n} เที่ยวบิน', id: '{n} penerbangan',
+      fr: '{n} vols', ar: '{n} رحلات', hi: '{n} फ्लाइट' } },
+    { re: /^(\d+)\s*회 경유$/, t: {
+      en: '{n} stops', zh: '经停 {n} 次', 'zh-TW': '轉機 {n} 次', ja: '{n}回乗継', ru: '{n} пересадки',
+      es: '{n} escalas', vi: '{n} điểm dừng', th: 'แวะ {n} ครั้ง', id: '{n} transit',
+      fr: '{n} escales', ar: '{n} توقف', hi: '{n} स्टॉप' } },
+    { re: /^(\d+)\s*시간\s*(\d+)\s*분$/, t: {
+      en: '{h}h {m}m', zh: '{h}小时{m}分', 'zh-TW': '{h}小時{m}分', ja: '{h}時間{m}分', ru: '{h} ч {m} мин',
+      es: '{h} h {m} min', vi: '{h} giờ {m} phút', th: '{h} ชม. {m} น.', id: '{h} j {m} mnt',
+      fr: '{h} h {m} min', ar: '{h} س {m} د', hi: '{h} घं {m} मि' } },
+    { re: /^(\d+)\s*시간$/, t: {
+      en: '{h}h', zh: '{h}小时', 'zh-TW': '{h}小時', ja: '{h}時間', ru: '{h} ч',
+      es: '{h} h', vi: '{h} giờ', th: '{h} ชม.', id: '{h} j', fr: '{h} h', ar: '{h} س', hi: '{h} घं' } }
   ];
 
   function translate(text) {
@@ -114,7 +130,9 @@
       if (rule.f) return rule.f(mm);
       var tpl = rule.t[lang];
       if (!tpl) return null;
-      return tpl.replace(/\{n\}/g, mm[1] || '').replace(/\{d\}/g, mm[1] || '');
+      var out2 = tpl.replace(/\{n\}/g, mm[1] || '').replace(/\{d\}/g, mm[1] || '');
+      if (/\{[hm]\}/.test(out2)) out2 = out2.replace(/\{h\}/g, mm[1] || '0').replace(/\{m\}/g, mm[2] || '0');
+      return out2;
     }
     return null;
   }
@@ -323,7 +341,7 @@
   else boot();
 
   window.MM_I18N = {
-    v: '20261208c',
+    v: '20261209a',
     langs: LANGS,
     lang: function () { return lang; },
     set: setLang,

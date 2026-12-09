@@ -535,7 +535,8 @@ html[dir="rtl"] .card .cta,html[dir="rtl"] .btn .ar{transform:scaleX(-1)}
 .appbar-tx{flex:1 1 auto;min-width:0;color:#fff;font-size:12px;font-weight:700;letter-spacing:-.01em;
   line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-decoration:none}
 .appbar-tx:hover{text-decoration:underline}
-.appbar-cta{flex:0 0 auto;height:30px;padding:0 11px;border-radius:999px;background:#fff;color:#0E5B66;
+.appbar-cta{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;height:30px;padding:0 11px;
+  border-radius:999px;background:#fff;color:#0E5B66;text-decoration:none;
   font-size:11.5px;font-weight:800;white-space:nowrap;border:0;cursor:pointer}
 .appbar-cta:active{transform:scale(.97)}
 .appbar-x{flex:0 0 26px;width:26px;height:26px;border-radius:50%;background:rgba(255,255,255,.14);
@@ -1463,14 +1464,15 @@ html[dir="rtl"] .wfx-c-wx, html[dir="rtl"] .wfx-c-fx { text-align: right; }
       <div class="sec-h">
         <div><h2 data-i18n="ch.title">한 번에 예약</h2><p data-i18n="ch.sub">항공·호텔·입장권을 파트너 최저가로</p></div>
       </div>
-      <!-- 앱 출시 알림 띠 (2026-12-10) — 앱은 아직 스토어 게시 전입니다.
-           스토어 URL 확정 시 아래 <a id="appBarLine" href="#"> 의 href 한 줄만 교체하세요. -->
+      <!-- 앱 설치 안내 띠 (2026-12-10) — 앱은 아직 스토어 게시 전입니다.
+           설치 안내·출시 알림은 전용 페이지 /app(app.html) 한 곳에서 관리합니다.
+           스토어 주소는 app-status.json 한 줄만 고치면 이 띠도 /app 도 함께 바뀝니다. -->
       <div class="appbar" id="appBar" hidden>
         <span class="appbar-ic" aria-hidden="true">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="6.5" y="2.6" width="11" height="18.8" rx="2.6"/><path d="M10.4 5.2h3.2M11 18.6h2"/></svg>
         </span>
-        <a class="appbar-tx" id="appBarLine" href="#" aria-label="앱 출시 안내">앱으로 더 편하게 — App Store · Google Play 2026.12 출시 예정</a>
-        <button type="button" class="appbar-cta" id="appBarCta" data-act="app-alert">출시 알림 받기</button>
+        <a class="appbar-tx" id="appBarLine" href="/app" aria-label="앱 설치 안내">앱으로 더 편하게 — 2026.12 출시 예정 · 설치 안내</a>
+        <a class="appbar-cta" id="appBarCta" href="/app">앱 설치 안내</a>
         <button type="button" class="appbar-x" data-act="app-bar-close" aria-label="닫기">✕</button>
       </div>
       <div class="channels" id="channelsGrid"></div>
@@ -2166,7 +2168,7 @@ var L = {
   ko:{'ch.title':'여행 폴더 8개','ch.sub':'한 번 누르면 바로 열립니다 — 상품부터 항공·호텔·지도·쇼핑·AI 상담까지','pr.title':'지금 인기 있는 여행','pr.sub':'1인 기준 판매가 · 출발일과 인원에 따라 달라질 수 있어요',
       'tk.title':'맨투맨 여행 톡','tk.sub':'여행자와 현지 담당자가 13개 국어로 이야기해요',
       'book':'예약 문의','from':'1인 기준','days':'{d}일','noRes':'해당 지역 상품이 곧 올라옵니다. 문의 주시면 맞춰 드려요.','f.open':'열기','all':'전체 상품 {n}개',
-      'appbar.line':'앱으로 더 편하게 — App Store · Google Play 2026.12 출시 예정','appbar.cta':'출시 알림 받기'},
+      'appbar.line':'앱으로 더 편하게 — 2026.12 출시 예정 · 설치 안내','appbar.cta':'앱 설치 안내'},
   en:{'ch.title':'Eight travel folders','ch.sub':'One tap opens it — tours, flights, hotels, map, shopping and AI help','pr.title':'Popular right now','pr.sub':'Per-person selling price. Final price depends on date and party size',
       'tk.title':'MAN TO MAN Travel Talk','tk.sub':'Travellers and local staff, seven languages',
       'book':'Request','from':'per person','days':'{d} days','noRes':'No product in this region yet — ask us and we will tailor one.','f.open':'Open','all':'{n} products',
@@ -2584,11 +2586,11 @@ function appBarText() {
   var ko = (typeof lang === 'undefined' || lang === 'ko');
   var line = $('#appBarLine'), cta = $('#appBarCta');
   if (line) {
-    line.textContent = ko ? '앱으로 더 편하게 — App Store · Google Play 2026.12 출시 예정'
-                          : 'Get the app — App Store · Google Play, launching Dec 2026';
+    line.textContent = ko ? '앱으로 더 편하게 — 2026.12 출시 예정 · 설치 안내'
+                          : 'Get the app — launching Dec 2026 · install info';
     line.title = line.textContent;
   }
-  if (cta) cta.textContent = ko ? '출시 알림 받기' : 'Get launch alert';
+  if (cta) cta.textContent = ko ? '앱 설치 안내' : 'Install info';
 }
 function appBarInit() {
   appBarText();

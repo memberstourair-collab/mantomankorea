@@ -1,0 +1,7 @@
+{
+  "published": false,
+  "android": "",
+  "ios": "",
+  "updated": "2026-12-10",
+  "note": "앱이 스토어에 공개되면 published를 true로 바꾸고 스토어 주소를 채우세요. /app 페이지가 자동으로 스토어로 이동합니다."
+}

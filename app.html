@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<!--
+  MAN TO MAN Korea / MEMBERS Tour — proprietary website build.
+  Origin: MTM-ORIGIN-20261209-CAB98972
+  © 2026 MAN TO MAN Korea · MEMBERS Tour. All rights reserved.
+  Unauthorized reproduction, distribution or automated collection is prohibited.
+  https://mantomankorea.com/rights.html
+-->
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>맨투맨 앱 — 2026년 12월 출시 예정 | 맨투맨코리아</title>
+<meta name="description" content="실시간 항공 최저가·다구간, 3무 프라이빗 여행, 13개 국어. 맨투맨 앱이 2026년 12월 출시됩니다. 출시 알림을 신청하세요.">
+<meta name="theme-color" content="#0E3B4C">
+<link rel="canonical" href="https://mantomankorea.com/app">
+<link rel="icon" href="/images/logo-mark-96.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MAN TO MAN Korea · MEMBERS Tour">
+<meta property="og:url" content="https://mantomankorea.com/app">
+<meta property="og:title" content="맨투맨 앱 — 2026년 12월 출시 예정">
+<meta property="og:description" content="실시간 항공 최저가·다구간, 3무 프라이빗 여행, 13개 국어. 맨투맨 앱이 2026년 12월 출시됩니다.">
+<meta property="og:image" content="https://mantomankorea.com/images/og-cover.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="맨투맨 앱 — 2026년 12월 출시 예정">
+<meta name="twitter:description" content="실시간 항공 최저가·다구간, 3무 프라이빗 여행, 13개 국어.">
+<meta name="twitter:image" content="https://mantomankorea.com/images/og-cover.jpg">
+<!-- copy-guard:meta -->
+<meta name="copyright" content="© 2026 MAN TO MAN Korea · MEMBERS Tour. All rights reserved.">
+<meta name="rights" content="Unauthorized reproduction, distribution or automated collection is prohibited. https://mantomankorea.com/rights.html">
+<link rel="license" href="https://mantomankorea.com/rights.html">
+<link rel="stylesheet" href="/copy-guard.css">
+<!-- /copy-guard:meta -->
+<style>
+  *{box-sizing:border-box}
+  :root{
+    --deep:#0E3B4C; --deep2:#14586B; --teal:#06807D; --teal2:#0FA3A0;
+    --mint:#5EEAD4; --gold:#C49C4C; --ink:#0D2E2C; --body:#38524F;
+    --line:#DCEBE8; --paper:#FFFFFF; --wash:#F4FBFA;
+  }
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;background:var(--wash);color:var(--ink);
+    font-family:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+    line-height:1.6;word-break:keep-all;overflow-wrap:break-word;
+  }
+  a{color:var(--teal)}
+  .wrap{max-width:560px;margin:0 auto;padding:0 20px}
+  /* ---------- hero ---------- */
+  .hero{
+    position:relative;overflow:hidden;color:#fff;
+    background:radial-gradient(120% 90% at 85% -10%,#2A8C82 0%,#145F6F 45%,#0E3B4C 100%);
+    padding:22px 0 40px;
+  }
+  .hero::after{
+    content:"";position:absolute;right:-90px;top:-60px;width:300px;height:300px;border-radius:50%;
+    background:radial-gradient(circle,rgba(94,234,212,.28),rgba(94,234,212,0) 70%);
+  }
+  .top{display:flex;align-items:center;justify-content:space-between;gap:12px;position:relative;z-index:1}
+  .brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none}
+  .brand img{width:34px;height:34px;border-radius:9px;background:rgba(255,255,255,.10);padding:3px}
+  .brand b{display:block;font-size:15px;letter-spacing:-.01em;line-height:1.2}
+  .brand span{display:block;font-size:10px;letter-spacing:.14em;color:#BFE9E2;font-weight:700}
+  .backlink{font-size:12px;font-weight:700;color:#D8F3EF;text-decoration:none;border:1px solid rgba(255,255,255,.28);
+    border-radius:999px;padding:6px 12px;white-space:nowrap}
+  .appmark{display:flex;align-items:center;gap:12px;margin:26px 0 0;position:relative;z-index:1}
+  .appmark .ic{width:64px;height:64px;border-radius:18px;background:linear-gradient(150deg,#22B8A6,#0F7C8A);
+    display:grid;place-items:center;box-shadow:0 14px 28px -14px rgba(0,0,0,.6);flex:0 0 auto}
+  .appmark .ic svg{width:30px;height:30px;stroke:#fff}
+  .tag{font-size:10.5px;font-weight:800;letter-spacing:.18em;color:#8FE3D8;margin:0 0 4px}
+  h1{margin:0;font-size:30px;line-height:1.18;letter-spacing:-.03em;font-weight:900}
+  .sub{margin:8px 0 0;font-size:15px;color:#D9F2EE;font-weight:600;letter-spacing:-.01em}
+  .pill{display:inline-flex;align-items:center;gap:7px;margin-top:18px;padding:8px 14px;border-radius:999px;
+    background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.26);font-size:12.5px;font-weight:800;color:#fff}
+  .pill i{width:7px;height:7px;border-radius:50%;background:var(--mint);box-shadow:0 0 0 3px rgba(94,234,212,.25)}
+  /* ---------- cards ---------- */
+  .stack{margin-top:-22px;position:relative;z-index:2;padding-bottom:28px}
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:20px;
+    box-shadow:0 18px 40px -30px rgba(13,46,44,.5);margin-bottom:14px}
+  h2{margin:0 0 12px;font-size:15px;letter-spacing:-.02em;display:flex;align-items:center;gap:8px}
+  h2 .dot{width:6px;height:6px;border-radius:2px;background:var(--teal2);display:inline-block}
+  .feat{display:flex;gap:12px;padding:12px 0;border-top:1px solid #EDF5F3}
+  .feat:first-of-type{border-top:0;padding-top:2px}
+  .feat .fi{flex:0 0 34px;width:34px;height:34px;border-radius:11px;background:#E8F7F4;display:grid;place-items:center}
+  .feat .fi svg{width:17px;height:17px;stroke:var(--teal);fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+  .feat b{display:block;font-size:14px;letter-spacing:-.01em}
+  .feat small{display:block;font-size:12.5px;color:#5C7A78;line-height:1.55;margin-top:2px}
+  /* ---------- form ---------- */
+  .alertcard{background:linear-gradient(180deg,#F1FBF9,#FFFFFF)}
+  .alertcard p.note{margin:0 0 14px;font-size:12.5px;color:#4E6E6B}
+  label{display:block;font-size:11.5px;font-weight:800;color:#356059;letter-spacing:.01em;margin:0 0 6px}
+  .row{display:grid;grid-template-columns:1fr;gap:10px}
+  .row1{display:grid;grid-template-columns:1fr;gap:10px}
+  .seg{display:flex;gap:8px}
+  .seg button{flex:1 1 0;height:42px;border:1px solid #CFE5E1;border-radius:12px;background:#fff;color:#4E6E6B;
+    font-family:inherit;font-size:13px;font-weight:800;cursor:pointer;letter-spacing:-.01em}
+  .seg button.on{border-color:var(--teal2);background:#E8F7F4;color:#0B6F6C;box-shadow:inset 0 0 0 1px var(--teal2)}
+  .sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+  input,select{width:100%;height:46px;border:1px solid #CFE5E1;border-radius:12px;background:#fff;color:var(--ink);
+    padding:0 13px;font-size:14px;font-family:inherit;appearance:none;-webkit-appearance:none}
+  select{background-image:url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2306807D' stroke-width='2'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
+    background-repeat:no-repeat;background-position:right 12px center;background-size:16px;padding-right:34px}
+  input:focus,select:focus{outline:none;border-color:var(--teal2);box-shadow:0 0 0 3px rgba(15,163,160,.14)}
+  .btn{display:block;width:100%;height:50px;margin-top:14px;border:0;border-radius:14px;cursor:pointer;
+    background:linear-gradient(120deg,#0E7C8A,#12A38F);color:#fff;font-size:15px;font-weight:800;
+    font-family:inherit;letter-spacing:-.01em;box-shadow:0 14px 24px -16px rgba(14,124,138,.9)}
+  .btn:active{transform:scale(.99)}
+  .btn[disabled]{opacity:.6;cursor:default}
+  .msg{margin:10px 0 0;font-size:12.5px;font-weight:700;color:#0B7A5E;min-height:0}
+  .msg.err{color:#B3392F}
+  /* ---------- stores ---------- */
+  .stores{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:2px}
+  .store{display:flex;align-items:center;gap:9px;border:1px solid #DCEBE8;border-radius:13px;padding:10px 12px;
+    background:#FAFEFD;color:#8AA5A2;text-decoration:none}
+  .store svg{width:20px;height:20px;flex:0 0 20px;fill:#8AA5A2}
+  .store b{display:block;font-size:12.5px;line-height:1.2;color:#5C7A78}
+  .store small{display:block;font-size:10px;color:#93ACAA;margin-top:2px}
+  .store.on{border-color:#BFE6E0;background:#F0FBF9}
+  .store.on svg{fill:var(--teal)}
+  .store.on b{color:var(--ink)}
+  .store.on small{color:var(--teal)}
+  .storehint{margin:10px 0 0;font-size:11.5px;color:#6D8A87}
+  /* ---------- desktop QR ---------- */
+  .desk{display:none}
+  .desk .qwrap{display:flex;gap:16px;align-items:center}
+  .desk img.qr{width:132px;height:132px;border:1px solid var(--line);border-radius:12px;background:#fff;padding:6px}
+  .desk b{display:block;font-size:14px}
+  .desk small{display:block;font-size:12.5px;color:#5C7A78;line-height:1.55;margin-top:4px}
+  @media(min-width:760px){.desk{display:block}}
+  /* ---------- footer ---------- */
+  footer{padding:8px 0 34px;text-align:center;font-size:11.5px;color:#7E9A97}
+  footer a{color:#5C7A78;text-decoration:none;font-weight:700}
+  footer .fl{margin-bottom:6px}
+  footer .fl a + a::before{content:"·";margin:0 8px;color:#B9CECB}
+  html[dir="rtl"] body{direction:rtl}
+  html[dir="rtl"] input,html[dir="rtl"] select{text-align:right}
+  html[dir="rtl"] select{background-position:left 12px center;padding-right:13px;padding-left:34px}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="top">
+      <a class="brand" href="/">
+        <img src="/images/logo-mark.png" alt="MAN TO MAN Korea">
+        <span><b>MAN TO MAN</b><span>KOREA · TRAVEL</span></span>
+      </a>
+      <a class="backlink" href="/" data-i18n="home">맨투맨코리아 홈</a>
+    </div>
+
+    <div class="appmark">
+      <span class="ic" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6.5" y="2.6" width="11" height="18.8" rx="2.6"/><path d="M10.4 5.2h3.2M11 18.6h2"/></svg>
+      </span>
+      <div>
+        <p class="tag" data-i18n="tag">MAN TO MAN KOREA · APP</p>
+        <h1 data-i18n="h1">맨투맨 앱</h1>
+      </div>
+    </div>
+    <p class="sub" data-i18n="sub">여행의 모든 순간을 손안에</p>
+    <span class="pill"><i></i><span data-i18n="status">2026.12 출시 예정</span></span>
+  </div>
+</header>
+
+<main class="wrap stack">
+
+  <section class="card">
+    <div class="feat">
+      <span class="fi"><svg viewBox="0 0 24 24"><path d="M2.5 12h19M12 2.5c2.7 2.8 2.7 16.2 0 19M12 2.5c-2.7 2.8-2.7 16.2 0 19"/><circle cx="12" cy="12" r="9.5"/></svg></span>
+      <div><b data-i18n="f1">실시간 항공 최저가 · 다구간</b><small data-i18n="f1s">국내·해외 항공을 한 번에 비교하고, 여러 도시를 잇는 일정도 찾습니다.</small></div>
+    </div>
+    <div class="feat">
+      <span class="fi"><svg viewBox="0 0 24 24"><path d="M3 13l2-5.2A2 2 0 016.9 6.5h10.2A2 2 0 0119 7.8L21 13v5H3v-5z"/><path d="M3 13h18M6.5 18v2M17.5 18v2"/><circle cx="7.5" cy="15" r="1.1" fill="#06807D" stroke="none"/><circle cx="16.5" cy="15" r="1.1" fill="#06807D" stroke="none"/></svg></span>
+      <div><b data-i18n="f2">3무 프라이빗 여행</b><small data-i18n="f2s">쇼핑·팁·옵션 없는 전용차량과 전담가이드, 우리끼리 떠나는 맞춤 일정.</small></div>
+    </div>
+    <div class="feat">
+      <span class="fi"><svg viewBox="0 0 24 24"><path d="M4 5.5h9.5A2.5 2.5 0 0116 8v10H6.5A2.5 2.5 0 014 15.5v-10z"/><path d="M16 9h2.5A1.5 1.5 0 0120 10.5v5A1.5 1.5 0 0118.5 17H16M7.2 9.2h5.6M7.2 12.2h4"/></svg></span>
+      <div><b data-i18n="f3">13개 국어</b><small data-i18n="f3s">한국어·영어·일본어·중국어·아랍어까지 13개 국어로 상담합니다.</small></div>
+    </div>
+  </section>
+
+  <section class="card alertcard" id="alertCard">
+    <h2><span class="dot"></span><span data-i18n="alertTitle">출시 알림 받기</span></h2>
+    <p class="note" data-i18n="alertNote">출시되는 날, 딱 한 번만 알려드립니다.</p>
+    <form id="alertForm" novalidate>
+      <div>
+        <label id="chLabel" data-i18n="ch">받는 방법</label>
+        <div class="seg" role="group" aria-labelledby="chLabel">
+          <button type="button" class="seg-b on" data-ch="email" data-i18n="email">이메일</button>
+          <button type="button" class="seg-b" data-ch="sms" data-i18n="sms">휴대폰 문자</button>
+        </div>
+        <select id="ch" name="channel" class="sr" tabindex="-1" aria-hidden="true">
+          <option value="email">이메일</option>
+          <option value="sms">휴대폰 문자</option>
+        </select>
+      </div>
+      <div style="margin-top:10px">
+        <label for="contact" data-i18n="contact">연락처</label>
+        <input id="contact" name="contact" maxlength="80" autocomplete="email" inputmode="email" placeholder="이메일 또는 휴대폰 번호" data-i18n-ph="contactPh">
+      </div>
+      <div style="margin-top:10px">
+        <label for="name" data-i18n="name">이름 (선택)</label>
+        <input id="name" name="name" maxlength="40" autocomplete="name">
+      </div>
+      <button class="btn" type="submit" id="submitBtn" data-i18n="submit">출시 알림 신청</button>
+      <p class="msg" id="msg" role="status" aria-live="polite"></p>
+    </form>
+  </section>
+
+  <section class="card">
+    <h2><span class="dot"></span><span data-i18n="stores">스토어에서 만나요</span></h2>
+    <div class="stores">
+      <a class="store" id="playBtn" href="#" aria-disabled="true" data-store="android">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.6 2.3c-.3.3-.5.8-.5 1.4v16.6c0 .6.2 1.1.5 1.4l.1.1 9.3-9.3v-.2L3.7 2.2l-.1.1zm12.1 12.1l-3-3v-.2l3-3 .1.1 3.6 2c1 .6 1 1.5 0 2.1l-3.6 2h-.1zM18.3 15.7l-3.6-2-3.1 3.1 3.1 3.1 3.6-2c1-.6 1-1.6 0-2.2zM4.5 22.2l9.3-9.3-9.3-9.3c-.4.4-.6 1-.6 1.7v15.2c0 .7.2 1.3.6 1.7z" opacity=".9"/></svg>
+        <span><b>Google Play</b><small data-i18n="status">2026.12 출시 예정</small></span>
+      </a>
+      <a class="store" id="iosBtn" href="#" aria-disabled="true" data-store="ios">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.8c0-2.2 1.8-3.3 1.9-3.3-1-1.5-2.6-1.7-3.2-1.7-1.4-.1-2.7.8-3.4.8-.7 0-1.8-.8-3-.8-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.1 9.3.8 1.1 1.7 2.3 2.9 2.3 1.2 0 1.6-.7 3-.7 1.4 0 1.8.7 3 .7 1.2 0 2-1.1 2.8-2.2.9-1.3 1.2-2.5 1.2-2.6-.1 0-2.5-1-2.5-4.1zM14.3 6.1c.6-.8 1.1-1.9 1-3-.9 0-2 .6-2.7 1.4-.6.7-1.1 1.8-1 2.9 1 .1 2.1-.5 2.7-1.3z"/></svg>
+        <span><b>App Store</b><small data-i18n="iosNote">iPhone 앱은 심사 후 열립니다.</small></span>
+      </a>
+    </div>
+    <p class="storehint" id="storeHint" data-i18n="storeHint">스토어 링크는 공개되는 날 이 페이지에서 열립니다.</p>
+  </section>
+
+  <section class="card desk">
+    <div class="qwrap">
+      <img class="qr" id="qrImg" src="/images/app-qr.png" alt="QR — mantomankorea.com/app" width="132" height="132">
+      <div>
+        <b data-i18n="deskTitle">휴대폰으로 QR을 스캔하세요</b>
+        <small data-i18n="deskNote">이 페이지가 열리고, 앱이 공개되면 스토어로 바로 연결됩니다.</small>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="fl"><a href="/privacy.html" data-i18n="privacy">개인정보처리방침</a><a href="/" data-i18n="home">맨투맨코리아 홈</a></div>
+    <div data-i18n="foot">© 2026 MAN TO MAN Korea · MEMBERS Tour</div>
+  </footer>
+</main>
+
+<script>
+/* ============================================================================
+   맨투맨 앱 · 설치 안내 (/app) — 2026-12-10
+   · 앱은 아직 스토어에 공개 전입니다. 이 페이지는 지금 '출시 알림'을 받고,
+     공개되면 자동으로 스토어로 넘겨 줍니다. (영상 QR = 이 주소 고정)
+   · 공개 판단은 두 곳을 봅니다.
+       1) genie-api 워커 /api/appstatus (서버가 플레이 스토어를 확인 · CORS 허용)
+       2) 같은 사이트의 /app-status.json  {"published":true,"android":"…","ios":"…"}
+     어느 쪽이든 published=true 이고 이 기기에 맞는 스토어 주소가 있으면 즉시 이동.
+   · 페이지를 그냥 보고 싶으면 주소 뒤에 ?stay=1 을 붙입니다.
+   ========================================================================== */
+(function () {
+  'use strict';
+
+  /* ---------------- i18n ---------------- */
+  var PACK = {
+    ko: {
+      title: '맨투맨 앱 — 2026년 12월 출시 예정 | 맨투맨코리아',
+      desc: '실시간 항공 최저가·다구간, 3무 프라이빗 여행, 13개 국어. 맨투맨 앱이 2026년 12월 출시됩니다. 출시 알림을 신청하세요.',
+      tag: 'MAN TO MAN KOREA · APP', h1: '맨투맨 앱', sub: '여행의 모든 순간을 손안에',
+      f1: '실시간 항공 최저가 · 다구간', f1s: '국내·해외 항공을 한 번에 비교하고, 여러 도시를 잇는 일정도 찾습니다.',
+      f2: '3무 프라이빗 여행', f2s: '쇼핑·팁·옵션 없는 전용차량과 전담가이드, 우리끼리 떠나는 맞춤 일정.',
+      f3: '13개 국어', f3s: '한국어·영어·일본어·중국어·아랍어까지 13개 국어로 상담합니다.',
+      status: '2026.12 출시 예정',
+      alertTitle: '출시 알림 받기', alertNote: '출시되는 날, 딱 한 번만 알려드립니다.',
+      ch: '받는 방법', email: '이메일', sms: '휴대폰 문자', contact: '연락처', contactPh: '이메일 또는 휴대폰 번호',
+      name: '이름 (선택)', submit: '출시 알림 신청', sending: '신청 중…',
+      ok: '신청이 접수되었습니다. 출시되면 알려드릴게요.',
+      okLocal: '이 기기에 신청을 보관했습니다. 연결되면 접수됩니다.',
+      needContact: '연락처를 적어 주세요.', badEmail: '이메일 주소를 확인해 주세요.', badPhone: '휴대폰 번호를 확인해 주세요.',
+      stores: '스토어에서 만나요', iosNote: 'iPhone 앱은 심사 후 열립니다.',
+      storeHint: '스토어 링크는 공개되는 날 이 페이지에서 열립니다.',
+      deskTitle: '휴대폰으로 QR을 스캔하세요', deskNote: '이 페이지가 열리고, 앱이 공개되면 스토어로 바로 연결됩니다.',
+      privacy: '개인정보처리방침', home: '맨투맨코리아 홈', foot: '© 2026 MAN TO MAN Korea · MEMBERS Tour'
+    },
+    en: {
+      title: 'MAN TO MAN app — launching December 2026',
+      desc: 'Live lowest fares and multi-city flights, private no-shopping tours, 13 languages. The MAN TO MAN app launches in December 2026 — get the launch alert.',
+      tag: 'MAN TO MAN KOREA · APP', h1: 'MAN TO MAN app', sub: 'Every moment of the journey, in your hand',
+      f1: 'Live lowest fares · multi-city', f1s: 'Compare domestic and international flights at once, and plan routes across several cities.',
+      f2: 'Private tours, no extras', f2s: 'No shopping stops, no tips, no optional extras — your own car and your own guide.',
+      f3: '13 languages', f3s: 'Korean, English, Japanese, Chinese, Arabic and more — support in 13 languages.',
+      status: 'Launching Dec 2026',
+      alertTitle: 'Get the launch alert', alertNote: 'One message on the day it goes live, nothing else.',
+      ch: 'Channel', email: 'Email', sms: 'Text message', contact: 'Contact', contactPh: 'Email or phone number',
+      name: 'Name (optional)', submit: 'Request the alert', sending: 'Sending…',
+      ok: 'Request received. We will let you know at launch.',
+      okLocal: 'Saved on this device; it will be sent when the connection returns.',
+      needContact: 'Please add a contact.', badEmail: 'Please check the email address.', badPhone: 'Please check the phone number.',
+      stores: 'Find us on the stores', iosNote: 'The iPhone app follows after review.',
+      storeHint: 'The store links open right here on the day it goes live.',
+      deskTitle: 'Scan the QR with your phone', deskNote: 'This page opens, and once the app is live it sends you straight to the store.',
+      privacy: 'Privacy policy', home: 'MAN TO MAN home', foot: '© 2026 MAN TO MAN Korea · MEMBERS Tour'
+    },
+    ja: {
+      title: 'MAN TO MAN アプリ — 2026年12月リリース予定',
+      desc: 'リアルタイムの航空券最安値・マルチシティ、3無のプライベートツアー、13言語。MAN TO MAN アプリは2026年12月リリース予定です。',
+      tag: 'MAN TO MAN KOREA · APP', h1: 'MAN TO MAN アプリ', sub: '旅のすべてを、手のひらに',
+      f1: '航空券の最安値・マルチシティ', f1s: '国内線も国際線も一度に比較。複数都市をめぐる旅程も検索できます。',
+      f2: '3無のプライベートツアー', f2s: 'ショッピング・チップ・オプションなし。専用車と専任ガイドで、自分たちだけの旅。',
+      f3: '13言語', f3s: '韓国語・英語・日本語・中国語・アラビア語など13言語でご案内します。',
+      status: '2026年12月リリース予定',
+      alertTitle: 'リリース通知を受け取る', alertNote: '公開日に一度だけお知らせします。',
+      ch: '受け取り方法', email: 'メール', sms: 'SMS', contact: '連絡先', contactPh: 'メールまたは電話番号',
+      name: 'お名前（任意）', submit: 'リリース通知を登録', sending: '送信中…',
+      ok: '受け付けました。リリース時にご連絡します。',
+      okLocal: 'この端末に保存しました。接続できると送信されます。',
+      needContact: '連絡先をご入力ください。', badEmail: 'メールアドレスをご確認ください。', badPhone: '電話番号をご確認ください。',
+      stores: 'ストアでお会いしましょう', iosNote: 'iPhone 版は審査後に公開されます。',
+      storeHint: 'ストアのリンクは公開日にこのページで開きます。',
+      deskTitle: 'スマートフォンでQRを読み取ってください', deskNote: 'このページが開き、アプリ公開後はストアへ直接つながります。',
+      privacy: 'プライバシーポリシー', home: 'MAN TO MAN ホーム', foot: '© 2026 MAN TO MAN Korea · MEMBERS Tour'
+    },
+    zh: {
+      title: 'MAN TO MAN 应用 — 预计 2026 年 12 月上线',
+      desc: '实时最低机票与多段行程、无购物无小费的私家团、13 种语言。MAN TO MAN 应用预计 2026 年 12 月上线。',
+      tag: 'MAN TO MAN KOREA · APP', h1: 'MAN TO MAN 应用', sub: '旅途的每一刻，尽在掌中',
+      f1: '实时最低机票 · 多段行程', f1s: '国内外航班一次比较，串联多座城市的行程也能搜索。',
+      f2: '三无私家团', f2s: '无购物、无小费、无自费项目，专车专导，只属于你们的行程。',
+      f3: '13 种语言', f3s: '韩语、英语、日语、中文、阿拉伯语等 13 种语言为您服务。',
+      status: '预计 2026 年 12 月上线',
+      alertTitle: '预约上线通知', alertNote: '上线当天只通知您一次。',
+      ch: '接收方式', email: '电子邮件', sms: '短信', contact: '联系方式', contactPh: '邮箱或手机号',
+      name: '姓名（选填）', submit: '预约通知', sending: '提交中…',
+      ok: '已收到。上线时我们会通知您。',
+      okLocal: '已保存在本机，联网后将自动提交。',
+      needContact: '请填写联系方式。', badEmail: '请检查邮箱地址。', badPhone: '请检查手机号。',
+      stores: '在应用商店见', iosNote: 'iPhone 版审核后将上线。',
+      storeHint: '上线当天，应用商店链接会在这里开放。',
+      deskTitle: '请用手机扫描二维码', deskNote: '打开此页面，应用上线后将直接跳转到应用商店。',
+      privacy: '隐私政策', home: 'MAN TO MAN 首页', foot: '© 2026 MAN TO MAN Korea · MEMBERS Tour'
+    },
+    'zh-TW': {
+      title: 'MAN TO MAN 應用 — 預計 2026 年 12 月上線',
+      desc: '即時最低機票與多段行程、無購物無小費的私家團、13 種語言。MAN TO MAN 應用預計 2026 年 12 月上線。',
+      tag: 'MAN TO MAN KOREA · APP', h1: 'MAN TO MAN 應用', sub: '旅途的每一刻，盡在掌中',
+      f1: '即時最低機票 · 多段行程', f1s: '國內外航班一次比較，串連多座城市的行程也能搜尋。',
+      f2: '三無私家團', f2s: '無購物、無小費、無自費項目，專車專導，只屬於你們的行程。',
+      f3: '13 種語言', f3s: '韓語、英語、日語、中文、阿拉伯語等 13 種語言為您服務。',
+      status: '預計 2026 年 12 月上線',
+      alertTitle: '預約上線通知', alertNote: '上線當天只通知您一次。',
+      ch: '接收方式', email: '電子郵件', sms: '簡訊', contact: '聯絡方式', contactPh: '電子郵件或手機號碼',
+      name: '姓名（選填）', submit: '預約通知', sending: '提交中…',
+      ok: '已收到。上線時我們會通知您。',
+      okLocal: '已保存在本機，連網後將自動提交。',
+      needContact: '請填寫聯絡方式。', badEmail: '請檢查電子郵件地址。', badPhone: '請檢查手機號碼。',
+      stores: '在應用程式商店見', iosNote: 'iPhone 版審核後將上線。',
+      storeHint: '上線當天，應用程式商店連結會在這裡開放。',
+      deskTitle: '請用手機掃描 QR 碼', deskNote: '開啟此頁面，應用上線後將直接跳转到應用程式商店。',
+      privacy: '隱私權政策', home: 'MAN TO MAN 首頁', foot: '© 2026 MAN TO MAN Korea · MEMBERS Tour'
+    },
+    es: {
+      title: 'App MAN TO MAN — lanzamiento en diciembre de 2026',
+      desc: 'Tarifas mínimas en tiempo real y vuelos multi-ciudad, viajes privados sin compras, 13 idiomas. La app MAN TO MAN llega en diciembre de 2026.',
+      tag: 'MAN TO MAN KOREA · APP', h1: 'App MAN TO MAN', sub: 'Cada momento del viaje, en tu mano',
+      f1: 'Tarifas mínimas · multi-ciudad', f1s: 'Compara vuelos nacionales e internacionales a la vez y combina varias ciudades en un viaje.',
+      f2: 'Viajes privados sin extras', f2s: 'Sin paradas de compras, sin propinas ni extras: coche y guía solo para ti.',
+      f3: '13 idiomas', f3s: 'Coreano, inglés, japonés, chino, árabe y más: atención en 13 idiomas.',
+      status: 'Lanzamiento dic. 2026',
+      alertTitle: 'Recibir el aviso de lanzamiento', alertNote: 'Un solo mensaje el día que salga.',
+      ch: 'Cómo recibirlo', email: 'Correo', sms: 'SMS', contact: 'Contacto', contactPh: 'Correo o número de teléfono',
+      name: 'Nombre (opcional)', submit: 'Solicitar el aviso', sending: 'Enviando…',
+      ok: 'Solicitud recibida. Te avisaremos en el lanzamiento.',
+      okLocal: 'Guardado en este dispositivo; se enviará cuando vuelva la conexión.',
+      needContact: 'Añade un contacto.', badEmail: 'Revisa el correo electrónico.', badPhone: 'Revisa el número de teléfono.',
+      stores: 'Nos vemos en las tiendas', iosNote: 'La app para iPhone llegará tras la revisión.',
+      storeHint: 'Los enlaces a las tiendas se abrirán aquí el día del lanzamiento.',
+      deskTitle: 'Escanea el QR con tu teléfono', deskNote: 'Se abrirá esta página y, cuando la app esté disponible, te llevará a la tienda.',
+      privacy: 'Política de privacidad', home: 'Inicio de MAN TO MAN', foot: '© 2026 MAN TO MAN Korea · MEMBERS Tour'
+    },
+    ru: {
+      title: 'Приложение MAN TO MAN — выход в декабре 2026',
+      desc: 'Минимальные тарифы в реальном времени и мультигородские перелёты, приватные туры без покупок, 13 языков. Приложение MAN TO MAN выйдет в декабре 2026 года.',
+      tag: 'MAN TO MAN KOREA · APP', h1: 'Приложение MAN TO MAN', sub: 'Каждое мгновение пути — в вашей руке',
+      f1: 'Минимальные тарифы · мультигород', f1s: 'Сравнивайте внутренние и международные рейсы сразу и соединяйте несколько городов в одном маршруте.',
+      f2: 'Приватные туры без доплат', f2s: 'Без магазинов, чаевых и доп. опций — свой автомобиль и свой гид.',
+      f3: '13 языков', f3s: 'Корейский, английский, японский, китайский, арабский и другие — поддержка на 13 языках.',
+      status: 'Выход в дек. 2026',
+      alertTitle: 'Получить уведомление о выходе', alertNote: 'Одно сообщение в день выхода.',
+      ch: 'Способ связи', email: 'E-mail', sms: 'SMS', contact: 'Контакт', contactPh: 'E-mail или номер телефона',
+      name: 'Имя (необязательно)', submit: 'Оставить заявку', sending: 'Отправка…',
+      ok: 'Заявка принята. Сообщим о выходе.',
+      okLocal: 'Сохранено на этом устройстве; отправится при появлении связи.',
+      needContact: 'Укажите контакт.', badEmail: 'Проверьте адрес e-mail.', badPhone: 'Проверьте номер телефона.',
+      stores: 'Ждём вас в магазинах приложений', iosNote: 'Версия для iPhone появится после проверки.',
+      storeHint: 'Ссылки на магазины откроются здесь в день выхода.',
+      deskTitle: 'Отсканируйте QR телефоном', deskNote: 'Откроется эта страница, а после выхода приложения она сразу приведёт в магазин.',
+      privacy: 'Политика конфиденциальности', home: 'Главная MAN TO MAN', foot: '© 2026 MAN TO MAN Korea · MEMBERS Tour'
+    },
+    vi: {
+      title: 'Ứng dụng MAN TO MAN — ra mắt tháng 12/2026',
+      desc: 'Giá vé thấp nhất theo thời gian thực, hành trình nhiều thành phố, tour riêng không mua sắm, 13 ngôn ngữ. Ứng dụng MAN TO MAN ra mắt tháng 12/2026.',
+      tag: 'MAN TO MAN KOREA · APP', h1: 'Ứng dụng MAN TO MAN', sub: 'Trọn vẹn hành trình trong tầm tay',
+      f1: 'Giá vé thấp nhất · nhiều chặng', f1s: 'So sánh vé nội địa và quốc tế cùng lúc, nối nhiều thành phố trong một hành trình.',
+      f2: 'Tour riêng không phụ phí', f2s: 'Không mua sắm, không tiền tip, không dịch vụ tự chọn — xe và hướng dẫn viên riêng.',
+      f3: '13 ngôn ngữ', f3s: 'Hàn, Anh, Nhật, Trung, Ả Rập... hỗ trợ bằng 13 ngôn ngữ.',
+      status: 'Ra mắt tháng 12/2026',
+      alertTitle: 'Nhận thông báo ra mắt', alertNote: 'Chỉ một tin nhắn vào ngày ra mắt.',
+      ch: 'Cách nhận', email: 'Email', sms: 'Tin nhắn', contact: 'Liên hệ', contactPh: 'Email hoặc số điện thoại',
+      name: 'Tên (không bắt buộc)', submit: 'Đăng ký nhận tin', sending: 'Đang gửi…',
+      ok: 'Đã nhận. Chúng tôi sẽ báo khi ra mắt.',
+      okLocal: 'Đã lưu trên thiết bị này; sẽ gửi khi có kết nối.',
+      needContact: 'Vui lòng nhập liên hệ.', badEmail: 'Vui lòng kiểm tra email.', badPhone: 'Vui lòng kiểm tra số điện thoại.',
+      stores: 'Hẹn gặp trên cửa hàng ứng dụng', iosNote: 'Ứng dụng iPhone sẽ có sau khi được duyệt.',
+      storeHint: 'Liên kết cửa hàng sẽ mở tại đây vào ngày ra mắt.',
+      deskTitle: 'Quét mã QR bằng điện thoại', deskNote: 'Trang này sẽ mở ra, và khi ứng dụng phát hành sẽ dẫn thẳng tới cửa hàng.',
+      privacy: 'Chính sách quyền riêng tư', home: 'Trang chủ MAN TO MAN', foot: '© 2026 MAN TO MAN Korea · MEMBERS Tour'
+    },
+    fr: {
+      title: 'Application MAN TO MAN — sortie en décembre 2026',
+      desc: "Meilleurs tarifs en temps réel et vols multi-villes, voyages privés sans shopping, 13 langues. L'application MAN TO MAN sort en décembre 2026.",
+      tag: 'MAN TO MAN KOREA · APP', h1: 'Application MAN TO MAN', sub: 'Chaque instant du voyage, dans votre main',
+      f1: 'Meilleurs tarifs · multi-villes', f1s: "Comparez vols intérieurs et internationaux d'un coup, et reliez plusieurs villes.",
+      f2: 'Voyages privés sans extras', f2s: 'Sans boutiques, sans pourboires, sans options — voiture et guide rien que pour vous.',
+      f3: '13 langues', f3s: 'Coréen, anglais, japonais, chinois, arabe et plus — assistance en 13 langues.',
+      status: 'Sortie déc. 2026',
+      alertTitle: "Recevoir l'alerte de sortie", alertNote: 'Un seul message le jour de la sortie.',
+      ch: 'Comment la recevoir', email: 'E-mail', sms: 'SMS', contact: 'Contact', contactPh: 'E-mail ou numéro de téléphone',
+      name: 'Nom (facultatif)', submit: "Demander l'alerte", sending: 'Envoi…',
+      ok: 'Demande reçue. Nous vous préviendrons à la sortie.',
+      okLocal: "Enregistré sur cet appareil ; l'envoi se fera au retour de la connexion.",
+      needContact: 'Ajoutez un contact.', badEmail: "Vérifiez l'adresse e-mail.", badPhone: 'Vérifiez le numéro de téléphone.',
+      stores: 'Rendez-vous sur les stores', iosNote: 'La version iPhone suivra après validation.',
+      storeHint: "Les liens vers les stores s'ouvriront ici le jour de la sortie.",
+      deskTitle: 'Scannez le QR avec votre téléphone', deskNote: "Cette page s'ouvre et, une fois l'application disponible, vous mène directement au store.",
+      privacy: 'Politique de confidentialité', home: 'Accueil MAN TO MAN', foot: '© 2026 MAN TO MAN Korea · MEMBERS Tour'
+    }
+  };
+  var ALIAS = { 'zh-cn': 'zh', 'zh-hans': 'zh', 'zh-sg': 'zh', 'zh-tw': 'zh-TW', 'zh-hk': 'zh-TW', 'zh-hant': 'zh-TW' };
+
+  function pickLang() {
+    var q = '';
+    try { q = (new URLSearchParams(location.search)).get('lang') || ''; } catch (e) {}
+    var raw = (q || navigator.language || 'ko').replace('_', '-');
+    var low = raw.toLowerCase();
+    if (PACK[raw]) return raw;
+    if (ALIAS[low]) return ALIAS[low];
+    var two = low.split('-')[0];
+    if (low.indexOf('zh') === 0) return 'zh';
+    if (PACK[two]) return two;
+    return 'en';
+  }
+  var LANG = pickLang();
+  var P = PACK[LANG] || PACK.en;
+  function T(k) { return (P[k] != null ? P[k] : (PACK.en[k] != null ? PACK.en[k] : k)); }
+
+  function applyLang() {
+    document.documentElement.lang = LANG;
+    document.documentElement.dir = (LANG === 'ar' || LANG === 'hi' ? 'ltr' : 'ltr');
+    document.title = T('title');
+    var d = document.querySelector('meta[name="description"]'); if (d) d.setAttribute('content', T('desc'));
+    var ot = document.querySelector('meta[property="og:title"]'); if (ot) ot.setAttribute('content', T('title'));
+    var od = document.querySelector('meta[property="og:description"]'); if (od) od.setAttribute('content', T('desc'));
+    var each = function (sel, fn) { Array.prototype.forEach.call(document.querySelectorAll(sel), fn); };
+    each('[data-i18n]', function (el) { el.textContent = T(el.getAttribute('data-i18n')); });
+    each('[data-i18n-ph]', function (el) { el.setAttribute('placeholder', T(el.getAttribute('data-i18n-ph'))); });
+    var c = document.getElementById('contact');
+    if (c) c.setAttribute('inputmode', document.getElementById('ch').value === 'sms' ? 'tel' : 'email');
+  }
+  applyLang();
+
+  var $ = function (id) { return document.getElementById(id); };
+  var RTL = false;
+
+  /* ---------------- Supabase 저장 경로 (사이트와 동일) ---------------- */
+  var DB = {
+    url: 'https://bbrdnbmhdpkxvzoqtbjs.supabase.co',
+    key: 'sb_publishable_KRQt77DpmURpjOVdbA8Qpg_plVaDsHT'
+  };
+  var LOCAL_KEY = 'mm_app_alerts';
+
+  function toastMsg(ok, text) {
+    var m = $('msg'); if (!m) return;
+    m.textContent = text || '';
+    m.className = 'msg' + (ok ? '' : ' err');
+  }
+
+  function saveLocal(rec) {
+    try {
+      var list = JSON.parse(localStorage.getItem(LOCAL_KEY) || '[]');
+      if (!Array.isArray(list)) list = [];
+      list.unshift(rec);
+      localStorage.setItem(LOCAL_KEY, JSON.stringify(list.slice(0, 20)));
+    } catch (e) {}
+  }
+
+  var chSel = $('ch');
+  function syncChannel() {
+    var c = $('contact');
+    if (!c) return;
+    c.setAttribute('inputmode', chSel.value === 'sms' ? 'tel' : 'email');
+    c.setAttribute('autocomplete', chSel.value === 'sms' ? 'tel' : 'email');
+    Array.prototype.forEach.call(document.querySelectorAll('.seg-b'), function (b) {
+      b.classList.toggle('on', b.getAttribute('data-ch') === chSel.value);
+    });
+  }
+  if (chSel) chSel.addEventListener('change', syncChannel);
+  Array.prototype.forEach.call(document.querySelectorAll('.seg-b'), function (b) {
+    b.addEventListener('click', function () { chSel.value = b.getAttribute('data-ch'); syncChannel(); });
+  });
+  syncChannel();
+
+  var form = $('alertForm');
+  if (form) form.addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    var ch = chSel.value === 'sms' ? 'sms' : 'email';
+    var contact = String(($('contact').value || '')).trim().slice(0, 80);
+    var name = String(($('name').value || '')).trim().slice(0, 40);
+    if (!contact) { toastMsg(false, T('needContact')); $('contact').focus(); return; }
+    if (ch === 'email' && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(contact)) { toastMsg(false, T('badEmail')); $('contact').focus(); return; }
+    if (ch === 'sms' && !/^[0-9+\-\s]{8,20}$/.test(contact)) { toastMsg(false, T('badPhone')); $('contact').focus(); return; }
+
+    var payload = {
+      kind: 'app_alert', product_code: 'APP-2026',
+      name: name || '앱 출시 알림 신청',
+      phone: ch === 'sms' ? contact : '', email: ch === 'email' ? contact : '',
+      message: '앱 출시 알림 신청 · 채널: ' + (ch === 'sms' ? '휴대폰 문자' : 'E-mail') + ' · 경로: /app QR',
+      lang: LANG, status: 'new', site: 'mantoman'
+    };
+    saveLocal({ channel: ch, contact: contact, name: name, at: new Date().toISOString(), src: 'app' });
+
+    var btn = $('submitBtn');
+    if (btn) { btn.disabled = true; btn.textContent = T('sending'); }
+    var done = function (okNet) {
+      if (btn) { btn.disabled = false; btn.textContent = T('submit'); }
+      toastMsg(okNet, okNet ? T('ok') : T('okLocal'));
+      if (okNet) { $('contact').value = ''; $('name').value = ''; }
+    };
+    if (!(window.fetch && DB.url && DB.key)) { done(false); return; }
+    fetch(DB.url + '/rest/v1/inquiries', {
+      method: 'POST',
+      headers: {
+        'apikey': DB.key, 'Authorization': 'Bearer ' + DB.key,
+        'Content-Type': 'application/json', 'Prefer': 'return=minimal'
+      },
+      body: JSON.stringify(payload)
+    }).then(function (r) { done(r.ok); }).catch(function () { done(false); });
+  });
+
+  /* ---------------- 공개 여부 → 스토어 이동 ---------------- */
+  var WORKER = 'https://genie-api.memberstourair.workers.dev';
+  var APP_ID = 'com.mantomankorea.app';
+  var STAY = /[?&]stay=1/.test(location.search);
+  var UA = navigator.userAgent || '';
+  var IS_IOS = /iPhone|iPad|iPod/.test(UA) || (/Macintosh/.test(UA) && (navigator.maxTouchPoints || 0) > 1);
+  var IS_ANDROID = /Android/i.test(UA);
+
+  function storeLinks(st) {
+    // 서버/JSON 이 준 주소를 우선하고, 없으면 앱 ID 로 만듭니다.
+    var play = (st && st.android) || ('https://play.google.com/store/apps/details?id=' + APP_ID);
+    var ios = (st && st.ios) || '';
+    return { play: play, ios: ios };
+  }
+
+  function paintStores(st) {
+    var s = storeLinks(st);
+    var play = $('playBtn'), ios = $('iosBtn'), hint = $('storeHint');
+    if (play) { play.href = s.play; play.classList.add('on'); play.setAttribute('aria-disabled', 'false');
+      play.querySelector('small').textContent = 'Google Play'; }
+    if (ios && s.ios) {
+      ios.href = s.ios; ios.classList.add('on'); ios.setAttribute('aria-disabled', 'false');
+      ios.querySelector('small').textContent = 'App Store';
+    }
+    if (hint) hint.hidden = true;
+  }
+
+  function go(st) {
+    if (STAY) { paintStores(st); return; }
+    var s = storeLinks(st);
+    var url = IS_IOS ? s.ios : (IS_ANDROID ? s.play : '');
+    if (!url) { paintStores(st); return; }          /* iOS 주소가 아직 없으면 안내를 남깁니다 */
+    location.replace(url);
+  }
+
+  function staticStatus() {
+    fetch('/app-status.json?t=' + Date.now(), { cache: 'no-store' })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (d) { if (d && d.published) go(d); })
+      .catch(function () {});
+  }
+
+  function checkStatus() {
+    if (STAY) { staticStatus(); return; }
+    var ctrl = (typeof AbortController !== 'undefined') ? new AbortController() : null;
+    var timer = ctrl ? setTimeout(function () { ctrl.abort(); }, 2500) : null;
+    var opt = { cache: 'no-store' };
+    if (ctrl) opt.signal = ctrl.signal;
+    fetch(WORKER + '/api/appstatus?id=' + encodeURIComponent(APP_ID), opt)
+      .then(function (r) { if (timer) clearTimeout(timer); return r.ok ? r.json() : null; })
+      .then(function (d) {
+        if (d && d.ok && d.published) { go(d); return; }
+        staticStatus();
+      })
+      .catch(function () { staticStatus(); });
+  }
+  checkStatus();
+  window.__mmApp = { lang: LANG, stay: STAY };
+})();
+</script>
+</body>
+</html>

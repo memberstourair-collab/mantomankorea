@@ -784,6 +784,220 @@ html.mmmn-lock,html.mmmn-lock body{overflow:hidden!important}
 .fa-inlink small{display:block;font-size:10.5px;color:#8A7A55;margin-top:1px}
 .fa-inlink .go{margin-left:auto;color:#9A7A2A;font-weight:800;font-size:13px}
 </style>
+
+<style id="mm-living-hub-20261209">
+/* =====================================================================
+   🏠 외국인 생활관 · Korea Living Hub (#living) — mantomankorea B2C · 2026-12-09
+   8 생활 서비스 × 13개 국어 · B2C 상담 접수 + 파트너 제휴 밴드
+   모든 클래스는 lvh- 접두사 — 기존 mm 화면(.mm*, .mk*, .ch, .card)과 겹치지 않는다.
+   ===================================================================== */
+
+/* ── 라우트 : #living 이면 생활관만 보이고 나머지 홈 섹션은 숨는다 ── */
+#livingHub{display:none;padding:0}
+html.lvh-on #livingHub{display:block}
+html.lvh-on main > section:not(#livingHub){display:none}
+#livingHub .lvh-promo-wrap{display:none}
+
+/* ── 홈 8대 폴더 바로 아래 특별 전용관 배너 ─────────────────────── */
+.lvh-promo-wrap{padding:14px 0 0;background:transparent}
+.lvh-promo-wrap[hidden]{display:none}
+.lvh-promo{display:flex;align-items:center;gap:12px;width:100%;margin:0 auto;
+  padding:12px 14px;border-radius:18px;text-align:start;text-decoration:none;
+  color:#EAFBF7;border:1px solid rgba(255,255,255,.14);
+  background:radial-gradient(520px 180px at 92% -30%,rgba(56,163,157,.55),transparent 70%),
+             linear-gradient(105deg,#08303C 0%,#0E4B57 46%,#116E74 78%,#1B7F8C 100%);
+  box-shadow:0 14px 30px -18px rgba(6,60,70,.85);transition:transform .16s,box-shadow .16s}
+.lvh-promo:hover{transform:translateY(-1px);box-shadow:0 18px 34px -16px rgba(6,60,70,.9)}
+.lvh-promo:active{transform:scale(.996)}
+.lvh-promo-ic{width:42px;height:42px;flex:0 0 42px;display:grid;place-items:center;border-radius:14px;
+  font-size:21px;line-height:1;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.18)}
+.lvh-promo-tx{display:flex;flex-direction:column;min-width:0;line-height:1.3}
+.lvh-promo-tx b{font-size:14.5px;font-weight:800;letter-spacing:-.02em;color:#FFFFFF}
+.lvh-promo-tx small{font-size:11.5px;font-weight:600;color:#B9E7E2;margin-top:3px;
+  overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.lvh-promo-go{margin-inline-start:auto;flex:0 0 auto;display:inline-flex;align-items:center;gap:5px;
+  height:32px;padding:0 12px;border-radius:999px;background:#FFFFFF;color:#0B5B62;
+  font-size:11.5px;font-weight:800;white-space:nowrap}
+.lvh-promo-go::after{content:'→';font-size:12px}
+html[dir="rtl"] .lvh-promo-go::after{content:'←'}
+@media (min-width:900px){
+  .lvh-promo{padding:14px 18px;gap:15px}
+  .lvh-promo-ic{width:48px;height:48px;flex-basis:48px;font-size:24px}
+  .lvh-promo-tx b{font-size:16px}
+  .lvh-promo-tx small{font-size:12.5px;-webkit-line-clamp:1}
+  .lvh-promo-go{height:36px;padding:0 16px;font-size:12.5px}
+}
+
+/* ── 전용관 ─────────────────────────────────────────────────────── */
+.lvh{background:linear-gradient(180deg,#F2FAF8 0%,#FFFFFF 42%)}
+.lvh-hero{position:relative;overflow:hidden;color:#fff;
+  background:radial-gradient(760px 360px at 88% -18%,rgba(56,163,157,.5),transparent 62%),
+             radial-gradient(520px 300px at -8% 110%,rgba(27,94,150,.42),transparent 60%),
+             linear-gradient(118deg,#06212B 0%,#0B3B47 48%,#0F5D66 78%,#12808A 100%)}
+.lvh-hero::after{content:'';position:absolute;inset:0;pointer-events:none;opacity:.5;
+  background-image:radial-gradient(rgba(255,255,255,.16) 1px,transparent 1px);
+  background-size:22px 22px;-webkit-mask-image:linear-gradient(180deg,#000 0%,transparent 72%);
+  mask-image:linear-gradient(180deg,#000 0%,transparent 72%)}
+.lvh-hero-in{position:relative;z-index:2;max-width:var(--max);margin:0 auto;padding:16px 16px 26px}
+.lvh-back{display:inline-flex;align-items:center;gap:6px;height:32px;padding:0 12px;margin:0 0 14px;
+  border-radius:999px;border:1px solid rgba(255,255,255,.24);background:rgba(255,255,255,.08);
+  color:#D7F0EC;font-size:11.5px;font-weight:800;text-decoration:none;cursor:pointer}
+.lvh-back:hover{background:rgba(255,255,255,.16);border-color:rgba(255,255,255,.42)}
+.lvh-back::before{content:'←';font-size:12px}
+html[dir="rtl"] .lvh-back::before{content:'→'}
+.lvh-tag{display:inline-flex;align-items:center;gap:7px;padding:6px 12px;border-radius:999px;
+  font-size:10.5px;font-weight:800;letter-spacing:.06em;color:#9FE3D7;
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.18)}
+.lvh-hero h1{font-size:27px;line-height:1.22;letter-spacing:-.03em;font-weight:800;margin:13px 0 9px;max-width:620px;overflow-wrap:break-word}
+.lvh-hero p{color:#C8DEE2;font-size:13.5px;line-height:1.62;max-width:600px;margin:0}
+.lvh-cta{display:flex;flex-wrap:wrap;gap:9px;margin-top:17px}
+.lvh-solid,.lvh-ghost{display:inline-flex;align-items:center;justify-content:center;gap:7px;height:44px;
+  padding:0 18px;border-radius:13px;font-size:13px;font-weight:800;cursor:pointer;transition:.16s}
+.lvh-solid{background:linear-gradient(180deg,#19C3BC,#0B9491);color:#04282B;box-shadow:0 12px 24px -14px rgba(6,120,116,.9);border:0}
+.lvh-solid:hover{filter:brightness(1.05)}
+.lvh-ghost{border:1px solid rgba(255,255,255,.34);background:rgba(255,255,255,.08);color:#FFFFFF}
+.lvh-ghost:hover{background:rgba(255,255,255,.16);border-color:rgba(255,255,255,.5)}
+.lvh-stats{display:flex;flex-wrap:wrap;gap:22px;margin-top:20px}
+.lvh-stats div{display:flex;flex-direction:column;gap:2px}
+.lvh-stats b{font-size:21px;font-weight:800;letter-spacing:-.02em;color:#FFFFFF}
+.lvh-stats span{font-size:11px;font-weight:700;color:#9FC4C6;letter-spacing:.02em}
+.lvh-note{margin:14px 0 0;font-size:11.5px;color:#9FC4C6;line-height:1.55}
+@media (min-width:760px){
+  .lvh-hero-in{padding:20px 16px 38px}
+  .lvh-hero h1{font-size:36px}
+  .lvh-hero p{font-size:15px}
+  .lvh-stats{gap:34px;margin-top:24px}
+  .lvh-stats b{font-size:24px}
+}
+
+.lvh-wrap{max-width:var(--max);margin:0 auto;padding:24px 16px 40px}
+.lvh-head{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;margin:0 0 14px}
+.lvh-head h2{font-size:20px;letter-spacing:-.02em;color:#0A3A38;margin:0}
+.lvh-head p{font-size:12.5px;color:var(--muted);margin:4px 0 0;line-height:1.5}
+@media (min-width:760px){ .lvh-head h2{font-size:23px} .lvh-head p{font-size:13.5px} }
+
+/* 8 카드 — 모바일 2×4 · PC 4×2 (대칭) */
+.lvh-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+@media (min-width:560px){ .lvh-grid{gap:12px} }
+@media (min-width:900px){ .lvh-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px} }
+.lvh-card{position:relative;display:flex;flex-direction:column;gap:7px;min-width:0;
+  padding:13px 12px 12px;border-radius:16px;border:1px solid #D9EDE8;background:#FFFFFF;
+  box-shadow:0 10px 24px -22px rgba(8,90,86,.8);transition:border-color .16s,transform .16s,box-shadow .16s}
+.lvh-card:hover{border-color:#8FD8CF;transform:translateY(-2px);box-shadow:0 16px 30px -20px rgba(10,120,116,.45)}
+.lvh-ic{width:36px;height:36px;flex:0 0 36px;display:grid;place-items:center;border-radius:12px;
+  font-size:18px;line-height:1;background:linear-gradient(140deg,#E7FBF8 0%,#D9EFF8 100%)}
+.lvh-card h3{font-size:13px;font-weight:800;letter-spacing:-.02em;color:#0A3A38;margin:0;line-height:1.32;word-break:keep-all;overflow-wrap:break-word}
+.lvh-card p{font-size:11.5px;line-height:1.52;color:#5E7C79;margin:0;word-break:keep-all;overflow-wrap:break-word}
+.lvh-card ul{display:none;margin:0;padding:0;list-style:none;gap:3px}
+.lvh-card li{position:relative;padding-inline-start:9px;font-size:10.8px;line-height:1.45;color:#6B8683;word-break:keep-all;overflow-wrap:break-word}
+.lvh-card li::before{content:'';position:absolute;inset-inline-start:0;top:.55em;width:4px;height:4px;border-radius:50%;background:#38A39D}
+.lvh-acts{margin-top:auto;display:flex;flex-direction:column;gap:5px;padding-top:3px}
+.lvh-ask{display:flex;align-items:center;justify-content:center;gap:5px;width:100%;height:33px;
+  border-radius:10px;border:1px solid #BFE7E0;background:#F3FCFA;color:#0A7F7D;
+  font-size:11.8px;font-weight:800;cursor:pointer;transition:background .16s,border-color .16s}
+.lvh-ask:hover{background:#E4F8F4;border-color:#8FD8CF}
+.lvh-ask-2{background:#FFFFFF;border-color:#DCE8EA;color:#37556A}
+.lvh-ask-2:hover{background:#F4F9FA}
+@media (min-width:560px){
+  .lvh-card{padding:16px 15px 14px;gap:8px}
+  .lvh-ic{width:42px;height:42px;flex-basis:42px;font-size:21px;border-radius:13px}
+  .lvh-card h3{font-size:15px}
+  .lvh-card p{font-size:12.4px}
+  .lvh-card ul{display:grid}
+  .lvh-ask{height:36px;font-size:12.4px}
+}
+@media (min-width:900px){
+  .lvh-card{padding:18px 16px 15px}
+  .lvh-card h3{font-size:15.5px}
+  .lvh-card p{font-size:12.8px}
+}
+
+/* 진행 순서 */
+.lvh-how{margin:30px 0 0}
+.lvh-steps{display:grid;gap:9px;grid-template-columns:1fr}
+@media (min-width:700px){ .lvh-steps{grid-template-columns:repeat(3,1fr);gap:12px} }
+.lvh-step{position:relative;padding:15px 15px 14px;border-radius:16px;border:1px solid #E2EDEA;background:#FBFEFD}
+.lvh-step i{display:grid;place-items:center;width:26px;height:26px;border-radius:9px;
+  background:linear-gradient(140deg,#12B7B0,#089490);color:#fff;font-style:normal;
+  font-size:12px;font-weight:800;margin-bottom:9px}
+.lvh-step b{display:block;font-size:13.6px;font-weight:800;color:#0A3A38;letter-spacing:-.02em}
+.lvh-step p{margin:5px 0 0;font-size:12px;line-height:1.55;color:#5E7C79;word-break:keep-all;overflow-wrap:break-word}
+
+/* 파트너 제휴 밴드 (B2C 상담이 메인 · 이 밴드는 보조) */
+.lvh-b2b{margin:26px 0 0;padding:22px 18px;border-radius:20px;color:#EAFBF7;
+  background:radial-gradient(420px 200px at 92% -20%,rgba(56,163,157,.55),transparent 70%),
+             linear-gradient(112deg,#082A35 0%,#0D4A56 55%,#116F76 100%);
+  box-shadow:0 18px 36px -26px rgba(6,60,70,.9)}
+.lvh-b2b .lvh-k{display:inline-flex;align-items:center;gap:6px;font-size:10.5px;font-weight:800;
+  letter-spacing:.12em;color:#9FE3D7}
+.lvh-b2b h2{font-size:19px;line-height:1.32;letter-spacing:-.02em;margin:8px 0 7px;color:#FFFFFF;max-width:680px;overflow-wrap:break-word}
+.lvh-b2b p{font-size:12.8px;line-height:1.62;color:#BFDDE0;margin:0;max-width:700px}
+.lvh-b2b-cta{display:flex;flex-wrap:wrap;align-items:center;gap:11px;margin-top:15px}
+.lvh-b2b-cta .lvh-light{display:inline-flex;align-items:center;justify-content:center;height:42px;padding:0 18px;
+  border-radius:12px;background:#FFFFFF;color:#0A5B60;font-size:13px;font-weight:800;border:0;cursor:pointer}
+.lvh-link{font-size:12.5px;font-weight:800;color:#9FE3D7;text-decoration:none;border-bottom:1px solid rgba(159,227,215,.45);padding-bottom:2px}
+.lvh-link:hover{color:#FFFFFF;border-color:#FFFFFF}
+@media (min-width:760px){ .lvh-b2b{padding:28px 26px} .lvh-b2b h2{font-size:23px} .lvh-b2b p{font-size:13.5px} }
+
+.lvh-disc{margin:16px 0 0;font-size:11px;line-height:1.6;color:#8AA3A0;word-break:keep-all;overflow-wrap:break-word}
+/* 중국어·일본어는 단어 중간에서도 줄이 바뀌어야 카드 밖으로 넘치지 않는다 */
+html[lang^="zh"] .lvh-card h3,html[lang^="zh"] .lvh-card p,html[lang^="zh"] .lvh-card li,html[lang^="zh"] .lvh-step p,html[lang^="zh"] .lvh-disc{word-break:normal}
+html[lang^="ja"] .lvh-card h3,html[lang^="ja"] .lvh-card p{word-break:normal}
+
+/* ── 상담 · 제휴 신청 시트 ─────────────────────────────────────── */
+.lvh-sheet{position:fixed;inset:0;z-index:72;display:flex;align-items:flex-end;justify-content:center;
+  background:rgba(8,22,36,.55);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}
+.lvh-sheet[hidden]{display:none}
+.lvh-sheet-c{width:100%;max-width:560px;max-height:92vh;overflow-y:auto;-webkit-overflow-scrolling:touch;
+  background:#FFFFFF;border-radius:22px 22px 0 0;padding:18px 16px calc(18px + env(safe-area-inset-bottom));
+  animation:lvhUp .28s cubic-bezier(.2,.8,.2,1)}
+@keyframes lvhUp{from{transform:translateY(26px);opacity:.6}to{transform:translateY(0);opacity:1}}
+@media (min-width:700px){ .lvh-sheet{align-items:center} .lvh-sheet-c{border-radius:22px;padding:22px 22px 20px;max-height:88vh} }
+.lvh-sheet-hd{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;margin-bottom:4px}
+.lvh-sheet-hd b{font-size:16.5px;font-weight:800;letter-spacing:-.02em;color:#0A3A38;line-height:1.3}
+.lvh-sheet-hd small{display:block;font-size:11.5px;color:#7C9AA5;font-weight:600;margin-top:3px}
+.lvh-x{width:32px;height:32px;flex:0 0 32px;display:grid;place-items:center;border-radius:10px;
+  border:1px solid #E3EDF0;background:#F7FBFC;color:#5E7C79;font-size:14px;cursor:pointer}
+.lvh-x:hover{background:#EDF5F6}
+.lvh-types{display:flex;gap:7px;margin:14px 0 12px;flex-wrap:wrap}
+.lvh-chip{height:36px;padding:0 14px;border-radius:999px;border:1.5px solid #D9E8E6;background:#FFFFFF;
+  color:#3F5F6B;font-size:12.4px;font-weight:800;cursor:pointer;transition:.16s}
+.lvh-chip.on{background:linear-gradient(135deg,#12B7B0,#089490);border-color:transparent;color:#fff;
+  box-shadow:0 8px 16px -10px rgba(8,148,144,.9)}
+.lvh-form{display:grid;gap:10px;margin:6px 0 0}
+.lvh-form .field{min-width:0}
+.lvh-form .field label{display:block;font-size:10.5px;font-weight:800;color:var(--ink2);margin:0 0 3px}
+.lvh-form input,.lvh-form select,.lvh-form textarea{width:100%;height:44px;border:1px solid var(--line);
+  border-radius:12px;padding:0 12px;font-size:14px;background:#fff;color:var(--ink);font-family:inherit}
+.lvh-form textarea{height:92px;padding:10px 12px;line-height:1.55;resize:vertical}
+.lvh-2{display:grid;grid-template-columns:1fr;gap:10px}
+@media (min-width:520px){ .lvh-2{grid-template-columns:1fr 1fr} }
+.lvh-consent{display:flex;align-items:flex-start;gap:8px;margin:3px 0 0;font-size:11.5px;line-height:1.5;color:#5E7C79;cursor:pointer}
+.lvh-consent input{width:17px;height:17px;flex:0 0 17px;margin:1px 0 0;height:17px;accent-color:#089490}
+.lvh-err{margin:0;padding:9px 11px;border-radius:10px;background:#FDECEA;color:#B4413A;font-size:12px;font-weight:700}
+.lvh-err[hidden]{display:none}
+.lvh-submit{margin-top:4px;width:100%;height:48px;border:0;border-radius:13px;
+  background:linear-gradient(180deg,#19C3BC,#0B9491);color:#04282B;font-size:14.5px;font-weight:800;cursor:pointer;
+  box-shadow:0 12px 24px -14px rgba(6,120,116,.9)}
+.lvh-submit:disabled{opacity:.55;box-shadow:none}
+.lvh-fnote{margin:0;font-size:10.8px;color:#8AA3A0;line-height:1.5}
+.lvh-ok{text-align:center;padding:10px 4px 4px}
+.lvh-ok .tick{width:62px;height:62px;margin:6px auto 12px;border-radius:50%;display:grid;place-items:center;
+  background:linear-gradient(140deg,#E7FBF8,#D6F1F7);color:#089490;font-size:28px}
+.lvh-ok h3{margin:0;font-size:18px;font-weight:800;color:#0A3A38;letter-spacing:-.02em}
+.lvh-ok p{margin:7px 0 0;font-size:12.5px;line-height:1.6;color:#5E7C79}
+.lvh-ref{display:inline-flex;align-items:center;gap:8px;margin:14px 0 0;padding:9px 14px;border-radius:12px;
+  background:#F1FAF8;border:1px dashed #A9DED6;color:#0A3A38;font-size:11.5px;font-weight:700}
+.lvh-ref b{font-family:ui-monospace,Menlo,monospace;font-size:13px;letter-spacing:.06em;color:#089490}
+.lvh-ok-act{display:flex;flex-direction:column;gap:8px;margin-top:16px}
+.lvh-ok-act .lvh-solid,.lvh-ok-act .lvh-line{display:flex;align-items:center;justify-content:center;height:44px;
+  border-radius:12px;font-size:13px;font-weight:800;text-decoration:none;cursor:pointer}
+.lvh-ok-act .lvh-line{background:#fff;border:1px solid var(--line);color:#3F5F6B}
+.lvh-call{margin-top:10px;font-size:11.5px;color:#7C9AA5}
+.lvh-call a{color:#089490;font-weight:800;text-decoration:none}
+body.lvh-lock{overflow:hidden}
+
+</style>
 </head>
 <body>
 
@@ -860,6 +1074,17 @@ html.mmmn-lock,html.mmmn-lock body{overflow:hidden!important}
         <div><h2 data-i18n="ch.title">한 번에 예약</h2><p data-i18n="ch.sub">항공·호텔·입장권을 파트너 최저가로</p></div>
       </div>
       <div class="channels" id="channelsGrid"></div>
+      <!-- 🏠 외국인 생활관 · Korea Living Hub — 8대 폴더 아래 특별 전용관 배너 (2026-12-09) -->
+      <div class="lvh-promo-wrap" id="livingBarWrap">
+        <a class="lvh-promo" href="#living">
+          <span class="lvh-promo-ic" aria-hidden="true">🏠</span>
+          <span class="lvh-promo-tx">
+            <b>외국인 생활관</b>
+            <small>한국에 사는 외국인·다문화 가정을 위한 8가지 생활 서비스</small>
+          </span>
+          <span class="lvh-promo-go">생활관 열기</span>
+        </a>
+      </div>
     </div>
   </section>
 
@@ -935,6 +1160,9 @@ html.mmmn-lock,html.mmmn-lock body{overflow:hidden!important}
       </div>
     </div>
   </section>
+
+  <!-- 🏠 외국인 생활관 · Korea Living Hub — B2C 전용관 (2026-12-09) -->
+  <section class="sec" id="livingHub" hidden aria-hidden="true"></section>
 </main>
 
 <footer>
@@ -968,6 +1196,12 @@ html.mmmn-lock,html.mmmn-lock body{overflow:hidden!important}
     <div class="mmmn-g">
       <h4>쇼핑 · 유통</h4>
       <a class="mmmn-i" href="#mkmart" data-mmmn-act="mkmart"><span class="ic">🛒</span><span class="tx"><b>MK 쇼핑</b><small>멤버스코리아 마트 · 직구/유통</small></span><span class="go">›</span></a>
+    </div>
+
+    <div class="mmmn-g">
+      <h4>생활 · 정착</h4>
+      <a class="mmmn-i" href="#living" data-mmmn-go="#living"><span class="ic">🏠</span><span class="tx"><b>외국인 생활관</b><small>주거·통신·교육·의료·일자리·창업 — 8가지 생활 서비스</small></span><span class="go">›</span></a>
+      <a class="mmmn-i" href="#living" data-mmmn-go="#living"><span class="ic">🚀</span><span class="tx"><b>창업 · 비즈니스 교육</b><small>사업자등록·세무·비자 기초 상담</small></span><span class="go">›</span></a>
     </div>
     <div class="mmmn-g">
       <h4>여행 상품</h4>
@@ -2831,6 +3065,403 @@ document.addEventListener('click', function (e) {
   flCloseAll();
 });
 
+/* =====================================================================
+   🏠 외국인 생활관 · Korea Living Hub — mantomankorea.com B2C (#living)
+   2026-12-09 · 8가지 생활 서비스 · 13개 국어 · 상담 접수(inquiries, kind='living_inquiry')
+   · 화면 문구는 한국어 원문으로 그리고, 13개 국어 번역은 mm-i18n.js 가 사전
+     (mm-i18n-data.js 의 living.* 문구)으로 바꿔 준다 → 언어를 바꾸면 자동 반영.
+   · 접수: Supabase inquiries (kind·site·lang·name·phone·email·message·status)
+     + localStorage(mm_living_inq_v1) 백업, 실패분은 다음 방문 때 재전송.
+   ===================================================================== */
+var LV_KO = {"living.ask":"상담 신청","living.b2b.body":"외국인 생활관에 입점해 13개 국어로 고객을 만나세요. 상품과 요금은 파트너가 정하고, MTA는 상담·통역·연결과 일정 조정을 맡습니다.","living.b2b.cta":"입점·제휴 신청","living.b2b.kicker":"B2B 파트너 모집","living.b2b.link":"B2B 파트너 센터","living.b2b.title":"부동산·통신사·어학원·병원·구인처를 찾습니다","living.banner.cta":"생활관 열기","living.banner.sub":"한국에 사는 외국인·다문화 가정을 위한 8가지 생활 서비스","living.banner.title":"외국인 생활관","living.c1.desc":"원룸부터 레지던스까지, 체류 기간과 예산에 맞는 집을 찾아 드립니다.","living.c1.list":"원룸·오피스텔 · 레지던스·셰어하우스 · 보증금·계약 조건 상담 · 단기체류·장기 임대","living.c1.name":"주거 · 단기/장기 임대","living.c2.desc":"도착하자마자 쓸 수 있는 유심부터 외국인등록증 후불 개통까지.","living.c2.list":"선불 USIM·eSIM · 외국인등록증 후불 개통 · 요금제·데이터 상담 · 통신사 제휴","living.c2.name":"모바일 · 통신","living.c3.desc":"생활 한국어부터 대학 어학당, 다문화 가정 자녀 학습까지 함께 설계합니다.","living.c3.list":"대학 부설 한국어 어학당 · 생활 한국어·회화 · 다문화 자녀 학습 지원 · 학원·튜터 연결","living.c3.name":"단기 어학 · 교육","living.c4.desc":"생필품과 K-푸드, 한국 생활에 필요한 물건을 편하게 주문하세요.","living.c4.list":"생필품·생활용품 · K-푸드·식료품 배달 · MK 쇼핑 연동 · 숙소까지 배달","living.c4.name":"쇼핑 · 생활","living.c5.desc":"외국인 진료가 가능한 병원과 의료 통역, 체류 기간 보험을 한 번에 안내합니다.","living.c5.list":"외국인 진료 가능 병원 · 진료 예약·의료 통역 · 체류·여행자 보험 · 건강검진 안내","living.c5.name":"의료 · 보험","living.c6.desc":"한지를 만지고, 한식을 배우고, 동네 시장을 걷는 로컬 체험을 연결합니다.","living.c6.list":"원데이 클래스 · 전통문화 체험 · 로컬 투어·시장 · 단체·기업 프로그램","living.c6.name":"문화체험","living.c7.desc":"구인처와 구직자를 잇고, 이력서·면접·비자 조건까지 상담합니다.","living.c7.list":"외국인 구인·구직 상담 · 다문화 가정 취업 지원 · 이력서·면접 코칭 · 기업 채용 제휴","living.c7.name":"일자리 · 다문화 취업","living.c8.desc":"한국에서 창업을 꿈꾸는 외국인과 다문화 가정을 위해 창업 교육과 사업 기초를 안내합니다.","living.c8.list":"창업 교육·멘토링 · 사업자등록·세무 기초 · 비자·체류 자격 안내 · 파트너·셀러 창업 상담","living.c8.name":"창업 · 비즈니스 교육","living.disc":"생활 서비스는 제휴 파트너가 제공하며, MTA는 상담 접수·통역·연결과 일정 조정을 지원합니다. 화면의 안내는 참고용이며 실제 조건은 파트너와 확정됩니다.","living.form.catOther":"기타 · 상담 후 결정","living.form.consent":"개인정보 수집·이용에 동의합니다 (상담 목적, 상담 완료 후 파기).","living.form.contact":"연락처 (전화 · 이메일 · 메신저 ID)","living.form.contactPh":"예: +82 10-1234-5678 · WhatsApp: abc","living.form.errConsent":"개인정보 수집·이용에 동의해 주세요.","living.form.errContact":"연락처를 입력해 주세요.","living.form.errMsg":"문의 내용을 간단히 적어 주세요.","living.form.errName":"이름을 입력해 주세요.","living.form.msg":"문의 내용","living.form.msgPh":"예: 3월부터 6개월간 서울에 머뭅니다. 보증금이 적은 원룸을 찾고 있어요.","living.form.name":"이름","living.form.namePh":"예: NGUYEN VAN AN","living.form.sending":"접수 중…","living.form.sent":"상담이 접수되었습니다.","living.form.stay":"체류 기간","living.form.stay1":"1개월 미만","living.form.stay2":"1~3개월","living.form.stay3":"3~6개월","living.form.stay4":"6~12개월","living.form.stay5":"1년 이상","living.form.stay6":"이미 거주 중","living.form.stayPh":"선택해 주세요","living.form.sub":"아래 내용을 남겨 주시면 담당자가 확인 후 연락드립니다.","living.form.submit":"상담 접수하기","living.form.title":"상담 · 제휴 신청","living.form.type":"구분","living.form.typePartner":"파트너 입점·제휴","living.form.typeService":"이용 문의","living.hero.kicker":"외국인 · 다문화 가정 생활 지원","living.hero.note":"상담은 13개 국어로 접수하며, 담당자가 영업일 기준 1일 안에 연락드립니다.","living.hero.sub":"주거·통신·교육·쇼핑·의료·문화·일자리·창업까지. 한국에 머무는 외국인과 다문화 가정을 위해 8가지 생활 서비스를 제휴 파트너와 함께 연결합니다.","living.hero.title":"한국 생활의 시작, 여기서 한 번에","living.hours":"평일 09:00–18:00 (KST) · 13개 국어 상담","living.how.sub":"접수부터 파트너 연결까지, 담당자가 끝까지 함께합니다.","living.how.title":"이렇게 진행됩니다","living.how1s":"카테고리를 고르고 이름·연락처·체류 기간을 남겨 주세요. 13개 국어로 접수됩니다.","living.how1t":"상담 접수","living.how2s":"담당자가 내용을 확인하고, 조건에 맞는 제휴 파트너를 찾아 연락드립니다.","living.how2t":"담당자 확인","living.how3s":"파트너와 일정·비용을 확정하고, 통역과 조정은 MTA가 함께합니다.","living.how3t":"진행 · 정산","living.menu":"외국인 생활관","living.menuSub":"주거·통신·교육·의료·일자리·창업 — 8가지 생활 서비스","living.ok.call":"급하시면 070-7547-5947로 전화 주세요.","living.ok.close":"닫기","living.ok.local":"서버 연결이 지연되어 이 기기에 먼저 저장했습니다. 이메일로도 보내 두시면 더 빠릅니다.","living.ok.mail":"이메일로도 보내기","living.ok.ref":"접수번호","living.ok.sub":"담당자가 내용을 확인하고 영업일 1일 안에 연락드립니다.","living.ok.title":"접수되었습니다","living.sec.sub":"필요한 서비스를 고르면, 담당자가 조건에 맞는 제휴 파트너와 연결해 드립니다.","living.sec.title":"8가지 생활 서비스","living.shop.cta":"MK 쇼핑 바로가기","living.stat1":"생활 서비스","living.stat2":"상담 언어","living.stat3":"1:1 담당자","living.tag":"Korea Living Hub · B2B 특별 전용관","living.back":"홈으로","living.c2.list5":"금융 · 계좌 개설·해외송금 안내","living.c5.list5":"병원 동행 · 뷰티 클리닉","living.c6.list5":"K-컬처 · K-POP 체험","living.form.catLabel":"서비스 분야","living.hero.scroll":"8가지 서비스 둘러보기","living.hub.tag":"Korea Living Hub · 외국인 생활 지원 데스크","living.menuGroup":"생활 · 정착","living.startupSub":"사업자등록·세무·비자 기초 상담"};
+/* 화면 문구는 이 표(한국어)에서 꺼내고, 한국어가 아니면 mm-i18n 사전
+   (window.MM_I18N_DATA: 한국어 원문 → 12개 언어)에서 바로 찾아 쓴다.
+   → 목록 문장을 ' · ' 로 나눠 카드에 넣어도 조각마다 번역이 어긋나지 않는다. */
+function lvLang() { return (typeof lang !== 'undefined' && lang) ? lang : 'ko'; }
+function lvT(k) {
+  var ko = LV_KO[k];
+  if (ko == null) return '';
+  var lg = lvLang();
+  if (lg === 'ko') return ko;
+  var D = window.MM_I18N_DATA, row = D && D[ko];
+  return (row && row[lg]) ? row[lg] : ko;
+}
+
+var LV_CATS = [
+  { id: 'housing',   ic: '🏠', k: 'c1' },
+  { id: 'mobile',    ic: '📱', k: 'c2' },
+  { id: 'education', ic: '🎓', k: 'c3' },
+  { id: 'shopping',  ic: '🛍️', k: 'c4', mk: true },
+  { id: 'medical',   ic: '🏥', k: 'c5' },
+  { id: 'culture',   ic: '🎭', k: 'c6' },
+  { id: 'jobs',      ic: '💼', k: 'c7' },
+  { id: 'startup',   ic: '🚀', k: 'c8' }
+];
+var LV_STAY = ['1m', '3m', '6m', '12m', '1y', 'living'];
+var LV_KEY = 'mm_living_inq_v1';
+var lvhState = { type: 'service', cat: 'housing', rendered: false };
+
+function lvCat(id) {
+  for (var i = 0; i < LV_CATS.length; i++) if (LV_CATS[i].id === id) return LV_CATS[i];
+  return LV_CATS[0];
+}
+function lvSplit(s) {
+  return String(s || '').split(/\s·\s/).map(function (x) { return x.trim(); })
+    .filter(function (x) { return x; });
+}
+function lvCards() {
+  return LV_CATS.map(function (c) {
+    var items = lvSplit(lvT('living.' + c.k + '.list'));
+    var extra = lvT('living.' + c.k + '.list5');
+    if (extra) items.push(extra);
+    var li = items.map(function (s) {
+      return '<li>' + esc(s) + '</li>';
+    }).join('');
+    return '<article class="lvh-card" id="lvh-' + c.id + '">' +
+      '<span class="lvh-ic" aria-hidden="true">' + c.ic + '</span>' +
+      '<h3>' + esc(lvT('living.' + c.k + '.name')) + '</h3>' +
+      '<p>' + esc(lvT('living.' + c.k + '.desc')) + '</p>' +
+      '<ul>' + li + '</ul>' +
+      '<div class="lvh-acts">' +
+      '<button type="button" class="lvh-ask" data-lvh="apply" data-cat="' + c.id + '">' + esc(lvT('living.ask')) + '</button>' +
+      (c.mk ? '<button type="button" class="lvh-ask lvh-ask-2" data-lvh="mkmart">' + esc(lvT('living.shop.cta')) + '</button>' : '') +
+      '</div></article>';
+  }).join('');
+}
+function lvFormHTML() {
+  var opts = LV_CATS.map(function (c) {
+    return '<option value="' + c.id + '">' + esc(lvT('living.' + c.k + '.name')) + '</option>';
+  }).join('') + '<option value="other">' + esc(lvT('living.form.catOther')) + '</option>';
+  var stays = LV_STAY.map(function (s, i) {
+    return '<option value="' + s + '">' + esc(lvT('living.form.stay' + (i + 1))) + '</option>';
+  }).join('');
+  return '<div class="lvh-sheet-hd"><div><b>' + esc(lvT('living.form.title')) + '</b>' +
+    '<small>' + esc(lvT('living.form.sub')) + '</small></div>' +
+    '<button type="button" class="lvh-x" data-lvh="close" aria-label="' + esc(lvT('living.ok.close')) + '">✕</button></div>' +
+    '<form class="lvh-form" id="lvhForm" novalidate>' +
+    '<div class="lvh-types" role="group">' +
+    '<button type="button" class="lvh-chip on" data-lvh="type" data-type="service">' + esc(lvT('living.form.typeService')) + '</button>' +
+    '<button type="button" class="lvh-chip" data-lvh="type" data-type="partner">' + esc(lvT('living.form.typePartner')) + '</button></div>' +
+    '<div class="field"><label for="lvoCat">' + esc(lvT('living.form.catLabel')) + '</label>' +
+    '<select id="lvoCat">' + opts + '</select></div>' +
+    '<div class="lvh-2">' +
+    '<div class="field"><label for="lvoName">' + esc(lvT('living.form.name')) + '</label>' +
+    '<input id="lvoName" type="text" autocomplete="name" maxlength="60" placeholder="' + esc(lvT('living.form.namePh')) + '"></div>' +
+    '<div class="field"><label for="lvoContact">' + esc(lvT('living.form.contact')) + '</label>' +
+    '<input id="lvoContact" type="text" autocomplete="tel" maxlength="80" placeholder="' + esc(lvT('living.form.contactPh')) + '"></div></div>' +
+    '<div class="field"><label for="lvoStay">' + esc(lvT('living.form.stay')) + '</label>' +
+    '<select id="lvoStay"><option value="">' + esc(lvT('living.form.stayPh')) + '</option>' + stays + '</select></div>' +
+    '<div class="field"><label for="lvoMsg">' + esc(lvT('living.form.msg')) + '</label>' +
+    '<textarea id="lvoMsg" rows="4" maxlength="900" placeholder="' + esc(lvT('living.form.msgPh')) + '"></textarea></div>' +
+    '<label class="lvh-consent" for="lvoConsent"><input id="lvoConsent" type="checkbox">' +
+    '<span>' + esc(lvT('living.form.consent')) + '</span></label>' +
+    '<p class="lvh-err" id="lvhErr" hidden></p>' +
+    '<button type="submit" class="lvh-submit" id="lvhSubmit">' + esc(lvT('living.form.submit')) + '</button>' +
+    '<p class="lvh-fnote">' + esc(lvT('living.hours')) + '</p>' +
+    '</form>';
+}
+function lvViewHTML() {
+  var steps = [1, 2, 3].map(function (n) {
+    return '<div class="lvh-step"><i>' + n + '</i><b>' + esc(lvT('living.how' + n + 't')) + '</b>' +
+      '<p>' + esc(lvT('living.how' + n + 's')) + '</p></div>';
+  }).join('');
+  return '<div class="lvh">' +
+    '<header class="lvh-hero"><div class="lvh-hero-in">' +
+    '<button type="button" class="lvh-back" data-lvh="back">' + esc(lvT('living.back')) + '</button>' +
+    '<span class="lvh-tag">🏠 ' + esc(lvT('living.hub.tag')) + '</span>' +
+    '<h1>' + esc(lvT('living.hero.title')) + '</h1>' +
+    '<p>' + esc(lvT('living.hero.sub')) + '</p>' +
+    '<div class="lvh-cta">' +
+    '<button type="button" class="lvh-solid" data-lvh="apply" data-cat="housing">' + esc(lvT('living.ask')) + '</button>' +
+    '<button type="button" class="lvh-ghost" data-lvh="scroll">' + esc(lvT('living.hero.scroll')) + '</button>' +
+    '</div>' +
+    '<div class="lvh-stats">' +
+    '<div><b>' + LV_CATS.length + '</b><span>' + esc(lvT('living.stat1')) + '</span></div>' +
+    '<div><b>13</b><span>' + esc(lvT('living.stat2')) + '</span></div>' +
+    '<div><b>1:1</b><span>' + esc(lvT('living.stat3')) + '</span></div>' +
+    '</div>' +
+    '<p class="lvh-note">' + esc(lvT('living.hero.note')) + '</p>' +
+    '</div></header>' +
+    '<div class="lvh-wrap">' +
+    '<section id="lvServices">' +
+    '<div class="lvh-head"><div><h2>' + esc(lvT('living.sec.title')) + '</h2><p>' + esc(lvT('living.sec.sub')) + '</p></div></div>' +
+    '<div class="lvh-grid">' + lvCards() + '</div>' +
+    '</section>' +
+    '<section class="lvh-how">' +
+    '<div class="lvh-head"><div><h2>' + esc(lvT('living.how.title')) + '</h2><p>' + esc(lvT('living.how.sub')) + '</p></div></div>' +
+    '<div class="lvh-steps">' + steps + '</div>' +
+    '</section>' +
+    '<section class="lvh-b2b">' +
+    '<span class="lvh-k">🤝 ' + esc(lvT('living.b2b.kicker')) + '</span>' +
+    '<h2>' + esc(lvT('living.b2b.title')) + '</h2>' +
+    '<p>' + esc(lvT('living.b2b.body')) + '</p>' +
+    '<div class="lvh-b2b-cta">' +
+    '<button type="button" class="lvh-light" data-lvh="apply" data-type="partner">' + esc(lvT('living.b2b.cta')) + '</button>' +
+    '<a class="lvh-link" href="#partner">' + esc(lvT('living.b2b.link')) + ' →</a>' +
+    '</div></section>' +
+    '<p class="lvh-disc">' + esc(lvT('living.disc')) + '</p>' +
+    '</div>' +
+    '<div class="lvh-sheet" id="lvhSheet" hidden>' +
+    '<div class="lvh-sheet-bg" data-lvh="close"></div>' +
+    '<div class="lvh-sheet-c" role="dialog" aria-modal="true" aria-label="' + esc(lvT('living.form.title')) + '">' +
+    '<div id="lvhSheetBody">' + lvFormHTML() + '</div>' +
+    '</div></div>' +
+    '</div>';
+}
+function lvhRender() {
+  var host = document.getElementById('livingHub');
+  if (!host) return;
+  host.innerHTML = lvViewHTML();
+  lvhState.rendered = true;
+}
+/* 언어를 바꾸면 생활관 화면도 그 언어로 다시 그린다 (사전은 mm-i18n-data.js) */
+function lvhRefresh() {
+  if (!lvhOn()) return;
+  var sheet = document.getElementById('lvhSheet');
+  var wasOpen = !!(sheet && !sheet.hidden);
+  lvhRender();
+  if (wasOpen) lvhOpen(lvhState.cat, lvhState.type);
+}
+function lvhOn() { return document.documentElement.classList.contains('lvh-on'); }
+function lvhShow() {
+  lvhRender();
+  document.documentElement.classList.add('lvh-on');
+  var host = document.getElementById('livingHub');
+  if (host) { host.hidden = false; host.removeAttribute('hidden'); host.setAttribute('aria-hidden', 'false'); }
+  document.body.classList.remove('lvh-lock');
+  var sheet = document.getElementById('lvhSheet');
+  if (sheet) sheet.hidden = true;
+  window.scrollTo({ top: 0, behavior: 'auto' });
+}
+function lvhHide() {
+  document.documentElement.classList.remove('lvh-on');
+  var host = document.getElementById('livingHub');
+  if (host) host.setAttribute('aria-hidden', 'true');
+  var sheet = document.getElementById('lvhSheet');
+  if (sheet) sheet.hidden = true;
+  document.body.classList.remove('lvh-lock');
+}
+function lvhRoute() {
+  if (location.hash === '#living') lvhShow(); else lvhHide();
+}
+function lvhOpen(cat, type) {
+  lvhState.type = type === 'partner' ? 'partner' : 'service';
+  lvhState.cat = cat || lvhState.cat || 'housing';
+  var sheet = document.getElementById('lvhSheet');
+  if (!sheet) return;
+  var body = document.getElementById('lvhSheetBody');
+  if (body && !document.getElementById('lvhForm')) body.innerHTML = lvFormHTML();
+  sheet.hidden = false;
+  document.body.classList.add('lvh-lock');
+  Array.prototype.forEach.call(sheet.querySelectorAll('.lvh-chip'), function (b) {
+    b.classList.toggle('on', b.getAttribute('data-type') === lvhState.type);
+  });
+  var sel = document.getElementById('lvoCat');
+  if (sel) sel.value = lvhState.cat;
+  setTimeout(function () {
+    var n = document.getElementById('lvoName');
+    if (n) { try { n.focus({ preventScroll: true }); } catch (e) { n.focus(); } }
+  }, 140);
+}
+function lvhClose() {
+  var sheet = document.getElementById('lvhSheet');
+  if (sheet) sheet.hidden = true;
+  document.body.classList.remove('lvh-lock');
+}
+function lvhErr(msg) {
+  var b = document.getElementById('lvhErr');
+  if (!b) return;
+  b.hidden = !msg;
+  b.textContent = msg || '';
+}
+function lvhStore() {
+  try { return JSON.parse(localStorage.getItem(LV_KEY) || '[]') || []; } catch (e) { return []; }
+}
+function lvhSaveAll(list) {
+  try { localStorage.setItem(LV_KEY, JSON.stringify(list.slice(0, 80))); } catch (e) { }
+}
+function lvhSave(rec) {
+  var list = lvhStore();
+  list.unshift(rec);
+  lvhSaveAll(list);
+}
+function lvhRef() {
+  var d = new Date();
+  var ymd = '' + d.getFullYear() + ('0' + (d.getMonth() + 1)).slice(-2) + ('0' + d.getDate()).slice(-2);
+  return 'LIV-' + ymd + '-' + ('00' + Math.floor(Math.random() * 1000)).slice(-3);
+}
+function lvhMessage(rec) {
+  var head = '[외국인 생활관] ' +
+    (rec.type === 'partner' ? '파트너 입점·제휴(partner)' : '이용 문의(service)') + ' · ' +
+    rec.catKo + '(' + rec.cat + ')' +
+    (rec.stay ? ' · 체류 ' + rec.stayKo + '(' + rec.stay + ')' : '') +
+    ' · lang=' + rec.lang + ' · ' + rec.ref;
+  return head + '\n' + '연락처: ' + rec.contact + '\n\n' + (rec.message || '');
+}
+function lvhPost(rec) {
+  if (!(window.fetch && typeof DB !== 'undefined' && DB.url && DB.key)) return Promise.reject(new Error('no-sb'));
+  var contact = String(rec.contact || '');
+  var email = contact.indexOf('@') > 0 ? contact : '';
+  return fetch(String(DB.url).replace(/\/+$/, '') + '/rest/v1/inquiries', {
+    method: 'POST',
+    headers: {
+      'apikey': DB.key,
+      'Authorization': 'Bearer ' + DB.key,
+      'Content-Type': 'application/json',
+      'Prefer': 'return=minimal'
+    },
+    body: JSON.stringify({
+      kind: 'living_inquiry',
+      site: 'mantoman',
+      name: rec.name,
+      email: email,
+      phone: email ? '' : contact,
+      message: lvhMessage(rec),
+      status: 'new',
+      lang: rec.lang,
+      created_at: rec.at
+    })
+  }).then(function (r) {
+    window.__LVH_LAST = { status: r.status, ref: rec.ref, at: new Date().toISOString() };
+    return r;
+  });
+}
+function lvhSuccess(rec, saved) {
+  var body = document.getElementById('lvhSheetBody');
+  if (!body) return;
+  var extra = saved ? '' : '<p style="margin-top:10px;font-size:11.5px;color:#B4413A">' + esc(lvT('living.ok.local')) + '</p>';
+  var mail = 'mailto:memberstour@kakao.com?subject=' + encodeURIComponent('[Korea Living Hub] ' + rec.catKo + ' · ' + rec.ref) +
+    '&body=' + encodeURIComponent(lvhMessage(rec) + '\n\nRef: ' + rec.ref);
+  body.innerHTML = '<div class="lvh-sheet-hd" style="justify-content:flex-end">' +
+    '<button type="button" class="lvh-x" data-lvh="close" aria-label="' + esc(lvT('living.ok.close')) + '">✕</button></div>' +
+    '<div class="lvh-ok"><div class="tick">✓</div>' +
+    '<h3>' + esc(lvT('living.ok.title')) + '</h3>' +
+    '<p>' + esc(lvT('living.ok.sub')) + '</p>' +
+    '<div class="lvh-ref">' + esc(lvT('living.ok.ref')) + ' <b>' + esc(rec.ref) + '</b></div>' + extra +
+    '<div class="lvh-ok-act">' +
+    '<a class="lvh-solid" href="' + esc(mail) + '">' + esc(lvT('living.ok.mail')) + '</a>' +
+    '<button type="button" class="lvh-line" data-lvh="close">' + esc(lvT('living.ok.close')) + '</button>' +
+    '</div>' +
+    '<p class="lvh-call"><a href="tel:+827075475947">' + esc(lvT('living.ok.call')) + '</a></p>' +
+    '</div>';
+}
+function lvhSubmit() {
+  var name = String((document.getElementById('lvoName') || {}).value || '').trim();
+  var contact = String((document.getElementById('lvoContact') || {}).value || '').trim();
+  var cat = (document.getElementById('lvoCat') || {}).value || 'other';
+  var stay = (document.getElementById('lvoStay') || {}).value || '';
+  var msg = String((document.getElementById('lvoMsg') || {}).value || '').trim();
+  var consent = !!((document.getElementById('lvoConsent') || {}).checked);
+  if (!name) { lvhErr(lvT('living.form.errName')); return; }
+  if (!contact) { lvhErr(lvT('living.form.errContact')); return; }
+  if (!msg) { lvhErr(lvT('living.form.errMsg')); return; }
+  if (!consent) { lvhErr(lvT('living.form.errConsent')); return; }
+  lvhErr('');
+  var c = lvCat(cat);
+  var rec = {
+    ref: lvhRef(), at: new Date().toISOString(),
+    type: lvhState.type, cat: cat,
+    catKo: cat === 'other' ? '기타 상담' : lvT('living.' + c.k + '.name'),
+    stay: stay,
+    stayKo: stay ? lvT('living.form.stay' + (LV_STAY.indexOf(stay) + 1)) : '',
+    name: name, contact: contact, message: msg,
+    lang: (typeof lang !== 'undefined' ? lang : 'ko'), sent: 'pending'
+  };
+  var btn = document.getElementById('lvhSubmit');
+  if (btn) { btn.disabled = true; btn.textContent = lvT('living.form.sending'); }
+  lvhSave(rec);
+  var done = function (ok) {
+    rec.sent = ok ? 'ok' : 'pending';
+    var list = lvhStore();
+    for (var i = 0; i < list.length; i++) if (list[i].ref === rec.ref) list[i].sent = rec.sent;
+    lvhSaveAll(list);
+    lvhSuccess(rec, ok);
+    if (ok && typeof toast === 'function') toast(lvT('living.form.sent'));
+  };
+  try {
+    lvhPost(rec).then(function (r) { done(!!(r && r.ok)); })
+      .catch(function () { done(false); });
+  } catch (e) { done(false); }
+}
+/* 접수는 기기에 먼저 남기고, 서버로 못 보낸 건은 다음 방문 때 조용히 다시 보낸다 */
+function lvhFlush() {
+  var list = lvhStore();
+  var pending = list.filter(function (r) { return r.sent !== 'ok'; });
+  if (!pending.length) return;
+  pending.slice(0, 3).forEach(function (rec) {
+    lvhPost(rec).then(function (r) {
+      if (!r || !r.ok) return;
+      var all = lvhStore();
+      for (var i = 0; i < all.length; i++) if (all[i].ref === rec.ref) all[i].sent = 'ok';
+      lvhSaveAll(all);
+    }).catch(function () { });
+  });
+}
+function lvhBoot() {
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-lvh]') : null;
+    if (el) {
+      var host = document.getElementById('livingHub');
+      if (!host || !host.contains(el)) return;
+      var act = el.getAttribute('data-lvh');
+      if (act === 'apply') { e.preventDefault(); lvhOpen(el.getAttribute('data-cat'), el.getAttribute('data-type')); }
+      else if (act === 'close') { e.preventDefault(); lvhClose(); }
+      else if (act === 'back') {
+        e.preventDefault();
+        try { history.replaceState(null, '', location.pathname + location.search); } catch (err) { }
+        lvhHide();
+        window.scrollTo({ top: 0, behavior: 'auto' });
+      }
+      else if (act === 'type') {
+        e.preventDefault();
+        lvhState.type = el.getAttribute('data-type') === 'partner' ? 'partner' : 'service';
+        Array.prototype.forEach.call(document.querySelectorAll('#lvhSheet .lvh-chip'), function (b) {
+          b.classList.toggle('on', b.getAttribute('data-type') === lvhState.type);
+        });
+      }
+      else if (act === 'scroll') {
+        e.preventDefault();
+        var s = document.getElementById('lvServices');
+        if (s) s.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+      else if (act === 'mkmart') {
+        e.preventDefault();
+        if (window.MKMART && MKMART.open) MKMART.open();
+      }
+      return;
+    }
+    /* ☰ 메뉴의 생활관 링크 — 해시 라우트로 넘긴다 */
+    var nav = e.target.closest ? e.target.closest('[data-mmmn-go="#living"], a[href="#living"]') : null;
+    if (nav) {
+      if (location.hash !== '#living') { e.preventDefault(); location.hash = '#living'; }
+    }
+  });
+  /* 로고를 누르면 홈으로 — 생활관에서도 확실히 빠져나온다 */
+  document.addEventListener('click', function (e) {
+    if (e.target.closest && e.target.closest('#mmBrandHome')) lvhHide();
+  }, true);
+  document.addEventListener('submit', function (e) {
+    if (e.target && e.target.id === 'lvhForm') { e.preventDefault(); lvhSubmit(); }
+  });
+  /* 언어 선택 → 사전이 준비된 뒤 다시 그린다 */
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-lang]') : null;
+    if (!el) return;
+    setTimeout(lvhRefresh, 260);
+    setTimeout(lvhRefresh, 900);
+  }, true);
+  window.addEventListener('load', function () { setTimeout(lvhRefresh, 60); });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' || e.key === 'Esc') {
+      var sheet = document.getElementById('lvhSheet');
+      if (sheet && !sheet.hidden) { e.preventDefault(); lvhClose(); }
+    }
+  });
+  window.addEventListener('hashchange', lvhRoute);
+  lvhRoute();
+  setTimeout(lvhFlush, 2500);
+}
+
 /* ---- sheet plumbing ----------------------------------------------------- */
 function showSheet(html) {
   $('#panel').innerHTML = html;
@@ -3315,6 +3946,9 @@ function faInit() {
 }
 
 boot();
+
+/* 🏠 외국인 생활관 라우터 (#living) */
+lvhBoot();
 faInit();
 </script>
 <script defer src="https://tpembars.com/NjA1ODYw.js?t=605860"></script>

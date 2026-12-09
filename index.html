@@ -1593,6 +1593,33 @@ html[dir="rtl"] .wfx-c-wx, html[dir="rtl"] .wfx-c-fx { text-align: right; }
 html[dir="rtl"] #bohun .bhn-cta .t{text-align:right}
 </style>
 
+<style id="mm-tf-style">
+/* ===== 🧾 투어 예약 폼 — 인원 구분 · 룸타입 · 공항 픽업 · 여권명 · 식이 · 취소 규정 (2026-12-09) ===== */
+.tf-lb{display:block;font-size:11.5px;font-weight:800;color:var(--ink2);margin-bottom:3px}
+.tf-pax3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.tf-pax{display:flex;flex-direction:column;gap:3px;min-width:0}
+.tf-pax span{display:block;min-height:30px;font-size:10.5px;font-weight:700;line-height:1.3;color:var(--muted);word-break:keep-all;overflow-wrap:anywhere}
+.tf-pax select{width:100%;height:42px;border:1px solid var(--line);border-radius:12px;padding:0 26px 0 10px;font-size:14px;background-color:#fff;color:var(--ink);appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2362807D' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 8px center;background-size:14px}
+.tf-hint{display:block;margin-top:3px;font-size:10.5px;line-height:1.45;color:var(--muted);word-break:keep-all;overflow-wrap:anywhere}
+.tf-chips{display:flex;flex-wrap:wrap;gap:6px}
+.tf-chip{position:relative;display:inline-flex;align-items:center;min-height:34px;padding:0 12px;border:1px solid var(--line);border-radius:999px;background:#fff;font-size:11.5px;font-weight:700;color:var(--ink2);cursor:pointer;line-height:1.25}
+.tf-chip input{position:absolute;opacity:0;width:1px;height:1px;pointer-events:none}
+.tf-chip.on{background:var(--teal-soft);border-color:var(--teal-line);color:var(--teal-deep)}
+.tf-chip:focus-within{outline:2px solid #9FD8D3;outline-offset:1px}
+.tf-memo{width:100%;height:40px;margin-top:7px;border:1px solid var(--line);border-radius:12px;padding:0 12px;font-size:13px;background:#fff;color:var(--ink)}
+.cx-box{margin-top:6px;border:1px solid #F0E2C8;background:#FFFBF3;border-radius:16px;padding:13px 14px}
+.cx-h{font-size:13px;font-weight:800;color:#7A4E12;line-height:1.35;word-break:keep-all;overflow-wrap:anywhere}
+.cx-rows{display:grid;gap:8px;margin:9px 0 0}
+.cx-g{display:grid;gap:2px;min-width:0}
+.cx-g b{font-size:11px;font-weight:800;color:#8A5B0E;line-height:1.35;word-break:keep-all;overflow-wrap:anywhere}
+.cx-g span{font-size:11px;line-height:1.45;color:#5D4A2A;word-break:keep-all;overflow-wrap:anywhere}
+.cx-note{margin:8px 0 0;font-size:10.5px;line-height:1.5;color:#8A6A3E;word-break:keep-all;overflow-wrap:anywhere}
+#bookForm .cx-agree{display:flex;gap:8px;align-items:flex-start;margin-top:10px;padding-top:10px;border-top:1px dashed #E4D2B4;font-size:12px;font-weight:700;line-height:1.45;color:#4A3B24;cursor:pointer;word-break:keep-all;overflow-wrap:anywhere}
+#bookForm .cx-agree input{flex:0 0 18px;width:18px;height:18px;margin:1px 0 0;accent-color:var(--teal-deep)}
+html[dir="rtl"] .cx-agree{text-align:right}
+html[dir="rtl"] .tf-pax span,html[dir="rtl"] .cx-g b,html[dir="rtl"] .cx-g span{text-align:right}
+</style>
+
   <!-- 🎖️ 국가유공자·보훈대상자 우대 안내 (2026-12-09) -->
   <section class="sec" id="bohun">
     <div class="wrap">
@@ -2322,26 +2349,86 @@ function openProduct(code) {
 function bookingForm(code) {
   var p = findProduct(code) || {};
   var name = lang !== 'ko' && p.en ? p.en : p.ko;
+  var numOpts = function (from, to, sel) {
+    var o = '';
+    for (var i = from; i <= to; i++) o += '<option value="' + i + '"' + (i === sel ? ' selected' : '') + '>' + i + '</option>';
+    return o;
+  };
+  var roomOpts = [['twin', '트윈 / 더블'], ['single', '1인실 (싱글차지)'], ['family', '가족 / 트리플'], ['none', '숙박 미포함']]
+    .map(function (r) { return '<option value="' + r[0] + '">' + r[1] + '</option>'; }).join('');
+  var airOpts = [['none', '불필요'], ['icn', '인천공항 픽업'], ['gmp', '김포공항 픽업'], ['both', '픽업 + 샌딩']]
+    .map(function (a) { return '<option value="' + a[0] + '">' + a[1] + '</option>'; }).join('');
+  var dietChips = [['halal', '할랄'], ['vegan', '채식'], ['relig', '무슬림 · 종교식'], ['allergy', '알레르기'], ['access', '유모차 · 휠체어']]
+    .map(function (c) {
+      return '<label class="tf-chip"><input type="checkbox" name="diet" value="' + c[0] + '"><span>' + c[1] + '</span></label>';
+    }).join('');
   var html = '<button class="close" data-act="close-sheet" aria-label="닫기">✕</button>' +
     '<div class="body" style="padding-top:20px"><h3>예약 문의</h3>' +
     '<p class="note" style="margin-top:2px">' + esc(name || '') + ' · 담당자가 확인 후 연락드립니다.</p>' +
     '<form class="form" id="bookForm" data-code="' + esc(code) + '">' +
-    '<div class="two"><div><label>출발일</label><input name="tour_date" type="date" min="' + todayISO() + '" value="' + todayISO() + '" required></div>' +
-    '<div><label>인원</label><input name="pax" type="number" min="1" max="60" value="2" required></div></div>' +
+    '<div><label>출발일</label><input name="tour_date" type="date" min="' + todayISO() + '" value="' + todayISO() + '" required></div>' +
+    '<div><span class="tf-lb">인원 구분</span><div class="tf-pax3">' +
+    '<label class="tf-pax"><span>성인</span><select name="adult" aria-label="성인">' + numOpts(1, 9, 2) + '</select></label>' +
+    '<label class="tf-pax"><span>아동</span><select name="child" aria-label="아동">' + numOpts(0, 8, 0) + '</select></label>' +
+    '<label class="tf-pax"><span>유아 (만 2세 미만)</span><select name="infant" aria-label="유아 (만 2세 미만)">' + numOpts(0, 4, 0) + '</select></label>' +
+    '</div></div>' +
+    '<div class="two"><div><label>룸타입</label><select name="room">' + roomOpts + '</select></div>' +
+    '<div><label>공항 픽업 / 샌딩</label><select name="airport">' + airOpts + '</select></div></div>' +
     '<div><label>예약자 이름</label><input name="customer_name" placeholder="홍길동" required maxlength="40"></div>' +
+    '<div><label>대표 여행자 여권 영문명</label><input name="passport" placeholder="HONG / GILDONG" required maxlength="60" autocomplete="off" spellcheck="false" style="text-transform:uppercase"><span class="tf-hint">여권에 적힌 그대로 (성 / 이름)</span></div>' +
     '<div class="two"><div><label>연락처</label><input name="phone" placeholder="010-0000-0000" required maxlength="30" inputmode="tel"></div>' +
     '<div><label>이메일</label><input name="email" type="email" placeholder="you@example.com" maxlength="80"></div></div>' +
+    '<div><span class="tf-lb">식이 · 특이사항</span><div class="tf-chips" role="group" aria-label="식이 · 특이사항">' + dietChips + '</div>' +
+    '<input class="tf-memo" name="allergy" maxlength="120" placeholder="알레르기·요청 사항 메모 (선택)" aria-label="알레르기·요청 사항 메모 (선택)"></div>' +
     '<div><label>요청 사항</label><textarea name="note" placeholder="예: 채식 식사, 6세 아동 1명, 항공 좌석 희망" maxlength="500"></textarea></div>' +
+    '<div class="cx-box">' +
+    '<div class="cx-h">취소 · 환불 규정</div>' +
+    '<div class="cx-rows">' +
+    '<div class="cx-g"><b>국외여행 (출발일 기준)</b><span>30일 전까지 계약금 환급</span><span>29~20일 전 10% · 19~10일 전 15%</span><span>9~8일 전 20% · 7~1일 전 30% · 당일 50%</span></div>' +
+    '<div class="cx-g"><b>국내여행 (숙박 기준)</b><span>5일 전까지 전액 환급</span><span>2일 전 10% · 1일 전 20% · 당일 30%</span></div>' +
+    '</div>' +
+    '<p class="cx-note">항공 발권 후에는 항공사 규정의 취소 수수료가 별도로 발생할 수 있습니다. 상품별 특별약관이 우선하며 최종 수수료는 담당자가 확정 안내합니다.</p>' +
+    '<label class="cx-agree"><input type="checkbox" name="cancel_agree" required><span>위 취소·환불 규정을 확인했으며 이에 동의합니다. (필수)</span></label>' +
+    '</div>' +
     '<button class="btn btn-primary btn-full" type="submit">예약 문의 보내기</button>' +
     '<p class="note">보내 주시면 담당자가 영업시간 30분 안에 연락드립니다. 결제는 확정 후 안내합니다.</p>' +
     '</form></div>';
   showSheet(html);
+  Array.prototype.forEach.call(document.querySelectorAll('#bookForm .tf-chip input'), function (cb) {
+    cb.addEventListener('change', function () { cb.parentNode.classList.toggle('on', cb.checked); });
+  });
 }
 
 function submitBooking(form) {
   var code = form.dataset.code;
   var p = findProduct(code) || {};
   var d = new FormData(form);
+  var adult = parseInt(d.get('adult'), 10); if (isNaN(adult) || adult < 1) adult = 1;
+  var child = parseInt(d.get('child'), 10) || 0;
+  var infant = parseInt(d.get('infant'), 10) || 0;
+  var pax = adult + child + infant;
+  var room = String(d.get('room') || 'twin');
+  var airport = String(d.get('airport') || 'none');
+  var passport = String(d.get('passport') || '').trim().toUpperCase();
+  var guestNote = String(d.get('note') || '').trim();
+  var dietNames = { halal: '할랄', vegan: '채식', relig: '무슬림 · 종교식', allergy: '알레르기', access: '유모차 · 휠체어' };
+  var diets = [];
+  Array.prototype.forEach.call(form.querySelectorAll('input[name=diet]:checked'), function (cb) { diets.push(dietNames[cb.value] || cb.value); });
+  var dietText = diets.join(', ');
+  if (d.get('allergy')) dietText = dietText ? dietText + ' / ' + String(d.get('allergy')).trim() : String(d.get('allergy')).trim();
+  var roomNames = { twin: '트윈 / 더블', single: '1인실 (싱글차지)', family: '가족 / 트리플', none: '숙박 미포함' };
+  var airNames = { none: '불필요', icn: '인천공항 픽업', gmp: '김포공항 픽업', both: '픽업 + 샌딩' };
+  /* 예약 DB(bookings)에는 정해진 컬럼만 넣습니다 — code·product_code·product_title·
+     customer_name·phone·email·tour_date·pax·note·lang·amount·status·site.
+     인원 구분·룸·공항 픽업·여권명·식이는 note 안에 구조화해 함께 남깁니다. */
+  var noteBody = [
+    '[인원] 성인 ' + adult + ' · 아동 ' + child + ' · 유아 ' + infant + ' (총 ' + pax + '명)',
+    '[룸타입] ' + (roomNames[room] || room),
+    '[공항 픽업] ' + (airNames[airport] || airport),
+    '[여권 영문명] ' + (passport || '-'),
+    '[식이·특이사항] ' + (dietText || '-'),
+    '[취소·환불 규정 동의] 예'
+  ].join('\n') + (guestNote ? '\n\n' + guestNote : '');
   var payload = {
     code: bookingCode(),
     product_code: code,
@@ -2350,18 +2437,20 @@ function submitBooking(form) {
     phone: String(d.get('phone') || '').trim(),
     email: String(d.get('email') || '').trim(),
     tour_date: d.get('tour_date') || null,
-    pax: parseInt(d.get('pax'), 10) || 1,
-    note: String(d.get('note') || '').trim(),
+    pax: pax,
+    note: noteBody,
     lang: lang,
-    amount: (Number(p.price) || 0) * (parseInt(d.get('pax'), 10) || 1),
+    amount: (Number(p.price) || 0) * adult,
     status: 'pending',
     site: 'mantoman'
   };
   if (!payload.customer_name || !payload.phone) { toast('이름과 연락처를 적어 주세요.'); return; }
+  if (!passport) { toast('대표 여행자 여권 영문명을 적어 주세요.'); return; }
 
+  var rec = Object.assign({}, payload, { adult: adult, child: child, infant: infant, room: room, airport: airport, passport: passport });
   var local = load('bookings', []);
-  local.unshift(payload); save('bookings', local.slice(0, 30));
-  finishBooking(payload);
+  local.unshift(rec); save('bookings', local.slice(0, 30));
+  finishBooking(rec);
   form.querySelector('button[type=submit]').disabled = true;
 
   if (sbOn()) {
@@ -2372,13 +2461,22 @@ function submitBooking(form) {
 }
 
 function finishBooking(b) {
+  /* 문구 하나만 필요한 자리 — mm-i18n 사전에서 바로 찾습니다 (13개 국어) */
+  function mmWord(ko) {
+    var D = window.MM_I18N_DATA || {};
+    var l = (window.MM_I18N && window.MM_I18N.lang) ? window.MM_I18N.lang() : 'ko';
+    var row = D[ko];
+    return (l !== 'ko' && row && row[l]) || ko;
+  }
   var html = '<button class="close" data-act="close-sheet" aria-label="닫기">✕</button><div class="body" style="padding-top:22px">' +
     '<div class="ok-box"><b>예약 문의가 접수되었습니다</b>' +
     '<p class="note" style="color:var(--ink2);margin-top:6px">담당자가 확인 후 연락드립니다. 아래 예약번호로 진행 상황을 볼 수 있습니다.</p>' +
     '<div class="code">' + esc(b.code) + '</div></div>' +
     '<div class="sum"><span>상품</span><b style="font-size:13px">' + esc(b.product_title) + '</b></div>' +
     '<div class="sum"><span>출발일 · 인원</span><b style="font-size:13px">' + esc(b.tour_date || '-') + ' · ' + b.pax + '명</b></div>' +
-    '<div class="sum"><span>예상 금액(1인 ' + money((b.amount || 0) / (b.pax || 1)) + '원)</span><b>' + money(b.amount) + '원</b></div>' +
+    (b.adult || b.child || b.infant ? '<div class="sum"><span>' + mmWord('인원 구분') + '</span><b style="font-size:13px">' + mmWord('성인') + ' ' + (b.adult || 0) + ' · ' + mmWord('아동') + ' ' + (b.child || 0) + ' · ' + mmWord('유아') + ' ' + (b.infant || 0) + '</b></div>' : '') +
+    '<div class="sum"><span>예상 금액(1인 ' + money((b.amount || 0) / ((b.adult || b.pax) || 1)) + '원)</span><b>' + money(b.amount) + '원</b></div>' +
+    '<p class="note">아동·유아 요금은 담당자가 확정 안내합니다.</p>' +
     '<button class="btn btn-primary btn-full" data-act="mybookings">내 예약에서 확인</button>' +
     '<div style="height:8px"></div>' +
     '<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">' +
@@ -4883,7 +4981,7 @@ faInit();
   });
 })();
 </script>
-<script src="mm-i18n-data.js?v=20261209c"></script>
+<script src="mm-i18n-data.js?v=20261209d"></script>
 <script src="brand-i18n.js?v=20261209"></script>
 <script src="mm-i18n.js?v=20261209b" defer></script>
 <div data-mtm-origin="MTM-ORIGIN-20261209-CAB98972" hidden aria-hidden="true"></div>

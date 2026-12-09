@@ -1797,6 +1797,16 @@ var REGIONS = [
   ['thailand','태국','Thailand'],['taiwan','대만','Taiwan'],['europe','유럽','Europe'],
   ['oceania','남태평양','South Pacific'],['america','미주','Americas']
 ];
+/* 상품 마스터(products)는 멤버스투어와 같은 테이블입니다. 멤버스투어 쪽 #partner 에서
+   등록한 국내 상품은 region 이 seoul·gangwon 처럼 시·도 단위로 들어오므로, 맨투맨의
+   필터(국내·제주)에 맞춰 옮겨 줍니다. */
+var REGION_ALIAS = {
+  seoul:'korea', busan:'korea', daegu:'korea', incheon:'korea', gwangju:'korea', daejeon:'korea', ulsan:'korea',
+  gyeonggi:'korea', gangwon:'korea', chungbuk:'korea', chungnam:'korea', jeonbuk:'korea', jeonnam:'korea',
+  gyeongbuk:'korea', gyeongnam:'korea', jeju:'jeju', jeonju:'korea', gyeongju:'korea', yeosu:'korea',
+  ulleungdo:'korea', gapyeong:'korea', pyeongchang:'korea', taebaek:'korea', 'korea':'korea'
+};
+function normRegion(r) { var k = String(r || ''); return REGION_ALIAS[k] || k; }
 /* 국내여행 테마 묶음 — '국내' 필터에서 테마별 가로 레일로 보여 줍니다 */
 var THEMES = [
   {key:'jeju',   ko:'제주',            en:'Jeju',              em:'🍊'},
@@ -1876,7 +1886,7 @@ function sbFetch(path, opt) {
 /* 상품 — 테이블이 있으면 Supabase 행이 내장 상품을 덮어씁니다 */
 function loadProducts() {
   if (!sbOn()) return Promise.resolve();
-  return sbFetch('products?select=code,title_ko,title_en,summary_ko,region,days,nights,price_b2c,photo,itinerary,includes,excludes,badge,sort&is_active=eq.true&is_hidden=eq.false&site=in.(both,mantoman)&order=sort.asc', { headers: { 'Accept': 'application/json' } })
+  return sbFetch('products?select=code,title_ko,title_en,summary_ko,summary_en,region,days,nights,price_b2c,photo,itinerary,includes,excludes,badge,min_pax,sort&is_active=eq.true&is_hidden=eq.false&site=in.(both,mantoman)&order=sort.asc', { headers: { 'Accept': 'application/json' } })
     .then(function (rows) {
       if (!Array.isArray(rows) || !rows.length) { sbState = 'empty'; return; }
       var byCode = {};
@@ -1890,9 +1900,11 @@ function loadProducts() {
         var exc = Array.isArray(r.excludes) ? r.excludes : (typeof r.excludes === 'string' ? tryJSON(r.excludes, []) : []);
         out.push(Object.assign({}, base, {
           code: r.code, ko: r.title_ko || base.ko, en: r.title_en || base.en || r.title_ko,
-          region: r.region || base.region, days: r.days || base.days, nights: r.nights != null ? r.nights : base.nights,
+          region: normRegion(r.region || base.region), days: r.days || base.days, nights: r.nights != null ? r.nights : base.nights,
           price: Number(r.price_b2c || base.price || 0), photo: r.photo || base.photo,
           badge: r.badge || base.badge, it: it.length ? it : base.it, inc: inc.length ? inc : base.inc, exc: exc.length ? exc : base.exc,
+          sum: r.summary_ko || base.sum || '', sumEn: r.summary_en || base.sumEn || r.summary_ko || '',
+          min: r.min_pax || base.min || 2,
           _db: true
         }));
       });
@@ -2034,7 +2046,7 @@ function filtered() {
 function cardHTML(p) {
   var name = lang !== 'ko' && p.en ? p.en : p.ko;
   return '<article class="card" data-code="' + esc(p.code) + '">' +
-    '<div class="ph"><img loading="lazy" src="' + esc(p.photo || 'images/outbound-danang.webp') + '" alt="' + esc(name) + '">' +
+    '<div class="ph"><img loading="lazy" src="' + esc(p.photo || 'images/outbound-danang.webp') + '" alt="' + esc(name) + '" onerror="this.onerror=null;this.src=\'images/hero-seoul.webp\'">' +
     (p.badge ? '<span class="badge">' + esc(p.badge) + '</span>' : '') + '</div>' +
     '<div class="bd"><span class="rg">' + esc(regionLabel(p.region)) + ' · ' + esc(p.code || '') + '</span>' +
     '<h3>' + esc(name) + '</h3>' +
@@ -2094,7 +2106,7 @@ function openProduct(code) {
   if (!p) return;
   var name = lang !== 'ko' && p.en ? p.en : p.ko;
   var html = '<button class="close" data-act="close-sheet" aria-label="닫기">✕</button>' +
-    '<img class="hero-img" src="' + esc(p.photo || 'images/outbound-danang.webp') + '" alt="' + esc(name) + '">' +
+    '<img class="hero-img" src="' + esc(p.photo || 'images/outbound-danang.webp') + '" alt="' + esc(name) + '" onerror="this.onerror=null;this.src=\'images/hero-seoul.webp\'">' +
     '<div class="body"><span class="rg" style="font-size:11px;font-weight:800;color:var(--muted);letter-spacing:.06em">' + esc(regionLabel(p.region)) + ' · ' + esc(p.code) + '</span>' +
     '<h3>' + esc(name) + '</h3>' +
     (p.sum ? '<p style="margin:6px 0 2px;font-size:12.8px;color:var(--ink2);line-height:1.6">' + esc(lang !== 'ko' && p.sumEn ? p.sumEn : p.sum) + '</p>' : '') +

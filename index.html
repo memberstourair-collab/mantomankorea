@@ -1561,29 +1561,34 @@ html[dir="rtl"] .wfx-c-wx, html[dir="rtl"] .wfx-c-fx { text-align: right; }
   <!-- 🏠 외국인 생활관 · Korea Living Hub — B2C 전용관 (2026-12-09) -->
 <style id="mm-bohun-style">
 /* ===== 🎖️ #bohun — 국가유공자·보훈대상자 우대 안내 (2026-12-09) ===== */
-#bohun .bhn-kick{display:inline-flex;align-items:center;gap:7px;padding:6px 12px;border-radius:999px;
-  background:#FFF8EA;border:1px solid #F1DCB4;color:#8A5B0E;font-size:12px;font-weight:800;letter-spacing:.01em}
-#bohun h2{margin:9px 0 0}
-#bohun .bhn-lead{margin:8px 0 0;font-size:14px;line-height:1.65;color:var(--ink2);max-width:72ch;
+#bohun{padding:22px 0}
+#bohun .sec-h{margin-bottom:0}
+#bohun .bhn-kick{display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border-radius:999px;
+  background:#FFF8EA;border:1px solid #F1DCB4;color:#8A5B0E;font-size:10.5px;font-weight:800;letter-spacing:.01em;line-height:1.3}
+#bohun h2{margin:6px 0 0;font-size:18px;padding-bottom:7px}
+#bohun .bhn-lead{margin:4px 0 0;font-size:12.5px;line-height:1.56;color:var(--ink2);max-width:72ch;
   word-break:keep-all;overflow-wrap:anywhere}
-#bohun .bhn-grid{display:grid;gap:12px;margin-top:18px;grid-template-columns:1fr}
-@media(min-width:660px){#bohun .bhn-grid{grid-template-columns:1fr 1fr}}
-#bohun .bhn-c{background:var(--paper);border:1px solid var(--line);border-radius:var(--r-sm);padding:16px;
-  box-shadow:var(--shadow);min-width:0}
-#bohun .bhn-c .ic{display:inline-grid;place-items:center;width:36px;height:36px;border-radius:11px;
-  background:var(--teal-soft);font-size:18px;margin-bottom:9px;line-height:1}
-#bohun .bhn-c b{display:block;font-size:15px;letter-spacing:-.01em;word-break:keep-all;overflow-wrap:anywhere}
-#bohun .bhn-c p{margin:5px 0 0;font-size:13px;line-height:1.62;color:var(--ink2);
+#bohun .bhn-grid{display:grid;gap:8px;margin-top:12px;grid-template-columns:1fr}
+@media(min-width:380px){#bohun .bhn-grid{grid-template-columns:1fr 1fr}}
+#bohun .bhn-c{display:grid;grid-template-columns:auto 1fr;grid-template-areas:"ic t" "p p";
+  align-items:center;gap:5px 7px;
+  background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:11px 12px;
+  box-shadow:0 6px 16px -14px rgba(10,90,88,.35);min-width:0}
+#bohun .bhn-c .ic{grid-area:ic;display:inline-grid;place-items:center;width:26px;height:26px;border-radius:8px;
+  background:var(--teal-soft);font-size:13px;margin:0;line-height:1}
+#bohun .bhn-c b{grid-area:t;display:block;font-size:13px;line-height:1.3;letter-spacing:-.01em;
   word-break:keep-all;overflow-wrap:anywhere}
-#bohun .bhn-cta{margin-top:16px;display:flex;flex-wrap:wrap;align-items:center;gap:12px;
+#bohun .bhn-c p{grid-area:p;margin:0;font-size:12px;line-height:1.5;color:var(--ink2);
+  word-break:keep-all;overflow-wrap:anywhere}
+#bohun .bhn-cta{margin-top:10px;display:flex;flex-wrap:wrap;align-items:center;gap:8px;
   background:linear-gradient(135deg,#F3FCFA 0%,#FFF9EC 100%);border:1px solid var(--teal-line);
-  border-radius:var(--r-sm);padding:16px}
-#bohun .bhn-cta .t{flex:1 1 240px;min-width:0}
-#bohun .bhn-cta b{display:block;font-size:15px}
-#bohun .bhn-cta small{display:block;margin-top:3px;font-size:12.5px;line-height:1.55;color:var(--muted);
+  border-radius:14px;padding:11px 12px}
+#bohun .bhn-cta .t{flex:1 1 200px;min-width:0}
+#bohun .bhn-cta b{display:block;font-size:12.5px;line-height:1.3}
+#bohun .bhn-cta small{display:block;margin-top:2px;font-size:11px;line-height:1.45;color:var(--muted);
   word-break:keep-all;overflow-wrap:anywhere}
-#bohun .bhn-cta .btn{flex:0 0 auto;padding:0 18px;height:44px;font-size:14px;white-space:nowrap}
-#bohun .bhn-note{margin:12px 0 0;font-size:12px;line-height:1.6;color:var(--muted);
+#bohun .bhn-cta .btn{flex:0 0 auto;padding:0 13px;height:32px;font-size:11.5px;white-space:nowrap}
+#bohun .bhn-note{margin:8px 0 0;font-size:10.5px;line-height:1.55;color:var(--muted);
   word-break:keep-all;overflow-wrap:anywhere}
 html[dir="rtl"] #bohun .bhn-cta .t{text-align:right}
 </style>
@@ -1595,20 +1600,20 @@ html[dir="rtl"] #bohun .bhn-cta .t{text-align:right}
         <div>
           <span class="bhn-kick">🎖️ 보훈 · Veterans</span>
           <h2>국가유공자 · 보훈대상자 우대 안내</h2>
-          <p class="bhn-lead">국가를 위해 헌신하신 분들과 그 가족의 여행을 함께 준비합니다. 항공·철도·공항 우대를 안내하고, 보훈단체 단체여행은 전담 담당자가 기획합니다.</p>
+          <p class="bhn-lead">국가를 위해 헌신하신 분들과 그 가족의 여행을 함께 준비합니다. 국내 열차·고궁·입장권 우대를 안내하고, 보훈단체 국내 단체여행은 전담 담당자가 기획합니다.</p>
         </div>
       </div>
       <div class="bhn-grid">
+        <div class="bhn-c"><span class="ic" aria-hidden="true">🚄</span><b>KTX · SRT · 국내 열차 우대</b><p>코레일 KTX·SRT와 새마을·무궁화, 지하철·공항철도까지 국가유공자 우대가 있습니다. 감면 대상과 할인율은 등급에 따라 달라 예약 전에 담당자가 확인해 드립니다.</p></div>
+        <div class="bhn-c"><span class="ic" aria-hidden="true">🎫</span><b>고궁 · 박물관 · 입장권 우대</b><p>경복궁 등 고궁·능원은 국가유공자 본인 무료 입장, 국립박물관·미술관은 상시 무료입니다. 국립공원·공공 관광지 감면도 방문 전에 확인해 드립니다.</p></div>
         <div class="bhn-c"><span class="ic" aria-hidden="true">✈️</span><b>국내선 항공 보훈 할인</b><p>대한항공·아시아나 등 국내선은 국가유공자·보훈대상자 할인이 있습니다. 공항이용료 감면까지 예약 시 담당자가 확인해 드립니다.</p></div>
-        <div class="bhn-c"><span class="ic" aria-hidden="true">🚄</span><b>KTX · SRT 철도 우대</b><p>코레일 KTX·SRT와 지하철·공항철도에 국가유공자 우대가 있습니다. 무임·할인 조건은 예약 전에 담당자가 확인해 드립니다.</p></div>
-        <div class="bhn-c"><span class="ic" aria-hidden="true">🛫</span><b>공항 우대 출국 (패스트트랙)</b><p>인천공항 등 주요 공항에서 교통약자·국가유공자 우대 출구를 이용할 수 있습니다. 우선 주차구역도 함께 안내합니다.</p></div>
-        <div class="bhn-c"><span class="ic" aria-hidden="true">🎗️</span><b>보훈단체 · 전우회 맞춤 행사</b><p>국내·해외 단체투어와 성지순례·전적지 답사를 전담 기획합니다. 인원·일정에 맞춰 차량·가이드·숙소를 한 번에 준비합니다.</p></div>
+        <div class="bhn-c"><span class="ic" aria-hidden="true">🚌</span><b>보훈단체 · 국내 전우회 맞춤</b><p>전세버스·열차를 연계한 국내 단체 일정과 현충시설·전적지 답사를 전담 기획합니다. 인원·일정에 맞춰 차량·가이드·식사를 한 번에 준비합니다.</p></div>
       </div>
       <div class="bhn-cta">
         <div class="t"><b>보훈 우대 상담</b><small>증빙 확인 · 할인 적용 · 단체 일정까지 한 번에 안내합니다.</small></div>
         <button type="button" class="btn btn-primary" data-act="bohun-inquiry">보훈 우대 상담하기</button>
       </div>
-      <p class="bhn-note">할인율과 적용 대상은 항공사·코레일·공항공사의 정책에 따라 달라질 수 있습니다. 예약 전에 담당자가 확인해 드립니다.</p>
+      <p class="bhn-note">할인율과 적용 대상은 항공사·코레일·문화재청·지자체 정책에 따라 달라질 수 있습니다. 방문·예약 전에 담당자가 확인해 드립니다.</p>
     </div>
   </section>
 
@@ -1668,7 +1673,7 @@ html[dir="rtl"] #bohun .bhn-cta .t{text-align:right}
       <a class="mmmn-i" href="#channels" data-mmmn-go="#channels"><span class="ic">🧭</span><span class="tx"><b>한 번에 예약</b><small>항공 · 호텔 · 입장권 · 단체</small></span><span class="go">›</span></a>
       <a class="mmmn-i" href="#talk" data-mmmn-go="#talk"><span class="ic">💬</span><span class="tx"><b>여행 라운지 톡</b><small>현지 담당자와 13개 국어 상담</small></span><span class="go">›</span></a>
       <button type="button" class="mmmn-i" data-mmmn-act="inquiry"><span class="ic">📝</span><span class="tx"><b>단체 · 맞춤 문의</b><small>기업 · 골프 · 성지순례 · 학생단체</small></span><span class="go">›</span></button>
-      <a class="mmmn-i" href="#bohun" data-mmmn-go="#bohun"><span class="ic">🎖️</span><span class="tx"><b>국가유공자 · 보훈 우대</b><small>항공·철도·공항 우대 · 보훈단체 맞춤</small></span><span class="go">›</span></a>
+      <a class="mmmn-i" href="#bohun" data-mmmn-go="#bohun"><span class="ic">🎖️</span><span class="tx"><b>국가유공자 · 보훈 우대</b><small>KTX·철도 · 고궁·입장권 우대 · 보훈단체 맞춤</small></span><span class="go">›</span></a>
     </div>
     <div class="mmmn-g">
       <h4>예약 · 서비스</h4>

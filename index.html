@@ -164,6 +164,60 @@ a{color:inherit;text-decoration:none}
   .theme-head .railhint{display:inline-block}
 }
 
+
+/* ---------- overseas: private badges · style chips · custom quote (2026-12-09) ---------- */
+.ob-style-wrap{padding:0 0 10px}
+.ob-style-h{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px;margin-bottom:7px}
+.ob-style-h b{font-size:12.5px;font-weight:800;color:var(--ink)}
+.ob-style-h span{font-size:11px;color:var(--muted);font-weight:600}
+#styleChips{padding-bottom:0;flex-wrap:wrap;overflow:visible}
+#styleChips button{font-size:13px;padding:8px 13px;background:#F6FCFB;border-color:rgba(12,150,145,.22);
+  color:var(--teal-deep);box-shadow:none;display:inline-flex;align-items:center;gap:6px}
+#styleChips button em{font-style:normal;font-size:10.5px;font-weight:800;background:#fff;border-radius:999px;padding:1px 6px;color:var(--teal-deep)}
+#styleChips button.on{background:linear-gradient(135deg,#0FB0AA 0%,#0A8F8B 100%);color:#fff;border-color:transparent}
+#styleChips button.on em{background:rgba(255,255,255,.24);color:#fff}
+.ob-badges{display:flex;flex-wrap:wrap;gap:4px;margin:2px 0 1px}
+.obb{display:inline-flex;align-items:center;gap:4px;font-size:10px;font-weight:800;border-radius:999px;padding:3px 7px;line-height:1.3}
+.obb.three{background:#0E6E64;color:#fff}
+.obb.priv{background:#FFF4E6;color:#8A5A1B;border:1px solid #F0DFC7}
+.card .cta-cust{background:linear-gradient(180deg,#15B7B1,#0C9490);color:#fff;
+  box-shadow:0 8px 16px -10px rgba(12,148,144,.9);font-size:11.5px;letter-spacing:-.02em;min-height:38px;height:auto;padding:6px 8px;text-align:center}
+.cq-cta{margin:-4px 0 12px}
+.cq-code{display:inline-block;font-size:10.5px;font-weight:800;letter-spacing:.06em;color:var(--teal-deep);
+  background:var(--teal-soft);border-radius:999px;padding:3px 8px}
+.cq-sub{font-size:12.8px;line-height:1.6;color:var(--ink2);margin:8px 0 2px}
+.cq-h{font-size:11.5px;font-weight:800;letter-spacing:.04em;color:var(--teal-deep);margin:16px 0 7px;text-transform:uppercase}
+.cq-base{display:flex;flex-wrap:wrap;gap:6px}
+.cq-base span{display:inline-flex;gap:5px;align-items:baseline;flex-wrap:wrap;max-width:100%;font-size:11.5px;
+  font-weight:700;color:var(--ink2);background:var(--sand);border-radius:999px;padding:5px 10px}
+.cq-base b{font-size:10.5px;color:var(--teal-deep);font-weight:800}
+.cq-checks{display:flex;flex-direction:column;gap:7px}
+.form .cq-check{display:flex;gap:9px;align-items:flex-start;border:1px solid var(--line);border-radius:13px;background:#fff;padding:11px 12px;margin:0;cursor:pointer}
+.form .cq-check input[type="checkbox"]{width:18px;height:18px;min-height:0;margin:1px 0 0;padding:0;flex:0 0 18px;accent-color:#0C9490;border-radius:5px}
+.form .cq-check b{display:block;font-size:13px;font-weight:800;line-height:1.35;color:var(--ink)}
+.form .cq-check small{display:block;font-size:11px;color:var(--muted);margin-top:2px;line-height:1.45;font-weight:600}
+.cq-check.on{border-color:rgba(12,148,144,.45);background:#F4FBFA}
+.cq-radios{display:flex;flex-wrap:wrap;gap:6px}
+.form .cq-radios label{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:999px;margin:0;
+  padding:8px 11px;font-size:12px;font-weight:700;color:var(--ink2);background:#fff;max-width:100%;cursor:pointer}
+.cq-radios label.on{border-color:rgba(12,148,144,.45);background:var(--teal-soft);color:var(--teal-deep)}
+.form .cq-radios input[type="radio"]{width:16px;height:16px;min-height:0;padding:0;accent-color:#0C9490;margin:0;flex:0 0 16px}
+.cq-preset{display:block;background:#F4FBFA;border:1px dashed var(--teal-line);border-radius:12px;
+  padding:10px 12px;font-size:11.5px;line-height:1.5;color:var(--teal-deep);font-weight:700;margin:8px 0 0}
+.cq-back{display:inline-block;margin-top:8px;font-size:11.5px;font-weight:800;color:var(--teal-deep);
+  text-decoration:underline;text-underline-offset:2px;background:none;border:0;padding:0;cursor:pointer}
+.cmp-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:4px}
+.cmp-col{border-radius:13px;padding:11px;border:1px solid #DCEAE7;background:#F7FCFB;min-width:0}
+.cmp-col.exc{border-color:#F1DCD6;background:#FDF7F5}
+.cmp-col>b{display:block;font-size:12px;font-weight:800;color:var(--teal-deep)}
+.cmp-col.exc>b{color:#8C4038}
+.cmp-col ul{padding:0;margin:6px 0 0;list-style:none;display:flex;flex-direction:column;gap:5px}
+.cmp-col li{position:relative;padding-left:11px;font-size:11.8px;line-height:1.5;color:var(--ink2);overflow-wrap:anywhere}
+.cmp-col li:before{content:"";position:absolute;left:0;top:7px;width:4px;height:4px;border-radius:50%;background:#9CC7BE}
+.cmp-col.exc li:before{background:#E0B3A8}
+.cq-share{display:grid;gap:8px;margin:12px 0 4px}
+@media(max-width:430px){.cmp-grid{grid-template-columns:1fr}}
+
 /* ---------- talk ---------- */
 .talk{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:14px;box-shadow:var(--shadow)}
 .talk-top{display:flex;align-items:center;gap:8px;margin-bottom:10px}
@@ -1418,6 +1472,10 @@ html[dir="rtl"] .wfx-c-wx, html[dir="rtl"] .wfx-c-fx { text-align: right; }
         <a class="more" href="#products" data-act="all">전체 보기 →</a>
       </div>
       <div class="chips" id="chips"></div>
+      <div class="ob-style-wrap" id="styleWrap" hidden>
+        <div class="ob-style-h"><b>여행 스타일</b><span>걷는 양과 일정 속도로 골라 보세요</span></div>
+        <div class="chips" id="styleChips"></div>
+      </div>
       <div class="grid-host" id="grid"></div>
       <p class="note" id="gridNote"></p>
     </div>
@@ -1956,60 +2014,60 @@ var SEED = [
    it:['1일차 하이원 도착, 장비 렌탈·기초 강습','2일차 오전 강습, 오후 자유 활강, 야간 스키','3일차 강습·정선 아리랑시장 → 귀경'],
    inc:['리조트 2박(조식)','리프트권 3일','스키·보드 장비 렌탈','그룹 강습 3회','전용 차량'],exc:['식사','헬멧·고글 등 보호장비','개인 경비']},
   /* ---- 해외여행 ---------------------------------------------------------- */
-  {code:'MTA-OB-SAP3',ko:'하노이·사파·판시판 4박5일',en:'Hanoi · Sapa · Fansipan 5D4N',region:'vietnam',days:5,nights:3,price:790000,photo:'images/outbound-danang.webp',badge:'인기',
+  {code:'MTA-OB-SAP3',style:["group"],priv:true,ko:'하노이·사파·판시판 4박5일',en:'Hanoi · Sapa · Fansipan 5D4N',region:'vietnam',days:5,nights:3,price:790000,photo:'images/outbound-danang.webp',badge:'인기',
    it:['1일차 인천 → 하노이, 호안끼엠 야경','2일차 사파 이동, 카트카트 마을','3일차 판시판 3,143m 케이블카','4일차 사파 계곡 트레킹 후 하노이','5일차 하노이 시내 → 인천'],
    inc:['왕복 항공','4성급 호텔 3박','판시판 케이블카','한국어 가이드','전 일정 식사'],exc:['개인 경비','가이드·기사 팁','여행자 보험']},
-  {code:'MTA-OB-KIX',ko:'오사카·교토·나라 3박4일',en:'Osaka · Kyoto · Nara 4D3N',region:'japan',days:4,nights:3,price:1290000,photo:'images/outbound-osaka.webp',badge:'',
+  {code:'MTA-OB-KIX',style:["family"],priv:true,ko:'오사카·교토·나라 3박4일',en:'Osaka · Kyoto · Nara 4D3N',region:'japan',days:4,nights:3,price:1290000,photo:'images/outbound-osaka.webp',badge:'',
    it:['1일차 인천 → 간사이, 도톤보리','2일차 교토 후시미·기온','3일차 나라 사슴공원·오사카성','4일차 쇼핑 후 귀국'],
    inc:['왕복 항공','3성급 호텔 3박','조식 3회','공항 리무진','한국어 가이드'],exc:['개인 경비','입장료 일부','여행자 보험']},
-  {code:'MTA-OB-KYU4',ko:'규슈 3박4일',en:'Kyushu 4D3N',region:'japan',days:4,nights:3,price:1290000,photo:'images/outbound-kyushu.webp',badge:'',
+  {code:'MTA-OB-KYU4',style:["senior"],priv:true,ko:'규슈 3박4일',en:'Kyushu 4D3N',region:'japan',days:4,nights:3,price:1290000,photo:'images/outbound-kyushu.webp',badge:'',
    it:['1일차 후쿠오카 야타이','2일차 유후인 온천','3일차 벳부 지옥온천','4일차 텐진 쇼핑 후 귀국'],
    inc:['왕복 항공','온천 호텔 1박 포함 3박','조식 3회','전용 버스','한국어 가이드'],exc:['개인 경비','온천세','여행자 보험']},
-  {code:'MTA-OB-CTS4',ko:'홋카이도 3박4일',en:'Hokkaido 4D3N',region:'japan',days:4,nights:3,price:1690000,photo:'images/outbound-hokkaido.webp',badge:'',
+  {code:'MTA-OB-CTS4',style:["family"],priv:true,ko:'홋카이도 3박4일',en:'Hokkaido 4D3N',region:'japan',days:4,nights:3,price:1690000,photo:'images/outbound-hokkaido.webp',badge:'',
    it:['1일차 삿포로 시내','2일차 오타루 운하','3일차 비에이·후라노','4일차 신치토세 귀국'],
    inc:['왕복 항공','4성급 호텔 3박','조식 3회','전용 버스','한국어 가이드'],exc:['개인 경비','삿포로 맥주박물관 입장료']},
-  {code:'MTA-OB-DAD',ko:'다낭·호이안 3박5일',en:'Da Nang · Hoi An 5D3N',region:'vietnam',days:5,nights:3,price:1090000,photo:'images/outbound-danang.webp',badge:'가성비',
+  {code:'MTA-OB-DAD',style:["family","group"],priv:true,ko:'다낭·호이안 3박5일',en:'Da Nang · Hoi An 5D3N',region:'vietnam',days:5,nights:3,price:1090000,photo:'images/outbound-danang.webp',badge:'가성비',
    it:['1일차 인천 → 다낭, 미케비치','2일차 바나힐 골든브리지','3일차 호이안 야경','4일차 자유 일정','5일차 귀국'],
    inc:['왕복 항공','리조트 3박','조식 3회','바나힐 입장권','픽업·샌딩'],exc:['개인 경비','마사지·옵션 투어','여행자 보험']},
-  {code:'MTA-OB-DAD5',ko:'다낭 자유여행 3박5일',en:'Da Nang Free & Easy 5D3N',region:'vietnam',days:5,nights:3,price:1190000,photo:'images/outbound-danang.webp',badge:'',
+  {code:'MTA-OB-DAD5',style:["family"],priv:false,ko:'다낭 자유여행 3박5일',en:'Da Nang Free & Easy 5D3N',region:'vietnam',days:5,nights:3,price:1190000,photo:'images/outbound-danang.webp',badge:'',
    it:['항공+호텔만 묶은 자유여행','원하는 일정으로 자유롭게','공항 픽업 포함'],
    inc:['왕복 항공','4성급 호텔 3박','조식 3회','공항 픽업'],exc:['개인 경비','투어·식사']},
-  {code:'MTA-OB-BKK5',ko:'방콕·파타야 3박5일',en:'Bangkok · Pattaya 5D3N',region:'thailand',days:5,nights:3,price:1090000,photo:'images/outbound-bangkok.webp',badge:'',
+  {code:'MTA-OB-BKK5',style:["family","group"],priv:true,ko:'방콕·파타야 3박5일',en:'Bangkok · Pattaya 5D3N',region:'thailand',days:5,nights:3,price:1090000,photo:'images/outbound-bangkok.webp',badge:'',
    it:['1일차 방콕 도착','2일차 왕궁·왓포','3일차 파타야','4일차 수상시장·카오산','5일차 귀국'],
    inc:['왕복 항공','4성급 호텔 3박','조식 3회','전용 버스','한국어 가이드'],exc:['개인 경비','마사지','여행자 보험']},
-  {code:'MTA-OB-TPE4',ko:'타이베이·지우펀 3박4일',en:'Taipei · Jiufen 4D3N',region:'taiwan',days:4,nights:3,price:990000,photo:'images/outbound-taipei.webp',badge:'',
+  {code:'MTA-OB-TPE4',style:["family"],priv:true,ko:'타이베이·지우펀 3박4일',en:'Taipei · Jiufen 4D3N',region:'taiwan',days:4,nights:3,price:990000,photo:'images/outbound-taipei.webp',badge:'',
    it:['1일차 타이베이 야시장','2일차 지우펀·스펀 천등','3일차 101·시먼딩','4일차 귀국'],
    inc:['왕복 항공','3성급 호텔 3박','조식 3회','지우펀·스펀 투어'],exc:['개인 경비','입장료 일부']},
-  {code:'MTA-OB-HKG4',ko:'홍콩·마카오 3박4일',en:'Hong Kong · Macau 4D3N',region:'china',days:4,nights:3,price:1150000,photo:'images/outbound-hongkong.webp',badge:'',
+  {code:'MTA-OB-HKG4',style:["family","group"],priv:true,ko:'홍콩·마카오 3박4일',en:'Hong Kong · Macau 4D3N',region:'china',days:4,nights:3,price:1150000,photo:'images/outbound-hongkong.webp',badge:'',
    it:['1일차 홍콩 도착, 침사추이','2일차 마카오 당일치기','3일차 빅토리아피크 야경','4일차 귀국'],
    inc:['왕복 항공','4성급 호텔 3박','마카오 페리 왕복','조식 3회'],exc:['개인 경비','옥토퍼스 카드']},
-  {code:'MTA-OB-HAK3',ko:'하이커우 3박4일',en:'Haikou 4D3N',region:'china',days:4,nights:3,price:742000,photo:'images/outbound-haikou.webp',badge:'직항',
+  {code:'MTA-OB-HAK3',style:["senior"],priv:true,ko:'하이커우 3박4일',en:'Haikou 4D3N',region:'china',days:4,nights:3,price:742000,photo:'images/outbound-haikou.webp',badge:'직항',
    it:['1일차 인천 → 하이커우','2일차 해변·온천','3일차 자유 일정','4일차 귀국'],
    inc:['왕복 항공(HU)','4성급 호텔 3박','조식 3회','공항 픽업'],exc:['개인 경비','골프·옵션']},
-  {code:'MTA-OB-HAK4',ko:'하이커우 4박5일',en:'Haikou 5D4N',region:'china',days:5,nights:4,price:799000,photo:'images/outbound-haikou.webp',badge:'',
+  {code:'MTA-OB-HAK4',style:["senior"],priv:true,ko:'하이커우 4박5일',en:'Haikou 5D4N',region:'china',days:5,nights:4,price:799000,photo:'images/outbound-haikou.webp',badge:'',
    it:['여유 있게 머무는 하이커우','해변·온천·시내 자유 일정'],
    inc:['왕복 항공(HU)','4성급 호텔 4박','조식 4회','공항 픽업'],exc:['개인 경비','골프·옵션']},
-  {code:'MTA-OB-GZ5',ko:'구이저우(귀양·리보·천호묘채) 4박5일',en:'Guizhou (Guiyang · Libo · Miao Village) 5D4N',region:'china',days:5,nights:4,price:1290000,photo:'images/outbound-guizhou.webp',badge:'이색체험',min:20,
+  {code:'MTA-OB-GZ5',style:["group"],priv:true,ko:'구이저우(귀양·리보·천호묘채) 4박5일',en:'Guizhou (Guiyang · Libo · Miao Village) 5D4N',region:'china',days:5,nights:4,price:1290000,photo:'images/outbound-guizhou.webp',badge:'이색체험',min:20,
    sum:'리보 소칠공 에메랄드 계곡과 쿠완삼림 지저 동굴 보트, 서강천호묘채 황금빛 야경과 천호묘연, 요산고채 요왕연까지 이어지는 프리미엄 어드벤처.',
    sumEn:'Emerald valleys of Libo Xiaoqikong, a cave boat at Cool Forest, the golden night of Xijiang Miao Village and two traditional banquets.',
    it:['1일차 인천 → 귀양, 쌍룡 삼림공원·카페 수설, 화과원 백궁 야경','2일차 리보 소칠공(와룡담·68급 낙차폭포), 요산고채 요왕연','3일차 쿠완삼림 지저 어드벤처, 서강천호묘채 영접·천호묘연·야경','4일차 묘채 아침·은공예 거리, 칭옌고진 미식, 갑수루 야경','5일차 귀양 → 인천'],
    inc:['왕복 항공','5성급·특색 객잔 4박','천호묘연·요왕연 전통 만찬','소칠공·쿠완삼림·천호묘채 입장','전용 차량·한국어 가이드'],exc:['개인 경비','가이드·기사 팁']},
-  {code:'MTA-OB-EUR10',ko:'동유럽 4개국 8박10일',en:'Eastern Europe 10D8N',region:'europe',days:10,nights:8,price:4290000,photo:'images/outbound-europe.webp',badge:'',
+  {code:'MTA-OB-EUR10',style:["senior","group"],priv:true,ko:'동유럽 4개국 8박10일',en:'Eastern Europe 10D8N',region:'europe',days:10,nights:8,price:4290000,photo:'images/outbound-europe.webp',badge:'',
    it:['프라하 · 부다페스트 · 비엔나 · 잘츠부르크','전 일정 전용 차량과 한국어 가이드'],
    inc:['왕복 항공','4성급 호텔 8박','조식 8회','전 일정 차량','한국어 가이드'],exc:['개인 경비','팁','여행자 보험']},
-  {code:'MTA-OB-ESP9',ko:'스페인·포르투갈 7박9일',en:'Spain · Portugal 9D7N',region:'europe',days:9,nights:7,price:3890000,photo:'images/outbound-spain.webp',badge:'',
+  {code:'MTA-OB-ESP9',style:["group"],priv:true,ko:'스페인·포르투갈 7박9일',en:'Spain · Portugal 9D7N',region:'europe',days:9,nights:7,price:3890000,photo:'images/outbound-spain.webp',badge:'',
    it:['바르셀로나 가우디 투어','마드리드 · 톨레도','리스본 · 신트라'],
    inc:['왕복 항공','4성급 호텔 7박','조식 7회','전 일정 차량','한국어 가이드'],exc:['개인 경비','입장료 일부']},
-  {code:'MTA-OB-SYD6',ko:'시드니 4박6일',en:'Sydney 6D4N',region:'oceania',days:6,nights:4,price:2690000,photo:'images/outbound-sydney.webp',badge:'',
+  {code:'MTA-OB-SYD6',style:["family"],priv:true,ko:'시드니 4박6일',en:'Sydney 6D4N',region:'oceania',days:6,nights:4,price:2690000,photo:'images/outbound-sydney.webp',badge:'',
    it:['오페라하우스 · 하버브리지','블루마운틴','본다이 비치'],
    inc:['왕복 항공','4성급 호텔 4박','조식 4회','시티 투어'],exc:['개인 경비','선셋 요트']},
-  {code:'MTA-OB-GUM4',ko:'괌 3박4일',en:'Guam 4D3N',region:'oceania',days:4,nights:3,price:1590000,photo:'images/outbound-guam.webp',badge:'가족',
+  {code:'MTA-OB-GUM4',style:["family","golf"],priv:true,ko:'괌 3박4일',en:'Guam 4D3N',region:'oceania',days:4,nights:3,price:1590000,photo:'images/outbound-guam.webp',badge:'가족',
    it:['리조트 수영장과 해변','쇼핑 아울렛','자유 일정'],
    inc:['왕복 항공','리조트 3박','조식 3회','공항 픽업'],exc:['개인 경비','액티비티']},
-  {code:'MTA-OB-HNL6',ko:'하와이 4박6일',en:'Hawaii 6D4N',region:'america',days:6,nights:4,price:3290000,photo:'images/outbound-hawaii.webp',badge:'',
+  {code:'MTA-OB-HNL6',style:["family","golf"],priv:true,ko:'하와이 4박6일',en:'Hawaii 6D4N',region:'america',days:6,nights:4,price:3290000,photo:'images/outbound-hawaii.webp',badge:'',
    it:['와이키키 비치','노스쇼어','쇼핑·자유 일정'],
    inc:['왕복 항공','4성급 호텔 4박','공항 픽업','렌터카 1일'],exc:['개인 경비','리조트 피']},
-  {code:'MTA-GF16',ko:'가고시마 골프 3박4일',en:'Kagoshima Golf 4D3N',region:'japan',theme:'golf',days:4,nights:3,price:1390000,photo:'images/golf-kagoshima.webp',badge:'골프',
+  {code:'MTA-GF16',style:["golf"],priv:true,ko:'가고시마 골프 3박4일',en:'Kagoshima Golf 4D3N',region:'japan',theme:'golf',days:4,nights:3,price:1390000,photo:'images/golf-kagoshima.webp',badge:'골프',
    it:['사쿠라지마 뷰 36홀','4성급 호텔 3박','전용 차량'],
    inc:['36홀 그린피','4성급 호텔 3박','전용 차량','왕복 항공'],exc:['식사','개인 경비']}
 ];
@@ -2154,7 +2212,7 @@ function dedupe(list) {
 }
 
 /* ---- render ------------------------------------------------------------- */
-var state = { region: 'all' };
+var state = { region: 'all', style: 'all' };
 
 function renderChannels() {
   var SVG = {
@@ -2256,16 +2314,60 @@ function renderChips() {
   });
 }
 
+var OB_STYLES = [['all', '전체'], ['senior', '효도 · 여유일정'], ['family', '가족'], ['golf', '골프'], ['group', '모임 · 단체']];
+var OB_REGION_KEYS = { japan: 1, vietnam: 1, china: 1, thailand: 1, taiwan: 1, europe: 1, oceania: 1, america: 1 };
+
+function styleOf(p) {
+  if (p.style && p.style.length) return p.style;
+  if (/^MTA-GF/.test(p.code || '') || p.theme === 'golf') return ['golf'];
+  return [];
+}
+function styleCount(s) {
+  var list = PRODUCTS.filter(function (p) {
+    return state.region === 'all' || (state.region === 'golf' ? /^MTA-GF/.test(p.code || '') : p.region === state.region);
+  });
+  if (s === 'all') return list.length;
+  return list.filter(function (p) { return styleOf(p).indexOf(s) >= 0; }).length;
+}
+function renderStyleChips() {
+  var wrap = $('#styleWrap'), box = $('#styleChips');
+  if (!wrap || !box) return;
+  /* 해외 파트(해외 지역 또는 전체)에서만 — 국내를 고르면 숨깁니다 */
+  var show = state.region === 'all' || !!OB_REGION_KEYS[state.region];
+  wrap.hidden = !show;
+  if (!show) { state.style = 'all'; return; }
+  box.innerHTML = OB_STYLES.filter(function (c) {
+    return c[0] === 'all' || styleCount(c[0]) > 0;
+  }).map(function (c) {
+    var on = state.style === c[0];
+    return '<button type="button" data-st="' + c[0] + '"' + (on ? ' class="on"' : '') +
+      ' aria-pressed="' + (on ? 'true' : 'false') + '">' + c[1] +
+      (c[0] === 'all' ? '' : '<em>' + styleCount(c[0]) + '</em>') + '</button>';
+  }).join('');
+}
+
 function filtered() {
-  return PRODUCTS.filter(function (p) {
+  var list = PRODUCTS.filter(function (p) {
     if (state.region === 'all') return true;
     if (state.region === 'korea') return isDomestic(p);
     if (state.region === 'golf') return /^MTA-GF/.test(p.code || '');
     if (state.region === 'ski') return /^MTA-SK/.test(p.code || '');
     return p.region === state.region;
   });
+  if (state.style && state.style !== 'all') {
+    list = list.filter(function (p) { return styleOf(p).indexOf(state.style) >= 0; });
+  }
+  return list;
 }
 
+/* 해외 상품의 프라이빗 배지 — 카드·상세 공용 (2026-12-09) */
+function specHTML(p) {
+  if (isDomestic(p)) return '';
+  var out = '';
+  if (p.three !== false) out += '<span class="obb three">노쇼핑 · 노옵션 · 노팁</span>';
+  if (p.priv) out += '<span class="obb priv">전용차량 · 전담가이드</span>';
+  return out ? '<div class="ob-badges">' + out + '</div>' : '';
+}
 function cardHTML(p) {
   var name = lang !== 'ko' && p.en ? p.en : p.ko;
   return '<article class="card" data-code="' + esc(p.code) + '">' +
@@ -2274,7 +2376,9 @@ function cardHTML(p) {
     '<div class="bd"><span class="rg">' + esc(regionLabel(p.region)) + ' · ' + esc(p.code || '') + '</span>' +
     '<h3>' + esc(name) + '</h3>' +
     '<div class="meta">' + durLabel(p) + '</div>' +
+    specHTML(p) +
     '<div class="pr"><small>' + t('from') + '</small><b>' + money(p.price) + '</b><small>원~</small></div>' +
+    (isDomestic(p) ? '' : '<div class="cta cta-cust" data-act="custom" data-code="' + esc(p.code) + '">이대로 맞춤 견적받기</div>') +
     '<div class="cta" data-act="book" data-code="' + esc(p.code) + '">' + t('book') + '</div>' +
     '</div></article>';
 }
@@ -2307,7 +2411,7 @@ function renderGrid() {
       return !THEMES.some(function (th) { return th.key === themeOf(p); });
     });
     if (rest.length) html += blockHTML(lang === 'en' ? 'More' : '그 외', '🗺️', rest);
-  } else if (state.region === 'all') {
+  } else if (state.region === 'all' && state.style === 'all') {
     var dom = list.filter(isDomestic);
     var abroad = list.filter(function (p) { return !isDomestic(p); });
     if (dom.length) html += blockHTML(lang === 'en' ? 'Korea' : '국내여행', '🇰🇷', dom);
@@ -2319,7 +2423,7 @@ function renderGrid() {
   note.textContent = t('all', { n: list.length }) + ' · ' + (lang === 'en' ? 'Final price is confirmed with our staff.' : '실제 확정 요금은 상담에서 안내합니다.');
 }
 
-function renderAll() { renderChips(); renderGrid(); }
+function renderAll() { renderChips(); renderStyleChips(); renderGrid(); }
 
 /* ---- product sheet ------------------------------------------------------ */
 function findProduct(code) { for (var i = 0; i < PRODUCTS.length; i++) if (PRODUCTS[i].code === code) return PRODUCTS[i]; return null; }
@@ -2337,17 +2441,171 @@ function openProduct(code) {
     '<span class="pill">' + (lang === 'en' ? 'Min ' + (p.min || 4) + ' pax' : '최소 ' + (p.min || 4) + '명 출발') + '</span><span class="pill">한국어 가이드</span>' + (p.badge ? '<span class="pill">' + esc(p.badge) + '</span>' : '') + '</div>' +
     '<div class="price-box"><div><b>' + money(p.price) + '</b> <small style="display:inline">원</small><small>' + t('from') + '</small></div>' +
     '<button class="btn btn-primary" data-act="book" data-code="' + esc(p.code) + '">' + t('book') + '</button></div>' +
+    (isDomestic(p) ? '' : '<div class="cq-cta"><button class="btn btn-light btn-full" data-act="custom" data-code="' + esc(p.code) + '">이대로 맞춤 견적받기</button>' +
+      '<p class="note" style="margin-top:6px">상품명·지역·기본 조건이 그대로 채워집니다. 필요한 것만 바꿔 견적을 받아 보세요.</p></div>') +
     (p.it && p.it.length ? '<h4 class="s">일정</h4><ul class="list">' + p.it.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>' : '') +
-    (p.inc && p.inc.length ? '<h4 class="s">포함 사항</h4><ul class="list">' + p.inc.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>' : '') +
-    (p.exc && p.exc.length ? '<h4 class="s">불포함</h4><ul class="list">' + p.exc.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>' : '') +
+    specHTML(p) +
+    cmpBlock(p) +
+    shareRow(p) +
     '<p class="note">요금은 1인 기준 예시이며, 출발일·인원·항공 좌석에 따라 달라집니다. 예약 문의를 남겨 주시면 확정 요금으로 안내해 드립니다.</p>' +
     '<div style="padding:6px 0 10px"><a class="btn btn-line btn-full" href="' + AFF.klook + '?query=' + encodeURIComponent((lang === 'en' ? '' : regionName(p.region) + ' ') + (p.en || p.ko || '')) + '" target="_blank" rel="noopener sponsored">현지 입장권·액티비티 보기 (Klook)</a></div>' +
     '</div>';
   showSheet(html);
 }
 
-function bookingForm(code) {
+function cmpBlock(p) {
+  var inc = p.inc || [], exc = p.exc || [];
+  if (!inc.length && !exc.length) return '';
+  var col = function (cls, title, list) {
+    return '<div class="cmp-col ' + cls + '"><b>' + title + '</b><ul>' +
+      (list.length ? list.map(function (v) { return '<li>' + esc(v) + '</li>'; }).join('') : '<li>표시된 항목 없음</li>') +
+      '</ul></div>';
+  };
+  return '<h4 class="s">포함 · 불포함 한눈에 보기</h4>' +
+    '<div class="cmp-grid">' + col('inc', '포함 사항', inc) + col('exc', '불포함', exc) + '</div>' +
+    '<p class="note">현지 사정으로 순서가 바뀔 수 있습니다. 최종 조건은 견적서에 적힌 내용을 따릅니다.</p>';
+}
+function shareUrlFor(code) {
+  return location.origin + location.pathname + '?tour=' + encodeURIComponent(code) + '#products';
+}
+function shareProduct(code) {
   var p = findProduct(code) || {};
+  var name = lang !== 'ko' && p.en ? p.en : (p.ko || code);
+  var url = shareUrlFor(code);
+  if (navigator.share) {
+    try {
+      var r = navigator.share({ title: name, text: name + ' · MAN TO MAN', url: url });
+      if (r && r.catch) r.catch(function () {});
+      return;
+    } catch (e) { /* 복사로 */ }
+  }
+  copyProduct(code);
+}
+function copyProduct(code) {
+  var url = shareUrlFor(code);
+  var done = function () { toast('일행에게 보낼 링크를 복사했습니다.'); };
+  var fb = function () {
+    try {
+      var ta = document.createElement('textarea');
+      ta.value = url; ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed'; ta.style.top = '-1000px'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select(); ta.setSelectionRange(0, url.length);
+      var ok = document.execCommand('copy');
+      document.body.removeChild(ta);
+      if (ok) toast('일행에게 보낼 링크를 복사했습니다.');
+      else toast('링크를 복사하지 못했습니다. 주소창의 주소를 복사해 주세요.');
+    } catch (e) { toast('링크를 복사하지 못했습니다. 주소창의 주소를 복사해 주세요.'); }
+  };
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(url).then(done, fb);
+    return;
+  }
+  fb();
+}
+function shareRow(p) {
+  if (isDomestic(p)) return '';
+  return '<div class="cq-share">' +
+    '<button class="btn btn-light btn-full" data-act="share" data-code="' + esc(p.code) + '">일행에게 일정 공유하기</button>' +
+    '<button class="btn btn-line btn-full" data-act="copy" data-code="' + esc(p.code) + '">링크 복사</button></div>';
+}
+
+/* ---- 맞춤 견적 — 상품 조건을 그대로 안고 예약·문의 폼으로 (2026-12-09) ---- */
+var CQ_DRAFT = {};
+function defISO() { var d = new Date(); d.setDate(d.getDate() + 14); return d.toISOString().slice(0, 10); }
+function cqCheck(checked, val, title, sub) {
+  return '<label class="cq-check' + (checked ? ' on' : '') + '"><input type="checkbox" name="want" value="' + val + '"' +
+    (checked ? ' checked' : '') + '><span><b>' + title + '</b><small>' + sub + '</small></span></label>';
+}
+function customQuoteSheet(code, draft) {
+  var p = findProduct(code);
+  if (!p) return;
+  var d = draft || CQ_DRAFT[code] || {};
+  var name = lang !== 'ko' && p.en ? p.en : p.ko;
+  var hasFlight = (p.inc || []).join(' ').indexOf('항공') >= 0;
+  var flightDef = d.flight || (hasFlight ? 'inc' : 'exc');
+  var wants = d.want || ['schedule'];
+  var paxOpts = '';
+  for (var i = 1; i <= 10; i++) paxOpts += '<option value="' + i + '"' + (i === (parseInt(d.pax, 10) || 2) ? ' selected' : '') + '>' + i + '</option>';
+  var base = [];
+  base.push('<span><b>기간</b>' + esc(durLabel(p)) + '</span>');
+  base.push('<span><b>지역</b>' + esc(regionLabel(p.region)) + '</span>');
+  if (p.min) base.push('<span><b>인원</b>최소 ' + p.min + '명</span>');
+  var flights = [['inc', '항공 포함'], ['exc', '항공 미포함'], ['ask', '상담 후 결정']].map(function (f) {
+    var on = f[0] === flightDef;
+    return '<label class="' + (on ? 'on' : '') + '"><input type="radio" name="flight" value="' + f[0] + '"' +
+      (on ? ' checked' : '') + '><span>' + f[1] + '</span></label>';
+  }).join('');
+  var html = '<button class="close" data-act="close-sheet" aria-label="닫기">✕</button>' +
+    '<div class="body" style="padding-top:20px">' +
+    '<span class="cq-code">' + esc(p.code || '') + '</span>' +
+    '<h3>맞춤 견적 요청</h3>' +
+    '<p class="note" style="margin-top:0">' + esc(name) + ' · ' + esc(regionLabel(p.region)) + '</p>' +
+    '<p class="cq-sub">이 상품 그대로, 필요한 것만 바꿔 견적을 받아 보세요.</p>' +
+    '<div class="cq-h">기본 조건</div><div class="cq-base">' + base.join('') + '</div>' +
+    specHTML(p) +
+    '<form class="form" id="cqForm" data-code="' + esc(p.code) + '">' +
+    '<div class="cq-h">조율할 항목</div>' +
+    '<div class="cq-checks">' +
+    cqCheck(wants.indexOf('schedule') >= 0, 'schedule', '일정 조율', '날짜와 일수를 제 일정에 맞춥니다') +
+    cqCheck(wants.indexOf('hotel') >= 0, 'hotel', '호텔 등급 변경', '3성·4성·5성, 위치와 객실 타입 조정') +
+    cqCheck(wants.indexOf('ground') >= 0, 'ground', '차량·가이드만 요청', '숙소와 항공 없이 차량과 가이드만') +
+    '</div>' +
+    '<div class="cq-h">항공 포함 여부</div><div class="cq-radios">' + flights + '</div>' +
+    '<div class="cq-h">일정과 인원</div>' +
+    '<div class="two"><div><label>희망 출발일</label><input name="date" type="date" min="' + todayISO() + '" value="' + (d.date || defISO()) + '"></div>' +
+    '<div><label>인원</label><select name="pax">' + paxOpts + '</select></div></div>' +
+    '<div><label>1인 예산 (선택)</label><input name="budget" placeholder="예: 1인 1,200,000원" maxlength="40" value="' + esc(d.budget || '') + '"></div>' +
+    '<div><label>요청 사항 (선택)</label><textarea name="memo" placeholder="예: 부모님과 함께, 걷는 일정은 짧게" maxlength="400">' + esc(d.memo || '') + '</textarea></div>' +
+    '<button class="btn btn-primary btn-full" type="submit">이대로 견적 요청</button>' +
+    '<p class="note">연락처만 넣고 보내면 담당자가 조율해 견적을 드립니다. 결제는 확정 후 안내합니다.</p>' +
+    '</form></div>';
+  showSheet(html);
+  var f = $('#cqForm');
+  if (f) {
+    f.addEventListener('change', function (e) {
+      var chk = e.target.closest('.cq-check');
+      if (chk) { chk.classList.toggle('on', !!e.target.checked); return; }
+      if (e.target.name === 'flight') {
+        $$('.cq-radios label', f).forEach(function (l) {
+          var inp = l.querySelector('input');
+          l.classList.toggle('on', !!(inp && inp.checked));
+        });
+      }
+    });
+  }
+}
+function submitCustomQuote(form) {
+  var code = form.dataset.code;
+  var p = findProduct(code) || {};
+  var d = new FormData(form);
+  var wants = [];
+  $$('input[name="want"]:checked', form).forEach(function (el) { wants.push(el.value); });
+  var flight = String(d.get('flight') || 'ask');
+  var date = String(d.get('date') || '');
+  var pax = String(d.get('pax') || '2');
+  var budget = String(d.get('budget') || '').trim();
+  var memo = String(d.get('memo') || '').trim();
+  var mark = '✓';
+  var lines = [];
+  lines.push('맞춤 견적 요청 — ' + (p.ko || code) + ' (' + code + ')');
+  lines.push(regionName(p.region) + ' · ' + durLabel(p));
+  lines.push('일정 조율 ' + (wants.indexOf('schedule') >= 0 ? mark : '-') + ' / 호텔 등급 변경 ' +
+    (wants.indexOf('hotel') >= 0 ? mark : '-') + ' / 차량·가이드만 ' + (wants.indexOf('ground') >= 0 ? mark : '-'));
+  lines.push('항공: ' + ({ inc: '항공 포함', exc: '항공 미포함', ask: '상담 후 결정' }[flight] || '상담 후 결정'));
+  lines.push('희망 출발일: ' + (date || '-') + ' · 인원: ' + pax + '명');
+  if (budget) lines.push('1인 예산: ' + budget);
+  if (memo) lines.push('요청: ' + memo);
+  CQ_DRAFT[code] = { want: wants, flight: flight, date: date, pax: pax, budget: budget, memo: memo };
+  bookingForm(code, { date: date, pax: parseInt(pax, 10) || 2, notes: lines.join('\n'), from: 'custom' });
+}
+
+function bookingForm(code, preset) {
+  var p = findProduct(code) || {};
+  var pre = preset || {};
+  /* 맞춤 견적에서 넘어온 인원은 '성인' 칸에 그대로 (1~9) */
+  var preAdult = parseInt(pre.pax, 10) || 2;
+  if (preAdult > 9) preAdult = 9;
+  if (preAdult < 1) preAdult = 1;
   var name = lang !== 'ko' && p.en ? p.en : p.ko;
   var numOpts = function (from, to, sel) {
     var o = '';
@@ -2365,10 +2623,12 @@ function bookingForm(code) {
   var html = '<button class="close" data-act="close-sheet" aria-label="닫기">✕</button>' +
     '<div class="body" style="padding-top:20px"><h3>예약 문의</h3>' +
     '<p class="note" style="margin-top:2px">' + esc(name || '') + ' · 담당자가 확인 후 연락드립니다.</p>' +
+    (pre.notes ? '<div class="cq-preset">맞춤 조건이 요청 사항에 채워졌습니다. 연락처를 확인해 주세요.</div>' +
+      '<button type="button" class="cq-back" data-act="custom" data-code="' + esc(code) + '">맞춤 조건 다시 고르기</button>' : '') +
     '<form class="form" id="bookForm" data-code="' + esc(code) + '">' +
-    '<div><label>출발일</label><input name="tour_date" type="date" min="' + todayISO() + '" value="' + todayISO() + '" required></div>' +
+    '<div><label>출발일</label><input name="tour_date" type="date" min="' + todayISO() + '" value="' + (pre.date || todayISO()) + '" required></div>' +
     '<div><span class="tf-lb">인원 구분</span><div class="tf-pax3">' +
-    '<label class="tf-pax"><span>성인</span><select name="adult" aria-label="성인">' + numOpts(1, 9, 2) + '</select></label>' +
+    '<label class="tf-pax"><span>성인</span><select name="adult" aria-label="성인">' + numOpts(1, 9, preAdult) + '</select></label>' +
     '<label class="tf-pax"><span>아동</span><select name="child" aria-label="아동">' + numOpts(0, 8, 0) + '</select></label>' +
     '<label class="tf-pax"><span>유아 (만 2세 미만)</span><select name="infant" aria-label="유아 (만 2세 미만)">' + numOpts(0, 4, 0) + '</select></label>' +
     '</div></div>' +
@@ -2380,7 +2640,7 @@ function bookingForm(code) {
     '<div><label>이메일</label><input name="email" type="email" placeholder="you@example.com" maxlength="80"></div></div>' +
     '<div><span class="tf-lb">식이 · 특이사항</span><div class="tf-chips" role="group" aria-label="식이 · 특이사항">' + dietChips + '</div>' +
     '<input class="tf-memo" name="allergy" maxlength="120" placeholder="알레르기·요청 사항 메모 (선택)" aria-label="알레르기·요청 사항 메모 (선택)"></div>' +
-    '<div><label>요청 사항</label><textarea name="note" placeholder="예: 채식 식사, 6세 아동 1명, 항공 좌석 희망" maxlength="500"></textarea></div>' +
+    '<div><label>요청 사항</label><textarea name="note" placeholder="예: 채식 식사, 6세 아동 1명, 항공 좌석 희망" maxlength="500">' + (pre.notes ? esc(pre.notes) : '') + '</textarea></div>' +
     '<div class="cx-box">' +
     '<div class="cx-h">취소 · 환불 규정</div>' +
     '<div class="cx-rows">' +
@@ -4382,8 +4642,9 @@ function goHome() {
 
 /* ---- events ------------------------------------------------------------- */
 document.addEventListener('click', function (e) {
-  var el = e.target.closest('[data-act],[data-r],[data-tab],[data-code],[data-lang],[data-fr]');
+  var el = e.target.closest('[data-act],[data-r],[data-st],[data-tab],[data-code],[data-lang],[data-fr]');
   if (!el) return;
+  if (el.dataset.st) { state.style = el.dataset.st; renderAll(); return; }
   if (el.dataset.lang) { setLang(el.dataset.lang); return; }
   if (el.dataset.fr) {
     /* 해외 폴더 시트에서 지역을 고르면 그 지역 상품으로 */
@@ -4397,6 +4658,9 @@ document.addEventListener('click', function (e) {
   if (!act) return;
   if (act === 'close-sheet') closeSheet();
   else if (act === 'book') { e.stopPropagation(); bookingForm(el.dataset.code); }
+  else if (act === 'custom') { e.stopPropagation(); e.preventDefault(); customQuoteSheet(el.dataset.code); }
+  else if (act === 'share') { shareProduct(el.dataset.code); }
+  else if (act === 'copy') { copyProduct(el.dataset.code); }
   else if (act === 'mybookings') { e.preventDefault(); openMyBookings(); }
   else if (act === 'inquiry') { e.preventDefault(); openInquiry('general'); }
   else if (act === 'partner-inquiry') { openInquiry('partner'); }
@@ -4424,6 +4688,7 @@ document.addEventListener('click', function (e) {
 
 document.addEventListener('submit', function (e) {
   if (e.target.id === 'bookForm') { e.preventDefault(); submitBooking(e.target); }
+  if (e.target.id === 'cqForm') { e.preventDefault(); submitCustomQuote(e.target); }
   if (e.target.id === 'talkForm') { e.preventDefault(); postTalk($('#talkBody').value); }
   if (e.target.id === 'mmFlForm') { e.preventDefault(); mmFlightsRun(); }
   if (e.target.id === 'genieForm') {
@@ -4476,7 +4741,15 @@ function boot() {
   });
   $('#fMonth').value = new Date().toISOString().slice(0, 7);
   loadTalk();
-  loadProducts().then(function () { renderAll(); if (sbState === 'on') console.log('[mm] products synced from Supabase'); });
+  loadProducts().then(function () {
+    renderAll();
+    if (sbState === 'on') console.log('[mm] products synced from Supabase');
+    /* ?tour=코드 — 일행에게 공유한 링크로 들어오면 그 상품을 바로 연다 (2026-12-09) */
+    try {
+      var m = /[?&]tour=([A-Za-z0-9-]+)/.exec(location.search);
+      if (m && findProduct(m[1])) setTimeout(function () { openProduct(m[1]); }, 120);
+    } catch (e) { /* noop */ }
+  });
   startRealtime();
   setLang(lang);
   genieBoot();

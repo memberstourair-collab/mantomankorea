@@ -3265,7 +3265,7 @@ function mmFlightsRun() {
     FL.ggl = d.google_flights_url || '';
     FL.sum = { from: from, to: to, date: FL.date, ret: FL.trip === 'round' ? FL.ret : '', trip: FL.trip,
                adults: FL.adults, children: FL.children, infants: FL.infants, cabin: FL.cabin, nonstop: !!FL.nonstop };
-    faCacheSearch(from, to, FL.rows, FL.date);
+    faCacheSearch(from, to, FL.rows, FL.date, FL.trip, FL.ret);
     mmFlightsPaint();
   }).catch(function () {
     FL.busy = false;
@@ -3457,6 +3457,9 @@ function flConsultUrl(legs) {
 }
 function flPartnerUrl(legs) {
   var s = (legs || []).map(function (l) { return l.from + flDdmm(l.date) + l.to; }).join('-');
+  /* 앞 구간이 끝난 공항에서 다음 구간이 시작하면 코드를 한 번만 씁니다
+     ICN2312NRT · NRT3112KIX → ICN2312NRT3112KIX */
+  while (/([A-Z]{3})-\1/.test(s)) s = s.replace(/([A-Z]{3})-\1/g, '$1');
   var pax = String(Math.max(1, FL.adults || 1)) + (FL.children ? String(FL.children) : '') + (FL.infants ? String(FL.infants) : '');
   return 'https://www.aviasales.com/search/' + s + (FL_AWCAB[FL.cabin] || '') + pax;
 }
@@ -4260,7 +4263,7 @@ function faWatchRun(i) {
   });
 }
 /* 항공권 시트에서 실제로 조회한 값도 워치에 기록 (편도) */
-function faCacheSearch(from, to, rows, date) {
+function faCacheSearch(from, to, rows, date, trip, ret) {
   if (!from || !to || !rows || !rows.length) return;
   var best = 0;
   for (var i = 0; i < rows.length; i++) {
@@ -4269,7 +4272,8 @@ function faCacheSearch(from, to, rows, date) {
   }
   if (!best) return;
   var store = load('fare_watch', {}) || {};
-  store[from + '-' + to] = { price: best, trip: 'oneway', dep: date || '', ret: '', at: new Date().toISOString() };
+  store[from + '-' + to] = { price: best, trip: (trip === 'round' ? 'round' : 'oneway'),
+    dep: date || '', ret: ret || '', at: new Date().toISOString() };
   save('fare_watch', store);
   faPaintWatch();
 }

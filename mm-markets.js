@@ -143,6 +143,7 @@ window.MM_MKT = [
    "images/markets/mk01-c.webp"
   ],
   "min": 2,
+  "res": 1,
   "sum": "서울 종로에서 110년 넘게 이어 온 광장시장을 한국어 가이드와 걷는 반일 투어입니다. 빈대떡 골목에서 녹두를 부치는 소리를 듣고 육회와 마약김밥을 맛본 뒤, 2층 한복·원단 상가와 수입 구제 상가를 둘러봅니다. 상인들의 이야기와 골목 지도를 함께 받아 시장을 한 번에 익힐 수 있습니다.",
   "sumEn": "A half-day walk through Gwangjang Market, trading in Jongno for over 110 years, with a Korean-speaking guide. Listen to mung-bean pancakes frying, taste yukhoe and mayak gimbap, then browse the hanbok, fabric and imported vintage arcades upstairs. Merchant stories and an alley map come with the tour.",
   "it": [
@@ -232,6 +233,7 @@ window.MM_MKT = [
    "images/markets/mk02-c.webp"
   ],
   "min": 2,
+  "res": 1,
   "sum": "600년 된 남대문시장의 두 미식 골목을 도는 반일 투어입니다. 새벽 6시부터 끓이는 칼국수 골목과 1988년 무렵 생긴 갈치조림 골목을 이어 걷고, 안경·카메라·주방용품·아동복 상가에서 쇼핑 시간을 드립니다. 회현역 5번 출구에서 바로 시작해 이동이 거의 없습니다.",
   "sumEn": "A half-day tour of two food alleys in six-century-old Namdaemun Market. Walk the kalguksu alley that opens at 6 a.m. and the braised-hairtail alley dating from around 1988, with time to shop the optician, camera, kitchenware and children’s clothing buildings. It starts at Hoehyeon Stn Exit 5, so there is almost no transfer walking.",
   "it": [
@@ -321,6 +323,7 @@ window.MM_MKT = [
    "images/markets/mk03-c.webp"
   ],
   "min": 2,
+  "res": 1,
   "sum": "해질 무렵 동대문에서 시작하는 4시간 야간 투어입니다. 동대문종합시장의 원단·부자재 상가를 지나 DDP의 곡면 외벽과 디자인숍을 보고, 닭한마리 골목에서 저녁을 먹은 뒤 평화시장 야간 도매 현장을 구경합니다. 낮 시간을 비워 두고 저녁에만 쓸 수 있는 일정입니다.",
   "sumEn": "A four-hour evening tour starting in Dongdaemun at dusk. Pass the fabric and trims arcades of Dongdaemun General Market, see DDP’s curved facade and design shops, have dinner in the dakhanmari alley, then look around Pyounghwa Market’s night wholesale floor. It uses only the evening, leaving the day free.",
   "it": [
@@ -410,6 +413,7 @@ window.MM_MKT = [
    "images/markets/mk04-c.webp"
   ],
   "min": 2,
+  "res": 1,
   "sum": "통인시장에서 엽전을 사서 도시락을 채우고 서촌 한옥 골목을 걷는 3시간 코스입니다. 엽전 한 개가 500원이고, 가맹점을 돌며 기름떡볶이·닭꼬치·육전을 골라 담습니다. 점심 한 끼가 포함된 가벼운 미식 투어로, 경복궁·광화문 일정과 붙이기 좋습니다.",
   "sumEn": "A three-hour course: buy brass coins at Tongin Market, fill a lunchbox, then walk Seochon’s hanok lanes. One coin is ₩500 and member shops trade it for tteokbokki, chicken skewers and meat patties. Lunch is included, and it pairs easily with a Gyeongbokgung or Gwanghwamun morning.",
   "it": [
@@ -499,6 +503,7 @@ window.MM_MKT = [
    "images/markets/mk05-c.webp"
   ],
   "min": 2,
+  "res": 1,
   "sum": "망원시장에서 간식을 사서 망원한강공원으로 이어지는 오후 코스입니다. 닭강정과 갓 튀긴 고로케, 손칼국수를 맛보고 참기름을 짜는 현장과 떡갈비·전통주 골목을 봅니다. 시장에서 산 음식으로 한강에서 돗자리 피크닉을 즐기는 것이 이 코스의 마무리입니다.",
   "sumEn": "An afternoon that starts at Mangwon Market and ends at Mangwon Hangang Park. Taste dakgangjeong, croquettes fried to order and handmade kalguksu, watch sesame oil being pressed, and browse the tteokgalbi and traditional-liquor stalls. The finish is a mat picnic on the Han River with food bought in the market.",
   "it": [
@@ -588,6 +593,7 @@ window.MM_MKT = [
    "images/markets/mk06-c.webp"
   ],
   "min": 2,
+  "res": 1,
   "sum": "부산 남포동의 세 시장을 저녁까지 잇는 4시간 투어입니다. 자갈치시장에서 활어를 고르고 2층 식당에서 회를 먹은 뒤, 국제시장 잡화 골목과 충무김밥 골목을 지나 부평깡통야시장 개장 시간에 맞춥니다. 노점 미식으로 마무리하는, 부산 도착일 저녁에 어울리는 일정입니다.",
   "sumEn": "A four-hour tour linking three Nampo-dong markets into the evening. Choose live fish at Jagalchi and eat it upstairs, walk Gukje Market’s goods and Chungmu-gimbap alleys, then arrive at Bupyeong Kkangtong night market as it opens. Street-food tasting closes the tour — a good fit for the evening you arrive in Busan.",
   "it": [
@@ -677,6 +683,7 @@ window.MM_MKT = [
    "images/markets/mk07-c.webp"
   ],
   "min": 2,
+  "res": 1,
   "sum": "금·토 저녁에만 열리는 전주 남부시장 야시장을 중심에 둔 4시간 투어입니다. 청년 셰프 노점과 콩나물국밥으로 저녁을 먹고, 걸어서 한옥마을로 넘어가 한복 대여와 골목 산책을 합니다. 평일에는 상설시장과 한옥마을 중심으로 일정을 바꿔 드립니다.",
   "sumEn": "A four-hour tour built around Jeonju’s Nambu night market, open only on Friday and Saturday evenings. Dine at young chefs’ stalls and on kongnamul gukbap, then walk to the Hanok Village for hanbok rental and alley photos. On weekdays we shift the plan to the permanent market and the Hanok Village.",
   "it": [
@@ -766,6 +773,7 @@ window.MM_MKT = [
    "images/markets/mk08-c.webp"
   ],
   "min": 2,
+  "res": 1,
   "sum": "속초관광수산시장과 아바이마을을 하루에 잇는 당일 투어입니다. 순대골목에서 오징어순대와 아바이순대를 맛보고, 닭전골목과 젓갈어시장골목에서 장을 본 뒤 갯배를 타고 실향민 마을로 건너갑니다. 09:50 집결로 서울에서 오는 당일 일정에 맞췄습니다.",
   "sumEn": "A day tour connecting Sokcho’s tourist and fishery market with Abai Village. Taste squid sundae and abai sundae in the sundae alley, shop the chicken and jeotgal alleys, then cross by hand-pulled ferry to the village of displaced families. The 09:50 start is set for a day trip from Seoul.",
   "it": [

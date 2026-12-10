@@ -2333,6 +2333,11 @@ function durLabel(p) {
   /* 맞춤 일정은 요금이 아니라 상품 성격(코드·dur)으로 가롑니다 — 가격을 비워도
      1박2일·당일 같은 기간 표기가 그대로 남아야 합니다 (2026-12-10). */
   if (p.dur === 'custom' || p.code === 'MTA-AF-VIP') return lang === 'en' ? 'Tailor-made' : '맞춤 일정';
+  if (p.hours) {
+    var hI = Math.floor(p.hours), mI = Math.round((p.hours - hI) * 60);
+    if (lang === 'en') return hI + (mI ? ' h ' + mI + ' m' : ' h');
+    return hI + '시간' + (mI ? ' ' + mI + '분' : '');
+  }
   var d = p.days || (p.nights ? p.nights + 2 : 3);
   var n = p.nights || 0;
   if (lang === 'en') return d + (d === 1 ? ' day' : ' days') + (n ? ' · ' + n + (n === 1 ? ' night' : ' nights') : '');
@@ -2511,10 +2516,11 @@ function renderChips() {
     return '<button data-r="' + r[0] + '"' + (state.region === r[0] ? ' class="on"' : '') + '>' + regionLabel(r[0]) + '</button>';
   }).join('');
   /* 골프·스키 칩은 지역이 아니라 상품 성격이라 뒤에 따로 */
-  [{ r: 'golf', ko: '골프', en: 'Golf' }, { r: 'ski', ko: '스키', en: 'Ski' }].forEach(function (c) {
+  [{ r: 'golf', ko: '골프', en: 'Golf' }, { r: 'ski', ko: '스키', en: 'Ski' },
+   { r: 'market', ko: '전통시장', en: 'Markets' }].forEach(function (c) {
     if ($('#chips [data-r="' + c.r + '"]')) return;
     var b = document.createElement('button');
-    b.dataset.r = c.r; b.textContent = lang === 'en' ? c.en : c.ko;
+    b.dataset.r = c.r; b.textContent = c.r === 'market' ? mktT('chip') : (lang === 'en' ? c.en : c.ko);
     if (state.region === c.r) b.className = 'on';
     $('#chips').appendChild(b);
   });
@@ -2558,6 +2564,7 @@ function filtered() {
     if (state.region === 'korea') return isDomestic(p);
     if (state.region === 'golf') return /^MTA-GF/.test(p.code || '');
     if (state.region === 'ski') return /^MTA-SK/.test(p.code || '');
+    if (state.region === 'market') return /^MTA-MKT-/.test(p.code || '');   /* 전통시장 8종 */
     return p.region === state.region;
   });
   if (state.style && state.style !== 'all') {
@@ -2569,6 +2576,8 @@ function filtered() {
 /* 해외 상품의 프라이빗 배지 — 카드·상세 공용 (2026-12-09) */
 function specHTML(p) {
   if (isDomestic(p)) return '';
+  /* 신규 해외 10종 — 공급사 미정이라 「노쇼핑·노팁」을 약속하지 않고 케어 배지만 */
+  if (p.res) return '';
   /* 아프리카 라인업 — 랜드 온리 · 현지 랜드 상품 (2026-12-10) */
   if (p.region === 'africa') {
     return '<div class="ob-badges"><span class="obb three">' +
@@ -2743,7 +2752,7 @@ function cardHTML(p) {
   var name = lang !== 'ko' && p.en ? p.en : p.ko;
   return '<article class="card" data-code="' + esc(p.code) + '">' +
     '<div class="ph"><img loading="lazy" src="' + esc(p.photo || 'images/outbound-danang.webp') + '" alt="' + esc(name) + '" onerror="this.onerror=null;this.src=\'images/hero-seoul.webp\'">' +
-    (p.badge ? '<span class="badge">' + esc(p.badge) + '</span>' : '') + '</div>' +
+    ((p.badge || p.mk) ? '<span class="badge">' + esc(p.mk ? mktT('badge') : p.badge) + '</span>' : '') + '</div>' +
     '<div class="bd"><span class="rg">' + esc(regionLabel(p.region)) + ' · ' + esc(p.code || '') + '</span>' +
     '<h3>' + esc(name) + '</h3>' +
     ovTagsHTML(p) +
@@ -2781,7 +2790,7 @@ function renderGrid() {
     /* 국내는 테마별 가로 레일로 한눈에 */
     THEMES.forEach(function (th) {
       var g = list.filter(function (p) { return themeOf(p) === th.key; });
-      if (g.length) html += blockHTML(lang === 'en' ? th.en : th.ko, th.em, g);
+      if (g.length) html += blockHTML(th.key === 'market' ? mktT('chip') : (lang === 'en' ? th.en : th.ko), th.em, g);
     });
     var rest = list.filter(function (p) {
       return !THEMES.some(function (th) { return th.key === themeOf(p); });
@@ -2824,7 +2833,11 @@ function openProduct(code) {
     '<button class="btn btn-primary" data-act="book" data-code="' + esc(p.code) + '">' + t('book') + '</button></div>' +
     (isDomestic(p) ? '' : '<div class="cq-cta"><button class="btn btn-light btn-full" data-act="custom" data-code="' + esc(p.code) + '">이대로 맞춤 견적받기</button>' +
       '<p class="note" style="margin-top:6px">상품명·지역·기본 조건이 그대로 채워집니다. 필요한 것만 바꿔 견적을 받아 보세요.</p></div>') +
-    (p.it && p.it.length ? '<h4 class="s">일정</h4><ul class="list">' + p.it.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>' : '') +
+    (function () {
+      var itin = (lang !== 'ko' && p.itEn && p.itEn.length) ? p.itEn : p.it;
+      return (itin && itin.length ? '<h4 class="s">일정</h4><ul class="list">' + itin.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>' : '');
+    })() +
+    mkBlock(p) +
     specHTML(p) +
     ovRoomSec(p) +
     ovMeetSec(p) +

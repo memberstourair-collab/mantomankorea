@@ -1386,6 +1386,38 @@ html[dir="rtl"] .wfx-c-wx, html[dir="rtl"] .wfx-c-fx { text-align: right; }
 /* ===== /WFX ===== */
 
 #fxBar{display:none !important}
+/* ---- 2026-12-10 · 신규 해외 10종 UX ---- */
+.ov-tz{display:flex;align-items:center;gap:8px;margin-top:8px;padding:8px 11px;border-radius:11px;
+  background:linear-gradient(135deg,#EAF7F5,#F4FBFA);border:1px solid #CFE8E4}
+.ov-tz b{font-size:14px;font-weight:800;color:#0E3B4C;line-height:1.2}
+.ov-tz small{display:block;font-size:10.5px;font-weight:700;color:#5C7A85;margin-top:2px}
+.ov-tz em{margin-left:auto;font-style:normal;font-size:10.5px;font-weight:800;color:#0A7F7D;background:#fff;
+  border:1px solid #D6ECE8;border-radius:999px;padding:2px 8px;white-space:nowrap}
+.ov-tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:2px}
+.ov-tags span{font-size:10.5px;font-weight:800;color:#0B7A70;background:#EFF9F7;border:1px solid #D3EBE6;
+  border-radius:999px;padding:2px 7px}
+.ov-care{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.ov-care span{font-size:10.5px;font-weight:700;color:#14615A;background:#F1FAF8;border:1px solid #D8EEEA;
+  border-radius:999px;padding:2px 7px}
+.ov-sec{margin-top:14px}
+.ov-sec h4{margin:0 0 7px;font-size:13px;color:#0E3B4C}
+.ov-rm-row{display:flex;flex-wrap:wrap;gap:5px}
+.ov-rm{font-size:11.5px;font-weight:700;color:#2B4C5A;background:#F3F7F9;border:1px solid #E1EAF0;border-radius:999px;padding:3px 9px}
+.ov-rm.join{color:#0B7A70;background:#E7F7F4;border-color:#C9E9E3}
+.ov-rm.no{color:#7A6A4A;background:#FBF7EE;border-color:#EFE2C8}
+.ov-note{font-size:11px;line-height:1.55;color:#5C7089;margin:6px 0 0}
+.ov-dep{display:flex;flex-wrap:wrap;gap:6px;align-items:baseline;font-size:12px;margin-bottom:6px}
+.ov-dep span{font-size:10px;font-weight:800;letter-spacing:.06em;color:#6B8794}
+.ov-dep b{font-size:12.5px;font-weight:800;color:#0E3B4C}
+.ov-meet{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:5px}
+.ov-meet li{display:flex;gap:9px;font-size:12px;line-height:1.45;color:#2B3A4C;background:#F7FAFB;
+  border:1px solid #E6EEF3;border-radius:9px;padding:6px 9px}
+.ov-meet li b{flex:0 0 44px;color:#0E6E64;font-variant-numeric:tabular-nums}
+.ov-guide-btn{display:flex;align-items:center;justify-content:center;gap:6px;width:100%;margin-top:12px;
+  padding:11px 14px;border-radius:11px;border:1px solid #BFE2DC;background:#F2FBF9;color:#0A7F7D;
+  font-size:12.5px;font-weight:800;cursor:pointer}
+.ov-guide-btn:active{background:#E4F6F2}
+@media(max-width:420px){.ov-tz em{display:none}}
 </style>
 </head>
 <body>
@@ -2130,6 +2162,78 @@ var SEED = [
   {code:'MTA-GF16',style:["golf"],priv:true,ko:'가고시마 골프 3박4일',en:'Kagoshima Golf 4D3N',region:'japan',theme:'golf',days:4,nights:3,price:1390000,photo:'images/golf-kagoshima.webp',badge:'골프',
    it:['사쿠라지마 뷰 36홀','4성급 호텔 3박','전용 차량'],
    inc:['36홀 그린피','4성급 호텔 3박','전용 차량','왕복 항공'],exc:['식사','개인 경비']}
+,
+  /* ---- 신규 해외 10종 (2026-12-10) — 현지 시각·인실·픽업 시각표·케어·가이드북 ---- */
+  {code:'MTA-NA-QBC3',style:["family", "senior"],priv:false,ko:'퀘벡·몬트리올·천섬 2박3일 — 캐나다 동부 첫 여행',en:'Quebec · Montreal · Thousand Islands 3D2N',region:'america',days:3,nights:2,price:0,photo:'images/overseas/na01-a.webp',badge:'',min:2,
+   sum:'토론토에서 출발해 천섬의 섬 정원을 보트로 지나고, 몬트리올 노트르담 대성당과 퀘벡 올드타운 성벽길까지 이어지는 캐나다 동부 핵심 일정입니다. 하루에 두 곳까지만 보고 저녁은 각 도시에서 자유롭게 쓰도록 이동을 짧게 잡았습니다. 현지 랜드 상품이며 국제선 항공료는 포함되지 않습니다. 2인 1실 기준으로 최소 2명부터 출발하고, 1인 여행자는 룸조인으로 같은 성별 여행자와 방을 함께 쓸 수 있습니다.',sumEn:'Starting in Toronto, this route crosses the Thousand Islands by boat, then takes in Notre-Dame Basilica in Montreal and the walled lanes of Old Quebec. Driving stays short — two stops a day at most — with free evenings in each city. It is a local land package; international airfare is not included. Departures run from two travellers on twin sharing, and solo travellers can request a room share with a same-gender traveller.',
+   it:['토론토 미팅 · 천섬 · 몬트리올 — 토론토 시내 호텔에서 미팅 후 천섬으로 이동해 보트 크루즈와 볼트 성 외관 · 점심 후 몬트리올로 이동, 노트르담 대성당과 올드 몬트리올 산책 · 몬트리올 시내 4성 호텔 1박', '몬트리올 · 퀘벡 — 호텔 조식 · 몽루아얄 전망대와 생드니 거리 · 퀘벡으로 이동해 올드타운 성벽길, 샤토 프롱트낙, 프티 샹플랭 · 퀘벡 시내 4성 호텔 1박', '퀘벡 · 토론토 — 호텔 조식 · 몽모랑시 폭포 또는 시내 자유시간 · 토론토로 이동해 공항 또는 시내에서 해산'],
+   inc:['전일정 전용 차량', '현지 가이드 동행', '공항·호텔 송영', '국립공원·보호구역 입장료', '4성 호텔 숙박', '일정표 기재 식사'],exc:['국제선 항공료', '비자·입국 수수료', '가이드·기사 팁', '일정 외 선택 관광', '일정 외 식사', '개인 경비·음료', '여행자 보험(고객 준비)'],
+   tz:'America/Toronto',rooms:[1, 2, 3, 4],roomJoin:true,care:["airportPickup", "car", "guide"],res:true,guide:true,
+   tags:['#룸조인가능', '#천섬', '#캐나다동부'],dep:{ko:'매주 화·금 출발 · 최소 2명 · 룸조인 가능',en:'Every Tue & Fri · min. 2 travellers · room share available'},city:{ko:'토론토·퀘벡',en:'Toronto • Quebec'},
+   meet:[{t:'09:30',ko:'토론토 피어슨 공항 T1 도착층',en:'Toronto Pearson T1 arrivals'}, {t:'10:30',ko:'토론토 시내 호텔 로비',en:'Downtown Toronto hotel lobby'}, {t:'13:00',ko:'천섬 크루즈 선착장',en:'Thousand Islands cruise dock'}]},
+  {code:'MTA-NA-RKY4',style:["family", "senior"],priv:false,ko:'밴프·레이크루이스 로키 3박4일',en:'Banff · Lake Louise Rockies 4D3N',region:'america',days:4,nights:3,price:0,photo:'images/overseas/na02-a.webp',badge:'',min:2,
+   sum:'캘거리에서 출발해 모레인 레이크와 레이크루이스, 아이스필즈 파크웨이를 따라 아사바스카 빙하까지 오르는 로키 핵심 일정입니다. 하루 이동을 3시간 안쪽으로 잡아 호수 앞에서 머무는 시간을 넉넉히 두었고, 셋째 날 오후는 밴프 타운에서 자유롭게 보냅니다. 현지 랜드 상품으로 국제선 항공료는 포함되지 않습니다. 최소 2명 출발, 1인 여행자는 룸조인을 요청할 수 있습니다.',sumEn:'From Calgary this route climbs through Moraine Lake and Lake Louise, along the Icefields Parkway to the Athabasca Glacier. Daily drives stay under three hours so there is time at each lake, and the third afternoon is free in Banff town. A local land package; international airfare is not included. Minimum two travellers, with room share available for solo guests.',
+   it:['캘거리 · 밴프 — 캘거리 국제공항 미팅 후 밴프 국립공원으로 이동 · 서프라이즈 코너와 배넥 전망 · 밴프 타운 4성 호텔 1박', '밴프 · 레이크루이스 — 호텔 조식 · 모레인 레이크 산책(셔틀 운행 시) · 레이크루이스 호수와 페어몬트 샤토 전망 · 레이크루이스 인근 4성 호텔 1박', '아이스필즈 파크웨이 — 호텔 조식 · 보우 레이크와 페이토 레이크 · 아사바스카 빙하 전망대와 스카이워크(선택) · 밴프로 돌아와 1박', '밴프 · 캘거리 — 호텔 조식 · 밴프 타운 자유시간 · 캘거리 공항 또는 시내에서 해산'],
+   inc:['전일정 전용 차량', '현지 가이드 동행', '공항·호텔 송영', '국립공원·보호구역 입장료', '4성 호텔 숙박', '일정표 기재 식사'],exc:['국제선 항공료', '비자·입국 수수료', '가이드·기사 팁', '일정 외 선택 관광', '일정 외 식사', '개인 경비·음료', '여행자 보험(고객 준비)'],
+   tz:'America/Edmonton',rooms:[1, 2, 3],roomJoin:true,care:["airportPickup", "car", "guide"],res:true,guide:true,
+   tags:['#로키', '#레이크루이스', '#소수정예'],dep:{ko:'매주 월·목 출발 · 최소 2명 · 룸조인 가능',en:'Every Mon & Thu · min. 2 travellers · room share available'},city:{ko:'캘거리·밴프',en:'Calgary • Banff'},
+   meet:[{t:'10:00',ko:'캘거리 국제공항 도착층',en:'Calgary International arrivals'}, {t:'12:30',ko:'밴프 타운 호텔 로비',en:'Banff town hotel lobby'}, {t:'14:00',ko:'레이크루이스 호수 주차장',en:'Lake Louise parking area'}]},
+  {code:'MTA-NA-AUR4',style:["family", "group"],priv:false,ko:'옐로나이프 오로라 3박4일 — 3회 관측',en:'Yellowknife Aurora 4D3N · 3 Nights of Viewing',region:'america',days:4,nights:3,price:0,photo:'images/overseas/na03-a.webp',badge:'',min:2,
+   sum:'오로라 관측 확률이 높은 옐로나이프에서 세 번의 밤 관측을 잡은 짧은 일정입니다. 낮에는 시내와 빙상도로, 옛 마을을 둘러보고 밤에는 관측지로 이동해 새벽까지 머뭅니다. 9월부터 3월까지 운행하며, 구름이 많으면 다음 날 관측으로 조정합니다. 현지 랜드 상품이며 국제선 항공료와 방한복은 포함되지 않습니다(현장 대여 가능).',sumEn:'Three viewing nights in Yellowknife, one of the most reliable aurora spots in the world. Days cover downtown, the ice road and the old town; nights move out to a viewing site and stay until the early hours. Runs September to March, with a shift to the next night if cloud blocks the sky. A local land package; international airfare and winter clothing are not included (rental available on site).',
+   it:['옐로나이프 도착 — 공항 미팅 후 시내 호텔 체크인 · 시내 투어와 옛 마을 · 밤 1차 오로라 관측 · 시내 호텔 1박', '옐로나이프 — 호텔 조식 · 낮 자유시간(개 썰매·빙상 낚시 선택) · 밤 2차 오로라 관측 · 1박', '옐로나이프 — 호텔 조식 · 빙상도로와 그레이트슬레이브호 전망 · 밤 3차 오로라 관측 · 1박', '옐로나이프 출발 — 호텔 조식 · 공항으로 이동해 해산'],
+   inc:['전일정 전용 차량', '현지 가이드 동행', '공항·호텔 송영', '3성 호텔 숙박', '일정표 기재 식사', '오로라 관측 3회 (이동 포함)'],exc:['국제선 항공료', '비자·입국 수수료', '가이드·기사 팁', '일정 외 선택 관광', '일정 외 식사', '개인 경비·음료', '여행자 보험(고객 준비)'],
+   tz:'America/Yellowknife',rooms:[1, 2],roomJoin:true,care:["airportPickup", "car", "emergency"],res:true,guide:true,
+   tags:['#오로라', '#옐로나이프', '#3박4일'],dep:{ko:'매주 월·목 출발 (9월~3월 시즌) · 최소 2명 · 룸조인 가능',en:'Every Mon & Thu (September–March) · min. 2 travellers · room share available'},city:{ko:'옐로나이프',en:'Yellowknife'},
+   meet:[{t:'14:00',ko:'옐로나이프 공항 도착층',en:'Yellowknife Airport arrivals'}, {t:'16:30',ko:'시내 호텔 로비',en:'Downtown hotel lobby'}, {t:'21:00',ko:'오로라 관측지 출발',en:'Departure for the aurora site'}]},
+  {code:'MTA-NA-WST7',style:["family", "senior", "group"],priv:false,ko:'미서부 그랜드캐년·라스베가스 5박7일',en:'US West · Grand Canyon & Las Vegas 7D5N',region:'america',days:7,nights:5,price:0,photo:'images/overseas/na04-a.webp',badge:'',min:2,
+   sum:'로스앤젤레스에 도착해 할리우드와 산타모니카를 보고, 라스베가스 스트립을 지나 그랜드캐년 사우스림에서 해질녘과 다음 날 아침을 맞는 일정입니다. 사막 구간은 아침에 움직이고 오후에는 쉬도록 짜서 이동 피로를 줄였습니다. 라스베가스와 LA는 저녁 자유시간으로 비워 두었습니다. 현지 랜드 상품이며 국제선 항공료는 포함되지 않습니다.',sumEn:'Arrive in Los Angeles for Hollywood and Santa Monica, cross the Strip in Las Vegas and reach the Grand Canyon South Rim for sunset and the following sunrise. Desert drives are scheduled in the morning with afternoons free, and evenings in Las Vegas and LA are left open. A local land package; international airfare is not included.',
+   it:['LA 도착 — LAX 미팅 후 호텔 체크인 · 산타모니카 해변과 선셋 · LA 4성 호텔 1박', 'LA — 호텔 조식 · 할리우드 명예의 거리와 그리피스 전망대 · 파머스 마켓 · 1박', 'LA · 라스베가스 — 호텔 조식 · 사막을 지나 라스베가스로 이동 · 스트립 자유시간 · 라스베가스 4성 호텔 1박', '라스베가스 · 그랜드캐년 — 호텔 조식 · 후버댐과 루트 66 · 그랜드캐년 사우스림 일몰 · 캐년 인근 3성 호텔 1박', '그랜드캐년 · 라스베가스 — 사우스림 일출 · 라스베가스로 돌아와 자유시간 · 라스베가스 4성 호텔 1박', '라스베가스 · LA — 호텔 조식 · LA로 이동 · 해변 또는 쇼핑 자유시간 · LA 4성 호텔 1박', 'LA 출발 — 호텔 조식 · LAX로 이동해 해산'],
+   inc:['전일정 전용 차량', '현지 가이드 동행', '공항·호텔 송영', '국립공원·보호구역 입장료', '4성 호텔 숙박', '일정표 기재 식사'],exc:['국제선 항공료', '비자·입국 수수료', '가이드·기사 팁', '일정 외 선택 관광', '일정 외 식사', '개인 경비·음료', '여행자 보험(고객 준비)'],
+   tz:'America/Los_Angeles',rooms:[1, 2, 3],roomJoin:true,care:["airportPickup", "car", "guide"],res:true,guide:true,
+   tags:['#그랜드캐년', '#라스베가스', '#미서부'],dep:{ko:'매주 일 출발 · 최소 2명 · 룸조인 가능',en:'Every Sunday · min. 2 travellers · room share available'},city:{ko:'로스앤젤레스',en:'Los Angeles'},
+   meet:[{t:'11:00',ko:'LAX 터미널 B 도착층',en:'LAX Terminal B arrivals'}, {t:'14:00',ko:'라스베가스 호텔 로비',en:'Las Vegas hotel lobby'}, {t:'06:30',ko:'그랜드캐년 투어 출발',en:'Grand Canyon tour departure'}]},
+  {code:'MTA-VN-NHA5',style:["family", "senior"],priv:false,ko:'나트랑·달랏 리조트 자유 3박5일',en:'Nha Trang & Da Lat Resort Free Stay 5D3N',region:'vietnam',days:5,nights:3,price:0,photo:'images/overseas/vn01-a.webp',badge:'',min:2,
+   sum:'깜란 공항에 내리면 현지 케어 데스크가 맞이하고, 나트랑 비치프론트 리조트에서 이틀, 고원 도시 달랏에서 하루를 묵는 자유 일정입니다. 관광은 정해 두지 않고 원하는 날에만 선택 투어를 붙일 수 있습니다. 공항 픽업·샌딩과 라운지 이용, 제휴 스파·마사지 할인, 필요할 때 병원 동행까지 케어 범위에 두었습니다. 현지 랜드 상품이며 국제선 항공료는 포함되지 않습니다.',sumEn:'A local care desk meets you at Cam Ranh airport; two nights follow at a beachfront resort in Nha Trang and one in the highland town of Da Lat, with sightseeing left open. Optional tours can be added to any day. Airport pick-up and drop-off, lounge access, partner spa discounts and hospital accompaniment when needed are part of the care scope. A local land package; international airfare is not included.',
+   it:['나트랑 도착 — 깜란 공항 미팅 후 리조트 이동 · 체크인과 자유시간 · 나트랑 리조트 1박', '나트랑 — 리조트 조식 · 미케비치 또는 포나가르 사원 자유 방문 · 1박', '나트랑 · 달랏 — 리조트 조식 · 달랏으로 이동(약 3시간) · 쑤언흐엉 호수와 시내 산책 · 달랏 호텔 1박', '달랏 · 나트랑 — 호텔 조식 · 달랏 시장과 카페 거리 · 나트랑으로 돌아와 리조트 1박', '나트랑 출발 — 리조트 조식 · 깜란 공항으로 이동해 해산'],
+   inc:['공항·호텔 송영', '전일정 전용 차량', '현지 가이드 동행', '4성 호텔 숙박', '일정표 기재 식사', '비치프론트 리조트 숙박', '현지 케어 데스크'],exc:['국제선 항공료', '비자·입국 수수료', '가이드·기사 팁', '일정 외 선택 관광', '일정 외 식사', '개인 경비·음료', '여행자 보험(고객 준비)'],
+   tz:'Asia/Ho_Chi_Minh',rooms:[1, 2, 3],roomJoin:false,care:["airportPickup", "lounge", "vip", "hospital"],res:true,guide:true,
+   tags:['#공항픽업', '#나트랑', '#리조트'],dep:{ko:'매일 출발 · 최소 2명 (1인실은 싱글차지)',en:'Daily · min. 2 travellers (single supplement for sole use)'},city:{ko:'나트랑',en:'Nha Trang'},
+   meet:[{t:'23:00',ko:'깜란 공항 도착층 (심야 도착 포함)',en:'Cam Ranh airport arrivals (late arrivals included)'}, {t:'09:00',ko:'리조트 로비',en:'Resort lobby'}, {t:'14:30',ko:'달랏 출발',en:'Departure to Da Lat'}]},
+  {code:'MTA-VN-PQC5',style:["family"],priv:false,ko:'푸꾸옥 풀빌라 자유 3박5일',en:'Phu Quoc Private Pool Villa 5D3N',region:'vietnam',days:5,nights:3,price:0,photo:'images/overseas/vn02-a.webp',badge:'',min:2,
+   sum:'푸꾸옥 공항에서 빌라로 바로 이동해 사흘 내내 전용 수영장이 있는 빌라에서 쉬는 자유 일정입니다. 사오비치와 선셋타운, 야시장은 원하는 날 원하는 시간에 다녀오도록 차량을 배정하고, 스파·마사지는 제휴 할인으로 안내합니다. 두 사람은 1베드룸 빌라, 네 사람은 2베드룸 빌라로 잡습니다. 현지 랜드 상품이며 국제선 항공료는 포함되지 않습니다.',sumEn:'From Phu Quoc airport you go straight to a private pool villa and stay there for three nights, with sightseeing left to your own timing. A car is assigned for Sao Beach, Sunset Town and the night market whenever you want to go, and partner discounts cover spa and massage. Two guests take a one-bedroom villa; four take a two-bedroom. A local land package; international airfare is not included.',
+   it:['푸꾸옥 도착 — 공항 미팅 후 빌라 이동 · 체크인과 자유시간 · 빌라 1박', '푸꾸옥 — 빌라 조식 · 사오비치 또는 선셋타운 자유 방문 · 1박', '푸꾸옥 — 빌라 조식 · 그랜드월드와 야시장 자유 방문 · 1박', '푸꾸옥 — 빌라 조식 · 스파·마사지 또는 해변 자유시간 · 1박', '푸꾸옥 출발 — 빌라 조식 · 공항으로 이동해 해산'],
+   inc:['공항·호텔 송영', '현지 가이드 동행', '일정표 기재 식사', '전용 풀빌라 숙박', '현지 케어 데스크'],exc:['국제선 항공료', '비자·입국 수수료', '가이드·기사 팁', '일정 외 선택 관광', '일정 외 식사', '개인 경비·음료', '여행자 보험(고객 준비)'],
+   tz:'Asia/Ho_Chi_Minh',rooms:[1, 2, 4],roomJoin:false,care:["airportPickup", "vip", "desk"],res:true,guide:true,
+   tags:['#풀빌라', '#푸꾸옥', '#프라이빗'],dep:{ko:'매일 출발 · 최소 2명 (1인실은 싱글차지)',en:'Daily · min. 2 travellers (single supplement for sole use)'},city:{ko:'푸꾸옥',en:'Phu Quoc'},
+   meet:[{t:'10:30',ko:'푸꾸옥 공항 도착층',en:'Phu Quoc airport arrivals'}, {t:'14:00',ko:'빌라 체크인 데스크',en:'Villa check-in desk'}]},
+  {code:'MTA-VN-DAD4',style:["family"],priv:false,ko:'다낭·호이안 자유 2박4일',en:'Da Nang & Hoi An Free Stay 4D2N',region:'vietnam',days:4,nights:2,price:0,photo:'images/overseas/vn03-a.webp',badge:'',min:2,
+   sum:'짧은 일정에 다낭과 호이안을 함께 보는 자유여행입니다. 공항에서 호텔까지 픽업하고, 미케비치 호텔에 이틀 묵으면서 하루는 호이안 올드타운 야경을 보러 갑니다. 나머지 시간은 바나힐이나 오행산처럼 원하는 곳을 골라 다녀올 수 있게 차량 시간을 열어 두었습니다. 현지 랜드 상품이며 국제선 항공료는 포함되지 않습니다.',sumEn:'A short free stay that covers both Da Nang and Hoi An. Airport pick-up brings you to a My Khe beach hotel for two nights, with one evening reserved for Hoi An’s old town lights. The rest of the time is open for Ba Na Hills or the Marble Mountains at your own pace. A local land package; international airfare is not included.',
+   it:['다낭 도착 — 공항 미팅 후 호텔 이동 · 미케비치 산책과 자유시간 · 호텔 1박', '다낭 · 호이안 — 호텔 조식 · 오전 자유(바나힐·오행산 선택) · 오후 호이안 올드타운과 야경 · 호텔 1박', '다낭 — 호텔 조식 · 한시장 또는 롯데마트 자유 방문 · 공항으로 이동해 해산'],
+   inc:['공항·호텔 송영', '전일정 전용 차량', '현지 가이드 동행', '4성 호텔 숙박', '일정표 기재 식사', '공항 라운지 이용'],exc:['국제선 항공료', '비자·입국 수수료', '가이드·기사 팁', '일정 외 선택 관광', '일정 외 식사', '개인 경비·음료', '여행자 보험(고객 준비)'],
+   tz:'Asia/Ho_Chi_Minh',rooms:[1, 2, 3],roomJoin:false,care:["airportPickup", "lounge", "transfer"],res:true,guide:true,
+   tags:['#공항픽업', '#라운지', '#호이안'],dep:{ko:'매일 출발 · 최소 2명 (1인실은 싱글차지)',en:'Daily · min. 2 travellers (single supplement for sole use)'},city:{ko:'다낭',en:'Da Nang'},
+   meet:[{t:'08:30',ko:'다낭 공항 도착층',en:'Da Nang airport arrivals'}, {t:'09:30',ko:'미케비치 호텔 로비',en:'My Khe beach hotel lobby'}, {t:'15:00',ko:'호이안 올드타운 미팅 포인트',en:'Hoi An old town meeting point'}]},
+  {code:'MTA-FIT-OSA3',style:["family"],priv:false,ko:'오사카·교토 1인 출발 자유 2박3일',en:'Osaka & Kyoto Solo-Departure Free Stay 3D2N',region:'japan',days:3,nights:2,price:0,photo:'images/overseas/fj01-a.webp',badge:'',min:1,
+   sum:'혼자서도 바로 떠날 수 있게 1인 출발과 1인실을 기본으로 잡은 오사카 자유여행입니다. 난바 호텔에 이틀 묵고, 하루는 교토 후시미 이나리와 기온을 도는 당일 코스를 안내해 드립니다. 공항에서 호텔까지 픽업을 예약할 수 있고, 현지에서 문제가 생기면 케어 데스크로 연락할 수 있습니다. 항공권은 포함되지 않으며, 원하는 항공편을 직접 고르시면 됩니다.',sumEn:'An Osaka free stay built for travelling alone: solo departure and a single room are the default. Two nights at a Namba hotel, with a suggested day trip to Fushimi Inari and Gion in Kyoto. Airport-to-hotel pick-up can be booked, and a care desk is reachable if anything goes wrong on the ground. Air tickets are not included — choose the flight you want.',
+   it:['오사카 도착 — 간사이 공항 미팅(픽업 예약 시) · 난바 호텔 체크인 · 도톤보리 자유시간', '오사카 · 교토 — 호텔 조식 · 교토 당일 이동(안내 코스: 후시미 이나리 → 기온 → 기요미즈데라) · 난바 1박', '오사카 출발 — 호텔 조식 · 구로몬 시장 또는 쇼핑 · 간사이 공항으로 이동해 해산'],
+   inc:['공항·호텔 송영', '3성 호텔 숙박', '일정표 기재 식사', '현지 케어 데스크'],exc:['국제선 항공료', '비자·입국 수수료', '가이드·기사 팁', '일정 외 선택 관광', '일정 외 식사', '개인 경비·음료', '여행자 보험(고객 준비)'],
+   tz:'Asia/Tokyo',rooms:[1, 2],roomJoin:false,care:["airportPickup", "desk", "emergency"],res:true,guide:true,
+   tags:['#1인출발', '#교토', '#자유여행'],dep:{ko:'1인 매일 출발 · 항공 미포함',en:'Daily, from one traveller · airfare not included'},city:{ko:'오사카',en:'Osaka'},
+   meet:[{t:'14:00',ko:'간사이 공항 T1 도착층',en:'Kansai Airport T1 arrivals'}, {t:'16:00',ko:'난바 호텔 로비',en:'Namba hotel lobby'}]},
+  {code:'MTA-FIT-TYO4',style:["family"],priv:false,ko:'도쿄·가마쿠라 1인 출발 자유 3박4일',en:'Tokyo & Kamakura Solo-Departure Free Stay 4D3N',region:'japan',days:4,nights:3,price:0,photo:'images/overseas/fj02-a.webp',badge:'',min:1,
+   sum:'도쿄를 처음 혼자 여행하는 분을 위해 1인 출발과 1인실로 잡은 자유 일정입니다. 신주쿠 호텔에 사흘 묵고, 하루는 가마쿠라 대불과 에노시마를 도는 당일 코스를 안내합니다. 나머지 날은 시부야·아사쿠사·미술관 등 원하는 곳을 자유롭게 다니시면 됩니다. 공항 픽업은 예약제이며, 항공권은 포함되지 않습니다.',sumEn:'A free stay arranged for first-time solo travellers to Tokyo: solo departure with a single room. Three nights in Shinjuku, with one suggested day trip to the Kamakura Great Buddha and Enoshima. Other days are yours — Shibuya, Asakusa or a museum. Airport pick-up is on request; air tickets are not included.',
+   it:['도쿄 도착 — 나리타 공항 미팅(픽업 예약 시) · 신주쿠 호텔 체크인 · 시부야 자유시간', '도쿄 — 호텔 조식 · 아사쿠사와 스카이트리 주변 자유 관광 · 1박', '도쿄 · 가마쿠라 — 호텔 조식 · 가마쿠라 대불과 에노시마 당일 이동 · 신주쿠 1박', '도쿄 출발 — 호텔 조식 · 쇼핑 후 나리타 공항으로 이동해 해산'],
+   inc:['공항·호텔 송영', '3성 호텔 숙박', '일정표 기재 식사', '현지 케어 데스크'],exc:['국제선 항공료', '비자·입국 수수료', '가이드·기사 팁', '일정 외 선택 관광', '일정 외 식사', '개인 경비·음료', '여행자 보험(고객 준비)'],
+   tz:'Asia/Tokyo',rooms:[1, 2],roomJoin:false,care:["airportPickup", "desk", "emergency"],res:true,guide:true,
+   tags:['#1인출발', '#가마쿠라', '#자유여행'],dep:{ko:'1인 매일 출발 · 항공 미포함',en:'Daily, from one traveller · airfare not included'},city:{ko:'도쿄',en:'Tokyo'},
+   meet:[{t:'13:00',ko:'나리타 공항 T1 도착층',en:'Narita Airport T1 arrivals'}, {t:'15:30',ko:'신주쿠 호텔 로비',en:'Shinjuku hotel lobby'}]},
+  {code:'MTA-FIT-PAR7',style:["senior", "family"],priv:false,ko:'파리·근교 1인 출발 자유 5박7일',en:'Paris & Around Solo-Departure Free Stay 7D5N',region:'europe',days:7,nights:5,price:0,photo:'images/overseas/eu01-a.webp',badge:'',min:1,
+   sum:'파리를 혼자 오래 머물며 둘러보고 싶은 분을 위한 1인 출발 자유 일정입니다. 오페라 지구 호텔에 닷새 묵으면서 루브르·오르세·에펠탑은 원하는 날 직접 예약해 다니고, 하루는 베르사유, 하루는 지베르니 근교로 나가는 코스를 안내합니다. 공항에서 호텔까지 픽업을 예약할 수 있고, 항공권은 포함되지 않습니다.',sumEn:'A solo-departure free stay for travellers who want time in Paris on their own. Five nights near Opéra, with the Louvre, Orsay and the Eiffel Tower booked on whichever day suits you, plus a suggested day each to Versailles and Giverny. Airport-to-hotel pick-up can be booked; air tickets are not included.',
+   it:['파리 도착 — 샤를 드골 공항 미팅(픽업 예약 시) · 호텔 체크인 · 오페라 지구 산책', '파리 — 호텔 조식 · 루브르 또는 오르세 미술관 자유 관람 · 1박', '파리 근교 — 호텔 조식 · 베르사유 궁전과 정원 당일 이동 · 1박', '파리 — 호텔 조식 · 몽마르트르와 사크레쾨르 · 센강변 산책 · 1박', '파리 근교 — 호텔 조식 · 지베르니 모네 정원 당일 이동 · 1박', '파리 — 호텔 조식 · 에펠탑과 마레 지구 자유 관광 · 1박', '파리 출발 — 호텔 조식 · 공항으로 이동해 해산'],
+   inc:['공항·호텔 송영', '3성 호텔 숙박', '일정표 기재 식사', '현지 케어 데스크'],exc:['국제선 항공료', '비자·입국 수수료', '가이드·기사 팁', '일정 외 선택 관광', '일정 외 식사', '개인 경비·음료', '여행자 보험(고객 준비)'],
+   tz:'Europe/Paris',rooms:[1, 2],roomJoin:false,care:["airportPickup", "desk", "emergency"],res:true,guide:true,
+   tags:['#1인출발', '#파리', '#근교여행'],dep:{ko:'1인 매일 출발 · 항공 미포함',en:'Daily, from one traveller · airfare not included'},city:{ko:'파리',en:'Paris'},
+   meet:[{t:'12:00',ko:'샤를 드골 공항 T2E 도착층',en:'Charles de Gaulle T2E arrivals'}, {t:'15:00',ko:'오페라 지구 호텔 로비',en:'Opéra district hotel lobby'}]}
 ];
 
 var PRODUCTS = SEED.slice();
@@ -2451,6 +2555,165 @@ function specHTML(p) {
   if (p.priv) out += '<span class="obb priv">전용차량 · 전담가이드</span>';
   return out ? '<div class="ob-badges">' + out + '</div>' : '';
 }
+
+/* ==================================================================
+   2026-12-10 · 신규 해외 10종 — 현지 시각 · 인실/룸조인 · 미팅 시각표 ·
+   현지 케어 · 모바일 가이드북 (멤버스투어와 같은 UX)
+   ================================================================== */
+function ovOffsetMin(tz, d) {
+  try {
+    var p = {};
+    new Intl.DateTimeFormat('en-US', { timeZone: tz, hour12: false, year: 'numeric', month: '2-digit',
+      day: '2-digit', hour: '2-digit', minute: '2-digit', second: '2-digit' }).formatToParts(d)
+      .forEach(function (x) { p[x.type] = x.value; });
+    var h = Number(p.hour) === 24 ? 0 : Number(p.hour);
+    return Math.round((Date.UTC(Number(p.year), Number(p.month) - 1, Number(p.day), h,
+      Number(p.minute), Number(p.second)) - d.getTime()) / 60000);
+  } catch (e) { return null; }
+}
+function ovDurText(min) {
+  var m = Math.abs(min), h = Math.floor(m / 60), r = m % 60, ko = lang === 'ko';
+  if (!h) return ko ? r + '분' : r + ' min';
+  return ko ? h + '시간' + (r ? ' ' + r + '분' : '') : h + ' h' + (r ? ' ' + r + ' min' : '');
+}
+function ovTzHTML(p) {
+  if (!p || !p.tz) return '';
+  return '<div class="ov-tz" data-ovtz="' + esc(p.code) + '"><span class="ov-tz-i">🕒</span>' +
+    '<span><b data-ovtz-t="' + esc(p.code) + '">—</b><small data-ovtz-d="' + esc(p.code) + '"></small></span>' +
+    '<em>' + esc(p.city ? (lang === 'ko' ? p.city.ko : p.city.en) : '') + '</em></div>';
+}
+function ovClockTick() {
+  var nodes = document.querySelectorAll('[data-ovtz-t]');
+  if (!nodes.length) return;
+  var now = new Date(), seoul = ovOffsetMin('Asia/Seoul', now), ko = lang === 'ko';
+  Array.prototype.forEach.call(nodes, function (el) {
+    var p = findProduct(el.getAttribute('data-ovtz-t'));
+    if (!p || !p.tz) return;
+    var loc = ovOffsetMin(p.tz, now);
+    try {
+      el.textContent = now.toLocaleDateString(lang === 'ko' ? 'ko-KR' : 'en-US',
+        { timeZone: p.tz, month: 'short', day: 'numeric', weekday: 'short' }) + ' · ' +
+        now.toLocaleTimeString(lang === 'ko' ? 'ko-KR' : 'en-US', { timeZone: p.tz, hour: '2-digit', minute: '2-digit', hour12: false });
+    } catch (e) { return; }
+    var dEl = document.querySelector('[data-ovtz-d="' + p.code + '"]');
+    if (dEl && loc != null && seoul != null) {
+      var diff = loc - seoul;
+      dEl.textContent = diff === 0 ? (ko ? '서울과 시차 없음' : 'Same time as Seoul')
+        : ko ? '서울보다 ' + ovDurText(diff) + (diff > 0 ? ' 빠름' : ' 느림')
+             : ovDurText(diff) + (diff > 0 ? ' ahead of Seoul' : ' behind Seoul');
+    }
+  });
+}
+setInterval(ovClockTick, 30000);
+var OV_ROOM_KO = { 1: '1인실', 2: '2인실', 3: '3인실', 4: '4인실' };
+var OV_ROOM_EN = { 1: 'Single', 2: 'Twin', 3: 'Triple', 4: 'Quad' };
+var OV_CARE = {
+  airportPickup: ['공항 픽업·샌딩', 'Airport pick-up'], lounge: ['공항 라운지', 'Airport lounge'],
+  vip: ['VIP 제휴 할인', 'VIP partner discount'], hospital: ['병원 동행', 'Hospital accompaniment'],
+  car: ['전용 차량', 'Private vehicle'], guide: ['현지 가이드', 'Local guide'],
+  desk: ['현지 케어 데스크', 'Local care desk'], emergency: ['24시간 긴급 연락', '24-hour emergency line'],
+  transfer: ['호텔·관광지 이동', 'Hotel & sight transfers']
+};
+function ovCareText(k) { var v = OV_CARE[k]; return v ? (lang === 'ko' ? v[0] : v[1]) : k; }
+function ovTagsHTML(p) {
+  var list = p && p.tags ? p.tags : [];
+  if (!list.length) return '';
+  return '<div class="ov-tags">' + list.map(function (s) { return '<span>' + esc(s) + '</span>'; }).join('') + '</div>';
+}
+function ovCareMini(p) {
+  var list = (p && p.care) || [];
+  if (!list.length) return '';
+  return '<div class="ov-care">' + list.slice(0, 2).map(function (k) {
+    return '<span>' + esc(ovCareText(k)) + '</span>';
+  }).join('') + '</div>';
+}
+function ovRoomSec(p) {
+  if (!p || !p.rooms || !p.rooms.length) return '';
+  var ko = lang === 'ko';
+  return '<div class="ov-sec"><h4>🛏️ ' + (ko ? '인실별 요금 · 룸조인' : 'Room types & room share') + '</h4>' +
+    '<div class="ov-rm-row">' + p.rooms.map(function (n) {
+      return '<span class="ov-rm">' + esc((ko ? OV_ROOM_KO : OV_ROOM_EN)[n] || n) + '</span>';
+    }).join('') +
+    (p.roomJoin ? '<span class="ov-rm join">✓ ' + (ko ? '룸조인 가능' : 'Room share available') + '</span>'
+      : '<span class="ov-rm no">' + (ko ? '룸조인 불가' : 'No room share') + '</span>') + '</div>' +
+    '<p class="ov-note">' + (p.roomJoin
+      ? (ko ? '1인 여행자는 같은 성별 여행자와 2인실을 함께 씁니다. 룸조인이 어려우면 1인실(싱글차지)로 안내합니다.'
+            : 'Solo travellers share a twin room with a same-gender traveller; a single room with supplement is arranged otherwise.')
+      : (ko ? '1인 여행은 1인실(싱글차지)로 안내합니다. 룸조인은 운영하지 않습니다.'
+            : 'Single occupancy with supplement; room share is not offered.')) + '</p>' +
+    (Number(p.price) > 0 ? '' : '<p class="ov-note">' + (ko ? '객실별 요금은 파트너 입력 예정입니다.' : 'Room rates will be entered by the partner.') + '</p>') +
+    '</div>';
+}
+function ovMeetSec(p) {
+  if (!p) return '';
+  var ko = lang === 'ko';
+  var dep = p.dep ? (ko ? p.dep.ko : p.dep.en) : '';
+  var rows = (p.meet || []).map(function (m) {
+    return '<li><b>' + esc(m.t) + '</b><span>' + esc(ko ? m.ko : m.en) + '</span></li>';
+  }).join('');
+  if (!dep && !rows) return '';
+  return '<div class="ov-sec"><h4>🕘 ' + (ko ? '미팅 · 픽업 시각표' : 'Meeting & pick-up times') + '</h4>' +
+    (dep ? '<div class="ov-dep"><span>' + (ko ? '출발 요일' : 'Departures') + '</span><b>' + esc(dep) + '</b></div>' : '') +
+    (rows ? '<ul class="ov-meet">' + rows + '</ul>' : '') +
+    '<p class="ov-note">' + (ko ? '표시 시각은 현지 시각입니다. 항공편 도착 시각에 맞춰 조정하며, 확정 시 최종 시각을 안내합니다.'
+      : 'Times are local, adjusted to your flight arrival and confirmed with the booking.') + '</p></div>';
+}
+function ovCareSec(p) {
+  var list = (p && p.care) || [];
+  if (!list.length) return '';
+  var ko = lang === 'ko';
+  return '<div class="ov-sec"><h4>🤝 ' + (ko ? '현지 케어' : 'Local care') + '</h4>' +
+    '<div class="ov-care">' + list.map(function (k) { return '<span>' + esc(ovCareText(k)) + '</span>'; }).join('') + '</div>' +
+    '<p class="ov-note">' + (ko ? '케어 항목은 요청 시 제공되며, 세부 조건과 추가 비용은 예약 확정 시 안내합니다.'
+      : 'Care items are provided on request; details and extra cost are confirmed at booking.') + '</p></div>';
+}
+function ovGuideBtn(p) {
+  if (!p || !p.guide) return '';
+  var ko = lang === 'ko';
+  return '<button type="button" class="ov-guide-btn" data-act="guide-print" data-code="' + esc(p.code) + '">' +
+    '📖 ' + (ko ? '모바일 가이드북 · 일정표 저장 (인쇄/PDF)' : 'Mobile guidebook · save itinerary (print/PDF)') + '</button>';
+}
+/* 인쇄용 일정표 — 새 창에 문서를 만들고 인쇄 창을 엽니다(휴대폰은 PDF 저장) */
+function mmGuidePrint(code) {
+  var p = findProduct(code);
+  if (!p) return;
+  var ko = lang === 'ko';
+  var name = ko ? p.ko : (p.en || p.ko);
+  var rows = (p.meet || []).map(function (m) {
+    return '<tr><td class="t">' + esc(m.t) + '</td><td>' + esc(ko ? m.ko : m.en) + '</td></tr>';
+  }).join('');
+  var it = (p.it || []).map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('');
+  var inc = (p.inc || []).map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('');
+  var exc = (p.exc || []).map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('');
+  var price = Number(p.price) > 0 ? money(p.price) + (ko ? '원~' : ' KRW~')
+    : (ko ? '가격 미정 · 파트너 입력 예정' : 'Price TBD · partner rates');
+  var html = '<!DOCTYPE html><html lang="' + (ko ? 'ko' : 'en') + '"><head><meta charset="utf-8">' +
+    '<meta name="viewport" content="width=device-width,initial-scale=1"><title>' + esc(name) + ' · MAN TO MAN</title><style>' +
+    'body{font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:#1B2B3A;margin:0;padding:22px 18px 40px;line-height:1.6}' +
+    'h1{font-size:19px;margin:0 0 4px;letter-spacing:-.02em}.sub{font-size:12px;color:#5C7089;margin:0 0 14px}' +
+    'h2{font-size:13.5px;margin:18px 0 6px;color:#0E6E64;border-bottom:1px solid #D7EAE6;padding-bottom:4px}' +
+    'ul{margin:0;padding-left:17px}li{font-size:12.5px;margin:3px 0}table{width:100%;border-collapse:collapse;font-size:12.5px}' +
+    'td{border-bottom:1px solid #E6EEF3;padding:6px 4px;vertical-align:top}td.t{width:56px;font-weight:800;color:#0E6E64}' +
+    '.price{margin-top:14px;padding:10px 12px;border-radius:10px;background:#F1F7F6;border:1px solid #CFE5E1;font-size:13px;font-weight:800}' +
+    '.note{font-size:11px;color:#5C7089;margin-top:12px}.print{position:fixed;right:14px;bottom:14px;padding:10px 16px;border:0;border-radius:10px;background:#0A8F8B;color:#fff;font-size:13px;font-weight:800}' +
+    '@media print{.print{display:none}body{padding:0}}' +
+    '</style></head><body><h1>' + esc(name) + '</h1>' +
+    '<p class="sub">' + esc(p.code) + ' · ' + esc(regionLabel(p.region)) + ' · ' + esc(durLabel(p)) + '</p>' +
+    (p.dep ? '<h2>' + (ko ? '출발 요일' : 'Departures') + '</h2><p style="font-size:12.5px;margin:0">' + esc(ko ? p.dep.ko : p.dep.en) + '</p>' : '') +
+    (rows ? '<h2>' + (ko ? '미팅 · 픽업 시각표' : 'Meeting & pick-up times') + '</h2><table>' + rows + '</table>' : '') +
+    (it ? '<h2>' + (ko ? '일정' : 'Itinerary') + '</h2><ul>' + it + '</ul>' : '') +
+    (inc || exc ? '<h2>' + (ko ? '포함 · 불포함' : 'Included / not included') + '</h2><ul>' + inc + exc + '</ul>' : '') +
+    '<div class="price">' + esc(price) + '</div>' +
+    '<p class="note">' + (ko ? '가격 미정 상품은 파트너 요금 입력 후 확정됩니다. 공급사·취소 규정은 상세의 「공급·책임 안내」를 확인하세요.'
+      : 'Rates are confirmed after the partner enters them. See “Supplier & responsibility” on the product page.') + '</p>' +
+    '<button class="print" onclick="window.print()">' + (ko ? '인쇄 / PDF 저장' : 'Print / Save PDF') + '</button>' +
+    '</body></html>';
+  var w = window.open('', '_blank');
+  if (!w) { toast(ko ? '팝업이 차단되었습니다. 브라우저 설정에서 허용해 주세요.' : 'Pop-up blocked — allow pop-ups to save the guide.'); return; }
+  w.document.open(); w.document.write(html); w.document.close();
+  setTimeout(function () { try { w.focus(); w.print(); } catch (e) {} }, 500);
+}
+
 function cardHTML(p) {
   var name = lang !== 'ko' && p.en ? p.en : p.ko;
   return '<article class="card" data-code="' + esc(p.code) + '">' +
@@ -2458,8 +2721,9 @@ function cardHTML(p) {
     (p.badge ? '<span class="badge">' + esc(p.badge) + '</span>' : '') + '</div>' +
     '<div class="bd"><span class="rg">' + esc(regionLabel(p.region)) + ' · ' + esc(p.code || '') + '</span>' +
     '<h3>' + esc(name) + '</h3>' +
+    ovTagsHTML(p) +
     '<div class="meta">' + durLabel(p) + '</div>' +
-    specHTML(p) +
+    specHTML(p) + ovCareMini(p) +
     '<div class="pr">' + (Number(p.price) > 0
       ? '<small>' + t('from') + '</small><b>' + money(p.price) + '</b><small>원~</small>'
       : (p.code === 'MTA-AF-VIP'
@@ -2526,6 +2790,7 @@ function openProduct(code) {
     (p.sum ? '<p style="margin:6px 0 2px;font-size:12.8px;color:var(--ink2);line-height:1.6">' + esc(lang !== 'ko' && p.sumEn ? p.sumEn : p.sum) + '</p>' : '') +
     '<div class="pill-row"><span class="pill">' + durLabel(p) + '</span>' +
     '<span class="pill">' + (lang === 'en' ? 'Min ' + (p.min || 4) + ' pax' : '최소 ' + (p.min || 4) + '명 출발') + '</span><span class="pill">' + (p.region === 'africa' ? (lang === 'en' ? 'English-speaking local guide' : '현지 영어 가이드') : '한국어 가이드') + '</span>' + (p.badge ? '<span class="pill">' + esc(p.badge) + '</span>' : '') + '</div>' +
+    ovTzHTML(p) + ovCareMini(p) +
     '<div class="price-box"><div>' + (Number(p.price) > 0
       ? '<b>' + money(p.price) + '</b> <small style="display:inline">원</small><small>' + t('from') + '</small>'
       : (p.code === 'MTA-AF-VIP'
@@ -2536,9 +2801,13 @@ function openProduct(code) {
       '<p class="note" style="margin-top:6px">상품명·지역·기본 조건이 그대로 채워집니다. 필요한 것만 바꿔 견적을 받아 보세요.</p></div>') +
     (p.it && p.it.length ? '<h4 class="s">일정</h4><ul class="list">' + p.it.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>' : '') +
     specHTML(p) +
+    ovRoomSec(p) +
+    ovMeetSec(p) +
+    ovCareSec(p) +
+    ovGuideBtn(p) +
     cmpBlock(p) +
     shareRow(p) +
-    (p.region === 'africa' ? afResp(p) : '') +
+    ((p.region === 'africa' || p.res) ? afResp(p) : '') +
     '<p class="note">요금은 1인 기준 예시이며, 출발일·인원·항공 좌석에 따라 달라집니다. 예약 문의를 남겨 주시면 확정 요금으로 안내해 드립니다.</p>' +
     '<div style="padding:6px 0 10px"><a class="btn btn-line btn-full" href="' + AFF.klook + '?query=' + encodeURIComponent((lang === 'en' ? '' : regionName(p.region) + ' ') + (p.en || p.ko || '')) + '" target="_blank" rel="noopener sponsored">현지 입장권·액티비티 보기 (Klook)</a></div>' +
     '</div>';
@@ -2565,7 +2834,8 @@ var AF_SUP = {
   'MTA-AF-VIP': ['지역별 상이(예정)', 'Varies by region (planned)']
 };
 function afResp(p) {
-  if (p.region !== 'africa') return '';
+  var af = p.region === 'africa';
+  if (!af && !p.res) return '';
   var en = lang === 'en';
   var row = function (k, v) { return '<div class="af-res-row"><dt>' + esc(k) + '</dt><dd>' + esc(v) + '</dd></div>'; };
   return '<div class="af-res"><h4>🛡️ ' + (en ? 'Supplier & responsibility' : '공급 · 책임 안내') + '</h4>' +
@@ -2573,13 +2843,17 @@ function afResp(p) {
       : '예약 전에 여행 형태와 책임 범위를 확인해 주세요.') + '</p>' +
     '<dl class="af-res-list">' +
     row(en ? 'Arrangement' : '여행 형태',
-        en ? 'This product is operated by a local land operator; MAN TO MAN arranges the booking and guidance. (We are not the tour organiser.)'
-           : '본 상품은 현지 랜드사가 운용하며, 맨투맨코리아는 예약·안내를 알선합니다. (주최·기획 아님)') +
+        af ? (en ? 'This product is operated by a local land operator; MAN TO MAN arranges the booking and guidance. (We are not the tour organiser.)'
+                : '본 상품은 현지 랜드사가 운용하며, 맨투맨코리아는 예약·안내를 알선합니다. (주최·기획 아님)')
+           : (en ? 'MAN TO MAN does not organise or host this trip; it arranges and brokers the booking between the supplier and the traveller. (Not the tour organiser.)'
+                : '맨투맨코리아는 여행을 주최·기획하지 않고, 공급사와 고객 사이의 예약·안내를 알선·중개합니다. (주최 아님)')) +
     row(en ? 'Local supplier' : '현지 공급사',
         (en ? 'Supplier not yet fixed (before contract)' : '공급사 미정(계약 전)') + ' · ' + (en ? 'Based in ' : '소재국 ') + ((AF_SUP[p.code] ? AF_SUP[p.code][en ? 1 : 0] : '') || (en ? 'to be confirmed' : '확정 예정'))) +
     row(en ? 'Insurance' : '보험',
-        en ? 'Travel insurance is arranged by the traveller. Liability cover for vehicles and safari sections is confirmed with the supplier at contract stage.'
-           : '해외여행자보험 가입은 고객 준비사항입니다. 현지 차량·사파리 구간의 배상책임 보험 가입 여부는 계약 시 확인합니다.') +
+        af ? (en ? 'Travel insurance is arranged by the traveller. Liability cover for vehicles and safari sections is confirmed with the supplier at contract stage.'
+                : '해외여행자보험 가입은 고객 준비사항입니다. 현지 차량·사파리 구간의 배상책임 보험 가입 여부는 계약 시 확인합니다.')
+           : (en ? 'Travel insurance is arranged by the traveller. The supplier’s liability cover for vehicles and facilities is confirmed at contract stage.'
+                : '해외여행자보험 가입은 고객 준비사항입니다. 공급사 차량·시설의 배상책임 보험 가입 여부는 계약 시 확인합니다.')) +
     row(en ? 'Cancellation & refund' : '취소 · 환불',
         en ? "Cancellation follows the local operator's terms. Final terms are provided on confirmation. (Separate from this site's general cancellation policy.)"
            : '현지 랜드사 규정을 따릅니다. 계약 확정 전이며, 확정 시 최종 규정을 안내합니다. (사이트 공통 취소규정과 별도 적용)') +
@@ -2847,7 +3121,9 @@ function bookingForm(code, preset) {
     for (var i = from; i <= to; i++) o += '<option value="' + i + '"' + (i === sel ? ' selected' : '') + '>' + i + '</option>';
     return o;
   };
-  var roomOpts = [['twin', '트윈 / 더블'], ['single', '1인실 (싱글차지)'], ['family', '가족 / 트리플'], ['none', '숙박 미포함']]
+  var roomList = [['twin', '트윈 / 더블'], ['single', '1인실 (싱글차지)'], ['family', '가족 / 트리플'], ['none', '숙박 미포함']];
+  if (p && p.roomJoin) roomList.unshift(['share', '룸조인 희망 (1인)']);
+  var roomOpts = roomList
     .map(function (r) { return '<option value="' + r[0] + '">' + r[1] + '</option>'; }).join('');
   var airOpts = [['none', '불필요'], ['icn', '인천공항 픽업'], ['gmp', '김포공항 픽업'], ['both', '픽업 + 샌딩']]
     .map(function (a) { return '<option value="' + a[0] + '">' + a[1] + '</option>'; }).join('');
@@ -2911,7 +3187,7 @@ function submitBooking(form) {
   Array.prototype.forEach.call(form.querySelectorAll('input[name=diet]:checked'), function (cb) { diets.push(dietNames[cb.value] || cb.value); });
   var dietText = diets.join(', ');
   if (d.get('allergy')) dietText = dietText ? dietText + ' / ' + String(d.get('allergy')).trim() : String(d.get('allergy')).trim();
-  var roomNames = { twin: '트윈 / 더블', single: '1인실 (싱글차지)', family: '가족 / 트리플', none: '숙박 미포함' };
+  var roomNames = { twin: '트윈 / 더블', single: '1인실 (싱글차지)', family: '가족 / 트리플', none: '숙박 미포함', share: '룸조인 희망 (1인)' };
   var airNames = { none: '불필요', icn: '인천공항 픽업', gmp: '김포공항 픽업', both: '픽업 + 샌딩' };
   /* 예약 DB(bookings)에는 정해진 컬럼만 넣습니다 — code·product_code·product_title·
      customer_name·phone·email·tour_date·pax·note·lang·amount·status·site.
@@ -4899,6 +5175,7 @@ document.addEventListener('click', function (e) {
   else if (act === 'custom') { e.stopPropagation(); e.preventDefault(); customQuoteSheet(el.dataset.code); }
   else if (act === 'share') { shareProduct(el.dataset.code); }
   else if (act === 'copy') { copyProduct(el.dataset.code); }
+  else if (act === 'guide-print') { e.preventDefault(); mmGuidePrint(el.dataset.code); }
   else if (act === 'mybookings') { e.preventDefault(); openMyBookings(); }
   else if (act === 'inquiry') { e.preventDefault(); openInquiry('general'); }
   else if (act === 'partner-inquiry') { openInquiry('partner'); }

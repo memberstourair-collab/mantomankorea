@@ -6,7 +6,7 @@
   https://mantomankorea.com/rights.html
 */
 /* 맨투맨코리아 PWA 서비스워커 — 셸은 캐시, HTML은 네트워크 우선 */
-var CACHE = 'mantoman-v11';   /* 2026-12-10 쥬얼리 브랜드 표기 변경(멤버스 골드) · i18n 사전 갱신 */   /* 2026-12-10 운영사 표기 변경(주식회사 에이맨컴퍼니) · i18n 사전 갱신 */
+var CACHE = 'mantoman-v12';   /* 2026-12-11 홈의 「아프리카 전문관」 배너를 해외 폴더 안으로 합침 */
 var SHELL = [
   './', './index.html', './manifest.json',
   './images/logo-mark.png', './images/mantoman-logo.png', './images/logo-mark-96.png',

@@ -4,7 +4,7 @@
 
 - 정적 사이트(GitHub Pages) · 모바일 앱형 UI · 화이트·아이보리 + 청록
 - 상품·예약·문의·여행 톡: Supabase(`products`, `bookings`, `inquiries`, `multitalk_messages`, `group_expenses`)
-- 제휴: Travelpayouts 마커 605860 — Trip.com(항공·호텔), Booking.com, Klook(입장권·액티비티)
+- 제휴: Travelpayouts 마커 615774(Mantomankorea 프로젝트) — Trip.com(항공·호텔), Booking.com, Klook(입장권·액티비티)
 - 가격은 **B2C 판매가만** 노출합니다. B2B 입금가는 이 사이트에 없습니다.
 
 운영: 주식회사 에이맨컴퍼니 (사업자등록번호 890-86-03758 · 통신판매업 신고번호 제2026-서울중구-1797호) · memberstour@kakao.com · 070-7547-5947

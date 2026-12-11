@@ -6,7 +6,7 @@
   https://mantomankorea.com/rights.html
 */
 /* 맨투맨코리아 PWA 서비스워커 — 셸은 캐시, HTML은 네트워크 우선 */
-var CACHE = 'mantoman-v18';   /* 2026-12-12 v18 — #outbound 중국 장시성 3종(망선곡·여산·완전일주) 추가 배포 */
+var CACHE = 'mantoman-v19';   /* 2026-12-12 v19 — P0 이용약관(terms)·사업자/고객센터/SOS 푸터·예약 고지·생활관 9번째(법률·세무) */
 var SHELL = [
   './', './index.html', './manifest.json',
   './images/logo-mark.png', './images/mantoman-logo.png', './images/logo-mark-96.png',

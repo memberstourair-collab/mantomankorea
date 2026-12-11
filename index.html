@@ -2298,8 +2298,10 @@ function mmDict(ko) {
    라벨은 mm-markets.js 의 window.MM_MKT_L 을 13개 국어로 읽고, 상품 글은 한국어·영어
    (나머지 언어는 영어 폴백)로 보여 줍니다. */
 function mktT(k) {
-  var m = window.MM_MKT_L || {}, row = m[k] || {};
-  return row[lang] || row.en || row.ko || k;
+  /* lang 이 'en-US' 처럼 지역 코드가 붙어 와도 영어로 떨어지지 않게 앞부분으로 한 번 더 찾고,
+     한국어 화면에서는 어떤 경우에도 영어가 아니라 한국어가 나오도록 ko 를 먼저 봅니다 (2026-12-11) */
+  var m = window.MM_MKT_L || {}, row = m[k] || {}, base = String(lang || 'ko').split('-')[0];
+  return row[lang] || row[base] || row.ko || row.en || k;
 }
 function mkBlock(p) {
   if (!p || !p.mk) return '';
@@ -2515,10 +2517,12 @@ function renderChips() {
   }).join('');
   /* 골프·스키 칩은 지역이 아니라 상품 성격이라 뒤에 따로 */
   [{ r: 'golf', ko: '골프', en: 'Golf' }, { r: 'ski', ko: '스키', en: 'Ski' },
-   { r: 'market', ko: '전통시장', en: 'Markets' }].forEach(function (c) {
+   { r: 'market', ko: '전통시장', en: 'Traditional markets' }].forEach(function (c) {
     if ($('#chips [data-r="' + c.r + '"]')) return;
     var b = document.createElement('button');
-    b.dataset.r = c.r; b.textContent = c.r === 'market' ? mktT('chip') : (lang === 'en' ? c.en : c.ko);
+    /* 칩 라벨 규칙은 다른 칩과 똑같이 — 한국어 화면은 한국어 원문, 영어는 영어,
+       나머지 11개 국어는 mm-i18n-data.js 사전이 번역합니다 (2026-12-11) */
+    b.dataset.r = c.r; b.textContent = lang === 'en' ? c.en : c.ko;
     if (state.region === c.r) b.className = 'on';
     $('#chips').appendChild(b);
   });
@@ -2789,7 +2793,7 @@ function renderGrid() {
     /* 국내는 테마별 가로 레일로 한눈에 */
     THEMES.forEach(function (th) {
       var g = list.filter(function (p) { return themeOf(p) === th.key; });
-      if (g.length) html += blockHTML(th.key === 'market' ? mktT('chip') : (lang === 'en' ? th.en : th.ko), th.em, g);
+      if (g.length) html += blockHTML(lang === 'en' ? th.en : th.ko, th.em, g);
     });
     var rest = list.filter(function (p) {
       return !THEMES.some(function (th) { return th.key === themeOf(p); });
@@ -5833,7 +5837,7 @@ faInit();
   });
 })();
 </script>
-<script src="mm-i18n-data.js?v=20261210a"></script>
+<script src="mm-i18n-data.js?v=20261211a"></script>
 <script src="brand-i18n.js?v=20261209"></script>
 <script src="mm-i18n.js?v=20261209b" defer></script>
 <div data-mtm-origin="MTM-ORIGIN-20261209-CAB98972" hidden aria-hidden="true"></div>

@@ -73,3 +73,7 @@ window.MM_I18N_DATA = Object.assign(window.MM_I18N_DATA, {"인원 구분":{"en":
 
 /* 통신판매업 신고번호 표기 — 주식회사 에이맨컴퍼니 제2026-서울중구-1797호 (2026-12-11) */
 Object.assign(window.MM_I18N_DATA, {"통신판매업 신고번호 제2026-서울중구-1797호": {"en": "Mail-order sales registration no. 2026-Seoul Jung-gu-1797", "zh": "通信销售业申报编号 2026-首尔中区-1797", "zh-TW": "通訊販售業申報編號 2026-首爾中區-1797", "ja": "通信販売業 届出番号 2026-ソウル中区-1797", "ru": "Регистрация дистанционной торговли № 2026-Сеул Чунгу-1797", "es": "N.º de registro de venta a distancia 2026-Seúl Jung-gu-1797", "vi": "Số đăng ký bán hàng qua mạng 2026-Seoul Jung-gu-1797", "th": "เลขทะเบียนการขายทางไกล 2026-โซล ชุงกู-1797", "id": "No. registrasi penjualan jarak jauh 2026-Seoul Jung-gu-1797", "fr": "N° de déclaration de vente à distance 2026-Séoul Jung-gu-1797", "ar": "رقم تسجيل البيع عن بُعد 2026-سيول جونغ غو-1797", "hi": "दूरस्थ बिक्री पंजीकरण संख्या 2026-सियोल जंग-गु-1797"}});
+/* 2026-12-11 · 인기 상품 필터의 「전통시장」 칩 — 다른 칩처럼 한국어 원문을 두고 언어 전환 때 번역 */
+Object.assign(window.MM_I18N_DATA, {"전통시장":{"en":"Traditional markets","zh":"传统市场","ja":"伝統市場","ru":"Традиционные рынки","es":"Mercados tradicionales","vi":"Chợ truyền thống","th":"ตลาดดั้งเดิม","id":"Pasar tradisional","zh-TW":"傳統市場","fr":"Marchés traditionnels","ar":"الأسواق التقليدية","hi":"पारंपरिक बाज़ार"}});
+/* 2026-12-11 · 인기 상품 필터의 「아프리카」 지역 칩 — 다른 지역 칩처럼 13개 국어로 */
+Object.assign(window.MM_I18N_DATA, {"아프리카":{"en":"Africa","zh":"非洲","ja":"アフリカ","ru":"Африка","es":"África","vi":"Châu Phi","th":"แอฟริกา","id":"Afrika","zh-TW":"非洲","fr":"Afrique","ar":"أفريقيا","hi":"अफ़्रीका"}});

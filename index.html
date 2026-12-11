@@ -1463,6 +1463,15 @@ html[dir="rtl"] .wfx-c-wx, html[dir="rtl"] .wfx-c-fx { text-align: right; }
   .qc-b b{font-size:14px}
   .qc-b .ic{flex:0 0 24px;width:24px;height:24px}
 }
+/* 태블릿·작은 노트북(760~1039px)은 히어로가 2단이라 칸이 좁다 —
+   가로 배치면 '국…'처럼 잘리므로 아이콘을 글자 위로 올려 이름이 온전히 보이게 한다. */
+@media (min-width:760px) and (max-width:1039px){
+  .qc{gap:8px}
+  .qc-b{flex-direction:column;gap:4px;padding:9px 6px;border-radius:13px}
+  .qc-b b{font-size:15px;letter-spacing:-.04em}
+  .qc-b .ic{flex:0 0 24px;width:24px;height:24px;border-radius:8px}
+  .qc-b .ic svg{width:15px;height:15px}
+}
 </style>
 </head>
 <body>

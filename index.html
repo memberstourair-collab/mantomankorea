@@ -1458,11 +1458,7 @@ html[dir="rtl"] .wfx-c-wx, html[dir="rtl"] .wfx-c-fx { text-align: right; }
   .qc-b .ic{flex:0 0 26px;width:26px;height:26px;border-radius:9px}
   .qc-b .ic svg{width:16px;height:16px}
 }
-/* 아주 좁은 폰(갤럭시 폴드 커버·SE 1세대)에서만 살짝 줄여 한 줄 유지 */
-@media (max-width:374px){
-  .qc-b b{font-size:14px}
-  .qc-b .ic{flex:0 0 24px;width:24px;height:24px}
-}
+/* (2글자 이름이라 320px 폰에서도 15px 그대로 유지 — 아래 표 테스트로 확인) */
 /* 태블릿·작은 노트북(760~1039px)은 히어로가 2단이라 칸이 좁다 —
    가로 배치면 '국…'처럼 잘리므로 아이콘을 글자 위로 올려 이름이 온전히 보이게 한다. */
 @media (min-width:760px) and (max-width:1039px){

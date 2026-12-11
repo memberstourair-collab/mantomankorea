@@ -1417,6 +1417,37 @@ html[dir="rtl"] .wfx-c-wx, html[dir="rtl"] .wfx-c-fx { text-align: right; }
 .ov-guide-btn:active{background:#E4F6F2}
 @media(max-width:420px){.ov-tz em{display:none}}
 </style>
+<style id="quickcats-2026-12-12">
+/* =====================================================================
+   2026-12-12 · 첫 화면 바로가기 — 국내 · 해외 · 항공 · 호텔
+   홍보 중 "첫 화면에 국내 → 해외 → 항공 → 호텔 순으로 보이면 좋겠다"는 요청.
+   히어로 맨 위에 4개 칩을 두고, 아래 폴더 그리드(8개)의 순서도 같게 유지한다.
+   칩은 폴더와 같은 동작(국내 폴더 · 해외 폴더 · 항공 시트 · 호텔 시트)을 연다.
+   390px에서 네 개가 한 줄에 다 들어오도록 글자·여백을 줄인다.
+   ===================================================================== */
+.qc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;margin:0 0 15px}
+.qc-b{display:flex;align-items:center;justify-content:center;gap:6px;min-width:0;
+  padding:9px 6px;border-radius:13px;border:1.5px solid #E7DCC1;
+  background:linear-gradient(180deg,#FFFFFF 0%,#FFFDF6 100%);
+  box-shadow:0 8px 18px -16px rgba(160,120,30,.55);
+  font:inherit;cursor:pointer;text-align:center;
+  transition:border-color .16s,transform .16s,box-shadow .16s}
+.qc-b:hover,.qc-b:focus-visible{border-color:#D9BE7B;transform:translateY(-1px);
+  box-shadow:0 14px 26px -16px rgba(170,128,30,.6)}
+.qc-b .ic{flex:0 0 22px;width:22px;height:22px;border-radius:8px;display:grid;place-items:center;
+  background:linear-gradient(140deg,#FFFDF6,#F8EDCF);color:#9C7412;
+  box-shadow:inset 0 0 0 1px rgba(197,155,39,.24)}
+.qc-b .ic svg{width:13px;height:13px}
+.qc-b b{font-size:12.8px;font-weight:800;letter-spacing:-.03em;color:#0A3A38;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media (max-width:430px){
+  .qc{gap:6px;margin-bottom:13px}
+  .qc-b{flex-direction:column;gap:3px;padding:8px 3px;border-radius:12px}
+  .qc-b b{font-size:11.6px;letter-spacing:-.04em}
+  .qc-b .ic{flex:0 0 20px;width:20px;height:20px;border-radius:7px}
+  .qc-b .ic svg{width:12px;height:12px}
+}
+</style>
 </head>
 <body>
 
@@ -1449,6 +1480,8 @@ html[dir="rtl"] .wfx-c-wx, html[dir="rtl"] .wfx-c-fx { text-align: right; }
   <section class="hero">
     <div class="wrap hero-grid">
       <div>
+        <!-- 2026-12-12 · 첫 화면 상품 바로가기 : 국내 → 해외 → 항공 → 호텔 (renderChannels가 채움) -->
+        <div class="qc" id="quickCats" role="group" aria-label="국내 · 해외 · 항공 · 호텔 바로 가기"></div>
         <span class="kicker"><i></i> 사람과 사람을 이어주는 매칭 여행</span>
         <h1>여행은<br><em>여기 다 있다!</em></h1>
         <p class="lead">새로운 만남, 설레는 만남. <b>맨투맨</b>이 항공·호텔·입장권부터 단체 맞춤 일정까지 한 번에 준비합니다.</p>
@@ -2478,6 +2511,13 @@ function renderChannels() {
     { ico: SVG.van, photo: 'images/folders/fold-ground.webp', title: '지상', en: 'Ground', sub: '픽업 · 단체 · 입장권 · 보험', acts: 'fold-ground' },
     { ico: SVG.spark, photo: 'images/folders/fold-ai.webp', title: 'AI 문의', en: 'AI', sub: '지니 AI · 내 키링 · 여행 톡', acts: 'fold-ai' }
   ];
+  /* 첫 화면 바로가기 — 같은 순서(국내·해외·항공·호텔)를 히어로 맨 위에도 둔다 (2026-12-12) */
+  var qc = document.getElementById('quickCats');
+  if (qc) qc.innerHTML = ch.slice(0, 4).map(function (c) {
+    var qlabel = lang === 'en' ? c.en : c.title;
+    return '<button type="button" class="qc-b" data-act="' + c.acts + '" aria-label="' + qlabel + '">' +
+      '<span class="ic">' + c.ico + '</span><b>' + qlabel + '</b></button>';
+  }).join('');
   $('#channelsGrid').innerHTML = ch.map(function (c) {
     var label = lang === 'en' ? c.en : c.title;
     var inner = '<img class="ch-photo" src="' + c.photo + '" alt="" width="640" height="640" loading="eager" decoding="async" fetchpriority="high">' +

@@ -6,7 +6,7 @@
   https://mantomankorea.com/rights.html
 */
 /* 맨투맨코리아 PWA 서비스워커 — 셸은 캐시, HTML은 네트워크 우선 */
-var CACHE = 'mantoman-v21';   /* 2026-12-12 v21 — Travelpayouts 마커 605860 → 615774(맨투맨 전용 프로젝트) */
+var CACHE = 'mantoman-v22';   /* 2026-12-12 v22 — 첫 화면 국내·해외·항공·호텔 바로가기 칩 추가 */
 var SHELL = [
   './', './index.html', './manifest.json',
   './images/logo-mark.png', './images/mantoman-logo.png', './images/logo-mark-96.png',

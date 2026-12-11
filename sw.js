@@ -6,7 +6,7 @@
   https://mantomankorea.com/rights.html
 */
 /* 맨투맨코리아 PWA 서비스워커 — 셸은 캐시, HTML은 네트워크 우선 */
-var CACHE = 'mantoman-v16';   /* 2026-12-11 #hotels LiteAPI 실시간 호텔 검색(hotels-live.js) + 13개 국어 라벨 */
+var CACHE = 'mantoman-v17';   /* 2026-12-11 v17 — #hotels 상세 모달 수정: html[lang] 재기록으로 인한 무한 재렌더 제거 */
 var SHELL = [
   './', './index.html', './manifest.json',
   './images/logo-mark.png', './images/mantoman-logo.png', './images/logo-mark-96.png',

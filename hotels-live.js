@@ -19,7 +19,7 @@
   'use strict';
   if (window.HOTELS_LIVE && window.HOTELS_LIVE.v === '20261211a') return;
 
-  var V = '20261211a';
+  var V = '20261211e';
   var SITE = /mantomankorea/.test(location.hostname) ? 'mm' : 'mt';
   var SITE_NAME = SITE === 'mm' ? 'mantoman' : 'memberstourkorea.com';
   var DEFAULT_WORKER = 'https://genie-api.memberstourair.workers.dev';
@@ -563,7 +563,15 @@
     for (var i = 0; i < mounted.length; i++) {
       var el = mounted[i];
       if (!el || !el.isConnected) continue;
-      el.innerHTML = rootHTML();
+      var html = rootHTML();
+      /* 같은 내용이면 DOM 을 새로 만들지 않습니다 (2026-12-11 버그 수정).
+         페이지 번역 스크립트가 html[lang] 을 되풀이해 다시 쓰면 아래 lang 감시자가
+         render() 를 끝없이 불러 목록이 초당 10번 넘게 통째로 다시 그려졌고,
+         그 순간 손가락이 닿은 「객실 · 상세 보기」 버튼이 DOM 에서 떨어져 나가
+         상세 모달이 열리지 않았습니다. */
+      if (el.__hlHtml === html && el.firstElementChild) continue;
+      el.__hlHtml = html;
+      el.innerHTML = html;
     }
   }
 
@@ -1073,10 +1081,18 @@
     if (hv && window.MutationObserver) {
       new MutationObserver(function () { mount(); }).observe(hv, { childList: true, subtree: true });
     }
-    /* 문서 언어가 바뀌면 우리 문구도 함께 바뀝니다 */
+    /* 문서 언어가 바뀌면 우리 문구도 함께 바뀝니다.
+       html[lang] 은 같은 값을 다시 써도 mutation 기록이 남기 때문에, 사이트 번역
+       스크립트(mm-i18n)가 그렇게 되풀이해 쓰는 것만으로는 다시 그리지 않고
+       언어 코드가 실제로 달라졌을 때만 render() 합니다 (2026-12-11 버그 수정). */
+    var lastLang = langCode();
     if (window.MutationObserver) {
-      new MutationObserver(function () { render(); })
-        .observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
+      new MutationObserver(function () {
+        var l = langCode();
+        if (l === lastLang) return;
+        lastLang = l;
+        render();
+      }).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
     }
   }
 

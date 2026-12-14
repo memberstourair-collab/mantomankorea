@@ -6,7 +6,7 @@
   https://mantomankorea.com/rights.html
 */
 /* 맨투맨코리아 PWA 서비스워커 — 셸은 캐시, HTML은 네트워크 우선 */
-var CACHE = 'mantoman-v30';   /* 2026-12-15 v30 — 외국인 생활관 12대 서비스(뷰티·교통·면세) */
+var CACHE = 'mantoman-v31';   /* 2026-12-15 v31 — 상품 상세 4탭(일정·호텔·식사·포함) + 양저우 2종 */
 var SHELL = [
   './', './index.html', './zh.html', './manifest.json',
   './images/logo-mark.png', './images/mantoman-logo.png', './images/logo-mark-96.png',

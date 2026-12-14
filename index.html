@@ -2122,7 +2122,112 @@ html[dir="rtl"] .tf-pax span,html[dir="rtl"] .cx-g b,html[dir="rtl"] .cx-g span{
 
 <script src="mm-markets.js?v=20261210c"></script>
 <script src="mm-africa.js?v=20261210a"></script>
-<script src="mm-china.js?v=20261212a"></script>
+<script src="mm-china.js?v=20261215a"></script>
+<script src="mm-detail-data.js?v=20261215a"></script>
+<script src="mm-detail.js?v=20261215a"></script>
+<style id="mm-detail-20261215">
+/* ---- 상품 상세 4탭 (하나투어·모두투어형) — 상세일정 · 호텔 · 식사 · 포함 ---- */
+.mdt{margin:16px 0 6px}
+.mdt-sum{display:grid;gap:6px;background:linear-gradient(160deg,#F3FBF9 0%,#FFFFFF 70%);border:1px solid var(--teal-line);border-radius:16px;padding:11px 12px}
+.mdt-srow{display:flex;gap:8px;align-items:flex-start;font-size:12px}
+.mdt-k{flex:none;width:62px;color:var(--teal-deep);font-weight:800;font-size:11px;letter-spacing:-.01em;padding-top:1px}
+.mdt-v{display:flex;flex-wrap:wrap;gap:5px;align-items:center;color:var(--ink2);min-width:0}
+.mdt-v b{color:var(--ink);letter-spacing:-.02em}
+.mdt-fl{display:inline-flex;gap:5px;align-items:center;background:#fff;border:1px solid var(--teal-line);border-radius:9px;padding:2px 7px;font-size:11.5px}
+.mdt-no{color:var(--teal-deep);letter-spacing:.02em}
+.mdt-tm{font-weight:800}
+.mdt-arr{color:var(--muted)}
+.mdt-io{color:var(--ink2);font-size:11px}
+.mdt-dw{font-style:normal;font-size:10px;color:var(--muted);font-weight:700}
+.mdt-st{color:#D9A227;font-size:11px;letter-spacing:-1px}
+.mdt-sp{color:#B8741A}
+.mdt-tabs{position:sticky;top:0;z-index:3;display:grid;grid-template-columns:repeat(4,1fr);gap:3px;background:rgba(255,255,255,.97);backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:14px;padding:4px;margin:12px 0 10px}
+.mdt-tab{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:44px;padding:5px 2px;border-radius:10px;color:var(--ink2);font-weight:800;line-height:1.1;overflow:hidden}
+.mdt-tab .mdt-ico{font-size:15px;line-height:1}
+.mdt-tab .mdt-tl{display:block;font-size:10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.mdt-tab.on{background:var(--teal-soft);color:var(--teal-deep);box-shadow:inset 0 0 0 1px var(--teal-line)}
+.mdt-pane{display:none}
+.mdt-pane.on{display:block;animation:mdtfade .18s ease-out}
+@keyframes mdtfade{from{opacity:.55;transform:translateY(3px)}to{opacity:1;transform:none}}
+.mdt-points{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin:0 0 10px}
+.mdt-ph{font-size:11px;font-weight:800;color:var(--teal-deep)}
+.mdt-pt{font-size:11px;font-weight:700;color:var(--teal-deep);background:var(--teal-soft);border-radius:999px;padding:3px 9px}
+.mdt-day{border:1px solid var(--line);border-radius:16px;overflow:hidden;margin:0 0 10px;background:#fff}
+.mdt-dh{display:flex;align-items:center;gap:8px;padding:10px 12px 8px;background:linear-gradient(180deg,#F4FBFA,#fff)}
+.mdt-badge{flex:none;background:linear-gradient(135deg,#12B7B0,#06807D);color:#fff;font-size:11px;font-weight:900;padding:3px 9px;border-radius:999px;letter-spacing:.01em}
+.mdt-dt{min-width:0}
+.mdt-dt b{display:block;font-size:13px;letter-spacing:-.02em;line-height:1.35}
+.mdt-dt i{font-style:normal;font-size:10px;color:var(--muted);font-weight:700}
+.mdt-dsub{margin:0 12px 4px;font-size:11px;color:var(--muted);line-height:1.5}
+.mdt-blk{list-style:none;margin:0;padding:0 12px 4px}
+.mdt-blk li{display:flex;gap:8px;padding:6px 0;border-top:1px dashed #EDF6F4}
+.mdt-blk li:first-child{border-top:0}
+.mdt-bt{flex:none;width:40px;font-size:11px;font-weight:800;color:var(--teal-deep);padding-top:1px;font-variant-numeric:tabular-nums}
+.mdt-bt.dot{color:var(--teal);font-size:10px}
+.mdt-bx{min-width:0}
+.mdt-bx b{display:block;font-size:12px;letter-spacing:-.01em}
+.mdt-bx p{margin:1px 0 0;font-size:11.5px;color:var(--ink2);line-height:1.55;word-break:keep-all}
+.mdt-bar{display:flex;flex-wrap:wrap;gap:4px;padding:7px 12px 9px;background:#FAFEFD;border-top:1px solid var(--line);font-size:10px}
+.mdt-mc{display:inline-flex;gap:2px;background:#fff;border:1px solid var(--teal-line);border-radius:8px;padding:2px 4px}
+.mdt-mc i{display:inline-flex;align-items:center;gap:2px;font-style:normal;color:#B4C8C6;padding:0 2px}
+.mdt-mc i.on{color:var(--ink2);font-weight:700}
+.mdt-mc i b{font-size:9px;font-weight:800;color:#fff;background:var(--teal);border-radius:4px;padding:0 3px;line-height:1.6}
+.mdt-mc i:not(.on) b{background:#CFDDDB}
+.mdt-sc,.mdt-mv{display:inline-flex;align-items:center;gap:3px;background:#fff;border:1px solid var(--teal-line);border-radius:8px;padding:2px 7px;color:var(--ink2);font-weight:700}
+.mdt-sc i{font-style:normal;color:var(--muted);font-weight:600}
+.mdt-hg{display:grid;gap:8px}
+.mdt-hcard{border:1px solid var(--line);border-radius:14px;padding:11px 12px;background:#fff}
+.mdt-hh{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-bottom:6px}
+.mdt-hh b{font-size:13px;letter-spacing:-.02em}
+.mdt-hgr{font-size:10px;font-weight:800;color:#9A6B10;background:#FFF6E3;border:1px solid #F5E3BC;border-radius:999px;padding:2px 8px}
+.mdt-hn{font-size:10px;color:var(--muted);font-weight:700}
+.mdt-hr{display:flex;gap:8px;font-size:11.5px;margin:3px 0;color:var(--ink2)}
+.mdt-k2{flex:none;width:48px;color:var(--muted);font-weight:800;font-size:10px;padding-top:2px}
+.mdt-am{display:flex;flex-wrap:wrap;gap:4px}
+.mdt-am i{font-style:normal;background:#F4FBFA;border:1px solid var(--teal-line);border-radius:6px;padding:1px 6px;font-size:10px;font-weight:700;color:var(--ink2)}
+.mdt-hnote{font-size:10.5px;color:var(--muted);margin:6px 0 0;line-height:1.5}
+.mdt-note{font-size:10.5px;color:var(--muted);line-height:1.6;margin:8px 0 0}
+.mdt-empty{font-size:11.5px;color:var(--muted);padding:8px 0}
+.mdt-mt-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.mdt-mt{width:100%;border-collapse:collapse;font-size:11.5px;min-width:280px;table-layout:fixed}
+.mdt-mt th:first-child,.mdt-mt td:first-child{width:38px}
+.mdt-mt th{font-size:10px;color:var(--teal-deep);font-weight:800;text-align:left;padding:6px 4px;border-bottom:1px solid var(--teal-line);white-space:nowrap}
+.mdt-mt td{padding:6px 4px;border-bottom:1px solid #EDF6F4;vertical-align:top;color:var(--ink2)}
+.mdt-mt td.d{width:44px}
+.mdt-mt td.d b{font-size:12px;color:var(--ink)}
+.mdt-mt td.d i{display:block;font-style:normal;font-size:9.5px;color:var(--muted)}
+.mdt-mno{color:#C9D9D7}
+.mdt-spec{margin:10px 0 0}
+.mdt-spc{background:#FFFBF2;border:1px solid #F6E6C4;border-radius:10px;padding:7px 10px;margin:5px 0}
+.mdt-spc b{display:block;font-size:12px;color:#7A5310}
+.mdt-spc small{font-size:11px;color:#8C7040;line-height:1.5;display:block;margin-top:1px}
+.mdt-cmp{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+.mdt-icol{border:1px solid var(--line);border-radius:14px;padding:9px 10px;background:#fff;min-width:0}
+.mdt-icol.inc{background:#F6FCFB;border-color:var(--teal-line)}
+.mdt-icol.exc{background:#FFF8F6;border-color:#F6DCD6}
+.mdt-icol h5{margin:0 0 6px;font-size:11px;letter-spacing:-.01em}
+.mdt-icol ul{list-style:none;margin:0;padding:0}
+.mdt-icol li{position:relative;padding-left:10px;font-size:10.5px;line-height:1.5;margin:3px 0;color:var(--ink2);word-break:keep-all}
+.mdt-icol li:before{content:"";position:absolute;left:0;top:6px;width:4px;height:4px;border-radius:50%;background:var(--teal)}
+.mdt-icol.exc li:before{background:#D9826B}
+.mdt-icol li.mdt-none{color:var(--muted);padding-left:0}
+.mdt-icol li.mdt-none:before{content:none}
+.mdt-notes{margin-top:9px;border:1px solid var(--line);border-radius:14px;padding:9px 11px;background:#fff}
+.mdt-notes h5{margin:0 0 5px;font-size:11px}
+.mdt-notes ul{margin:0;padding-left:14px}
+.mdt-notes li{font-size:10.5px;color:var(--ink2);line-height:1.55;margin:3px 0;word-break:keep-all}
+[dir="rtl"] .mdt-mt th,[dir="rtl"] .mdt-mt td{text-align:right}
+[dir="rtl"] .mdt-icol li{padding-left:0;padding-right:10px}
+[dir="rtl"] .mdt-icol li:before{left:auto;right:0}
+@media (min-width:520px){.mdt-k{width:70px;font-size:11.5px}.mdt-tab .mdt-tl{font-size:11px}.mdt-icol li{font-size:11px}}
+/* 인쇄·PDF — 네 탭을 모두 펼칩니다 */
+@media print{
+  .mdt-tabs{display:none!important}
+  .mdt-pane{display:block!important;break-inside:auto}
+  .mdt-sum{background:none!important}
+  .mdt-day,.mdt-hcard,.mdt-icol{break-inside:avoid}
+}
+</style>
 <script>
 /* ============================================================================
    맨투맨코리아 B2C — 2026-12-02
@@ -2862,6 +2967,15 @@ function ovGuideBtn(p) {
 function mmGuidePrint(code) {
   var p = findProduct(code);
   if (!p) return;
+  /* 2026-12-15 — 상세일정·호텔·식사·포함 네 탭을 모두 담은 인쇄물 */
+  if (window.MMDetail) {
+    var doc = MMDetail.printDoc(p, lang);
+    var win = window.open('', '_blank');
+    if (!win) { toast(lang === 'ko' ? '팝업이 차단되었습니다. 브라우저 설정에서 허용해 주세요.' : 'Pop-up blocked — allow pop-ups to save the guide.'); return; }
+    win.document.open(); win.document.write(doc); win.document.close();
+    setTimeout(function () { try { win.focus(); win.print(); } catch (e) {} }, 500);
+    return;
+  }
   var ko = lang === 'ko';
   var name = ko ? p.ko : (p.en || p.ko);
   var rows = (p.meet || []).map(function (m) {
@@ -2985,6 +3099,8 @@ function openProduct(code) {
     (isDomestic(p) ? '' : '<div class="cq-cta"><button class="btn btn-light btn-full" data-act="custom" data-code="' + esc(p.code) + '">이대로 맞춤 견적받기</button>' +
       '<p class="note" style="margin-top:6px">상품명·지역·기본 조건이 그대로 채워집니다. 필요한 것만 바꿔 견적을 받아 보세요.</p></div>') +
     (function () {
+      /* 2026-12-15 — 상세일정·호텔·식사·포함 4탭 (mm-detail.js). 없으면 기존 목록으로 */
+      if (window.MMDetail) return '<h4 class="s" style="margin-top:16px">' + (lang === 'en' ? 'Trip details' : '상품 상세') + '</h4>' + MMDetail.html(p, lang);
       var itin = (lang !== 'ko' && p.itEn && p.itEn.length) ? p.itEn : p.it;
       return (itin && itin.length ? '<h4 class="s">일정</h4><ul class="list">' + itin.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>' : '');
     })() +

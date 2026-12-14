@@ -6,7 +6,7 @@
   https://mantomankorea.com/rights.html
 */
 /* 맨투맨코리아 PWA 서비스워커 — 셸은 캐시, HTML은 네트워크 우선 */
-var CACHE = 'mantoman-v27';   /* 2026-12-14 v27 — Mtalk 신고·차단(안전 관리) · 사유 선택 신고 접수 · 차단 목록 */
+var CACHE = 'mantoman-v28';   /* 2026-12-14 v28 — Mtalk 신고·차단(안전 관리) */
 var SHELL = [
   './', './index.html', './manifest.json',
   './images/logo-mark.png', './images/mantoman-logo.png', './images/logo-mark-96.png',

@@ -6,7 +6,7 @@
   https://mantomankorea.com/rights.html
 */
 /* 맨투맨코리아 PWA 서비스워커 — 셸은 캐시, HTML은 네트워크 우선 */
-var CACHE = 'mantoman-v29';   /* 2026-12-15 v29 — 위챗 중국어 진입(/zh.html)·?lang=zh */
+var CACHE = 'mantoman-v30';   /* 2026-12-15 v30 — 외국인 생활관 12대 서비스(뷰티·교통·면세) */
 var SHELL = [
   './', './index.html', './zh.html', './manifest.json',
   './images/logo-mark.png', './images/mantoman-logo.png', './images/logo-mark-96.png',

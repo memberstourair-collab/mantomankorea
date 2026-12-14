@@ -6,7 +6,7 @@
   https://mantomankorea.com/rights.html
 */
 /* 맨투맨코리아 PWA 서비스워커 — 셸은 캐시, HTML은 네트워크 우선 */
-var CACHE = 'mantoman-v25';   /* 2026-12-14 v25 — 무이산 전세기 특가(MTA-OB-WYS4) 상품·사진 추가 */
+var CACHE = 'mantoman-v26';   /* 2026-12-14 v26 — 전용 메신저 표기를 Mtalk (엠톡)로 통일 · 브랜드 그룹 5번째 카드 · about 정의 */
 var SHELL = [
   './', './index.html', './manifest.json',
   './images/logo-mark.png', './images/mantoman-logo.png', './images/logo-mark-96.png',

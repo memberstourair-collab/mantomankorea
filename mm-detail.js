@@ -164,27 +164,40 @@
     out.push(buf);
     return out.map(function (x) { return x.trim(); }).filter(Boolean);
   }
+  /* 「조식 호텔식 · 중식 현지식 …」 — 조각 단위로 보고 식사 조각을 그대로 가져옵니다 */
   function mealsOf(text) {
-    var t = String(text), out = { b: '', l: '', d: '' };
-    if (/조식|아침|호텔식|breakfast/i.test(t)) out.b = '';
-    var mb = /(?:조식|아침|호텔식|breakfast)[^·,;]{0,14}/i.exec(t);
-    var ml = /(?:중식|점심|런치|lunch)[^·,;]{0,14}/i.exec(t);
-    var md = /(?:석식|저녁|만찬|dinner)[^·,;]{0,14}/i.exec(t);
-    if (mb) out.b = mb[0].trim();
-    if (ml) out.l = ml[0].trim();
-    if (md) out.d = md[0].trim();
+    var out = { b: '', l: '', d: '' };
+    splitItems(text).forEach(function (seg) {
+      var v = String(seg).replace(/^\d{1,2}\s*:\s*\d{2}\s*/, '').trim();
+      if (!out.b && /(조식|아침|breakfast)/i.test(v)) { out.b = v; return; }
+      if (!out.l && /(중식|점심|런치|lunch)/i.test(v)) { out.l = v; return; }
+      if (!out.d && /(석식|저녁|만찬|dinner)/i.test(v)) { out.d = v; }
+    });
     return out;
+  }
+  /* 표시할 때는 「점심 」 같은 머리말을 떼고 내용만 */
+  function mealVal(v) {
+    return String(v || '').replace(/^(조식|아침|호텔식|중식|점심|런치|석식|저녁|만찬|breakfast|lunch|dinner)\s*(of\s*)?/i, '').trim();
   }
   function hotelOf(text, lang) {
     var t = String(text), m = null;
     var re = lang === 'ko' ? RE_HOTEL_KO : RE_HOTEL_EN;
     re.lastIndex = 0;
     var last = null;
-    while ((m = re.exec(t)) !== null) last = m[1].trim();
+    while ((m = re.exec(t)) !== null) {
+      var cand = m[1].trim();
+      /* 「전용차량으로 호텔 이동」 같은 수식어는 호텔명이 아닙니다 */
+      if (/(으로|에서|까지|부터)\s/.test(cand) || /(이동|체크인|도착)\s*$/.test(cand)) continue;
+      last = cand;
+    }
     if (!last) {
       /* "○○호텔(준5성) 1박" 처럼 등급만 있거나, 영문 상품에 한글 호텔명이 섞인 경우까지 */
       var k = /([가-힣A-Za-z0-9()·\s]{2,26}?(?:호텔|리조트|콘도|료칸))/g, kk = null, klast = null;
-      while ((kk = k.exec(t)) !== null) klast = kk[1].trim();
+      while ((kk = k.exec(t)) !== null) {
+        var c2 = kk[1].trim();
+        if (/(으로|에서|까지|부터)\s/.test(c2) || /(이동|체크인|도착)\s*$/.test(c2)) continue;
+        klast = c2;
+      }
       last = klast;
     }
     if (!last) return null;
@@ -511,9 +524,9 @@
     var mm = d.meals || {};
     if (mm.b || mm.l || mm.d) {
       bits.push('<span class="mdt-mc">' +
-        '<i class="' + (mm.b ? 'on' : '') + '"><b>' + L('brk', lang) + '</b>' + esc(mm.b || '—') + '</i>' +
-        '<i class="' + (mm.l ? 'on' : '') + '"><b>' + L('lun', lang) + '</b>' + esc(mm.l || '—') + '</i>' +
-        '<i class="' + (mm.d ? 'on' : '') + '"><b>' + L('din', lang) + '</b>' + esc(mm.d || '—') + '</i></span>');
+        '<i class="' + (mm.b ? 'on' : '') + '"><b>' + L('brk', lang) + '</b>' + esc(mealVal(mm.b) || '—') + '</i>' +
+        '<i class="' + (mm.l ? 'on' : '') + '"><b>' + L('lun', lang) + '</b>' + esc(mealVal(mm.l) || '—') + '</i>' +
+        '<i class="' + (mm.d ? 'on' : '') + '"><b>' + L('din', lang) + '</b>' + esc(mealVal(mm.d) || '—') + '</i></span>');
     }
     if (d.stay && d.stay.name) {
       bits.push('<span class="mdt-sc">🏨 ' + esc(d.stay.name) + (d.stay.grade ? ' <i>' + esc(d.stay.grade) + '</i>' : '') + '</span>');
@@ -564,7 +577,7 @@
     return h;
   }
 
-  function mealCell(v) { return v ? '<span class="mdt-mok">' + esc(v) + '</span>' : '<span class="mdt-mno">—</span>'; }
+  function mealCell(v) { return v ? '<span class="mdt-mok">' + esc(mealVal(v) || v) + '</span>' : '<span class="mdt-mno">—</span>'; }
   var lang0 = 'ko';
 
   function paneMeal(m, lang) {
@@ -685,7 +698,7 @@
 
     var mealHtml = '<table><thead><tr><th>' + L('day', lang) + '</th><th>' + L('brkFull', lang) + '</th><th>' + L('lunFull', lang) + '</th><th>' + L('dinFull', lang) + '</th></tr></thead><tbody>' +
       m.days.map(function (d) {
-        return '<tr><td><b>' + d.n + '</b></td><td>' + esc(d.meals.b || '-') + '</td><td>' + esc(d.meals.l || '-') + '</td><td>' + esc(d.meals.d || '-') + '</td></tr>';
+        return '<tr><td><b>' + d.n + '</b></td><td>' + esc(mealVal(d.meals.b) || '-') + '</td><td>' + esc(mealVal(d.meals.l) || '-') + '</td><td>' + esc(mealVal(d.meals.d) || '-') + '</td></tr>';
       }).join('') + '</tbody></table>' +
       (m.specials.length ? '<p style="font-size:11.5px;margin:6px 0 0"><b>' + L('specialT', lang) + '</b> ' +
         m.specials.map(function (s) { return esc(s.name); }).join(' · ') + '</p>' : '') +

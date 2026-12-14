@@ -6,7 +6,7 @@
   https://mantomankorea.com/rights.html
 */
 /* 맨투맨코리아 PWA 서비스워커 — 셸은 캐시, HTML은 네트워크 우선 */
-var CACHE = 'mantoman-v24';   /* 2026-12-14 v24 — 관광사업자(종합여행업) 등록번호 제2024-000075호 반영: index 푸터·terms·privacy·rights·credits·app + 13개 국어 사전 */
+var CACHE = 'mantoman-v25';   /* 2026-12-14 v25 — 무이산 전세기 특가(MTA-OB-WYS4) 상품·사진 추가 */
 var SHELL = [
   './', './index.html', './manifest.json',
   './images/logo-mark.png', './images/mantoman-logo.png', './images/logo-mark-96.png',

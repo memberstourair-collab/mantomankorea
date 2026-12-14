@@ -225,10 +225,16 @@
       /* 「제목 — 오전 · 오후 · 저녁」 형태만 블록으로 나눕니다.
          구분자가 없는 한 줄 일정은 제목만 두고, 같은 말이 블록으로 되풀이되지 않게 합니다. */
       var items = rest ? splitItems(rest) : [];
-      /* 「A → B · C …」처럼 이동 화살표가 있으면 첫 조각을 일차 제목으로 */
-      if (!rest && s.indexOf('→') >= 0) {
-        var seg = splitItems(s);
-        if (seg.length > 1) { title = seg[0]; items = seg.slice(1); }
+      /* 구분자가 없는 한 줄은 「,」를 먼저 보고(제목, 그 뒤 일정) 없으면 「→」 기준으로 나눕니다 */
+      if (!rest) {
+        var c1 = s.indexOf(',');
+        if (c1 > 0) {
+          title = s.slice(0, c1).trim();
+          items = splitItems(s.slice(c1 + 1));
+        } else if (s.indexOf('→') >= 0) {
+          var seg = splitItems(s);
+          if (seg.length > 1) { title = seg[0]; items = seg.slice(1); }
+        }
       }
       var blocks = [];
       var pendingTime = '';

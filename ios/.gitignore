@@ -1,0 +1,8 @@
+build/
+*.xcarchive
+AuthKey*.p8
+*.p8
+DerivedData/
+*.xcodeproj
+!MantomanKorea.xcodeproj
+.DS_Store

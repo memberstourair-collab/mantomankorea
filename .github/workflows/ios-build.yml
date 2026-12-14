@@ -42,13 +42,17 @@ jobs:
           ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
         run: |
           set -euo pipefail
-          if [ -z "${ASC_KEY_P8:-}" ]; then
-            echo "::error::ASC_KEY_P8 secret is missing"
-            exit 1
-          fi
-          mkdir -p "$HOME/.appstoreconnect/private_keys"
-          printf '%s' "$ASC_KEY_P8" > "$HOME/.appstoreconnect/private_keys/AuthKey_${ASC_KEY_ID}.p8"
-          chmod 600 "$HOME/.appstoreconnect/private_keys/AuthKey_${ASC_KEY_ID}.p8"
+          python3 - <<'PY'
+          import os, pathlib
+          raw = os.environ.get("ASC_KEY_P8", "")
+          if not raw:
+              raise SystemExit("ASC_KEY_P8 secret is missing")
+          key = raw.replace("\\n", "\n").replace("\r", "").strip().strip('"').strip() + "\n"
+          p = pathlib.Path(os.environ["HOME"]) / ".appstoreconnect" / "private_keys" / f"AuthKey_{os.environ['ASC_KEY_ID']}.p8"
+          p.parent.mkdir(parents=True, exist_ok=True)
+          p.write_text(key)
+          print(f"Key written to {p} ({p.stat().st_size} bytes)")
+          PY
           cp "$HOME/.appstoreconnect/private_keys/AuthKey_${ASC_KEY_ID}.p8" ios/AuthKey.p8
 
       - name: Generate Xcode project

@@ -62,7 +62,7 @@ window.MM_DT = {
           { t: '19:00', text: { ko: '동관가(东关街) 야간 산책 — 1,200m 옛 거리, 간식 · 기념품', en: 'Dongguan Street at night — 1,200 m of old shops, snacks and souvenirs' } },
           { t: '20:40', text: { ko: '호텔 복귀 · 휴식', en: 'Back to the hotel and rest' } }
         ],
-        meals: { b: { ko: '호텔식', en: 'Hotel' }, l: { ko: '회양채', en: 'Huaiyang' }, d: { ko: '볶음밥·사자두', en: 'Fried rice · lion’s head' } },
+        meals: { b: { ko: '호텔 뷔페', en: 'Hotel buffet' }, l: { ko: '회양채', en: 'Huaiyang' }, d: { ko: '볶음밥·사자두', en: 'Fried rice · lion’s head' } },
         stay: { name: { ko: '양저우 영빈관', en: 'Yangzhou State Guesthouse' }, grade: '5성', area: { ko: '수서호 인근', en: 'Near Slender West Lake' } }
       },
       {
@@ -100,7 +100,7 @@ window.MM_DT = {
           { t: '16:25', text: { ko: '9C6181 양저우 출발 — 약 2시간 5분', en: '9C6181 departs Yangzhou — about 2 h 5 min' } },
           { t: '19:30', text: { ko: '인천국제공항 도착 · 입국 수속 후 해산', en: 'Arrive Incheon, immigration, tour ends' } }
         ],
-        meals: { b: { ko: '호텔식', en: 'Hotel' }, l: { ko: '회양채', en: 'Huaiyang' }, d: '' },
+        meals: { b: { ko: '호텔 뷔페', en: 'Hotel buffet' }, l: { ko: '회양채', en: 'Huaiyang' }, d: '' },
         stay: null,
         move: '9C6181'
       }
@@ -179,7 +179,7 @@ window.MM_DT = {
           { t: '19:00', text: { ko: '동관가(东关街) 야간 산책 — 1,200m 옛 거리, 간식 · 기념품', en: 'Dongguan Street at night — 1,200 m of old shops, snacks and souvenirs' } },
           { t: '20:40', text: { ko: '호텔 복귀 · 휴식', en: 'Back to the hotel and rest' } }
         ],
-        meals: { b: { ko: '호텔식', en: 'Hotel' }, l: { ko: '회양채', en: 'Huaiyang' }, d: { ko: '볶음밥·사자두', en: 'Fried rice · lion’s head' } },
+        meals: { b: { ko: '호텔 뷔페', en: 'Hotel buffet' }, l: { ko: '회양채', en: 'Huaiyang' }, d: { ko: '볶음밥·사자두', en: 'Fried rice · lion’s head' } },
         stay: { name: { ko: '양저우 영빈관', en: 'Yangzhou State Guesthouse' }, grade: '5성', area: { ko: '수서호 인근', en: 'Near Slender West Lake' } }
       },
       {
@@ -218,7 +218,7 @@ window.MM_DT = {
           { t: '17:30', text: { ko: '호텔 복귀 · 휴식 (희망 시 온천 이용)', en: 'Back to the hotel and rest (hot spring optional)' } },
           { t: '18:40', text: { ko: '석식 — 송별 만찬 (회양채 코스)', en: 'Farewell dinner — Huaiyang courses' } }
         ],
-        meals: { b: { ko: '호텔식', en: 'Hotel' }, l: { ko: '진장 향토식', en: 'Zhenjiang local' }, d: { ko: '송별 만찬', en: 'Farewell dinner' } },
+        meals: { b: { ko: '호텔 뷔페', en: 'Hotel buffet' }, l: { ko: '진장 향토식', en: 'Zhenjiang local' }, d: { ko: '송별 만찬', en: 'Farewell dinner' } },
         stay: { name: { ko: '양저우 영빈관', en: 'Yangzhou State Guesthouse' }, grade: '5성', area: { ko: '수서호 인근', en: 'Near Slender West Lake' } }
       },
       {
@@ -236,7 +236,7 @@ window.MM_DT = {
           { t: '16:25', text: { ko: '9C6181 양저우 출발 — 약 2시간 5분', en: '9C6181 departs Yangzhou — about 2 h 5 min' } },
           { t: '19:30', text: { ko: '인천국제공항 도착 · 입국 수속 후 해산', en: 'Arrive Incheon, immigration, tour ends' } }
         ],
-        meals: { b: { ko: '호텔식', en: 'Hotel' }, l: { ko: '회양채', en: 'Huaiyang' }, d: '' },
+        meals: { b: { ko: '호텔 뷔페', en: 'Hotel buffet' }, l: { ko: '회양채', en: 'Huaiyang' }, d: '' },
         stay: null,
         move: '9C6181'
       }

@@ -6,7 +6,7 @@
   https://mantomankorea.com/rights.html
 */
 /* 맨투맨코리아 PWA 서비스워커 — 셸은 캐시, HTML은 네트워크 우선 */
-var CACHE = 'mantoman-v31';   /* 2026-12-15 v31 — 상품 상세 4탭(일정·호텔·식사·포함) + 양저우 2종 */
+var CACHE = 'mantoman-v32';   /* 2026-12-15 v32 — 양저우 2종 고객용 PDF 기준 정렬(대운하박물관 3일차·춘추항공 LCC 기내식 미포함) */
 var SHELL = [
   './', './index.html', './zh.html', './manifest.json',
   './images/logo-mark.png', './images/mantoman-logo.png', './images/logo-mark-96.png',

@@ -2,6 +2,7 @@
   중국 상품 — 장시성 3종 (MTA-OB-WXG4 · LSN4 · JXC6, 2026-12-12) + 양저우 2종 (YZ3 · YZ4, 2026-12-15).
   · 망선곡(상라오)·삼청산 3박4일 / 여산(루산)·미려별장·난창 3박4일 / 장시성 완전일주 5박6일
   · 양저우 3박4일(일 출발) · 4박5일(수 출발) — 춘추항공 9C6182/9C6181 직항 스케줄 그대로
+  · 2026-12-15 정렬: 고객용 PDF 기준 — 대운하박물관 월요일 휴관(3일차 배치) · 춘추항공 LCC 기내식·위탁수하물 미포함
   · 항공 포함 상품 · 상품가 null(파트너 입력 예정) · 최소 4명 출발
   · 이 파일은 서버(products)가 안 열리는 기기에서도 해외 목록에 남도록 하는 정적 대체본입니다.
   · 서버 값이 있으면 index.html 의 loadProducts 가 같은 code 의 서버 값으로 덮어씁니다.
@@ -25,39 +26,61 @@ window.MM_CN = [
   "min": 4,
   "priv": true,
   "three": false,
-  "sum": "춘추항공 직항으로 인천에서 1시간 10분이면 양저우입니다. 일요일 밤에 도착해 3박을 머무르며 수서호 유람선과 오정교·백탑, 감진 기념당이 있는 대명사, 2,500년 대운하를 담은 중국대운하박물관, 1,200m 옛 거리 동관가를 돕니다. 사흘째는 푸춘차사 딤섬 조차로 아침을 열고 청대 정원 개원과 하원, 피시가 골목을 걷고 전신 마사지 90분으로 쉬며, 마지막 날 천녕사를 보고 16:25편으로 돌아옵니다. 왕복 항공과 3박 숙박, 전용차량, 한국어 가이드, 일정표 기재 식사, 입장료와 마사지가 포함됩니다.",
-  "sumEn": "A Spring Airlines nonstop puts Yangzhou one hour ten minutes from Incheon. Arriving Sunday night, you stay three nights and visit the Slender West Lake cruise with the Five Pavilion Bridge and White Pagoda, Daming Temple with the Jianzhen Memorial Hall, the China Grand Canal Museum, and the 1,200 m Dongguan old street. Day three opens with dim sum tea at Fuchun, then the Qing gardens of Ge and He, the Pishi Street lanes and a 90-minute massage; the last morning visits Tianning Temple before the 16:25 flight home. Return flights, three nights, a private vehicle, Korean-speaking guide, listed meals, admissions and the massage are included.",
+  "sum": "춘추항공 직항으로 인천에서 2시간 10분이면 양저우입니다. 일요일 밤에 도착해 3박을 머무르며, 둘째 날(월)은 수서호 유람선과 오정교·백탑·소금산·24교, 평산당·감진기념당이 있는 대명사, 송협성 수변 산책, 동관가 야간 산책으로 채웁니다. 셋째 날(화)은 야춘다사 조차로 아침을 열고 개원과 하원, 중국대운하박물관, 싼완, 피시가를 거쳐 전신·발 마사지 60분으로 쉽니다. 대운하박물관이 월요일 휴관이라 3일차로 옮겨 동선을 줄였습니다. 마지막 날 천녕사와 양저우박물관을 보고 16:25편으로 돌아옵니다. 왕복 항공과 3박 숙박(조식 포함), 전용차량, 한국어 인솔과 현지 가이드, 일정표 기재 식사, 입장료, 여행자보험이 포함됩니다. 춘추항공은 LCC라 기내식과 위탁 수하물은 포함되지 않습니다.",
+  "sumEn": "A Spring Airlines nonstop puts Yangzhou 2 hours 10 minutes from Incheon. Arriving Sunday night, you stay three nights: day two takes the Slender West Lake cruise with the Five Pavilion Bridge, White Pagoda and 24 Bridge, Daming Temple with the Pingshan Hall and Jianzhen Memorial, a waterside walk at Songjia City and Dongguan Street at night. Day three opens with a Yaochun tea-house breakfast, then Ge and He gardens, the China Grand Canal Museum (moved to this day because it closes on Mondays), Sanwan and Pishi Street, closing with a 60-minute massage. The last morning visits Tianning Temple and the Yangzhou Museum before the 16:25 flight. Flights, three nights with breakfast, a private vehicle, a Korean-speaking guide, the listed meals, admissions and travel insurance are included; as a low-cost carrier, Spring Airlines does not include in-flight meals or checked baggage.",
   "it": [
-   "1일차 일요일 인천 → 양저우 — 20:30 인천 출발 9C6182 · 21:40 양저우(YYT) 도착 · 전용차량으로 호텔 이동(약 40분) · 기내식 · 양저우 시내 준5성 호텔 1박",
-   "2일차 수서호 · 대명사 · 중국대운하박물관 · 동관가 — 호텔 조식 · 수서호 유람선(오정교·백탑·서춘대) · 점심 양저우 볶음밥 · 대명사 감진 기념당 · 대운하박물관 · 동관가 야경과 자유 저녁 · 양저우 시내 준5성 호텔 1박",
-   "3일차 딤섬 조차 · 개원 · 하원 · 피시가 — 푸춘차사 딤섬 조차 · 개원 사계절 가산 · 점심 사자두 정식 · 하원 1,500m 회랑 · 피시가 산책 · 전신 마사지 90분 · 저녁 현지식 · 양저우 시내 준5성 호텔 1박",
-   "4일차 천녕사 · 양저우 → 인천 — 호텔 조식 · 천녕사 · 점심 현지식 · 16:25 양저우 출발 9C6181 · 19:30 인천 도착"
+   "1일차 일요일 인천 → 양저우 — 17:20 인천공항 제1여객터미널 집결·단체 수속 · 20:30 인천 출발 9C6182 · 21:40 양저우 태주공항(YYT) 도착 · 22:30 전용차량으로 호텔 이동(42km·45분) · 23:20 체크인 · 식사 미포함(기내식·위탁수하물 별도) · 양저우 영빈관 1박",
+   "2일차 월요일 수서호 · 대명사 · 송협성 · 동관가 — 호텔 조식 · 09:00 수서호 유람선(오정교·백탑·소금산·24교) · 11:30 대명사 평산당·감진기념당 · 중식 회양채 정식 · 14:10 송협성 수변 산책 · 석식 양저우 볶음밥·사자두 · 19:00 동관가 야간 산책 · 양저우 영빈관 1박",
+   "3일차 화요일 조차 · 개원 · 하원 · 대운하박물관 · 피시가 — 07:40 야춘다사 조차 · 09:10 개원 · 10:50 하원 · 중식 회양채 · 13:40 중국대운하박물관(무료·사전예약) · 16:10 싼완 풍경구 · 17:10 피시가·문창각 · 18:40 전신·발 마사지 60분(선택) · 석식 회양채 코스 · 양저우 영빈관 1박",
+   "4일차 수요일 천녕사 · 양저우박물관 · 양저우 → 인천 — 호텔 조식 · 09:00 천녕사·중국서예관 · 10:20 양저우박물관 · 중식 회양채 · 12:50 공항 이동 · 16:25 양저우 출발 9C6181 · 19:30 인천 도착"
   ],
   "itEn": [
-   "Day 1 Sun Incheon → Yangzhou — 20:30 depart Incheon on 9C6182 · 21:40 land at Yangzhou (YYT) · private car to the hotel (about 40 min) · meal on board · night at a near 5-star hotel in Yangzhou",
-   "Day 2 Slender West Lake · Daming Temple · Grand Canal Museum · Dongguan Street — hotel breakfast · lake cruise (Five Pavilion Bridge, White Pagoda, Xuchun Terrace) · lunch of Yangzhou fried rice · Daming Temple and the Jianzhen Memorial Hall · Grand Canal Museum · Dongguan Street at night with free dinner · night at a near 5-star hotel",
-   "Day 3 Dim sum tea · Ge Garden · He Garden · Pishi Street — dim sum breakfast at Fuchun tea house · Ge Garden’s four-season rockeries · lunch of lion’s head meatball · He Garden’s 1,500 m corridors · Pishi Street walk · 90-minute full-body massage · local dinner · night at a near 5-star hotel",
-   "Day 4 Tianning Temple · Yangzhou → Incheon — hotel breakfast · Tianning Temple · local lunch · 16:25 depart Yangzhou on 9C6181 · 19:30 arrive Incheon"
+   "Day 1 Sun Incheon → Yangzhou — 17:20 meet at Incheon Terminal 1 for group check-in · 20:30 depart Incheon on 9C6182 · 21:40 land at Yangzhou Taizhou (YYT) · 22:30 private car to the hotel (42 km, 45 min) · 23:20 check-in · no meals included (in-flight meal and checked baggage extra) · night at Yangzhou State Guesthouse",
+   "Day 2 Mon Slender West Lake · Daming Temple · Songjia City · Dongguan St. — hotel breakfast · 09:00 lake cruise (Five Pavilion Bridge, White Pagoda, Xiaojin Hill, 24 Bridge) · 11:30 Daming Temple, Pingshan Hall and Jianzhen Memorial · lunch of Huaiyang dishes · 14:10 waterside walk at Songjia City · dinner of Yangzhou fried rice and lion’s head · 19:00 Dongguan Street at night · night at Yangzhou State Guesthouse",
+   "Day 3 Tue Breakfast tea · Ge Garden · He Garden · Canal Museum · Pishi St. — 07:40 morning tea at Yaochun tea house · 09:10 Ge Garden · 10:50 He Garden · lunch of Huaiyang dishes · 13:40 China Grand Canal Museum (free, advance booking) · 16:10 Sanwan riverside park · 17:10 Pishi Street and Wenchang Pavilion · 18:40 60-minute massage (optional) · dinner of Huaiyang courses · night at Yangzhou State Guesthouse",
+   "Day 4 Wed Tianning Temple · Yangzhou Museum · Yangzhou → Incheon — hotel breakfast · 09:00 Tianning Temple and Chinese Calligraphy Museum · 10:20 Yangzhou Museum · lunch of Huaiyang dishes · 12:50 to the airport · 16:25 depart Yangzhou on 9C6181 · 19:30 arrive Incheon"
   ],
   "inc": [
-   "춘추항공 인천–양저우 직항 왕복 항공료(기내 수하물 7kg · 위탁 20kg)",
-   "양저우 시내 준5성 호텔 3박 (2인 1실 · 조식 포함)",
-   "전일정 전용 차량·기사",
-   "한국어 가이드",
-   "일정표 기재 식사 (딤섬 조차 · 양저우 볶음밥 · 사자두 정식 포함)",
-   "수서호 유람선 · 대명사 · 대운하박물관 · 개원 · 하원 · 천녕사 입장료",
-   "전신 마사지 90분",
-   "공항·호텔 송영"
+   "인천 ↔ 양저우 왕복 항공료 · 유류할증료 · 공항세",
+   "양저우 영빈관 5성 3박 (2인 1실 트윈 · 조식 포함)",
+   "전용버스 1대 · 일정 전일 (공항 송·영 포함)",
+   "한국어 인솔자 + 현지 가이드",
+   "일정표 기재 식사 (조차 · 중식 · 석식)",
+   "관광지 입장료 — 수서호 · 대명사 · 개원 · 하원",
+   "대운하박물관 단체 사전예약 대행",
+   "여행자보험 (국내 원 보험 기준)"
+  ],
+  "incEn": [
+   "Return air fare Incheon–Yangzhou, fuel surcharge and airport tax",
+   "3 nights at Yangzhou State Guesthouse (5-star, twin sharing, breakfast included)",
+   "Private coach for the whole itinerary (airport transfers included)",
+   "Korean-speaking tour leader plus local guide",
+   "Meals listed in the itinerary (breakfast tea, lunch, dinner)",
+   "Admissions — Slender West Lake, Daming Temple, Ge Garden, He Garden",
+   "Group advance booking for the China Grand Canal Museum",
+   "Travel insurance (Korean domestic insurer basis)"
   ],
   "exc": [
-   "일정표에 없는 식사(동관가·피시가 자유시간 등)",
-   "개인 경비·음료·쇼핑",
-   "여행자보험",
-   "가이드·기사 팁",
-   "비자·입국 수수료",
-   "1인실 사용 시 싱글차지"
+   "기내식 · 위탁 수하물 (춘추항공 별도 구매)",
+   "가이드 · 기사 팁",
+   "개인 경비 · 음료 · 주류",
+   "1인 1실 사용 시 싱글차지",
+   "자유시간 식사 · 쇼핑",
+   "전신 · 발 마사지 (선택 사항)",
+   "비자 발급 비용 (필요 시)",
+   "천재지변 · 결항에 따른 추가 비용"
   ],
-  "tags": ["#양저우", "#춘추항공직항", "#수서호", "#개원", "#딤섬조차"],
+  "excEn": [
+   "In-flight meals and checked baggage (purchased separately from Spring Airlines)",
+   "Guide and driver tips",
+   "Personal expenses, drinks and alcohol",
+   "Single supplement for sole use of a room",
+   "Meals and shopping during free time",
+   "Massage (optional)",
+   "Visa fees where required",
+   "Extra costs from natural disasters or cancelled flights"
+  ],
+  "tags": ["#양저우", "#춘추항공직항", "#수서호", "#개원", "#대운하박물관"],
   "dep": { "ko": "매주 일요일 출발 (춘추항공 9C6182 인천 20:30 / 9C6181 양저우 16:25) · 최소 4명", "en": "Every Sunday (Spring Airlines 9C6182 Incheon 20:30 / 9C6181 Yangzhou 16:25) · min. 4 travellers" },
   "city": { "ko": "양저우", "en": "Yangzhou" },
   "meet": [
@@ -85,39 +108,61 @@ window.MM_CN = [
   "min": 4,
   "priv": true,
   "three": false,
-  "sum": "수요일 밤에 도착해 4박을 머무르는 여유 있는 양저우 일정입니다. 수서호와 대명사, 중국대운하박물관, 동관가에 이어 딤섬 조차와 개원·하원·피시가·마사지까지 3박 일정을 그대로 담고, 토요일에는 차로 1시간 거리 진장으로 다녀와 장강 위 금산사와 당·송 나루터 서진도 고거리를 봅니다. 마지막 날 천녕사를 보고 16:25편으로 귀국합니다. 이동이 하루 적어 아이·어르신 동반 여행에 편합니다.",
-  "sumEn": "Arriving Wednesday night, this four-night version keeps Yangzhou at an easy pace. The lake, Daming Temple, the Grand Canal Museum and Dongguan Street come first, then the dim sum tea, the Ge and He gardens, Pishi Street and the massage. On Saturday it adds an hour’s drive to Zhenjiang for Jinshan Temple above the Yangtze and the Tang–Song ferry landing at Xijindu, and the last morning visits Tianning Temple before the 16:25 flight home. One less transfer day makes it easier with children or older parents.",
+  "sum": "수요일 밤에 도착해 4박을 머무르는 여유 있는 양저우 일정입니다. 둘째 날(목)은 수서호 유람선과 대명사, 송협성, 동관가 야간 산책, 셋째 날(금)은 야춘다사 조차와 개원·하원, 중국대운하박물관, 싼완, 피시가, 전신·발 마사지 60분으로 채웁니다. 토요일에는 차로 1시간 거리 진장으로 다녀와 장강 위 금산사와 중령천, 서진도 고거리를 보고 송별 만찬으로 하루를 닫습니다. 마지막 날 천녕사와 양저우박물관을 보고 16:25편으로 귀국합니다. 왕복 항공과 4박 숙박(조식 포함), 전용차량, 한국어 인솔과 현지 가이드, 일정표 기재 식사, 입장료, 여행자보험이 포함됩니다. 춘추항공은 LCC라 기내식과 위탁 수하물은 포함되지 않습니다.",
+  "sumEn": "Arriving Wednesday night, this four-night version keeps Yangzhou at an easy pace. Day two (Thu) covers the Slender West Lake cruise, Daming Temple, Songjia City and Dongguan Street at night; day three (Fri) brings the Yaochun tea-house breakfast, the Ge and He gardens, the China Grand Canal Museum, Sanwan, Pishi Street and a 60-minute massage. Saturday adds an hour’s drive to Zhenjiang for Jinshan Temple above the Yangtze, Zhongling Spring and the Xijindu old street, closing with a farewell dinner. The last morning visits Tianning Temple and the Yangzhou Museum before the 16:25 flight. Flights, four nights with breakfast, a private vehicle, a Korean-speaking guide, the listed meals, admissions and travel insurance are included; as a low-cost carrier, Spring Airlines does not include in-flight meals or checked baggage.",
   "it": [
-   "1일차 수요일 인천 → 양저우 — 20:30 인천 출발 9C6182 · 21:40 양저우(YYT) 도착 · 전용차량으로 호텔 이동 · 기내식 · 양저우 시내 준5성 호텔 1박",
-   "2일차 수서호 · 대명사 · 중국대운하박물관 · 동관가 — 호텔 조식 · 수서호 유람선(오정교·백탑) · 점심 양저우 볶음밥 · 대명사 · 대운하박물관 · 동관가 야경과 자유 저녁 · 양저우 시내 준5성 호텔 1박",
-   "3일차 딤섬 조차 · 개원 · 하원 · 피시가 — 푸춘차사 딤섬 조차 · 개원 · 점심 사자두 정식 · 하원 · 피시가 산책 · 전신 마사지 90분 · 저녁 현지식 · 양저우 시내 준5성 호텔 1박",
-   "4일차 진장 — 금산사 · 서진도 고거리 — 호텔 조식 · 진장 이동(약 1시간) · 금산사 · 점심 진장 식초 요리 · 서진도 고거리 · 양저우 복귀 후 자유 저녁 · 양저우 시내 준5성 호텔 1박",
-   "5일차 천녕사 · 양저우 → 인천 — 호텔 조식 · 천녕사 · 점심 현지식 · 16:25 양저우 출발 9C6181 · 19:30 인천 도착"
+   "1일차 수요일 인천 → 양저우 — 17:20 인천공항 제1여객터미널 집결·단체 수속 · 20:30 인천 출발 9C6182 · 21:40 양저우 태주공항(YYT) 도착 · 22:30 전용차량으로 호텔 이동(42km·45분) · 23:20 체크인 · 식사 미포함(기내식·위탁수하물 별도) · 양저우 영빈관 1박",
+   "2일차 목요일 수서호 · 대명사 · 송협성 · 동관가 — 호텔 조식 · 09:00 수서호 유람선(오정교·백탑·소금산·24교) · 11:30 대명사 평산당·감진기념당 · 중식 회양채 정식 · 14:10 송협성 수변 산책 · 석식 양저우 볶음밥·사자두 · 19:00 동관가 야간 산책 · 양저우 영빈관 1박",
+   "3일차 금요일 조차 · 개원 · 하원 · 대운하박물관 · 피시가 — 07:40 야춘다사 조차 · 09:10 개원 · 10:50 하원 · 중식 회양채 · 13:40 중국대운하박물관(무료·사전예약) · 16:10 싼완 풍경구 · 17:10 피시가·문창각 · 18:40 전신·발 마사지 60분(선택) · 석식 회양채 코스 · 양저우 영빈관 1박",
+   "4일차 토요일 진장 근교 — 금산사 · 중령천 · 서진도 — 호텔 조식 · 08:30 진장으로 이동(약 1시간) · 09:40 금산사·강천선사 · 11:30 중령천 · 중식 진장 향토식 · 13:40 서진도 고거리 · 16:20 양저우 복귀 · 석식 송별 만찬 · 양저우 영빈관 1박",
+   "5일차 일요일 천녕사 · 양저우박물관 · 양저우 → 인천 — 호텔 조식 · 09:00 천녕사·중국서예관 · 10:20 양저우박물관 · 중식 회양채 · 12:50 공항 이동 · 16:25 양저우 출발 9C6181 · 19:30 인천 도착"
   ],
   "itEn": [
-   "Day 1 Wed Incheon → Yangzhou — 20:30 depart Incheon on 9C6182 · 21:40 land at YYT · private car to the hotel · meal on board · night at a near 5-star hotel",
-   "Day 2 Slender West Lake · Daming Temple · Grand Canal Museum · Dongguan Street — hotel breakfast · lake cruise (Five Pavilion Bridge, White Pagoda) · Yangzhou fried rice lunch · Daming Temple · Grand Canal Museum · Dongguan Street at night, free dinner · night at a near 5-star hotel",
-   "Day 3 Dim sum tea · Ge Garden · He Garden · Pishi Street — Fuchun dim sum breakfast · Ge Garden · lion’s head lunch · He Garden · Pishi Street walk · 90-minute massage · local dinner · night at a near 5-star hotel",
-   "Day 4 Zhenjiang — Jinshan Temple · Xijindu old street — hotel breakfast · drive to Zhenjiang (1 hour) · Jinshan Temple · lunch of Zhenjiang vinegar dishes · Xijindu old street · back to Yangzhou, free dinner · night at a near 5-star hotel",
-   "Day 5 Tianning Temple · Yangzhou → Incheon — hotel breakfast · Tianning Temple · local lunch · 16:25 depart Yangzhou on 9C6181 · 19:30 arrive Incheon"
+   "Day 1 Wed Incheon → Yangzhou — 17:20 meet at Incheon Terminal 1 for group check-in · 20:30 depart Incheon on 9C6182 · 21:40 land at YYT · 22:30 private car to the hotel (42 km, 45 min) · 23:20 check-in · no meals included (in-flight meal and checked baggage extra) · night at Yangzhou State Guesthouse",
+   "Day 2 Thu Slender West Lake · Daming Temple · Songjia City · Dongguan St. — hotel breakfast · 09:00 lake cruise (Five Pavilion Bridge, White Pagoda, Xiaojin Hill, 24 Bridge) · 11:30 Daming Temple, Pingshan Hall and Jianzhen Memorial · lunch of Huaiyang dishes · 14:10 waterside walk at Songjia City · dinner of Yangzhou fried rice and lion’s head · 19:00 Dongguan Street at night · night at Yangzhou State Guesthouse",
+   "Day 3 Fri Breakfast tea · Ge Garden · He Garden · Canal Museum · Pishi St. — 07:40 morning tea at Yaochun tea house · 09:10 Ge Garden · 10:50 He Garden · lunch of Huaiyang dishes · 13:40 China Grand Canal Museum (free, advance booking) · 16:10 Sanwan riverside park · 17:10 Pishi Street and Wenchang Pavilion · 18:40 60-minute massage (optional) · dinner of Huaiyang courses · night at Yangzhou State Guesthouse",
+   "Day 4 Sat Zhenjiang — Jinshan Temple · Zhongling Spring · Xijindu — hotel breakfast · 08:30 drive to Zhenjiang (1 hour) · 09:40 Jinshan Temple (Jiangtian Temple) · 11:30 Zhongling Spring · lunch of Zhenjiang local dishes · 13:40 Xijindu old street · 16:20 back to Yangzhou · farewell dinner · night at Yangzhou State Guesthouse",
+   "Day 5 Sun Tianning Temple · Yangzhou Museum · Yangzhou → Incheon — hotel breakfast · 09:00 Tianning Temple and Chinese Calligraphy Museum · 10:20 Yangzhou Museum · lunch of Huaiyang dishes · 12:50 to the airport · 16:25 depart Yangzhou on 9C6181 · 19:30 arrive Incheon"
   ],
   "inc": [
-   "춘추항공 인천–양저우 직항 왕복 항공료(기내 수하물 7kg · 위탁 20kg)",
-   "양저우 시내 준5성 호텔 4박 (2인 1실 · 조식 포함)",
-   "전일정 전용 차량·기사 (진장 왕복 포함)",
-   "한국어 가이드",
-   "일정표 기재 식사 (딤섬 조차 · 양저우 볶음밥 · 사자두 정식 포함)",
-   "수서호 유람선 · 대명사 · 대운하박물관 · 개원 · 하원 · 천녕사 · 진장 금산사 입장료",
-   "전신 마사지 90분",
-   "공항·호텔 송영"
+   "인천 ↔ 양저우 왕복 항공료 · 유류할증료 · 공항세",
+   "양저우 영빈관 5성 4박 (2인 1실 트윈 · 조식 포함)",
+   "전용버스 1대 · 일정 전일 (공항 송·영 · 진장 왕복 포함)",
+   "한국어 인솔자 + 현지 가이드",
+   "일정표 기재 식사 (조차 · 중식 · 석식 · 송별 만찬)",
+   "관광지 입장료 — 수서호 · 대명사 · 개원 · 하원 · 진장 금산사",
+   "대운하박물관 단체 사전예약 대행",
+   "여행자보험 (국내 원 보험 기준)"
+  ],
+  "incEn": [
+   "Return air fare Incheon–Yangzhou, fuel surcharge and airport tax",
+   "4 nights at Yangzhou State Guesthouse (5-star, twin sharing, breakfast included)",
+   "Private coach for the whole itinerary (airport transfers and Zhenjiang day trip included)",
+   "Korean-speaking tour leader plus local guide",
+   "Meals listed in the itinerary (breakfast tea, lunch, dinner, farewell dinner)",
+   "Admissions — Slender West Lake, Daming Temple, Ge Garden, He Garden, Zhenjiang Jinshan Temple",
+   "Group advance booking for the China Grand Canal Museum",
+   "Travel insurance (Korean domestic insurer basis)"
   ],
   "exc": [
-   "일정표에 없는 식사(동관가·피시가·진장 자유시간 등)",
-   "개인 경비·음료·쇼핑",
-   "여행자보험",
-   "가이드·기사 팁",
-   "비자·입국 수수료",
-   "1인실 사용 시 싱글차지"
+   "기내식 · 위탁 수하물 (춘추항공 별도 구매)",
+   "가이드 · 기사 팁",
+   "개인 경비 · 음료 · 주류",
+   "1인 1실 사용 시 싱글차지",
+   "자유시간 식사 · 쇼핑",
+   "전신 · 발 마사지 (선택 사항)",
+   "비자 발급 비용 (필요 시)",
+   "천재지변 · 결항에 따른 추가 비용"
+  ],
+  "excEn": [
+   "In-flight meals and checked baggage (purchased separately from Spring Airlines)",
+   "Guide and driver tips",
+   "Personal expenses, drinks and alcohol",
+   "Single supplement for sole use of a room",
+   "Meals and shopping during free time",
+   "Massage (optional)",
+   "Visa fees where required",
+   "Extra costs from natural disasters or cancelled flights"
   ],
   "tags": ["#양저우", "#진장", "#춘추항공직항", "#수서호", "#금산사"],
   "dep": { "ko": "매주 수요일 출발 (춘추항공 9C6182 인천 20:30 / 9C6181 양저우 16:25) · 최소 4명", "en": "Every Wednesday (Spring Airlines 9C6182 Incheon 20:30 / 9C6181 Yangzhou 16:25) · min. 4 travellers" },

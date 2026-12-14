@@ -14,214 +14,256 @@
 window.MM_DT = {
 
   /* ======================================================================
-     1. 양저우 3박 4일 — 춘추항공(9C) 직항 · 일요일 출발 (신규 2026-12-15)
+     1. 양저우 3박 4일 — 춘추항공(9C) 직항 · 일요일 출발 (2026-12-15 PDF 기준 정렬)
      ====================================================================== */
   'MTA-OB-YZ3': {
-    hotelGrade: { ko: '준5성 · 4성', en: 'near 5-star · 4-star' },
+    hotelGrade: { ko: '5성', en: '5-star' },
     flight: [
       { no: '9C6182', dep: '20:30', arr: '21:40', from: { ko: '인천', en: 'Incheon' }, to: { ko: '양저우', en: 'Yangzhou' }, days: { ko: '일요일', en: 'Sunday' } },
       { no: '9C6181', dep: '16:25', arr: '19:30', from: { ko: '양저우', en: 'Yangzhou' }, to: { ko: '인천', en: 'Incheon' }, days: { ko: '수요일', en: 'Wednesday' } }
     ],
     points: [
       { ko: '춘추항공 인천–양저우 직항', en: 'Spring Airlines nonstop Incheon–Yangzhou' },
-      { ko: '수서호 유람선 · 오정교', en: 'Slender West Lake cruise & Five Pavilion Bridge' },
-      { ko: '중국 4대 정원 개원 · 하원', en: 'Ge Garden & He Garden' },
-      { ko: '푸춘 딤섬 조차', en: 'Fuchun dim-sum breakfast' },
-      { ko: '동관가 야경 · 피시가', en: 'Dongguan Street & Pishi Street' },
-      { ko: '전신 마사지 90분', en: '90-minute massage' }
+      { ko: '수서호 유람선 · 오정교·백탑', en: 'Slender West Lake cruise & Five Pavilion Bridge' },
+      { ko: '중국 4대 명원 개원 · 하원', en: 'Ge Garden & He Garden' },
+      { ko: '야춘다사 양저우 조차', en: 'Yaochun tea house Yangzhou breakfast tea' },
+      { ko: '중국대운하박물관 (월 휴관 · 3일차)', en: 'China Grand Canal Museum (closed Mon, day 3)' },
+      { ko: '전신 · 발 마사지 60분', en: '60-minute massage' }
     ],
     days: [
       {
         n: 1, dow: { ko: '일요일', en: 'Sun' },
         title: { ko: '인천 → 양저우', en: 'Incheon → Yangzhou' },
-        sub: { ko: '밤 비행으로 도착해 호텔에서 쉬는 첫날입니다.', en: 'An evening flight and straight to the hotel.' },
+        sub: { ko: '저녁 비행으로 도착해 호텔에서 쉬는 첫날입니다. 기내식과 위탁 수하물은 포함되지 않습니다.', en: 'An evening flight, then straight to the hotel. In-flight meals and checked baggage are not included.' },
         blocks: [
-          { t: '17:30', text: { ko: '인천공항 국제선 3층에서 미팅 후 수속 (담당자 안내)', en: 'Meet at Incheon Terminal 3F for check-in' } },
-          { t: '20:30', text: { ko: '9C6182편 인천 출발 — 기내식 제공', en: '9C6182 departs Incheon — meal on board' } },
-          { t: '21:40', text: { ko: '양저우 타이저우(YYT)공항 도착, 전용차량으로 호텔 이동 (약 40분)', en: 'Arrive Yangzhou Taizhou (YYT), 40 min by private car to the hotel' } }
+          { t: '17:20', text: { ko: '인천국제공항 제1여객터미널 출발층 집결 · 단체 탑승 수속', en: 'Meet at Incheon Terminal 1 departure floor for group check-in' } },
+          { t: '20:30', text: { ko: '9C6182 인천 출발 — 약 2시간 10분 (기내식 · 위탁수하물 별도)', en: '9C6182 departs Incheon — about 2 h 10 min (in-flight meal and checked baggage extra)' } },
+          { t: '21:40', text: { ko: '양저우 태주공항(YTY) 도착 · 입국 수속 · 현지 가이드 미팅', en: 'Arrive Yangzhou Taizhou (YYT), immigration, meet the local guide' } },
+          { t: '22:30', text: { ko: '전용차량으로 호텔 이동 — 약 42km / 45분', en: 'Private car to the hotel — about 42 km / 45 min' } },
+          { t: '23:20', text: { ko: '호텔 체크인 · 휴식 (간단 야식 제공)', en: 'Hotel check-in and rest (a light late-night snack is served)' } }
         ],
-        meals: { b: '', l: '', d: { ko: '기내식', en: 'In-flight meal' } },
-        stay: { name: { ko: '양저우 시내 호텔', en: 'Yangzhou city hotel' }, grade: '준5성', area: { ko: '수서호 인근', en: 'Near Slender West Lake' } },
+        meals: { b: '', l: '', d: '' },
+        stay: { name: { ko: '양저우 영빈관', en: 'Yangzhou State Guesthouse' }, grade: '5성', area: { ko: '수서호 인근', en: 'Near Slender West Lake' } },
         move: '9C6182'
       },
       {
         n: 2, dow: { ko: '월요일', en: 'Mon' },
-        title: { ko: '수서호 · 대명사 · 대운하박물관 · 동관가', en: 'Slender West Lake · Daming Temple · Grand Canal Museum · Dongguan St.' },
-        sub: { ko: '양저우를 대표하는 호수와 사찰, 운하의 도시를 하루에 담습니다.', en: 'The lake, the temple and the canal city in one day.' },
+        title: { ko: '수서호 · 대명사 · 송협성 · 동관가', en: 'Slender West Lake · Daming Temple · Songjia City · Dongguan St.' },
+        sub: { ko: '호수와 사찰, 성곽 산책과 옛 거리 야경까지 — 대운하박물관은 월요일 휴관이라 3일차로 옮겼습니다.', en: 'Lake, temple, a city-wall walk and the old street at night. The Canal Museum closes on Mondays, so it moves to day 3.' },
         blocks: [
-          { t: '08:00', text: { ko: '호텔 조식 후 수서호(瘦西湖)로 이동', en: 'Breakfast, then to Slender West Lake' } },
-          { t: '09:00', text: { ko: '수서호 유람선 — 오정교·백탑·서춘대, 6km 호수 산책로', en: 'Lake cruise — Five Pavilion Bridge, White Pagoda, Xuchun Terrace' } },
-          { t: '12:00', text: { ko: '점심 현지식 · 양저우 볶음밥', en: 'Lunch — Yangzhou fried rice' } },
-          { t: '13:30', text: { ko: '대명사(大明寺) — 감진(鑑眞) 기념당과 서령탑', en: 'Daming Temple — Jianzhen Memorial Hall and Qiling Pagoda' } },
-          { t: '15:30', text: { ko: '중국대운하박물관 — 대운하 2,500년 실물 유물과 영상관', en: 'China Grand Canal Museum — 2,500 years of canal heritage' } },
-          { t: '18:00', text: { ko: '동관가(東關街) — 1,200m 옛 거리, 야경과 자유 저녁 식사', en: 'Dongguan Street — 1,200 m of old shops, night views, free dinner' } }
+          { t: '07:30', text: { ko: '호텔 조식 (뷔페)', en: 'Hotel breakfast (buffet)' } },
+          { t: '08:30', text: { ko: '호텔 출발 → 수서호 남문', en: 'Depart for the south gate of Slender West Lake' } },
+          { t: '09:00', text: { ko: '수서호(瘦西湖) — 오정교 · 백탑 · 소금산 · 24교, 유람선 약 50분 (5A)', en: 'Slender West Lake — Five Pavilion Bridge, White Pagoda, Xiaojin Hill and 24 Bridge, 50-minute cruise (5A)' } },
+          { t: '11:30', text: { ko: '대명사(大明寺) · 평산당 · 감진기념당 — 기린탑 전망', en: 'Daming Temple — Pingshan Hall and Jianzhen Memorial, view of the Qiling Pagoda' } },
+          { t: '12:40', text: { ko: '중식 — 회양채 정식 (사자두 · 문사두부)', en: 'Lunch — Huaiyang set (lion’s head, Wensi tofu)' } },
+          { t: '14:10', text: { ko: '송협성(宋夹城) 수변 산책 — 성곽 위 산책로, 수서호 조망', en: 'Songjia City waterside walk — city-wall path overlooking the lake' } },
+          { t: '15:30', text: { ko: '호텔 복귀 · 휴식', en: 'Back to the hotel and rest' } },
+          { t: '17:30', text: { ko: '석식 — 양저우 볶음밥(扬州炒饭) · 사자두 특식', en: 'Dinner — Yangzhou fried rice and lion’s head' } },
+          { t: '19:00', text: { ko: '동관가(东关街) 야간 산책 — 1,200m 옛 거리, 간식 · 기념품', en: 'Dongguan Street at night — 1,200 m of old shops, snacks and souvenirs' } },
+          { t: '20:40', text: { ko: '호텔 복귀 · 휴식', en: 'Back to the hotel and rest' } }
         ],
-        meals: { b: { ko: '호텔식', en: 'Hotel' }, l: { ko: '현지식(양저우 볶음밥)', en: 'Local (fried rice)' }, d: { ko: '자유식(불포함)', en: 'Free (own cost)' } },
-        stay: { name: { ko: '양저우 시내 호텔', en: 'Yangzhou city hotel' }, grade: '준5성', area: { ko: '수서호 인근', en: 'Near Slender West Lake' } }
+        meals: { b: { ko: '호텔식', en: 'Hotel' }, l: { ko: '회양채', en: 'Huaiyang' }, d: { ko: '볶음밥·사자두', en: 'Fried rice · lion’s head' } },
+        stay: { name: { ko: '양저우 영빈관', en: 'Yangzhou State Guesthouse' }, grade: '5성', area: { ko: '수서호 인근', en: 'Near Slender West Lake' } }
       },
       {
         n: 3, dow: { ko: '화요일', en: 'Tue' },
-        title: { ko: '딤섬 조차 · 개원 · 하원 · 피시가 · 마사지', en: 'Dim sum · Ge Garden · He Garden · Pishi St. · Massage' },
-        sub: { ko: '양저우의 아침 문화와 정원, 손끝의 휴식까지.', en: 'Morning tea culture, classic gardens and a proper rest.' },
+        title: { ko: '조차 · 개원 · 하원 · 대운하박물관 · 피시가', en: 'Breakfast tea · Ge Garden · He Garden · Canal Museum · Pishi St.' },
+        sub: { ko: '양저우의 아침 문화와 정원, 대운하, 손끝의 휴식까지.', en: 'Morning tea culture, classic gardens, the Grand Canal and a proper rest.' },
         blocks: [
-          { t: '08:00', text: { ko: '푸춘차사(冶春·富春) 딤섬 조차 — 문사두부·삼정포·샤오롱바오', en: 'Fuchun tea house dim sum — Wensi tofu, san ding bao, xiaolongbao' } },
-          { t: '10:00', text: { ko: '개원(個園) — 청대 정원, 사계절 가산과 죽림', en: 'Ge Garden — Qing garden with four-season rockeries and bamboo' } },
-          { t: '12:00', text: { ko: '점심 현지식 — 사자두(獅子頭) 정식', en: 'Lunch — lion’s head meatball set' } },
-          { t: '13:30', text: { ko: '하원(何園) — 1,500m 회랑과 중서 교착 양식의 누각', en: 'He Garden — 1,500 m corridors and Chinese-Western pavilions' } },
-          { t: '15:30', text: { ko: '피시가(皮市街) — 서점·카페·소품숍이 늘어선 골목 산책 (자유)', en: 'Pishi Street — bookshops, cafés and small shops (free time)' } },
-          { t: '17:00', text: { ko: '전신 마사지 90분 — 일정 소진 후 휴식', en: '90-minute full-body massage' } },
-          { t: '19:00', text: { ko: '저녁 현지식 후 호텔 복귀', en: 'Local dinner, back to the hotel' } }
+          { t: '07:20', text: { ko: '호텔 출발 → 야춘다사(冶春茶社)', en: 'Depart for Yaochun tea house' } },
+          { t: '07:40', text: { ko: '양저우 조차(早茶) — 게장탕포 · 삼정포 · 취옥소매 · 녹차', en: 'Yangzhou breakfast tea — crab-roe soup dumplings, san ding bao, crispy shaomai and green tea' } },
+          { t: '09:10', text: { ko: '개원(个园) — 중국 4대 명원, 죽석 사계 가산 (4A)', en: 'Ge Garden — one of China’s four great gardens, four-season rockery (4A)' } },
+          { t: '10:50', text: { ko: '하원(何园) — 1,500m 복도회랑 · 편석산방 (4A)', en: 'He Garden — 1,500 m corridors and the Pian Shi Shan Fang (4A)' } },
+          { t: '12:10', text: { ko: '중식 — 회양채 (청조새우 · 사자두)', en: 'Lunch — Huaiyang dishes (crystal shrimp, lion’s head)' } },
+          { t: '13:40', text: { ko: '중국대운하박물관(中国大运河博物馆) — 무료 · 사전예약 (16:00 입장 마감)', en: 'China Grand Canal Museum — free, advance booking (last entry 16:00)' } },
+          { t: '16:10', text: { ko: '싼완(三湾) 풍경구 산책 — 박물관 옆 운하 수변', en: 'Sanwan riverside park — canal-side walk beside the museum' } },
+          { t: '17:10', text: { ko: '피시가(皮市街) · 문창각 카페 거리 자유시간', en: 'Pishi Street and Wenchang Pavilion café lane, free time' } },
+          { t: '18:40', text: { ko: '전신 · 발 마사지 60분 (피로 회복 · 선택)', en: '60-minute massage (optional, to recover)' } },
+          { t: '19:50', text: { ko: '석식 — 회양채 코스 (또는 훠궈)', en: 'Dinner — Huaiyang courses (or hot pot)' } },
+          { t: '21:20', text: { ko: '호텔 복귀 · 휴식', en: 'Back to the hotel and rest' } }
         ],
-        meals: { b: { ko: '딤섬 조차', en: 'Dim-sum tea' }, l: { ko: '현지식(사자두)', en: 'Local (lion’s head)' }, d: { ko: '현지식', en: 'Local' } },
-        stay: { name: { ko: '양저우 시내 호텔', en: 'Yangzhou city hotel' }, grade: '준5성', area: { ko: '수서호 인근', en: 'Near Slender West Lake' } }
+        meals: { b: { ko: '조차', en: 'Breakfast tea' }, l: { ko: '회양채', en: 'Huaiyang' }, d: { ko: '회양채', en: 'Huaiyang' } },
+        stay: { name: { ko: '양저우 영빈관', en: 'Yangzhou State Guesthouse' }, grade: '5성', area: { ko: '수서호 인근', en: 'Near Slender West Lake' } }
       },
       {
         n: 4, dow: { ko: '수요일', en: 'Wed' },
-        title: { ko: '천녕사 · 양저우 출발 → 인천', en: 'Tianning Temple → Incheon' },
-        sub: { ko: '오전 관람 후 16:25편으로 귀국합니다.', en: 'Morning sightseeing, then the 16:25 flight home.' },
+        title: { ko: '천녕사 · 양저우박물관 → 인천', en: 'Tianning Temple · Yangzhou Museum → Incheon' },
+        sub: { ko: '오전 관람 후 16:25편으로 귀국합니다. 기내식은 포함되지 않습니다.', en: 'Morning sightseeing, then the 16:25 flight home. No in-flight meal is included.' },
         blocks: [
-          { t: '08:30', text: { ko: '호텔 조식 후 체크아웃', en: 'Breakfast and check-out' } },
-          { t: '09:30', text: { ko: '천녕사(天寧寺) — 양저우 최대 고찰, 전당·탑 정원', en: 'Tianning Temple — Yangzhou’s largest old temple' } },
-          { t: '11:30', text: { ko: '점심 현지식 후 공항으로 이동 (약 40분)', en: 'Lunch, then 40 min to the airport' } },
-          { t: '16:25', text: { ko: '9C6181편 양저우 출발 — 19:30 인천 도착', en: '9C6181 departs Yangzhou — 19:30 Incheon' } }
+          { t: '07:30', text: { ko: '호텔 조식 · 체크아웃 준비', en: 'Hotel breakfast and check-out preparation' } },
+          { t: '08:40', text: { ko: '체크아웃 · 수하물 차량 적재', en: 'Check-out and luggage loaded' } },
+          { t: '09:00', text: { ko: '천녕사(天宁寺) · 중국서예관 산책 (무료)', en: 'Tianning Temple and the Chinese Calligraphy Museum (free)' } },
+          { t: '10:20', text: { ko: '양저우박물관(双博馆) — 도자 · 조소 특화 (무료)', en: 'Yangzhou Museum — ceramics and sculpture (free)' } },
+          { t: '11:40', text: { ko: '중식 — 회양채 (숙소 인근)', en: 'Lunch — Huaiyang dishes near the hotel' } },
+          { t: '12:50', text: { ko: '태주공항으로 이동 — 약 42km / 45분', en: 'To Taizhou Airport — about 42 km / 45 min' } },
+          { t: '13:40', text: { ko: '공항 도착 · 탑승 수속 · 면세점', en: 'Airport arrival, check-in and duty free' } },
+          { t: '16:25', text: { ko: '9C6181 양저우 출발 — 약 2시간 5분', en: '9C6181 departs Yangzhou — about 2 h 5 min' } },
+          { t: '19:30', text: { ko: '인천국제공항 도착 · 입국 수속 후 해산', en: 'Arrive Incheon, immigration, tour ends' } }
         ],
-        meals: { b: { ko: '호텔식', en: 'Hotel' }, l: { ko: '현지식', en: 'Local' }, d: { ko: '기내식', en: 'In-flight meal' } },
+        meals: { b: { ko: '호텔식', en: 'Hotel' }, l: { ko: '회양채', en: 'Huaiyang' }, d: '' },
         stay: null,
         move: '9C6181'
       }
     ],
     hotels: [
       {
-        name: { ko: '양저우 시내 호텔', en: 'Yangzhou city hotel' },
-        grade: '준5성', area: { ko: '수서호 · 동관가 차량 10~15분', en: '10–15 min by car to the lake and Dongguan St.' },
-        room: { ko: '2인 1실 (트윈)', en: 'Twin sharing' },
-        amen: [{ ko: '조식 뷔페', en: 'Breakfast buffet' }, { ko: '무료 Wi-Fi', en: 'Free Wi-Fi' }, { ko: '피트니스', en: 'Gym' }, { ko: '수영장(호텔별)', en: 'Pool (hotel dependent)' }],
-        note: { ko: '확정 호텔명은 출발 7일 전에 안내드립니다.', en: 'The confirmed hotel name is advised 7 days before departure.' }
+        name: { ko: '양저우 영빈관', en: 'Yangzhou State Guesthouse' },
+        grade: '5성', area: { ko: '수서호로 48호 — 수서호까지 약 0.6km (도보·차량 5분)', en: '48 Shouxihu Road — 0.6 km to the lake (5 min on foot or by car)' },
+        room: { ko: '2인 1실 (트윈) · 40명 시 20실', en: 'Twin sharing (20 rooms for 40 guests)' },
+        amen: [{ ko: '실내수영장', en: 'Indoor pool' }, { ko: '다수 레스토랑', en: 'Several restaurants' }, { ko: '전통 정원 산책로', en: 'Traditional garden walks' }],
+        note: { ko: '확정 호텔명·객실은 예약 확정 시 최종 안내드립니다. 대안 — 수서호온천리조트 · 샹그릴라 양저우.', en: 'The final hotel and rooms are confirmed at booking. Alternatives — Slender West Lake Hot Spring Resort, Shangri-La Yangzhou.' },
+        nights: 3
       }
     ],
     meals: {
       special: [
         { name: { ko: '양저우 볶음밥', en: 'Yangzhou fried rice' }, desc: { ko: '양저우가 원조인 볶음밥 — 새우·햄·완두콩으로 볶아냅니다.', en: 'The original fried rice of Yangzhou with shrimp, ham and peas.' } },
         { name: { ko: '사자두(獅子頭)', en: 'Lion’s head meatball' }, desc: { ko: '부드럽게 끓인 돼지고기 완자 요리. 양저우 3두 요리 중 하나.', en: 'Slow-braised pork meatball, one of Yangzhou’s “three heads”.' } },
-        { name: { ko: '푸춘 딤섬 조차', en: 'Fuchun dim-sum tea' }, desc: { ko: '문사두부·삼정포·샤오롱바오와 녹차를 곁들이는 양저우식 아침.', en: 'Wensi tofu, san ding bao and xiaolongbao with green tea.' } },
-        { name: { ko: '문사두부(文思豆腐)', en: 'Wensi tofu soup' }, desc: { ko: '두부를 실처럼 채 썰어 넣는 양저우 대표 칼칼한 국.', en: 'Tofu cut into threads — Yangzhou’s knife-work classic.' } }
+        { name: { ko: '야춘 조차', en: 'Yaochun breakfast tea' }, desc: { ko: '게장탕포·삼정포·취옥소매와 녹차를 곁들이는 양저우식 아침.', en: 'Crab-roe soup dumplings, san ding bao and crispy shaomai with green tea.' } },
+        { name: { ko: '회양채', en: 'Huaiyang cuisine' }, desc: { ko: '청조새우·문사두부로 대표되는 장쑤 회양 지방 요리.', en: 'Jiangsu’s Huaiyang school — crystal shrimp and Wensi tofu.' } }
       ]
     },
     notes: [
-      { ko: '춘추항공(9C)은 기내 수하물 7kg 무료, 위탁 수하물 20kg이 포함됩니다. 초과분은 공항에서 결제합니다.', en: 'Spring Airlines includes 7 kg cabin and 20 kg checked baggage; excess is paid at the airport.' },
+      { ko: '춘추항공 LCC 특성상 기내식 미포함입니다 (기내 유료 구매 또는 공항 내 개별 식사). 위탁 수하물은 단체 운임 조건에 따라 별도 확정합니다.', en: 'Spring Airlines is a low-cost carrier: no in-flight meal is included (buy on board or eat at the airport before boarding). Checked baggage is confirmed separately with the group fare conditions.' },
+      { ko: '중국대운하박물관은 월요일 휴관이라 3일차(화)에 배치했습니다. 무료이지만 사전 예약이 필요해 저희가 단체로 예약을 대행합니다.', en: 'The China Grand Canal Museum closes on Mondays, so it is scheduled on day 3 (Tue). Entry is free but needs advance booking, which we arrange for the group.' },
       { ko: '중국 입국 비자·무비자 조건은 국적과 시기에 따라 달라집니다. 출발 전 담당자가 확인해 드립니다.', en: 'Visa or visa-free entry depends on nationality and timing; we confirm before departure.' },
       { ko: '동관가·피시가 자유시간의 식사와 개인 쇼핑은 불포함입니다.', en: 'Meals and shopping during free time on Dongguan and Pishi Street are not included.' }
     ]
   },
 
   /* ======================================================================
-     2. 양저우 4박 5일 — 춘추항공(9C) 직항 · 수요일 출발 (신규 2026-12-15)
+     2. 양저우 4박 5일 — 춘추항공(9C) 직항 · 수요일 출발 (2026-12-15 PDF 기준 정렬)
      ====================================================================== */
   'MTA-OB-YZ4': {
-    hotelGrade: { ko: '준5성 · 4성', en: 'near 5-star · 4-star' },
+    hotelGrade: { ko: '5성', en: '5-star' },
     flight: [
       { no: '9C6182', dep: '20:30', arr: '21:40', from: { ko: '인천', en: 'Incheon' }, to: { ko: '양저우', en: 'Yangzhou' }, days: { ko: '수요일', en: 'Wednesday' } },
       { no: '9C6181', dep: '16:25', arr: '19:30', from: { ko: '양저우', en: 'Yangzhou' }, to: { ko: '인천', en: 'Incheon' }, days: { ko: '일요일', en: 'Sunday' } }
     ],
     points: [
       { ko: '춘추항공 직항 · 일정 여유', en: 'Nonstop and a relaxed pace' },
-      { ko: '수서호 · 대명사 · 대운하박물관', en: 'Slender West Lake, Daming Temple, Canal Museum' },
-      { ko: '개원 · 하원 · 피시가 · 마사지', en: 'Ge & He Gardens, Pishi Street, massage' },
-      { ko: '진장 금산사 · 서진도 고거리', en: 'Zhenjiang Jinshan Temple & Xijindu old street' },
-      { ko: '천녕사 · 양저우 미식', en: 'Tianning Temple and Yangzhou food' }
+      { ko: '수서호 · 대명사 · 송협성 · 동관가', en: 'Slender West Lake, Daming Temple, Songjia City, Dongguan St.' },
+      { ko: '야춘 조차 · 개원 · 하원 · 대운하박물관', en: 'Yaochun breakfast tea, Ge & He gardens, Canal Museum' },
+      { ko: '진장 금산사 · 중령천 · 서진도 고거리', en: 'Zhenjiang Jinshan Temple, Zhongling Spring, Xijindu' },
+      { ko: '송별 만찬 · 전신·발 마사지 60분', en: 'Farewell dinner and a 60-minute massage' }
     ],
     days: [
       {
         n: 1, dow: { ko: '수요일', en: 'Wed' },
         title: { ko: '인천 → 양저우', en: 'Incheon → Yangzhou' },
-        sub: { ko: '밤 비행으로 도착, 호텔에서 첫날을 마칩니다.', en: 'Evening arrival, then the hotel.' },
+        sub: { ko: '저녁 비행으로 도착, 호텔에서 첫날을 마칩니다. 기내식과 위탁 수하물은 포함되지 않습니다.', en: 'An evening flight, then the hotel. In-flight meals and checked baggage are not included.' },
         blocks: [
-          { t: '17:30', text: { ko: '인천공항 국제선 3층 미팅 후 수속', en: 'Meet at Incheon Terminal 3F for check-in' } },
-          { t: '20:30', text: { ko: '9C6182편 인천 출발 — 기내식', en: '9C6182 departs Incheon — meal on board' } },
-          { t: '21:40', text: { ko: '양저우(YYT) 도착, 전용차량으로 호텔 이동', en: 'Arrive YYT, private car to the hotel' } }
+          { t: '17:20', text: { ko: '인천국제공항 제1여객터미널 출발층 집결 · 단체 탑승 수속', en: 'Meet at Incheon Terminal 1 departure floor for group check-in' } },
+          { t: '20:30', text: { ko: '9C6182 인천 출발 — 약 2시간 10분 (기내식 · 위탁수하물 별도)', en: '9C6182 departs Incheon — about 2 h 10 min (in-flight meal and checked baggage extra)' } },
+          { t: '21:40', text: { ko: '양저우 태주공항(YTY) 도착 · 입국 수속 · 현지 가이드 미팅', en: 'Arrive Yangzhou Taizhou (YYT), immigration, meet the local guide' } },
+          { t: '22:30', text: { ko: '전용차량으로 호텔 이동 — 약 42km / 45분', en: 'Private car to the hotel — about 42 km / 45 min' } },
+          { t: '23:20', text: { ko: '호텔 체크인 · 휴식 (간단 야식 제공)', en: 'Hotel check-in and rest (a light late-night snack is served)' } }
         ],
-        meals: { b: '', l: '', d: { ko: '기내식', en: 'In-flight meal' } },
-        stay: { name: { ko: '양저우 시내 호텔', en: 'Yangzhou city hotel' }, grade: '준5성', area: { ko: '수서호 인근', en: 'Near Slender West Lake' } },
+        meals: { b: '', l: '', d: '' },
+        stay: { name: { ko: '양저우 영빈관', en: 'Yangzhou State Guesthouse' }, grade: '5성', area: { ko: '수서호 인근', en: 'Near Slender West Lake' } },
         move: '9C6182'
       },
       {
         n: 2, dow: { ko: '목요일', en: 'Thu' },
-        title: { ko: '수서호 · 대명사 · 대운하박물관 · 동관가', en: 'Slender West Lake · Daming Temple · Canal Museum · Dongguan St.' },
+        title: { ko: '수서호 · 대명사 · 송협성 · 동관가', en: 'Slender West Lake · Daming Temple · Songjia City · Dongguan St.' },
+        sub: { ko: '호수와 사찰, 성곽 산책과 옛 거리 야경.', en: 'Lake, temple, a city-wall walk and the old street at night.' },
         blocks: [
-          { t: '08:00', text: { ko: '호텔 조식 후 수서호로 이동', en: 'Breakfast, then to Slender West Lake' } },
-          { t: '09:00', text: { ko: '수서호 유람선 — 오정교·백탑·서춘대', en: 'Lake cruise — Five Pavilion Bridge, White Pagoda' } },
-          { t: '12:00', text: { ko: '점심 현지식 · 양저우 볶음밥', en: 'Lunch — Yangzhou fried rice' } },
-          { t: '13:30', text: { ko: '대명사 — 감진 기념당·서령탑', en: 'Daming Temple — Jianzhen Memorial' } },
-          { t: '15:30', text: { ko: '중국대운하박물관', en: 'China Grand Canal Museum' } },
-          { t: '18:00', text: { ko: '동관가 야경 · 자유 저녁', en: 'Dongguan Street at night · free dinner' } }
+          { t: '07:30', text: { ko: '호텔 조식 (뷔페)', en: 'Hotel breakfast (buffet)' } },
+          { t: '08:30', text: { ko: '호텔 출발 → 수서호 남문', en: 'Depart for the south gate of Slender West Lake' } },
+          { t: '09:00', text: { ko: '수서호(瘦西湖) — 오정교 · 백탑 · 소금산 · 24교, 유람선 약 50분 (5A)', en: 'Slender West Lake — Five Pavilion Bridge, White Pagoda, Xiaojin Hill and 24 Bridge, 50-minute cruise (5A)' } },
+          { t: '11:30', text: { ko: '대명사(大明寺) · 평산당 · 감진기념당 — 기린탑 전망', en: 'Daming Temple — Pingshan Hall and Jianzhen Memorial, view of the Qiling Pagoda' } },
+          { t: '12:40', text: { ko: '중식 — 회양채 정식 (사자두 · 문사두부)', en: 'Lunch — Huaiyang set (lion’s head, Wensi tofu)' } },
+          { t: '14:10', text: { ko: '송협성(宋夹城) 수변 산책 — 성곽 위 산책로, 수서호 조망', en: 'Songjia City waterside walk — city-wall path overlooking the lake' } },
+          { t: '15:30', text: { ko: '호텔 복귀 · 휴식', en: 'Back to the hotel and rest' } },
+          { t: '17:30', text: { ko: '석식 — 양저우 볶음밥(扬州炒饭) · 사자두 특식', en: 'Dinner — Yangzhou fried rice and lion’s head' } },
+          { t: '19:00', text: { ko: '동관가(东关街) 야간 산책 — 1,200m 옛 거리, 간식 · 기념품', en: 'Dongguan Street at night — 1,200 m of old shops, snacks and souvenirs' } },
+          { t: '20:40', text: { ko: '호텔 복귀 · 휴식', en: 'Back to the hotel and rest' } }
         ],
-        meals: { b: { ko: '호텔식', en: 'Hotel' }, l: { ko: '현지식(양저우 볶음밥)', en: 'Local (fried rice)' }, d: { ko: '자유식(불포함)', en: 'Free (own cost)' } },
-        stay: { name: { ko: '양저우 시내 호텔', en: 'Yangzhou city hotel' }, grade: '준5성', area: { ko: '수서호 인근', en: 'Near Slender West Lake' } }
+        meals: { b: { ko: '호텔식', en: 'Hotel' }, l: { ko: '회양채', en: 'Huaiyang' }, d: { ko: '볶음밥·사자두', en: 'Fried rice · lion’s head' } },
+        stay: { name: { ko: '양저우 영빈관', en: 'Yangzhou State Guesthouse' }, grade: '5성', area: { ko: '수서호 인근', en: 'Near Slender West Lake' } }
       },
       {
         n: 3, dow: { ko: '금요일', en: 'Fri' },
-        title: { ko: '딤섬 조차 · 개원 · 하원 · 피시가 · 마사지', en: 'Dim sum · Ge Garden · He Garden · Pishi St. · Massage' },
+        title: { ko: '조차 · 개원 · 하원 · 대운하박물관 · 피시가', en: 'Breakfast tea · Ge Garden · He Garden · Canal Museum · Pishi St.' },
+        sub: { ko: '양저우의 아침 문화와 정원, 대운하, 손끝의 휴식까지.', en: 'Morning tea culture, classic gardens, the Grand Canal and a proper rest.' },
         blocks: [
-          { t: '08:00', text: { ko: '푸춘차사 딤섬 조차', en: 'Fuchun tea house dim sum' } },
-          { t: '10:00', text: { ko: '개원 — 사계절 가산과 죽림', en: 'Ge Garden — four-season rockeries' } },
-          { t: '12:00', text: { ko: '점심 — 사자두 정식', en: 'Lunch — lion’s head set' } },
-          { t: '13:30', text: { ko: '하원 — 1,500m 회랑과 누각', en: 'He Garden — 1,500 m corridors' } },
-          { t: '15:30', text: { ko: '피시가 자유 산책', en: 'Pishi Street free walk' } },
-          { t: '17:00', text: { ko: '전신 마사지 90분', en: '90-minute massage' } },
-          { t: '19:00', text: { ko: '저녁 현지식', en: 'Local dinner' } }
+          { t: '07:20', text: { ko: '호텔 출발 → 야춘다사(冶春茶社)', en: 'Depart for Yaochun tea house' } },
+          { t: '07:40', text: { ko: '양저우 조차(早茶) — 게장탕포 · 삼정포 · 취옥소매 · 녹차', en: 'Yangzhou breakfast tea — crab-roe soup dumplings, san ding bao, crispy shaomai and green tea' } },
+          { t: '09:10', text: { ko: '개원(个园) — 중국 4대 명원, 죽석 사계 가산 (4A)', en: 'Ge Garden — one of China’s four great gardens, four-season rockery (4A)' } },
+          { t: '10:50', text: { ko: '하원(何园) — 1,500m 복도회랑 · 편석산방 (4A)', en: 'He Garden — 1,500 m corridors and the Pian Shi Shan Fang (4A)' } },
+          { t: '12:10', text: { ko: '중식 — 회양채 (청조새우 · 사자두)', en: 'Lunch — Huaiyang dishes (crystal shrimp, lion’s head)' } },
+          { t: '13:40', text: { ko: '중국대운하박물관(中国大运河博物馆) — 무료 · 사전예약 (16:00 입장 마감)', en: 'China Grand Canal Museum — free, advance booking (last entry 16:00)' } },
+          { t: '16:10', text: { ko: '싼완(三湾) 풍경구 산책 — 박물관 옆 운하 수변', en: 'Sanwan riverside park — canal-side walk beside the museum' } },
+          { t: '17:10', text: { ko: '피시가(皮市街) · 문창각 카페 거리 자유시간', en: 'Pishi Street and Wenchang Pavilion café lane, free time' } },
+          { t: '18:40', text: { ko: '전신 · 발 마사지 60분 (피로 회복 · 선택)', en: '60-minute massage (optional, to recover)' } },
+          { t: '19:50', text: { ko: '석식 — 회양채 코스 (또는 훠궈)', en: 'Dinner — Huaiyang courses (or hot pot)' } },
+          { t: '21:00', text: { ko: '호텔 복귀 · 휴식', en: 'Back to the hotel and rest' } }
         ],
-        meals: { b: { ko: '딤섬 조차', en: 'Dim-sum tea' }, l: { ko: '현지식(사자두)', en: 'Local (lion’s head)' }, d: { ko: '현지식', en: 'Local' } },
-        stay: { name: { ko: '양저우 시내 호텔', en: 'Yangzhou city hotel' }, grade: '준5성', area: { ko: '수서호 인근', en: 'Near Slender West Lake' } }
+        meals: { b: { ko: '조차', en: 'Breakfast tea' }, l: { ko: '회양채', en: 'Huaiyang' }, d: { ko: '회양채', en: 'Huaiyang' } },
+        stay: { name: { ko: '양저우 영빈관', en: 'Yangzhou State Guesthouse' }, grade: '5성', area: { ko: '수서호 인근', en: 'Near Slender West Lake' } }
       },
       {
         n: 4, dow: { ko: '토요일', en: 'Sat' },
-        title: { ko: '진장(鎭江) — 금산사 · 서진도 고거리', en: 'Zhenjiang — Jinshan Temple · Xijindu old street' },
-        sub: { ko: '양저우에서 차로 1시간, 장강이 만나는 도시 진장으로 다녀옵니다.', en: 'An hour by car to Zhenjiang, where the Yangtze meets the canal.' },
+        title: { ko: '진장 근교 — 금산사 · 중령천 · 서진도', en: 'Zhenjiang — Jinshan Temple · Zhongling Spring · Xijindu' },
+        sub: { ko: '양저우에서 차로 약 1시간, 장강이 만나는 도시 진장으로 다녀옵니다.', en: 'An hour by car to Zhenjiang, where the Yangtze meets the canal.' },
         blocks: [
-          { t: '08:30', text: { ko: '호텔 조식 후 진장으로 이동 (약 1시간)', en: 'Breakfast, then 1 hour to Zhenjiang' } },
-          { t: '10:00', text: { ko: '금산사(金山寺) — 장강 위 사찰, 「백사전」의 배경', en: 'Jinshan Temple — river temple of the White Snake legend' } },
-          { t: '12:00', text: { ko: '점심 현지식 — 진장 식초 요리', en: 'Lunch — Zhenjiang vinegar dishes' } },
-          { t: '13:30', text: { ko: '서진도(西津渡) 고거리 — 당·송 시대 나루터와 석조 계단', en: 'Xijindu old street — Tang and Song ferry landing' } },
-          { t: '16:30', text: { ko: '양저우 복귀 후 자유 저녁', en: 'Back to Yangzhou, free dinner' } }
+          { t: '07:30', text: { ko: '호텔 조식 (뷔페)', en: 'Hotel breakfast (buffet)' } },
+          { t: '08:30', text: { ko: '호텔 출발 — 윤양대교 경유 진장으로 이동 (약 1시간)', en: 'Depart via Runyang Bridge to Zhenjiang (about 1 hour)' } },
+          { t: '09:40', text: { ko: '금산사(金山寺) · 강천선사 — 백사전의 무대, 언덕 위 사찰', en: 'Jinshan Temple — hillside temple of the White Snake legend' } },
+          { t: '11:30', text: { ko: '중령천(中泠泉) · 천하제일천 — 양쯔강 물길이 보이는 정자', en: 'Zhongling Spring — pavilion over the Yangtze waterway' } },
+          { t: '12:20', text: { ko: '중식 — 진장 향토식 (궈가이몐锅盖面 · 효육)', en: 'Lunch — Zhenjiang local dishes (pot-lid noodles, braised pork)' } },
+          { t: '13:40', text: { ko: '서진도(西津渡) 고거리 — 1,400년 나루터, 소관석탑 · 옛 건물 카페', en: 'Xijindu old street — a 1,400-year ferry landing, stone pagoda and cafés in old houses' } },
+          { t: '15:40', text: { ko: '자유시간 · 기념품 (서진도 일대)', en: 'Free time and souvenirs around Xijindu' } },
+          { t: '16:20', text: { ko: '양저우로 복귀 — 약 1시간', en: 'Back to Yangzhou — about 1 hour' } },
+          { t: '17:30', text: { ko: '호텔 복귀 · 휴식 (희망 시 온천 이용)', en: 'Back to the hotel and rest (hot spring optional)' } },
+          { t: '18:40', text: { ko: '석식 — 송별 만찬 (회양채 코스)', en: 'Farewell dinner — Huaiyang courses' } }
         ],
-        meals: { b: { ko: '호텔식', en: 'Hotel' }, l: { ko: '현지식', en: 'Local' }, d: { ko: '자유식(불포함)', en: 'Free (own cost)' } },
-        stay: { name: { ko: '양저우 시내 호텔', en: 'Yangzhou city hotel' }, grade: '준5성', area: { ko: '수서호 인근', en: 'Near Slender West Lake' } }
+        meals: { b: { ko: '호텔식', en: 'Hotel' }, l: { ko: '진장 향토식', en: 'Zhenjiang local' }, d: { ko: '송별 만찬', en: 'Farewell dinner' } },
+        stay: { name: { ko: '양저우 영빈관', en: 'Yangzhou State Guesthouse' }, grade: '5성', area: { ko: '수서호 인근', en: 'Near Slender West Lake' } }
       },
       {
         n: 5, dow: { ko: '일요일', en: 'Sun' },
-        title: { ko: '천녕사 · 양저우 출발 → 인천', en: 'Tianning Temple → Incheon' },
+        title: { ko: '천녕사 · 양저우박물관 → 인천', en: 'Tianning Temple · Yangzhou Museum → Incheon' },
+        sub: { ko: '오전 관람 후 16:25편으로 귀국합니다. 기내식은 포함되지 않습니다.', en: 'Morning sightseeing, then the 16:25 flight home. No in-flight meal is included.' },
         blocks: [
-          { t: '08:30', text: { ko: '호텔 조식 후 체크아웃', en: 'Breakfast and check-out' } },
-          { t: '09:30', text: { ko: '천녕사 — 양저우 최대 고찰', en: 'Tianning Temple' } },
-          { t: '11:30', text: { ko: '점심 후 공항 이동', en: 'Lunch, then to the airport' } },
-          { t: '16:25', text: { ko: '9C6181편 양저우 출발 — 19:30 인천 도착', en: '9C6181 departs Yangzhou — 19:30 Incheon' } }
+          { t: '07:30', text: { ko: '호텔 조식 · 체크아웃 준비', en: 'Hotel breakfast and check-out preparation' } },
+          { t: '08:40', text: { ko: '체크아웃 · 수하물 차량 적재', en: 'Check-out and luggage loaded' } },
+          { t: '09:00', text: { ko: '천녕사(天宁寺) · 중국서예관 산책 (무료)', en: 'Tianning Temple and the Chinese Calligraphy Museum (free)' } },
+          { t: '10:20', text: { ko: '양저우박물관(双博馆) — 도자 · 조소 특화 (무료)', en: 'Yangzhou Museum — ceramics and sculpture (free)' } },
+          { t: '11:40', text: { ko: '중식 — 회양채 (숙소 인근)', en: 'Lunch — Huaiyang dishes near the hotel' } },
+          { t: '12:50', text: { ko: '태주공항으로 이동 — 약 42km / 45분', en: 'To Taizhou Airport — about 42 km / 45 min' } },
+          { t: '13:40', text: { ko: '공항 도착 · 탑승 수속 · 면세점', en: 'Airport arrival, check-in and duty free' } },
+          { t: '16:25', text: { ko: '9C6181 양저우 출발 — 약 2시간 5분', en: '9C6181 departs Yangzhou — about 2 h 5 min' } },
+          { t: '19:30', text: { ko: '인천국제공항 도착 · 입국 수속 후 해산', en: 'Arrive Incheon, immigration, tour ends' } }
         ],
-        meals: { b: { ko: '호텔식', en: 'Hotel' }, l: { ko: '현지식', en: 'Local' }, d: { ko: '기내식', en: 'In-flight meal' } },
+        meals: { b: { ko: '호텔식', en: 'Hotel' }, l: { ko: '회양채', en: 'Huaiyang' }, d: '' },
         stay: null,
         move: '9C6181'
       }
     ],
     hotels: [
       {
-        name: { ko: '양저우 시내 호텔', en: 'Yangzhou city hotel' },
-        grade: '준5성', area: { ko: '수서호 · 동관가 차량 10~15분', en: '10–15 min by car to the lake and Dongguan St.' },
-        room: { ko: '2인 1실 (트윈)', en: 'Twin sharing' },
-        amen: [{ ko: '조식 뷔페', en: 'Breakfast buffet' }, { ko: '무료 Wi-Fi', en: 'Free Wi-Fi' }, { ko: '피트니스', en: 'Gym' }, { ko: '수영장(호텔별)', en: 'Pool (hotel dependent)' }],
-        note: { ko: '확정 호텔명은 출발 7일 전에 안내드립니다.', en: 'The confirmed hotel name is advised 7 days before departure.' }
+        name: { ko: '양저우 영빈관', en: 'Yangzhou State Guesthouse' },
+        grade: '5성', area: { ko: '수서호로 48호 — 수서호까지 약 0.6km (도보·차량 5분)', en: '48 Shouxihu Road — 0.6 km to the lake (5 min on foot or by car)' },
+        room: { ko: '2인 1실 (트윈) · 40명 시 20실', en: 'Twin sharing (20 rooms for 40 guests)' },
+        amen: [{ ko: '실내수영장', en: 'Indoor pool' }, { ko: '다수 레스토랑', en: 'Several restaurants' }, { ko: '전통 정원 산책로', en: 'Traditional garden walks' }],
+        note: { ko: '확정 호텔명·객실은 예약 확정 시 최종 안내드립니다. 대안 — 수서호온천리조트 · 샹그릴라 양저우.', en: 'The final hotel and rooms are confirmed at booking. Alternatives — Slender West Lake Hot Spring Resort, Shangri-La Yangzhou.' },
+        nights: 4
       }
     ],
     meals: {
       special: [
-        { name: { ko: '양저우 볶음밥', en: 'Yangzhou fried rice' }, desc: { ko: '양저우가 원조인 볶음밥.', en: 'The original of the dish.' } },
-        { name: { ko: '사자두(獅子頭)', en: 'Lion’s head meatball' }, desc: { ko: '부드럽게 끼운 돼지고기 완자.', en: 'Slow-braised pork meatball.' } },
-        { name: { ko: '푸춘 딤섬 조차', en: 'Fuchun dim-sum tea' }, desc: { ko: '문사두부·삼정포·샤오롱바오.', en: 'Wensi tofu, san ding bao, xiaolongbao.' } },
-        { name: { ko: '진장 식초 요리', en: 'Zhenjiang vinegar dishes' }, desc: { ko: '진장 향초를 쓴 돼지갈비·생선 요리.', en: 'Ribs and fish cooked with Zhenjiang black vinegar.' } }
+        { name: { ko: '양저우 볶음밥', en: 'Yangzhou fried rice' }, desc: { ko: '양저우가 원조인 볶음밥 — 새우·햄·완두콩으로 볶아냅니다.', en: 'The original fried rice of Yangzhou with shrimp, ham and peas.' } },
+        { name: { ko: '사자두(獅子頭)', en: 'Lion’s head meatball' }, desc: { ko: '부드럽게 끓인 돼지고기 완자 요리.', en: 'Slow-braised pork meatball.' } },
+        { name: { ko: '야춘 조차', en: 'Yaochun breakfast tea' }, desc: { ko: '게장탕포·삼정포·취옥소매와 녹차.', en: 'Crab-roe soup dumplings, san ding bao and crispy shaomai with green tea.' } },
+        { name: { ko: '진장 향토식', en: 'Zhenjiang local dishes' }, desc: { ko: '궈가이몐(锅盖面)과 진장 향초를 쓴 요리.', en: 'Pot-lid noodles and dishes cooked with Zhenjiang black vinegar.' } }
       ]
     },
     notes: [
-      { ko: '춘추항공(9C)은 기내 수하물 7kg 무료, 위탁 수하물 20kg이 포함됩니다.', en: 'Spring Airlines includes 7 kg cabin and 20 kg checked baggage.' },
-      { ko: '진장은 양저우에서 차로 약 1시간 거리이며, 당일 왕복 일정입니다.', en: 'Zhenjiang is about an hour from Yangzhou; the visit is a day return.' },
-      { ko: '중국 입국 비자·무비자 조건은 국적과 시기에 따라 달라집니다.', en: 'Visa or visa-free entry depends on nationality and timing.' }
+      { ko: '춘추항공 LCC 특성상 기내식 미포함입니다 (기내 유료 구매 또는 공항 내 개별 식사). 위탁 수하물은 단체 운임 조건에 따라 별도 확정합니다.', en: 'Spring Airlines is a low-cost carrier: no in-flight meal is included (buy on board or eat at the airport before boarding). Checked baggage is confirmed separately with the group fare conditions.' },
+      { ko: '진장은 양저우에서 차로 약 1시간 · 45km 거리이며, 당일 왕복 일정입니다. 고우호·난징으로 바꿀 수도 있습니다.', en: 'Zhenjiang is about an hour and 45 km from Yangzhou, visited as a day return. Gaoyou Lake or Nanjing can be substituted.' },
+      { ko: '중국대운하박물관은 무료이지만 사전 예약이 필요해 저희가 단체로 예약을 대행합니다.', en: 'The China Grand Canal Museum is free but needs advance booking, which we arrange for the group.' },
+      { ko: '중국 입국 비자·무비자 조건은 국적과 시기에 따라 달라집니다. 출발 전 담당자가 확인해 드립니다.', en: 'Visa or visa-free entry depends on nationality and timing; we confirm before departure.' }
     ]
   },
 

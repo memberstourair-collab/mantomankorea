@@ -16,7 +16,7 @@
    ========================================================================== */
 (function () {
   'use strict';
-  if (window.MM_I18N && window.MM_I18N.v === '20261209a') return;
+  if (window.MM_I18N && window.MM_I18N.v === '20261215a') return;
 
   var LANGS = [
     { code: 'ko', label: '한국어', short: 'KO', locale: 'ko-KR' },
@@ -45,6 +45,39 @@
 
   function norm(s) { return String(s).replace(/\s+/g, ' ').trim(); }
   function langOf(code) { for (var i = 0; i < LANGS.length; i++) if (LANGS[i].code === code) return LANGS[i]; return LANGS[0]; }
+
+  /* ---- 링크로 언어 지정 (2026-12-15) -------------------------------------
+     위챗 공식계정 메뉴·공유 카드는 ?lang=zh 처럼 언어를 붙여 보냅니다.
+     zh-CN · zh_CN · zh-hans · cn · chs 같은 표기도 중국어 간체(zh)로 받습니다. */
+  var ALIAS = {
+    ko: 'ko', kr: 'ko', 'ko-kr': 'ko', korean: 'ko',
+    en: 'en', 'en-us': 'en', 'en-gb': 'en', english: 'en',
+    zh: 'zh', 'zh-cn': 'zh', 'zh-hans': 'zh', 'zh-sg': 'zh', 'zh-my': 'zh', cn: 'zh', chs: 'zh',
+    'zh-tw': 'zh-TW', 'zh-hant': 'zh-TW', 'zh-hk': 'zh-TW', 'zh-mo': 'zh-TW', tw: 'zh-TW', cht: 'zh-TW',
+    ja: 'ja', 'ja-jp': 'ja', jp: 'ja', japanese: 'ja',
+    ru: 'ru', 'ru-ru': 'ru', es: 'es', 'es-es': 'es', vi: 'vi', 'vi-vn': 'vi',
+    th: 'th', 'th-th': 'th', id: 'id', 'id-id': 'id', fr: 'fr', 'fr-fr': 'fr',
+    ar: 'ar', 'ar-sa': 'ar', hi: 'hi', 'hi-in': 'hi'
+  };
+  function canonical(code) {
+    var s = String(code || '').trim().toLowerCase().replace(/_/g, '-');
+    if (!s) return null;
+    var hit = ALIAS[s] || ALIAS[s.split('-')[0]];
+    return hit || null;
+  }
+  function langFromQuery() {
+    try {
+      var q = String(location.search || '').replace(/^\?/, '');
+      if (!q) return null;
+      var parts = q.split('&');
+      for (var i = 0; i < parts.length; i++) {
+        var kv = parts[i].split('=');
+        if (decodeURIComponent(kv[0] || '') !== 'lang') continue;
+        return canonical(decodeURIComponent(String(kv[1] || '').replace(/\+/g, ' ')));
+      }
+    } catch (e) { }
+    return null;
+  }
 
   /* ---- 숫자가 붙는 문구 규칙 ------------------------------------------------
      사전에 담기 어려운 "전체 상품 19개", "최소 4명 출발", "10일 · 8박" 같은 조합 */
@@ -253,7 +286,7 @@
   }
 
   function setLang(code, opts) {
-    if (!langOf(code) || (LANGS.map(function (l) { return l.code; }).indexOf(code) < 0)) code = 'ko';
+    code = canonical(code) || 'ko';
     lang = code;
     try { localStorage.setItem('mm_lang', code); } catch (e) { /* private mode */ }
     applyAll();
@@ -322,6 +355,12 @@
   function boot() {
     var saved = 'ko';
     try { saved = localStorage.getItem('mm_lang') || 'ko'; } catch (e) { }
+    /* ?lang=zh 링크로 들어왔으면 그 언어가 저장값보다 우선한다 */
+    var q = langFromQuery();
+    if (q) {
+      saved = q;
+      try { localStorage.setItem('mm_lang', q); } catch (e) { }
+    }
     lang = saved;
     if (lang !== 'ko') {
       applyAll();
@@ -341,10 +380,11 @@
   else boot();
 
   window.MM_I18N = {
-    v: '20261209a',
+    v: '20261215a',
     langs: LANGS,
     lang: function () { return lang; },
     set: setLang,
-    apply: applyAll
+    apply: applyAll,
+    canonical: canonical
   };
 })();

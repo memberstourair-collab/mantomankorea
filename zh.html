@@ -1,0 +1,184 @@
+<!doctype html>
+<!--
+  MAN TO MAN Korea / MEMBERS Tour — proprietary website build.
+  /zh.html — 위챗(WeChat) 공식계정·공유 카드용 중국어 간체 정적 진입 페이지 (2026-12-15)
+  위챗 크롤러는 JS를 실행하지 않으므로, 공유 미리보기(OG)와 첫 화면 문구를
+  이 파일 안에 정적으로 담았습니다. 본문은 잠시 뒤 /?lang=zh 로 이어집니다.
+  © 2026 MAN TO MAN Korea · AMEN COMPANY Co., Ltd. All rights reserved.
+-->
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MAN TO MAN KOREA｜韩国旅行 · 机票 · 酒店 · 定制旅行</title>
+<meta name="description" content="韩国旅行专家 MAN TO MAN KOREA。首尔·济州·釜山韩国国内游，海外团队游，高尔夫·滑雪，团体与企业定制，机票·酒店·门票实时预订。中文界面，在线咨询。">
+<meta name="theme-color" content="#0FA3A0">
+<meta name="format-detection" content="telephone=no">
+<link rel="canonical" href="https://mantomankorea.com/zh.html">
+
+<!-- 微信分享卡片（WeChat 读取 og:* 与第一张 300×300 以上的图片） -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MAN TO MAN KOREA">
+<meta property="og:title" content="MAN TO MAN KOREA｜韩国旅行 · 机票 · 酒店 · 定制旅行">
+<meta property="og:description" content="首尔·济州·釜山韩国国内游，海外团队游，高尔夫·滑雪，团体定制 — 机票、酒店、门票实时预订。">
+<meta property="og:image" content="https://mantomankorea.com/images/wechat-share-zh.jpg">
+<meta property="og:image:width" content="1080">
+<meta property="og:image:height" content="1080">
+<meta property="og:url" content="https://mantomankorea.com/zh.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="MAN TO MAN KOREA｜韩国旅行 · 机票 · 酒店 · 定制旅行">
+<meta name="twitter:description" content="首尔·济州·釜山韩国国内游，海外团队游，高尔夫·滑雪，团体定制。">
+<meta name="twitter:image" content="https://mantomankorea.com/images/wechat-share-zh.jpg">
+
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" href="icons/icon-192.png" sizes="192x192">
+<link rel="alternate" hreflang="ko" href="https://mantomankorea.com/">
+<link rel="alternate" hreflang="zh-Hans" href="https://mantomankorea.com/zh.html">
+<style>
+:root{
+  --ivory:#F6FCFB;--paper:#fff;--ink:#0D2E2C;--ink2:#355552;--muted:#62807D;
+  --teal:#0FA3A0;--teal-deep:#06807D;--teal-soft:#E4F9F6;--teal-line:#CBEFEB;
+  --sun:#F4A32B;--max:760px;--r:20px;--safe-b:env(safe-area-inset-bottom,0px);
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{
+  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Noto Sans SC","Microsoft YaHei","Source Han Sans SC",sans-serif;
+  background:#fff;color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;
+  background-image:radial-gradient(1000px 420px at 50% -180px,#E4F9F7 0%,rgba(255,255,255,0) 72%);
+  background-repeat:no-repeat;
+  padding-bottom:calc(24px + var(--safe-b));
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 18px}
+header{padding:16px 0 6px}
+.brand{display:flex;align-items:center;gap:10px}
+.brand img{width:38px;height:38px;object-fit:contain}
+.brand b{font-size:16px;letter-spacing:.02em;line-height:1.2}
+.brand small{display:block;font-size:10.5px;color:var(--muted);letter-spacing:.14em}
+.tag{margin-left:auto;font-size:11.5px;font-weight:700;color:var(--teal-deep);
+  border:1px solid var(--teal-line);background:#fff;border-radius:999px;padding:5px 11px;white-space:nowrap}
+.hero{padding:20px 0 6px}
+.hero h1{margin:0;font-size:30px;line-height:1.26;letter-spacing:-.01em}
+.hero h1 em{font-style:normal;color:var(--teal-deep)}
+.hero p{margin:12px 0 0;font-size:14.5px;color:var(--ink2)}
+.cover{margin:20px 0 0;border-radius:var(--r);overflow:hidden;border:1px solid var(--teal-line);
+  box-shadow:0 12px 34px rgba(10,90,88,.10)}
+.cta{display:flex;flex-direction:column;gap:10px;margin:20px 0 0}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;min-height:52px;border-radius:16px;
+  font-size:16px;font-weight:800;letter-spacing:.01em;border:1px solid transparent}
+.btn-main{background:var(--teal);color:#fff;box-shadow:0 10px 26px rgba(15,163,160,.30)}
+.btn-line{background:#fff;color:var(--teal-deep);border-color:var(--teal-line)}
+.note{margin:10px 2px 0;font-size:12px;color:var(--muted);text-align:center}
+.note b{color:var(--teal-deep)}
+section{margin-top:26px}
+h2{font-size:17px;margin:0 0 12px;letter-spacing:.01em}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.card{background:#fff;border:1px solid var(--teal-line);border-radius:16px;padding:14px 13px}
+.card b{display:block;font-size:14px;margin-bottom:4px}
+.card span{font-size:12px;color:var(--muted);line-height:1.5}
+.card .ic{font-size:18px;display:block;margin-bottom:6px}
+.list{margin:0;padding:0 0 0 18px;font-size:13.5px;color:var(--ink2)}
+.list li{margin:7px 0}
+.tel{display:grid;gap:8px;font-size:14px}
+.tel a{display:flex;align-items:center;gap:9px;border:1px solid var(--teal-line);background:var(--teal-soft);
+  border-radius:14px;padding:12px 14px;font-weight:700;color:var(--ink)}
+.tel small{display:block;font-weight:600;color:var(--muted);font-size:11.5px;letter-spacing:.02em}
+footer{margin-top:30px;padding:18px 0 0;border-top:1px solid var(--teal-line);
+  font-size:11.5px;color:var(--muted);line-height:1.7}
+footer b{color:var(--ink2)}
+@media (min-width:640px){
+  .hero h1{font-size:38px}
+  .grid{grid-template-columns:repeat(3,1fr)}
+  .cta{flex-direction:row}
+  .btn{flex:1}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">
+      <img src="images/logo-mark-96.png" alt="MAN TO MAN KOREA" width="38" height="38">
+      <div><b>MAN TO MAN KOREA</b><small>MAN TO MAN · TRAVEL</small></div>
+      <span class="tag">中文站</span>
+    </div>
+  </header>
+
+  <main>
+    <div class="hero">
+      <h1>韩国旅行<br><em>一个页面，全都搞定</em></h1>
+      <p>首尔·济州·釜山韩国国内游，海外团队游，高尔夫与滑雪，团体·企业定制。<br>机票、酒店、门票实时预订。</p>
+    </div>
+
+    <div class="cover">
+      <img src="images/wechat-share-zh.jpg" alt="MAN TO MAN KOREA 韩国旅行 · 机票 · 酒店 · 定制" width="1080" height="1080">
+    </div>
+
+    <div class="cta">
+      <a class="btn btn-main" href="/?lang=zh" id="go">进入中文站 →</a>
+      <a class="btn btn-line" href="tel:+827075475947">电话咨询 070-7547-5947</a>
+    </div>
+    <p class="note" id="note"><b>正在打开中文站…</b> 若未自动跳转，请点击上方按钮。</p>
+
+    <section>
+      <h2>我们能为您安排</h2>
+      <div class="grid">
+        <div class="card"><span class="ic">🇰🇷</span><b>韩国国内游</b><span>首尔·济州·釜山·庆州·安东，美食与传统市场路线</span></div>
+        <div class="card"><span class="ic">✈️</span><b>海外团队游</b><span>日本·越南·泰国·欧洲等，团体与家庭出行</span></div>
+        <div class="card"><span class="ic">⛳</span><b>高尔夫 · 滑雪</b><span>球场预约、滑雪营与接驳，一站式安排</span></div>
+        <div class="card"><span class="ic">👥</span><b>团体 · 企业定制</b><span>奖励旅游、企业团建、协会团体行程设计</span></div>
+        <div class="card"><span class="ic">🎫</span><b>机票 · 酒店 · 门票</b><span>实时查询与预订，价格透明</span></div>
+        <div class="card"><span class="ic">💬</span><b>在线咨询</b><span>中文界面，13 种语言沟通（Mtalk）</span></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>为什么选择我们</h2>
+      <ul class="list">
+        <li>在韩国直接运营的旅行社 — 韩国国内游与海外团队游全都在这里</li>
+        <li>行程、报价、确认由专人一对一跟进</li>
+        <li>团体与自由行都做，从 1 人到数百人的团体都能安排</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>联系我们</h2>
+      <div class="tel">
+        <a href="tel:+827075475947">📞 070-7547-5947 <small>从中国拨打 +82-70-7547-5947</small></a>
+        <a href="mailto:memberstour@kakao.com?subject=%5B%E4%B8%AD%E6%96%87%E5%92%A8%E8%AF%A2%5D%20MAN%20TO%20MAN%20KOREA">✉️ memberstour@kakao.com <small>邮件咨询 · 24 小时内回复</small></a>
+        <a href="/?lang=zh">🌐 中文网站 <small>mantomankorea.com</small></a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <b>AMEN COMPANY Co., Ltd.</b>｜营业执照号 890-86-03758｜通讯销售业申报 제2026-서울중구-1797호｜旅游业登记 제2024-000075호<br>
+    地址 3F Annex 317, 49 Sejong-daero 21-gil, Jung-gu, Seoul, Republic of Korea<br>
+    © 2026 MAN TO MAN KOREA · All rights reserved.
+  </footer>
+</div>
+
+<script>
+/* 공유 카드로 들어온 손님을 잠시 뒤 실제 중국어 사이트로 이어 줍니다.
+   · ?stay=1 이면 그대로 머뭅니다(공식계정·검수용)
+   · 화면을 건드리면 자동 이동을 멈춥니다 */
+(function () {
+  var stay = /(\?|&)stay=1(&|$)/.test(location.search);
+  if (stay) { var n = document.getElementById('note'); if (n) n.innerHTML = '选择上方按钮即可进入中文站。'; return; }
+  var done = false;
+  function cancel() { done = true; }
+  ['pointerdown', 'touchstart', 'wheel', 'keydown', 'scroll'].forEach(function (ev) {
+    window.addEventListener(ev, cancel, { passive: true, once: true });
+  });
+  setTimeout(function () {
+    if (!done) location.replace('/?lang=zh');
+  }, 4500);
+})();
+</script>
+</body>
+</html>

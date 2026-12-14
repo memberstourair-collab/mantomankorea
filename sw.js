@@ -6,9 +6,9 @@
   https://mantomankorea.com/rights.html
 */
 /* 맨투맨코리아 PWA 서비스워커 — 셸은 캐시, HTML은 네트워크 우선 */
-var CACHE = 'mantoman-v32';   /* 2026-12-15 v32 — 양저우 2종 고객용 PDF 기준 정렬(대운하박물관 3일차·춘추항공 LCC 기내식 미포함) */
+var CACHE = 'mantoman-v33';   /* 2026-12-15 v33 — 정식 오픈 전 관계자 전용 입장 잠금(lock-gate.js · MTA2027 코드 · noindex) */
 var SHELL = [
-  './', './index.html', './zh.html', './manifest.json',
+  './', './index.html', './zh.html', './lock-gate.js', './manifest.json',
   './images/logo-mark.png', './images/mantoman-logo.png', './images/logo-mark-96.png',
   './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png',
   './images/hero-seoul.webp', './images/outbound-kyushu.webp', './images/outbound-danang.webp', './images/dom-jeju-signature.webp'

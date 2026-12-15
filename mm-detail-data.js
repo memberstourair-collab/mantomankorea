@@ -2829,7 +2829,7 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": "",
         "d": ""
@@ -2918,7 +2918,7 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": "",
         "d": ""
@@ -3007,15 +3007,15 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": {
           "ko": "현지식",
-          "en": "현지식"
+          "en": "Local dishes"
         },
         "d": {
           "ko": "현지식",
-          "en": "현지식"
+          "en": "Local dishes"
         }
       },
       "stay": {
@@ -3088,11 +3088,11 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": {
           "ko": "현지식",
-          "en": "현지식"
+          "en": "Local dishes"
         },
         "d": ""
       },
@@ -3145,7 +3145,7 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": "",
         "d": ""
@@ -3185,7 +3185,7 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": "",
         "d": ""
@@ -3463,7 +3463,7 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": "",
         "d": ""
@@ -3524,11 +3524,11 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": {
           "ko": "현지식",
-          "en": "현지식"
+          "en": "Local dishes"
         },
         "d": ""
       },
@@ -3581,7 +3581,7 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": "",
         "d": ""
@@ -3642,11 +3642,11 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": {
           "ko": "현지식",
-          "en": "현지식"
+          "en": "Local dishes"
         },
         "d": ""
       },
@@ -3734,11 +3734,11 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": {
           "ko": "현지식",
-          "en": "현지식"
+          "en": "Local dishes"
         },
         "d": ""
       },
@@ -3777,7 +3777,7 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": "",
         "d": ""
@@ -3999,7 +3999,7 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": "",
         "d": ""
@@ -4060,15 +4060,15 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": {
           "ko": "현지식",
-          "en": "현지식"
+          "en": "Local dishes"
         },
         "d": {
           "ko": "현지식",
-          "en": "현지식"
+          "en": "Local dishes"
         }
       },
       "stay": {
@@ -4134,15 +4134,15 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": {
           "ko": "현지식",
-          "en": "현지식"
+          "en": "Local dishes"
         },
         "d": {
           "ko": "현지식",
-          "en": "현지식"
+          "en": "Local dishes"
         }
       },
       "stay": {
@@ -4201,11 +4201,11 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": {
           "ko": "현지식",
-          "en": "현지식"
+          "en": "Local dishes"
         },
         "d": ""
       },
@@ -4265,7 +4265,7 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": "",
         "d": ""
@@ -4333,15 +4333,15 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": {
           "ko": "현지식",
-          "en": "현지식"
+          "en": "Local dishes"
         },
         "d": {
           "ko": "현지식",
-          "en": "현지식"
+          "en": "Local dishes"
         }
       },
       "stay": {
@@ -4414,15 +4414,15 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": {
           "ko": "현지식",
-          "en": "현지식"
+          "en": "Local dishes"
         },
         "d": {
           "ko": "현지식",
-          "en": "현지식"
+          "en": "Local dishes"
         }
       },
       "stay": {
@@ -4460,7 +4460,7 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": "",
         "d": ""
@@ -4745,7 +4745,7 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": "",
         "d": ""
@@ -4806,15 +4806,15 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": {
           "ko": "현지식",
-          "en": "현지식"
+          "en": "Local dishes"
         },
         "d": {
           "ko": "현지식",
-          "en": "현지식"
+          "en": "Local dishes"
         }
       },
       "stay": {
@@ -4880,15 +4880,15 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": {
           "ko": "현지식",
-          "en": "현지식"
+          "en": "Local dishes"
         },
         "d": {
           "ko": "현지식",
-          "en": "현지식"
+          "en": "Local dishes"
         }
       },
       "stay": {
@@ -4947,11 +4947,11 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": {
           "ko": "현지식",
-          "en": "현지식"
+          "en": "Local dishes"
         },
         "d": ""
       },
@@ -5011,7 +5011,7 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": "",
         "d": ""
@@ -5051,7 +5051,7 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": "",
         "d": ""
@@ -5315,7 +5315,7 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": "",
         "d": ""
@@ -5369,11 +5369,11 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": {
           "ko": "현지식",
-          "en": "현지식"
+          "en": "Local dishes"
         },
         "d": ""
       },
@@ -5419,7 +5419,7 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": "",
         "d": ""
@@ -5494,11 +5494,11 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": {
           "ko": "현지식",
-          "en": "현지식"
+          "en": "Local dishes"
         },
         "d": ""
       },
@@ -5565,11 +5565,11 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": {
           "ko": "현지식",
-          "en": "현지식"
+          "en": "Local dishes"
         },
         "d": ""
       },
@@ -5608,7 +5608,7 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": "",
         "d": ""
@@ -5830,7 +5830,7 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": "",
         "d": ""
@@ -5891,11 +5891,11 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": {
           "ko": "현지식",
-          "en": "현지식"
+          "en": "Local dishes"
         },
         "d": ""
       },
@@ -5969,15 +5969,15 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": {
           "ko": "현지식",
-          "en": "현지식"
+          "en": "Local dishes"
         },
         "d": {
           "ko": "현지식",
-          "en": "현지식"
+          "en": "Local dishes"
         }
       },
       "stay": {
@@ -6057,15 +6057,15 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": {
           "ko": "현지식",
-          "en": "현지식"
+          "en": "Local dishes"
         },
         "d": {
           "ko": "현지식",
-          "en": "현지식"
+          "en": "Local dishes"
         }
       },
       "stay": {
@@ -6103,7 +6103,7 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": "",
         "d": ""
@@ -6388,7 +6388,7 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": "",
         "d": ""
@@ -6449,11 +6449,11 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": {
           "ko": "현지식",
-          "en": "현지식"
+          "en": "Local dishes"
         },
         "d": ""
       },
@@ -6527,15 +6527,15 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": {
           "ko": "현지식",
-          "en": "현지식"
+          "en": "Local dishes"
         },
         "d": {
           "ko": "현지식",
-          "en": "현지식"
+          "en": "Local dishes"
         }
       },
       "stay": {
@@ -6615,15 +6615,15 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": {
           "ko": "현지식",
-          "en": "현지식"
+          "en": "Local dishes"
         },
         "d": {
           "ko": "현지식",
-          "en": "현지식"
+          "en": "Local dishes"
         }
       },
       "stay": {
@@ -6668,7 +6668,7 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": "",
         "d": ""
@@ -6708,7 +6708,7 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": "",
         "d": ""
@@ -6993,7 +6993,7 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": "",
         "d": ""
@@ -7054,11 +7054,11 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": {
           "ko": "현지식",
-          "en": "현지식"
+          "en": "Local dishes"
         },
         "d": ""
       },
@@ -7132,15 +7132,15 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": {
           "ko": "현지식",
-          "en": "현지식"
+          "en": "Local dishes"
         },
         "d": {
           "ko": "현지식",
-          "en": "현지식"
+          "en": "Local dishes"
         }
       },
       "stay": {
@@ -7220,15 +7220,15 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": {
           "ko": "현지식",
-          "en": "현지식"
+          "en": "Local dishes"
         },
         "d": {
           "ko": "현지식",
-          "en": "현지식"
+          "en": "Local dishes"
         }
       },
       "stay": {
@@ -7273,7 +7273,7 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": "",
         "d": ""
@@ -7313,7 +7313,7 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": "",
         "d": ""
@@ -7591,7 +7591,7 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": "",
         "d": ""
@@ -7652,11 +7652,11 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": {
           "ko": "현지식",
-          "en": "현지식"
+          "en": "Local dishes"
         },
         "d": ""
       },
@@ -7716,11 +7716,11 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": {
           "ko": "수원 통닭",
-          "en": "수원 통닭"
+          "en": "Suwon chicken"
         },
         "d": ""
       },
@@ -7773,7 +7773,7 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": "",
         "d": ""
@@ -7820,7 +7820,7 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": "",
         "d": ""
@@ -7860,7 +7860,7 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": "",
         "d": ""
@@ -8071,7 +8071,7 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": "",
         "d": ""
@@ -8132,11 +8132,11 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": {
           "ko": "현지식",
-          "en": "현지식"
+          "en": "Local dishes"
         },
         "d": ""
       },
@@ -8175,7 +8175,7 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": "",
         "d": ""
@@ -8215,7 +8215,7 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": "",
         "d": ""
@@ -8255,7 +8255,7 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": "",
         "d": ""
@@ -8466,7 +8466,7 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": "",
         "d": ""
@@ -8527,11 +8527,11 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": {
           "ko": "현지식",
-          "en": "현지식"
+          "en": "Local dishes"
         },
         "d": ""
       },
@@ -8570,7 +8570,7 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": "",
         "d": ""
@@ -8610,7 +8610,7 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": "",
         "d": ""
@@ -8650,7 +8650,7 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": "",
         "d": ""
@@ -8690,7 +8690,7 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": "",
         "d": ""
@@ -8926,7 +8926,7 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": "",
         "d": ""
@@ -9015,11 +9015,11 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": {
           "ko": "현지식",
-          "en": "현지식"
+          "en": "Local dishes"
         },
         "d": ""
       },
@@ -9100,11 +9100,11 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": {
           "ko": "현지식",
-          "en": "현지식"
+          "en": "Local dishes"
         },
         "d": ""
       },
@@ -9164,11 +9164,11 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": {
           "ko": "수원 통닭",
-          "en": "수원 통닭"
+          "en": "Suwon chicken"
         },
         "d": ""
       },
@@ -9228,7 +9228,7 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": "",
         "d": ""
@@ -9268,7 +9268,7 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": "",
         "d": ""
@@ -9490,11 +9490,11 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": {
           "ko": "쿠킹 클래스",
-          "en": "쿠킹 클래스"
+          "en": "Cooking class"
         },
         "d": ""
       },
@@ -9575,11 +9575,11 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": {
           "ko": "현지식",
-          "en": "현지식"
+          "en": "Local dishes"
         },
         "d": ""
       },
@@ -9653,11 +9653,11 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": {
           "ko": "현지식",
-          "en": "현지식"
+          "en": "Local dishes"
         },
         "d": ""
       },
@@ -9731,11 +9731,11 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": {
           "ko": "현지식",
-          "en": "현지식"
+          "en": "Local dishes"
         },
         "d": ""
       },
@@ -9795,7 +9795,7 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": "",
         "d": ""
@@ -9835,7 +9835,7 @@ window.MM_DT = {
       "meals": {
         "b": {
           "ko": "조식 (호텔)",
-          "en": "조식 (호텔)"
+          "en": "Hotel breakfast"
         },
         "l": "",
         "d": ""

@@ -16,7 +16,11 @@ window.MM_CN = [
   "ko": "[양저우] 수서호 · 개원 · 하원 3박 4일 — 춘추항공 직항 · 일요일 출발",
   "en": "[Yangzhou] Slender West Lake · Ge & He Gardens 3N4D — Spring Airlines nonstop · Sunday",
   "region": "china",
-  "style": ["senior", "family", "group"],
+  "style": [
+   "senior",
+   "family",
+   "group"
+  ],
   "days": 4,
   "nights": 3,
   "dur": "",
@@ -80,17 +84,45 @@ window.MM_CN = [
    "Visa fees where required",
    "Extra costs from natural disasters or cancelled flights"
   ],
-  "tags": ["#양저우", "#춘추항공직항", "#수서호", "#개원", "#대운하박물관"],
-  "dep": { "ko": "매주 일요일 출발 (춘추항공 9C6182 인천 20:30 / 9C6181 양저우 16:25) · 최소 4명", "en": "Every Sunday (Spring Airlines 9C6182 Incheon 20:30 / 9C6181 Yangzhou 16:25) · min. 4 travellers" },
-  "city": { "ko": "양저우", "en": "Yangzhou" },
+  "tags": [
+   "#양저우",
+   "#춘추항공직항",
+   "#수서호",
+   "#개원",
+   "#대운하박물관"
+  ],
+  "dep": {
+   "ko": "매주 일요일 출발 (춘추항공 9C6182 인천 20:30 / 9C6181 양저우 16:25) · 최소 4명",
+   "en": "Every Sunday (Spring Airlines 9C6182 Incheon 20:30 / 9C6181 Yangzhou 16:25) · min. 4 travellers"
+  },
+  "city": {
+   "ko": "양저우",
+   "en": "Yangzhou"
+  },
   "meet": [
-   { "t": "20:30", "ko": "인천 출발 9C6182 (일) → 21:40 양저우 도착", "en": "9C6182 departs Incheon (Sun) → Yangzhou 21:40" },
-   { "t": "16:25", "ko": "양저우 출발 9C6181 (수) → 19:30 인천 도착", "en": "9C6181 departs Yangzhou (Wed) → Incheon 19:30" }
+   {
+    "t": "20:30",
+    "ko": "인천 출발 9C6182 (일) → 21:40 양저우 도착",
+    "en": "9C6182 departs Incheon (Sun) → Yangzhou 21:40"
+   },
+   {
+    "t": "16:25",
+    "ko": "양저우 출발 9C6181 (수) → 19:30 인천 도착",
+    "en": "9C6181 departs Yangzhou (Wed) → Incheon 19:30"
+   }
   ],
   "tz": "Asia/Shanghai",
-  "rooms": [1, 2],
+  "rooms": [
+   1,
+   2
+  ],
   "roomJoin": false,
-  "care": ["airportPickup", "guide", "car", "emergency"],
+  "care": [
+   "airportPickup",
+   "guide",
+   "car",
+   "emergency"
+  ],
   "guide": true
  },
  {
@@ -98,7 +130,11 @@ window.MM_CN = [
   "ko": "[양저우] 수서호 · 개원 · 하원 · 진장 4박 5일 — 춘추항공 직항 · 수요일 출발",
   "en": "[Yangzhou] Slender West Lake · Gardens · Zhenjiang 4N5D — Spring Airlines nonstop · Wednesday",
   "region": "china",
-  "style": ["senior", "family", "group"],
+  "style": [
+   "senior",
+   "family",
+   "group"
+  ],
   "days": 5,
   "nights": 4,
   "dur": "",
@@ -164,17 +200,45 @@ window.MM_CN = [
    "Visa fees where required",
    "Extra costs from natural disasters or cancelled flights"
   ],
-  "tags": ["#양저우", "#진장", "#춘추항공직항", "#수서호", "#금산사"],
-  "dep": { "ko": "매주 수요일 출발 (춘추항공 9C6182 인천 20:30 / 9C6181 양저우 16:25) · 최소 4명", "en": "Every Wednesday (Spring Airlines 9C6182 Incheon 20:30 / 9C6181 Yangzhou 16:25) · min. 4 travellers" },
-  "city": { "ko": "양저우·진장", "en": "Yangzhou • Zhenjiang" },
+  "tags": [
+   "#양저우",
+   "#진장",
+   "#춘추항공직항",
+   "#수서호",
+   "#금산사"
+  ],
+  "dep": {
+   "ko": "매주 수요일 출발 (춘추항공 9C6182 인천 20:30 / 9C6181 양저우 16:25) · 최소 4명",
+   "en": "Every Wednesday (Spring Airlines 9C6182 Incheon 20:30 / 9C6181 Yangzhou 16:25) · min. 4 travellers"
+  },
+  "city": {
+   "ko": "양저우·진장",
+   "en": "Yangzhou • Zhenjiang"
+  },
   "meet": [
-   { "t": "20:30", "ko": "인천 출발 9C6182 (수) → 21:40 양저우 도착", "en": "9C6182 departs Incheon (Wed) → Yangzhou 21:40" },
-   { "t": "16:25", "ko": "양저우 출발 9C6181 (일) → 19:30 인천 도착", "en": "9C6181 departs Yangzhou (Sun) → Incheon 19:30" }
+   {
+    "t": "20:30",
+    "ko": "인천 출발 9C6182 (수) → 21:40 양저우 도착",
+    "en": "9C6182 departs Incheon (Wed) → Yangzhou 21:40"
+   },
+   {
+    "t": "16:25",
+    "ko": "양저우 출발 9C6181 (일) → 19:30 인천 도착",
+    "en": "9C6181 departs Yangzhou (Sun) → Incheon 19:30"
+   }
   ],
   "tz": "Asia/Shanghai",
-  "rooms": [1, 2],
+  "rooms": [
+   1,
+   2
+  ],
   "roomJoin": false,
-  "care": ["airportPickup", "guide", "car", "emergency"],
+  "care": [
+   "airportPickup",
+   "guide",
+   "car",
+   "emergency"
+  ],
   "guide": true
  },
  {
@@ -182,7 +246,10 @@ window.MM_CN = [
   "ko": "[장시성] 망선곡 선협 야경 · 삼청산 비경 3박 4일",
   "en": "[Jiangxi] Wangxian Valley & Mount Sanqing · 3N4D",
   "region": "china",
-  "style": ["family", "senior"],
+  "style": [
+   "family",
+   "senior"
+  ],
   "days": 4,
   "nights": 3,
   "dur": "",
@@ -222,16 +289,30 @@ window.MM_CN = [
    "가이드·기사 팁",
    "비자·입국 수수료"
   ],
-  "tags": ["#망선곡", "#삼청산", "#장시성", "#절벽야경"],
-  "dep": {"ko": "매주 화·금·일 출발 · 최소 4명", "en": "Every Tue, Fri & Sun · min. 4 travellers"},
-  "city": {"ko": "상하이·상라오", "en": "Shanghai • Shangrao"}
+  "tags": [
+   "#망선곡",
+   "#삼청산",
+   "#장시성",
+   "#절벽야경"
+  ],
+  "dep": {
+   "ko": "매주 화·금·일 출발 · 최소 4명",
+   "en": "Every Tue, Fri & Sun · min. 4 travellers"
+  },
+  "city": {
+   "ko": "상하이·상라오",
+   "en": "Shanghai • Shangrao"
+  }
  },
  {
   "code": "MTA-OB-LSN4",
   "ko": "[장시성] 여산(루산) 근현대사 · 미려별장 · 난창 3박 4일",
   "en": "[Jiangxi] Mount Lu, Meilu Villa & Nanchang · 3N4D",
   "region": "china",
-  "style": ["senior", "family"],
+  "style": [
+   "senior",
+   "family"
+  ],
   "days": 4,
   "nights": 3,
   "dur": "",
@@ -271,9 +352,20 @@ window.MM_CN = [
    "가이드·기사 팁",
    "비자·입국 수수료"
   ],
-  "tags": ["#여산", "#루산", "#미려별장", "#난창"],
-  "dep": {"ko": "매주 일·수·금 출발 · 최소 4명", "en": "Every Sun, Wed & Fri · min. 4 travellers"},
-  "city": {"ko": "난창·여산", "en": "Nanchang • Mount Lu"}
+  "tags": [
+   "#여산",
+   "#루산",
+   "#미려별장",
+   "#난창"
+  ],
+  "dep": {
+   "ko": "매주 일·수·금 출발 · 최소 4명",
+   "en": "Every Sun, Wed & Fri · min. 4 travellers"
+  },
+  "city": {
+   "ko": "난창·여산",
+   "en": "Nanchang • Mount Lu"
+  }
  },
  {
   "code": "MTA-OB-JXC6",
@@ -344,229 +436,240 @@ window.MM_CN = [
    "en": "Nanchang • Mount Lu • Jingdezhen • Wuyuan • Shangrao"
   }
  },
-{
- "code": "MTA-OB-CAN3",
- "ko": "[대한항공] 광저우 핵심 2박 3일 — 사면도 · 광저우타워 · 주강야유",
- "en": "[Korean Air] Guangzhou Essentials 2N3D — Shamian Island · Canton Tower · Pearl River night cruise",
- "region": "china",
- "style": [
-  "family",
-  "group",
-  "senior"
- ],
- "days": 3,
- "nights": 2,
- "dur": "",
- "price": null,
- "photo": "images/china/can01-a.webp",
- "badge": "대한항공 직항",
- "min": 4,
- "priv": true,
- "three": false,
- "sum": "대한항공 KE867 오전 편으로 인천을 나서면 점심 무렵 광저우에 닿습니다. 공항에서 시내로 들어와 딤섬으로 첫 끼를 열고, 유럽 조계지의 흔적이 남은 사면도와 옛 골목을 살려 낸 영경방·리완호수를 걷습니다. 저녁에는 주강 유람선에 올라 광저우타워가 물빛으로 물드는 야경을 보고, 488m 전망대에서 도시의 불빛을 내려다봅니다. 이튿날은 광둥 민간공예의 정수가 모인 진가사, 도시의 시작을 알리는 월수공원 오양석, 베이징루 보행가로 하루를 채우고, 마지막 날은 주강변 아침 산책 뒤 KE868 편으로 인천에 돌아옵니다. 왕복 항공과 2박 숙박(조식 포함), 전용차량, 한국어 인솔과 현지 가이드, 일정표 기재 식사, 입장료, 여행자보험이 포함됩니다.",
- "sumEn": "A morning Korean Air KE867 puts Guangzhou within reach by lunchtime. From the airport you head into the city for a dim sum first meal, then walk Shamian Island with its European concession streets and Yongqingfang, the restored old quarter beside Liwan Lake. In the evening a Pearl River cruise shows Canton Tower lighting up over the water, followed by the 488 m observation deck above the city. Day two gathers the finest Cantonese craft at the Chen Clan Ancestral Hall, the Five Rams of Yuexiu Park where the city began, and Beijing Road pedestrian street, and the last morning takes a riverside walk before KE868 returns you to Incheon. Return flights, two nights with breakfast, a private coach, a Korean-speaking tour leader with a local guide, the listed meals, admissions and travel insurance are included.",
- "it": [
-  "1일차 인천 → 광저우 — 06:50 인천공항 제2여객터미널 집결 · 09:00 대한항공 KE867 출발 · 12:10 광저우 바이윈공항 도착 · 14:10 중식 광저우 딤섬 · 15:40 사면도 산책(조계지 건축·성당) · 17:00 영경방·리완호수 · 18:30 석식 광둥요리 · 19:50 주강 야유 · 21:00 광저우타워 전망대 488m 야경 · 22:20 호텔 체크인",
-  "2일차 진가사 · 월수공원 · 베이징루 — 호텔 조식 · 09:00 진가사(광둥 민간공예박물관) · 10:40 월수공원 오양석·진해루 · 12:10 중식 광둥식 정찬 · 13:40 베이징루 보행가·송명 노면 유적 · 15:30 자유시간 · 17:30 석식 광저우 로스트구스 · 19:00 호텔",
-  "3일차 광저우 → 인천 — 호텔 조식 · 08:40 주강변 아침 산책 · 09:30 공항 이동(약 45분) · 10:40 공항 도착·단체 수속 · 13:20 대한항공 KE868 출발 · 17:55 인천 도착"
- ],
- "itEn": [
-  "Day 1 Incheon → Guangzhou — 06:50 meet at Incheon Terminal 2 · 09:00 Korean Air KE867 departs · 12:10 land at Guangzhou Baiyun · 14:10 dim sum lunch · 15:40 Shamian Island walk (concession architecture and church) · 17:00 Yongqingfang and Liwan Lake · 18:30 Cantonese dinner · 19:50 Pearl River night cruise · 21:00 Canton Tower 488 m observation deck at night · 22:20 hotel check-in",
-  "Day 2 Chen Clan Hall · Yuexiu Park · Beijing Road — hotel breakfast · 09:00 Chen Clan Ancestral Hall (Guangdong Folk Craft Museum) · 10:40 Yuexiu Park, Five Rams Statue and Zhenhai Tower · 12:10 Cantonese set lunch · 13:40 Beijing Road pedestrian street and Song–Ming road remains · 15:30 free time · 17:30 Cantonese roast goose dinner · 19:00 hotel",
-  "Day 3 Guangzhou → Incheon — hotel breakfast · 08:40 riverside morning walk · 09:30 transfer to the airport (about 45 min) · 10:40 airport arrival and group check-in · 13:20 Korean Air KE868 departs · 17:55 arrive Incheon"
- ],
- "inc": [
-  "인천 ↔ 광저우 왕복 항공료 (대한항공 KE867/KE868) · 유류할증료 · 공항세",
-  "광저우 5성 호텔 2박 (2인 1실 트윈 · 조식 포함)",
-  "전용차량 1대 · 일정 전일 (공항 송·영 포함)",
-  "한국어 인솔자 + 현지 가이드",
-  "일정표 기재 식사 (조식 2 · 중식 2 · 석식 2)",
-  "관광지 입장료 — 진가사 · 월수공원 진해루",
-  "주강 야유 승선권 · 광저우타워 전망대(488m) 입장권",
-  "여행자보험 (국내 원 보험 기준)"
- ],
- "incEn": [
-  "Return air fare Incheon–Guangzhou on Korean Air KE867/KE868, fuel surcharge and airport tax",
-  "2 nights at a 5-star Guangzhou hotel (twin sharing, breakfast included)",
-  "Private coach for the whole itinerary (airport transfers included)",
-  "Korean-speaking tour leader plus local guide",
-  "Meals listed in the itinerary (2 breakfasts, 2 lunches, 2 dinners)",
-  "Admissions — Chen Clan Ancestral Hall, Zhenhai Tower in Yuexiu Park",
-  "Pearl River night cruise ticket and Canton Tower 488 m observation deck",
-  "Travel insurance (Korean domestic insurer basis)"
- ],
- "exc": [
-  "가이드 · 기사 팁",
-  "개인 경비 · 음료 · 주류",
-  "1인 1실 사용 시 싱글차지",
-  "자유시간 식사 · 쇼핑",
-  "선택 관광 · 추가 입장료",
-  "비자 발급 비용 (필요 시)",
-  "천재지변 · 결항에 따른 추가 비용"
- ],
- "excEn": [
-  "Guide and driver tips",
-  "Personal expenses, drinks and alcohol",
-  "Single supplement for sole use of a room",
-  "Meals and shopping during free time",
-  "Optional tours and extra admissions",
-  "Visa fees where required",
-  "Extra costs from natural disasters or cancelled flights"
- ],
- "tags": [
-  "#광저우",
-  "#대한항공직항",
-  "#사면도",
-  "#광저우타워",
-  "#주강야유"
- ],
- "dep": {
-  "ko": "매일 출발 (대한항공 KE867 인천 09:00 / KE868 광저우 13:20) · 최소 4명",
-  "en": "Daily (Korean Air KE867 Incheon 09:00 / KE868 Guangzhou 13:20) · min. 4 travellers"
- },
- "city": {
-  "ko": "광저우",
-  "en": "Guangzhou"
- },
- "meet": [
-  {
-   "t": "09:00",
-   "ko": "인천 출발 KE867 (매일) → 12:10 광저우 도착",
-   "en": "KE867 departs Incheon 09:00 (daily) → Guangzhou 12:10"
+ {
+  "code": "MTA-OB-CAN3",
+  "ko": "[대한항공] 광저우 핵심 2박 3일 — 사면도 · 광저우타워 · 주강야유",
+  "en": "[Korean Air] Guangzhou Essentials 2N3D — Shamian Island · Canton Tower · Pearl River night cruise",
+  "region": "china",
+  "style": [
+   "family",
+   "group",
+   "senior"
+  ],
+  "days": 3,
+  "nights": 2,
+  "dur": "",
+  "price": null,
+  "photo": "images/china/can01-a.webp",
+  "badge": "대한항공 직항",
+  "min": 4,
+  "priv": true,
+  "three": false,
+  "sum": "대한항공 KE867 오전 편으로 인천을 나서면 점심 무렵 광저우에 닿습니다. 공항에서 시내로 들어와 딤섬으로 첫 끼를 열고, 유럽 조계지의 흔적이 남은 사면도와 옛 골목을 살려 낸 영경방·리완호수를 걷습니다. 저녁에는 주강 유람선에 올라 광저우타워가 물빛으로 물드는 야경을 보고, 488m 전망대에서 도시의 불빛을 내려다봅니다. 이튿날은 광둥 민간공예의 정수가 모인 진가사, 도시의 시작을 알리는 월수공원 오양석, 베이징루 보행가로 하루를 채우고, 마지막 날은 주강변 아침 산책 뒤 KE868 편으로 인천에 돌아옵니다. 왕복 항공과 2박 숙박(조식 포함), 전용차량, 한국어 인솔과 현지 가이드, 일정표 기재 식사, 입장료, 여행자보험이 포함됩니다.",
+  "sumEn": "A morning Korean Air KE867 puts Guangzhou within reach by lunchtime. From the airport you head into the city for a dim sum first meal, then walk Shamian Island with its European concession streets and Yongqingfang, the restored old quarter beside Liwan Lake. In the evening a Pearl River cruise shows Canton Tower lighting up over the water, followed by the 488 m observation deck above the city. Day two gathers the finest Cantonese craft at the Chen Clan Ancestral Hall, the Five Rams of Yuexiu Park where the city began, and Beijing Road pedestrian street, and the last morning takes a riverside walk before KE868 returns you to Incheon. Return flights, two nights with breakfast, a private coach, a Korean-speaking tour leader with a local guide, the listed meals, admissions and travel insurance are included.",
+  "it": [
+   "1일차 인천 → 광저우 — 06:50 인천공항 제2여객터미널 집결 · 09:00 대한항공 KE867 출발 · 12:10 광저우 바이윈공항 도착 · 14:10 중식 광저우 딤섬 · 15:40 사면도 산책(조계지 건축·성당) · 17:00 영경방·리완호수 · 18:30 석식 광둥요리 · 19:50 주강 야유 · 21:00 광저우타워 전망대 488m 야경 · 22:20 호텔 체크인",
+   "2일차 진가사 · 월수공원 · 베이징루 — 호텔 조식 · 09:00 진가사(광둥 민간공예박물관) · 10:40 월수공원 오양석·진해루 · 12:10 중식 광둥식 정찬 · 13:40 베이징루 보행가·송명 노면 유적 · 15:30 자유시간 · 17:30 석식 광저우 로스트구스 · 19:00 호텔",
+   "3일차 광저우 → 인천 — 호텔 조식 · 08:40 주강변 아침 산책 · 09:30 공항 이동(약 45분) · 10:40 공항 도착·단체 수속 · 13:20 대한항공 KE868 출발 · 17:55 인천 도착"
+  ],
+  "itEn": [
+   "Day 1 Incheon → Guangzhou — 06:50 meet at Incheon Terminal 2 · 09:00 Korean Air KE867 departs · 12:10 land at Guangzhou Baiyun · 14:10 dim sum lunch · 15:40 Shamian Island walk (concession architecture and church) · 17:00 Yongqingfang and Liwan Lake · 18:30 Cantonese dinner · 19:50 Pearl River night cruise · 21:00 Canton Tower 488 m observation deck at night · 22:20 hotel check-in",
+   "Day 2 Chen Clan Hall · Yuexiu Park · Beijing Road — hotel breakfast · 09:00 Chen Clan Ancestral Hall (Guangdong Folk Craft Museum) · 10:40 Yuexiu Park, Five Rams Statue and Zhenhai Tower · 12:10 Cantonese set lunch · 13:40 Beijing Road pedestrian street and Song–Ming road remains · 15:30 free time · 17:30 Cantonese roast goose dinner · 19:00 hotel",
+   "Day 3 Guangzhou → Incheon — hotel breakfast · 08:40 riverside morning walk · 09:30 transfer to the airport (about 45 min) · 10:40 airport arrival and group check-in · 13:20 Korean Air KE868 departs · 17:55 arrive Incheon"
+  ],
+  "inc": [
+   "인천 ↔ 광저우 왕복 항공료 (대한항공 KE867/KE868) · 유류할증료 · 공항세",
+   "광저우 5성 호텔 2박 (2인 1실 트윈 · 조식 포함)",
+   "전용차량 1대 · 일정 전일 (공항 송·영 포함)",
+   "한국어 인솔자 + 현지 가이드",
+   "일정표 기재 식사 (조식 2 · 중식 2 · 석식 2)",
+   "관광지 입장료 — 진가사 · 월수공원 진해루",
+   "주강 야유 승선권 · 광저우타워 전망대(488m) 입장권",
+   "여행자보험 (국내 원 보험 기준)"
+  ],
+  "incEn": [
+   "Return air fare Incheon–Guangzhou on Korean Air KE867/KE868, fuel surcharge and airport tax",
+   "2 nights at a 5-star Guangzhou hotel (twin sharing, breakfast included)",
+   "Private coach for the whole itinerary (airport transfers included)",
+   "Korean-speaking tour leader plus local guide",
+   "Meals listed in the itinerary (2 breakfasts, 2 lunches, 2 dinners)",
+   "Admissions — Chen Clan Ancestral Hall, Zhenhai Tower in Yuexiu Park",
+   "Pearl River night cruise ticket and Canton Tower 488 m observation deck",
+   "Travel insurance (Korean domestic insurer basis)"
+  ],
+  "exc": [
+   "가이드 · 기사 팁",
+   "개인 경비 · 음료 · 주류",
+   "1인 1실 사용 시 싱글차지",
+   "자유시간 식사 · 쇼핑",
+   "선택 관광 · 추가 입장료",
+   "비자 발급 비용 (필요 시)",
+   "천재지변 · 결항에 따른 추가 비용"
+  ],
+  "excEn": [
+   "Guide and driver tips",
+   "Personal expenses, drinks and alcohol",
+   "Single supplement for sole use of a room",
+   "Meals and shopping during free time",
+   "Optional tours and extra admissions",
+   "Visa fees where required",
+   "Extra costs from natural disasters or cancelled flights"
+  ],
+  "tags": [
+   "#광저우",
+   "#대한항공직항",
+   "#사면도",
+   "#광저우타워",
+   "#주강야유"
+  ],
+  "dep": {
+   "ko": "매일 출발 (대한항공 KE867 인천 09:00 / KE868 광저우 13:20) · 최소 4명",
+   "en": "Daily (Korean Air KE867 Incheon 09:00 / KE868 Guangzhou 13:20) · min. 4 travellers"
   },
-  {
-   "t": "13:20",
-   "ko": "광저우 출발 KE868 → 17:55 인천 도착",
-   "en": "KE868 departs Guangzhou 13:20 → Incheon 17:55"
-  }
- ],
- "tz": "Asia/Shanghai",
- "rooms": [
-  1,
-  2
- ],
- "roomJoin": false,
- "care": [
-  "airportPickup",
-  "guide",
-  "car",
-  "emergency"
- ],
- "guide": true
-},
-{
- "code": "MTA-OB-CAN4",
- "ko": "[대한항공] 광저우 명품 3박 4일 — 백운산 폭포 · 영남인상원 · 주강야유",
- "en": "[Korean Air] Guangzhou Signature 3N4D — Baiyun Mountain · Lingnan Impression Park · Pearl River cruise",
- "region": "china",
- "style": [
-  "family",
-  "group",
-  "senior"
- ],
- "days": 4,
- "nights": 3,
- "dur": "",
- "price": null,
- "photo": "images/china/can02-a.webp",
- "badge": "대한항공 직항",
- "min": 4,
- "priv": true,
- "three": false,
- "sum": "같은 대한항공 KE867 편으로 출발하되 하루를 더 두고 광저우를 안쪽까지 봅니다. 첫날은 사면도와 영경방, 주강 야유와 광저우타워 야경으로 문을 열고, 둘째 날은 진가사에서 광둥 민간공예를 본 뒤 대학성의 영남인상원에서 사자춤과 옛 광둥 마을을 만납니다. 셋째 날은 백운산 케이블카로 마성령에 올라 도시를 내려다보고 계곡과 폭포 길을 걸은 뒤, 화성광장에서 광저우 도서관과 오페라하우스 외관을 봅니다. 마지막 날 리완호수 아침 산책 뒤 KE868 편으로 돌아옵니다. 왕복 항공과 3박 숙박(조식 포함), 전용차량, 한국어 인솔과 현지 가이드, 일정표 기재 식사, 입장료, 여행자보험이 포함됩니다.",
- "sumEn": "The same morning Korean Air KE867, with one more day to see Guangzhou properly. Day one opens with Shamian Island, Yongqingfang, the Pearl River cruise and Canton Tower at night; day two takes in the Cantonese crafts of the Chen Clan Ancestral Hall and then Lingnan Impression Park on the University Town island, with its lion dance and old Cantonese lanes. Day three rides the Baiyun Mountain cable car to Moxing Summit for the city view, walks the valley waterfall path, and ends at Huacheng Square with the Guangzhou Library and Opera House. The last morning walks Liwan Lake before KE868. Return flights, three nights with breakfast, a private coach, a Korean-speaking tour leader with a local guide, the listed meals, admissions and travel insurance are included.",
- "it": [
-  "1일차 인천 → 광저우 — 06:50 인천공항 제2여객터미널 집결 · 09:00 대한항공 KE867 출발 · 12:10 광저우 바이윈공항 도착 · 14:10 중식 광저우 딤섬 · 15:40 사면도 산책 · 17:00 영경방·리완호수 · 18:30 석식 광둥요리 · 19:50 주강 야유 · 21:00 광저우타워 전망대 488m 야경 · 22:20 호텔 체크인",
-  "2일차 진가사 · 영남인상원 — 호텔 조식 · 09:00 진가사(광둥 민간공예박물관) · 10:40 대학성 이동 · 11:30 영남인상원(광둥 민속촌·사자춤·옛 거리) · 13:20 중식 광둥 향토요리 · 15:00 베이징루 보행가·송명 노면 유적 · 17:30 석식 광저우 로스트구스 · 19:00 호텔",
-  "3일차 백운산 · 화성광장 — 호텔 조식 · 09:00 백운산 케이블카 → 마성령 전망 · 11:00 포곡 계곡·폭포 산책 · 12:20 중식 · 14:00 화성광장·광저우 도서관·오페라하우스 외관 · 16:00 자유시간(톈허) · 17:40 딤섬 석식 · 19:00 호텔",
-  "4일차 광저우 → 인천 — 호텔 조식 · 09:00 리완호수 아침 산책 · 09:50 공항 이동(약 50분) · 10:40 공항 도착·단체 수속 · 13:20 대한항공 KE868 출발 · 17:55 인천 도착"
- ],
- "itEn": [
-  "Day 1 Incheon → Guangzhou — 06:50 meet at Incheon Terminal 2 · 09:00 Korean Air KE867 departs · 12:10 land at Guangzhou Baiyun · 14:10 dim sum lunch · 15:40 Shamian Island walk · 17:00 Yongqingfang and Liwan Lake · 18:30 Cantonese dinner · 19:50 Pearl River night cruise · 21:00 Canton Tower 488 m observation deck at night · 22:20 hotel check-in",
-  "Day 2 Chen Clan Hall · Lingnan Impression Park — hotel breakfast · 09:00 Chen Clan Ancestral Hall · 10:40 drive to University Town · 11:30 Lingnan Impression Park (Cantonese folk village, lion dance, old lanes) · 13:20 local Cantonese lunch · 15:00 Beijing Road pedestrian street · 17:30 Cantonese roast goose dinner · 19:00 hotel",
-  "Day 3 Baiyun Mountain · Huacheng Square — hotel breakfast · 09:00 Baiyun Mountain cable car to Moxing Summit · 11:00 Pugu valley and waterfall walk · 12:20 lunch · 14:00 Huacheng Square, Guangzhou Library and Opera House exterior · 16:00 free time in Tianhe · 17:40 dim sum dinner · 19:00 hotel",
-  "Day 4 Guangzhou → Incheon — hotel breakfast · 09:00 Liwan Lake morning walk · 09:50 transfer to the airport (about 50 min) · 10:40 airport arrival and group check-in · 13:20 Korean Air KE868 departs · 17:55 arrive Incheon"
- ],
- "inc": [
-  "인천 ↔ 광저우 왕복 항공료 (대한항공 KE867/KE868) · 유류할증료 · 공항세",
-  "광저우 5성 호텔 3박 (2인 1실 트윈 · 조식 포함)",
-  "전용차량 1대 · 일정 전일 (공항 송·영 포함)",
-  "한국어 인솔자 + 현지 가이드",
-  "일정표 기재 식사 (조식 3 · 중식 3 · 석식 3)",
-  "관광지 입장료 — 진가사 · 영남인상원 · 백운산",
-  "백운산 케이블카 왕복권",
-  "주강 야유 승선권 · 광저우타워 전망대(488m) 입장권",
-  "여행자보험 (국내 원 보험 기준)"
- ],
- "incEn": [
-  "Return air fare Incheon–Guangzhou on Korean Air KE867/KE868, fuel surcharge and airport tax",
-  "3 nights at a 5-star Guangzhou hotel (twin sharing, breakfast included)",
-  "Private coach for the whole itinerary (airport transfers included)",
-  "Korean-speaking tour leader plus local guide",
-  "Meals listed in the itinerary (3 breakfasts, 3 lunches, 3 dinners)",
-  "Admissions — Chen Clan Ancestral Hall, Lingnan Impression Park, Baiyun Mountain",
-  "Baiyun Mountain cable car round trip",
-  "Pearl River night cruise ticket and Canton Tower 488 m observation deck",
-  "Travel insurance (Korean domestic insurer basis)"
- ],
- "exc": [
-  "가이드 · 기사 팁",
-  "개인 경비 · 음료 · 주류",
-  "1인 1실 사용 시 싱글차지",
-  "자유시간 식사 · 쇼핑",
-  "선택 관광 · 추가 입장료",
-  "비자 발급 비용 (필요 시)",
-  "천재지변 · 결항에 따른 추가 비용"
- ],
- "excEn": [
-  "Guide and driver tips",
-  "Personal expenses, drinks and alcohol",
-  "Single supplement for sole use of a room",
-  "Meals and shopping during free time",
-  "Optional tours and extra admissions",
-  "Visa fees where required",
-  "Extra costs from natural disasters or cancelled flights"
- ],
- "tags": [
-  "#광저우",
-  "#대한항공직항",
-  "#백운산",
-  "#영남인상원",
-  "#주강야유"
- ],
- "dep": {
-  "ko": "매일 출발 (대한항공 KE867 인천 09:00 / KE868 광저우 13:20) · 최소 4명",
-  "en": "Daily (Korean Air KE867 Incheon 09:00 / KE868 Guangzhou 13:20) · min. 4 travellers"
- },
- "city": {
-  "ko": "광저우",
-  "en": "Guangzhou"
- },
- "meet": [
-  {
-   "t": "09:00",
-   "ko": "인천 출발 KE867 (매일) → 12:10 광저우 도착",
-   "en": "KE867 departs Incheon 09:00 (daily) → Guangzhou 12:10"
+  "city": {
+   "ko": "광저우",
+   "en": "Guangzhou"
   },
-  {
-   "t": "13:20",
-   "ko": "광저우 출발 KE868 → 17:55 인천 도착",
-   "en": "KE868 departs Guangzhou 13:20 → Incheon 17:55"
-  }
- ],
- "tz": "Asia/Shanghai",
- "rooms": [
-  1,
-  2
- ],
- "roomJoin": false,
- "care": [
-  "airportPickup",
-  "guide",
-  "car",
-  "emergency"
- ],
- "guide": true
-}
-
+  "meet": [
+   {
+    "t": "09:00",
+    "ko": "인천 출발 KE867 (매일) → 12:10 광저우 도착",
+    "en": "KE867 departs Incheon 09:00 (daily) → Guangzhou 12:10"
+   },
+   {
+    "t": "13:20",
+    "ko": "광저우 출발 KE868 → 17:55 인천 도착",
+    "en": "KE868 departs Guangzhou 13:20 → Incheon 17:55"
+   }
+  ],
+  "tz": "Asia/Shanghai",
+  "rooms": [
+   1,
+   2
+  ],
+  "roomJoin": false,
+  "care": [
+   "airportPickup",
+   "guide",
+   "car",
+   "emergency"
+  ],
+  "guide": true,
+  "zh": "【大韩航空】广州精华3天2晚 — 沙面岛·广州塔·珠江夜游",
+  "ja": "【大韓航空】広州ハイライト2泊3日 — 沙面島・広州塔・珠江ナイトクルーズ",
+  "ru": "[Korean Air] Гуанчжоу: главное за 3 дня — Шамянь, Кантон-Тауэр, круиз по Чжуцзян",
+  "sumZh": "搭乘大韩航空KE867上午航班从仁川出发，中午时分抵达广州。从机场进城后以广式点心开启第一餐，随后漫步沙面岛，走一走保留欧陆风情的旧租界街道，以及把老巷子重新唤活的永庆坊、荔湾湖。晚上登珠江游船，看广州塔在水面点亮，再登上488米观景台俯瞰城市灯火。第二天以陈家祠的岭南民间工艺、越秀公园五羊石像和北京路步行街填满一天，最后一天沿珠江晨走后在白云机场搭乘KE868返回仁川。 含往返机票、两晚五星住宿（含早餐）、专车、韩语领队与当地导游、行程所列餐食、门票和旅行保险。",
+  "sumJa": "大韓航空KE867の午前便で仁川を発てば、昼過ぎには広州に到着します。空港から市内へ入り、飲茶で最初の食事をとったあと、欧州租界の面影が残る沙面島と、古い路地を再生した永慶坊・茘湾湖を歩きます。夜は珠江ナイトクルーズで水面に映る広州塔の夜景を眺め、488mの展望台から街の灯りを見下ろします。翌日は広東民間工芸の粋が集まる陳家祠、街の始まりを告げる越秀公園の五羊石像、北京路歩行街で一日を満たし、最終日は珠江沿いの朝さんぽのあとKE868で仁川へ戻ります。 往復航空券、2泊の宿泊（朝食付き）、専用車、韓国語の添乗員と現地ガイド、日程表記載の食事、入場料、旅行保険が含まれます。",
+  "sumRu": "Утренний рейс Korean Air KE867 приводит в Гуанчжоу к обеду. Из аэропорта вы едете в город и начинаете с димсамов, затем гуляете по острову Шамянь с его европейской концессионной застройкой и по Юнцинфану — восстановленному старому кварталу у озера Ливань. Вечером — круиз по реке Чжуцзян, огни Кантон-Тауэр над водой и смотровая площадка на высоте 488 м. Второй день — зал клана Чэнь с кантонскими ремёслами, статуя Пяти баранов в парке Юэсю и пешеходная улица Бэйцзин Лу; в последнее утро — прогулка вдоль реки и рейс KE868 в Инчхон. Включены авиабилеты туда и обратно, две ночи с завтраком, транспорт, корейскоговорящий сопровождающий с местным гидом, питание по программе, входные билеты и страховка."
+ },
+ {
+  "code": "MTA-OB-CAN4",
+  "ko": "[대한항공] 광저우 명품 3박 4일 — 백운산 폭포 · 영남인상원 · 주강야유",
+  "en": "[Korean Air] Guangzhou Signature 3N4D — Baiyun Mountain · Lingnan Impression Park · Pearl River cruise",
+  "region": "china",
+  "style": [
+   "family",
+   "group",
+   "senior"
+  ],
+  "days": 4,
+  "nights": 3,
+  "dur": "",
+  "price": null,
+  "photo": "images/china/can02-a.webp",
+  "badge": "대한항공 직항",
+  "min": 4,
+  "priv": true,
+  "three": false,
+  "sum": "같은 대한항공 KE867 편으로 출발하되 하루를 더 두고 광저우를 안쪽까지 봅니다. 첫날은 사면도와 영경방, 주강 야유와 광저우타워 야경으로 문을 열고, 둘째 날은 진가사에서 광둥 민간공예를 본 뒤 대학성의 영남인상원에서 사자춤과 옛 광둥 마을을 만납니다. 셋째 날은 백운산 케이블카로 마성령에 올라 도시를 내려다보고 계곡과 폭포 길을 걸은 뒤, 화성광장에서 광저우 도서관과 오페라하우스 외관을 봅니다. 마지막 날 리완호수 아침 산책 뒤 KE868 편으로 돌아옵니다. 왕복 항공과 3박 숙박(조식 포함), 전용차량, 한국어 인솔과 현지 가이드, 일정표 기재 식사, 입장료, 여행자보험이 포함됩니다.",
+  "sumEn": "The same morning Korean Air KE867, with one more day to see Guangzhou properly. Day one opens with Shamian Island, Yongqingfang, the Pearl River cruise and Canton Tower at night; day two takes in the Cantonese crafts of the Chen Clan Ancestral Hall and then Lingnan Impression Park on the University Town island, with its lion dance and old Cantonese lanes. Day three rides the Baiyun Mountain cable car to Moxing Summit for the city view, walks the valley waterfall path, and ends at Huacheng Square with the Guangzhou Library and Opera House. The last morning walks Liwan Lake before KE868. Return flights, three nights with breakfast, a private coach, a Korean-speaking tour leader with a local guide, the listed meals, admissions and travel insurance are included.",
+  "it": [
+   "1일차 인천 → 광저우 — 06:50 인천공항 제2여객터미널 집결 · 09:00 대한항공 KE867 출발 · 12:10 광저우 바이윈공항 도착 · 14:10 중식 광저우 딤섬 · 15:40 사면도 산책 · 17:00 영경방·리완호수 · 18:30 석식 광둥요리 · 19:50 주강 야유 · 21:00 광저우타워 전망대 488m 야경 · 22:20 호텔 체크인",
+   "2일차 진가사 · 영남인상원 — 호텔 조식 · 09:00 진가사(광둥 민간공예박물관) · 10:40 대학성 이동 · 11:30 영남인상원(광둥 민속촌·사자춤·옛 거리) · 13:20 중식 광둥 향토요리 · 15:00 베이징루 보행가·송명 노면 유적 · 17:30 석식 광저우 로스트구스 · 19:00 호텔",
+   "3일차 백운산 · 화성광장 — 호텔 조식 · 09:00 백운산 케이블카 → 마성령 전망 · 11:00 포곡 계곡·폭포 산책 · 12:20 중식 · 14:00 화성광장·광저우 도서관·오페라하우스 외관 · 16:00 자유시간(톈허) · 17:40 딤섬 석식 · 19:00 호텔",
+   "4일차 광저우 → 인천 — 호텔 조식 · 09:00 리완호수 아침 산책 · 09:50 공항 이동(약 50분) · 10:40 공항 도착·단체 수속 · 13:20 대한항공 KE868 출발 · 17:55 인천 도착"
+  ],
+  "itEn": [
+   "Day 1 Incheon → Guangzhou — 06:50 meet at Incheon Terminal 2 · 09:00 Korean Air KE867 departs · 12:10 land at Guangzhou Baiyun · 14:10 dim sum lunch · 15:40 Shamian Island walk · 17:00 Yongqingfang and Liwan Lake · 18:30 Cantonese dinner · 19:50 Pearl River night cruise · 21:00 Canton Tower 488 m observation deck at night · 22:20 hotel check-in",
+   "Day 2 Chen Clan Hall · Lingnan Impression Park — hotel breakfast · 09:00 Chen Clan Ancestral Hall · 10:40 drive to University Town · 11:30 Lingnan Impression Park (Cantonese folk village, lion dance, old lanes) · 13:20 local Cantonese lunch · 15:00 Beijing Road pedestrian street · 17:30 Cantonese roast goose dinner · 19:00 hotel",
+   "Day 3 Baiyun Mountain · Huacheng Square — hotel breakfast · 09:00 Baiyun Mountain cable car to Moxing Summit · 11:00 Pugu valley and waterfall walk · 12:20 lunch · 14:00 Huacheng Square, Guangzhou Library and Opera House exterior · 16:00 free time in Tianhe · 17:40 dim sum dinner · 19:00 hotel",
+   "Day 4 Guangzhou → Incheon — hotel breakfast · 09:00 Liwan Lake morning walk · 09:50 transfer to the airport (about 50 min) · 10:40 airport arrival and group check-in · 13:20 Korean Air KE868 departs · 17:55 arrive Incheon"
+  ],
+  "inc": [
+   "인천 ↔ 광저우 왕복 항공료 (대한항공 KE867/KE868) · 유류할증료 · 공항세",
+   "광저우 5성 호텔 3박 (2인 1실 트윈 · 조식 포함)",
+   "전용차량 1대 · 일정 전일 (공항 송·영 포함)",
+   "한국어 인솔자 + 현지 가이드",
+   "일정표 기재 식사 (조식 3 · 중식 3 · 석식 3)",
+   "관광지 입장료 — 진가사 · 영남인상원 · 백운산",
+   "백운산 케이블카 왕복권",
+   "주강 야유 승선권 · 광저우타워 전망대(488m) 입장권",
+   "여행자보험 (국내 원 보험 기준)"
+  ],
+  "incEn": [
+   "Return air fare Incheon–Guangzhou on Korean Air KE867/KE868, fuel surcharge and airport tax",
+   "3 nights at a 5-star Guangzhou hotel (twin sharing, breakfast included)",
+   "Private coach for the whole itinerary (airport transfers included)",
+   "Korean-speaking tour leader plus local guide",
+   "Meals listed in the itinerary (3 breakfasts, 3 lunches, 3 dinners)",
+   "Admissions — Chen Clan Ancestral Hall, Lingnan Impression Park, Baiyun Mountain",
+   "Baiyun Mountain cable car round trip",
+   "Pearl River night cruise ticket and Canton Tower 488 m observation deck",
+   "Travel insurance (Korean domestic insurer basis)"
+  ],
+  "exc": [
+   "가이드 · 기사 팁",
+   "개인 경비 · 음료 · 주류",
+   "1인 1실 사용 시 싱글차지",
+   "자유시간 식사 · 쇼핑",
+   "선택 관광 · 추가 입장료",
+   "비자 발급 비용 (필요 시)",
+   "천재지변 · 결항에 따른 추가 비용"
+  ],
+  "excEn": [
+   "Guide and driver tips",
+   "Personal expenses, drinks and alcohol",
+   "Single supplement for sole use of a room",
+   "Meals and shopping during free time",
+   "Optional tours and extra admissions",
+   "Visa fees where required",
+   "Extra costs from natural disasters or cancelled flights"
+  ],
+  "tags": [
+   "#광저우",
+   "#대한항공직항",
+   "#백운산",
+   "#영남인상원",
+   "#주강야유"
+  ],
+  "dep": {
+   "ko": "매일 출발 (대한항공 KE867 인천 09:00 / KE868 광저우 13:20) · 최소 4명",
+   "en": "Daily (Korean Air KE867 Incheon 09:00 / KE868 Guangzhou 13:20) · min. 4 travellers"
+  },
+  "city": {
+   "ko": "광저우",
+   "en": "Guangzhou"
+  },
+  "meet": [
+   {
+    "t": "09:00",
+    "ko": "인천 출발 KE867 (매일) → 12:10 광저우 도착",
+    "en": "KE867 departs Incheon 09:00 (daily) → Guangzhou 12:10"
+   },
+   {
+    "t": "13:20",
+    "ko": "광저우 출발 KE868 → 17:55 인천 도착",
+    "en": "KE868 departs Guangzhou 13:20 → Incheon 17:55"
+   }
+  ],
+  "tz": "Asia/Shanghai",
+  "rooms": [
+   1,
+   2
+  ],
+  "roomJoin": false,
+  "care": [
+   "airportPickup",
+   "guide",
+   "car",
+   "emergency"
+  ],
+  "guide": true,
+  "zh": "【大韩航空】广州臻品4天3晚 — 白云山瀑布·岭南印象园·珠江夜游",
+  "ja": "【大韓航空】広州プレミアム3泊4日 — 白雲山の滝・嶺南印象園・珠江ナイトクルーズ",
+  "ru": "[Korean Air] Гуанчжоу премиум 4 дня — Байюньшань, парк Линнань, круиз по Чжуцзян",
+  "sumZh": "同样搭乘大韩航空KE867上午航班出发，但多留一天，把广州看得更深。首日以沙面岛、永庆坊、珠江夜游与广州塔夜景开场；第二天在陈家祠看广东民间工艺，再到大学城的岭南印象园遇上舞狮与老广州村落。第三天乘白云山索道登上摩星岭俯瞰全城，走一段山谷瀑布步道，下午在花城广场看广州图书馆与歌剧院外观。最后一天在荔湾湖晨走后搭KE868返程。 含往返机票、三晚五星住宿（含早餐）、专车、韩语领队与当地导游、行程所列餐食、门票和旅行保险。",
+  "sumJa": "同じ大韓航空KE867の午前便で出発し、もう一日を足して広州を奥まで見ます。初日は沙面島と永慶坊、珠江ナイトクルーズと広州塔の夜景で幕を開け、二日目は陳家祠広東民間工芸を見たあと、大学城の嶺南印象園で獅子舞と古い広東の村に出会います。三日目は白雲山のロープウェイで摩星嶺に上がって街を見下ろし、谷と滝の道を歩いたあと、花城広場で広州図書館とオペラハウスの外観を見ます。最終日は茘湾湖の朝さんぽののちKE868で戻ります。 往復航空券、3泊の宿泊（朝食付き）、専用車、韓国語の添乗員と現地ガイド、日程表記載の食事、入場料、旅行保険が含まれます。",
+  "sumRu": "Тот же утренний рейс Korean Air KE867, но с лишним днём, чтобы увидеть Гуанчжоу глубже. Первый день — остров Шамянь, Юнцинфан, круиз по Чжуцзян и ночная Кантон-Тауэр; второй — кантонские ремёсла в зале клана Чэнь и парк Линнань на острове Университетского городка с танцем льва и старыми кантонскими улочками. Третий день — канатная дорога Байюньшань к вершине Мосин, прогулка по ущелью с водопадами и площадь Хуачэн с библиотекой и оперным театром. В последнее утро — озеро Ливань и рейс KE868. Включены авиабилеты туда и обратно, три ночи с завтраком, транспорт, корейскоговорящий сопровождающий с местным гидом, питание по программе, входные билеты и страховка."
+ }
 ];

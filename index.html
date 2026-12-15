@@ -2137,7 +2137,7 @@ html[dir="rtl"] .tf-pax span,html[dir="rtl"] .cx-g b,html[dir="rtl"] .cx-g span{
 
 <script src="mm-markets.js?v=20261210c"></script>
 <script src="mm-africa.js?v=20261210a"></script>
-<script src="mm-china.js?v=20261216a"></script>
+<script src="mm-china.js?v=20261216b"></script>
 <script src="mm-inbound.js?v=20261215d"></script>
 <script src="mm-world.js?v=20261215d"></script>
 <script src="mm-guizhou.js?v=20261215d"></script>
@@ -3084,8 +3084,34 @@ function mmGuidePrint(code) {
   setTimeout(function () { try { w.focus(); w.print(); } catch (e) {} }, 500);
 }
 
+/* 2026-12-16 — 상품명·요약 다국어: p.ko/en/zh/ja/ru … 필드가 있으면 그 언어로,
+   없으면 영어, 그다음 한국어로 표시합니다(사이트 관례: 없는 언어는 영어 폴백).
+   기존 상품은 ko/en 만 있어 지금과 똑같이 보입니다. */
+var P_SUF = { ko: '', en: 'En', zh: 'Zh', 'zh-TW': 'ZhTw', ja: 'Ja', ru: 'Ru',
+              es: 'Es', vi: 'Vi', th: 'Th', id: 'Id', fr: 'Fr', ar: 'Ar', hi: 'Hi' };
+function pLangSuf() { var v = P_SUF[lang]; return v === undefined ? 'En' : v; }
+function pName(p) {
+  if (!p) return '';
+  var l = String(lang || 'ko');
+  if (p[l]) return p[l];            /* p.zh · p.ja · p.ru 처럼 언어 코드 그대로 둔 이름 칸 */
+  if (l !== 'ko' && p.en) return p.en;
+  return p.ko || p.en || '';
+}
+function pSum(p) {
+  if (!p) return '';
+  var su = pLangSuf();
+  if (!su) return p.sum || p.sumEn || '';
+  return p['sum' + su] || p.sumEn || p.sum || '';
+}
+function pList(p, base) {
+  if (!p) return [];
+  var su = pLangSuf();
+  var v = su ? p[base + su] : p[base];
+  if (v && v.length) return v;
+  return (p[base + 'En'] && p[base + 'En'].length) ? p[base + 'En'] : (p[base] || []);
+}
 function cardHTML(p) {
-  var name = lang !== 'ko' && p.en ? p.en : p.ko;
+  var name = pName(p);
   return '<article class="card" data-code="' + esc(p.code) + '">' +
     '<div class="ph"><img loading="lazy" src="' + esc(p.photo || 'images/outbound-danang.webp') + '" alt="' + esc(name) + '" onerror="this.onerror=null;this.src=\'images/hero-seoul.webp\'">' +
     ((p.badge || p.mk) ? '<span class="badge">' + esc(p.mk ? mktT('badge') : p.badge) + '</span>' : '') + '</div>' +
@@ -3152,12 +3178,12 @@ function findProduct(code) { for (var i = 0; i < PRODUCTS.length; i++) if (PRODU
 function openProduct(code) {
   var p = findProduct(code);
   if (!p) return;
-  var name = lang !== 'ko' && p.en ? p.en : p.ko;
+  var name = pName(p);
   var html = '<button class="close" data-act="close-sheet" aria-label="닫기">✕</button>' +
     '<img class="hero-img" src="' + esc(p.photo || 'images/outbound-danang.webp') + '" alt="' + esc(name) + '" onerror="this.onerror=null;this.src=\'images/hero-seoul.webp\'">' +
     '<div class="body"><span class="rg" style="font-size:11px;font-weight:800;color:var(--muted);letter-spacing:.06em">' + esc(regionLabel(p.region)) + ' · ' + esc(p.code) + '</span>' +
     '<h3>' + esc(name) + '</h3>' +
-    (p.sum ? '<p style="margin:6px 0 2px;font-size:12.8px;color:var(--ink2);line-height:1.6">' + esc(lang !== 'ko' && p.sumEn ? p.sumEn : p.sum) + '</p>' : '') +
+    (p.sum ? '<p style="margin:6px 0 2px;font-size:12.8px;color:var(--ink2);line-height:1.6">' + esc(pSum(p)) + '</p>' : '') +
     '<div class="pill-row"><span class="pill">' + durLabel(p) + '</span>' +
     '<span class="pill">' + (lang === 'en' ? 'Min ' + (p.min || 4) + ' pax' : '최소 ' + (p.min || 4) + '명 출발') + '</span><span class="pill">' + (p.res ? (lang === 'en' ? 'Local guide' : '현지 가이드') : (p.region === 'africa' ? (lang === 'en' ? 'English-speaking local guide' : '현지 영어 가이드') : '한국어 가이드')) + '</span>' + (p.badge ? '<span class="pill">' + esc(p.badge) + '</span>' : '') + '</div>' +
     ovTzHTML(p) + ovCareMini(p) +
@@ -3172,7 +3198,7 @@ function openProduct(code) {
     (function () {
       /* 2026-12-15 — 상세일정·호텔·식사·포함 4탭 (mm-detail.js). 없으면 기존 목록으로 */
       if (window.MMDetail) return '<h4 class="s" style="margin-top:16px">' + (lang === 'en' ? 'Trip details' : '상품 상세') + '</h4>' + MMDetail.html(p, lang);
-      var itin = (lang !== 'ko' && p.itEn && p.itEn.length) ? p.itEn : p.it;
+      var itin = pList(p, 'it');
       return (itin && itin.length ? '<h4 class="s">일정</h4><ul class="list">' + itin.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>' : '');
     })() +
     mkBlock(p) +
@@ -3377,7 +3403,7 @@ function shareUrlFor(code) {
 }
 function shareProduct(code) {
   var p = findProduct(code) || {};
-  var name = lang !== 'ko' && p.en ? p.en : (p.ko || code);
+  var name = pName(p) || code;
   var url = shareUrlFor(code);
   if (navigator.share) {
     try {
@@ -3427,7 +3453,7 @@ function customQuoteSheet(code, draft) {
   var p = findProduct(code);
   if (!p) return;
   var d = draft || CQ_DRAFT[code] || {};
-  var name = lang !== 'ko' && p.en ? p.en : p.ko;
+  var name = pName(p);
   var hasFlight = (p.inc || []).join(' ').indexOf('항공') >= 0;
   var flightDef = d.flight || (hasFlight ? 'inc' : 'exc');
   var wants = d.want || ['schedule'];
@@ -3513,7 +3539,7 @@ function bookingForm(code, preset) {
   var preAdult = parseInt(pre.pax, 10) || 2;
   if (preAdult > 9) preAdult = 9;
   if (preAdult < 1) preAdult = 1;
-  var name = lang !== 'ko' && p.en ? p.en : p.ko;
+  var name = pName(p);
   var numOpts = function (from, to, sel) {
     var o = '';
     for (var i = from; i <= to; i++) o += '<option value="' + i + '"' + (i === sel ? ' selected' : '') + '>' + i + '</option>';

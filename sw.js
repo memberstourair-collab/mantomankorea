@@ -6,7 +6,7 @@
   https://mantomankorea.com/rights.html
 */
 /* 맨투맨코리아 PWA 서비스워커 — 셸은 캐시, HTML은 네트워크 우선 */
-var CACHE = 'mantoman-v35';   /* 2026-12-15 v35 — 정식 오픈 전 관계자 전용 입장 잠금(lock-gate.js · MTA2027 코드 · noindex · 메뉴 잠금 항목) */
+var CACHE = 'mantoman-v36';   /* 2026-12-15 v36 — 정식 오픈 전 관계자 전용 입장 잠금(lock-gate.js · 입장 코드는 SHA-256 해시만 보관 · noindex) */
 var SHELL = [
   './', './index.html', './zh.html', './lock-gate.js', './manifest.json',
   './images/logo-mark.png', './images/mantoman-logo.png', './images/logo-mark-96.png',

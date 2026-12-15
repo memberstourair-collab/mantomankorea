@@ -509,6 +509,26 @@
     kfCalcOut(el);
   }
 
+  /* 사이트 공통 접수함(inquiries) — mart_orders 가 아직 없어도 주문이 대표에게 도착한다 */
+  function kfPostInquiry(kind, rec, message) {
+    if (!window.fetch) return Promise.reject(new Error('no-fetch'));
+    var contact = String(rec.contact || rec.phone || '');
+    var email = contact.indexOf('@') > 0 ? contact : '';
+    return fetch(String(DB.url).replace(/\/+$/, '') + '/rest/v1/inquiries', {
+      method: 'POST',
+      headers: {
+        'apikey': DB.key, 'Authorization': 'Bearer ' + DB.key,
+        'Content-Type': 'application/json', 'Prefer': 'return=minimal'
+      },
+      body: JSON.stringify({
+        kind: kind, site: SITE, name: rec.name || '',
+        email: email, phone: email ? '' : contact,
+        message: message, status: 'new', lang: rec.lang || kfLang(),
+        created_at: rec.at || new Date().toISOString()
+      })
+    });
+  }
+
   /* ---- 주문 · 견적 접수 ---------------------------------------------------- */
   function submitKfood(el) {
     var form = el.querySelector('[data-mk-form="kfood"]');
@@ -549,11 +569,11 @@
       }).join(', ') +
       ' · 주소 ' + order.address + (order.pccc ? ' · PCCC ' + order.pccc : '') +
       (order.note ? ' · 요청 ' + order.note : '');
-    sbReq(DB.tables.orders, 'POST', '?on_conflict=ref', {
-      ref: order.ref, name: order.name, phone: order.contact, note: note,
-      items: order.items, qty: kfBagCount(), total: order.total, status: 'new', site: SITE
-    }, 'resolution=merge-duplicates,return=minimal')
-      .catch(function () { /* mart_orders not created yet — the local copy stands */ });
+    /* 접수번호·합계까지 한 통으로 — 대표가 읽는 inquiries(kind='kfood_order')로 보낸다 */
+    kfPostInquiry('kfood_order', order,
+      '[K-FOOD ' + order.ref + '] ' + note + ' · 합계 ' + won(order.total) +
+      (order.shipFee ? ' · 예상배송비 ' + won(order.shipFee) : '') + ' · 담은수량 ' + kfBagCount())
+      .catch(function () { /* 접수함이 막혀 있으면 이 기기 저장본(kfood_orders)이 남는다 */ });
 
     var refNo = order.ref;
     S.kf.bag = []; kfSaveBag();
@@ -1209,7 +1229,13 @@
       ref: order.ref, name: order.name, phone: order.phone, note: order.note,
       items: order.items, qty: order.qty, total: order.total, status: 'new', site: SITE
     }, 'resolution=merge-duplicates,return=minimal')
-      .catch(function () { /* mart_orders not created yet — the local copy stands */ });
+      .catch(function () {
+        /* mart_orders not created yet — 주문이 사라지지 않도록 공통 접수함에도 남긴다 */
+        kfPostInquiry('mart_order', { name: order.name, contact: order.phone, lang: kfLang(), at: order.at },
+          '[MK MART ' + order.ref + '] ' + order.qty + '개 · ' + won(order.total) +
+          ' · ' + (order.note || '') + ' · ' + order.items.map(function (i) { return i.id + ' x' + i.qty; }).join(', '))
+          .catch(function () { });
+      });
     S.cart = []; saveCart(); syncBadge(el);
     S.sheet = { kind: 'done', order: order };
     renderSheets(el);

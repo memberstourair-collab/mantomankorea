@@ -983,7 +983,7 @@ window.MM_IB = [
  ],
  "meet": [
   {
-   "t": "—",
+   "t": "",
    "ko": "인천공항 도착 · 명패 지참 가이드 미팅",
    "en": "Arrive Incheon, meet the guide with a name board"
   }
@@ -1144,7 +1144,7 @@ window.MM_IB = [
  ],
  "meet": [
   {
-   "t": "—",
+   "t": "",
    "ko": "인천공항 도착 · 명패 지참 가이드 미팅",
    "en": "Arrive Incheon, meet the guide with a name board"
   }
@@ -1321,7 +1321,7 @@ window.MM_IB = [
  ],
  "meet": [
   {
-   "t": "—",
+   "t": "",
    "ko": "인천공항 도착 · 명패 지참 가이드 미팅",
    "en": "Arrive Incheon, meet the guide with a name board"
   }
@@ -1486,7 +1486,7 @@ window.MM_IB = [
  ],
  "meet": [
   {
-   "t": "—",
+   "t": "",
    "ko": "인천공항 도착 · 명패 지참 가이드 미팅",
    "en": "Arrive Incheon, meet the guide with a name board"
   }
@@ -1651,7 +1651,7 @@ window.MM_IB = [
  ],
  "meet": [
   {
-   "t": "—",
+   "t": "",
    "ko": "인천공항 도착 · 명패 지참 가이드 미팅",
    "en": "Arrive Incheon, meet the guide with a name board"
   }
@@ -1811,7 +1811,7 @@ window.MM_IB = [
  ],
  "meet": [
   {
-   "t": "—",
+   "t": "",
    "ko": "인천공항 도착 · 명패 지참 가이드 미팅",
    "en": "Arrive Incheon, meet the guide with a name board"
   }
@@ -1975,7 +1975,7 @@ window.MM_IB = [
  ],
  "meet": [
   {
-   "t": "—",
+   "t": "",
    "ko": "인천공항 도착 · 명패 지참 가이드 미팅",
    "en": "Arrive Incheon, meet the guide with a name board"
   }
@@ -2140,7 +2140,7 @@ window.MM_IB = [
  ],
  "meet": [
   {
-   "t": "—",
+   "t": "",
    "ko": "인천공항 도착 · 명패 지참 가이드 미팅",
    "en": "Arrive Incheon, meet the guide with a name board"
   }
@@ -2311,7 +2311,7 @@ window.MM_IB = [
  ],
  "meet": [
   {
-   "t": "—",
+   "t": "",
    "ko": "인천공항 도착 · 명패 지참 가이드 미팅",
    "en": "Arrive Incheon, meet the guide with a name board"
   }
@@ -2472,7 +2472,7 @@ window.MM_IB = [
  ],
  "meet": [
   {
-   "t": "—",
+   "t": "",
    "ko": "인천공항 도착 · 명패 지참 가이드 미팅",
    "en": "Arrive Incheon, meet the guide with a name board"
   }
@@ -2637,7 +2637,7 @@ window.MM_IB = [
  ],
  "meet": [
   {
-   "t": "—",
+   "t": "",
    "ko": "인천공항 도착 · 명패 지참 가이드 미팅",
    "en": "Arrive Incheon, meet the guide with a name board"
   }
@@ -2807,7 +2807,7 @@ window.MM_IB = [
  ],
  "meet": [
   {
-   "t": "—",
+   "t": "",
    "ko": "인천공항 도착 · 명패 지참 가이드 미팅",
    "en": "Arrive Incheon, meet the guide with a name board"
   }
@@ -2981,7 +2981,7 @@ window.MM_IB = [
  ],
  "meet": [
   {
-   "t": "—",
+   "t": "",
    "ko": "인천공항 도착 · 명패 지참 가이드 미팅",
    "en": "Arrive Incheon, meet the guide with a name board"
   }

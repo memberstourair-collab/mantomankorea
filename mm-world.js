@@ -677,7 +677,7 @@ window.MM_WD = [
  ],
  "meet": [
   {
-   "t": "—",
+   "t": "",
    "ko": "티웨이 항공 인천–바르셀로나 직항 (출발 요일은 확정 시 안내)",
    "en": "T-way nonstop Incheon–Barcelona (departure weekday confirmed at booking)"
   }

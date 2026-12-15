@@ -988,6 +988,7 @@
           (empty
             ? '<button type="button" class="mk-btn primary" data-mk="goto-shop">상품 보러 가기</button>'
             : '<button type="button" class="mk-btn" data-mk="sheet-close">계속 쇼핑</button>' +
+              '<button type="button" class="mk-btn" data-mk="to-mybook">🧺 내 예약에 담기</button>' +
               '<button type="button" class="mk-btn primary" data-mk="order-submit">주문 문의 보내기</button>') +
         '</div>' +
       '</div>' +
@@ -1253,6 +1254,24 @@
     if (act === 'detail') { e.preventDefault(); S.sheet = { kind: 'detail', id: id }; renderSheets(el); return; }
     if (act === 'sheet-close') { e.preventDefault(); S.sheet = null; renderSheets(el); return; }
     if (act === 'cart-open') { e.preventDefault(); S.sheet = { kind: 'cart' }; renderSheets(el); return; }
+    if (act === 'to-mybook') {
+      e.preventDefault();
+      if (!window.MTA_BOOK) { toast(el, '잠시 후 다시 시도해 주세요'); return; }
+      var n = 0;
+      S.cart.forEach(function (it) {
+        var p = findProduct(it.id);
+        if (!p) return;
+        window.MTA_BOOK.add({
+          cat: 'food', code: p.id, title: p.name, sub: p.ship || '',
+          price: Number(p.price) > 0 ? Number(p.price) : null, pax: 1, qty: it.qty || 1
+        }, true);
+        n++;
+      });
+      S.sheet = null; renderSheets(el);
+      if (n) { window.MTA_BOOK.open(); }
+      else toast(el, '담을 상품이 없습니다');
+      return;
+    }
     if (act === 'add' || act === 'add-close') {
       e.preventDefault(); addToCart(id, 1); syncBadge(el);
       toast(el, '🛒 장바구니에 담았습니다');

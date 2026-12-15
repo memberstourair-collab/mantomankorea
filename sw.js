@@ -6,7 +6,7 @@
   https://mantomankorea.com/rights.html
 */
 /* 맨투맨코리아 PWA 서비스워커 — 셸은 캐시, HTML은 네트워크 우선 */
-var CACHE = 'mantoman-v39';   /* 2026-12-16 v39 — 국내 Korea Pass · 해외 World Pass 대시보드 + 인바운드 5종 · 해외 8종 */
+var CACHE = 'mantoman-v40';   /* 2026-12-16 v40 — 「내 예약」 통합 장바구니 · Mtalk 지니 AI 자동 응대 · 지니 AI 추천 카드 */
 var SHELL = [
   './', './index.html', './zh.html', './lock-gate.js', './manifest.json',
   './images/logo-mark.png', './images/mantoman-logo.png', './images/logo-mark-96.png',

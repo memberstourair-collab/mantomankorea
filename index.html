@@ -5174,6 +5174,7 @@ function lvCards() {
       '<p>' + esc(lvT('living.' + c.k + '.desc')) + '</p>' +
       '<ul>' + li + '</ul>' +
       '<div class="lvh-acts">' +
+      (window.MTA_BOOK ? MTA_BOOK.addBtn({ cat: 'living', code: c.id, title: lvT('living.' + c.k + '.name'), sub: '', price: null, pax: 1, qty: 1 }) : '') +
       '<button type="button" class="lvh-ask" data-lvh="apply" data-cat="' + c.id + '">' + esc(lvT('living.ask')) + '</button>' +
       (c.mk ? '<button type="button" class="lvh-ask lvh-ask-2" data-lvh="mkmart">' + esc(lvT('living.shop.cta')) + '</button>' : '') +
       '</div></article>';
@@ -6032,7 +6033,7 @@ faInit();
 </script>
 <script defer src="https://tpembars.com/NjE1Nzc0.js?t=615774"></script>
 <script defer src="keyring/pass.js?v=20261204c"></script>
-<script src="mkmart.js?v=20261215b"></script>
+<script src="mkmart.js?v=20261216a"></script>
 <script id="mm-menu-script">
 /* ---- ☰ 메뉴 — drawer, guidebook, keyboard & focus handling ---- */
 (function () {
@@ -6183,7 +6184,7 @@ faInit();
 <script src="brand-i18n.js?v=20261209"></script>
 <script src="mm-i18n.js?v=20261215a" defer></script>
 <!-- 🏨 LiteAPI 실시간 호텔 검색 (#hotels 섹션) — 워커 없으면 실측 샘플 -->
-<script src="hotels-live.js?v=20261211i" defer></script>
+<script src="hotels-live.js?v=20261216a" defer></script>
 <div data-mtm-origin="MTM-ORIGIN-20261209-CAB98972" hidden aria-hidden="true"></div>
 
 <!-- ===== WFX — 실시간 날씨 · 환율 (2026-12-09) ===== -->
@@ -6848,5 +6849,9 @@ faInit();
   window.MM_WX = { inapp: wx, toast: toast };
 })();
 </script>
+<!-- 🧺 「내 예약」 통합 장바구니 · 지니 AI 추천 카드 (2026-12-16) -->
+<script>window.MTA_BOOK_SITE = 'mm';</script>
+<script src="mta-book.js?v=20261216a" defer></script>
+<script src="mm-book-hooks.js?v=20261216a" defer></script>
 </body>
 </html>

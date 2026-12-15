@@ -888,20 +888,20 @@ window.MM_WD = [
   "Meals as listed (breakfast and dinner)"
  ],
  "exc": [
-  "미팅·샌딩 $60/인 (4인 이상 기준 · 2~3인은 합계 $240)",
-  "카트비 · 캐디피 · 캐디팁 $50/인 (현지 직불)",
-  "중식 (클럽하우스 $15~, 외부 $15~)",
+  "공항 미팅·샌딩 별도 (현지 결제)",
+  "카트비 · 캐디피 · 캐디팁 (현지 결제)",
+  "중식 (클럽하우스·외부 식당 · 현지 결제)",
   "항공 · 여행자보험 · 개인경비 · 매너팁",
-  "자일라우 주말 라운딩 시 18홀 $40/인 추가",
-  "싱글차지 (5성 $80 / 4성 $60, 1박 1인)"
+  "자일라우 주말 라운딩 시 추가 요금 발생 (현지 결제)",
+  "1인 1실 사용 시 싱글차지 (호텔 등급별 상이)"
  ],
  "excEn": [
-  "Meet-and-greet transfer USD 60 per person (from 4 travellers; USD 240 total for 2–3)",
-  "Cart, caddie and caddie tip USD 50 per person, paid locally",
-  "Lunch (clubhouse or outside, from about USD 15)",
+  "Airport meet-and-greet transfer, paid locally",
+  "Cart, caddie and caddie tip, paid locally",
+  "Lunch (clubhouse or outside), paid locally",
   "Flights, travel insurance, personal expenses and tips",
-  "Zhailau weekend rounds add USD 40 per person",
-  "Single supplement (USD 80 at 5-star, USD 60 at 4-star, per night)"
+  "Zhailau weekend rounds carry an extra charge, paid locally",
+  "Single supplement varies by hotel grade"
  ],
  "tags": [
   "#골프",
@@ -949,12 +949,12 @@ window.MM_WD = [
   "Meals as listed (breakfast and dinner)"
  ],
  "excZh": [
-  "Meet-and-greet transfer USD 60 per person (from 4 travellers; USD 240 total for 2–3)",
-  "Cart, caddie and caddie tip USD 50 per person, paid locally",
-  "Lunch (clubhouse or outside, from about USD 15)",
+  "Airport meet-and-greet transfer, paid locally",
+  "Cart, caddie and caddie tip, paid locally",
+  "Lunch (clubhouse or outside), paid locally",
   "Flights, travel insurance, personal expenses and tips",
-  "Zhailau weekend rounds add USD 40 per person",
-  "Single supplement (USD 80 at 5-star, USD 60 at 4-star, per night)"
+  "Zhailau weekend rounds carry an extra charge, paid locally",
+  "Single supplement varies by hotel grade"
  ],
  "itRu": [
   "День 1 Incheon → Almaty — 16:00 Meet at Incheon airport for check-in · 18:15 OZ577 departs Incheon · 20:50 Arrive Almaty, meet the guide and transfer · 22:00 Hotel check-in and rest",
@@ -972,12 +972,12 @@ window.MM_WD = [
   "Meals as listed (breakfast and dinner)"
  ],
  "excRu": [
-  "Meet-and-greet transfer USD 60 per person (from 4 travellers; USD 240 total for 2–3)",
-  "Cart, caddie and caddie tip USD 50 per person, paid locally",
-  "Lunch (clubhouse or outside, from about USD 15)",
+  "Airport meet-and-greet transfer, paid locally",
+  "Cart, caddie and caddie tip, paid locally",
+  "Lunch (clubhouse or outside), paid locally",
   "Flights, travel insurance, personal expenses and tips",
-  "Zhailau weekend rounds add USD 40 per person",
-  "Single supplement (USD 80 at 5-star, USD 60 at 4-star, per night)"
+  "Zhailau weekend rounds carry an extra charge, paid locally",
+  "Single supplement varies by hotel grade"
  ],
  "meet": [
   {
@@ -1050,14 +1050,14 @@ window.MM_WD = [
   "개인 비용 · 기사·가이드 팁",
   "식사 시 주류 · 음료",
   "1인 1실 사용 시 싱글차지",
-  "에어아스타나(KC910 11:25–15:20) 입국 시 추가 $25/인 (석식 1회·차량)",
+  "에어아스타나(KC910) 입장 시 석식 1회·차량 추가 요금 발생",
   "여행자보험 (고객 준비)"
  ],
  "excEn": [
   "Personal expenses, driver and guide tips",
   "Drinks with meals",
   "Single supplement for sole use of a room",
-  "Arriving on Air Astana (KC910 11:25–15:20) adds USD 25 per person for dinner and the vehicle",
+  "Arriving on Air Astana (KC910) adds a dinner and vehicle charge",
   "Travel insurance (arranged by the traveller)"
  ],
  "tags": [
@@ -1111,7 +1111,7 @@ window.MM_WD = [
   "Personal expenses, driver and guide tips",
   "Drinks with meals",
   "Single supplement for sole use of a room",
-  "Arriving on Air Astana (KC910 11:25–15:20) adds USD 25 per person for dinner and the vehicle",
+  "Arriving on Air Astana (KC910) adds a dinner and vehicle charge",
   "Travel insurance (arranged by the traveller)"
  ],
  "itRu": [
@@ -1135,7 +1135,7 @@ window.MM_WD = [
   "Personal expenses, driver and guide tips",
   "Drinks with meals",
   "Single supplement for sole use of a room",
-  "Arriving on Air Astana (KC910 11:25–15:20) adds USD 25 per person for dinner and the vehicle",
+  "Arriving on Air Astana (KC910) adds a dinner and vehicle charge",
   "Travel insurance (arranged by the traveller)"
  ],
  "meet": [

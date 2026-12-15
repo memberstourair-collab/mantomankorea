@@ -257,10 +257,14 @@
 
   function addRelock() {
     if (relockDone || !isOpen()) return;
-    if (document.querySelector('.mm-relock')) { relockDone = true; return; }
-    var foots = document.querySelectorAll('footer');
-    var host = foots.length ? foots[foots.length - 1] : null;
-    if (host) {
+    if (document.querySelector('.mm-relock, .mm-relock-item')) { relockDone = true; return; }
+
+    /* ① 본문 풋터 — 안내 시트 속 풋터(.mmgb, 숨김, 다이얼로그)는 건너뜁니다 */
+    var foots = Array.prototype.filter.call(document.querySelectorAll('footer'), function (f) {
+      return !f.closest('.mmgb,[hidden],[role="dialog"]');
+    });
+    if (foots.length) {
+      var host = foots[0];
       var wrap = document.createElement('div');
       wrap.className = 'mm-relock-wrap';
       var b = document.createElement('button');
@@ -274,9 +278,28 @@
       if (links && links.parentNode === host) { host.insertBefore(wrap, links.nextSibling); }
       else { host.appendChild(wrap); }
       relockDone = true;
-      return;
     }
-    if (document.readyState !== 'complete') return;   /* load 뒤에 풋터가 그려지는 페이지 대비 */
+
+    /* ② 전체 메뉴(☰) 안 — 모바일에서도 바로 닿는 자리 */
+    var dbody = document.querySelector('#mmMenuDrawer .mmmn-body');
+    if (dbody) {
+      var g = document.createElement('div');
+      g.className = 'mmmn-g';
+      g.innerHTML = '<h4>잠금 · LOCK</h4>';
+      var item = document.createElement('button');
+      item.type = 'button';
+      item.className = 'mmmn-i mm-relock-item';
+      item.id = 'mmRelockMenuBtn';
+      item.innerHTML = '<span class="ic">🔒</span><span class="tx"><b>화면 다시 잠그기</b>'
+        + '<small>입장 코드로 다시 잠급니다 · Lock this screen</small></span><span class="go">›</span>';
+      item.addEventListener('click', relock);
+      g.appendChild(item);
+      dbody.appendChild(g);
+      relockDone = true;
+    }
+
+    if (relockDone) return;
+    if (document.readyState !== 'complete') return;   /* load 뒤에 그려지는 풋터·메뉴 대비 */
     var f = document.createElement('button');
     f.type = 'button';
     f.className = 'mm-relock mm-relock-float';

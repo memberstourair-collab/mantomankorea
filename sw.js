@@ -6,12 +6,13 @@
   https://mantomankorea.com/rights.html
 */
 /* 맨투맨코리아 PWA 서비스워커 — 셸은 캐시, HTML은 네트워크 우선 */
-var CACHE = 'mantoman-v38';   /* 2026-12-15 v38 — 신규 인바운드 18종 · 해외 8종 · 구이저우 2종 + 방한 시장 권역 필터 */
+var CACHE = 'mantoman-v39';   /* 2026-12-16 v39 — 국내 Korea Pass · 해외 World Pass 대시보드 + 인바운드 5종 · 해외 8종 */
 var SHELL = [
   './', './index.html', './zh.html', './lock-gate.js', './manifest.json',
   './images/logo-mark.png', './images/mantoman-logo.png', './images/logo-mark-96.png',
   './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png',
-  './images/hero-seoul.webp', './images/outbound-kyushu.webp', './images/outbound-danang.webp', './images/dom-jeju-signature.webp'
+  './images/hero-seoul.webp', './images/outbound-kyushu.webp', './images/outbound-danang.webp', './images/dom-jeju-signature.webp',
+  './pass.css', './pass.js', './mm-pass-data.js', './mm-pass-i18n.js'
 ];
 
 self.addEventListener('install', function (e) {

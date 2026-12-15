@@ -4929,7 +4929,13 @@ function flRowHtml(f, unit) {
     '<small>' + esc((f.flight_numbers || []).join(' / ')) + '</small>' +
     (durTxt ? '<small>' + esc(durTxt) + '</small>' : '') +
     '<span class="fl-badge ' + (stops ? 'via' : 'direct') + '"><b>' + esc(stopTxt) + '</b>' +
-    (via.length ? esc(' (' + via.join('·') + ')') : '') + '</span></div>' +
+    (via.length ? esc(' (' + via.join('·') + ')') : '') + '</span>' +
+    (window.MTA_BOOK ? '<div style="margin-top:5px">' + MTA_BOOK.addBtn({
+      cat: 'flight', code: (f.flight_numbers || []).join('/'),
+      title: flAirline(code, f.airline || '') + ' ' + (FL.from || '') + ' → ' + (FL.to || ''),
+      sub: [FL.date || '', (stops ? stops + '회 경유' : '직항')].filter(Boolean).join(' · '),
+      price: price > 0 ? price : null, pax: FL.adults || 1, qty: 1
+    }).replace('class="mbk-add"', 'class="mbk-add" style="font-size:10.5px;padding:5px 7px"') + '</div>' : '') + '</div>' +
     '<div class="fl-t">' + flHHMM(f.depart) + ' → ' + flHHMM(f.arrive) + (gap ? '<sup style="color:#B4413A">+' + gap + '</sup>' : '') + '</div>' +
     '<div class="fl-p">' + (price > 0 ? money(price) + '원<small>' + unit + '</small>' : '<span class="fare-check">운임 확인</span>') + '</div></div>';
 }

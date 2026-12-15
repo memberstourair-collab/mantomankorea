@@ -6,7 +6,7 @@
   https://mantomankorea.com/rights.html
 */
 /* 맨투맨코리아 PWA 서비스워커 — 셸은 캐시, HTML은 네트워크 우선 */
-var CACHE = 'mantoman-v41';   /* 2026-12-16 v41 — 회원가입·소셜 로그인 · 상품 후기/별점 · 판매사 코드(AGT-) 추적 */
+var CACHE = 'mantoman-v42';   /* 2026-12-16 v42 — 대한항공 광저우 2박3일·3박4일 상품 · 일본어 가로 넘침 수정 */
 var SHELL = [
   './', './index.html', './zh.html', './lock-gate.js', './manifest.json',
   './images/logo-mark.png', './images/mantoman-logo.png', './images/logo-mark-96.png',

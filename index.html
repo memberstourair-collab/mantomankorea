@@ -1515,6 +1515,13 @@ html[dir="rtl"] .wfx-c-wx, html[dir="rtl"] .wfx-c-fx { text-align: right; }
 .wx-toast b{display:block;font-size:12px;font-weight:700;opacity:.72;margin-bottom:3px}
 </style>
 <link rel="stylesheet" href="pass.css?v=20261216a">
+<style id="wrap-cjk-2026-12-16">
+/* 2026-12-16 — 일본어·중국어는 띄어쓰기가 없어 word-break:keep-all 이면 한 줄이 끊기지 않습니다.
+   그 긴 줄이 카드 폭을 밀어내 문서 폭이 510px 까지 벌어지던 문제(맨투맨 ?lang=ja)를 막습니다. */
+.mbg-card small,.mbg-tx small,.mbg-tx b,.mbg-meta,.mbg-tag,
+.ab-hero h2,.ab-hero p,.ab-def b,.ab-def p,.ab-def small,
+.ab-kid b,.ab-kid small,.hero-brand,.ab-sec>p,.ab-note{overflow-wrap:anywhere}
+</style>
 </head>
 <body>
 <!-- 정식 오픈 전 관계자 전용 입장 잠금 (2026-12-15) · lock-gate.js -->
@@ -2130,11 +2137,11 @@ html[dir="rtl"] .tf-pax span,html[dir="rtl"] .cx-g b,html[dir="rtl"] .cx-g span{
 
 <script src="mm-markets.js?v=20261210c"></script>
 <script src="mm-africa.js?v=20261210a"></script>
-<script src="mm-china.js?v=20261215b"></script>
+<script src="mm-china.js?v=20261216a"></script>
 <script src="mm-inbound.js?v=20261215d"></script>
 <script src="mm-world.js?v=20261215d"></script>
 <script src="mm-guizhou.js?v=20261215d"></script>
-<script src="mm-detail-data.js?v=20261215c"></script>
+<script src="mm-detail-data.js?v=20261216a"></script>
 <script src="mm-detail.js?v=20261215a"></script>
 <!-- ✨ Korea Pass · World Pass — 상단 대시보드 (2026-12-16) -->
 <script>window.PP_SITE = 'mm';</script>

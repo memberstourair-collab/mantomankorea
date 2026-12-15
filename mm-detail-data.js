@@ -15180,5 +15180,218 @@ window.MM_DT = {
       }
     ]
   }
-}
+},
+
+  /* ======================================================================
+     6. 대한항공 광저우 핵심 2박 3일 — KE867/KE868 (2026-12-16)
+     ====================================================================== */
+  'MTA-OB-CAN3': {
+    hotelGrade: { ko: '5성', en: '5-star' },
+    flight: [
+      { no: 'KE867', dep: '09:00', arr: '12:10', from: { ko: '인천', en: 'Incheon' }, to: { ko: '광저우', en: 'Guangzhou' }, days: { ko: '매일', en: 'Daily' } },
+      { no: 'KE868', dep: '13:20', arr: '17:55', from: { ko: '광저우', en: 'Guangzhou' }, to: { ko: '인천', en: 'Incheon' }, days: { ko: '매일', en: 'Daily' } }
+    ],
+    points: [
+      { ko: '대한항공 인천–광저우 직항 (매일)', en: 'Korean Air nonstop Incheon–Guangzhou, daily' },
+      { ko: '사면도 조계지 거리 · 영경방 옛 골목', en: 'Shamian concession streets & Yongqingfang old lanes' },
+      { ko: '주강 야유 · 광저우타워 488m 야경', en: 'Pearl River night cruise and Canton Tower 488 m deck' },
+      { ko: '진가사 광둥 민간공예 · 월수공원 오양석', en: 'Chen Clan Ancestral Hall and the Five Rams of Yuexiu Park' },
+      { ko: '광저우 딤섬 · 로스트구스 미식', en: 'Guangzhou dim sum and Cantonese roast goose' }
+    ],
+    days: [
+      {
+        n: 1, dow: { ko: '출발일', en: 'Dep' },
+        title: { ko: '인천 → 광저우 · 사면도 · 주강야유', en: 'Incheon → Guangzhou · Shamian · Pearl River cruise' },
+        sub: { ko: '오전 편으로 도착해 오후는 옛 거리, 저녁은 강 위에서 — 광저우의 첫인상을 한 번에 담는 날입니다.', en: 'An early arrival, old streets in the afternoon and the river after dark — Guangzhou’s first impression in one day.' },
+        blocks: [
+          { t: '06:50', text: { ko: '인천국제공항 제2여객터미널 출발층 집결 · 대한항공 단체 탑승 수속', en: 'Meet at Incheon Terminal 2 departure floor for Korean Air group check-in' } },
+          { t: '09:00', text: { ko: 'KE867 인천 출발 — 약 4시간 10분', en: 'KE867 departs Incheon — about 4 h 10 min' } },
+          { t: '12:10', text: { ko: '광저우 바이윈 국제공항(CAN) 도착 · 입국 수속 · 현지 가이드 미팅', en: 'Arrive Guangzhou Baiyun (CAN), immigration, meet the local guide' } },
+          { t: '13:20', text: { ko: '전용차량으로 시내 이동 — 약 30km / 45분', en: 'Private coach into the city — about 30 km / 45 min' } },
+          { t: '14:10', text: { ko: '중식 — 광저우 딤섬 (새우교자 · 차슈바오 · 창펀)', en: 'Lunch — Guangzhou dim sum (shrimp dumplings, char siu bao, rice rolls)' } },
+          { t: '15:40', text: { ko: '사면도(沙面島) 산책 — 조계지 시대 건축 · 성당 · 주강변 가로수길', en: 'Shamian Island walk — concession-era buildings, church and riverside avenues' } },
+          { t: '17:00', text: { ko: '영경방(永慶坊) · 리완호수 — 옛 골목을 살린 문화 거리, 이소룡 조거', en: 'Yongqingfang and Liwan Lake — restored old lanes and Bruce Lee’s ancestral house' } },
+          { t: '18:30', text: { ko: '석식 — 광둥요리 (차슈 · 완탕면 · 청증어)', en: 'Dinner — Cantonese (char siu, wonton noodles, steamed fish)' } },
+          { t: '19:50', text: { ko: '주강 야유(珠江夜遊) — 천자부두 승선, 약 60분', en: 'Pearl River night cruise — boarding at Tianzi Pier, about 60 min' } },
+          { t: '21:00', text: { ko: '광저우타워(广州塔) 전망대 488m — 도시 야경', en: 'Canton Tower 488 m observation deck — the city at night' } },
+          { t: '22:20', text: { ko: '호텔 체크인 · 휴식', en: 'Hotel check-in and rest' } }
+        ],
+        meals: { b: '', l: { ko: '광저우 딤섬', en: 'Dim sum' }, d: { ko: '광둥요리', en: 'Cantonese' } },
+        stay: { name: { ko: '광저우 5성 호텔', en: 'Guangzhou 5-star hotel' }, grade: '5성', area: { ko: '사면도·리완구', en: 'Shamian · Liwan' } },
+        move: 'KE867'
+      },
+      {
+        n: 2, dow: { ko: '2일차', en: 'Day 2' },
+        title: { ko: '진가사 · 월수공원 · 베이징루', en: 'Chen Clan Hall · Yuexiu Park · Beijing Road' },
+        sub: { ko: '광둥 공예의 정수와 도시가 시작된 언덕, 그리고 가장 활기찬 보행가까지 걷는 날입니다.', en: 'Cantonese craft, the hill where the city began, and its busiest pedestrian street.' },
+        blocks: [
+          { t: '07:30', text: { ko: '호텔 조식 (뷔페)', en: 'Hotel breakfast (buffet)' } },
+          { t: '08:50', text: { ko: '진가사(陳家祠) — 광둥 민간공예박물관, 목조·석조·도자 장식', en: 'Chen Clan Ancestral Hall — Guangdong Folk Craft Museum, wood, stone and ceramic ornament' } },
+          { t: '10:40', text: { ko: '월수공원(越秀公園) — 오양석상(五羊石像) · 진해루(광저우박물관) 외관', en: 'Yuexiu Park — Five Rams Statue and the Zhenhai Tower (Guangzhou Museum) exterior' } },
+          { t: '12:10', text: { ko: '중식 — 광둥식 정찬', en: 'Lunch — Cantonese set menu' } },
+          { t: '13:40', text: { ko: '베이징루(北京路) 보행가 — 송·명 시대 노면 유적, 쇼핑', en: 'Beijing Road pedestrian street — Song and Ming road remains, shopping' } },
+          { t: '15:30', text: { ko: '자유시간 — 베이징루 · 톈허 일대 (가이드 상담 가능)', en: 'Free time around Beijing Road and Tianhe, with guide advice' } },
+          { t: '17:30', text: { ko: '석식 — 광저우 로스트구스(烧鹅)', en: 'Dinner — Guangzhou roast goose' } },
+          { t: '19:00', text: { ko: '호텔 복귀 · 휴식', en: 'Back to the hotel and rest' } }
+        ],
+        meals: { b: { ko: '호텔 뷔페', en: 'Hotel buffet' }, l: { ko: '광둥식', en: 'Cantonese' }, d: { ko: '로스트구스', en: 'Roast goose' } },
+        stay: { name: { ko: '광저우 5성 호텔', en: 'Guangzhou 5-star hotel' }, grade: '5성', area: { ko: '사면도·리완구', en: 'Shamian · Liwan' } }
+      },
+      {
+        n: 3, dow: { ko: '귀국일', en: 'Return' },
+        title: { ko: '주강변 아침 산책 · 광저우 → 인천', en: 'Riverside morning · Guangzhou → Incheon' },
+        sub: { ko: '13:20 귀국 편에 맞춰 아침을 여유 있게 씁니다. 수속 시간을 넉넉히 두고 공항으로 이동합니다.', en: 'A relaxed morning ahead of the 13:20 flight, with plenty of time for airport formalities.' },
+        blocks: [
+          { t: '07:20', text: { ko: '호텔 조식 (뷔페)', en: 'Hotel breakfast (buffet)' } },
+          { t: '08:40', text: { ko: '주강변 아침 산책 — 약 40분 (사면도 방향)', en: 'Riverside morning walk — about 40 min towards Shamian' } },
+          { t: '09:30', text: { ko: '전용차량으로 공항 이동 — 약 45분', en: 'Private coach to the airport — about 45 min' } },
+          { t: '10:40', text: { ko: '광저우 바이윈공항 도착 · 단체 수속 · 면세점', en: 'Arrive Baiyun Airport, group check-in and duty free' } },
+          { t: '13:20', text: { ko: 'KE868 광저우 출발', en: 'KE868 departs Guangzhou' } },
+          { t: '17:55', text: { ko: '인천 도착', en: 'Arrive Incheon' } }
+        ],
+        meals: { b: { ko: '호텔 뷔페', en: 'Hotel buffet' }, l: '', d: '' },
+        move: 'KE868'
+      }
+    ],
+    hotels: [
+      {
+        name: { ko: '광저우 5성 호텔 (확정 예정)', en: 'Guangzhou 5-star hotel (to be confirmed)' },
+        grade: '5성',
+        area: { ko: '사면도·리완구 중심 — 주강 야유 부두까지 차로 10분', en: 'Shamian and Liwan — 10 min by car to the cruise pier' },
+        room: { ko: '2인 1실 (트윈) · 40명 시 20실', en: 'Twin sharing (20 rooms for 40 guests)' },
+        amen: [{ ko: '수영장', en: 'Pool' }, { ko: '피트니스', en: 'Gym' }, { ko: '레스토랑 · 뷔페 조식', en: 'Restaurants and buffet breakfast' }, { ko: '무료 Wi-Fi', en: 'Free Wi-Fi' }],
+        note: { ko: '확정 호텔명·객실은 예약 확정 시 최종 안내드립니다. 후보 — 화이트 스완 호텔(사면도) · 차이나 호텔 · 광저우 백운힐튼. 동급 호텔로 대체될 수 있습니다.', en: 'The final hotel and rooms are confirmed at booking. Candidates — White Swan Hotel on Shamian, China Hotel, Hilton Guangzhou Baiyun. A hotel of the same grade may be substituted.' },
+        nights: 2
+      }
+    ],
+    meals: {
+      special: [
+        { name: { ko: '광저우 딤섬', en: 'Guangzhou dim sum' }, desc: { ko: '새우교자·차슈바오·창펀을 차와 함께 내는 광둥식 점심. 점도덕·도도가 같은 노포에서 먹습니다.', en: 'Shrimp dumplings, char siu bao and rice rolls with tea, at old houses such as Diandude or Taotaoju.' } },
+        { name: { ko: '광저우 로스트구스(烧鹅)', en: 'Cantonese roast goose' }, desc: { ko: '광둥식 오리·거위 구이 — 겉은 바삭하고 속은 촉촉하며 달콤한 소스를 곁들입니다.', en: 'Cantonese roast goose with crisp skin, juicy meat and a sweet-savoury sauce.' } },
+        { name: { ko: '완탕면', en: 'Wonton noodles' }, desc: { ko: '새우 완탕과 가는 달걀면을 맑은 육수에 말아 내는 광저우의 국민 면.', en: 'Shrimp wontons and thin egg noodles in clear broth — Guangzhou’s everyday bowl.' } }
+      ]
+    },
+    notes: [
+      { ko: '대한항공 KE867/KE868 정규편 기준입니다. 항공 스케줄은 항공사 사정에 따라 변경될 수 있습니다.', en: 'Based on the scheduled Korean Air KE867/KE868 services; timings may change by airline decision.' },
+      { ko: '주강 야유는 우천·강풍 시 운항이 중단될 수 있으며, 그 경우 다른 일정으로 대체합니다.', en: 'The river cruise may be suspended in rain or strong wind, and another programme is substituted.' },
+      { ko: '광저우타워 전망대는 혼잡·기상 상황에 따라 입장 시간이 조정될 수 있습니다.', en: 'Canton Tower deck entry may be rescheduled for crowds or weather.' },
+      { ko: '중국 입국 비자·무비자 조건은 국적과 시기에 따라 달라집니다. 출발 전 담당자가 확인해 드립니다.', en: 'Visa or visa-free entry depends on nationality and timing; we confirm before departure.' },
+      { ko: '호텔은 등급 기준으로 안내하며, 확정 호텔명은 출발 7일 전에 안내드립니다.', en: 'Hotels are shown by grade; the confirmed hotel is advised 7 days before departure.' }
+    ]
+  },
+  /* ======================================================================
+     7. 대한항공 광저우 명품 3박 4일 — KE867/KE868 (2026-12-16)
+     ====================================================================== */
+  'MTA-OB-CAN4': {
+    hotelGrade: { ko: '5성', en: '5-star' },
+    flight: [
+      { no: 'KE867', dep: '09:00', arr: '12:10', from: { ko: '인천', en: 'Incheon' }, to: { ko: '광저우', en: 'Guangzhou' }, days: { ko: '매일', en: 'Daily' } },
+      { no: 'KE868', dep: '13:20', arr: '17:55', from: { ko: '광저우', en: 'Guangzhou' }, to: { ko: '인천', en: 'Incheon' }, days: { ko: '매일', en: 'Daily' } }
+    ],
+    points: [
+      { ko: '대한항공 인천–광저우 직항 (매일)', en: 'Korean Air nonstop Incheon–Guangzhou, daily' },
+      { ko: '백운산 케이블카 · 마성령 전망 · 계곡 폭포', en: 'Baiyun Mountain cable car, Moxing Summit and waterfall valley' },
+      { ko: '영남인상원 광둥 민속촌 · 사자춤', en: 'Lingnan Impression Park folk village and lion dance' },
+      { ko: '사면도 · 영경방 · 주강 야유 · 광저우타워', en: 'Shamian, Yongqingfang, Pearl River cruise and Canton Tower' },
+      { ko: '화성광장 · 광저우 도서관 · 오페라하우스', en: 'Huacheng Square, Guangzhou Library and Opera House' },
+      { ko: '딤섬 · 로스트구스 · 광저우 조차 미식', en: 'Dim sum, roast goose and Guangzhou morning tea' }
+    ],
+    days: [
+      {
+        n: 1, dow: { ko: '출발일', en: 'Dep' },
+        title: { ko: '인천 → 광저우 · 사면도 · 주강야유', en: 'Incheon → Guangzhou · Shamian · Pearl River cruise' },
+        sub: { ko: '오전 편으로 도착해 첫날 저녁은 강 위에서. 2박3일과 같은 첫날이지만, 남은 사흘이 다릅니다.', en: 'An early arrival and a first evening on the river — the same opening as the 3-day trip, with three more days to come.' },
+        blocks: [
+          { t: '06:50', text: { ko: '인천국제공항 제2여객터미널 출발층 집결 · 대한항공 단체 탑승 수속', en: 'Meet at Incheon Terminal 2 departure floor for Korean Air group check-in' } },
+          { t: '09:00', text: { ko: 'KE867 인천 출발 — 약 4시간 10분', en: 'KE867 departs Incheon — about 4 h 10 min' } },
+          { t: '12:10', text: { ko: '광저우 바이윈 국제공항(CAN) 도착 · 입국 수속 · 현지 가이드 미팅', en: 'Arrive Guangzhou Baiyun (CAN), immigration, meet the local guide' } },
+          { t: '13:20', text: { ko: '전용차량으로 시내 이동 — 약 30km / 45분', en: 'Private coach into the city — about 30 km / 45 min' } },
+          { t: '14:10', text: { ko: '중식 — 광저우 딤섬 (새우교자 · 차슈바오 · 창펀)', en: 'Lunch — Guangzhou dim sum (shrimp dumplings, char siu bao, rice rolls)' } },
+          { t: '15:40', text: { ko: '사면도(沙面島) 산책 — 조계지 시대 건축 · 성당 · 주강변 가도', en: 'Shamian Island walk — concession-era buildings, church and riverside avenues' } },
+          { t: '17:00', text: { ko: '영경방(永慶坊) · 리완호수 — 옛 골목 문화 거리', en: 'Yongqingfang and Liwan Lake — restored old lanes' } },
+          { t: '18:30', text: { ko: '석식 — 광둥요리 (차슈 · 완탕면 · 청증어)', en: 'Dinner — Cantonese (char siu, wonton noodles, steamed fish)' } },
+          { t: '19:50', text: { ko: '주강 야유(珠江夜遊) — 천자부두 승선, 약 60분', en: 'Pearl River night cruise — boarding at Tianzi Pier, about 60 min' } },
+          { t: '21:00', text: { ko: '광저우타워(广州塔) 전망대 488m — 도시 야경', en: 'Canton Tower 488 m observation deck — the city at night' } },
+          { t: '22:20', text: { ko: '호텔 체크인 · 휴식', en: 'Hotel check-in and rest' } }
+        ],
+        meals: { b: '', l: { ko: '광저우 딤섬', en: 'Dim sum' }, d: { ko: '광둥요리', en: 'Cantonese' } },
+        stay: { name: { ko: '광저우 5성 호텔', en: 'Guangzhou 5-star hotel' }, grade: '5성', area: { ko: '톈허·리완 중심', en: 'Tianhe · Liwan centre' } },
+        move: 'KE867'
+      },
+      {
+        n: 2, dow: { ko: '2일차', en: 'Day 2' },
+        title: { ko: '진가사 · 영남인상원', en: 'Chen Clan Hall · Lingnan Impression Park' },
+        sub: { ko: '광둥 공예의 정수에서 옛 마을의 사자춤까지 — 하루에 광둥 문화를 겹쳐 보는 날입니다.', en: 'From Cantonese craft to the lion dance of an old village — Cantonese culture layered into one day.' },
+        blocks: [
+          { t: '07:30', text: { ko: '호텔 조식 (뷔페)', en: 'Hotel breakfast (buffet)' } },
+          { t: '09:00', text: { ko: '진가사(陳家祠) — 광둥 민간공예박물관, 목조·석조·도자 장식', en: 'Chen Clan Ancestral Hall — Guangdong Folk Craft Museum' } },
+          { t: '10:40', text: { ko: '대학성(大學城)으로 이동 — 약 40분', en: 'Drive to University Town — about 40 min' } },
+          { t: '11:30', text: { ko: '영남인상원(嶺南印象園) — 광둥 전통 민속촌, 사자춤 공연, 옛 거리와 수향', en: 'Lingnan Impression Park — Cantonese folk village, lion dance, old lanes and waterways' } },
+          { t: '13:20', text: { ko: '중식 — 광둥 향토요리', en: 'Lunch — local Cantonese dishes' } },
+          { t: '15:00', text: { ko: '베이징루(北京路) 보행가 — 송·명 노면 유적, 쇼핑', en: 'Beijing Road pedestrian street — Song and Ming road remains, shopping' } },
+          { t: '17:30', text: { ko: '석식 — 광저우 로스트구스(烧鹅)', en: 'Dinner — Guangzhou roast goose' } },
+          { t: '19:00', text: { ko: '호텔 복귀 · 휴식', en: 'Back to the hotel and rest' } }
+        ],
+        meals: { b: { ko: '호텔 뷔페', en: 'Hotel buffet' }, l: { ko: '광둥 향토요리', en: 'Cantonese local' }, d: { ko: '로스트구스', en: 'Roast goose' } },
+        stay: { name: { ko: '광저우 5성 호텔', en: 'Guangzhou 5-star hotel' }, grade: '5성', area: { ko: '톈허·리완 중심', en: 'Tianhe · Liwan centre' } }
+      },
+      {
+        n: 3, dow: { ko: '3일차', en: 'Day 3' },
+        title: { ko: '백운산 · 화성광장', en: 'Baiyun Mountain · Huacheng Square' },
+        sub: { ko: '산 위에서 도시를 내려다보고, 도시에서는 광저우의 새 얼굴을 봅니다.', en: 'The city seen from the mountain in the morning, and its new face in the afternoon.' },
+        blocks: [
+          { t: '07:40', text: { ko: '호텔 조식 (뷔페)', en: 'Hotel breakfast (buffet)' } },
+          { t: '09:00', text: { ko: '백운산(白雲山) 케이블카 — 마성령(摩星嶺) 382m 전망', en: 'Baiyun Mountain cable car to Moxing Summit, 382 m' } },
+          { t: '11:00', text: { ko: '포곡(蒲谷) 계곡 · 폭포 길 산책 — 그늘 숲길 약 1시간', en: 'Pugu valley and waterfall path — about an hour in shaded forest' } },
+          { t: '12:20', text: { ko: '중식 — 산채·광둥요리', en: 'Lunch — mountain vegetables and Cantonese dishes' } },
+          { t: '14:00', text: { ko: '화성광장(花城廣場) · 광저우 도서관 · 오페라하우스 외관', en: 'Huacheng Square, Guangzhou Library and the Opera House exterior' } },
+          { t: '16:00', text: { ko: '자유시간 — 톈허 일대 (정가광장 · 쇼핑몰)', en: 'Free time in Tianhe — Zhengjia Plaza and malls' } },
+          { t: '17:40', text: { ko: '석식 — 딤섬·광둥요리 코스', en: 'Dinner — dim sum and Cantonese courses' } },
+          { t: '19:00', text: { ko: '호텔 복귀 · 휴식', en: 'Back to the hotel and rest' } }
+        ],
+        meals: { b: { ko: '호텔 뷔페', en: 'Hotel buffet' }, l: { ko: '산채·광둥요리', en: 'Mountain & Cantonese' }, d: { ko: '딤섬 코스', en: 'Dim sum courses' } },
+        stay: { name: { ko: '광저우 5성 호텔', en: 'Guangzhou 5-star hotel' }, grade: '5성', area: { ko: '톈허·리완 중심', en: 'Tianhe · Liwan centre' } }
+      },
+      {
+        n: 4, dow: { ko: '귀국일', en: 'Return' },
+        title: { ko: '리완호수 아침 산책 · 광저우 → 인천', en: 'Liwan Lake morning · Guangzhou → Incheon' },
+        sub: { ko: '호숫가에서 아침을 마무리하고 13:20 편으로 돌아옵니다.', en: 'A lakeside close to the morning, then the 13:20 flight home.' },
+        blocks: [
+          { t: '07:20', text: { ko: '호텔 조식 (뷔페)', en: 'Hotel breakfast (buffet)' } },
+          { t: '09:00', text: { ko: '리완호수(荔灣湖) 아침 산책 — 약 40분, 현지인 아침 풍경', en: 'Liwan Lake morning walk — about 40 min among local morning life' } },
+          { t: '09:50', text: { ko: '전용차량으로 공항 이동 — 약 50분', en: 'Private coach to the airport — about 50 min' } },
+          { t: '10:40', text: { ko: '광저우 바이윈공항 도착 · 단체 수속 · 면세점', en: 'Arrive Baiyun Airport, group check-in and duty free' } },
+          { t: '13:20', text: { ko: 'KE868 광저우 출발', en: 'KE868 departs Guangzhou' } },
+          { t: '17:55', text: { ko: '인천 도착', en: 'Arrive Incheon' } }
+        ],
+        meals: { b: { ko: '호텔 뷔페', en: 'Hotel buffet' }, l: '', d: '' },
+        move: 'KE868'
+      }
+    ],
+    hotels: [
+      {
+        name: { ko: '광저우 5성 호텔 (확정 예정)', en: 'Guangzhou 5-star hotel (to be confirmed)' },
+        grade: '5성',
+        area: { ko: '톈허·리완 중심 — 화성광장·주강 부두 접근', en: 'Tianhe and Liwan — close to Huacheng Square and the cruise pier' },
+        room: { ko: '2인 1실 (트윈) · 40명 시 20실', en: 'Twin sharing (20 rooms for 40 guests)' },
+        amen: [{ ko: '수영장', en: 'Pool' }, { ko: '피트니스', en: 'Gym' }, { ko: '레스토랑 · 뷔페 조식', en: 'Restaurants and buffet breakfast' }, { ko: '무료 Wi-Fi', en: 'Free Wi-Fi' }],
+        note: { ko: '확정 호텔명·객실은 예약 확정 시 최종 안내드립니다. 후보 — 랭함 플레이스 광저우 · 차이나 호텔 · 광저우 백운힐튼. 동급 호텔로 대체될 수 있습니다.', en: 'The final hotel and rooms are confirmed at booking. Candidates — Langham Place Guangzhou, China Hotel, Hilton Guangzhou Baiyun. A hotel of the same grade may be substituted.' },
+        nights: 3
+      }
+    ],
+    meals: {
+      special: [
+        { name: { ko: '광저우 조차(早茶)', en: 'Guangzhou morning tea' }, desc: { ko: '차 한 잔에 딤섬을 곁들이는 광둥의 아침 문화 — 3일차 석식은 딤섬 코스로 차립니다.', en: 'Dim sum with tea, the Cantonese way to start a day; day three’s dinner is served as a dim sum course.' } },
+        { name: { ko: '광저우 로스트구스(烧鹅)', en: 'Cantonese roast goose' }, desc: { ko: '바삭한 껍질과 촉촉한 속살, 달콤짭짤한 소스.', en: 'Crisp skin, juicy meat and a sweet-savoury sauce.' } },
+        { name: { ko: '광둥 향토요리', en: 'Local Cantonese' }, desc: { ko: '영남인상원 인근에서 먹는 청증어·볶음면·두부요리.', en: 'Steamed fish, fried noodles and tofu dishes near Lingnan Impression Park.' } }
+      ]
+    },
+    notes: [
+      { ko: '대한항공 KE867/KE868 정규편 기준입니다. 항공 스케줄은 항공사 사정에 따라 변경될 수 있습니다.', en: 'Based on the scheduled Korean Air KE867/KE868 services; timings may change by airline decision.' },
+      { ko: '백운산 케이블카는 기상(강풍·우천)으로 운행이 중단될 수 있고, 그 경우 셔틀버스로 마성령에 오릅니다.', en: 'The Baiyun cable car may stop in strong wind or rain; a shuttle bus then runs to Moxing Summit.' },
+      { ko: '영남인상원 사자춤 공연은 현지 사정에 따라 시간이 바뀔 수 있습니다.', en: 'Lion dance showtimes at Lingnan Impression Park may change locally.' },
+      { ko: '주강 야유는 우천·강풍 시 운항이 중단될 수 있으며, 그 경우 다른 일정으로 대체합니다.', en: 'The river cruise may be suspended in rain or strong wind, and another programme is substituted.' },
+      { ko: '중국 입국 비자·무비자 조건은 국적과 시기에 따라 달라집니다. 출발 전 담당자가 확인해 드립니다.', en: 'Visa or visa-free entry depends on nationality and timing; we confirm before departure.' }
+    ]
+  },
 };

@@ -132,12 +132,16 @@
     var row = document.createElement('div');
     row.className = 'genie-quick';
     row.id = 'genieAct';
+    row.style.cssText = 'display:flex;flex-wrap:nowrap;gap:6px;overflow-x:auto;padding:6px 12px;scrollbar-width:none';
     row.innerHTML =
       '<button type="button" data-mbk-open>🧺 내 예약 장바구니</button>' +
       '<button type="button" data-ga="talk">💬 담은 내역 Mtalk</button>' +
       '<button type="button" data-ga="reco">✨ 맞춤 일정·견적</button>' +
       '<button type="button" data-ga="partner">🤝 파트너 상품 등록</button>';
     q.parentNode.insertBefore(row, q.nextSibling);
+    Array.prototype.forEach.call(row.querySelectorAll('button'), function (b) {
+      b.style.cssText = 'flex:0 0 auto;white-space:nowrap;font-size:11px;padding:6px 9px;border:1px solid #CDE9E4;background:#F1FBFA;color:#067B78;font-weight:800;border-radius:999px;cursor:pointer';
+    });
     row.addEventListener('click', function (e) {
       var b = e.target.closest ? e.target.closest('button[data-ga]') : null;
       if (!b) return;

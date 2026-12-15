@@ -38,13 +38,6 @@
     }
   }
 
-  /* ---------- 이미 풀린 상태: 풋터에 「다시 잠그기」만 붙입니다 ---------- */
-  if (isOpen()) {
-    whenReady(addRelock);
-    window.addEventListener('load', function () { setTimeout(addRelock, 500); });
-    return;
-  }
-
   /* ---------- 잠금 화면 ---------- */
   var STYLE = ''
     + 'html.mm-locked,html.mm-locked body{overflow:hidden!important;overscroll-behavior:none!important}'
@@ -91,11 +84,26 @@
     + '#mmGate .mmg-logo{width:74px;height:74px}#mmGate h1{font-size:19px}}'
     + '@media (min-width:1000px){#mmGate .mmg-card{max-width:460px;padding:34px 34px 26px}'
     + '#mmGate .mmg-logo{width:96px;height:96px}#mmGate h1{font-size:23px}}'
-    + '.mm-relock-wrap{display:flex;justify-content:center;margin:14px 0 2px}'
-    + '.mm-relock{display:inline-flex;align-items:center;gap:5px;font-family:inherit;font-size:12px;line-height:1;font-weight:600;'
-    + 'color:#5d7078;background:none;border:1px solid #d7e3e3;border-radius:999px;padding:8px 13px;cursor:pointer}'
-    + '.mm-relock:hover{color:#0D9488;border-color:#0D9488}'
-    + '.mm-relock-float{position:fixed;right:14px;bottom:14px;z-index:900;background:#fff;box-shadow:0 6px 18px rgba(15,43,70,.18)}';
+
+  /* 「다시 잠그기」 버튼 스타일은 잠금 해제 뒤에도 남겨 둡니다(별도 <style>) */
+  var RELOCK_STYLE = ''
+    + '.mm-relock-wrap{display:flex!important;justify-content:center!important;align-items:center!important;'
+    + 'margin:14px 0 4px!important;padding:0!important;width:100%!important}'
+    + '.mm-relock{display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:5px!important;'
+    + 'font-family:inherit!important;font-size:12px!important;line-height:1!important;font-weight:600!important;'
+    + 'color:#5d7078!important;background:#fff!important;border:1px solid #d7e3e3!important;border-radius:999px!important;'
+    + 'padding:8px 13px!important;margin:0!important;cursor:pointer!important;box-shadow:none!important;text-decoration:none!important}'
+    + '.mm-relock:hover{color:#0D9488!important;border-color:#0D9488!important}'
+    + '.mm-relock-float{position:fixed!important;right:14px!important;bottom:14px!important;z-index:900!important;'
+    + 'background:#fff!important;box-shadow:0 6px 18px rgba(15,43,70,.18)!important}';
+
+  function ensureRelockStyle() {
+    if (document.getElementById('mmLockStyle')) return;
+    var el = document.createElement('style');
+    el.id = 'mmLockStyle';
+    el.textContent = RELOCK_STYLE;
+    (document.head || document.documentElement).appendChild(el);
+  }
 
   var HTML = ''
     + '<div class="mmg-bar"></div>'
@@ -173,6 +181,7 @@
 
   function build() {
     if (document.getElementById('mmGate')) return;
+    ensureRelockStyle();
     var st = document.createElement('style');
     st.id = 'mmGateStyle';
     st.textContent = STYLE;
@@ -257,6 +266,7 @@
 
   function addRelock() {
     if (relockDone || !isOpen()) return;
+    ensureRelockStyle();
     if (document.querySelector('.mm-relock, .mm-relock-item')) { relockDone = true; return; }
 
     /* ① 본문 풋터 — 안내 시트 속 풋터(.mmgb, 숨김, 다이얼로그)는 건너뜁니다 */
@@ -309,5 +319,13 @@
     relockDone = true;
   }
 
-  if (document.body) { build(); } else { whenReady(build); }
+  /* ---------- 이미 풀린 상태: 「다시 잠그기」만 붙이고 끝 ---------- */
+  if (isOpen()) {
+    whenReady(addRelock);
+    window.addEventListener('load', function () { setTimeout(addRelock, 500); });
+  } else if (document.body) {
+    build();
+  } else {
+    whenReady(build);
+  }
 })();

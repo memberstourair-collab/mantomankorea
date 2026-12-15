@@ -6,13 +6,14 @@
   https://mantomankorea.com/rights.html
 */
 /* 맨투맨코리아 PWA 서비스워커 — 셸은 캐시, HTML은 네트워크 우선 */
-var CACHE = 'mantoman-v40';   /* 2026-12-16 v40 — 「내 예약」 통합 장바구니 · Mtalk 지니 AI 자동 응대 · 지니 AI 추천 카드 */
+var CACHE = 'mantoman-v41';   /* 2026-12-16 v41 — 회원가입·소셜 로그인 · 상품 후기/별점 · 판매사 코드(AGT-) 추적 */
 var SHELL = [
   './', './index.html', './zh.html', './lock-gate.js', './manifest.json',
   './images/logo-mark.png', './images/mantoman-logo.png', './images/logo-mark-96.png',
   './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png',
   './images/hero-seoul.webp', './images/outbound-kyushu.webp', './images/outbound-danang.webp', './images/dom-jeju-signature.webp',
-  './pass.css', './pass.js', './mm-pass-data.js', './mm-pass-i18n.js'
+  './pass.css', './pass.js', './mm-pass-data.js', './mm-pass-i18n.js',
+  './mta-auth.js', './mta-reviews.js', './mta-seller.js'
 ];
 
 self.addEventListener('install', function (e) {

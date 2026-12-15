@@ -614,4 +614,14571 @@ window.MM_DT = {
     ],
     hotels: [{ name: { ko: '제주 골프 리조트', en: 'Jeju golf resort' }, grade: '리조트', room: { ko: '2인 1실', en: 'Twin sharing' }, amen: [{ ko: '조식', en: 'Breakfast' }, { ko: '수영장', en: 'Pool' }], nights: 2 }]
   }
+,
+  /* MTA-IN-SEOLAK5 */
+  "MTA-IN-SEOLAK5": {
+  "hotelGrade": {
+    "ko": "4성",
+    "en": "4-star"
+  },
+  "points": [
+    {
+      "ko": "하조리 산촌마을 가마솥밥 체험",
+      "en": "Iron-pot rice cooking at Hajori village"
+    },
+    {
+      "ko": "설악산 국립공원 케이블카 · 흔들바위 · 신흥사",
+      "en": "Seorak cable car, Heundeulbawi and Sinheungsa"
+    },
+    {
+      "ko": "주문진 BTS 버스정류장 · 강릉 아르떼뮤지엄",
+      "en": "BTS bus stop at Jumunjin and Arte Museum Gangneung"
+    },
+    {
+      "ko": "경복궁 한복 체험 · 북촌 · 인사동",
+      "en": "Gyeongbokgung in hanbok, Bukchon and Insadong"
+    },
+    {
+      "ko": "전통한의학센터 족욕 · 서울스카이",
+      "en": "Herbal foot bath and Seoul Sky"
+    }
+  ],
+  "days": [
+    {
+      "n": 1,
+      "title": {
+        "ko": "양저우 → 인천",
+        "en": "Yangzhou → Incheon"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "",
+          "text": {
+            "ko": "양저우 출발 · 인천국제공항 도착 · 가이드 미팅",
+            "en": "Depart Yangzhou, arrive Incheon and meet the guide"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "전용차량으로 인천 호텔 이동 · 체크인 및 휴식",
+            "en": "Private transfer to the Incheon hotel, check in and rest"
+          }
+        }
+      ],
+      "meals": {
+        "b": "",
+        "l": "",
+        "d": {
+          "ko": "불포함",
+          "en": "Not included"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "인천 4성 호텔",
+          "en": "4-star hotel in Incheon"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "인천",
+          "en": "Incheon"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 2,
+      "title": {
+        "ko": "인천 → 강원도 설악",
+        "en": "Incheon → Seorak, Gangwon"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "오전",
+          "text": {
+            "ko": "호텔 조식 후 강원도로 이동",
+            "en": "Breakfast and drive to Gangwon province"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "하조리 산촌마을 — 가마솥밥 짓기와 산촌 문화 체험",
+            "en": "Hajori mountain village — iron-pot rice cooking and village life"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "설악산 국립공원 (케이블카 포함) — 신흥사 · 흔들바위 · 울산바위 조망",
+            "en": "Seorak national park with cable car — Sinheungsa, Heundeulbawi and Ulsanbawi views"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "속초 이동 · 저녁식사 · 호텔 투숙",
+            "en": "Transfer to Sokcho, dinner and hotel"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔식",
+          "en": "Hotel"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "Local"
+        },
+        "d": {
+          "ko": "현지식",
+          "en": "Local"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "체스터톤스 속초 호텔 (4성)",
+          "en": "Chester Tons Sokcho (4-star)"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "속초",
+          "en": "Sokcho"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 3,
+      "title": {
+        "ko": "강릉 → 서울",
+        "en": "Gangneung → Seoul"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "오전",
+          "text": {
+            "ko": "호텔 조식 후 강릉으로 이동",
+            "en": "Breakfast and drive to Gangneung"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "BTS 버스정류장 (주문진 향호해변) — 앨범 재킷 촬영지",
+            "en": "The BTS bus stop at Jumunjin Hyangho beach"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "강릉 아르떼뮤지엄 — 몰입형 미디어아트",
+            "en": "Arte Museum Gangneung — immersive media art"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "아침고요수목원 — 가평의 정원",
+            "en": "The Garden of Morning Calm in Gapyeong"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "서울스카이 전망대 — 롯데월드타워 117~123층",
+            "en": "Seoul Sky on floors 117–123 of Lotte World Tower"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "서울 호텔 투숙 · 저녁식사",
+            "en": "Seoul hotel check-in and dinner"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔식",
+          "en": "Hotel"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "Local"
+        },
+        "d": {
+          "ko": "현지식",
+          "en": "Local"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "서울 4성 호텔 (베르누이 · 스카이파크 킹스타운 · 이비스 용산 등)",
+          "en": "4-star Seoul hotel (Bernoui, Skypark Kingstown, Ibis Yongsan or similar)"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 도심",
+          "en": "Central Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 4,
+      "title": {
+        "ko": "서울 — 경복궁 · 북촌 · 인사동",
+        "en": "Seoul — Gyeongbokgung, Bukchon and Insadong"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "호텔 조식 후 청와대 사랑채",
+            "en": "Breakfast, then Cheong Wa Dae Sarangchae"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "경복궁 (한복 포함) — 수문장 교대 의식",
+            "en": "Gyeongbokgung with hanbok and the guard-changing ceremony"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "북촌한옥마을 · 인사동 — 전통 공예와 기념품",
+            "en": "Bukchon hanok village and Insadong for crafts and souvenirs"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "전통한의학센터 — 약초 족욕 체험",
+            "en": "Traditional medicine centre — herbal foot bath"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "저녁식사 · 호텔 복귀",
+            "en": "Dinner and back to the hotel"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔식",
+          "en": "Hotel"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "Local"
+        },
+        "d": {
+          "ko": "현지식",
+          "en": "Local"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "서울 4성 호텔",
+          "en": "4-star Seoul hotel"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 도심",
+          "en": "Central Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 5,
+      "title": {
+        "ko": "서울 쇼핑 → 인천 출국",
+        "en": "Seoul shopping → departure"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "",
+          "text": {
+            "ko": "호텔 조식 후 인삼 · 헛개 · 화장품 전문점 중 1곳",
+            "en": "Breakfast, then one of the ginseng, Hovenia or cosmetics stores"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "명동 쇼핑거리 · 신세계면세점",
+            "en": "Myeongdong shopping street and Shinsegae duty free"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "중식 후 인천국제공항으로 이동 · 출국",
+            "en": "Lunch, then transfer to Incheon for departure"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔식",
+          "en": "Hotel"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "Local"
+        },
+        "d": {
+          "ko": "불포함",
+          "en": "Not included"
+        }
+      },
+      "stay": null,
+      "move": ""
+    }
+  ],
+  "hotels": [
+    {
+      "name": {
+        "ko": "인천 4성 호텔 (웨스턴그레이스 · 로얄엠포리움 · 리베라에어포트 등)",
+        "en": "4-star Incheon hotel (Western Grace, Royal Emporium, Riviera Airport or similar)"
+      },
+      "grade": "4",
+      "area": {
+        "ko": "인천",
+        "en": "Incheon"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [
+        {
+          "ko": "조식 뷔페",
+          "en": "Breakfast buffet"
+        },
+        {
+          "ko": "무료 Wi-Fi",
+          "en": "Free Wi-Fi"
+        }
+      ],
+      "note": {
+        "ko": "확정 호텔명·객실은 예약 확정 시 안내드립니다.",
+        "en": "Final hotel names and rooms are confirmed at booking."
+      },
+      "nights": 1
+    },
+    {
+      "name": {
+        "ko": "체스터톤스 속초 호텔 (4성)",
+        "en": "Chester Tons Sokcho (4-star)"
+      },
+      "grade": "4",
+      "area": {
+        "ko": "속초",
+        "en": "Sokcho"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [
+        {
+          "ko": "조식 뷔페",
+          "en": "Breakfast buffet"
+        },
+        {
+          "ko": "오션뷰",
+          "en": "Ocean view"
+        }
+      ],
+      "note": {
+        "ko": "동급 호텔로 변경될 수 있습니다.",
+        "en": "A hotel of the same grade may be used."
+      },
+      "nights": 1
+    },
+    {
+      "name": {
+        "ko": "서울 4성 호텔 (베르누이 · 스카이파크 킹스타운 · 이비스 용산 등)",
+        "en": "4-star Seoul hotel (Bernoui, Skypark Kingstown, Ibis Yongsan or similar)"
+      },
+      "grade": "4",
+      "area": {
+        "ko": "서울 도심",
+        "en": "Central Seoul"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [
+        {
+          "ko": "조식 뷔페",
+          "en": "Breakfast buffet"
+        },
+        {
+          "ko": "지하철 도보권",
+          "en": "Walk to the subway"
+        }
+      ],
+      "note": {
+        "ko": "4대문 안 또는 5성(노보텔 동대문·용산)으로 업그레이드할 수 있습니다(추가 비용).",
+        "en": "Upgrades inside the four gates or to 5-star (Novotel Dongdaemun or Yongsan) are available at a supplement."
+      },
+      "nights": 2
+    }
+  ],
+  "meals": {
+    "special": [
+      {
+        "name": {
+          "ko": "가마솥밥",
+          "en": "Iron-pot rice"
+        },
+        "desc": {
+          "ko": "하조리 산촌마을에서 장작 화덕에 지어 먹는 전통 방식의 밥.",
+          "en": "Rice cooked over a wood fire in a cast-iron pot at Hajori village."
+        }
+      },
+      {
+        "name": {
+          "ko": "삼계탕 · 불고기 · 비빔밥 등",
+          "en": "Samgyetang, bulgogi, bibimbap and more"
+        },
+        "desc": {
+          "ko": "일정 중 현지 식당에서 제공되는 한국 대표 식사.",
+          "en": "Korean classics served at local restaurants during the tour."
+        }
+      }
+    ]
+  }
+},
+  /* MTA-IN-BUSAN5 */
+  "MTA-IN-BUSAN5": {
+  "hotelGrade": {
+    "ko": "4성",
+    "en": "4-star"
+  },
+  "points": [
+    {
+      "ko": "KTX로 서울–부산 이동",
+      "en": "Seoul–Busan by KTX"
+    },
+    {
+      "ko": "오륙도 스카이워크 · 송도 케이블카",
+      "en": "Oryukdo skywalk and Songdo cable car"
+    },
+    {
+      "ko": "감천문화마을 · 자갈치시장",
+      "en": "Gamcheon culture village and Jagalchi market"
+    },
+    {
+      "ko": "해동용궁사 · 블루라인파크 스카이캡슐",
+      "en": "Haedong Yonggungsa and the Blueline Sky Capsule"
+    },
+    {
+      "ko": "경복궁 한복 · 남산서울타워",
+      "en": "Gyeongbokgung in hanbok and N Seoul Tower"
+    }
+  ],
+  "days": [
+    {
+      "n": 1,
+      "title": {
+        "ko": "양저우 → 인천",
+        "en": "Yangzhou → Incheon"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "",
+          "text": {
+            "ko": "양저우 출발 · 인천국제공항 도착 · 가이드 미팅",
+            "en": "Depart Yangzhou, arrive Incheon and meet the guide"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "전용차량으로 서울 호텔 이동 · 체크인",
+            "en": "Private transfer to the Seoul hotel and check-in"
+          }
+        }
+      ],
+      "meals": {
+        "b": "",
+        "l": "",
+        "d": {
+          "ko": "불포함",
+          "en": "Not included"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "서울 4성 호텔",
+          "en": "4-star hotel in Seoul"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 도심",
+          "en": "Central Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 2,
+      "title": {
+        "ko": "서울 → 부산 (KTX)",
+        "en": "Seoul → Busan by KTX"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "오전",
+          "text": {
+            "ko": "호텔 조식 후 서울역으로 이동 · KTX 탑승 (약 2시간 40분)",
+            "en": "Breakfast, transfer to Seoul Station and board the KTX (about 2 h 40 min)"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "오륙도 스카이워크 (송도 케이블카 포함) — 부산 앞바다 전망",
+            "en": "Oryukdo skywalk with the Songdo cable car"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "감천문화마을 — 계단식 집들이 만든 “부산의 마추픽추”",
+            "en": "Gamcheon culture village, Busan’s “Machu Picchu”"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "자갈치시장 — 부산 대표 수산시장",
+            "en": "Jagalchi market, Busan’s seafood market"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "호텔 투숙 · 저녁식사",
+            "en": "Hotel check-in and dinner"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔식",
+          "en": "Hotel"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "Local"
+        },
+        "d": {
+          "ko": "현지식",
+          "en": "Local"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "부산 4성 호텔 (광수호텔 · 스탠포드 등)",
+          "en": "4-star Busan hotel (Gwangsu, Stanford or similar)"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "부산",
+          "en": "Busan"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 3,
+      "title": {
+        "ko": "부산 → 서울",
+        "en": "Busan → Seoul"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "오전",
+          "text": {
+            "ko": "호텔 조식 후 해동용궁사 — 바다 위 사찰",
+            "en": "Breakfast, then Haedong Yonggungsa, the temple on the sea"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "해운대 블루라인파크 (스카이캡슐 포함) — 해변 열차",
+            "en": "Haeundae Blueline Park with the Sky Capsule"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "부산역 이동 · KTX로 서울 귀환",
+            "en": "To Busan Station and the KTX back to Seoul"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "남산서울타워 전망대 — 서울 야경 · 저녁식사",
+            "en": "N Seoul Tower for the city view, then dinner"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔식",
+          "en": "Hotel"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "Local"
+        },
+        "d": {
+          "ko": "현지식",
+          "en": "Local"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "서울 4성 호텔",
+          "en": "4-star hotel in Seoul"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 도심",
+          "en": "Central Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 4,
+      "title": {
+        "ko": "서울 — 경복궁 · 북촌 · 인사동",
+        "en": "Seoul — Gyeongbokgung, Bukchon and Insadong"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "호텔 조식 후 청와대 사랑채 · 경복궁 (한복 포함)",
+            "en": "Breakfast, then Cheong Wa Dae Sarangchae and Gyeongbokgung with hanbok"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "북촌한옥마을 · 인사동",
+            "en": "Bukchon hanok village and Insadong"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "전통한의학센터 — 약초 족욕 체험 · 저녁식사",
+            "en": "Traditional medicine centre for an herbal foot bath, then dinner"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔식",
+          "en": "Hotel"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "Local"
+        },
+        "d": {
+          "ko": "현지식",
+          "en": "Local"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "서울 4성 호텔",
+          "en": "4-star hotel in Seoul"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 도심",
+          "en": "Central Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 5,
+      "title": {
+        "ko": "서울 쇼핑 → 인천 출국",
+        "en": "Seoul shopping → departure"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "",
+          "text": {
+            "ko": "인삼 · 헛개 · 화장품 전문점 중 1곳",
+            "en": "One of the ginseng, Hovenia or cosmetics stores"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "명동 쇼핑거리 · 신세계면세점 · 중식",
+            "en": "Myeongdong, Shinsegae duty free and lunch"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "인천국제공항 이동 · 출국",
+            "en": "To Incheon airport for departure"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔식",
+          "en": "Hotel"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "Local"
+        },
+        "d": {
+          "ko": "불포함",
+          "en": "Not included"
+        }
+      },
+      "stay": null,
+      "move": ""
+    }
+  ],
+  "hotels": [
+    {
+      "name": {
+        "ko": "서울 4성 호텔 (베르누이 · 스카이파크 킹스타운 · 이비스 용산 등)",
+        "en": "4-star Seoul hotel (Bernoui, Skypark Kingstown, Ibis Yongsan or similar)"
+      },
+      "grade": "4",
+      "area": {
+        "ko": "서울 도심",
+        "en": "Central Seoul"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [
+        {
+          "ko": "조식 뷔페",
+          "en": "Breakfast buffet"
+        },
+        {
+          "ko": "지하철 도보권",
+          "en": "Walk to the subway"
+        }
+      ],
+      "note": {
+        "ko": "4대문 안 또는 5성(노보텔 동대문·용산) 업그레이드 가능(추가 비용).",
+        "en": "Upgrades inside the four gates or to 5-star are available at a supplement."
+      },
+      "nights": 3
+    },
+    {
+      "name": {
+        "ko": "부산 4성 호텔 (광수호텔 · 스탠포드 등)",
+        "en": "4-star Busan hotel (Gwangsu, Stanford or similar)"
+      },
+      "grade": "4",
+      "area": {
+        "ko": "부산",
+        "en": "Busan"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [
+        {
+          "ko": "조식 뷔페",
+          "en": "Breakfast buffet"
+        },
+        {
+          "ko": "해운대·서면 도보권",
+          "en": "Walk to Haeundae or Seomyeon"
+        }
+      ],
+      "note": {
+        "ko": "확정 호텔명은 예약 확정 시 안내드립니다.",
+        "en": "Final hotel names are confirmed at booking."
+      },
+      "nights": 1
+    }
+  ],
+  "meals": {
+    "special": [
+      {
+        "name": {
+          "ko": "자갈치 수산시장 식사",
+          "en": "Jagalchi market meal"
+        },
+        "desc": {
+          "ko": "부산 대표 수산시장에서 제철 해산물로 먹는 현지식.",
+          "en": "Local seafood at Busan’s main fish market."
+        }
+      }
+    ]
+  }
+},
+  /* MTA-IN-GYEONGJU5 */
+  "MTA-IN-GYEONGJU5": {
+  "hotelGrade": {
+    "ko": "4성",
+    "en": "4-star"
+  },
+  "points": [
+    {
+      "ko": "불국사 (유네스코) · 석굴암",
+      "en": "Bulguksa (UNESCO) and Seokguram"
+    },
+    {
+      "ko": "월정교 · 첨성대 · 동궁과 월지",
+      "en": "Woljeonggyo, Cheomseongdae and Donggung palace with Wolji"
+    },
+    {
+      "ko": "대릉원 천마총 · 황리단길",
+      "en": "Daereungwon with Cheonmachong and Hwangnidan-gil"
+    },
+    {
+      "ko": "수공예 체험 (백경)",
+      "en": "Craft workshop (Baekgyeong)"
+    },
+    {
+      "ko": "경복궁 한복 · 남산서울타워",
+      "en": "Gyeongbokgung in hanbok and N Seoul Tower"
+    }
+  ],
+  "days": [
+    {
+      "n": 1,
+      "title": {
+        "ko": "양저우 → 인천",
+        "en": "Yangzhou → Incheon"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "",
+          "text": {
+            "ko": "양저우 출발 · 인천국제공항 도착 · 가이드 미팅",
+            "en": "Depart Yangzhou, arrive Incheon and meet the guide"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "인천 호텔 이동 · 체크인 및 휴식",
+            "en": "Transfer and check in at the Incheon hotel"
+          }
+        }
+      ],
+      "meals": {
+        "b": "",
+        "l": "",
+        "d": {
+          "ko": "불포함",
+          "en": "Not included"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "인천 4성 호텔",
+          "en": "4-star hotel in Incheon"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "인천",
+          "en": "Incheon"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 2,
+      "title": {
+        "ko": "경주 (KTX)",
+        "en": "Gyeongju by KTX"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "오전",
+          "text": {
+            "ko": "호텔 조식 후 서울역 · KTX로 경주 이동 (약 2시간 20분)",
+            "en": "Breakfast, then the KTX from Seoul Station to Gyeongju (about 2 h 20 min)"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "불국사 — 유네스코 세계문화유산",
+            "en": "Bulguksa, a UNESCO World Heritage site"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "월정교 — 통일신라 최대 목조 다리",
+            "en": "Woljeonggyo, the largest wooden bridge of Unified Silla"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "첨성대 · 대릉원 천마총 · 동궁과 월지 (야경)",
+            "en": "Cheomseongdae, Daereungwon with Cheonmachong and Donggung palace at night"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "경주 호텔 투숙 · 저녁식사",
+            "en": "Gyeongju hotel and dinner"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔식",
+          "en": "Hotel"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "Local"
+        },
+        "d": {
+          "ko": "현지식",
+          "en": "Local"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "경주 4성 호텔",
+          "en": "4-star hotel in Gyeongju"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "경주",
+          "en": "Gyeongju"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 3,
+      "title": {
+        "ko": "경주 → 서울",
+        "en": "Gyeongju → Seoul"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "오전",
+          "text": {
+            "ko": "호텔 조식 후 황리단길 — 한옥 카페와 기념품 거리",
+            "en": "Breakfast, then Hwangnidan-gil with its hanok cafés"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "수공예 체험 (백경) — 전통 공예 만들기",
+            "en": "Craft workshop (Baekgyeong)"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "경주역 · KTX로 서울 귀환",
+            "en": "To Gyeongju station and the KTX back to Seoul"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "남산서울타워 전망대 · 저녁식사",
+            "en": "N Seoul Tower and dinner"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔식",
+          "en": "Hotel"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "Local"
+        },
+        "d": {
+          "ko": "현지식",
+          "en": "Local"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "서울 4성 호텔",
+          "en": "4-star hotel in Seoul"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 도심",
+          "en": "Central Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 4,
+      "title": {
+        "ko": "서울 — 경복궁 · 북촌 · 인사동",
+        "en": "Seoul — Gyeongbokgung, Bukchon and Insadong"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "호텔 조식 후 청와대 사랑채 · 경복궁 (한복 포함)",
+            "en": "Breakfast, then Cheong Wa Dae Sarangchae and Gyeongbokgung with hanbok"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "북촌한옥마을 · 인사동",
+            "en": "Bukchon hanok village and Insadong"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "전통한의학센터 족욕 · 저녁식사",
+            "en": "Herbal foot bath and dinner"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔식",
+          "en": "Hotel"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "Local"
+        },
+        "d": {
+          "ko": "현지식",
+          "en": "Local"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "서울 4성 호텔",
+          "en": "4-star hotel in Seoul"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 도심",
+          "en": "Central Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 5,
+      "title": {
+        "ko": "서울 쇼핑 → 인천 출국",
+        "en": "Seoul shopping → departure"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "",
+          "text": {
+            "ko": "인삼 · 헛개 · 화장품 전문점 중 1곳",
+            "en": "One of the ginseng, Hovenia or cosmetics stores"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "명동 쇼핑거리 · 신세계면세점 · 중식",
+            "en": "Myeongdong, Shinsegae duty free and lunch"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "인천국제공항 이동 · 출국",
+            "en": "To Incheon airport for departure"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔식",
+          "en": "Hotel"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "Local"
+        },
+        "d": {
+          "ko": "불포함",
+          "en": "Not included"
+        }
+      },
+      "stay": null,
+      "move": ""
+    }
+  ],
+  "hotels": [
+    {
+      "name": {
+        "ko": "인천 · 서울 4성 호텔 (베르누이 · 스카이파크 킹스타운 · 이비스 용산 등)",
+        "en": "4-star hotels in Incheon and Seoul"
+      },
+      "grade": "4",
+      "area": {
+        "ko": "인천 · 서울 도심",
+        "en": "Incheon and central Seoul"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [
+        {
+          "ko": "조식 뷔페",
+          "en": "Breakfast buffet"
+        },
+        {
+          "ko": "지하철 도보권",
+          "en": "Walk to the subway"
+        }
+      ],
+      "note": {
+        "ko": "4대문 안 또는 5성 업그레이드 가능(추가 비용).",
+        "en": "Upgrades available at a supplement."
+      },
+      "nights": 3
+    },
+    {
+      "name": {
+        "ko": "경주 4성 호텔",
+        "en": "4-star hotel in Gyeongju"
+      },
+      "grade": "4",
+      "area": {
+        "ko": "경주",
+        "en": "Gyeongju"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [
+        {
+          "ko": "조식 뷔페",
+          "en": "Breakfast buffet"
+        }
+      ],
+      "note": {
+        "ko": "확정 호텔명은 예약 확정 시 안내드립니다.",
+        "en": "Final names at booking."
+      },
+      "nights": 1
+    }
+  ],
+  "meals": {
+    "special": [
+      {
+        "name": {
+          "ko": "경주 한정식",
+          "en": "Gyeongju hanjeongsik"
+        },
+        "desc": {
+          "ko": "경주에서 제공되는 한국 전통 상차림.",
+          "en": "A traditional Korean table set served in Gyeongju."
+        }
+      }
+    ]
+  }
+},
+  /* MTA-IN-GGI5 */
+  "MTA-IN-GGI5": {
+  "hotelGrade": {
+    "ko": "4성",
+    "en": "4-star"
+  },
+  "points": [
+    {
+      "ko": "수원화성 (유네스코) · 수원 통닭거리",
+      "en": "Suwon Hwaseong (UNESCO) and its chicken street"
+    },
+    {
+      "ko": "에버랜드 자유이용",
+      "en": "A day at Everland"
+    },
+    {
+      "ko": "남산 N서울타워 전망대",
+      "en": "N Seoul Tower observatory"
+    },
+    {
+      "ko": "인천 동화마을 · 차이나타운 · 월미바다열차",
+      "en": "Incheon fairy-tale village, Chinatown and the Wolmi sea train"
+    },
+    {
+      "ko": "경복궁 한복 · 한방 족욕",
+      "en": "Gyeongbokgung in hanbok and an herbal foot bath"
+    }
+  ],
+  "days": [
+    {
+      "n": 1,
+      "title": {
+        "ko": "양저우 → 인천",
+        "en": "Yangzhou → Incheon"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "",
+          "text": {
+            "ko": "양저우 출발 · 인천국제공항 도착 · 가이드 미팅",
+            "en": "Depart Yangzhou, arrive Incheon and meet the guide"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "인천 호텔 이동 · 체크인 및 휴식",
+            "en": "Transfer and check in at the Incheon hotel"
+          }
+        }
+      ],
+      "meals": {
+        "b": "",
+        "l": "",
+        "d": {
+          "ko": "불포함",
+          "en": "Not included"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "인천 4성 호텔",
+          "en": "4-star hotel in Incheon"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "인천",
+          "en": "Incheon"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 2,
+      "title": {
+        "ko": "서울 — 경복궁 · 북촌 · 인사동",
+        "en": "Seoul — Gyeongbokgung, Bukchon and Insadong"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "호텔 조식 후 청와대 사랑채",
+            "en": "Breakfast, then Cheong Wa Dae Sarangchae"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "경복궁 (한복 포함) · 북촌한옥마을",
+            "en": "Gyeongbokgung with hanbok and Bukchon hanok village"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "인사동 · 전통한의학센터 족욕",
+            "en": "Insadong and an herbal foot bath"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "저녁식사 · 호텔",
+            "en": "Dinner and hotel"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔식",
+          "en": "Hotel"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "Local"
+        },
+        "d": {
+          "ko": "현지식",
+          "en": "Local"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "서울 4성 호텔",
+          "en": "4-star hotel in Seoul"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 도심",
+          "en": "Central Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 3,
+      "title": {
+        "ko": "수원화성 · 에버랜드",
+        "en": "Suwon Hwaseong and Everland"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "호텔 조식 후 수원으로 이동",
+            "en": "Breakfast and drive to Suwon"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "수원화성 (유네스코) — 화성행궁 · 성곽 산책",
+            "en": "Suwon Hwaseong (UNESCO) — Hwaseong Haenggung and the walls"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "수원 통닭거리 — 중식",
+            "en": "Lunch on Suwon’s chicken street"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "에버랜드 — 자유이용",
+            "en": "Everland — free rides"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "서울 복귀 · 저녁식사",
+            "en": "Return to Seoul and dinner"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔식",
+          "en": "Hotel"
+        },
+        "l": {
+          "ko": "수원 통닭",
+          "en": "Suwon chicken"
+        },
+        "d": {
+          "ko": "현지식",
+          "en": "Local"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "서울 4성 호텔",
+          "en": "4-star hotel in Seoul"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 도심",
+          "en": "Central Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 4,
+      "title": {
+        "ko": "서울 쇼핑 · 남산 · 명동",
+        "en": "Seoul shopping — Namsan and Myeongdong"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "",
+          "text": {
+            "ko": "인삼 · 헛개 · 화장품 전문점 중 1곳",
+            "en": "One of the ginseng, Hovenia or cosmetics stores"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "남산 N서울타워 전망대",
+            "en": "N Seoul Tower observatory"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "명동 쇼핑거리 · 신세계면세점",
+            "en": "Myeongdong and Shinsegae duty free"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "저녁식사 · 호텔 복귀",
+            "en": "Dinner and back to the hotel"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔식",
+          "en": "Hotel"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "Local"
+        },
+        "d": {
+          "ko": "현지식",
+          "en": "Local"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "서울 4성 호텔",
+          "en": "4-star hotel in Seoul"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 도심",
+          "en": "Central Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 5,
+      "title": {
+        "ko": "인천 — 동화마을 · 차이나타운 → 출국",
+        "en": "Incheon — fairy-tale village, Chinatown → departure"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "",
+          "text": {
+            "ko": "호텔 조식 후 송학김 — 김 생산 체험과 쇼핑",
+            "en": "Breakfast, then Songhak kim to see how gim is made"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "인천 동화마을 · 차이나타운 산책",
+            "en": "Incheon fairy-tale village and Chinatown"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "월미바다열차 · 중식 후 인천국제공항 이동 · 출국",
+            "en": "Wolmi sea train and lunch, then Incheon airport for departure"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔식",
+          "en": "Hotel"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "Local"
+        },
+        "d": {
+          "ko": "불포함",
+          "en": "Not included"
+        }
+      },
+      "stay": null,
+      "move": ""
+    }
+  ],
+  "hotels": [
+    {
+      "name": {
+        "ko": "인천 4성 호텔 (웨스턴그레이스 · 로얄엠포리움 · 리베라에어포트 등)",
+        "en": "4-star Incheon hotel"
+      },
+      "grade": "4",
+      "area": {
+        "ko": "인천",
+        "en": "Incheon"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [
+        {
+          "ko": "조식 뷔페",
+          "en": "Breakfast buffet"
+        }
+      ],
+      "note": {
+        "ko": "확정 호텔명은 예약 확정 시 안내드립니다.",
+        "en": "Final names at booking."
+      },
+      "nights": 1
+    },
+    {
+      "name": {
+        "ko": "서울 4성 호텔 (베르누이 · 스카이파크 킹스타운 · 이비스 용산 등)",
+        "en": "4-star Seoul hotel"
+      },
+      "grade": "4",
+      "area": {
+        "ko": "서울 도심",
+        "en": "Central Seoul"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [
+        {
+          "ko": "조식 뷔페",
+          "en": "Breakfast buffet"
+        },
+        {
+          "ko": "지하철 도보권",
+          "en": "Walk to the subway"
+        }
+      ],
+      "note": {
+        "ko": "4대문 안 또는 5성 업그레이드 가능(추가 비용).",
+        "en": "Upgrades available at a supplement."
+      },
+      "nights": 3
+    }
+  ],
+  "meals": {
+    "special": [
+      {
+        "name": {
+          "ko": "수원 통닭",
+          "en": "Suwon chicken"
+        },
+        "desc": {
+          "ko": "수원 통닭거리의 대표 메뉴 — 통닭 튀김과 닭곰탕.",
+          "en": "The signature of Suwon’s chicken street — fried whole chicken and chicken soup."
+        }
+      }
+    ]
+  }
+},
+  /* MTA-IN-CHUNCHEON5 */
+  "MTA-IN-CHUNCHEON5": {
+  "hotelGrade": {
+    "ko": "4성",
+    "en": "4-star"
+  },
+  "points": [
+    {
+      "ko": "남이섬 · 아침고요수목원",
+      "en": "Nami Island and the Garden of Morning Calm"
+    },
+    {
+      "ko": "뮤지엄김치간 김치 담그기",
+      "en": "Kimchi-making at Museum Kimchikan"
+    },
+    {
+      "ko": "K-팝 댄스 체험",
+      "en": "K-pop dance class"
+    },
+    {
+      "ko": "안중근의사기념관 · 남산서울타워",
+      "en": "Ahn Jung-geun memorial and N Seoul Tower"
+    },
+    {
+      "ko": "경복궁 한복 · 서울스카이",
+      "en": "Gyeongbokgung in hanbok and Seoul Sky"
+    }
+  ],
+  "days": [
+    {
+      "n": 1,
+      "title": {
+        "ko": "양저우 → 인천",
+        "en": "Yangzhou → Incheon"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "",
+          "text": {
+            "ko": "양저우 출발 · 인천국제공항 도착 · 가이드 미팅",
+            "en": "Depart Yangzhou, arrive Incheon and meet the guide"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "인천 호텔 이동 · 체크인 및 휴식",
+            "en": "Transfer and check in at the Incheon hotel"
+          }
+        }
+      ],
+      "meals": {
+        "b": "",
+        "l": "",
+        "d": {
+          "ko": "불포함",
+          "en": "Not included"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "인천 4성 호텔",
+          "en": "4-star hotel in Incheon"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "인천",
+          "en": "Incheon"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 2,
+      "title": {
+        "ko": "남이섬 · 아침고요수목원 · 서울스카이",
+        "en": "Nami Island, Garden of Morning Calm, Seoul Sky"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "오전",
+          "text": {
+            "ko": "호텔 조식 후 춘천으로 이동",
+            "en": "Breakfast and drive to Chuncheon"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "남이섬 — 메타세쿼이아 길 · 자전거 · 유람선",
+            "en": "Nami Island — metasequoia lane, bikes and the ferry"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "아침고요수목원 — 계절 정원",
+            "en": "The Garden of Morning Calm"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "서울스카이 전망대 (롯데월드타워 117~123층)",
+            "en": "Seoul Sky on Lotte World Tower"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "서울 호텔 투숙 · 저녁식사",
+            "en": "Seoul hotel and dinner"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔식",
+          "en": "Hotel"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "Local"
+        },
+        "d": {
+          "ko": "현지식",
+          "en": "Local"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "서울 4성 호텔",
+          "en": "4-star hotel in Seoul"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 도심",
+          "en": "Central Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 3,
+      "title": {
+        "ko": "서울 — 경복궁 · 김치 체험",
+        "en": "Seoul — Gyeongbokgung and a kimchi class"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "호텔 조식 후 청와대 사랑채 · 경복궁 (한복 포함)",
+            "en": "Breakfast, then Cheong Wa Dae Sarangchae and Gyeongbokgung in hanbok"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "북촌한옥마을 · 인사동",
+            "en": "Bukchon hanok village and Insadong"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "뮤지엄김치간 — 김치 담그기 체험",
+            "en": "Museum Kimchikan — kimchi-making class"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "저녁식사 · 호텔",
+            "en": "Dinner and hotel"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔식",
+          "en": "Hotel"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "Local"
+        },
+        "d": {
+          "ko": "현지식",
+          "en": "Local"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "서울 4성 호텔",
+          "en": "4-star hotel in Seoul"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 도심",
+          "en": "Central Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 4,
+      "title": {
+        "ko": "서울 — K-팝 댄스 · 남산 · 안중근기념관",
+        "en": "Seoul — K-pop dance, Namsan and the Ahn Jung-geun memorial"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "",
+          "text": {
+            "ko": "K-팝 댄스 체험 — 아이돌 안무 배우기",
+            "en": "K-pop dance class — learn an idol routine"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "송학김 — 김 생산 견학과 점심",
+            "en": "Songhak kim — see how gim is made, then lunch"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "안중근의사기념관 · 도보로 남산서울타워 전망대",
+            "en": "Ahn Jung-geun memorial, then walk to N Seoul Tower"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "전통한의학센터 족욕 · 저녁식사",
+            "en": "Herbal foot bath and dinner"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔식",
+          "en": "Hotel"
+        },
+        "l": {
+          "ko": "송학김 현지식",
+          "en": "At Songhak kim"
+        },
+        "d": {
+          "ko": "현지식",
+          "en": "Local"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "서울 4성 호텔",
+          "en": "4-star hotel in Seoul"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 도심",
+          "en": "Central Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 5,
+      "title": {
+        "ko": "서울 쇼핑 → 인천 출국",
+        "en": "Seoul shopping → departure"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "",
+          "text": {
+            "ko": "인삼 · 헛개 · 화장품 전문점 중 1곳",
+            "en": "One of the ginseng, Hovenia or cosmetics stores"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "명동 쇼핑거리 · 신세계면세점 · 중식",
+            "en": "Myeongdong, Shinsegae duty free and lunch"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "인천국제공항 이동 · 출국",
+            "en": "To Incheon airport for departure"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔식",
+          "en": "Hotel"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "Local"
+        },
+        "d": {
+          "ko": "불포함",
+          "en": "Not included"
+        }
+      },
+      "stay": null,
+      "move": ""
+    }
+  ],
+  "hotels": [
+    {
+      "name": {
+        "ko": "인천 4성 호텔",
+        "en": "4-star hotel in Incheon"
+      },
+      "grade": "4",
+      "area": {
+        "ko": "인천",
+        "en": "Incheon"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [
+        {
+          "ko": "조식 뷔페",
+          "en": "Breakfast buffet"
+        }
+      ],
+      "note": {
+        "ko": "확정 호텔명은 예약 확정 시 안내드립니다.",
+        "en": "Final names at booking."
+      },
+      "nights": 1
+    },
+    {
+      "name": {
+        "ko": "서울 4성 호텔 (베르누이 · 스카이파크 킹스타운 · 이비스 용산 등)",
+        "en": "4-star Seoul hotel"
+      },
+      "grade": "4",
+      "area": {
+        "ko": "서울 도심",
+        "en": "Central Seoul"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [
+        {
+          "ko": "조식 뷔페",
+          "en": "Breakfast buffet"
+        },
+        {
+          "ko": "지하철 도보권",
+          "en": "Walk to the subway"
+        }
+      ],
+      "note": {
+        "ko": "4대문 안 또는 5성 업그레이드 가능(추가 비용).",
+        "en": "Upgrades available at a supplement."
+      },
+      "nights": 3
+    }
+  ],
+  "meals": {
+    "special": []
+  }
+},
+  /* MTA-RU-CHERRY7 */
+  "MTA-RU-CHERRY7": {
+  "hotelGrade": {
+    "ko": "4성",
+    "en": "4-star"
+  },
+  "points": [
+    {
+      "ko": "벚꽃 시즌 경복궁·석촌호수",
+      "en": "Blossoms at Gyeongbokgung and Seokchon Lake"
+    },
+    {
+      "ko": "KTX 서울–부산 · 경주",
+      "en": "KTX between Seoul, Busan and Gyeongju"
+    },
+    {
+      "ko": "해동용궁사 · 감천문화마을",
+      "en": "Haedong Yonggungsa and Gamcheon village"
+    },
+    {
+      "ko": "남이섬 · 아침고요수목원",
+      "en": "Nami Island and the Garden of Morning Calm"
+    },
+    {
+      "ko": "3성·4성·5성 호텔 선택",
+      "en": "Choice of 3-, 4- or 5-star hotels"
+    }
+  ],
+  "days": [
+    {
+      "n": 1,
+      "title": {
+        "ko": "인천 → 서울",
+        "en": "Incheon → Seoul"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "",
+          "text": {
+            "ko": "인천국제공항 도착 · 가이드 미팅(수하물 벨트 앞 게이트, 명패 수령) · 호텔 이동",
+            "en": "Arrive Incheon, meet the guide at the gate past baggage claim (name board) and transfer to the hotel"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "호텔 체크인 (15:00 이후) · 휴식",
+            "en": "Hotel check-in from 15:00 and rest"
+          }
+        }
+      ],
+      "meals": {
+        "b": "",
+        "l": "",
+        "d": ""
+      },
+      "stay": {
+        "name": {
+          "ko": "이비스 스타일 용산 (4성) 또는 동급",
+          "en": "Ibis Styles Yongsan (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 용산",
+          "en": "Yongsan, Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 2,
+      "title": {
+        "ko": "서울 시내 — 광화문·경복궁·북촌·인사동·명동",
+        "en": "Seoul — Gwanghwamun, Gyeongbokgung, Bukchon, Insadong, Myeongdong"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "09:00 호텔 로비에서 가이드 미팅 · 관광 시작",
+            "en": "09:00 meet the guide in the lobby"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "광화문 광장 — 대한민국의 심장, 세종대왕·이순신 장군 동상",
+            "en": "Gwanghwamun Square — statues of King Sejong and Admiral Yi"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "경복궁 — 5대 궁궐 중 가장 큰 궁, 수문장 교대식과 한복 촬영",
+            "en": "Gyeongbokgung — the largest of the five palaces, guard-changing ceremony and hanbok photos"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "북촌한옥마을 — 기와집 골목과 서울 전망",
+            "en": "Bukchon hanok village — tiled-roof lanes and city views"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "인사동 — 70여 고미술·공예 상점과 기념품 거리",
+            "en": "Insadong — some 70 antique and craft shops"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "명동 쇼핑거리 — 의류·화장품·길거리 음식",
+            "en": "Myeongdong — fashion, cosmetics and street food"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "난타 공연 — 주방기구를 악기로 쓰는 비언어 넌버벌 공연(선택)",
+            "en": "Nanta show — a nonverbal kitchen-percussion performance (optional)"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": "",
+        "d": ""
+      },
+      "stay": {
+        "name": {
+          "ko": "이비스 스타일 용산 (4성) 또는 동급",
+          "en": "Ibis Styles Yongsan (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 용산",
+          "en": "Yongsan, Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 3,
+      "title": {
+        "ko": "서울 → 부산 (KTX)",
+        "en": "Seoul → Busan by KTX"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "07:40",
+          "text": {
+            "ko": "호텔 1층 가이드 미팅 · 서울역 이동 · KTX 탑승 (약 3시간)",
+            "en": "07:40 meet in the lobby, transfer to Seoul Station and board the KTX (about 3 hours)"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "자갈치시장 — 부산 대표 수산시장, 제철 해산물",
+            "en": "Jagalchi market — Busan’s seafood market"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "감천문화마을 — 계단식 집들이 만든 “부산의 마추픽추”",
+            "en": "Gamcheon culture village — Busan’s hillside “Machu Picchu”"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "송도 케이블카 — 부산 바다 위를 지나는 해상 케이블카",
+            "en": "Songdo cable car — over the sea in Busan"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "오륙도 스카이워크 — 유리 바닥 전망대",
+            "en": "Oryukdo skywalk — the glass-floor deck"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "해동용궁사 — 바다 위에 선 사찰, 일출 명소",
+            "en": "Haedong Yonggungsa — the temple above the sea"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "달맞이길 — 해안 절벽 드라이브",
+            "en": "Dalmaji hill — a coastal cliff drive"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "호텔 이동 · 체크인 · 석식",
+            "en": "Hotel check-in and dinner"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": "",
+        "d": ""
+      },
+      "stay": {
+        "name": {
+          "ko": "라마다 해운대 (4성) 또는 동급",
+          "en": "Ramada Haeundae (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "부산 해운대",
+          "en": "Haeundae, Busan"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 4,
+      "title": {
+        "ko": "부산 → 경주 → 서울",
+        "en": "Busan → Gyeongju → Seoul"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "08:00",
+          "text": {
+            "ko": "호텔 조식 · 경주로 이동",
+            "en": "Breakfast and transfer to Gyeongju"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "불국사 — 유네스코 세계문화유산, 신라 천년의 사찰",
+            "en": "Bulguksa — a UNESCO World Heritage temple of Silla"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "월정교 — 통일신라 최대 목조 다리",
+            "en": "Woljeonggyo — the largest wooden bridge of Unified Silla"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "첨성대 — 아시아에서 가장 오래된 천문대",
+            "en": "Cheomseongdae — the oldest observatory in Asia"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "대릉원 천마총 — 천마도가 나온 신라 왕릉",
+            "en": "Daereungwon with Cheonmachong tomb"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "동궁과 월지 — 신라 궁궐터와 야경",
+            "en": "Donggung palace and Wolji pond at night"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "황리단길 — 한옥 카페와 공예 상점 거리",
+            "en": "Hwangnidan-gil — hanok cafés and craft shops"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "경주역 · KTX로 서울 귀환 · 호텔 이동",
+            "en": "KTX back to Seoul and the hotel"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "현지식"
+        },
+        "d": {
+          "ko": "현지식",
+          "en": "현지식"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "이비스 스타일 용산 (4성) 또는 동급",
+          "en": "Ibis Styles Yongsan (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 용산",
+          "en": "Yongsan, Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 5,
+      "title": {
+        "ko": "서울 — 서울스카이·석촌호수·남이섬·아침고요수목원",
+        "en": "Seoul Sky, Seokchon Lake, Nami Island, Garden of Morning Calm"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "09:00 호텔 로비에서 가이드 미팅 · 관광 시작",
+            "en": "09:00 meet the guide in the lobby"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "서울스카이 전망대 — 롯데월드타워 117~123층, 서울 전경",
+            "en": "Seoul Sky — floors 117–123 of Lotte World Tower"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "석촌호수 — 도심 호수 산책과 벚꽃길",
+            "en": "Seokchon Lake — a city lake walk"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "남이섬 — 메타세쿼이아 길, 자전거와 유람선",
+            "en": "Nami Island — metasequoia lane, bikes and ferry"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "아침고요수목원 — 사계절 정원과 전망",
+            "en": "The Garden of Morning Calm — seasonal gardens"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "호텔 복귀 · 석식",
+            "en": "Back to the hotel and dinner"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "현지식"
+        },
+        "d": ""
+      },
+      "stay": {
+        "name": {
+          "ko": "이비스 스타일 용산 (4성) 또는 동급",
+          "en": "Ibis Styles Yongsan (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 용산",
+          "en": "Yongsan, Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 6,
+      "title": {
+        "ko": "용인 민속촌 · 기흥 아울렛",
+        "en": "Korean Folk Village and Gicheon outlet"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "",
+          "text": {
+            "ko": "용인 한국민속촌 — 조선시대 마을과 전통 공연",
+            "en": "Korean Folk Village in Yongin — a Joseon village"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "기흥 프리미엄 아울렛 — 100여 브랜드 할인 쇼핑",
+            "en": "Gicheon Premium Outlet — over 100 brands"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "호텔 복귀 · 석식",
+            "en": "Back to the hotel and dinner"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": "",
+        "d": ""
+      },
+      "stay": {
+        "name": {
+          "ko": "이비스 스타일 용산 (4성) 또는 동급",
+          "en": "Ibis Styles Yongsan (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 용산",
+          "en": "Yongsan, Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 7,
+      "title": {
+        "ko": "서울 → 인천 출국",
+        "en": "Seoul → Incheon departure"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "",
+          "text": {
+            "ko": "호텔 조식 · 체크아웃 · 가이드 미팅 후 공항 이동 · 출국 수속",
+            "en": "Breakfast, check-out, transfer to the airport for departure"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": "",
+        "d": ""
+      },
+      "stay": null,
+      "move": ""
+    }
+  ],
+  "hotels": [
+    {
+      "name": {
+        "ko": "이비스 스타일 강남 (3성) 또는 동급",
+        "en": "Ibis Styles Gangnam (3-star) or similar"
+      },
+      "grade": "3",
+      "area": {
+        "ko": "서울 강남",
+        "en": "Gangnam, Seoul"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [],
+      "note": {
+        "ko": "",
+        "en": ""
+      },
+      "nights": 0
+    },
+    {
+      "name": {
+        "ko": "이비스 스타일 용산 (4성) 또는 동급",
+        "en": "Ibis Styles Yongsan (4-star) or similar"
+      },
+      "grade": "4",
+      "area": {
+        "ko": "서울 용산",
+        "en": "Yongsan, Seoul"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [],
+      "note": {
+        "ko": "",
+        "en": ""
+      },
+      "nights": 0
+    },
+    {
+      "name": {
+        "ko": "노보텔 앰배서더 동대문 (5성) 또는 동급",
+        "en": "Novotel Ambassador Dongdaemun (5-star) or similar"
+      },
+      "grade": "5",
+      "area": {
+        "ko": "서울 동대문",
+        "en": "Dongdaemun, Seoul"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [],
+      "note": {
+        "ko": "",
+        "en": ""
+      },
+      "nights": 0
+    },
+    {
+      "name": {
+        "ko": "한화 호텔 해운대 (3성) 또는 동급",
+        "en": "Hanwha Haeundae (3-star) or similar"
+      },
+      "grade": "3",
+      "area": {
+        "ko": "부산 해운대",
+        "en": "Haeundae, Busan"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [],
+      "note": {
+        "ko": "",
+        "en": ""
+      },
+      "nights": 0
+    },
+    {
+      "name": {
+        "ko": "라마다 해운대 (4성) 또는 동급",
+        "en": "Ramada Haeundae (4-star) or similar"
+      },
+      "grade": "4",
+      "area": {
+        "ko": "부산 해운대",
+        "en": "Haeundae, Busan"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [],
+      "note": {
+        "ko": "",
+        "en": ""
+      },
+      "nights": 0
+    },
+    {
+      "name": {
+        "ko": "윈덤 그랜드 송도 (5성) 또는 동급",
+        "en": "Wyndham Grand Songdo (5-star) or similar"
+      },
+      "grade": "5",
+      "area": {
+        "ko": "부산 송도",
+        "en": "Songdo, Busan"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [],
+      "note": {
+        "ko": "",
+        "en": ""
+      },
+      "nights": 0
+    }
+  ],
+  "meals": {
+    "special": []
+  }
+},
+  /* MTA-RU-MAY7 */
+  "MTA-RU-MAY7": {
+  "hotelGrade": {
+    "ko": "4성",
+    "en": "4-star"
+  },
+  "points": [
+    {
+      "ko": "남이섬 · 아침고요수목원",
+      "en": "Nami Island and the Garden of Morning Calm"
+    },
+    {
+      "ko": "에버랜드 하루",
+      "en": "A full day at Everland"
+    },
+    {
+      "ko": "고양국제꽃박람회 · 현대 모터스튜디오",
+      "en": "Goyang flower festival and Hyundai Motorstudio"
+    },
+    {
+      "ko": "서울스카이 · 롯데월드 아쿠아리움",
+      "en": "Seoul Sky and Lotte World Aquarium"
+    },
+    {
+      "ko": "한강 유람선 (선택)",
+      "en": "Han River cruise (optional)"
+    }
+  ],
+  "days": [
+    {
+      "n": 1,
+      "title": {
+        "ko": "인천 → 서울",
+        "en": "Incheon → Seoul"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "",
+          "text": {
+            "ko": "인천국제공항 도착 · 가이드 미팅(수하물 벨트 앞 게이트, 명패 수령) · 호텔 이동",
+            "en": "Arrive Incheon, meet the guide at the gate past baggage claim (name board) and transfer to the hotel"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "호텔 체크인 (15:00 이후) · 휴식",
+            "en": "Hotel check-in from 15:00 and rest"
+          }
+        }
+      ],
+      "meals": {
+        "b": "",
+        "l": "",
+        "d": ""
+      },
+      "stay": {
+        "name": {
+          "ko": "이비스 스타일 용산 (4성) 또는 동급",
+          "en": "Ibis Styles Yongsan (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 용산",
+          "en": "Yongsan, Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 2,
+      "title": {
+        "ko": "서울 시내 — 광화문·경복궁·북촌·인사동·명동",
+        "en": "Seoul — Gwanghwamun, Gyeongbokgung, Bukchon, Insadong, Myeongdong"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "09:00 호텔 로비에서 가이드 미팅 · 관광 시작",
+            "en": "09:00 meet the guide in the lobby"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "광화문 광장 — 대한민국의 심장, 세종대왕·이순신 장군 동상",
+            "en": "Gwanghwamun Square — statues of King Sejong and Admiral Yi"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "경복궁 — 5대 궁궐 중 가장 큰 궁, 수문장 교대식과 한복 촬영",
+            "en": "Gyeongbokgung — the largest of the five palaces, guard-changing ceremony and hanbok photos"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "북촌한옥마을 — 기와집 골목과 서울 전망",
+            "en": "Bukchon hanok village — tiled-roof lanes and city views"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "인사동 — 70여 고미술·공예 상점과 기념품 거리",
+            "en": "Insadong — some 70 antique and craft shops"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "명동 쇼핑거리 — 의류·화장품·길거리 음식",
+            "en": "Myeongdong — fashion, cosmetics and street food"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "난타 공연 — 주방기구를 악기로 쓰는 비언어 넌버벌 공연(선택)",
+            "en": "Nanta show — a nonverbal kitchen-percussion performance (optional)"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": "",
+        "d": ""
+      },
+      "stay": {
+        "name": {
+          "ko": "이비스 스타일 용산 (4성) 또는 동급",
+          "en": "Ibis Styles Yongsan (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 용산",
+          "en": "Yongsan, Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 3,
+      "title": {
+        "ko": "남이섬 · 아침고요수목원",
+        "en": "Nami Island and the Garden of Morning Calm"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "09:00 호텔 로비에서 가이드 미팅 · 관광 시작",
+            "en": "09:00 meet the guide in the lobby"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "남이섬 — 메타세쿼이아 길, 자전거와 유람선",
+            "en": "Nami Island — metasequoia lane, bikes and ferry"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "아침고요수목원 — 사계절 정원과 전망",
+            "en": "The Garden of Morning Calm — seasonal gardens"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "서울 복귀 · 석식",
+            "en": "Return to Seoul and dinner"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "현지식"
+        },
+        "d": ""
+      },
+      "stay": {
+        "name": {
+          "ko": "이비스 스타일 용산 (4성) 또는 동급",
+          "en": "Ibis Styles Yongsan (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 용산",
+          "en": "Yongsan, Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 4,
+      "title": {
+        "ko": "에버랜드",
+        "en": "Everland"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "09:00 호텔 로비에서 가이드 미팅 · 관광 시작",
+            "en": "09:00 meet the guide in the lobby"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "에버랜드 — T-Express 등 40여 기구와 파크 (자유이용)",
+            "en": "Everland — T-Express and 40 rides, day pass"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "서울 복귀 · 석식",
+            "en": "Return to Seoul and dinner"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": "",
+        "d": ""
+      },
+      "stay": {
+        "name": {
+          "ko": "이비스 스타일 용산 (4성) 또는 동급",
+          "en": "Ibis Styles Yongsan (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 용산",
+          "en": "Yongsan, Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 5,
+      "title": {
+        "ko": "고양 — 현대 모터스튜디오 · 국제꽃박람회",
+        "en": "Goyang — Hyundai Motorstudio and the flower festival"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "09:00 호텔 로비에서 가이드 미팅 · 관광 시작",
+            "en": "09:00 meet the guide in the lobby"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "현대 모터스튜디오 고양 — 미래 자동차와 디자인 전시",
+            "en": "Hyundai Motorstudio Goyang — future cars and design"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "고양국제꽃박람회 (일산호수공원) — 1,000여 종의 꽃 정원",
+            "en": "Goyang International Flower Festival at Ilsan lake park"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "서울 복귀 · 석식",
+            "en": "Return to Seoul and dinner"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "현지식"
+        },
+        "d": ""
+      },
+      "stay": {
+        "name": {
+          "ko": "이비스 스타일 용산 (4성) 또는 동급",
+          "en": "Ibis Styles Yongsan (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 용산",
+          "en": "Yongsan, Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 6,
+      "title": {
+        "ko": "서울 — 서울스카이·아쿠아리움·강남",
+        "en": "Seoul Sky, aquarium and Gangnam"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "09:00 호텔 로비에서 가이드 미팅 · 관광 시작",
+            "en": "09:00 meet the guide in the lobby"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "서울스카이 전망대 — 롯데월드타워 117~123층, 서울 전경",
+            "en": "Seoul Sky — floors 117–123 of Lotte World Tower"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "롯데월드 아쿠아리움 — 650종 5만5천 마리 해양생물",
+            "en": "Lotte World Aquarium — 55,000 creatures of 650 species"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "강남 K-스타로드 — K-팝 기획사와 아이돌 곰돌이 조형물",
+            "en": "Gangnam K-Star Road — agency neighbourhood and idol bear statues"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "봉은사 — 도심 속 천년 고찰",
+            "en": "Bongeunsa — a centuries-old temple in the city"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "강남스타일 조형물 — COEX 앞 금색 손 조형물",
+            "en": "The Gangnam Style monument by COEX"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "COEX — 별마당 도서관과 K-팝 굿즈숍",
+            "en": "COEX — Starfield Library and K-pop goods"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "한강 유람선 — 야경 크루즈(선택)",
+            "en": "Han River cruise — an evening ride (optional)"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "현지식"
+        },
+        "d": ""
+      },
+      "stay": {
+        "name": {
+          "ko": "이비스 스타일 용산 (4성) 또는 동급",
+          "en": "Ibis Styles Yongsan (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 용산",
+          "en": "Yongsan, Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 7,
+      "title": {
+        "ko": "서울 → 인천 출국",
+        "en": "Seoul → Incheon departure"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "",
+          "text": {
+            "ko": "호텔 조식 · 체크아웃 · 가이드 미팅 후 공항 이동 · 출국 수속",
+            "en": "Breakfast, check-out, transfer to the airport for departure"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": "",
+        "d": ""
+      },
+      "stay": null,
+      "move": ""
+    }
+  ],
+  "hotels": [
+    {
+      "name": {
+        "ko": "이비스 스타일 강남 (3성) 또는 동급",
+        "en": "Ibis Styles Gangnam (3-star) or similar"
+      },
+      "grade": "3",
+      "area": {
+        "ko": "서울 강남",
+        "en": "Gangnam, Seoul"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [],
+      "note": {
+        "ko": "",
+        "en": ""
+      },
+      "nights": 0
+    },
+    {
+      "name": {
+        "ko": "이비스 스타일 용산 (4성) 또는 동급",
+        "en": "Ibis Styles Yongsan (4-star) or similar"
+      },
+      "grade": "4",
+      "area": {
+        "ko": "서울 용산",
+        "en": "Yongsan, Seoul"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [],
+      "note": {
+        "ko": "",
+        "en": ""
+      },
+      "nights": 0
+    },
+    {
+      "name": {
+        "ko": "노보텔 앰배서더 동대문 (5성) 또는 동급",
+        "en": "Novotel Ambassador Dongdaemun (5-star) or similar"
+      },
+      "grade": "5",
+      "area": {
+        "ko": "서울 동대문",
+        "en": "Dongdaemun, Seoul"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [],
+      "note": {
+        "ko": "",
+        "en": ""
+      },
+      "nights": 0
+    }
+  ],
+  "meals": {
+    "special": []
+  }
+},
+  /* MTA-RU-AUTUMN9 */
+  "MTA-RU-AUTUMN9": {
+  "hotelGrade": {
+    "ko": "4성",
+    "en": "4-star"
+  },
+  "points": [
+    {
+      "ko": "설악산 단풍 · 케이블카",
+      "en": "Autumn colour and the Seorak cable car"
+    },
+    {
+      "ko": "강릉 BTS 정류장 · 아르떼뮤지엄 · 온천",
+      "en": "BTS bus stop, Arte Museum and a spa in Gangneung"
+    },
+    {
+      "ko": "남이섬 · 아침고요수목원",
+      "en": "Nami Island and the Garden of Morning Calm"
+    },
+    {
+      "ko": "KTX 부산 · 경주",
+      "en": "KTX to Busan and Gyeongju"
+    },
+    {
+      "ko": "김치 클래스 · 한방 족욕 · DDP",
+      "en": "Kimchi class, herbal foot bath and DDP"
+    }
+  ],
+  "days": [
+    {
+      "n": 1,
+      "title": {
+        "ko": "인천 → 서울",
+        "en": "Incheon → Seoul"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "",
+          "text": {
+            "ko": "인천국제공항 도착 · 가이드 미팅(수하물 벨트 앞 게이트, 명패 수령) · 호텔 이동",
+            "en": "Arrive Incheon, meet the guide at the gate past baggage claim (name board) and transfer to the hotel"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "호텔 체크인 (15:00 이후) · 휴식",
+            "en": "Hotel check-in from 15:00 and rest"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "난타 공연 — 주방기구를 악기로 쓰는 비언어 넌버벌 공연(선택)",
+            "en": "Nanta show — a nonverbal kitchen-percussion performance (optional)"
+          }
+        }
+      ],
+      "meals": {
+        "b": "",
+        "l": "",
+        "d": ""
+      },
+      "stay": {
+        "name": {
+          "ko": "이비스 스타일 용산 (4성) 또는 동급",
+          "en": "Ibis Styles Yongsan (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 용산",
+          "en": "Yongsan, Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 2,
+      "title": {
+        "ko": "서울 — 청와대 사랑채·경복궁·북촌·인사동·명동",
+        "en": "Seoul — Sarangchae, Gyeongbokgung, Bukchon, Insadong, Myeongdong"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "09:00 호텔 로비에서 가이드 미팅 · 관광 시작",
+            "en": "09:00 meet the guide in the lobby"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "청와대 사랑채 — 역대 대통령과 한국 현대사의 전시관",
+            "en": "Cheong Wa Dae Sarangchae — an exhibition on Korea’s presidents"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "광화문 광장 — 대한민국의 심장, 세종대왕·이순신 장군 동상",
+            "en": "Gwanghwamun Square — statues of King Sejong and Admiral Yi"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "경복궁 — 5대 궁궐 중 가장 큰 궁, 수문장 교대식과 한복 촬영",
+            "en": "Gyeongbokgung — the largest of the five palaces, guard-changing ceremony and hanbok photos"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "북촌한옥마을 — 기와집 골목과 서울 전망",
+            "en": "Bukchon hanok village — tiled-roof lanes and city views"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "인사동 — 70여 고미술·공예 상점과 기념품 거리",
+            "en": "Insadong — some 70 antique and craft shops"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "명동 쇼핑거리 — 의류·화장품·길거리 음식",
+            "en": "Myeongdong — fashion, cosmetics and street food"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": "",
+        "d": ""
+      },
+      "stay": {
+        "name": {
+          "ko": "이비스 스타일 용산 (4성) 또는 동급",
+          "en": "Ibis Styles Yongsan (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 용산",
+          "en": "Yongsan, Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 3,
+      "title": {
+        "ko": "서울 → 설악 (하조리 마을·설악산)",
+        "en": "Seoul → Seorak — Hajori village and the national park"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "08:00",
+          "text": {
+            "ko": "호텔 조식 · 체크아웃 · 강원도로 이동",
+            "en": "Breakfast, check out and drive to Gangwon"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "하조리 산촌마을 — 가마솥밥 짓기와 산촌 문화 체험",
+            "en": "Hajori mountain village — iron-pot rice cooking"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "설악산 국립공원 (케이블카 포함) — 흔들바위·신흥사",
+            "en": "Seorak national park with cable car — Heundeulbawi and Sinheungsa"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "속초 호텔 체크인 · 석식",
+            "en": "Check in at the Sokcho hotel and dinner"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "현지식"
+        },
+        "d": {
+          "ko": "현지식",
+          "en": "현지식"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "한화 리조트 설악 (4성) 또는 동급",
+          "en": "Hanwha Resort Seorak (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "강원 설악",
+          "en": "Seorak, Gangwon"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 4,
+      "title": {
+        "ko": "설악 → 강릉 → 동해안",
+        "en": "Seorak → Gangneung → east coast"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "09:00 호텔 로비에서 가이드 미팅 · 관광 시작",
+            "en": "09:00 meet the guide in the lobby"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "BTS 버스정류장 (주문진 향호해변) — 「Spring Day」 뮤직비디오 촬영지",
+            "en": "BTS bus stop at Jumunjin — the “Spring Day” video location"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "강릉 아르떼뮤지엄 — 몰입형 미디어아트 전시",
+            "en": "Arte Museum Gangneung — immersive media art"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "온천·스파 — 야외 탕과 사우나로 피로 회복",
+            "en": "Hot-spring spa with outdoor pools and sauna"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "전통시장 — 광장시장의 빈대떡·마약김밥·육회",
+            "en": "Gwangjang market — bindaetteok, gimbap and raw beef"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "현지식"
+        },
+        "d": {
+          "ko": "현지식",
+          "en": "현지식"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "양양·속초 4성 호텔 또는 동급",
+          "en": "4-star hotel in Yangyang or Sokcho"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "강원 동해안",
+          "en": "East coast, Gangwon"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 5,
+      "title": {
+        "ko": "강릉 → 서울 — 남이섬·아침고요수목원·서울스카이",
+        "en": "Gangneung → Seoul — Nami, Garden of Morning Calm, Seoul Sky"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "08:00",
+          "text": {
+            "ko": "호텔 조식 · 체크아웃 · 춘천으로 이동",
+            "en": "Breakfast, check out and drive to Chuncheon"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "남이섬 — 메타세쿼이아 길, 자전거와 유람선",
+            "en": "Nami Island — metasequoia lane, bikes and ferry"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "아침고요수목원 — 사계절 정원과 전망",
+            "en": "The Garden of Morning Calm — seasonal gardens"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "서울스카이 전망대 — 롯데월드타워 117~123층, 서울 전경",
+            "en": "Seoul Sky — floors 117–123 of Lotte World Tower"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "현지식"
+        },
+        "d": ""
+      },
+      "stay": {
+        "name": {
+          "ko": "이비스 스타일 용산 (4성) 또는 동급",
+          "en": "Ibis Styles Yongsan (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 용산",
+          "en": "Yongsan, Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 6,
+      "title": {
+        "ko": "서울 — 김치·한의학센터·국립박물관·DDP",
+        "en": "Seoul — kimchi, herbal foot bath, National Museum, DDP"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "",
+          "text": {
+            "ko": "김치 만들기 클래스 — 직접 담가보는 한국의 맛(선택)",
+            "en": "Kimchi-making class (optional)"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "전통한의학센터 — 약초 족욕과 한방 체험",
+            "en": "Traditional medicine centre — herbal foot bath"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "국립중앙박물관 — 선사시대부터 조선까지 국가 대표 유물",
+            "en": "National Museum of Korea — artefacts from prehistory to Joseon"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "동대문디자인플라자(DDP) — 자하 하디드의 곡면 건축과 야경",
+            "en": "Dongdaemun Design Plaza — Zaha Hadid’s curved landmark at night"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": "",
+        "d": ""
+      },
+      "stay": {
+        "name": {
+          "ko": "이비스 스타일 용산 (4성) 또는 동급",
+          "en": "Ibis Styles Yongsan (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 용산",
+          "en": "Yongsan, Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 7,
+      "title": {
+        "ko": "서울 → 부산 (KTX)",
+        "en": "Seoul → Busan by KTX"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "07:40",
+          "text": {
+            "ko": "호텔 1층 가이드 미팅 · KTX로 부산 이동 (약 2시간 50분)",
+            "en": "07:40 meet in the lobby and take the KTX (about 2 h 50 min)"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "자갈치시장 — 부산 대표 수산시장, 제철 해산물",
+            "en": "Jagalchi market — Busan’s seafood market"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "감천문화마을 — 계단식 집들이 만든 “부산의 마추픽추”",
+            "en": "Gamcheon culture village — Busan’s hillside “Machu Picchu”"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "오륙도 스카이워크 — 유리 바닥 전망대",
+            "en": "Oryukdo skywalk — the glass-floor deck"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "해동용궁사 — 바다 위에 선 사찰, 일출 명소",
+            "en": "Haedong Yonggungsa — the temple above the sea"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "현지식"
+        },
+        "d": {
+          "ko": "현지식",
+          "en": "현지식"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "라마다 해운대 (4성) 또는 동급",
+          "en": "Ramada Haeundae (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "부산 해운대",
+          "en": "Haeundae, Busan"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 8,
+      "title": {
+        "ko": "부산 → 경주 → 서울",
+        "en": "Busan → Gyeongju → Seoul"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "08:00",
+          "text": {
+            "ko": "호텔 조식 · 경주로 이동",
+            "en": "Breakfast and transfer to Gyeongju"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "불국사 — 유네스코 세계문화유산, 신라 천년의 사찰",
+            "en": "Bulguksa — a UNESCO World Heritage temple of Silla"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "월정교 — 통일신라 최대 목조 다리",
+            "en": "Woljeonggyo — the largest wooden bridge of Unified Silla"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "첨성대 — 아시아에서 가장 오래된 천문대",
+            "en": "Cheomseongdae — the oldest observatory in Asia"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "대릉원 천마총 — 천마도가 나온 신라 왕릉",
+            "en": "Daereungwon with Cheonmachong tomb"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "동궁과 월지 — 신라 궁궐터와 야경",
+            "en": "Donggung palace and Wolji pond at night"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "현지식"
+        },
+        "d": {
+          "ko": "현지식",
+          "en": "현지식"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "이비스 스타일 용산 (4성) 또는 동급",
+          "en": "Ibis Styles Yongsan (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 용산",
+          "en": "Yongsan, Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 9,
+      "title": {
+        "ko": "서울 → 인천 출국",
+        "en": "Seoul → Incheon departure"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "",
+          "text": {
+            "ko": "호텔 조식 · 체크아웃 · 가이드 미팅 후 공항 이동 · 출국 수속",
+            "en": "Breakfast, check-out, transfer to the airport for departure"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": "",
+        "d": ""
+      },
+      "stay": null,
+      "move": ""
+    }
+  ],
+  "hotels": [
+    {
+      "name": {
+        "ko": "이비스 스타일 강남 (3성) 또는 동급",
+        "en": "Ibis Styles Gangnam (3-star) or similar"
+      },
+      "grade": "3",
+      "area": {
+        "ko": "서울 강남",
+        "en": "Gangnam, Seoul"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [],
+      "note": {
+        "ko": "",
+        "en": ""
+      },
+      "nights": 0
+    },
+    {
+      "name": {
+        "ko": "이비스 스타일 용산 (4성) 또는 동급",
+        "en": "Ibis Styles Yongsan (4-star) or similar"
+      },
+      "grade": "4",
+      "area": {
+        "ko": "서울 용산",
+        "en": "Yongsan, Seoul"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [],
+      "note": {
+        "ko": "",
+        "en": ""
+      },
+      "nights": 0
+    },
+    {
+      "name": {
+        "ko": "노보텔 앰배서더 동대문 (5성) 또는 동급",
+        "en": "Novotel Ambassador Dongdaemun (5-star) or similar"
+      },
+      "grade": "5",
+      "area": {
+        "ko": "서울 동대문",
+        "en": "Dongdaemun, Seoul"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [],
+      "note": {
+        "ko": "",
+        "en": ""
+      },
+      "nights": 0
+    },
+    {
+      "name": {
+        "ko": "한화 리조트 설악 (4성) 또는 동급",
+        "en": "Hanwha Resort Seorak (4-star) or similar"
+      },
+      "grade": "4",
+      "area": {
+        "ko": "강원 설악",
+        "en": "Seorak, Gangwon"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [],
+      "note": {
+        "ko": "",
+        "en": ""
+      },
+      "nights": 0
+    },
+    {
+      "name": {
+        "ko": "양양·속초 4성 호텔 또는 동급",
+        "en": "4-star hotel in Yangyang or Sokcho"
+      },
+      "grade": "4",
+      "area": {
+        "ko": "강원 동해안",
+        "en": "East coast, Gangwon"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [],
+      "note": {
+        "ko": "",
+        "en": ""
+      },
+      "nights": 0
+    },
+    {
+      "name": {
+        "ko": "라마다 해운대 (4성) 또는 동급",
+        "en": "Ramada Haeundae (4-star) or similar"
+      },
+      "grade": "4",
+      "area": {
+        "ko": "부산 해운대",
+        "en": "Haeundae, Busan"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [],
+      "note": {
+        "ko": "",
+        "en": ""
+      },
+      "nights": 0
+    }
+  ],
+  "meals": {
+    "special": []
+  }
+},
+  /* MTA-RU-AUTUMN7 */
+  "MTA-RU-AUTUMN7": {
+  "hotelGrade": {
+    "ko": "4성",
+    "en": "4-star"
+  },
+  "points": [
+    {
+      "ko": "설악산 단풍 · 하조리 산촌마을",
+      "en": "Seorak foliage and Hajori village"
+    },
+    {
+      "ko": "강릉 BTS 정류장 · 아르떼뮤지엄",
+      "en": "BTS bus stop and Arte Museum"
+    },
+    {
+      "ko": "남이섬 · 아침고요수목원 · 서울스카이",
+      "en": "Nami, Garden of Morning Calm, Seoul Sky"
+    },
+    {
+      "ko": "김치 클래스 · 한방 족욕",
+      "en": "Kimchi class and herbal foot bath"
+    },
+    {
+      "ko": "3성·4성·5성 호텔 선택",
+      "en": "3-, 4- or 5-star hotels"
+    }
+  ],
+  "days": [
+    {
+      "n": 1,
+      "title": {
+        "ko": "인천 → 서울",
+        "en": "Incheon → Seoul"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "",
+          "text": {
+            "ko": "인천국제공항 도착 · 가이드 미팅(수하물 벨트 앞 게이트, 명패 수령) · 호텔 이동",
+            "en": "Arrive Incheon, meet the guide at the gate past baggage claim (name board) and transfer to the hotel"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "호텔 체크인 (15:00 이후) · 휴식",
+            "en": "Hotel check-in from 15:00 and rest"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "난타 공연 — 주방기구를 악기로 쓰는 비언어 넌버벌 공연(선택)",
+            "en": "Nanta show — a nonverbal kitchen-percussion performance (optional)"
+          }
+        }
+      ],
+      "meals": {
+        "b": "",
+        "l": "",
+        "d": ""
+      },
+      "stay": {
+        "name": {
+          "ko": "이비스 스타일 용산 (4성) 또는 동급",
+          "en": "Ibis Styles Yongsan (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 용산",
+          "en": "Yongsan, Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 2,
+      "title": {
+        "ko": "서울 — 청와대 사랑채·경복궁·북촌·인사동·명동",
+        "en": "Seoul — Sarangchae, Gyeongbokgung, Bukchon, Insadong, Myeongdong"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "09:00 호텔 로비에서 가이드 미팅 · 관광 시작",
+            "en": "09:00 meet the guide in the lobby"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "청와대 사랑채 — 역대 대통령과 한국 현대사 전시",
+            "en": "Cheong Wa Dae Sarangchae"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "광화문 광장 — 대한민국의 심장, 세종대왕·이순신 장군 동상",
+            "en": "Gwanghwamun Square — statues of King Sejong and Admiral Yi"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "경복궁 — 5대 궁궐 중 가장 큰 궁, 수문장 교대식과 한복 촬영",
+            "en": "Gyeongbokgung — the largest of the five palaces, guard-changing ceremony and hanbok photos"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "북촌한옥마을 — 기와집 골목과 서울 전망",
+            "en": "Bukchon hanok village — tiled-roof lanes and city views"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "인사동 — 70여 고미술·공예 상점과 기념품 거리",
+            "en": "Insadong — some 70 antique and craft shops"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "명동 쇼핑거리 — 의류·화장품·길거리 음식",
+            "en": "Myeongdong — fashion, cosmetics and street food"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": "",
+        "d": ""
+      },
+      "stay": {
+        "name": {
+          "ko": "이비스 스타일 용산 (4성) 또는 동급",
+          "en": "Ibis Styles Yongsan (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 용산",
+          "en": "Yongsan, Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 3,
+      "title": {
+        "ko": "서울 → 설악",
+        "en": "Seoul → Seorak"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "08:00",
+          "text": {
+            "ko": "호텔 조식 · 체크아웃 · 강원도로 이동",
+            "en": "Breakfast, check out and drive to Gangwon"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "하조리 산촌마을 — 가마솥밥 짓기와 산촌 문화 체험",
+            "en": "Hajori mountain village — iron-pot rice cooking"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "설악산 국립공원 (케이블카 포함) — 흔들바위·신흥사",
+            "en": "Seorak national park with cable car — Heundeulbawi and Sinheungsa"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "속초 호텔 체크인 · 석식",
+            "en": "Sokcho hotel and dinner"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "현지식"
+        },
+        "d": {
+          "ko": "현지식",
+          "en": "현지식"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "한화 리조트 설악 (4성) 또는 동급",
+          "en": "Hanwha Resort Seorak (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "강원 설악",
+          "en": "Seorak, Gangwon"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 4,
+      "title": {
+        "ko": "설악 → 강릉",
+        "en": "Seorak → Gangneung"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "09:00 호텔 로비에서 가이드 미팅 · 관광 시작",
+            "en": "09:00 meet the guide in the lobby"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "BTS 버스정류장 (주문진 향호해변) — 「Spring Day」 뮤직비디오 촬영지",
+            "en": "BTS bus stop at Jumunjin — the “Spring Day” video location"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "강릉 아르떼뮤지엄 — 몰입형 미디어아트 전시",
+            "en": "Arte Museum Gangneung — immersive media art"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "온천·스파 — 야외 탕과 사우나로 피로 회복",
+            "en": "Hot-spring spa with outdoor pools and sauna"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "전통시장 — 광장시장의 빈대떡·마약김밥·육회",
+            "en": "Gwangjang market — bindaetteok, gimbap and raw beef"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "현지식"
+        },
+        "d": {
+          "ko": "현지식",
+          "en": "현지식"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "양양·속초 4성 호텔 또는 동급",
+          "en": "4-star hotel in Yangyang or Sokcho"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "강원 동해안",
+          "en": "East coast, Gangwon"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 5,
+      "title": {
+        "ko": "강릉 → 서울 — 남이섬·아침고요·서울스카이",
+        "en": "Gangneung → Seoul — Nami, Garden, Seoul Sky"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "08:00",
+          "text": {
+            "ko": "호텔 조식 · 체크아웃 · 춘천으로 이동",
+            "en": "Breakfast, check out and drive to Chuncheon"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "남이섬 — 메타세쿼이아 길, 자전거와 유람선",
+            "en": "Nami Island — metasequoia lane, bikes and ferry"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "아침고요수목원 — 사계절 정원과 전망",
+            "en": "The Garden of Morning Calm — seasonal gardens"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "서울스카이 전망대 — 롯데월드타워 117~123층, 서울 전경",
+            "en": "Seoul Sky — floors 117–123 of Lotte World Tower"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "현지식"
+        },
+        "d": ""
+      },
+      "stay": {
+        "name": {
+          "ko": "이비스 스타일 용산 (4성) 또는 동급",
+          "en": "Ibis Styles Yongsan (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 용산",
+          "en": "Yongsan, Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 6,
+      "title": {
+        "ko": "서울 — 김치·한의학센터·국립박물관·DDP",
+        "en": "Seoul — kimchi, foot bath, museum, DDP"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "",
+          "text": {
+            "ko": "김치 만들기 클래스 — 직접 담가보는 한국의 맛(선택)",
+            "en": "Kimchi-making class (optional)"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "전통한의학센터 — 약초 족욕과 한방 체험",
+            "en": "Traditional medicine centre — herbal foot bath"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "국립중앙박물관 — 선사시대부터 조선까지 국가 대표 유물",
+            "en": "National Museum of Korea — artefacts from prehistory to Joseon"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "동대문디자인플라자(DDP) — 자하 하디드의 곡면 건축과 야경",
+            "en": "Dongdaemun Design Plaza — Zaha Hadid’s curved landmark at night"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": "",
+        "d": ""
+      },
+      "stay": {
+        "name": {
+          "ko": "이비스 스타일 용산 (4성) 또는 동급",
+          "en": "Ibis Styles Yongsan (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 용산",
+          "en": "Yongsan, Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 7,
+      "title": {
+        "ko": "서울 → 인천 출국",
+        "en": "Seoul → Incheon departure"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "",
+          "text": {
+            "ko": "호텔 조식 · 체크아웃 · 가이드 미팅 후 공항 이동 · 출국 수속",
+            "en": "Breakfast, check-out, transfer to the airport for departure"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": "",
+        "d": ""
+      },
+      "stay": null,
+      "move": ""
+    }
+  ],
+  "hotels": [
+    {
+      "name": {
+        "ko": "이비스 스타일 강남 (3성) 또는 동급",
+        "en": "Ibis Styles Gangnam (3-star) or similar"
+      },
+      "grade": "3",
+      "area": {
+        "ko": "서울 강남",
+        "en": "Gangnam, Seoul"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [],
+      "note": {
+        "ko": "",
+        "en": ""
+      },
+      "nights": 0
+    },
+    {
+      "name": {
+        "ko": "이비스 스타일 용산 (4성) 또는 동급",
+        "en": "Ibis Styles Yongsan (4-star) or similar"
+      },
+      "grade": "4",
+      "area": {
+        "ko": "서울 용산",
+        "en": "Yongsan, Seoul"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [],
+      "note": {
+        "ko": "",
+        "en": ""
+      },
+      "nights": 0
+    },
+    {
+      "name": {
+        "ko": "노보텔 앰배서더 동대문 (5성) 또는 동급",
+        "en": "Novotel Ambassador Dongdaemun (5-star) or similar"
+      },
+      "grade": "5",
+      "area": {
+        "ko": "서울 동대문",
+        "en": "Dongdaemun, Seoul"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [],
+      "note": {
+        "ko": "",
+        "en": ""
+      },
+      "nights": 0
+    },
+    {
+      "name": {
+        "ko": "한화 리조트 설악 (4성) 또는 동급",
+        "en": "Hanwha Resort Seorak (4-star) or similar"
+      },
+      "grade": "4",
+      "area": {
+        "ko": "강원 설악",
+        "en": "Seorak, Gangwon"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [],
+      "note": {
+        "ko": "",
+        "en": ""
+      },
+      "nights": 0
+    },
+    {
+      "name": {
+        "ko": "양양·속초 4성 호텔 또는 동급",
+        "en": "4-star hotel in Yangyang or Sokcho"
+      },
+      "grade": "4",
+      "area": {
+        "ko": "강원 동해안",
+        "en": "East coast, Gangwon"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [],
+      "note": {
+        "ko": "",
+        "en": ""
+      },
+      "nights": 0
+    }
+  ],
+  "meals": {
+    "special": []
+  }
+},
+  /* MTA-RU-VAC7 */
+  "MTA-RU-VAC7": {
+  "hotelGrade": {
+    "ko": "4성",
+    "en": "4-star"
+  },
+  "points": [
+    {
+      "ko": "고려대 캠퍼스 · 현대 모터스튜디오",
+      "en": "Korea University and Hyundai Motorstudio"
+    },
+    {
+      "ko": "에버랜드 하루",
+      "en": "A full day at Everland"
+    },
+    {
+      "ko": "서울스카이 · 롯데월드 아쿠아리움",
+      "en": "Seoul Sky and Lotte World Aquarium"
+    },
+    {
+      "ko": "태권도·택견 클래스",
+      "en": "Taekwondo or taekkyeon class"
+    },
+    {
+      "ko": "국립중앙박물관 · 홍대",
+      "en": "National Museum and Hongdae"
+    }
+  ],
+  "days": [
+    {
+      "n": 1,
+      "title": {
+        "ko": "인천 → 서울",
+        "en": "Incheon → Seoul"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "",
+          "text": {
+            "ko": "인천국제공항 도착 · 가이드 미팅(수하물 벨트 앞 게이트, 명패 수령) · 호텔 이동",
+            "en": "Arrive Incheon, meet the guide at the gate past baggage claim (name board) and transfer to the hotel"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "호텔 체크인 (15:00 이후) · 휴식",
+            "en": "Hotel check-in from 15:00 and rest"
+          }
+        }
+      ],
+      "meals": {
+        "b": "",
+        "l": "",
+        "d": ""
+      },
+      "stay": {
+        "name": {
+          "ko": "이비스 스타일 용산 (4성) 또는 동급",
+          "en": "Ibis Styles Yongsan (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 용산",
+          "en": "Yongsan, Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 2,
+      "title": {
+        "ko": "서울 — 사랑채·경복궁·인사동·명동",
+        "en": "Seoul — Sarangchae, Gyeongbokgung, Insadong, Myeongdong"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "09:00 호텔 로비에서 가이드 미팅 · 관광 시작",
+            "en": "09:00 meet the guide in the lobby"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "청와대 사랑채 — 역대 대통령 전시",
+            "en": "Cheong Wa Dae Sarangchae"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "광화문 광장 — 대한민국의 심장, 세종대왕·이순신 장군 동상",
+            "en": "Gwanghwamun Square — statues of King Sejong and Admiral Yi"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "경복궁 — 5대 궁궐 중 가장 큰 궁, 수문장 교대식과 한복 촬영",
+            "en": "Gyeongbokgung — the largest of the five palaces, guard-changing ceremony and hanbok photos"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "인사동 — 70여 고미술·공예 상점과 기념품 거리",
+            "en": "Insadong — some 70 antique and craft shops"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "명동 쇼핑거리 — 의류·화장품·길거리 음식",
+            "en": "Myeongdong — fashion, cosmetics and street food"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "캘리그라피 클래스 — 에코백·머그·도장·부채 만들기(선택)",
+            "en": "Calligraphy class on an eco bag, mug, seal or fan (optional)"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "난타 공연 — 주방기구를 악기로 쓰는 비언어 넌버벌 공연(선택)",
+            "en": "Nanta show — a nonverbal kitchen-percussion performance (optional)"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": "",
+        "d": ""
+      },
+      "stay": {
+        "name": {
+          "ko": "이비스 스타일 용산 (4성) 또는 동급",
+          "en": "Ibis Styles Yongsan (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 용산",
+          "en": "Yongsan, Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 3,
+      "title": {
+        "ko": "고려대 캠퍼스 · 고양",
+        "en": "Korea University and Goyang"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "09:00 호텔 로비에서 가이드 미팅 · 관광 시작",
+            "en": "09:00 meet the guide in the lobby"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "고려대학교 캠퍼스 (또는 다른 대학 캠퍼스) — 한국 명문대 견학",
+            "en": "Korea University campus — a look at a top Korean university"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "현대 모터스튜디오 고양 — 미래 자동차와 디자인 전시",
+            "en": "Hyundai Motorstudio Goyang — future cars and design"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "현지식"
+        },
+        "d": ""
+      },
+      "stay": {
+        "name": {
+          "ko": "이비스 스타일 용산 (4성) 또는 동급",
+          "en": "Ibis Styles Yongsan (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 용산",
+          "en": "Yongsan, Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 4,
+      "title": {
+        "ko": "에버랜드",
+        "en": "Everland"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "09:00 호텔 로비에서 가이드 미팅 · 관광 시작",
+            "en": "09:00 meet the guide in the lobby"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "에버랜드 — T-Express 등 40여 기구와 파크 (자유이용)",
+            "en": "Everland — T-Express and 40 rides, day pass"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": "",
+        "d": ""
+      },
+      "stay": {
+        "name": {
+          "ko": "이비스 스타일 용산 (4성) 또는 동급",
+          "en": "Ibis Styles Yongsan (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 용산",
+          "en": "Yongsan, Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 5,
+      "title": {
+        "ko": "서울 — 서울스카이·강남·COEX",
+        "en": "Seoul — Seoul Sky, Gangnam, COEX"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "09:00 호텔 로비에서 가이드 미팅 · 관광 시작",
+            "en": "09:00 meet the guide in the lobby"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "서울스카이 전망대 — 롯데월드타워 117~123층, 서울 전경",
+            "en": "Seoul Sky — floors 117–123 of Lotte World Tower"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "강남 K-스타로드 — K-팝 기획사와 아이돌 곰돌이 조형물",
+            "en": "Gangnam K-Star Road — agency neighbourhood and idol bear statues"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "강남스타일 조형물 — COEX 앞 금색 손 조형물",
+            "en": "The Gangnam Style monument by COEX"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "롯데월드 아쿠아리움 — 650종 5만5천 마리 해양생물",
+            "en": "Lotte World Aquarium — 55,000 creatures of 650 species"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "COEX — 별마당 도서관과 K-팝 굿즈숍",
+            "en": "COEX — Starfield Library and K-pop goods"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "현지식"
+        },
+        "d": ""
+      },
+      "stay": {
+        "name": {
+          "ko": "이비스 스타일 용산 (4성) 또는 동급",
+          "en": "Ibis Styles Yongsan (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 용산",
+          "en": "Yongsan, Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 6,
+      "title": {
+        "ko": "서울 — 국립박물관·태권도·홍대",
+        "en": "Seoul — National Museum, taekwondo, Hongdae"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "09:00 호텔 로비에서 가이드 미팅 · 관광 시작",
+            "en": "09:00 meet the guide in the lobby"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "국립중앙박물관 — 선사시대부터 조선까지 국가 대표 유물",
+            "en": "National Museum of Korea — artefacts from prehistory to Joseon"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "태권도·택견 클래스 — 한국 전통 무예 체험",
+            "en": "Taekwondo or taekkyeon class"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "트릭아이 뮤지엄 — 3D 착시 체험관",
+            "en": "Trick Eye Museum — 3D illusion gallery"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "홍대 — 인디 음악과 거리 공연의 젊은 거리",
+            "en": "Hongdae — indie music and busking streets"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "현지식"
+        },
+        "d": ""
+      },
+      "stay": {
+        "name": {
+          "ko": "이비스 스타일 용산 (4성) 또는 동급",
+          "en": "Ibis Styles Yongsan (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 용산",
+          "en": "Yongsan, Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 7,
+      "title": {
+        "ko": "서울 → 인천 출국",
+        "en": "Seoul → Incheon departure"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "",
+          "text": {
+            "ko": "호텔 조식 · 체크아웃 · 가이드 미팅 후 공항 이동 · 출국 수속",
+            "en": "Breakfast, check-out, transfer to the airport for departure"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": "",
+        "d": ""
+      },
+      "stay": null,
+      "move": ""
+    }
+  ],
+  "hotels": [
+    {
+      "name": {
+        "ko": "이비스 스타일 강남 (3성) 또는 동급",
+        "en": "Ibis Styles Gangnam (3-star) or similar"
+      },
+      "grade": "3",
+      "area": {
+        "ko": "서울 강남",
+        "en": "Gangnam, Seoul"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [],
+      "note": {
+        "ko": "",
+        "en": ""
+      },
+      "nights": 0
+    },
+    {
+      "name": {
+        "ko": "이비스 스타일 용산 (4성) 또는 동급",
+        "en": "Ibis Styles Yongsan (4-star) or similar"
+      },
+      "grade": "4",
+      "area": {
+        "ko": "서울 용산",
+        "en": "Yongsan, Seoul"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [],
+      "note": {
+        "ko": "",
+        "en": ""
+      },
+      "nights": 0
+    },
+    {
+      "name": {
+        "ko": "노보텔 앰배서더 동대문 (5성) 또는 동급",
+        "en": "Novotel Ambassador Dongdaemun (5-star) or similar"
+      },
+      "grade": "5",
+      "area": {
+        "ko": "서울 동대문",
+        "en": "Dongdaemun, Seoul"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [],
+      "note": {
+        "ko": "",
+        "en": ""
+      },
+      "nights": 0
+    }
+  ],
+  "meals": {
+    "special": []
+  }
+},
+  /* MTA-RU-SBG6 */
+  "MTA-RU-SBG6": {
+  "hotelGrade": {
+    "ko": "4성",
+    "en": "4-star"
+  },
+  "points": [
+    {
+      "ko": "경복궁 한복 · 떡볶이 체험",
+      "en": "Gyeongbokgung in hanbok and a tteokbokki class"
+    },
+    {
+      "ko": "서울스카이 · 남이섬",
+      "en": "Seoul Sky and Nami Island"
+    },
+    {
+      "ko": "KTX 부산 · 경주",
+      "en": "KTX to Busan and Gyeongju"
+    },
+    {
+      "ko": "감천문화마을 · 해동용궁사",
+      "en": "Gamcheon village and Haedong Yonggungsa"
+    },
+    {
+      "ko": "3성·4성·5성 호텔 선택",
+      "en": "3-, 4- or 5-star hotels"
+    }
+  ],
+  "days": [
+    {
+      "n": 1,
+      "title": {
+        "ko": "인천 → 서울",
+        "en": "Incheon → Seoul"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "",
+          "text": {
+            "ko": "인천국제공항 도착 · 가이드 미팅(수하물 벨트 앞 게이트, 명패 수령) · 호텔 이동",
+            "en": "Arrive Incheon, meet the guide at the gate past baggage claim (name board) and transfer to the hotel"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "호텔 체크인 (15:00 이후) · 휴식",
+            "en": "Hotel check-in from 15:00 and rest"
+          }
+        }
+      ],
+      "meals": {
+        "b": "",
+        "l": "",
+        "d": ""
+      },
+      "stay": {
+        "name": {
+          "ko": "이비스 스타일 용산 (4성) 또는 동급",
+          "en": "Ibis Styles Yongsan (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 용산",
+          "en": "Yongsan, Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 2,
+      "title": {
+        "ko": "서울 — 광화문·경복궁·북촌·인사동·명동",
+        "en": "Seoul — Gwanghwamun, Gyeongbokgung, Bukchon, Insadong, Myeongdong"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "09:00 호텔 로비에서 가이드 미팅 · 관광 시작",
+            "en": "09:00 meet the guide in the lobby"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "광화문 광장 — 대한민국의 심장, 세종대왕·이순신 장군 동상",
+            "en": "Gwanghwamun Square — statues of King Sejong and Admiral Yi"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "경복궁 — 5대 궁궐 중 가장 큰 궁, 수문장 교대식과 한복 촬영",
+            "en": "Gyeongbokgung — the largest of the five palaces, guard-changing ceremony and hanbok photos"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "떡볶이 만들기 체험 — 한국 분식 직접 만들기",
+            "en": "Tteokbokki cooking class"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "북촌한옥마을 — 기와집 골목과 서울 전망",
+            "en": "Bukchon hanok village — tiled-roof lanes and city views"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "인사동 — 70여 고미술·공예 상점과 기념품 거리",
+            "en": "Insadong — some 70 antique and craft shops"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "명동 쇼핑거리 — 의류·화장품·길거리 음식",
+            "en": "Myeongdong — fashion, cosmetics and street food"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "난타 공연 — 주방기구를 악기로 쓰는 비언어 넌버벌 공연(선택)",
+            "en": "Nanta show — a nonverbal kitchen-percussion performance (optional)"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": "",
+        "d": ""
+      },
+      "stay": {
+        "name": {
+          "ko": "이비스 스타일 용산 (4성) 또는 동급",
+          "en": "Ibis Styles Yongsan (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 용산",
+          "en": "Yongsan, Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 3,
+      "title": {
+        "ko": "서울 — 서울스카이·남이섬·아침고요",
+        "en": "Seoul — Seoul Sky, Nami Island, Garden of Morning Calm"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "09:00 호텔 로비에서 가이드 미팅 · 관광 시작",
+            "en": "09:00 meet the guide in the lobby"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "서울스카이 전망대 — 롯데월드타워 117~123층, 서울 전경",
+            "en": "Seoul Sky — floors 117–123 of Lotte World Tower"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "남이섬 — 메타세쿼이아 길, 자전거와 유람선",
+            "en": "Nami Island — metasequoia lane, bikes and ferry"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "아침고요수목원 — 사계절 정원과 전망",
+            "en": "The Garden of Morning Calm — seasonal gardens"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "현지식"
+        },
+        "d": ""
+      },
+      "stay": {
+        "name": {
+          "ko": "이비스 스타일 용산 (4성) 또는 동급",
+          "en": "Ibis Styles Yongsan (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 용산",
+          "en": "Yongsan, Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 4,
+      "title": {
+        "ko": "서울 → 부산 (KTX)",
+        "en": "Seoul → Busan by KTX"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "07:40",
+          "text": {
+            "ko": "호텔 1층 가이드 미팅 · KTX로 부산 이동 (약 2시간 50분)",
+            "en": "07:40 meet in the lobby and take the KTX (about 2 h 50 min)"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "자갈치시장 — 부산 대표 수산시장, 제철 해산물",
+            "en": "Jagalchi market — Busan’s seafood market"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "감천문화마을 — 계단식 집들이 만든 “부산의 마추픽추”",
+            "en": "Gamcheon culture village — Busan’s hillside “Machu Picchu”"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "송도 케이블카 — 부산 바다 위를 지나는 해상 케이블카",
+            "en": "Songdo cable car — over the sea in Busan"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "오륙도 스카이워크 — 유리 바닥 전망대",
+            "en": "Oryukdo skywalk — the glass-floor deck"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "해동용궁사 — 바다 위에 선 사찰, 일출 명소",
+            "en": "Haedong Yonggungsa — the temple above the sea"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "현지식"
+        },
+        "d": {
+          "ko": "현지식",
+          "en": "현지식"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "라마다 해운대 (4성) 또는 동급",
+          "en": "Ramada Haeundae (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "부산 해운대",
+          "en": "Haeundae, Busan"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 5,
+      "title": {
+        "ko": "부산 → 경주 → 서울",
+        "en": "Busan → Gyeongju → Seoul"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "08:00",
+          "text": {
+            "ko": "호텔 조식 · 경주로 이동",
+            "en": "Breakfast and transfer to Gyeongju"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "불국사 — 유네스코 세계문화유산, 신라 천년의 사찰",
+            "en": "Bulguksa — a UNESCO World Heritage temple of Silla"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "월정교 — 통일신라 최대 목조 다리",
+            "en": "Woljeonggyo — the largest wooden bridge of Unified Silla"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "첨성대 — 아시아에서 가장 오래된 천문대",
+            "en": "Cheomseongdae — the oldest observatory in Asia"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "대릉원 천마총 — 천마도가 나온 신라 왕릉",
+            "en": "Daereungwon with Cheonmachong tomb"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "동궁과 월지 — 신라 궁궐터와 야경",
+            "en": "Donggung palace and Wolji pond at night"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "황리단길 — 한옥 카페와 공예 상점 거리",
+            "en": "Hwangnidan-gil — hanok cafés and craft shops"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "현지식"
+        },
+        "d": {
+          "ko": "현지식",
+          "en": "현지식"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "이비스 스타일 용산 (4성) 또는 동급",
+          "en": "Ibis Styles Yongsan (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 용산",
+          "en": "Yongsan, Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 6,
+      "title": {
+        "ko": "서울 → 인천 출국",
+        "en": "Seoul → Incheon departure"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "",
+          "text": {
+            "ko": "호텔 조식 · 체크아웃 · 가이드 미팅 후 공항 이동 · 출국 수속",
+            "en": "Breakfast, check-out, transfer to the airport for departure"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": "",
+        "d": ""
+      },
+      "stay": null,
+      "move": ""
+    }
+  ],
+  "hotels": [
+    {
+      "name": {
+        "ko": "이비스 스타일 강남 (3성) 또는 동급",
+        "en": "Ibis Styles Gangnam (3-star) or similar"
+      },
+      "grade": "3",
+      "area": {
+        "ko": "서울 강남",
+        "en": "Gangnam, Seoul"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [],
+      "note": {
+        "ko": "",
+        "en": ""
+      },
+      "nights": 0
+    },
+    {
+      "name": {
+        "ko": "이비스 스타일 용산 (4성) 또는 동급",
+        "en": "Ibis Styles Yongsan (4-star) or similar"
+      },
+      "grade": "4",
+      "area": {
+        "ko": "서울 용산",
+        "en": "Yongsan, Seoul"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [],
+      "note": {
+        "ko": "",
+        "en": ""
+      },
+      "nights": 0
+    },
+    {
+      "name": {
+        "ko": "노보텔 앰배서더 동대문 (5성) 또는 동급",
+        "en": "Novotel Ambassador Dongdaemun (5-star) or similar"
+      },
+      "grade": "5",
+      "area": {
+        "ko": "서울 동대문",
+        "en": "Dongdaemun, Seoul"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [],
+      "note": {
+        "ko": "",
+        "en": ""
+      },
+      "nights": 0
+    },
+    {
+      "name": {
+        "ko": "한화 호텔 해운대 (3성) 또는 동급",
+        "en": "Hanwha Haeundae (3-star) or similar"
+      },
+      "grade": "3",
+      "area": {
+        "ko": "부산 해운대",
+        "en": "Haeundae, Busan"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [],
+      "note": {
+        "ko": "",
+        "en": ""
+      },
+      "nights": 0
+    },
+    {
+      "name": {
+        "ko": "라마다 해운대 (4성) 또는 동급",
+        "en": "Ramada Haeundae (4-star) or similar"
+      },
+      "grade": "4",
+      "area": {
+        "ko": "부산 해운대",
+        "en": "Haeundae, Busan"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [],
+      "note": {
+        "ko": "",
+        "en": ""
+      },
+      "nights": 0
+    },
+    {
+      "name": {
+        "ko": "윈덤 그랜드 송도 (5성) 또는 동급",
+        "en": "Wyndham Grand Songdo (5-star) or similar"
+      },
+      "grade": "5",
+      "area": {
+        "ko": "부산 송도",
+        "en": "Songdo, Busan"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [],
+      "note": {
+        "ko": "",
+        "en": ""
+      },
+      "nights": 0
+    }
+  ],
+  "meals": {
+    "special": []
+  }
+},
+  /* MTA-RU-SBG7 */
+  "MTA-RU-SBG7": {
+  "hotelGrade": {
+    "ko": "4성",
+    "en": "4-star"
+  },
+  "points": [
+    {
+      "ko": "경복궁 한복 · 떡볶이 체험",
+      "en": "Gyeongbokgung in hanbok and a tteokbokki class"
+    },
+    {
+      "ko": "서울스카이 · 남이섬",
+      "en": "Seoul Sky and Nami Island"
+    },
+    {
+      "ko": "KTX 부산 · 경주",
+      "en": "KTX to Busan and Gyeongju"
+    },
+    {
+      "ko": "감천문화마을 · 해동용궁사",
+      "en": "Gamcheon village and Haedong Yonggungsa"
+    },
+    {
+      "ko": "3성·4성·5성 호텔 선택",
+      "en": "3-, 4- or 5-star hotels"
+    }
+  ],
+  "days": [
+    {
+      "n": 1,
+      "title": {
+        "ko": "인천 → 서울",
+        "en": "Incheon → Seoul"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "",
+          "text": {
+            "ko": "인천국제공항 도착 · 가이드 미팅(수하물 벨트 앞 게이트, 명패 수령) · 호텔 이동",
+            "en": "Arrive Incheon, meet the guide at the gate past baggage claim (name board) and transfer to the hotel"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "호텔 체크인 (15:00 이후) · 휴식",
+            "en": "Hotel check-in from 15:00 and rest"
+          }
+        }
+      ],
+      "meals": {
+        "b": "",
+        "l": "",
+        "d": ""
+      },
+      "stay": {
+        "name": {
+          "ko": "이비스 스타일 용산 (4성) 또는 동급",
+          "en": "Ibis Styles Yongsan (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 용산",
+          "en": "Yongsan, Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 2,
+      "title": {
+        "ko": "서울 — 광화문·경복궁·북촌·인사동·명동",
+        "en": "Seoul — Gwanghwamun, Gyeongbokgung, Bukchon, Insadong, Myeongdong"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "09:00 호텔 로비에서 가이드 미팅 · 관광 시작",
+            "en": "09:00 meet the guide in the lobby"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "광화문 광장 — 대한민국의 심장, 세종대왕·이순신 장군 동상",
+            "en": "Gwanghwamun Square — statues of King Sejong and Admiral Yi"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "경복궁 — 5대 궁궐 중 가장 큰 궁, 수문장 교대식과 한복 촬영",
+            "en": "Gyeongbokgung — the largest of the five palaces, guard-changing ceremony and hanbok photos"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "떡볶이 만들기 체험 — 한국 분식 직접 만들기",
+            "en": "Tteokbokki cooking class"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "북촌한옥마을 — 기와집 골목과 서울 전망",
+            "en": "Bukchon hanok village — tiled-roof lanes and city views"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "인사동 — 70여 고미술·공예 상점과 기념품 거리",
+            "en": "Insadong — some 70 antique and craft shops"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "명동 쇼핑거리 — 의류·화장품·길거리 음식",
+            "en": "Myeongdong — fashion, cosmetics and street food"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "난타 공연 — 주방기구를 악기로 쓰는 비언어 넌버벌 공연(선택)",
+            "en": "Nanta show — a nonverbal kitchen-percussion performance (optional)"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": "",
+        "d": ""
+      },
+      "stay": {
+        "name": {
+          "ko": "이비스 스타일 용산 (4성) 또는 동급",
+          "en": "Ibis Styles Yongsan (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 용산",
+          "en": "Yongsan, Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 3,
+      "title": {
+        "ko": "서울 — 서울스카이·남이섬·아침고요",
+        "en": "Seoul — Seoul Sky, Nami Island, Garden of Morning Calm"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "09:00 호텔 로비에서 가이드 미팅 · 관광 시작",
+            "en": "09:00 meet the guide in the lobby"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "서울스카이 전망대 — 롯데월드타워 117~123층, 서울 전경",
+            "en": "Seoul Sky — floors 117–123 of Lotte World Tower"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "남이섬 — 메타세쿼이아 길, 자전거와 유람선",
+            "en": "Nami Island — metasequoia lane, bikes and ferry"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "아침고요수목원 — 사계절 정원과 전망",
+            "en": "The Garden of Morning Calm — seasonal gardens"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "현지식"
+        },
+        "d": ""
+      },
+      "stay": {
+        "name": {
+          "ko": "이비스 스타일 용산 (4성) 또는 동급",
+          "en": "Ibis Styles Yongsan (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 용산",
+          "en": "Yongsan, Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 4,
+      "title": {
+        "ko": "서울 → 부산 (KTX)",
+        "en": "Seoul → Busan by KTX"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "07:40",
+          "text": {
+            "ko": "호텔 1층 가이드 미팅 · KTX로 부산 이동 (약 2시간 50분)",
+            "en": "07:40 meet in the lobby and take the KTX (about 2 h 50 min)"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "자갈치시장 — 부산 대표 수산시장, 제철 해산물",
+            "en": "Jagalchi market — Busan’s seafood market"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "감천문화마을 — 계단식 집들이 만든 “부산의 마추픽추”",
+            "en": "Gamcheon culture village — Busan’s hillside “Machu Picchu”"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "송도 케이블카 — 부산 바다 위를 지나는 해상 케이블카",
+            "en": "Songdo cable car — over the sea in Busan"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "오륙도 스카이워크 — 유리 바닥 전망대",
+            "en": "Oryukdo skywalk — the glass-floor deck"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "해동용궁사 — 바다 위에 선 사찰, 일출 명소",
+            "en": "Haedong Yonggungsa — the temple above the sea"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "현지식"
+        },
+        "d": {
+          "ko": "현지식",
+          "en": "현지식"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "라마다 해운대 (4성) 또는 동급",
+          "en": "Ramada Haeundae (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "부산 해운대",
+          "en": "Haeundae, Busan"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 5,
+      "title": {
+        "ko": "부산 → 경주 → 서울",
+        "en": "Busan → Gyeongju → Seoul"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "08:00",
+          "text": {
+            "ko": "호텔 조식 · 경주로 이동",
+            "en": "Breakfast and transfer to Gyeongju"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "불국사 — 유네스코 세계문화유산, 신라 천년의 사찰",
+            "en": "Bulguksa — a UNESCO World Heritage temple of Silla"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "월정교 — 통일신라 최대 목조 다리",
+            "en": "Woljeonggyo — the largest wooden bridge of Unified Silla"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "첨성대 — 아시아에서 가장 오래된 천문대",
+            "en": "Cheomseongdae — the oldest observatory in Asia"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "대릉원 천마총 — 천마도가 나온 신라 왕릉",
+            "en": "Daereungwon with Cheonmachong tomb"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "동궁과 월지 — 신라 궁궐터와 야경",
+            "en": "Donggung palace and Wolji pond at night"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "황리단길 — 한옥 카페와 공예 상점 거리",
+            "en": "Hwangnidan-gil — hanok cafés and craft shops"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "현지식"
+        },
+        "d": {
+          "ko": "현지식",
+          "en": "현지식"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "이비스 스타일 용산 (4성) 또는 동급",
+          "en": "Ibis Styles Yongsan (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 용산",
+          "en": "Yongsan, Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 6,
+      "title": {
+        "ko": "용인 민속촌 · 기흥 아울렛",
+        "en": "Korean Folk Village and Gicheon outlet"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "",
+          "text": {
+            "ko": "용인 한국민속촌 — 조선시대 마을과 전통 공연",
+            "en": "Korean Folk Village in Yongin — a Joseon village"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "기흥 프리미엄 아울렛 — 100여 브랜드 할인 쇼핑",
+            "en": "Gicheon Premium Outlet — over 100 brands"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": "",
+        "d": ""
+      },
+      "stay": {
+        "name": {
+          "ko": "이비스 스타일 용산 (4성) 또는 동급",
+          "en": "Ibis Styles Yongsan (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 용산",
+          "en": "Yongsan, Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 7,
+      "title": {
+        "ko": "서울 → 인천 출국",
+        "en": "Seoul → Incheon departure"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "",
+          "text": {
+            "ko": "호텔 조식 · 체크아웃 · 가이드 미팅 후 공항 이동 · 출국 수속",
+            "en": "Breakfast, check-out, transfer to the airport for departure"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": "",
+        "d": ""
+      },
+      "stay": null,
+      "move": ""
+    }
+  ],
+  "hotels": [
+    {
+      "name": {
+        "ko": "이비스 스타일 강남 (3성) 또는 동급",
+        "en": "Ibis Styles Gangnam (3-star) or similar"
+      },
+      "grade": "3",
+      "area": {
+        "ko": "서울 강남",
+        "en": "Gangnam, Seoul"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [],
+      "note": {
+        "ko": "",
+        "en": ""
+      },
+      "nights": 0
+    },
+    {
+      "name": {
+        "ko": "이비스 스타일 용산 (4성) 또는 동급",
+        "en": "Ibis Styles Yongsan (4-star) or similar"
+      },
+      "grade": "4",
+      "area": {
+        "ko": "서울 용산",
+        "en": "Yongsan, Seoul"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [],
+      "note": {
+        "ko": "",
+        "en": ""
+      },
+      "nights": 0
+    },
+    {
+      "name": {
+        "ko": "노보텔 앰배서더 동대문 (5성) 또는 동급",
+        "en": "Novotel Ambassador Dongdaemun (5-star) or similar"
+      },
+      "grade": "5",
+      "area": {
+        "ko": "서울 동대문",
+        "en": "Dongdaemun, Seoul"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [],
+      "note": {
+        "ko": "",
+        "en": ""
+      },
+      "nights": 0
+    },
+    {
+      "name": {
+        "ko": "한화 호텔 해운대 (3성) 또는 동급",
+        "en": "Hanwha Haeundae (3-star) or similar"
+      },
+      "grade": "3",
+      "area": {
+        "ko": "부산 해운대",
+        "en": "Haeundae, Busan"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [],
+      "note": {
+        "ko": "",
+        "en": ""
+      },
+      "nights": 0
+    },
+    {
+      "name": {
+        "ko": "라마다 해운대 (4성) 또는 동급",
+        "en": "Ramada Haeundae (4-star) or similar"
+      },
+      "grade": "4",
+      "area": {
+        "ko": "부산 해운대",
+        "en": "Haeundae, Busan"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [],
+      "note": {
+        "ko": "",
+        "en": ""
+      },
+      "nights": 0
+    },
+    {
+      "name": {
+        "ko": "윈덤 그랜드 송도 (5성) 또는 동급",
+        "en": "Wyndham Grand Songdo (5-star) or similar"
+      },
+      "grade": "5",
+      "area": {
+        "ko": "부산 송도",
+        "en": "Songdo, Busan"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [],
+      "note": {
+        "ko": "",
+        "en": ""
+      },
+      "nights": 0
+    }
+  ],
+  "meals": {
+    "special": []
+  }
+},
+  /* MTA-RU-SBG7CNY */
+  "MTA-RU-SBG7CNY": {
+  "hotelGrade": {
+    "ko": "4성",
+    "en": "4-star"
+  },
+  "points": [
+    {
+      "ko": "경복궁 한복 · 떡볶이 체험",
+      "en": "Gyeongbokgung in hanbok and a tteokbokki class"
+    },
+    {
+      "ko": "서울스카이 · 남이섬",
+      "en": "Seoul Sky and Nami Island"
+    },
+    {
+      "ko": "KTX 부산 · 경주",
+      "en": "KTX to Busan and Gyeongju"
+    },
+    {
+      "ko": "감천문화마을 · 해동용궁사",
+      "en": "Gamcheon village and Haedong Yonggungsa"
+    },
+    {
+      "ko": "3성·4성·5성 호텔 선택",
+      "en": "3-, 4- or 5-star hotels"
+    }
+  ],
+  "days": [
+    {
+      "n": 1,
+      "title": {
+        "ko": "인천 → 서울",
+        "en": "Incheon → Seoul"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "",
+          "text": {
+            "ko": "인천국제공항 도착 · 가이드 미팅(수하물 벨트 앞 게이트, 명패 수령) · 호텔 이동",
+            "en": "Arrive Incheon, meet the guide at the gate past baggage claim (name board) and transfer to the hotel"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "호텔 체크인 (15:00 이후) · 휴식",
+            "en": "Hotel check-in from 15:00 and rest"
+          }
+        }
+      ],
+      "meals": {
+        "b": "",
+        "l": "",
+        "d": ""
+      },
+      "stay": {
+        "name": {
+          "ko": "이비스 스타일 용산 (4성) 또는 동급",
+          "en": "Ibis Styles Yongsan (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 용산",
+          "en": "Yongsan, Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 2,
+      "title": {
+        "ko": "서울 — 광화문·경복궁·북촌·인사동·명동",
+        "en": "Seoul — Gwanghwamun, Gyeongbokgung, Bukchon, Insadong, Myeongdong"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "09:00 호텔 로비에서 가이드 미팅 · 관광 시작",
+            "en": "09:00 meet the guide in the lobby"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "광화문 광장 — 대한민국의 심장, 세종대왕·이순신 장군 동상",
+            "en": "Gwanghwamun Square — statues of King Sejong and Admiral Yi"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "경복궁 — 5대 궁궐 중 가장 큰 궁, 수문장 교대식과 한복 촬영",
+            "en": "Gyeongbokgung — the largest of the five palaces, guard-changing ceremony and hanbok photos"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "떡볶이 만들기 체험 — 한국 분식 직접 만들기",
+            "en": "Tteokbokki cooking class"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "북촌한옥마을 — 기와집 골목과 서울 전망",
+            "en": "Bukchon hanok village — tiled-roof lanes and city views"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "인사동 — 70여 고미술·공예 상점과 기념품 거리",
+            "en": "Insadong — some 70 antique and craft shops"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "명동 쇼핑거리 — 의류·화장품·길거리 음식",
+            "en": "Myeongdong — fashion, cosmetics and street food"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "난타 공연 — 주방기구를 악기로 쓰는 비언어 넌버벌 공연(선택)",
+            "en": "Nanta show — a nonverbal kitchen-percussion performance (optional)"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": "",
+        "d": ""
+      },
+      "stay": {
+        "name": {
+          "ko": "이비스 스타일 용산 (4성) 또는 동급",
+          "en": "Ibis Styles Yongsan (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 용산",
+          "en": "Yongsan, Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 3,
+      "title": {
+        "ko": "서울 — 서울스카이·남이섬·아침고요",
+        "en": "Seoul — Seoul Sky, Nami Island, Garden of Morning Calm"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "09:00 호텔 로비에서 가이드 미팅 · 관광 시작",
+            "en": "09:00 meet the guide in the lobby"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "서울스카이 전망대 — 롯데월드타워 117~123층, 서울 전경",
+            "en": "Seoul Sky — floors 117–123 of Lotte World Tower"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "남이섬 — 메타세쿼이아 길, 자전거와 유람선",
+            "en": "Nami Island — metasequoia lane, bikes and ferry"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "아침고요수목원 — 사계절 정원과 전망",
+            "en": "The Garden of Morning Calm — seasonal gardens"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "현지식"
+        },
+        "d": ""
+      },
+      "stay": {
+        "name": {
+          "ko": "이비스 스타일 용산 (4성) 또는 동급",
+          "en": "Ibis Styles Yongsan (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 용산",
+          "en": "Yongsan, Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 4,
+      "title": {
+        "ko": "서울 → 부산 (KTX)",
+        "en": "Seoul → Busan by KTX"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "07:40",
+          "text": {
+            "ko": "호텔 1층 가이드 미팅 · KTX로 부산 이동 (약 2시간 50분)",
+            "en": "07:40 meet in the lobby and take the KTX (about 2 h 50 min)"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "자갈치시장 — 부산 대표 수산시장, 제철 해산물",
+            "en": "Jagalchi market — Busan’s seafood market"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "감천문화마을 — 계단식 집들이 만든 “부산의 마추픽추”",
+            "en": "Gamcheon culture village — Busan’s hillside “Machu Picchu”"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "송도 케이블카 — 부산 바다 위를 지나는 해상 케이블카",
+            "en": "Songdo cable car — over the sea in Busan"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "오륙도 스카이워크 — 유리 바닥 전망대",
+            "en": "Oryukdo skywalk — the glass-floor deck"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "해동용궁사 — 바다 위에 선 사찰, 일출 명소",
+            "en": "Haedong Yonggungsa — the temple above the sea"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "현지식"
+        },
+        "d": {
+          "ko": "현지식",
+          "en": "현지식"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "라마다 해운대 (4성) 또는 동급",
+          "en": "Ramada Haeundae (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "부산 해운대",
+          "en": "Haeundae, Busan"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 5,
+      "title": {
+        "ko": "부산 → 경주 → 서울",
+        "en": "Busan → Gyeongju → Seoul"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "08:00",
+          "text": {
+            "ko": "호텔 조식 · 경주로 이동",
+            "en": "Breakfast and transfer to Gyeongju"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "불국사 — 유네스코 세계문화유산, 신라 천년의 사찰",
+            "en": "Bulguksa — a UNESCO World Heritage temple of Silla"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "월정교 — 통일신라 최대 목조 다리",
+            "en": "Woljeonggyo — the largest wooden bridge of Unified Silla"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "첨성대 — 아시아에서 가장 오래된 천문대",
+            "en": "Cheomseongdae — the oldest observatory in Asia"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "대릉원 천마총 — 천마도가 나온 신라 왕릉",
+            "en": "Daereungwon with Cheonmachong tomb"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "동궁과 월지 — 신라 궁궐터와 야경",
+            "en": "Donggung palace and Wolji pond at night"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "황리단길 — 한옥 카페와 공예 상점 거리",
+            "en": "Hwangnidan-gil — hanok cafés and craft shops"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "현지식"
+        },
+        "d": {
+          "ko": "현지식",
+          "en": "현지식"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "이비스 스타일 용산 (4성) 또는 동급",
+          "en": "Ibis Styles Yongsan (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 용산",
+          "en": "Yongsan, Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 6,
+      "title": {
+        "ko": "용인 민속촌 · 기흥 아울렛",
+        "en": "Korean Folk Village and Gicheon outlet"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "",
+          "text": {
+            "ko": "용인 한국민속촌 — 조선시대 마을과 전통 공연",
+            "en": "Korean Folk Village in Yongin — a Joseon village"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "기흥 프리미엄 아울렛 — 100여 브랜드 할인 쇼핑",
+            "en": "Gicheon Premium Outlet — over 100 brands"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": "",
+        "d": ""
+      },
+      "stay": {
+        "name": {
+          "ko": "이비스 스타일 용산 (4성) 또는 동급",
+          "en": "Ibis Styles Yongsan (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 용산",
+          "en": "Yongsan, Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 7,
+      "title": {
+        "ko": "서울 → 인천 출국",
+        "en": "Seoul → Incheon departure"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "",
+          "text": {
+            "ko": "호텔 조식 · 체크아웃 · 가이드 미팅 후 공항 이동 · 출국 수속",
+            "en": "Breakfast, check-out, transfer to the airport for departure"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": "",
+        "d": ""
+      },
+      "stay": null,
+      "move": ""
+    }
+  ],
+  "hotels": [
+    {
+      "name": {
+        "ko": "이비스 스타일 강남 (3성) 또는 동급",
+        "en": "Ibis Styles Gangnam (3-star) or similar"
+      },
+      "grade": "3",
+      "area": {
+        "ko": "서울 강남",
+        "en": "Gangnam, Seoul"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [],
+      "note": {
+        "ko": "",
+        "en": ""
+      },
+      "nights": 0
+    },
+    {
+      "name": {
+        "ko": "이비스 스타일 용산 (4성) 또는 동급",
+        "en": "Ibis Styles Yongsan (4-star) or similar"
+      },
+      "grade": "4",
+      "area": {
+        "ko": "서울 용산",
+        "en": "Yongsan, Seoul"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [],
+      "note": {
+        "ko": "",
+        "en": ""
+      },
+      "nights": 0
+    },
+    {
+      "name": {
+        "ko": "노보텔 앰배서더 동대문 (5성) 또는 동급",
+        "en": "Novotel Ambassador Dongdaemun (5-star) or similar"
+      },
+      "grade": "5",
+      "area": {
+        "ko": "서울 동대문",
+        "en": "Dongdaemun, Seoul"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [],
+      "note": {
+        "ko": "",
+        "en": ""
+      },
+      "nights": 0
+    },
+    {
+      "name": {
+        "ko": "한화 호텔 해운대 (3성) 또는 동급",
+        "en": "Hanwha Haeundae (3-star) or similar"
+      },
+      "grade": "3",
+      "area": {
+        "ko": "부산 해운대",
+        "en": "Haeundae, Busan"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [],
+      "note": {
+        "ko": "",
+        "en": ""
+      },
+      "nights": 0
+    },
+    {
+      "name": {
+        "ko": "라마다 해운대 (4성) 또는 동급",
+        "en": "Ramada Haeundae (4-star) or similar"
+      },
+      "grade": "4",
+      "area": {
+        "ko": "부산 해운대",
+        "en": "Haeundae, Busan"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [],
+      "note": {
+        "ko": "",
+        "en": ""
+      },
+      "nights": 0
+    },
+    {
+      "name": {
+        "ko": "윈덤 그랜드 송도 (5성) 또는 동급",
+        "en": "Wyndham Grand Songdo (5-star) or similar"
+      },
+      "grade": "5",
+      "area": {
+        "ko": "부산 송도",
+        "en": "Songdo, Busan"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [],
+      "note": {
+        "ko": "",
+        "en": ""
+      },
+      "nights": 0
+    }
+  ],
+  "meals": {
+    "special": []
+  }
+},
+  /* MTA-RU-STD7 */
+  "MTA-RU-STD7": {
+  "hotelGrade": {
+    "ko": "4성",
+    "en": "4-star"
+  },
+  "points": [
+    {
+      "ko": "광명 동굴 · 수원화성",
+      "en": "Gwangmyeong cave and Suwon Hwaseong"
+    },
+    {
+      "ko": "경복궁 · 북촌 · 인사동",
+      "en": "Gyeongbokgung, Bukchon and Insadong"
+    },
+    {
+      "ko": "서울스카이 · 남이섬",
+      "en": "Seoul Sky and Nami Island"
+    },
+    {
+      "ko": "김치 클래스 · 한방 족욕 · 광장시장",
+      "en": "Kimchi class, foot bath and Gwangjang market"
+    },
+    {
+      "ko": "민속촌 · 기흥 아울렛",
+      "en": "Folk village and the Gicheon outlet"
+    }
+  ],
+  "days": [
+    {
+      "n": 1,
+      "title": {
+        "ko": "인천 → 서울",
+        "en": "Incheon → Seoul"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "",
+          "text": {
+            "ko": "인천국제공항 도착 · 가이드 미팅(수하물 벨트 앞 게이트, 명패 수령) · 호텔 이동",
+            "en": "Arrive Incheon, meet the guide at the gate past baggage claim (name board) and transfer to the hotel"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "호텔 체크인 (15:00 이후) · 휴식",
+            "en": "Hotel check-in from 15:00 and rest"
+          }
+        }
+      ],
+      "meals": {
+        "b": "",
+        "l": "",
+        "d": ""
+      },
+      "stay": {
+        "name": {
+          "ko": "이비스 스타일 용산 (4성) 또는 동급",
+          "en": "Ibis Styles Yongsan (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 용산",
+          "en": "Yongsan, Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 2,
+      "title": {
+        "ko": "서울 — 광화문·경복궁·북촌·인사동·명동",
+        "en": "Seoul — Gwanghwamun, Gyeongbokgung, Bukchon, Insadong, Myeongdong"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "09:00 호텔 로비에서 가이드 미팅 · 관광 시작",
+            "en": "09:00 meet the guide in the lobby"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "광화문 광장 — 대한민국의 심장, 세종대왕·이순신 장군 동상",
+            "en": "Gwanghwamun Square — statues of King Sejong and Admiral Yi"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "경복궁 — 5대 궁궐 중 가장 큰 궁, 수문장 교대식과 한복 촬영",
+            "en": "Gyeongbokgung — the largest of the five palaces, guard-changing ceremony and hanbok photos"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "북촌한옥마을 — 기와집 골목과 서울 전망",
+            "en": "Bukchon hanok village — tiled-roof lanes and city views"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "인사동 — 70여 고미술·공예 상점과 기념품 거리",
+            "en": "Insadong — some 70 antique and craft shops"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "명동 쇼핑거리 — 의류·화장품·길거리 음식",
+            "en": "Myeongdong — fashion, cosmetics and street food"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "난타 공연 — 주방기구를 악기로 쓰는 비언어 넌버벌 공연(선택)",
+            "en": "Nanta show — a nonverbal kitchen-percussion performance (optional)"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": "",
+        "d": ""
+      },
+      "stay": {
+        "name": {
+          "ko": "이비스 스타일 용산 (4성) 또는 동급",
+          "en": "Ibis Styles Yongsan (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 용산",
+          "en": "Yongsan, Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 3,
+      "title": {
+        "ko": "서울 — 서울스카이·남이섬·아침고요",
+        "en": "Seoul — Seoul Sky, Nami, Garden of Morning Calm"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "09:00 호텔 로비에서 가이드 미팅 · 관광 시작",
+            "en": "09:00 meet the guide in the lobby"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "서울스카이 전망대 — 롯데월드타워 117~123층, 서울 전경",
+            "en": "Seoul Sky — floors 117–123 of Lotte World Tower"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "남이섬 — 메타세쿼이아 길, 자전거와 유람선",
+            "en": "Nami Island — metasequoia lane, bikes and ferry"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "아침고요수목원 — 사계절 정원과 전망",
+            "en": "The Garden of Morning Calm — seasonal gardens"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "현지식"
+        },
+        "d": ""
+      },
+      "stay": {
+        "name": {
+          "ko": "이비스 스타일 용산 (4성) 또는 동급",
+          "en": "Ibis Styles Yongsan (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 용산",
+          "en": "Yongsan, Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 4,
+      "title": {
+        "ko": "광명 동굴 · 수원화성",
+        "en": "Gwangmyeong cave and Suwon Hwaseong"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "09:00 호텔 로비에서 가이드 미팅 · 관광 시작",
+            "en": "09:00 meet the guide in the lobby"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "광명 동굴 — 폐금광을 재단장한 동굴 테마파크, 와인 저장고와 미디어아트",
+            "en": "Gwangmyeong cave — a converted gold mine with a wine cellar and media art"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "수원화성 (유네스코) — 화성행궁과 성곽 산책",
+            "en": "Suwon Hwaseong (UNESCO) — Hwaseong Haenggung and the walls"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "수원 통닭거리 — 통닭과 닭곰탕",
+            "en": "Suwon chicken street — fried chicken and soup"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": {
+          "ko": "수원 통닭",
+          "en": "수원 통닭"
+        },
+        "d": ""
+      },
+      "stay": {
+        "name": {
+          "ko": "이비스 스타일 용산 (4성) 또는 동급",
+          "en": "Ibis Styles Yongsan (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 용산",
+          "en": "Yongsan, Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 5,
+      "title": {
+        "ko": "서울 — 김치·한의학센터·광장시장",
+        "en": "Seoul — kimchi, foot bath and Gwangjang market"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "",
+          "text": {
+            "ko": "김치 만들기 클래스 — 직접 담가보는 한국의 맛(선택)",
+            "en": "Kimchi-making class (optional)"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "전통한의학센터 — 약초 족욕과 한방 체험",
+            "en": "Traditional medicine centre — herbal foot bath"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "전통시장 — 광장시장의 빈대떡·마약김밥·육회",
+            "en": "Gwangjang market — bindaetteok, gimbap and raw beef"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": "",
+        "d": ""
+      },
+      "stay": {
+        "name": {
+          "ko": "이비스 스타일 용산 (4성) 또는 동급",
+          "en": "Ibis Styles Yongsan (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 용산",
+          "en": "Yongsan, Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 6,
+      "title": {
+        "ko": "용인 민속촌 · 기흥 아울렛",
+        "en": "Korean Folk Village and Gicheon outlet"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "",
+          "text": {
+            "ko": "용인 한국민속촌 — 조선시대 마을과 전통 공연",
+            "en": "Korean Folk Village in Yongin — a Joseon village"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "기흥 프리미엄 아울렛 — 100여 브랜드 할인 쇼핑",
+            "en": "Gicheon Premium Outlet — over 100 brands"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": "",
+        "d": ""
+      },
+      "stay": {
+        "name": {
+          "ko": "이비스 스타일 용산 (4성) 또는 동급",
+          "en": "Ibis Styles Yongsan (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 용산",
+          "en": "Yongsan, Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 7,
+      "title": {
+        "ko": "서울 → 인천 출국",
+        "en": "Seoul → Incheon departure"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "",
+          "text": {
+            "ko": "호텔 조식 · 체크아웃 · 가이드 미팅 후 공항 이동 · 출국 수속",
+            "en": "Breakfast, check-out, transfer to the airport for departure"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": "",
+        "d": ""
+      },
+      "stay": null,
+      "move": ""
+    }
+  ],
+  "hotels": [
+    {
+      "name": {
+        "ko": "이비스 스타일 강남 (3성) 또는 동급",
+        "en": "Ibis Styles Gangnam (3-star) or similar"
+      },
+      "grade": "3",
+      "area": {
+        "ko": "서울 강남",
+        "en": "Gangnam, Seoul"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [],
+      "note": {
+        "ko": "",
+        "en": ""
+      },
+      "nights": 0
+    },
+    {
+      "name": {
+        "ko": "이비스 스타일 용산 (4성) 또는 동급",
+        "en": "Ibis Styles Yongsan (4-star) or similar"
+      },
+      "grade": "4",
+      "area": {
+        "ko": "서울 용산",
+        "en": "Yongsan, Seoul"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [],
+      "note": {
+        "ko": "",
+        "en": ""
+      },
+      "nights": 0
+    },
+    {
+      "name": {
+        "ko": "노보텔 앰배서더 동대문 (5성) 또는 동급",
+        "en": "Novotel Ambassador Dongdaemun (5-star) or similar"
+      },
+      "grade": "5",
+      "area": {
+        "ko": "서울 동대문",
+        "en": "Dongdaemun, Seoul"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [],
+      "note": {
+        "ko": "",
+        "en": ""
+      },
+      "nights": 0
+    }
+  ],
+  "meals": {
+    "special": []
+  }
+},
+  /* MTA-RU-LT6 */
+  "MTA-RU-LT6": {
+  "hotelGrade": {
+    "ko": "4성",
+    "en": "4-star"
+  },
+  "points": [
+    {
+      "ko": "경복궁 · 북촌 · 인사동",
+      "en": "Gyeongbokgung, Bukchon and Insadong"
+    },
+    {
+      "ko": "서울스카이 · 남이섬 · 아침고요",
+      "en": "Seoul Sky, Nami Island and the Garden"
+    },
+    {
+      "ko": "자유 일정으로 여유 있게",
+      "en": "Free days at your own pace"
+    },
+    {
+      "ko": "3성·4성·5성 호텔 선택",
+      "en": "3-, 4- or 5-star hotels"
+    }
+  ],
+  "days": [
+    {
+      "n": 1,
+      "title": {
+        "ko": "인천 → 서울",
+        "en": "Incheon → Seoul"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "",
+          "text": {
+            "ko": "인천국제공항 도착 · 가이드 미팅(수하물 벨트 앞 게이트, 명패 수령) · 호텔 이동",
+            "en": "Arrive Incheon, meet the guide at the gate past baggage claim (name board) and transfer to the hotel"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "호텔 체크인 (15:00 이후) · 휴식",
+            "en": "Hotel check-in from 15:00 and rest"
+          }
+        }
+      ],
+      "meals": {
+        "b": "",
+        "l": "",
+        "d": ""
+      },
+      "stay": {
+        "name": {
+          "ko": "이비스 스타일 용산 (4성) 또는 동급",
+          "en": "Ibis Styles Yongsan (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 용산",
+          "en": "Yongsan, Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 2,
+      "title": {
+        "ko": "서울 — 광화문·경복궁·북촌·인사동·명동",
+        "en": "Seoul — Gwanghwamun, Gyeongbokgung, Bukchon, Insadong, Myeongdong"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "09:00 호텔 로비에서 가이드 미팅 · 관광 시작",
+            "en": "09:00 meet the guide in the lobby"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "광화문 광장 — 대한민국의 심장, 세종대왕·이순신 장군 동상",
+            "en": "Gwanghwamun Square — statues of King Sejong and Admiral Yi"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "경복궁 — 5대 궁궐 중 가장 큰 궁, 수문장 교대식과 한복 촬영",
+            "en": "Gyeongbokgung — the largest of the five palaces, guard-changing ceremony and hanbok photos"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "북촌한옥마을 — 기와집 골목과 서울 전망",
+            "en": "Bukchon hanok village — tiled-roof lanes and city views"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "인사동 — 70여 고미술·공예 상점과 기념품 거리",
+            "en": "Insadong — some 70 antique and craft shops"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "명동 쇼핑거리 — 의류·화장품·길거리 음식",
+            "en": "Myeongdong — fashion, cosmetics and street food"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "난타 공연 — 주방기구를 악기로 쓰는 비언어 넌버벌 공연(선택)",
+            "en": "Nanta show — a nonverbal kitchen-percussion performance (optional)"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": "",
+        "d": ""
+      },
+      "stay": {
+        "name": {
+          "ko": "이비스 스타일 용산 (4성) 또는 동급",
+          "en": "Ibis Styles Yongsan (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 용산",
+          "en": "Yongsan, Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 3,
+      "title": {
+        "ko": "서울 — 서울스카이·남이섬·아침고요",
+        "en": "Seoul — Seoul Sky, Nami, Garden"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "09:00 호텔 로비에서 가이드 미팅 · 관광 시작",
+            "en": "09:00 meet the guide in the lobby"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "서울스카이 전망대 — 롯데월드타워 117~123층, 서울 전경",
+            "en": "Seoul Sky — floors 117–123 of Lotte World Tower"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "남이섬 — 메타세쿼이아 길, 자전거와 유람선",
+            "en": "Nami Island — metasequoia lane, bikes and ferry"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "아침고요수목원 — 사계절 정원과 전망",
+            "en": "The Garden of Morning Calm — seasonal gardens"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "현지식"
+        },
+        "d": ""
+      },
+      "stay": {
+        "name": {
+          "ko": "이비스 스타일 용산 (4성) 또는 동급",
+          "en": "Ibis Styles Yongsan (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 용산",
+          "en": "Yongsan, Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 4,
+      "title": {
+        "ko": "자유 일정",
+        "en": "Free day"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "",
+          "text": {
+            "ko": "자유 일정 — 호텔에서 휴식 또는 개별 관광",
+            "en": "Free day — rest or explore on your own"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": "",
+        "d": ""
+      },
+      "stay": {
+        "name": {
+          "ko": "이비스 스타일 용산 (4성) 또는 동급",
+          "en": "Ibis Styles Yongsan (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 용산",
+          "en": "Yongsan, Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 5,
+      "title": {
+        "ko": "자유 일정",
+        "en": "Free day"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "",
+          "text": {
+            "ko": "자유 일정 — 호텔에서 휴식 또는 개별 관광",
+            "en": "Free day — rest or explore on your own"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": "",
+        "d": ""
+      },
+      "stay": {
+        "name": {
+          "ko": "이비스 스타일 용산 (4성) 또는 동급",
+          "en": "Ibis Styles Yongsan (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 용산",
+          "en": "Yongsan, Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 6,
+      "title": {
+        "ko": "서울 → 인천 출국",
+        "en": "Seoul → Incheon departure"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "",
+          "text": {
+            "ko": "호텔 조식 · 체크아웃 · 가이드 미팅 후 공항 이동 · 출국 수속",
+            "en": "Breakfast, check-out, transfer to the airport for departure"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": "",
+        "d": ""
+      },
+      "stay": null,
+      "move": ""
+    }
+  ],
+  "hotels": [
+    {
+      "name": {
+        "ko": "이비스 스타일 강남 (3성) 또는 동급",
+        "en": "Ibis Styles Gangnam (3-star) or similar"
+      },
+      "grade": "3",
+      "area": {
+        "ko": "서울 강남",
+        "en": "Gangnam, Seoul"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [],
+      "note": {
+        "ko": "",
+        "en": ""
+      },
+      "nights": 0
+    },
+    {
+      "name": {
+        "ko": "이비스 스타일 용산 (4성) 또는 동급",
+        "en": "Ibis Styles Yongsan (4-star) or similar"
+      },
+      "grade": "4",
+      "area": {
+        "ko": "서울 용산",
+        "en": "Yongsan, Seoul"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [],
+      "note": {
+        "ko": "",
+        "en": ""
+      },
+      "nights": 0
+    },
+    {
+      "name": {
+        "ko": "노보텔 앰배서더 동대문 (5성) 또는 동급",
+        "en": "Novotel Ambassador Dongdaemun (5-star) or similar"
+      },
+      "grade": "5",
+      "area": {
+        "ko": "서울 동대문",
+        "en": "Dongdaemun, Seoul"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [],
+      "note": {
+        "ko": "",
+        "en": ""
+      },
+      "nights": 0
+    }
+  ],
+  "meals": {
+    "special": []
+  }
+},
+  /* MTA-RU-LT7 */
+  "MTA-RU-LT7": {
+  "hotelGrade": {
+    "ko": "4성",
+    "en": "4-star"
+  },
+  "points": [
+    {
+      "ko": "경복궁 · 북촌 · 인사동",
+      "en": "Gyeongbokgung, Bukchon and Insadong"
+    },
+    {
+      "ko": "서울스카이 · 남이섬 · 아침고요",
+      "en": "Seoul Sky, Nami Island and the Garden"
+    },
+    {
+      "ko": "자유 일정으로 여유 있게",
+      "en": "Free days at your own pace"
+    },
+    {
+      "ko": "3성·4성·5성 호텔 선택",
+      "en": "3-, 4- or 5-star hotels"
+    }
+  ],
+  "days": [
+    {
+      "n": 1,
+      "title": {
+        "ko": "인천 → 서울",
+        "en": "Incheon → Seoul"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "",
+          "text": {
+            "ko": "인천국제공항 도착 · 가이드 미팅(수하물 벨트 앞 게이트, 명패 수령) · 호텔 이동",
+            "en": "Arrive Incheon, meet the guide at the gate past baggage claim (name board) and transfer to the hotel"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "호텔 체크인 (15:00 이후) · 휴식",
+            "en": "Hotel check-in from 15:00 and rest"
+          }
+        }
+      ],
+      "meals": {
+        "b": "",
+        "l": "",
+        "d": ""
+      },
+      "stay": {
+        "name": {
+          "ko": "이비스 스타일 용산 (4성) 또는 동급",
+          "en": "Ibis Styles Yongsan (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 용산",
+          "en": "Yongsan, Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 2,
+      "title": {
+        "ko": "서울 — 광화문·경복궁·북촌·인사동·명동",
+        "en": "Seoul — Gwanghwamun, Gyeongbokgung, Bukchon, Insadong, Myeongdong"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "09:00 호텔 로비에서 가이드 미팅 · 관광 시작",
+            "en": "09:00 meet the guide in the lobby"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "광화문 광장 — 대한민국의 심장, 세종대왕·이순신 장군 동상",
+            "en": "Gwanghwamun Square — statues of King Sejong and Admiral Yi"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "경복궁 — 5대 궁궐 중 가장 큰 궁, 수문장 교대식과 한복 촬영",
+            "en": "Gyeongbokgung — the largest of the five palaces, guard-changing ceremony and hanbok photos"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "북촌한옥마을 — 기와집 골목과 서울 전망",
+            "en": "Bukchon hanok village — tiled-roof lanes and city views"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "인사동 — 70여 고미술·공예 상점과 기념품 거리",
+            "en": "Insadong — some 70 antique and craft shops"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "명동 쇼핑거리 — 의류·화장품·길거리 음식",
+            "en": "Myeongdong — fashion, cosmetics and street food"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "난타 공연 — 주방기구를 악기로 쓰는 비언어 넌버벌 공연(선택)",
+            "en": "Nanta show — a nonverbal kitchen-percussion performance (optional)"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": "",
+        "d": ""
+      },
+      "stay": {
+        "name": {
+          "ko": "이비스 스타일 용산 (4성) 또는 동급",
+          "en": "Ibis Styles Yongsan (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 용산",
+          "en": "Yongsan, Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 3,
+      "title": {
+        "ko": "서울 — 서울스카이·남이섬·아침고요",
+        "en": "Seoul — Seoul Sky, Nami, Garden"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "09:00 호텔 로비에서 가이드 미팅 · 관광 시작",
+            "en": "09:00 meet the guide in the lobby"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "서울스카이 전망대 — 롯데월드타워 117~123층, 서울 전경",
+            "en": "Seoul Sky — floors 117–123 of Lotte World Tower"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "남이섬 — 메타세쿼이아 길, 자전거와 유람선",
+            "en": "Nami Island — metasequoia lane, bikes and ferry"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "아침고요수목원 — 사계절 정원과 전망",
+            "en": "The Garden of Morning Calm — seasonal gardens"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "현지식"
+        },
+        "d": ""
+      },
+      "stay": {
+        "name": {
+          "ko": "이비스 스타일 용산 (4성) 또는 동급",
+          "en": "Ibis Styles Yongsan (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 용산",
+          "en": "Yongsan, Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 4,
+      "title": {
+        "ko": "자유 일정",
+        "en": "Free day"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "",
+          "text": {
+            "ko": "자유 일정 — 호텔에서 휴식 또는 개별 관광",
+            "en": "Free day — rest or explore on your own"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": "",
+        "d": ""
+      },
+      "stay": {
+        "name": {
+          "ko": "이비스 스타일 용산 (4성) 또는 동급",
+          "en": "Ibis Styles Yongsan (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 용산",
+          "en": "Yongsan, Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 5,
+      "title": {
+        "ko": "자유 일정",
+        "en": "Free day"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "",
+          "text": {
+            "ko": "자유 일정 — 호텔에서 휴식 또는 개별 관광",
+            "en": "Free day — rest or explore on your own"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": "",
+        "d": ""
+      },
+      "stay": {
+        "name": {
+          "ko": "이비스 스타일 용산 (4성) 또는 동급",
+          "en": "Ibis Styles Yongsan (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 용산",
+          "en": "Yongsan, Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 6,
+      "title": {
+        "ko": "자유 일정",
+        "en": "Free day"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "",
+          "text": {
+            "ko": "자유 일정 — 호텔에서 휴식 또는 개별 관광",
+            "en": "Free day — rest or explore on your own"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": "",
+        "d": ""
+      },
+      "stay": {
+        "name": {
+          "ko": "이비스 스타일 용산 (4성) 또는 동급",
+          "en": "Ibis Styles Yongsan (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 용산",
+          "en": "Yongsan, Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 7,
+      "title": {
+        "ko": "서울 → 인천 출국",
+        "en": "Seoul → Incheon departure"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "",
+          "text": {
+            "ko": "호텔 조식 · 체크아웃 · 가이드 미팅 후 공항 이동 · 출국 수속",
+            "en": "Breakfast, check-out, transfer to the airport for departure"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": "",
+        "d": ""
+      },
+      "stay": null,
+      "move": ""
+    }
+  ],
+  "hotels": [
+    {
+      "name": {
+        "ko": "이비스 스타일 강남 (3성) 또는 동급",
+        "en": "Ibis Styles Gangnam (3-star) or similar"
+      },
+      "grade": "3",
+      "area": {
+        "ko": "서울 강남",
+        "en": "Gangnam, Seoul"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [],
+      "note": {
+        "ko": "",
+        "en": ""
+      },
+      "nights": 0
+    },
+    {
+      "name": {
+        "ko": "이비스 스타일 용산 (4성) 또는 동급",
+        "en": "Ibis Styles Yongsan (4-star) or similar"
+      },
+      "grade": "4",
+      "area": {
+        "ko": "서울 용산",
+        "en": "Yongsan, Seoul"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [],
+      "note": {
+        "ko": "",
+        "en": ""
+      },
+      "nights": 0
+    },
+    {
+      "name": {
+        "ko": "노보텔 앰배서더 동대문 (5성) 또는 동급",
+        "en": "Novotel Ambassador Dongdaemun (5-star) or similar"
+      },
+      "grade": "5",
+      "area": {
+        "ko": "서울 동대문",
+        "en": "Dongdaemun, Seoul"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [],
+      "note": {
+        "ko": "",
+        "en": ""
+      },
+      "nights": 0
+    }
+  ],
+  "meals": {
+    "special": []
+  }
+},
+  /* MTA-RU-KPOP7 */
+  "MTA-RU-KPOP7": {
+  "hotelGrade": {
+    "ko": "4성",
+    "en": "4-star"
+  },
+  "points": [
+    {
+      "ko": "My Seoul Shop 캐릭터 굿즈 · 경복궁",
+      "en": "My Seoul Shop goods and Gyeongbokgung"
+    },
+    {
+      "ko": "청담대교 · K-POP 스퀘어 대형 스크린",
+      "en": "Cheongdam bridge and the K-POP Square screen"
+    },
+    {
+      "ko": "강남 K-스타로드 · COEX",
+      "en": "Gangnam K-Star Road and COEX"
+    },
+    {
+      "ko": "홍대 · 트릭아이 · K-팝 댄스",
+      "en": "Hongdae, Trick Eye and a K-pop dance class"
+    },
+    {
+      "ko": "에버랜드 · 민속촌 · 기흥 아울렛",
+      "en": "Everland, folk village and outlet"
+    }
+  ],
+  "days": [
+    {
+      "n": 1,
+      "title": {
+        "ko": "인천 → 서울",
+        "en": "Incheon → Seoul"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "",
+          "text": {
+            "ko": "인천국제공항 도착 · 가이드 미팅(수하물 벨트 앞 게이트, 명패 수령) · 호텔 이동",
+            "en": "Arrive Incheon, meet the guide at the gate past baggage claim (name board) and transfer to the hotel"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "호텔 체크인 (15:00 이후) · 휴식",
+            "en": "Hotel check-in from 15:00 and rest"
+          }
+        }
+      ],
+      "meals": {
+        "b": "",
+        "l": "",
+        "d": ""
+      },
+      "stay": {
+        "name": {
+          "ko": "이비스 스타일 용산 (4성) 또는 동급",
+          "en": "Ibis Styles Yongsan (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 용산",
+          "en": "Yongsan, Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 2,
+      "title": {
+        "ko": "서울 — 광화문·경복궁·북촌·남산타워·명동",
+        "en": "Seoul — Gwanghwamun, Gyeongbokgung, Bukchon, N Seoul Tower, Myeongdong"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "09:00 호텔 로비에서 가이드 미팅 · 관광 시작",
+            "en": "09:00 meet the guide in the lobby"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "광화문 광장 — 대한민국의 심장, 세종대왕·이순신 장군 동상",
+            "en": "Gwanghwamun Square — statues of King Sejong and Admiral Yi"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "My Seoul Shop — 「케이팝 데몬 헌터스」 캐릭터 굿즈 (월요일 휴무)",
+            "en": "My Seoul Shop — K-pop Demon Hunters character goods (closed Mondays)"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "경복궁 — 5대 궁궐 중 가장 큰 궁, 수문장 교대식과 한복 촬영",
+            "en": "Gyeongbokgung — the largest of the five palaces, guard-changing ceremony and hanbok photos"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "북촌한옥마을 — 기와집 골목과 서울 전망",
+            "en": "Bukchon hanok village — tiled-roof lanes and city views"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "인사동 — 70여 고미술·공예 상점과 기념품 거리",
+            "en": "Insadong — some 70 antique and craft shops"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "남산서울타워 — 케이블카로 오르는 서울 전망(전망대 입장 별도)",
+            "en": "N Seoul Tower by cable car (observatory ticket extra)"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "명동 쇼핑거리 — 의류·화장품·길거리 음식",
+            "en": "Myeongdong — fashion, cosmetics and street food"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "캘리그라피 클래스 — 에코백·머그·도장·부채 만들기(선택)",
+            "en": "Calligraphy class on an eco bag, mug, seal or fan (optional)"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "난타 공연 — 주방기구를 악기로 쓰는 비언어 넌버벌 공연(선택)",
+            "en": "Nanta show — a nonverbal kitchen-percussion performance (optional)"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": "",
+        "d": ""
+      },
+      "stay": {
+        "name": {
+          "ko": "이비스 스타일 용산 (4성) 또는 동급",
+          "en": "Ibis Styles Yongsan (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 용산",
+          "en": "Yongsan, Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 3,
+      "title": {
+        "ko": "서울 — 서울스카이·청담대교·강남·COEX",
+        "en": "Seoul — Seoul Sky, Cheongdam bridge, Gangnam, COEX"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "09:00 호텔 로비에서 가이드 미팅 · 관광 시작",
+            "en": "09:00 meet the guide in the lobby"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "서울스카이 전망대 — 롯데월드타워 117~123층, 서울 전경",
+            "en": "Seoul Sky — floors 117–123 of Lotte World Tower"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "올림픽대로·잠실 · 청담대교 — 작품 속 전투 장면의 무대",
+            "en": "Olympic-daero, Jamsil and Cheongdam bridge — the battle scene location"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "삼성역 K-POP 스퀘어 — 대형 스크린",
+            "en": "K-POP Square at Samseong station — the giant screen"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "강남 K-스타로드 — K-팝 기획사와 아이돌 곰돌이 조형물",
+            "en": "Gangnam K-Star Road — agency neighbourhood and idol bear statues"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "강남스타일 조형물 — COEX 앞 금색 손 조형물",
+            "en": "The Gangnam Style monument by COEX"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "COEX — 별마당 도서관과 K-팝 굿즈숍",
+            "en": "COEX — Starfield Library and K-pop goods"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "롯데월드 아쿠아리움 — 650종 5만5천 마리 해양생물",
+            "en": "Lotte World Aquarium — 55,000 creatures of 650 species"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "현지식"
+        },
+        "d": ""
+      },
+      "stay": {
+        "name": {
+          "ko": "이비스 스타일 용산 (4성) 또는 동급",
+          "en": "Ibis Styles Yongsan (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 용산",
+          "en": "Yongsan, Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 4,
+      "title": {
+        "ko": "서울 — 홍대·트릭아이·낙산·DDP·K-팝 댄스",
+        "en": "Seoul — Hongdae, Trick Eye, Naksan, DDP, K-pop dance"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "09:00 호텔 로비에서 가이드 미팅 · 관광 시작",
+            "en": "09:00 meet the guide in the lobby"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "홍대 — 인디 음악과 거리 공연의 젊은 거리",
+            "en": "Hongdae — indie music and busking streets"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "트릭아이 뮤지엄 — 3D 착시 체험관",
+            "en": "Trick Eye Museum — 3D illusion gallery"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "전통한의학센터 — 약초 족욕과 한방 체험",
+            "en": "Traditional medicine centre — herbal foot bath"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "낙산공원 — 성곽길과 서울 야경",
+            "en": "Naksan park — city-wall walk and night views"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "동대문디자인플라자(DDP) — 자하 하디드의 곡면 건축과 야경",
+            "en": "Dongdaemun Design Plaza — Zaha Hadid’s curved landmark at night"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "K-팝 댄스 클래스 — 아이돌 안무 배우기",
+            "en": "K-pop dance class — learn an idol routine"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "현지식"
+        },
+        "d": ""
+      },
+      "stay": {
+        "name": {
+          "ko": "이비스 스타일 용산 (4성) 또는 동급",
+          "en": "Ibis Styles Yongsan (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 용산",
+          "en": "Yongsan, Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 5,
+      "title": {
+        "ko": "광명 동굴 · 수원화성",
+        "en": "Gwangmyeong cave and Suwon Hwaseong"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "09:00 호텔 로비에서 가이드 미팅 · 관광 시작",
+            "en": "09:00 meet the guide in the lobby"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "광명 동굴 — 폐금광을 재단장한 동굴 테마파크",
+            "en": "Gwangmyeong cave — a converted gold mine"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "수원화성 (유네스코) — 화성행궁과 성곽 산책",
+            "en": "Suwon Hwaseong (UNESCO) — Hwaseong Haenggung and the walls"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "수원 통닭거리 — 통닭과 닭곰탕",
+            "en": "Suwon chicken street — fried chicken and soup"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": {
+          "ko": "수원 통닭",
+          "en": "수원 통닭"
+        },
+        "d": ""
+      },
+      "stay": {
+        "name": {
+          "ko": "이비스 스타일 용산 (4성) 또는 동급",
+          "en": "Ibis Styles Yongsan (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 용산",
+          "en": "Yongsan, Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 6,
+      "title": {
+        "ko": "에버랜드 · 민속촌 · 기흥 아울렛",
+        "en": "Everland, folk village and Gicheon outlet"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "09:00 호텔 로비에서 가이드 미팅 · 관광 시작",
+            "en": "09:00 meet the guide in the lobby"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "에버랜드 — T-Express 등 40여 기구와 파크 (자유이용)",
+            "en": "Everland — T-Express and 40 rides, day pass"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "용인 한국민속촌 — 조선시대 마을과 전통 공연",
+            "en": "Korean Folk Village in Yongin — a Joseon village"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "기흥 프리미엄 아울렛 — 100여 브랜드 할인 쇼핑",
+            "en": "Gicheon Premium Outlet — over 100 brands"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": "",
+        "d": ""
+      },
+      "stay": {
+        "name": {
+          "ko": "이비스 스타일 용산 (4성) 또는 동급",
+          "en": "Ibis Styles Yongsan (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 용산",
+          "en": "Yongsan, Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 7,
+      "title": {
+        "ko": "서울 → 인천 출국",
+        "en": "Seoul → Incheon departure"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "",
+          "text": {
+            "ko": "호텔 조식 · 체크아웃 · 가이드 미팅 후 공항 이동 · 출국 수속",
+            "en": "Breakfast, check-out, transfer to the airport for departure"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": "",
+        "d": ""
+      },
+      "stay": null,
+      "move": ""
+    }
+  ],
+  "hotels": [
+    {
+      "name": {
+        "ko": "이비스 스타일 강남 (3성) 또는 동급",
+        "en": "Ibis Styles Gangnam (3-star) or similar"
+      },
+      "grade": "3",
+      "area": {
+        "ko": "서울 강남",
+        "en": "Gangnam, Seoul"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [],
+      "note": {
+        "ko": "",
+        "en": ""
+      },
+      "nights": 0
+    },
+    {
+      "name": {
+        "ko": "이비스 스타일 용산 (4성) 또는 동급",
+        "en": "Ibis Styles Yongsan (4-star) or similar"
+      },
+      "grade": "4",
+      "area": {
+        "ko": "서울 용산",
+        "en": "Yongsan, Seoul"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [],
+      "note": {
+        "ko": "",
+        "en": ""
+      },
+      "nights": 0
+    },
+    {
+      "name": {
+        "ko": "노보텔 앰배서더 동대문 (5성) 또는 동급",
+        "en": "Novotel Ambassador Dongdaemun (5-star) or similar"
+      },
+      "grade": "5",
+      "area": {
+        "ko": "서울 동대문",
+        "en": "Dongdaemun, Seoul"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [],
+      "note": {
+        "ko": "",
+        "en": ""
+      },
+      "nights": 0
+    }
+  ],
+  "meals": {
+    "special": []
+  }
+},
+  /* MTA-RU-KCUL7 */
+  "MTA-RU-KCUL7": {
+  "hotelGrade": {
+    "ko": "4성",
+    "en": "4-star"
+  },
+  "points": [
+    {
+      "ko": "한국어 수업 · 한식 쿠킹 클래스",
+      "en": "Korean-language and cooking classes"
+    },
+    {
+      "ko": "드로잉 · 캘리그라피 클래스",
+      "en": "Drawing and calligraphy classes"
+    },
+    {
+      "ko": "HiKR Ground · 서울스카이",
+      "en": "HiKR Ground and Seoul Sky"
+    },
+    {
+      "ko": "K-팝 댄스 · 난타 공연",
+      "en": "K-pop dance class and Nanta"
+    },
+    {
+      "ko": "에버랜드 · 민속촌",
+      "en": "Everland and the folk village"
+    }
+  ],
+  "days": [
+    {
+      "n": 1,
+      "title": {
+        "ko": "인천 → 서울",
+        "en": "Incheon → Seoul"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "",
+          "text": {
+            "ko": "인천국제공항 도착 · 가이드 미팅(수하물 벨트 앞 게이트, 명패 수령) · 호텔 이동",
+            "en": "Arrive Incheon, meet the guide at the gate past baggage claim (name board) and transfer to the hotel"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "호텔 체크인 (15:00 이후) · 휴식",
+            "en": "Hotel check-in from 15:00 and rest"
+          }
+        }
+      ],
+      "meals": {
+        "b": "",
+        "l": "",
+        "d": ""
+      },
+      "stay": {
+        "name": {
+          "ko": "이비스 스타일 용산 (4성) 또는 동급",
+          "en": "Ibis Styles Yongsan (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 용산",
+          "en": "Yongsan, Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 2,
+      "title": {
+        "ko": "서울 — 한국어 수업·쿠킹 클래스·경복궁",
+        "en": "Seoul — Korean class, cooking class and Gyeongbokgung"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "09:00 호텔 로비에서 가이드 미팅 · 관광 시작",
+            "en": "09:00 meet the guide in the lobby"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "한국어 기초 수업 — 인사·주문·여행 표현",
+            "en": "Basic Korean class — greetings, ordering, travel phrases"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "한식 쿠킹 클래스 — 대표 한식 한 가지 직접 만들기",
+            "en": "Cooking class — make a classic Korean dish"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "광화문 광장 — 대한민국의 심장, 세종대왕·이순신 장군 동상",
+            "en": "Gwanghwamun Square — statues of King Sejong and Admiral Yi"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "My Seoul Shop — 「케이팝 데몬 헌터스」 굿즈 (월 휴무)",
+            "en": "My Seoul Shop — animation goods (closed Mondays)"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "경복궁 — 5대 궁궐 중 가장 큰 궁, 수문장 교대식과 한복 촬영",
+            "en": "Gyeongbokgung — the largest of the five palaces, guard-changing ceremony and hanbok photos"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "북촌한옥마을 — 기와집 골목과 서울 전망",
+            "en": "Bukchon hanok village — tiled-roof lanes and city views"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "HiKR Ground — 한국 관광 홍보관, K-팝 스튜디오 체험",
+            "en": "HiKR Ground — the K-tourism interactive centre with a K-pop studio"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": {
+          "ko": "쿠킹 클래스",
+          "en": "쿠킹 클래스"
+        },
+        "d": ""
+      },
+      "stay": {
+        "name": {
+          "ko": "이비스 스타일 용산 (4성) 또는 동급",
+          "en": "Ibis Styles Yongsan (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 용산",
+          "en": "Yongsan, Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 3,
+      "title": {
+        "ko": "서울 — 드로잉 클래스·서울스카이·강남",
+        "en": "Seoul — drawing class, Seoul Sky and Gangnam"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "09:00 호텔 로비에서 가이드 미팅 · 관광 시작",
+            "en": "09:00 meet the guide in the lobby"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "드로잉 클래스 — 작품 속 장면에서 영감을 받아 그리기",
+            "en": "Drawing class inspired by scenes from the animation"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "서울스카이 전망대 — 롯데월드타워 117~123층, 서울 전경",
+            "en": "Seoul Sky — floors 117–123 of Lotte World Tower"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "강남 K-스타로드 — K-팝 기획사와 아이돌 곰돌이 조형물",
+            "en": "Gangnam K-Star Road — agency neighbourhood and idol bear statues"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "강남스타일 조형물 — COEX 앞 금색 손 조형물",
+            "en": "The Gangnam Style monument by COEX"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "COEX — 별마당 도서관과 K-팝 굿즈숍",
+            "en": "COEX — Starfield Library and K-pop goods"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "롯데월드 아쿠아리움 — 650종 5만5천 마리 해양생물",
+            "en": "Lotte World Aquarium — 55,000 creatures of 650 species"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "현지식"
+        },
+        "d": ""
+      },
+      "stay": {
+        "name": {
+          "ko": "이비스 스타일 용산 (4성) 또는 동급",
+          "en": "Ibis Styles Yongsan (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 용산",
+          "en": "Yongsan, Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 4,
+      "title": {
+        "ko": "서울 — 인사동 캘리그라피·남산타워·난타",
+        "en": "Seoul — calligraphy in Insadong, N Seoul Tower, Nanta"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "09:00 호텔 로비에서 가이드 미팅 · 관광 시작",
+            "en": "09:00 meet the guide in the lobby"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "인사동 — 70여 고미술·공예 상점과 기념품 거리",
+            "en": "Insadong — some 70 antique and craft shops"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "캘리그라피 클래스 — 에코백·머그·도장·부채 중 1종 만들기 (그룹 동일)",
+            "en": "Calligraphy class — eco bag, mug, seal or fan (one for the group)"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "남산서울타워 — 케이블카로 오르는 서울 전망(전망대 입장 별도)",
+            "en": "N Seoul Tower by cable car (observatory ticket extra)"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "명동 쇼핑거리 — 의류·화장품·길거리 음식",
+            "en": "Myeongdong — fashion, cosmetics and street food"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "난타 공연 — 주방기구를 악기로 쓰는 비언어 넌버벌 공연(선택)",
+            "en": "Nanta show — a nonverbal kitchen-percussion performance (optional)"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "현지식"
+        },
+        "d": ""
+      },
+      "stay": {
+        "name": {
+          "ko": "이비스 스타일 용산 (4성) 또는 동급",
+          "en": "Ibis Styles Yongsan (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 용산",
+          "en": "Yongsan, Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 5,
+      "title": {
+        "ko": "서울 — 홍대·한의학센터·시장·K-팝 댄스",
+        "en": "Seoul — Hongdae, medicine centre, market, K-pop dance"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "09:00 호텔 로비에서 가이드 미팅 · 관광 시작",
+            "en": "09:00 meet the guide in the lobby"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "홍대 — 인디 음악과 거리 공연의 젊은 거리",
+            "en": "Hongdae — indie music and busking streets"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "트릭아이 뮤지엄 — 3D 착시 체험관",
+            "en": "Trick Eye Museum — 3D illusion gallery"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "전통한의학센터 — 약초 족욕과 한방 체험",
+            "en": "Traditional medicine centre — herbal foot bath"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "전통시장 — 광장시장의 빈대떡·마약김밥·육회",
+            "en": "Gwangjang market — bindaetteok, gimbap and raw beef"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "K-팝 댄스 클래스 — 아이돌 안무 배우기",
+            "en": "K-pop dance class — learn an idol routine"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "현지식"
+        },
+        "d": ""
+      },
+      "stay": {
+        "name": {
+          "ko": "이비스 스타일 용산 (4성) 또는 동급",
+          "en": "Ibis Styles Yongsan (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 용산",
+          "en": "Yongsan, Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 6,
+      "title": {
+        "ko": "에버랜드 · 민속촌 · 기흥 아울렛",
+        "en": "Everland, folk village and Gicheon outlet"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "09:00 호텔 로비에서 가이드 미팅 · 관광 시작",
+            "en": "09:00 meet the guide in the lobby"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "에버랜드 — T-Express 등 40여 기구와 파크 (자유이용)",
+            "en": "Everland — T-Express and 40 rides, day pass"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "용인 한국민속촌 — 조선시대 마을과 전통 공연",
+            "en": "Korean Folk Village in Yongin — a Joseon village"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "기흥 프리미엄 아울렛 — 100여 브랜드 할인 쇼핑",
+            "en": "Gicheon Premium Outlet — over 100 brands"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": "",
+        "d": ""
+      },
+      "stay": {
+        "name": {
+          "ko": "이비스 스타일 용산 (4성) 또는 동급",
+          "en": "Ibis Styles Yongsan (4-star) or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "서울 용산",
+          "en": "Yongsan, Seoul"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 7,
+      "title": {
+        "ko": "서울 → 인천 출국",
+        "en": "Seoul → Incheon departure"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "",
+          "text": {
+            "ko": "호텔 조식 · 체크아웃 · 가이드 미팅 후 공항 이동 · 출국 수속",
+            "en": "Breakfast, check-out, transfer to the airport for departure"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "조식 (호텔)",
+          "en": "조식 (호텔)"
+        },
+        "l": "",
+        "d": ""
+      },
+      "stay": null,
+      "move": ""
+    }
+  ],
+  "hotels": [
+    {
+      "name": {
+        "ko": "이비스 스타일 강남 (3성) 또는 동급",
+        "en": "Ibis Styles Gangnam (3-star) or similar"
+      },
+      "grade": "3",
+      "area": {
+        "ko": "서울 강남",
+        "en": "Gangnam, Seoul"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [],
+      "note": {
+        "ko": "",
+        "en": ""
+      },
+      "nights": 0
+    },
+    {
+      "name": {
+        "ko": "이비스 스타일 용산 (4성) 또는 동급",
+        "en": "Ibis Styles Yongsan (4-star) or similar"
+      },
+      "grade": "4",
+      "area": {
+        "ko": "서울 용산",
+        "en": "Yongsan, Seoul"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [],
+      "note": {
+        "ko": "",
+        "en": ""
+      },
+      "nights": 0
+    },
+    {
+      "name": {
+        "ko": "노보텔 앰배서더 동대문 (5성) 또는 동급",
+        "en": "Novotel Ambassador Dongdaemun (5-star) or similar"
+      },
+      "grade": "5",
+      "area": {
+        "ko": "서울 동대문",
+        "en": "Dongdaemun, Seoul"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [],
+      "note": {
+        "ko": "",
+        "en": ""
+      },
+      "nights": 0
+    }
+  ],
+  "meals": {
+    "special": []
+  }
+},
+  /* MTA-WD-CAU10 */
+  "MTA-WD-CAU10": {
+  "hotelGrade": {
+    "ko": "4성",
+    "en": "4-star"
+  },
+  "points": [
+    {
+      "ko": "아라랏산 조망 · 코르비랍 수도원",
+      "en": "Mount Ararat view & Khor Virap"
+    },
+    {
+      "ko": "세계 최초의 대성당 예치미아진 (유네스코)",
+      "en": "Etchmiadzin, the first cathedral (UNESCO)"
+    },
+    {
+      "ko": "게하르드 동굴 수도원 · 가르니 신전 · 주상절리",
+      "en": "Geghard cave monastery, Garni temple, basalt columns"
+    },
+    {
+      "ko": "카즈베기 게르게티 성삼위일체 수도원 (4WD)",
+      "en": "Gergeti Trinity church at Kazbegi (4WD)"
+    },
+    {
+      "ko": "시그나기 · 카헤티 와인너리 시음",
+      "en": "Sighnaghi & Kakheti wine tasting"
+    },
+    {
+      "ko": "쉐키 캐러밴사라이 · 고부스탄 암각화 · 머드볼케이노",
+      "en": "Sheki caravanserai · Gobustan rock art · mud volcanoes"
+    }
+  ],
+  "days": [
+    {
+      "n": 1,
+      "title": {
+        "ko": "인천 → 모스크바 → 예레반",
+        "en": "Incheon → Moscow → Yerevan"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "10:30",
+          "text": {
+            "ko": "인천국제공항 3층 집결 · 출국 수속",
+            "en": "Meet on level 3 at Incheon airport for check-in"
+          }
+        },
+        {
+          "t": "13:10",
+          "text": {
+            "ko": "SU251 인천 출발 — 약 9시간 25분",
+            "en": "SU251 departs Incheon — about 9 h 25 min"
+          }
+        },
+        {
+          "t": "16:25",
+          "text": {
+            "ko": "모스크바 공항 도착 · 환승",
+            "en": "Arrive Moscow, transfer"
+          }
+        },
+        {
+          "t": "20:40",
+          "text": {
+            "ko": "SU1868 모스크바 출발 — 약 2시간 50분",
+            "en": "SU1868 departs Moscow — about 2 h 50 min"
+          }
+        },
+        {
+          "t": "00:30",
+          "text": {
+            "ko": "예레반 국제공항 도착(다음 날) · 가이드 미팅 · 호텔 이동",
+            "en": "Arrive Yerevan after midnight, meet the guide, transfer to the hotel"
+          }
+        }
+      ],
+      "meals": {
+        "b": "",
+        "l": {
+          "ko": "기내식",
+          "en": "In-flight"
+        },
+        "d": {
+          "ko": "기내식",
+          "en": "In-flight"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "ANI GRAND 또는 동급",
+          "en": "ANI GRAND or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "예레반 시내",
+          "en": "Central Yerevan"
+        }
+      },
+      "move": "SU251 / SU1868"
+    },
+    {
+      "n": 2,
+      "title": {
+        "ko": "예레반 — 아라랏 · 코르비랍 · 예치미아진 · 즈바르노츠",
+        "en": "Yerevan — Ararat, Khor Virap, Etchmiadzin, Zvartnots"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "08:30",
+          "text": {
+            "ko": "호텔 조식 후 아라랏 평원으로 이동 (약 1시간)",
+            "en": "Breakfast, then drive to the Ararat plain (1 hour)"
+          }
+        },
+        {
+          "t": "09:30",
+          "text": {
+            "ko": "코르비랍 수도원 — 노아의 방주가 머물렀다는 아라랏산 조망",
+            "en": "Khor Virap monastery with the view of Mount Ararat"
+          }
+        },
+        {
+          "t": "11:00",
+          "text": {
+            "ko": "예치미아진 대성당 · 성물관 (유네스코)",
+            "en": "Etchmiadzin Cathedral and its treasury (UNESCO)"
+          }
+        },
+        {
+          "t": "12:30",
+          "text": {
+            "ko": "중식 — 현지식",
+            "en": "Lunch — local dishes"
+          }
+        },
+        {
+          "t": "13:40",
+          "text": {
+            "ko": "즈바르노츠 고대유적 (유네스코)",
+            "en": "Zvartnots cathedral ruins (UNESCO)"
+          }
+        },
+        {
+          "t": "15:00",
+          "text": {
+            "ko": "아라랏 꼬냑 박물관 — 시음",
+            "en": "Ararat brandy museum with tasting"
+          }
+        },
+        {
+          "t": "17:00",
+          "text": {
+            "ko": "캐스케이드 콤플렉스 · 공화국 광장 · 예레반 시내",
+            "en": "The Cascade, Republic Square and central Yerevan"
+          }
+        },
+        {
+          "t": "19:00",
+          "text": {
+            "ko": "석식 — 현지식 · 호텔 복귀",
+            "en": "Dinner — local dishes, back to the hotel"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔식",
+          "en": "Hotel"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "Local"
+        },
+        "d": {
+          "ko": "현지식",
+          "en": "Local"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "ANI GRAND 또는 동급",
+          "en": "ANI GRAND or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "예레반 시내",
+          "en": "Central Yerevan"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 3,
+      "title": {
+        "ko": "게하르드 · 가르니 · 주상절리 · 세반 호수 → 트빌리시",
+        "en": "Geghard, Garni, basalt columns, Lake Sevan → Tbilisi"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "게하르드 동굴 수도원 (유네스코) — 절벽을 깎아 만든 수도원",
+            "en": "Geghard cave monastery cut into the cliff (UNESCO)"
+          }
+        },
+        {
+          "t": "10:40",
+          "text": {
+            "ko": "가르니 신전 — 파르테논을 모델로 한 헬레니즘 신전",
+            "en": "Garni temple, modelled on the Parthenon"
+          }
+        },
+        {
+          "t": "11:40",
+          "text": {
+            "ko": "주상절리 협곡 — 전용 지프로 이동",
+            "en": "Basalt column gorge, reached by 4WD"
+          }
+        },
+        {
+          "t": "12:50",
+          "text": {
+            "ko": "중식 — 현지식",
+            "en": "Lunch — local dishes"
+          }
+        },
+        {
+          "t": "14:00",
+          "text": {
+            "ko": "세반 호수 · 세바나방크 수도원 — 캅카스 최대 호수",
+            "en": "Lake Sevan and Sevanavank monastery, the Caucasus’ largest lake"
+          }
+        },
+        {
+          "t": "16:00",
+          "text": {
+            "ko": "사다클로 국경 — 아르메니아 출국 · 조지아 입국 (약 1시간)",
+            "en": "Sadakhlo border — exit Armenia, enter Georgia (about 1 hour)"
+          }
+        },
+        {
+          "t": "18:30",
+          "text": {
+            "ko": "트빌리시 이동 (약 1시간 30분) · 석식 · 호텔",
+            "en": "Drive to Tbilisi (1 h 30 min), dinner and hotel"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔식",
+          "en": "Hotel"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "Local"
+        },
+        "d": {
+          "ko": "현지식",
+          "en": "Local"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "RAMADA ENCORE 또는 동급",
+          "en": "RAMADA ENCORE or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "트빌리시 시내",
+          "en": "Central Tbilisi"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 4,
+      "title": {
+        "ko": "고리 · 우플리스치케 · 아할치헤 · 보르조미",
+        "en": "Gori, Uplistsikhe, Akhaltsikhe, Borjomi"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "고리 — 스탈린 박물관 · 전용 열차",
+            "en": "Gori — Stalin museum and his personal railway carriage"
+          }
+        },
+        {
+          "t": "11:00",
+          "text": {
+            "ko": "우플리스치케 — B.C. 1000년경 동굴도시 “신들의 요새”",
+            "en": "Uplistsikhe — the cave town of the gods, c. 1000 BC"
+          }
+        },
+        {
+          "t": "12:30",
+          "text": {
+            "ko": "중식 — 현지식",
+            "en": "Lunch — local dishes"
+          }
+        },
+        {
+          "t": "15:00",
+          "text": {
+            "ko": "아할치헤 — 라바티 성(내부) · 모스크 · 요새",
+            "en": "Akhaltsikhe — Rabati castle interior, mosque and fortress"
+          }
+        },
+        {
+          "t": "17:30",
+          "text": {
+            "ko": "보르조미 국립공원 — 로마노프 왕실 별장 · 천연 탄산수 시음",
+            "en": "Borjomi national park, Romanov summer estate and mineral water tasting"
+          }
+        },
+        {
+          "t": "19:30",
+          "text": {
+            "ko": "석식 · 호텔",
+            "en": "Dinner and hotel"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔식",
+          "en": "Hotel"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "Local"
+        },
+        "d": {
+          "ko": "현지식",
+          "en": "Local"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "LIKANI HEALTH SPA 또는 동급",
+          "en": "LIKANI HEALTH SPA or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "보르조미",
+          "en": "Borjomi"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 5,
+      "title": {
+        "ko": "므츠헤타 · 아나누리 · 구다우리",
+        "en": "Mtskheta, Ananuri, Gudauri"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "므츠헤타 — 스베티츠호벨리 성당 · 즈바리 수도원 (유네스코 마을)",
+            "en": "Mtskheta — Svetitskhoveli cathedral and Jvari monastery (UNESCO town)"
+          }
+        },
+        {
+          "t": "11:30",
+          "text": {
+            "ko": "아나누리 성채 · 진발리 호수",
+            "en": "Ananuri fortress and Zhinvali reservoir"
+          }
+        },
+        {
+          "t": "13:00",
+          "text": {
+            "ko": "중식 — 현지식",
+            "en": "Lunch — local dishes"
+          }
+        },
+        {
+          "t": "15:30",
+          "text": {
+            "ko": "구다우리 — 모자이크 파노라마 (러·조지아 우정 기념비)",
+            "en": "Gudauri — the Mosaic panorama, the Georgia–Russia friendship monument"
+          }
+        },
+        {
+          "t": "18:00",
+          "text": {
+            "ko": "석식 · 호텔",
+            "en": "Dinner and hotel"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔식",
+          "en": "Hotel"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "Local"
+        },
+        "d": {
+          "ko": "현지식",
+          "en": "Local"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "MARCO POLO 또는 동급",
+          "en": "MARCO POLO or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "구다우리",
+          "en": "Gudauri"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 6,
+      "title": {
+        "ko": "카즈베기 · 트빌리시",
+        "en": "Kazbegi and Tbilisi"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "카즈베기 이동 · 4WD로 게르게티 성삼위일체 수도원 (유네스코)",
+            "en": "Drive and 4WD up to Gergeti Trinity church (UNESCO)"
+          }
+        },
+        {
+          "t": "11:30",
+          "text": {
+            "ko": "트루소 밸리 — 협곡·초원·강",
+            "en": "Truso valley — gorge, meadow and river"
+          }
+        },
+        {
+          "t": "12:40",
+          "text": {
+            "ko": "중식 — 현지식",
+            "en": "Lunch — local dishes"
+          }
+        },
+        {
+          "t": "15:00",
+          "text": {
+            "ko": "트빌리시 이동 (약 2시간 30분)",
+            "en": "Drive back to Tbilisi (about 2 h 30 min)"
+          }
+        },
+        {
+          "t": "17:30",
+          "text": {
+            "ko": "사메바 대성당 · 시오니 성당 · 평화의 다리 · 나리칼라 요새(케이블카) · 샤르덴 카페거리",
+            "en": "Sameba cathedral, Sioni church, Peace Bridge, Narikala fortress by cable car and Shardeni street"
+          }
+        },
+        {
+          "t": "20:00",
+          "text": {
+            "ko": "석식 · 호텔",
+            "en": "Dinner and hotel"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔식",
+          "en": "Hotel"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "Local"
+        },
+        "d": {
+          "ko": "호텔식",
+          "en": "Hotel"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "SNO KAZBEGI 또는 동급",
+          "en": "SNO KAZBEGI or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "트빌리시",
+          "en": "Tbilisi"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 7,
+      "title": {
+        "ko": "시그나기 · 카헤티 와인너리 → 쉐키",
+        "en": "Sighnaghi, Kakheti winery → Sheki"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "시그나기 — 니코 피로스마니의 고향, 성루에서 코카서스 조망",
+            "en": "Sighnaghi — Pirosmani’s hometown, Caucasus views from the walls"
+          }
+        },
+        {
+          "t": "11:30",
+          "text": {
+            "ko": "카헤티 와인 농장 — 1,000ha 포도밭 · 7km 동굴 와이너리",
+            "en": "Kakheti estate — 1,000 ha of vines and a 7 km tunnel winery"
+          }
+        },
+        {
+          "t": "13:00",
+          "text": {
+            "ko": "중식 — 와이너리 레스토랑 조지아 전통식 · 전통 방식 와인 시음",
+            "en": "Lunch at the estate restaurant, Georgian dishes and traditional-method tasting"
+          }
+        },
+        {
+          "t": "15:30",
+          "text": {
+            "ko": "라고데키 국경 — 조지아 출국 · 아제르바이잔 입국 (약 1시간)",
+            "en": "Lagodekhi border — exit Georgia, enter Azerbaijan (about 1 hour)"
+          }
+        },
+        {
+          "t": "17:40",
+          "text": {
+            "ko": "쉐키 이동 (약 1시간 40분) · 석식 · 호텔",
+            "en": "Drive to Sheki (1 h 40 min), dinner and hotel"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔식",
+          "en": "Hotel"
+        },
+        "l": {
+          "ko": "와이너리 전통식",
+          "en": "Winery Georgian"
+        },
+        "d": {
+          "ko": "현지식",
+          "en": "Local"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "MARXAL 또는 동급",
+          "en": "MARXAL or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "쉐키",
+          "en": "Sheki"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 8,
+      "title": {
+        "ko": "쉐키 · 고부스탄 · 바쿠",
+        "en": "Sheki, Gobustan and Baku"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "카라반사라이 · 칸의 여름궁전(칸사라이) — 프레스코·스테인드글라스",
+            "en": "Caravanserai and the Khan’s summer palace with frescoes and stained glass"
+          }
+        },
+        {
+          "t": "11:00",
+          "text": {
+            "ko": "고부스탄 이동 (약 4시간) · 중식",
+            "en": "Drive to Gobustan (about 4 hours) and lunch"
+          }
+        },
+        {
+          "t": "15:30",
+          "text": {
+            "ko": "고부스탄 암각화 (유네스코) · 라다택시로 머드볼케이노",
+            "en": "Gobustan petroglyphs (UNESCO) and mud volcanoes by Lada taxi"
+          }
+        },
+        {
+          "t": "18:00",
+          "text": {
+            "ko": "바쿠 이동 (약 40분) · 석식 · 호텔",
+            "en": "Drive to Baku (40 min), dinner and hotel"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔식",
+          "en": "Hotel"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "Local"
+        },
+        "d": {
+          "ko": "현지식",
+          "en": "Local"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "BOULEVARD 또는 동급",
+          "en": "BOULEVARD or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "바쿠 시내",
+          "en": "Central Baku"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 9,
+      "title": {
+        "ko": "바쿠 관광 → 모스크바 경유 귀국",
+        "en": "Baku sightseeing → home via Moscow"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "08:00",
+          "text": {
+            "ko": "호텔 조식 후 메이든 타워(외관) · 이체리셰헤르 성곽 · 불바르 공원",
+            "en": "Breakfast, then Maiden Tower (exterior), Icherisheher old city and Bulvar park"
+          }
+        },
+        {
+          "t": "12:00",
+          "text": {
+            "ko": "중식 — 현지식 · 공항 이동",
+            "en": "Lunch — local dishes, then to the airport"
+          }
+        },
+        {
+          "t": "15:00",
+          "text": {
+            "ko": "SU1855 출발 — 모스크바 경유",
+            "en": "SU1855 departs, via Moscow"
+          }
+        },
+        {
+          "t": "20:45",
+          "text": {
+            "ko": "SU0250 모스크바 출발",
+            "en": "SU0250 departs Moscow"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔식",
+          "en": "Hotel"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "Local"
+        },
+        "d": {
+          "ko": "기내식",
+          "en": "In-flight"
+        }
+      },
+      "stay": null,
+      "move": ""
+    },
+    {
+      "n": 10,
+      "title": {
+        "ko": "인천 도착",
+        "en": "Arrive Incheon"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "11:10",
+          "text": {
+            "ko": "인천국제공항 도착 · 입국 수속 후 해산",
+            "en": "Arrive Incheon, immigration, tour ends"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "기내식",
+          "en": "In-flight"
+        },
+        "l": "",
+        "d": ""
+      },
+      "stay": null,
+      "move": ""
+    }
+  ],
+  "hotels": [
+    {
+      "name": {
+        "ko": "ANI GRAND 호텔 또는 동급",
+        "en": "ANI GRAND or similar"
+      },
+      "grade": "4",
+      "area": {
+        "ko": "예레반 시내",
+        "en": "Central Yerevan"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [
+        {
+          "ko": "조식 뷔페",
+          "en": "Breakfast buffet"
+        },
+        {
+          "ko": "무료 Wi-Fi",
+          "en": "Free Wi-Fi"
+        }
+      ],
+      "note": {
+        "ko": "확정 호텔명·객실은 예약 확정 시 안내드립니다. 같은 등급 호텔로 변경될 수 있습니다.",
+        "en": "The final hotel and rooms are confirmed at booking; a hotel of the same grade may be used."
+      },
+      "nights": 2
+    },
+    {
+      "name": {
+        "ko": "RAMADA ENCORE · SNO KAZBEGI · MARCO POLO · LIKANI 또는 동급",
+        "en": "RAMADA ENCORE · SNO KAZBEGI · MARCO POLO · LIKANI or similar"
+      },
+      "grade": "4",
+      "area": {
+        "ko": "트빌리시 · 구다우리 · 보르조미",
+        "en": "Tbilisi · Gudauri · Borjomi"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [
+        {
+          "ko": "조식 뷔페",
+          "en": "Breakfast buffet"
+        },
+        {
+          "ko": "스파·사우나(일부)",
+          "en": "Spa or sauna (some)"
+        }
+      ],
+      "note": {
+        "ko": "일정 순서에 따라 1박씩 나뉘어 배정됩니다.",
+        "en": "Assigned night by night according to the routing."
+      },
+      "nights": 4
+    },
+    {
+      "name": {
+        "ko": "MARXAL · BOULEVARD 또는 동급",
+        "en": "MARXAL · BOULEVARD or similar"
+      },
+      "grade": "4",
+      "area": {
+        "ko": "쉐키 · 바쿠",
+        "en": "Sheki · Baku"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [
+        {
+          "ko": "조식 뷔페",
+          "en": "Breakfast buffet"
+        }
+      ],
+      "note": {
+        "ko": "확정 호텔명·객실은 예약 확정 시 안내드립니다.",
+        "en": "Final hotel names are confirmed at booking."
+      },
+      "nights": 2
+    }
+  ],
+  "meals": {
+    "special": []
+  }
+},
+  /* MTA-WD-CAU8 */
+  "MTA-WD-CAU8": {
+  "hotelGrade": {
+    "ko": "4성",
+    "en": "4-star"
+  },
+  "points": [
+    {
+      "ko": "아라랏산 조망 코르비랍 · 예치미아진",
+      "en": "Khor Virap under Ararat and Etchmiadzin"
+    },
+    {
+      "ko": "게하르드 동굴 수도원 · 가르니 · 주상절리",
+      "en": "Geghard, Garni and the basalt columns"
+    },
+    {
+      "ko": "세반 호수 · 아흐파트 수도원 (유네스코)",
+      "en": "Lake Sevan and Haghpat monastery (UNESCO)"
+    },
+    {
+      "ko": "므츠헤타 · 카즈베기 게르게티",
+      "en": "Mtskheta and Gergeti at Kazbegi"
+    },
+    {
+      "ko": "트빌리시 올드타운 야경 · 나리칼라 케이블카",
+      "en": "Old Tbilisi by night · Narikala cable car"
+    }
+  ],
+  "days": [
+    {
+      "n": 1,
+      "title": {
+        "ko": "인천 → 도하 → 트빌리시",
+        "en": "Incheon → Doha → Tbilisi"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "22:00",
+          "text": {
+            "ko": "인천국제공항 미팅 · 출국 수속",
+            "en": "Meet at Incheon airport for check-in"
+          }
+        },
+        {
+          "t": "01:25",
+          "text": {
+            "ko": "QR859 인천 출발 — 약 10시간",
+            "en": "QR859 departs Incheon — about 10 hours"
+          }
+        },
+        {
+          "t": "05:15",
+          "text": {
+            "ko": "도하 도착 · 환승 (약 2시간)",
+            "en": "Arrive Doha, transfer (about 2 hours)"
+          }
+        },
+        {
+          "t": "07:15",
+          "text": {
+            "ko": "QR355 도하 출발 — 약 3시간 15분",
+            "en": "QR355 departs Doha — about 3 h 15 min"
+          }
+        },
+        {
+          "t": "11:40",
+          "text": {
+            "ko": "트빌리시 공항 도착 · 가이드 미팅 · 올드타운 · 시오니 성당 · 나리칼라 요새(케이블카) · 샤르덴 카페거리",
+            "en": "Arrive Tbilisi, meet the guide: old town, Sioni cathedral, Narikala fortress by cable car, Shardeni street"
+          }
+        },
+        {
+          "t": "19:00",
+          "text": {
+            "ko": "석식 — 호텔식 · 호텔 투숙",
+            "en": "Dinner at the hotel and check-in"
+          }
+        }
+      ],
+      "meals": {
+        "b": "",
+        "l": {
+          "ko": "현지식",
+          "en": "Local"
+        },
+        "d": {
+          "ko": "호텔식",
+          "en": "Hotel"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "트빌리시 4성 호텔 또는 동급",
+          "en": "4-star hotel in Tbilisi or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "트빌리시 시내",
+          "en": "Central Tbilisi"
+        }
+      },
+      "move": "QR859 / QR355"
+    },
+    {
+      "n": 2,
+      "title": {
+        "ko": "사다클로 → 알라베르디 · 아흐파트 · 세반 호수 → 예레반",
+        "en": "Sadakhlo → Alaverdi, Haghpat, Lake Sevan → Yerevan"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "08:30",
+          "text": {
+            "ko": "호텔 조식 후 사다클로 국경 이동 (약 2시간 30분) · 조지아 출국 · 아르메니아 입국",
+            "en": "Breakfast, drive to Sadakhlo border (2 h 30 min), exit Georgia and enter Armenia"
+          }
+        },
+        {
+          "t": "11:30",
+          "text": {
+            "ko": "알라베르디 이동 (약 1시간 30분) · 아흐파트 성십자가 수도원 (유네스코)",
+            "en": "Drive to Alaverdi (1 h 30 min): Haghpat monastery (UNESCO)"
+          }
+        },
+        {
+          "t": "13:00",
+          "text": {
+            "ko": "중식 — 현지식",
+            "en": "Lunch — local dishes"
+          }
+        },
+        {
+          "t": "14:30",
+          "text": {
+            "ko": "세반 호수 · 세바나방크 수도원",
+            "en": "Lake Sevan and Sevanavank monastery"
+          }
+        },
+        {
+          "t": "17:30",
+          "text": {
+            "ko": "예레반 이동 · 석식 · 호텔",
+            "en": "Drive to Yerevan, dinner and hotel"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔식",
+          "en": "Hotel"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "Local"
+        },
+        "d": {
+          "ko": "현지식",
+          "en": "Local"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "예레반 4성 호텔 또는 동급",
+          "en": "4-star hotel in Yerevan or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "예레반 시내",
+          "en": "Central Yerevan"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 3,
+      "title": {
+        "ko": "코르비랍 · 예치미아진 · 즈바르노츠 · 예레반",
+        "en": "Khor Virap, Etchmiadzin, Zvartnots, Yerevan"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "코르비랍 수도원 — 아라랏산 조망 (약 1시간 10분)",
+            "en": "Khor Virap monastery and the Ararat view (1 h 10 min)"
+          }
+        },
+        {
+          "t": "11:00",
+          "text": {
+            "ko": "예치미아진 대성당 · 성물관 (유네스코) — 약 50분",
+            "en": "Etchmiadzin cathedral and treasury (UNESCO), 50 min"
+          }
+        },
+        {
+          "t": "12:40",
+          "text": {
+            "ko": "중식 — 현지식",
+            "en": "Lunch — local dishes"
+          }
+        },
+        {
+          "t": "13:50",
+          "text": {
+            "ko": "즈바르노츠 고대유적 (유네스코) · 제노사이드 추모관",
+            "en": "Zvartnots ruins (UNESCO) and the genocide memorial"
+          }
+        },
+        {
+          "t": "16:00",
+          "text": {
+            "ko": "캐스케이드 콤플렉스 · 공화국 광장",
+            "en": "The Cascade and Republic Square"
+          }
+        },
+        {
+          "t": "19:00",
+          "text": {
+            "ko": "석식 · 호텔",
+            "en": "Dinner and hotel"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔식",
+          "en": "Hotel"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "Local"
+        },
+        "d": {
+          "ko": "현지식",
+          "en": "Local"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "예레반 4성 호텔 또는 동급",
+          "en": "4-star hotel in Yerevan or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "예레반 시내",
+          "en": "Central Yerevan"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 4,
+      "title": {
+        "ko": "게하르드 · 가르니 · 주상절리 → 트빌리시",
+        "en": "Geghard, Garni, basalt gorge → Tbilisi"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "게하르드 동굴 수도원 (유네스코) · 가르니 신전",
+            "en": "Geghard cave monastery (UNESCO) and Garni temple"
+          }
+        },
+        {
+          "t": "11:30",
+          "text": {
+            "ko": "주상절리 협곡 — 유네스코 자연유산",
+            "en": "Basalt column gorge (UNESCO natural site)"
+          }
+        },
+        {
+          "t": "12:40",
+          "text": {
+            "ko": "중식 — 현지식",
+            "en": "Lunch — local dishes"
+          }
+        },
+        {
+          "t": "14:00",
+          "text": {
+            "ko": "사다클로 국경 이동 (약 4시간) · 아르메니아 출국 · 조지아 입국 (약 1시간)",
+            "en": "Drive to Sadakhlo (about 4 hours), exit Armenia and enter Georgia (1 hour)"
+          }
+        },
+        {
+          "t": "19:30",
+          "text": {
+            "ko": "트빌리시 이동 (약 1시간 30분) · 석식 · 호텔",
+            "en": "Drive to Tbilisi (1 h 30 min), dinner and hotel"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔식",
+          "en": "Hotel"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "Local"
+        },
+        "d": {
+          "ko": "현지식",
+          "en": "Local"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "트빌리시 4성 호텔 또는 동급",
+          "en": "4-star hotel in Tbilisi or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "트빌리시 시내",
+          "en": "Central Tbilisi"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 5,
+      "title": {
+        "ko": "고리 · 우플리스치케 · 보르조미",
+        "en": "Gori, Uplistsikhe and Borjomi"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "고리 이동 (약 3시간) · 스탈린 박물관 · 전용 열차",
+            "en": "Drive to Gori (about 3 hours): Stalin museum and his train carriage"
+          }
+        },
+        {
+          "t": "12:00",
+          "text": {
+            "ko": "중식 — 현지식",
+            "en": "Lunch — local dishes"
+          }
+        },
+        {
+          "t": "13:00",
+          "text": {
+            "ko": "우플리스치케 — B.C. 1000년경 동굴도시",
+            "en": "Uplistsikhe cave town, c. 1000 BC"
+          }
+        },
+        {
+          "t": "15:30",
+          "text": {
+            "ko": "보르조미 국립공원 (약 1시간 30분) · 천연 탄산수 시음",
+            "en": "Borjomi national park (1 h 30 min) and mineral water tasting"
+          }
+        },
+        {
+          "t": "19:00",
+          "text": {
+            "ko": "석식 · 호텔",
+            "en": "Dinner and hotel"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔식",
+          "en": "Hotel"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "Local"
+        },
+        "d": {
+          "ko": "현지식",
+          "en": "Local"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "보르조미 4성 호텔 또는 동급",
+          "en": "4-star hotel in Borjomi or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "보르조미",
+          "en": "Borjomi"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 6,
+      "title": {
+        "ko": "므츠헤타 · 아나누리 · 카즈베기 · 트빌리시",
+        "en": "Mtskheta, Ananuri, Kazbegi, Tbilisi"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "므츠헤타 — 스베티츠호벨리 · 즈바리 수도원 (약 1시간)",
+            "en": "Mtskheta — Svetitskhoveli and Jvari monastery (1 hour)"
+          }
+        },
+        {
+          "t": "11:00",
+          "text": {
+            "ko": "아나누리 성채 · 진발리 호수",
+            "en": "Ananuri fortress and Zhinvali reservoir"
+          }
+        },
+        {
+          "t": "12:40",
+          "text": {
+            "ko": "중식 — 현지식 · 구다우리 모자이크 파노라마",
+            "en": "Lunch — local dishes, then the Gudauri mosaic panorama"
+          }
+        },
+        {
+          "t": "15:00",
+          "text": {
+            "ko": "카즈베기 (약 40분) — 4WD로 게르게티 성삼위일체 수도원",
+            "en": "Kazbegi (40 min) and the 4WD climb to Gergeti Trinity church"
+          }
+        },
+        {
+          "t": "17:30",
+          "text": {
+            "ko": "트빌리시 이동 (약 2시간 30분) · 사메바 대성당 · 석식 · 호텔",
+            "en": "Drive to Tbilisi (2 h 30 min): Sameba cathedral, dinner and hotel"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔식",
+          "en": "Hotel"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "Local"
+        },
+        "d": {
+          "ko": "현지식",
+          "en": "Local"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "트빌리시 4성 호텔 또는 동급",
+          "en": "4-star hotel in Tbilisi or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "트빌리시 시내",
+          "en": "Central Tbilisi"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 7,
+      "title": {
+        "ko": "트빌리시 자유 · 공항 이동",
+        "en": "Tbilisi at leisure, then the airport"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "호텔 조식 · 트빌리시 자유시간 (드라이든 산책로 · 마차헬라 거리)",
+            "en": "Breakfast and free time in Tbilisi (Dry Bridge, Machakhela street)"
+          }
+        },
+        {
+          "t": "17:30",
+          "text": {
+            "ko": "트빌리시 공항 이동 · 출국 수속",
+            "en": "To Tbilisi airport for check-in"
+          }
+        },
+        {
+          "t": "21:25",
+          "text": {
+            "ko": "QR358 트빌리시 출발 → 도하 23:30",
+            "en": "QR358 departs Tbilisi → Doha 23:30"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔식",
+          "en": "Hotel"
+        },
+        "l": {
+          "ko": "자유식",
+          "en": "Own arrangement"
+        },
+        "d": {
+          "ko": "기내식",
+          "en": "In-flight"
+        }
+      },
+      "stay": null,
+      "move": ""
+    },
+    {
+      "n": 8,
+      "title": {
+        "ko": "도하 → 인천",
+        "en": "Doha → Incheon"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "02:00",
+          "text": {
+            "ko": "QR858 도하 출발 — 약 8시간 55분",
+            "en": "QR858 departs Doha — about 8 h 55 min"
+          }
+        },
+        {
+          "t": "16:55",
+          "text": {
+            "ko": "인천국제공항 도착 · 해산",
+            "en": "Arrive Incheon, tour ends"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "기내식",
+          "en": "In-flight"
+        },
+        "l": "",
+        "d": ""
+      },
+      "stay": null,
+      "move": ""
+    }
+  ],
+  "hotels": [
+    {
+      "name": {
+        "ko": "트빌리시 · 예레반 · 보르조미 4성 호텔",
+        "en": "4-star hotels in Tbilisi, Yerevan and Borjomi"
+      },
+      "grade": "4",
+      "area": {
+        "ko": "도심 또는 도심 20~30분",
+        "en": "City centre or within 20–30 min"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [
+        {
+          "ko": "조식 뷔페",
+          "en": "Breakfast buffet"
+        },
+        {
+          "ko": "무료 Wi-Fi",
+          "en": "Free Wi-Fi"
+        }
+      ],
+      "note": {
+        "ko": "확정 호텔명·객실은 예약 확정 시 안내드립니다. 같은 등급 호텔로 변경될 수 있습니다.",
+        "en": "Final hotel names are confirmed at booking; same-grade hotels may be substituted."
+      },
+      "nights": 6
+    }
+  ],
+  "meals": {
+    "special": []
+  }
+},
+  /* MTA-WD-ATC7 */
+  "MTA-WD-ATC7": {
+  "hotelGrade": {
+    "ko": "5성",
+    "en": "5-star"
+  },
+  "points": [
+    {
+      "ko": "다이아몬드 CC 또는 폰타나 GC 라운딩",
+      "en": "A round at Diamond CC or Fontana GC"
+    },
+    {
+      "ko": "프라하 시티 골프 비노르 라운딩",
+      "en": "A round at Praha City Golf Vinar"
+    },
+    {
+      "ko": "카를로비바리 골프리조트 · 치헬니 GC",
+      "en": "Karlovy Vary golf resort and Cielny GC"
+    },
+    {
+      "ko": "비엔나 반일관광 · 호이리게 특식",
+      "en": "Vienna half-day tour and a Heurige dinner"
+    },
+    {
+      "ko": "프라하 구시가지 · 카를교 · 온천 콜로나다",
+      "en": "Prague old town, Charles Bridge and the colonnade"
+    }
+  ],
+  "days": [
+    {
+      "n": 1,
+      "title": {
+        "ko": "인천 → 비엔나",
+        "en": "Incheon → Vienna"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:30",
+          "text": {
+            "ko": "인천국제공항 집결 · 출국 수속",
+            "en": "Meet at Incheon airport for check-in"
+          }
+        },
+        {
+          "t": "11:55",
+          "text": {
+            "ko": "KE937 인천 출발",
+            "en": "KE937 departs Incheon"
+          }
+        },
+        {
+          "t": "16:55",
+          "text": {
+            "ko": "비엔나 국제공항 도착 · 가이드 미팅",
+            "en": "Arrive Vienna, meet the guide"
+          }
+        },
+        {
+          "t": "18:00",
+          "text": {
+            "ko": "호이리게 이동 — 와인과 함께하는 오스트리아 전통식 (그린칭)",
+            "en": "To a Heurige in Grinzing for Austrian dishes with new wine"
+          }
+        },
+        {
+          "t": "20:00",
+          "text": {
+            "ko": "호텔 투숙 · 휴식",
+            "en": "Hotel check-in and rest"
+          }
+        }
+      ],
+      "meals": {
+        "b": "",
+        "l": {
+          "ko": "기내식",
+          "en": "In-flight"
+        },
+        "d": {
+          "ko": "호이리게 특식 + 와인 1잔",
+          "en": "Heurige dinner with a glass of wine"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "HILTON 5성 또는 BOSAI 4성",
+          "en": "HILTON 5-star or BOSAI 4-star"
+        },
+        "grade": "5",
+        "area": {
+          "ko": "비엔나",
+          "en": "Vienna"
+        }
+      },
+      "move": "KE937"
+    },
+    {
+      "n": 2,
+      "title": {
+        "ko": "비엔나 반일관광 + 라운딩",
+        "en": "Vienna half-day tour + a round"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "호텔 조식 후 게르트너 거리 · 슈테판성당 · 호프부르크 왕궁(외관)",
+            "en": "Breakfast, then Gärtnerstrasse, St Stephen’s and the Hofburg exterior"
+          }
+        },
+        {
+          "t": "12:00",
+          "text": {
+            "ko": "중식 — 현지식 · 골프장 이동",
+            "en": "Lunch — local dishes, then to the course"
+          }
+        },
+        {
+          "t": "13:30",
+          "text": {
+            "ko": "DIAMOND COUNTRY CLUB 18홀 (유러피언 투어 코스) 또는 FONTANA GC 18홀",
+            "en": "18 holes at Diamond Country Club (European Tour) or Fontana GC"
+          }
+        },
+        {
+          "t": "18:30",
+          "text": {
+            "ko": "석식 — 한식 · 호텔",
+            "en": "Dinner — Korean, then the hotel"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔식",
+          "en": "Hotel"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "Local"
+        },
+        "d": {
+          "ko": "한식",
+          "en": "Korean"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "HILTON 5성 또는 BOSAI 4성",
+          "en": "HILTON 5-star or BOSAI 4-star"
+        },
+        "grade": "5",
+        "area": {
+          "ko": "비엔나",
+          "en": "Vienna"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 3,
+      "title": {
+        "ko": "판도르프 아울렛 → 프라하",
+        "en": "Pandorf outlet → Prague"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:30",
+          "text": {
+            "ko": "DESIGNER OUTLET PANDORF — 160여 브랜드 · 30~70% 할인 · 세금환급",
+            "en": "Designer Outlet Pandorf — 160 brands, 30–70% off, tax refund"
+          }
+        },
+        {
+          "t": "12:30",
+          "text": {
+            "ko": "중식 — 자유식 · 프라하 이동 (약 4시간)",
+            "en": "Lunch on your own, then drive to Prague (about 4 hours)"
+          }
+        },
+        {
+          "t": "18:00",
+          "text": {
+            "ko": "석식 — 현지식 · 호텔 투숙",
+            "en": "Dinner — local dishes, hotel check-in"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔식",
+          "en": "Hotel"
+        },
+        "l": {
+          "ko": "자유식",
+          "en": "Own arrangement"
+        },
+        "d": {
+          "ko": "현지식",
+          "en": "Local"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "CORINTHIA 5성 또는 PANORAMA 4성",
+          "en": "CORINTHIA 5-star or PANORAMA 4-star"
+        },
+        "grade": "5",
+        "area": {
+          "ko": "프라하",
+          "en": "Prague"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 4,
+      "title": {
+        "ko": "프라하 반일관광 + 라운딩",
+        "en": "Prague half-day tour + a round"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "바츨라프 광장 · 화약탑 · 구시가지 광장 · 틴교회 · 카를교 · 트램 체험",
+            "en": "Wenceslas Square, Powder Tower, Old Town Square, Tyn church, Charles Bridge and a tram ride"
+          }
+        },
+        {
+          "t": "12:30",
+          "text": {
+            "ko": "중식 — 한식 · 골프장 이동",
+            "en": "Lunch — Korean, then to the course"
+          }
+        },
+        {
+          "t": "14:00",
+          "text": {
+            "ko": "PRAHA CITY GOLF VINOR 18홀 — 6,589m 챔피언 코스",
+            "en": "18 holes at Praha City Golf Vinar — a 6,589 m championship course"
+          }
+        },
+        {
+          "t": "18:30",
+          "text": {
+            "ko": "석식 — 타타르스케·콜레노 특식 · 호텔",
+            "en": "Dinner — tatarská and koleno specialities, then the hotel"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔식",
+          "en": "Hotel"
+        },
+        "l": {
+          "ko": "한식",
+          "en": "Korean"
+        },
+        "d": {
+          "ko": "특식 타타르스케·콜레노",
+          "en": "Tatarská and koleno"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "CORINTHIA 5성 또는 PANORAMA 4성",
+          "en": "CORINTHIA 5-star or PANORAMA 4-star"
+        },
+        "grade": "5",
+        "area": {
+          "ko": "프라하",
+          "en": "Prague"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 5,
+      "title": {
+        "ko": "카를로비바리 — 라운딩 · 온천 콜로나다",
+        "en": "Karlovy Vary — a round and the hot-spring colonnade"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "호텔 조식 후 카를로비바리 이동 · GOLF RESORT KARLOVY VARY 18홀",
+            "en": "Breakfast, drive to Karlovy Vary and 18 holes at the Golf Resort Karlovy Vary"
+          }
+        },
+        {
+          "t": "12:30",
+          "text": {
+            "ko": "클럽하우스 중식",
+            "en": "Lunch at the clubhouse"
+          }
+        },
+        {
+          "t": "14:00",
+          "text": {
+            "ko": "CIELNY GOLF & WELLNESS RESORT 18홀 (par 70)",
+            "en": "18 holes at Cielny Golf & Wellness Resort (par 70)"
+          }
+        },
+        {
+          "t": "16:30",
+          "text": {
+            "ko": "카를로비바리 온천 콜로나다 · 카를 4세 온천수",
+            "en": "The Karlovy Vary colonnade and Charles IV springs"
+          }
+        },
+        {
+          "t": "19:00",
+          "text": {
+            "ko": "석식 — 삼겹살 특식 · 프라하 복귀",
+            "en": "Dinner — Korean pork belly, back to Prague"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔식",
+          "en": "Hotel"
+        },
+        "l": {
+          "ko": "클럽하우스",
+          "en": "Clubhouse"
+        },
+        "d": {
+          "ko": "삼겹살 특식",
+          "en": "Korean pork belly"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "CORINTHIA 5성 또는 PANORAMA 4성",
+          "en": "CORINTHIA 5-star or PANORAMA 4-star"
+        },
+        "grade": "5",
+        "area": {
+          "ko": "프라하",
+          "en": "Prague"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 6,
+      "title": {
+        "ko": "프라하 자유시간 → 출국",
+        "en": "Prague free time → departure"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "호텔 조식 · 프라하 시내 자유시간 (구시가지 · 쇼핑)",
+            "en": "Breakfast and free time in Prague (old town and shopping)"
+          }
+        },
+        {
+          "t": "15:30",
+          "text": {
+            "ko": "공항 이동 · 출국 수속",
+            "en": "To the airport for check-in"
+          }
+        },
+        {
+          "t": "18:50",
+          "text": {
+            "ko": "KE936 프라하 출발",
+            "en": "KE936 departs Prague"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔식",
+          "en": "Hotel"
+        },
+        "l": {
+          "ko": "자유식",
+          "en": "Own arrangement"
+        },
+        "d": {
+          "ko": "기내식",
+          "en": "In-flight"
+        }
+      },
+      "stay": null,
+      "move": "KE936"
+    },
+    {
+      "n": 7,
+      "title": {
+        "ko": "인천 도착",
+        "en": "Arrive Incheon"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "14:20",
+          "text": {
+            "ko": "인천국제공항 도착 · 해산",
+            "en": "Arrive Incheon, tour ends"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "기내식",
+          "en": "In-flight"
+        },
+        "l": "",
+        "d": ""
+      },
+      "stay": null,
+      "move": ""
+    }
+  ],
+  "hotels": [
+    {
+      "name": {
+        "ko": "HILTON 비엔나 또는 BOSAI (5성/4성 선택)",
+        "en": "HILTON Vienna or BOSAI (5- or 4-star)"
+      },
+      "grade": "5",
+      "area": {
+        "ko": "비엔나",
+        "en": "Vienna"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [
+        {
+          "ko": "조식 뷔페",
+          "en": "Breakfast buffet"
+        },
+        {
+          "ko": "피트니스·사우나",
+          "en": "Fitness and sauna"
+        }
+      ],
+      "note": {
+        "ko": "일급(5성)과 특급(4성) 중 선택 가능하며, 확정 호텔명은 예약 시 안내드립니다.",
+        "en": "Choose 5- or 4-star; the final hotel is confirmed at booking."
+      },
+      "nights": 2
+    },
+    {
+      "name": {
+        "ko": "CORINTHIA 프라하 또는 PANORAMA (5성/4성 선택)",
+        "en": "CORINTHIA Prague or PANORAMA (5- or 4-star)"
+      },
+      "grade": "5",
+      "area": {
+        "ko": "프라하 시내",
+        "en": "Central Prague"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [
+        {
+          "ko": "조식 뷔페",
+          "en": "Breakfast buffet"
+        },
+        {
+          "ko": "구시가지 도보권",
+          "en": "Walking distance to the old town"
+        }
+      ],
+      "note": {
+        "ko": "성수기에는 같은 등급의 다른 호텔로 배정될 수 있습니다.",
+        "en": "In peak season a hotel of the same grade may be used."
+      },
+      "nights": 3
+    }
+  ],
+  "meals": {
+    "special": [
+      {
+        "name": {
+          "ko": "호이리게 정식",
+          "en": "Heurige dinner"
+        },
+        "desc": {
+          "ko": "그린칭 마을의 햇와인과 함께하는 오스트리아 전통요리. 1137년부터 이어진 선술집에서 맛봅니다.",
+          "en": "Austrian home cooking with new wine in Grinzing, at a tavern trading since 1137."
+        }
+      },
+      {
+        "name": {
+          "ko": "타타르스케 · 콜레노",
+          "en": "Tatarská and koleno"
+        },
+        "desc": {
+          "ko": "체코식 육회 요리와 맥주로 삶은 돼지 족발 요리.",
+          "en": "Czech steak tartare and beer-braised pork knee."
+        }
+      }
+    ]
+  }
+},
+  /* MTA-WD-ESP8 */
+  "MTA-WD-ESP8": {
+  "hotelGrade": {
+    "ko": "4성",
+    "en": "4-star"
+  },
+  "points": [
+    {
+      "ko": "몬세라트 수도원 · 검은 성모상 · 편도 케이블카",
+      "en": "Montserrat, the Black Madonna and the one-way cable car"
+    },
+    {
+      "ko": "성가족성당 · 구엘공원",
+      "en": "Sagrada Família and Park Güell"
+    },
+    {
+      "ko": "알함브라 궁전 (나사리 궁 포함)",
+      "en": "The Alhambra with the Nasrid palaces"
+    },
+    {
+      "ko": "세비야 대성당 · 코르도바 메스키타 · 톨레도 대성당",
+      "en": "Sevilla cathedral, Córdoba Mezquita and Toledo cathedral"
+    },
+    {
+      "ko": "프라도 미술관 · 산토토메 교회",
+      "en": "The Prado and Santo Tomé"
+    },
+    {
+      "ko": "노쇼핑 · 노옵션 · 노팁 · 시티택스 포함",
+      "en": "No shopping, no options, no tips; city tax included"
+    }
+  ],
+  "days": [
+    {
+      "n": 1,
+      "title": {
+        "ko": "인천 → 바르셀로나",
+        "en": "Incheon → Barcelona"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "—",
+          "text": {
+            "ko": "인천국제공항 집결 · 티웨이 항공편으로 바르셀로나 이동 (직항)",
+            "en": "Meet at Incheon and fly T-way nonstop to Barcelona"
+          }
+        },
+        {
+          "t": "—",
+          "text": {
+            "ko": "바르셀로나 도착 · 가이드 미팅 · 호텔 이동 · 휴식",
+            "en": "Arrive Barcelona, meet the guide, transfer and rest"
+          }
+        }
+      ],
+      "meals": {
+        "b": "",
+        "l": {
+          "ko": "기내식",
+          "en": "In-flight"
+        },
+        "d": {
+          "ko": "기내식 또는 현지식",
+          "en": "In-flight or local"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "바르셀로나 4성 호텔",
+          "en": "4-star hotel in Barcelona"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "바르셀로나",
+          "en": "Barcelona"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 2,
+      "title": {
+        "ko": "바르셀로나 — 몬세라트 · 성가족성당 · 구엘공원",
+        "en": "Barcelona — Montserrat, Sagrada Família, Park Güell"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "몬세라트 수도원 — 검은 성모상 · 편도 케이블카 · 산상 전망",
+            "en": "Montserrat — the Black Madonna, one-way cable car and mountain views"
+          }
+        },
+        {
+          "t": "12:30",
+          "text": {
+            "ko": "중식 — 현지식",
+            "en": "Lunch — local dishes"
+          }
+        },
+        {
+          "t": "14:30",
+          "text": {
+            "ko": "성가족성당 (내부) · 구엘공원",
+            "en": "Sagrada Família interior and Park Güell"
+          }
+        },
+        {
+          "t": "17:30",
+          "text": {
+            "ko": "그라시아 거리 산책 · 석식 · 호텔",
+            "en": "Walk Gràcia and Passeig de Gràcia, dinner and hotel"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔식",
+          "en": "Hotel"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "Local"
+        },
+        "d": {
+          "ko": "현지식",
+          "en": "Local"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "바르셀로나 4성 호텔",
+          "en": "4-star hotel in Barcelona"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "바르셀로나",
+          "en": "Barcelona"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 3,
+      "title": {
+        "ko": "발렌시아 — 구시가지 · 세라노 탑",
+        "en": "Valencia — old town and the Serranos towers"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "바르셀로나 출발 · 발렌시아 이동 (약 3시간 30분)",
+            "en": "Depart Barcelona for Valencia (about 3 h 30 min)"
+          }
+        },
+        {
+          "t": "12:30",
+          "text": {
+            "ko": "중식 — 빠에야 현지식",
+            "en": "Lunch — local paella"
+          }
+        },
+        {
+          "t": "14:00",
+          "text": {
+            "ko": "발렌시아 대성당 · 세라노 탑 · 중앙시장 · 예술과학도시 외관",
+            "en": "Valencia cathedral, Serranos towers, Central Market and the City of Arts exterior"
+          }
+        },
+        {
+          "t": "18:00",
+          "text": {
+            "ko": "석식 · 호텔",
+            "en": "Dinner and hotel"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔식",
+          "en": "Hotel"
+        },
+        "l": {
+          "ko": "빠에야",
+          "en": "Paella"
+        },
+        "d": {
+          "ko": "현지식",
+          "en": "Local"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "발렌시아 4성 호텔",
+          "en": "4-star hotel in Valencia"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "발렌시아",
+          "en": "Valencia"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 4,
+      "title": {
+        "ko": "그라나다 — 알함브라 궁전",
+        "en": "Granada — the Alhambra"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "08:30",
+          "text": {
+            "ko": "발렌시아 출발 · 그라나다 이동 (약 4시간 30분)",
+            "en": "Depart Valencia for Granada (about 4 h 30 min)"
+          }
+        },
+        {
+          "t": "13:00",
+          "text": {
+            "ko": "중식 — 현지식",
+            "en": "Lunch — local dishes"
+          }
+        },
+        {
+          "t": "14:30",
+          "text": {
+            "ko": "알함브라 궁전 (나사리 궁 포함) · 헤네랄리페 · 알바이신 전망",
+            "en": "The Alhambra with the Nasrid palaces, Generalife and the Albaicín view"
+          }
+        },
+        {
+          "t": "19:00",
+          "text": {
+            "ko": "석식 — 현지식 · 호텔",
+            "en": "Dinner — local dishes, then the hotel"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔식",
+          "en": "Hotel"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "Local"
+        },
+        "d": {
+          "ko": "현지식",
+          "en": "Local"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "그라나다 4성 호텔",
+          "en": "4-star hotel in Granada"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "그라나다",
+          "en": "Granada"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 5,
+      "title": {
+        "ko": "세비야 — 대성당 · 산토토메 · 스페인 광장",
+        "en": "Sevilla — cathedral, Santo Tomé and Plaza de España"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "그라나다 출발 · 세비야 이동 (약 3시간)",
+            "en": "Depart Granada for Sevilla (about 3 hours)"
+          }
+        },
+        {
+          "t": "12:30",
+          "text": {
+            "ko": "중식 — 현지식",
+            "en": "Lunch — local dishes"
+          }
+        },
+        {
+          "t": "14:00",
+          "text": {
+            "ko": "세비야 대성당 · 히랄다 탑 · 산토토메 교회",
+            "en": "Sevilla cathedral, the Giralda and Santo Tomé church"
+          }
+        },
+        {
+          "t": "16:30",
+          "text": {
+            "ko": "스페인 광장 · 마리아 루이사 공원",
+            "en": "Plaza de España and María Luisa park"
+          }
+        },
+        {
+          "t": "19:00",
+          "text": {
+            "ko": "석식 · 호텔",
+            "en": "Dinner and hotel"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔식",
+          "en": "Hotel"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "Local"
+        },
+        "d": {
+          "ko": "현지식",
+          "en": "Local"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "세비야 4성 호텔",
+          "en": "4-star hotel in Sevilla"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "세비야",
+          "en": "Sevilla"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 6,
+      "title": {
+        "ko": "코르도바 → 마드리드",
+        "en": "Córdoba → Madrid"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "08:30",
+          "text": {
+            "ko": "세비야 출발 · 코르도바 이동 (약 1시간 30분)",
+            "en": "Depart Sevilla for Córdoba (about 1 h 30 min)"
+          }
+        },
+        {
+          "t": "10:00",
+          "text": {
+            "ko": "코르도바 메스키타 · 유대인 거리",
+            "en": "The Mezquita and the Judería"
+          }
+        },
+        {
+          "t": "12:30",
+          "text": {
+            "ko": "중식 — 현지식 · 마드리드 이동 (약 4시간)",
+            "en": "Lunch — local dishes, then drive to Madrid (about 4 hours)"
+          }
+        },
+        {
+          "t": "18:00",
+          "text": {
+            "ko": "마드리드 도착 · 그란 비아 산책 · 석식 · 호텔",
+            "en": "Arrive Madrid, walk Gran Vía, dinner and hotel"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔식",
+          "en": "Hotel"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "Local"
+        },
+        "d": {
+          "ko": "현지식",
+          "en": "Local"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "마드리드 4성 호텔",
+          "en": "4-star hotel in Madrid"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "마드리드",
+          "en": "Madrid"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 7,
+      "title": {
+        "ko": "마드리드 — 프라도 미술관 · 왕궁 · 톨레도",
+        "en": "Madrid — the Prado, Royal Palace and Toledo"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "프라도 미술관 (내부) · 마요르 광장 · 왕궁(외관)",
+            "en": "The Prado interior, Plaza Mayor and the Royal Palace exterior"
+          }
+        },
+        {
+          "t": "12:30",
+          "text": {
+            "ko": "중식 — 현지식 · 톨레도 이동 (약 1시간)",
+            "en": "Lunch — local dishes, then to Toledo (about 1 hour)"
+          }
+        },
+        {
+          "t": "14:30",
+          "text": {
+            "ko": "톨레도 대성당 · 유대인 지구 · 산 마르틴 다리 전망",
+            "en": "Toledo cathedral, the Jewish quarter and the San Martín bridge view"
+          }
+        },
+        {
+          "t": "19:00",
+          "text": {
+            "ko": "석식 — 송별 만찬 · 호텔",
+            "en": "Farewell dinner and hotel"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔식",
+          "en": "Hotel"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "Local"
+        },
+        "d": {
+          "ko": "송별 만찬",
+          "en": "Farewell dinner"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "마드리드 4성 호텔",
+          "en": "4-star hotel in Madrid"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "마드리드",
+          "en": "Madrid"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 8,
+      "title": {
+        "ko": "마드리드 → 바르셀로나 · 출국",
+        "en": "Madrid → Barcelona · departure"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "호텔 조식 · 바르셀로나 이동",
+            "en": "Breakfast, then transfer to Barcelona"
+          }
+        },
+        {
+          "t": "13:00",
+          "text": {
+            "ko": "중식 — 자유식 · 카탈루냐 광장 · 람블라스 산책",
+            "en": "Lunch on your own, Plaça de Catalunya and Las Ramblas"
+          }
+        },
+        {
+          "t": "17:00",
+          "text": {
+            "ko": "바르셀로나 공항 이동 · 출국 수속",
+            "en": "To Barcelona airport for check-in"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔식",
+          "en": "Hotel"
+        },
+        "l": {
+          "ko": "자유식",
+          "en": "Own arrangement"
+        },
+        "d": {
+          "ko": "기내식",
+          "en": "In-flight"
+        }
+      },
+      "stay": null,
+      "move": ""
+    },
+    {
+      "n": 9,
+      "title": {
+        "ko": "인천 도착",
+        "en": "Arrive Incheon"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "—",
+          "text": {
+            "ko": "인천국제공항 도착 · 해산",
+            "en": "Arrive Incheon, tour ends"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "기내식",
+          "en": "In-flight"
+        },
+        "l": "",
+        "d": ""
+      },
+      "stay": null,
+      "move": ""
+    }
+  ],
+  "hotels": [
+    {
+      "name": {
+        "ko": "스페인 일주 4성 호텔 (도시별)",
+        "en": "4-star hotels across Spain by city"
+      },
+      "grade": "4",
+      "area": {
+        "ko": "도심 20~30분 (바르셀로나·발렌시아·그라나다·세비야·마드리드)",
+        "en": "Within 20–30 min of each city centre"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [
+        {
+          "ko": "조식 뷔페",
+          "en": "Breakfast buffet"
+        },
+        {
+          "ko": "무료 Wi-Fi",
+          "en": "Free Wi-Fi"
+        }
+      ],
+      "note": {
+        "ko": "단체 인원(40~45인)에 맞춰 같은 등급 호텔로 확정되며, 확정 호텔명·객실은 예약 시 안내드립니다.",
+        "en": "Hotels are confirmed for the group size (40–45) at the same grade; names and rooms are given at booking."
+      },
+      "nights": 7
+    }
+  ],
+  "meals": {
+    "special": [
+      {
+        "name": {
+          "ko": "빠에야",
+          "en": "Paella"
+        },
+        "desc": {
+          "ko": "발렌시아에서 먹는 지중해 쌀 요리 정식.",
+          "en": "The Valencian rice dish, served at its source."
+        }
+      }
+    ]
+  }
+},
+  /* MTA-WD-ALA5 */
+  "MTA-WD-ALA5": {
+  "hotelGrade": {
+    "ko": "5성",
+    "en": "5-star"
+  },
+  "points": [
+    {
+      "ko": "꼭자일라우 2,450m 종주",
+      "en": "Kok-Zhailau ridge at 2,450 m"
+    },
+    {
+      "ko": "침블락 3단계 곤돌라 · 믠즐끼 빙하 3,100m",
+      "en": "Shymbulak three-stage gondola and the Mynzhilky glacier, 3,100 m"
+    },
+    {
+      "ko": "빅알마티 호수 전망대 2,600m",
+      "en": "Big Almaty Lake viewpoint at 2,600 m"
+    },
+    {
+      "ko": "아라산 사우나 스파",
+      "en": "Araasan sauna and spa"
+    },
+    {
+      "ko": "매일 전용차량 · 한국어 가이드",
+      "en": "Private vehicle and Korean-speaking guide daily"
+    }
+  ],
+  "days": [
+    {
+      "n": 1,
+      "title": {
+        "ko": "인천 → 알마티",
+        "en": "Incheon → Almaty"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "11:40",
+          "text": {
+            "ko": "KC910 인천 출발",
+            "en": "KC910 departs Incheon"
+          }
+        },
+        {
+          "t": "14:50",
+          "text": {
+            "ko": "알마티 도착 (현지 시각) · 가이드 미팅",
+            "en": "Arrive Almaty local time, meet the guide"
+          }
+        },
+        {
+          "t": "15:30",
+          "text": {
+            "ko": "전용차량으로 호텔 이동 · 체크인",
+            "en": "Private transfer and hotel check-in"
+          }
+        },
+        {
+          "t": "18:30",
+          "text": {
+            "ko": "저녁식사 — 현지식",
+            "en": "Dinner — local dishes"
+          }
+        },
+        {
+          "t": "20:00",
+          "text": {
+            "ko": "호텔 복귀 · 휴식",
+            "en": "Back to the hotel and rest"
+          }
+        }
+      ],
+      "meals": {
+        "b": "",
+        "l": {
+          "ko": "기내식",
+          "en": "In-flight"
+        },
+        "d": {
+          "ko": "현지식",
+          "en": "Local"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "RAXAT PALACE 호텔 또는 동급 (준5성)",
+          "en": "RAXAT PALACE or similar (near 5-star)"
+        },
+        "grade": "5",
+        "area": {
+          "ko": "알마티 시내",
+          "en": "Central Almaty"
+        }
+      },
+      "move": "KC910"
+    },
+    {
+      "n": 2,
+      "title": {
+        "ko": "꼭자일라우 종주 (2,450m)",
+        "en": "Kok-Zhailau ridge (2,450 m)"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "07:30",
+          "text": {
+            "ko": "호텔 조식",
+            "en": "Breakfast at the hotel"
+          }
+        },
+        {
+          "t": "08:30",
+          "text": {
+            "ko": "메데우 입구 이동",
+            "en": "Transfer to the Medeu trailhead"
+          }
+        },
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "트레킹 시작 — 꼭자일라우(2,450m) 종주",
+            "en": "Trek starts — the Kok-Zhailau ridge, 2,450 m"
+          }
+        },
+        {
+          "t": "12:30",
+          "text": {
+            "ko": "점심 — 간편식 (산상)",
+            "en": "Lunch — packed meal on the mountain"
+          }
+        },
+        {
+          "t": "16:00",
+          "text": {
+            "ko": "트레킹 종료 · 호텔 이동",
+            "en": "Trek ends, transfer to the hotel"
+          }
+        },
+        {
+          "t": "18:30",
+          "text": {
+            "ko": "저녁식사 — 현지식 · 호텔 복귀",
+            "en": "Dinner — local dishes, back to the hotel"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔식",
+          "en": "Hotel"
+        },
+        "l": {
+          "ko": "간편식",
+          "en": "Packed"
+        },
+        "d": {
+          "ko": "현지식",
+          "en": "Local"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "RAXAT PALACE 호텔 또는 동급",
+          "en": "RAXAT PALACE or similar"
+        },
+        "grade": "5",
+        "area": {
+          "ko": "알마티 시내",
+          "en": "Central Almaty"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 3,
+      "title": {
+        "ko": "침블락 → 믠즐끼 빙하 (3,100m)",
+        "en": "Shymbulak → Mynzhilky glacier (3,100 m)"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "07:30",
+          "text": {
+            "ko": "호텔 조식",
+            "en": "Breakfast at the hotel"
+          }
+        },
+        {
+          "t": "08:30",
+          "text": {
+            "ko": "메데우 이동",
+            "en": "Transfer to Medeu"
+          }
+        },
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "케이블카 탑승 → 침블락",
+            "en": "Cable car up to Shymbulak"
+          }
+        },
+        {
+          "t": "09:30",
+          "text": {
+            "ko": "트레킹 — 믠즐끼(3,100m) 빙하 감상",
+            "en": "Trek to the Mynzhilky glacier at 3,100 m"
+          }
+        },
+        {
+          "t": "12:30",
+          "text": {
+            "ko": "점심 — 간편식",
+            "en": "Lunch — packed meal"
+          }
+        },
+        {
+          "t": "15:30",
+          "text": {
+            "ko": "하산 · 차량 이동",
+            "en": "Descend and transfer"
+          }
+        },
+        {
+          "t": "16:30",
+          "text": {
+            "ko": "저녁식사 — 한식 삼겹살",
+            "en": "Dinner — Korean pork belly"
+          }
+        },
+        {
+          "t": "18:00",
+          "text": {
+            "ko": "호텔 복귀 · 휴식",
+            "en": "Back to the hotel and rest"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔식",
+          "en": "Hotel"
+        },
+        "l": {
+          "ko": "간편식",
+          "en": "Packed"
+        },
+        "d": {
+          "ko": "한식",
+          "en": "Korean"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "RAXAT PALACE 호텔 또는 동급",
+          "en": "RAXAT PALACE or similar"
+        },
+        "grade": "5",
+        "area": {
+          "ko": "알마티 시내",
+          "en": "Central Almaty"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 4,
+      "title": {
+        "ko": "빅알마티 호수 → 사우나 → 출국",
+        "en": "Big Almaty Lake → spa → departure"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "07:30",
+          "text": {
+            "ko": "호텔 조식",
+            "en": "Breakfast at the hotel"
+          }
+        },
+        {
+          "t": "08:30",
+          "text": {
+            "ko": "빅알마티 호수로 이동 · 트레킹 시작",
+            "en": "Transfer to Big Almaty Lake and start the trek"
+          }
+        },
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "호수 전망대(2,600m) 트레킹",
+            "en": "Trek to the lake viewpoint at 2,600 m"
+          }
+        },
+        {
+          "t": "12:30",
+          "text": {
+            "ko": "점심 — 간편식",
+            "en": "Lunch — packed meal"
+          }
+        },
+        {
+          "t": "15:00",
+          "text": {
+            "ko": "트레킹 종료 · 시내 이동",
+            "en": "Trek ends, back to the city"
+          }
+        },
+        {
+          "t": "16:00",
+          "text": {
+            "ko": "아라산 사우나 스파",
+            "en": "Araasan sauna and spa"
+          }
+        },
+        {
+          "t": "18:30",
+          "text": {
+            "ko": "저녁식사 — 양갈비 현지식",
+            "en": "Dinner — local lamb"
+          }
+        },
+        {
+          "t": "20:00",
+          "text": {
+            "ko": "공항 이동 준비 · 22:30 공항 도착 · 출국 수속",
+            "en": "Prepare for the airport, arrive 22:30 for check-in"
+          }
+        },
+        {
+          "t": "00:25",
+          "text": {
+            "ko": "KC909 알마티 출발 (기내 숙박)",
+            "en": "KC909 departs Almaty (night on board)"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔식",
+          "en": "Hotel"
+        },
+        "l": {
+          "ko": "간편식",
+          "en": "Packed"
+        },
+        "d": {
+          "ko": "현지식 양갈비",
+          "en": "Local lamb"
+        }
+      },
+      "stay": null,
+      "move": "KC909"
+    },
+    {
+      "n": 5,
+      "title": {
+        "ko": "인천 도착",
+        "en": "Arrive Incheon"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:10",
+          "text": {
+            "ko": "인천국제공항 도착 · 해산",
+            "en": "Arrive Incheon, tour ends"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "기내식",
+          "en": "In-flight"
+        },
+        "l": "",
+        "d": ""
+      },
+      "stay": null,
+      "move": ""
+    }
+  ],
+  "hotels": [
+    {
+      "name": {
+        "ko": "RAXAT PALACE 호텔 (준5성) 또는 동급",
+        "en": "RAXAT PALACE (near 5-star) or similar"
+      },
+      "grade": "5",
+      "area": {
+        "ko": "알마티 시내",
+        "en": "Central Almaty"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [
+        {
+          "ko": "조식 뷔페",
+          "en": "Breakfast buffet"
+        },
+        {
+          "ko": "레스토랑·바",
+          "en": "Restaurant and bar"
+        },
+        {
+          "ko": "무료 Wi-Fi",
+          "en": "Free Wi-Fi"
+        }
+      ],
+      "note": {
+        "ko": "확정 호텔명·객실은 예약 확정 시 안내드립니다.",
+        "en": "Final hotel names and rooms are confirmed at booking."
+      },
+      "nights": 3
+    }
+  ],
+  "meals": {
+    "special": [
+      {
+        "name": {
+          "ko": "한식 삼겹살 · 양갈비",
+          "en": "Korean pork belly and local lamb"
+        },
+        "desc": {
+          "ko": "트레킹 후 현지 식당에서 제공하는 한식과 카자흐 전통 양갈비.",
+          "en": "Korean dishes and Kazakh lamb served after the trek days."
+        }
+      }
+    ]
+  }
+},
+  /* MTA-WD-ALG5 */
+  "MTA-WD-ALG5": {
+  "hotelGrade": {
+    "ko": "5성",
+    "en": "5-star"
+  },
+  "points": [
+    {
+      "ko": "누르따우 CC 18홀 2회 · 자일라우 CC 1회",
+      "en": "Two 18-hole rounds at Nurtau and one at Zhailau"
+    },
+    {
+      "ko": "5성 라핫팰리스 또는 4성 세라인 선택",
+      "en": "Choose Rahat Palace 5-star or Serain 4-star"
+    },
+    {
+      "ko": "젠코바 성당 · 젤레니바자르 시장",
+      "en": "Zenkov cathedral and the Green Bazaar"
+    },
+    {
+      "ko": "샤슬릭 · 카자흐 전통식 · 한식",
+      "en": "Shashlik, Kazakh dishes and Korean meals"
+    },
+    {
+      "ko": "4박 6일 · 5박 7일 확장 가능",
+      "en": "Extendable to 4N6D or 5N7D"
+    }
+  ],
+  "days": [
+    {
+      "n": 1,
+      "title": {
+        "ko": "인천 → 알마티",
+        "en": "Incheon → Almaty"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "16:00",
+          "text": {
+            "ko": "인천국제공항 집결 · 출국 수속",
+            "en": "Meet at Incheon airport for check-in"
+          }
+        },
+        {
+          "t": "18:15",
+          "text": {
+            "ko": "OZ577 인천 출발",
+            "en": "OZ577 departs Incheon"
+          }
+        },
+        {
+          "t": "20:50",
+          "text": {
+            "ko": "알마티 도착 · 가이드 미팅 · 호텔 이동",
+            "en": "Arrive Almaty, meet the guide and transfer"
+          }
+        },
+        {
+          "t": "22:00",
+          "text": {
+            "ko": "호텔 투숙 · 휴식",
+            "en": "Hotel check-in and rest"
+          }
+        }
+      ],
+      "meals": {
+        "b": "",
+        "l": {
+          "ko": "기내식",
+          "en": "In-flight"
+        },
+        "d": {
+          "ko": "기내식",
+          "en": "In-flight"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "라핫팰리스(5성) 또는 세라인(4성) 또는 동급",
+          "en": "Rahat Palace 5-star or Serain 4-star or similar"
+        },
+        "grade": "5",
+        "area": {
+          "ko": "알마티 시내",
+          "en": "Central Almaty"
+        }
+      },
+      "move": "OZ577"
+    },
+    {
+      "n": 2,
+      "title": {
+        "ko": "누르따우 18홀 · 젠코바 성당",
+        "en": "Nurtau 18 holes and Zenkov cathedral"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "07:30",
+          "text": {
+            "ko": "호텔 조식",
+            "en": "Breakfast at the hotel"
+          }
+        },
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "누르따우 CC 18홀 라운딩 (그린피 포함)",
+            "en": "18 holes at Nurtau CC, green fee included"
+          }
+        },
+        {
+          "t": "12:30",
+          "text": {
+            "ko": "클럽하우스 중식 (현지 결제)",
+            "en": "Clubhouse lunch, paid locally"
+          }
+        },
+        {
+          "t": "15:00",
+          "text": {
+            "ko": "젠코바 성당 — 대지진을 견딘 목조 성당",
+            "en": "Zenkov cathedral, the wooden church that survived the earthquake"
+          }
+        },
+        {
+          "t": "18:30",
+          "text": {
+            "ko": "저녁식사 — 한식 · 호텔",
+            "en": "Dinner — Korean, back to the hotel"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔식",
+          "en": "Hotel"
+        },
+        "l": {
+          "ko": "불포함",
+          "en": "Not included"
+        },
+        "d": {
+          "ko": "한식",
+          "en": "Korean"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "라핫팰리스(5성) 또는 세라인(4성) 또는 동급",
+          "en": "Rahat Palace or Serain or similar"
+        },
+        "grade": "5",
+        "area": {
+          "ko": "알마티 시내",
+          "en": "Central Almaty"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 3,
+      "title": {
+        "ko": "자일라우 18홀 · 젤레니바자르",
+        "en": "Zhailau 18 holes and the Green Bazaar"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "07:30",
+          "text": {
+            "ko": "호텔 조식",
+            "en": "Breakfast at the hotel"
+          }
+        },
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "자일라우 CC 18홀 라운딩 (그린피 포함)",
+            "en": "18 holes at Zhailau CC, green fee included"
+          }
+        },
+        {
+          "t": "12:30",
+          "text": {
+            "ko": "클럽하우스 중식 (현지 결제)",
+            "en": "Clubhouse lunch, paid locally"
+          }
+        },
+        {
+          "t": "15:00",
+          "text": {
+            "ko": "젤레니바자르 — 알마티 최대 재래시장 (고려인 상인)",
+            "en": "Green Bazaar — Almaty’s largest market, with Koryo-saram traders"
+          }
+        },
+        {
+          "t": "18:30",
+          "text": {
+            "ko": "저녁식사 — 샤슬릭 · 호텔",
+            "en": "Dinner — shashlik, back to the hotel"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔식",
+          "en": "Hotel"
+        },
+        "l": {
+          "ko": "불포함",
+          "en": "Not included"
+        },
+        "d": {
+          "ko": "샤슬릭 특식",
+          "en": "Shashlik"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "라핫팰리스(5성) 또는 세라인(4성) 또는 동급",
+          "en": "Rahat Palace or Serain or similar"
+        },
+        "grade": "5",
+        "area": {
+          "ko": "알마티 시내",
+          "en": "Central Almaty"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 4,
+      "title": {
+        "ko": "누르따우 18홀 · 아르바트 거리 → 출국",
+        "en": "Nurtau 18 holes, Arbat street → departure"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "07:30",
+          "text": {
+            "ko": "호텔 조식",
+            "en": "Breakfast at the hotel"
+          }
+        },
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "누르따우 CC 18홀 라운딩 (그린피 포함)",
+            "en": "18 holes at Nurtau CC, green fee included"
+          }
+        },
+        {
+          "t": "12:30",
+          "text": {
+            "ko": "클럽하우스 중식 (현지 결제)",
+            "en": "Clubhouse lunch, paid locally"
+          }
+        },
+        {
+          "t": "15:00",
+          "text": {
+            "ko": "아르바트 거리 — 알마티의 명동",
+            "en": "Arbat street — Almaty’s Myeongdong"
+          }
+        },
+        {
+          "t": "18:30",
+          "text": {
+            "ko": "저녁식사 후 공항 이동 · OZ578 22:10 출발",
+            "en": "Dinner, then the airport for OZ578 at 22:10"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔식",
+          "en": "Hotel"
+        },
+        "l": {
+          "ko": "불포함",
+          "en": "Not included"
+        },
+        "d": {
+          "ko": "현지식",
+          "en": "Local"
+        }
+      },
+      "stay": null,
+      "move": "OZ578"
+    },
+    {
+      "n": 5,
+      "title": {
+        "ko": "인천 도착",
+        "en": "Arrive Incheon"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "07:40",
+          "text": {
+            "ko": "인천국제공항 도착 · 해산",
+            "en": "Arrive Incheon, tour ends"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "기내식",
+          "en": "In-flight"
+        },
+        "l": "",
+        "d": ""
+      },
+      "stay": null,
+      "move": ""
+    }
+  ],
+  "hotels": [
+    {
+      "name": {
+        "ko": "라핫팰리스 호텔 (5성)",
+        "en": "Rahat Palace Hotel (5-star)"
+      },
+      "grade": "5",
+      "area": {
+        "ko": "알마티 시내",
+        "en": "Central Almaty"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [
+        {
+          "ko": "조식 뷔페",
+          "en": "Breakfast buffet"
+        },
+        {
+          "ko": "실내수영장·피트니스",
+          "en": "Indoor pool and gym"
+        }
+      ],
+      "note": {
+        "ko": "4성 세라인 호텔을 고르시면 요금이 낮아집니다. 확정 호텔은 예약 시 안내드립니다.",
+        "en": "Choosing the 4-star Serain lowers the rate; the final hotel is confirmed at booking."
+      },
+      "nights": 3
+    },
+    {
+      "name": {
+        "ko": "세라인 호텔 (4성)",
+        "en": "Serain Hotel (4-star)"
+      },
+      "grade": "4",
+      "area": {
+        "ko": "알마티 시내",
+        "en": "Central Almaty"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [
+        {
+          "ko": "조식 뷔페",
+          "en": "Breakfast buffet"
+        }
+      ],
+      "note": {
+        "ko": "5성과 4성 중 선택 가능합니다.",
+        "en": "Available as the 4-star alternative."
+      },
+      "nights": 3
+    }
+  ],
+  "meals": {
+    "special": [
+      {
+        "name": {
+          "ko": "샤슬릭",
+          "en": "Shashlik"
+        },
+        "desc": {
+          "ko": "양갈비·닭꼬치·오리와 캅카스 샐러드, 하차푸리 치즈빵으로 나오는 카자흐 특식.",
+          "en": "Lamb and chicken skewers, duck, Caucasus salads and khachapuri."
+        }
+      },
+      {
+        "name": {
+          "ko": "카작 메뉴",
+          "en": "Kazakh set"
+        },
+        "desc": {
+          "ko": "베스파르막(말고기 수제비) · 쿠우르닥(양고기 감자조림) · 바우르사키 전통빵.",
+          "en": "Beshbarmak, kuurdak and baursak."
+        }
+      }
+    ]
+  }
+},
+  /* MTA-WD-ALA6 */
+  "MTA-WD-ALA6": {
+  "hotelGrade": {
+    "ko": "5성",
+    "en": "5-star"
+  },
+  "points": [
+    {
+      "ko": "침블락 3단계 곤돌라 3,200m",
+      "en": "Shymbulak three-stage gondola to 3,200 m"
+    },
+    {
+      "ko": "차린 캐년 성의 계곡",
+      "en": "Charyn Canyon’s Valley of Castles"
+    },
+    {
+      "ko": "콜사이 호수 트레킹 · 카인디 호수",
+      "en": "Kolsai lakes trek and Lake Kaindy"
+    },
+    {
+      "ko": "콕토베 케이블카 · 젤레니바자르",
+      "en": "Kok-Tobe cable car and the Green Bazaar"
+    },
+    {
+      "ko": "노쇼핑 · 노옵션",
+      "en": "No shopping, no optional tours"
+    }
+  ],
+  "days": [
+    {
+      "n": 1,
+      "title": {
+        "ko": "인천 → 알마티",
+        "en": "Incheon → Almaty"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "18:10",
+          "text": {
+            "ko": "OZ577 인천 출발",
+            "en": "OZ577 departs Incheon"
+          }
+        },
+        {
+          "t": "20:40",
+          "text": {
+            "ko": "알마티 도착 · 가이드 미팅 · 호텔 투숙",
+            "en": "Arrive Almaty, meet the guide, hotel check-in"
+          }
+        }
+      ],
+      "meals": {
+        "b": "",
+        "l": {
+          "ko": "기내식",
+          "en": "In-flight"
+        },
+        "d": {
+          "ko": "기내식",
+          "en": "In-flight"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "라핫팰리스(5성) 또는 그랜드밀돔(4성) 또는 동급",
+          "en": "Rahat Palace 5-star or Grand Mildom 4-star or similar"
+        },
+        "grade": "5",
+        "area": {
+          "ko": "알마티 시내",
+          "en": "Central Almaty"
+        }
+      },
+      "move": "OZ577"
+    },
+    {
+      "n": 2,
+      "title": {
+        "ko": "알마티 시내 · 침블락",
+        "en": "Central Almaty and Shymbulak"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "중앙 역사 박물관 (중앙아시아 최대 규모)",
+            "en": "Central State Museum, the largest in Central Asia"
+          }
+        },
+        {
+          "t": "11:00",
+          "text": {
+            "ko": "28인 판필로바 전사 공원 · 젠코바 성당",
+            "en": "Panfilov park and Zenkov cathedral"
+          }
+        },
+        {
+          "t": "12:30",
+          "text": {
+            "ko": "중식 — 현지식",
+            "en": "Lunch — local dishes"
+          }
+        },
+        {
+          "t": "14:00",
+          "text": {
+            "ko": "메데우 스케이트링크 · 침블락 리조트 — 3단계 곤돌라 (천산 3,200m)",
+            "en": "Medeu rink and Shymbulak resort — three-stage gondola to 3,200 m"
+          }
+        },
+        {
+          "t": "18:30",
+          "text": {
+            "ko": "석식 — 현지식 · 호텔",
+            "en": "Dinner — local dishes, back to the hotel"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔식",
+          "en": "Hotel"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "Local"
+        },
+        "d": {
+          "ko": "현지식",
+          "en": "Local"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "라핫팰리스(5성) 또는 그랜드밀돔(4성) 또는 동급",
+          "en": "Rahat Palace or Grand Mildom or similar"
+        },
+        "grade": "5",
+        "area": {
+          "ko": "알마티 시내",
+          "en": "Central Almaty"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 3,
+      "title": {
+        "ko": "차린 캐년 · 사티 마을",
+        "en": "Charyn Canyon and Sati village"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "08:30",
+          "text": {
+            "ko": "호텔 출발 · 차린 캐년 이동 (215km · 약 3시간 30분)",
+            "en": "Depart for Charyn Canyon (215 km, about 3 h 30 min)"
+          }
+        },
+        {
+          "t": "11:30",
+          "text": {
+            "ko": "이동 중 과일·채소 재래시장 · 중식",
+            "en": "Fruit and vegetable market en route, then lunch"
+          }
+        },
+        {
+          "t": "14:00",
+          "text": {
+            "ko": "차린 캐년 — 성의 계곡 (Valley of Castles)",
+            "en": "Charyn Canyon — the Valley of Castles"
+          }
+        },
+        {
+          "t": "16:30",
+          "text": {
+            "ko": "사티 마을 이동 (약 2시간) · 블랙 캐년",
+            "en": "Transfer to Sati village (about 2 hours) via Black Canyon"
+          }
+        },
+        {
+          "t": "19:00",
+          "text": {
+            "ko": "석식 · 호텔 투숙 · 자유시간",
+            "en": "Dinner, hotel check-in and free time"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔식",
+          "en": "Hotel"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "Local"
+        },
+        "d": {
+          "ko": "현지식",
+          "en": "Local"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "GRAND KOLSAY · SATY 호텔 · GRAND HAYAT 또는 동급",
+          "en": "GRAND KOLSAY · SATY hotel · GRAND HAYAT or similar"
+        },
+        "grade": "4",
+        "area": {
+          "ko": "사티 마을",
+          "en": "Sati village"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 4,
+      "title": {
+        "ko": "카인디 호수 · 콜사이 호수 → 알마티",
+        "en": "Lake Kaindy and the Kolsai lakes → Almaty"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "07:30",
+          "text": {
+            "ko": "호텔 조식",
+            "en": "Breakfast at the hotel"
+          }
+        },
+        {
+          "t": "08:30",
+          "text": {
+            "ko": "카인디 호수로 이동 (약 30분) · 차량 변경 후 산길 30분 · 부르곤 10분 · 도보 20분",
+            "en": "To Lake Kaindy (30 min), then a mountain road 30 min, Burkhon 10 min and a 20-min walk"
+          }
+        },
+        {
+          "t": "10:30",
+          "text": {
+            "ko": "카인디 호수 관광 — 대지진으로 형성된 수중 가문비나무 숲",
+            "en": "Lake Kaindy — a spruce forest drowned by an earthquake"
+          }
+        },
+        {
+          "t": "12:30",
+          "text": {
+            "ko": "사티 마을 하산 · 중식",
+            "en": "Descend to Sati village for lunch"
+          }
+        },
+        {
+          "t": "14:00",
+          "text": {
+            "ko": "콜사이 호수 (lower Kolsai) 트레킹 약 1시간",
+            "en": "One-hour trek along the lower Kolsai lake"
+          }
+        },
+        {
+          "t": "16:00",
+          "text": {
+            "ko": "알마티 귀환 (약 4시간) · 석식 · 호텔",
+            "en": "Return to Almaty (about 4 hours), dinner and hotel"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔식",
+          "en": "Hotel"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "Local"
+        },
+        "d": {
+          "ko": "현지식",
+          "en": "Local"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "라핫팰리스(5성) 또는 그랜드밀돔(4성) 또는 동급",
+          "en": "Rahat Palace or Grand Mildom or similar"
+        },
+        "grade": "5",
+        "area": {
+          "ko": "알마티 시내",
+          "en": "Central Almaty"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 5,
+      "title": {
+        "ko": "콕토베 · 시내 관광 → 출국",
+        "en": "Kok-Tobe, city sightseeing → departure"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "콕토베 언덕 케이블카 — 알마티 시내 전망",
+            "en": "Kok-Tobe cable car with the whole city below"
+          }
+        },
+        {
+          "t": "11:00",
+          "text": {
+            "ko": "초대 대통령공원 · 젤레니바자르 재래시장",
+            "en": "First President’s park and the Green Bazaar"
+          }
+        },
+        {
+          "t": "12:30",
+          "text": {
+            "ko": "중식 — 현지식 · 아르바트 거리",
+            "en": "Lunch — local dishes, then Arbat street"
+          }
+        },
+        {
+          "t": "18:30",
+          "text": {
+            "ko": "석식 후 공항 이동 · OZ578 23:10 출발",
+            "en": "Dinner, then the airport for OZ578 at 23:10"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔식",
+          "en": "Hotel"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "Local"
+        },
+        "d": {
+          "ko": "현지식",
+          "en": "Local"
+        }
+      },
+      "stay": null,
+      "move": "OZ578"
+    },
+    {
+      "n": 6,
+      "title": {
+        "ko": "인천 도착",
+        "en": "Arrive Incheon"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "07:40",
+          "text": {
+            "ko": "인천국제공항 도착 · 해산",
+            "en": "Arrive Incheon, tour ends"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "기내식",
+          "en": "In-flight"
+        },
+        "l": "",
+        "d": ""
+      },
+      "stay": null,
+      "move": ""
+    }
+  ],
+  "hotels": [
+    {
+      "name": {
+        "ko": "라핫팰리스 호텔 (5성)",
+        "en": "Rahat Palace Hotel (5-star)"
+      },
+      "grade": "5",
+      "area": {
+        "ko": "알마티 시내",
+        "en": "Central Almaty"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [
+        {
+          "ko": "조식 뷔페",
+          "en": "Breakfast buffet"
+        },
+        {
+          "ko": "실내수영장·피트니스",
+          "en": "Indoor pool and gym"
+        }
+      ],
+      "note": {
+        "ko": "4성 그랜드밀돔 선택 시 요금이 낮아집니다.",
+        "en": "The 4-star Grand Mildom option lowers the rate."
+      },
+      "nights": 3
+    },
+    {
+      "name": {
+        "ko": "그랜드밀돔 호텔 (4성)",
+        "en": "Grand Mildom Hotel (4-star)"
+      },
+      "grade": "4",
+      "area": {
+        "ko": "알마티 시내",
+        "en": "Central Almaty"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [
+        {
+          "ko": "조식",
+          "en": "Breakfast"
+        }
+      ],
+      "note": {
+        "ko": "5성과 4성 중 선택 가능합니다.",
+        "en": "Available as the 4-star alternative."
+      },
+      "nights": 3
+    },
+    {
+      "name": {
+        "ko": "GRAND KOLSAY · SATY 호텔 (콜사이·사티)",
+        "en": "GRAND KOLSAY · SATY hotel (Kolsai and Sati)"
+      },
+      "grade": "4",
+      "area": {
+        "ko": "사티 마을",
+        "en": "Sati village"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [
+        {
+          "ko": "조식",
+          "en": "Breakfast"
+        }
+      ],
+      "note": {
+        "ko": "산악 지역 숙소라 4성급 수준이며, 확정 호텔은 예약 시 안내드립니다.",
+        "en": "A mountain-area hotel of 4-star standard; final names are confirmed at booking."
+      },
+      "nights": 1
+    }
+  ],
+  "meals": {
+    "special": []
+  }
+},
+  /* MTA-WD-UZB6 */
+  "MTA-WD-UZB6": {
+  "hotelGrade": {
+    "ko": "5성",
+    "en": "5-star"
+  },
+  "points": [
+    {
+      "ko": "타슈켄트 레이크사이드 CC 4게임",
+      "en": "Four rounds at Tashkent Lakeside"
+    },
+    {
+      "ko": "사마르칸드 레기스탄 · 구르 에 아미르",
+      "en": "Samarkand’s Registan and Gur-e-Amir"
+    },
+    {
+      "ko": "고속열차 왕복 (아프로시욥)",
+      "en": "Return high-speed train"
+    },
+    {
+      "ko": "하즈라티 이맘 · 코칼다시 메드레세",
+      "en": "Hazrati Imam and Kukeldash madrasah"
+    },
+    {
+      "ko": "전담 가이드 옵션 (영어·한국어)",
+      "en": "Optional dedicated guide in English or Korean"
+    }
+  ],
+  "days": [
+    {
+      "n": 1,
+      "title": {
+        "ko": "인천 → 타슈켄트",
+        "en": "Incheon → Tashkent"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "—",
+          "text": {
+            "ko": "인천국제공항 출발 (항공편은 확정 시 안내)",
+            "en": "Depart Incheon (flight confirmed at booking)"
+          }
+        },
+        {
+          "t": "—",
+          "text": {
+            "ko": "타슈켄트 도착 · 가이드 미팅 · 호텔 이동 및 휴식",
+            "en": "Arrive Tashkent, meet the guide, transfer and rest"
+          }
+        }
+      ],
+      "meals": {
+        "b": "",
+        "l": {
+          "ko": "기내식",
+          "en": "In-flight"
+        },
+        "d": {
+          "ko": "기내식 또는 현지식",
+          "en": "In-flight or local"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "Wyndham Tashkent 또는 동급",
+          "en": "Wyndham Tashkent or similar"
+        },
+        "grade": "5",
+        "area": {
+          "ko": "타슈켄트 시내",
+          "en": "Central Tashkent"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 2,
+      "title": {
+        "ko": "타슈켄트 — 레이크사이드 골프 2게임",
+        "en": "Tashkent — two rounds at Lakeside"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "07:30",
+          "text": {
+            "ko": "호텔 조식",
+            "en": "Breakfast at the hotel"
+          }
+        },
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "타슈켄트 레이크사이드 골프클럽 이동",
+            "en": "Transfer to Tashkent Lakeside Golf Club"
+          }
+        },
+        {
+          "t": "09:30",
+          "text": {
+            "ko": "골프 2게임 (1게임 약 3시간)",
+            "en": "Two rounds, about three hours each"
+          }
+        },
+        {
+          "t": "17:00",
+          "text": {
+            "ko": "호텔 귀환 · 휴식 · 자유시간",
+            "en": "Back to the hotel, rest and free time"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔식",
+          "en": "Hotel"
+        },
+        "l": {
+          "ko": "불포함",
+          "en": "Not included"
+        },
+        "d": {
+          "ko": "불포함",
+          "en": "Not included"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "Wyndham Tashkent 또는 동급",
+          "en": "Wyndham Tashkent or similar"
+        },
+        "grade": "5",
+        "area": {
+          "ko": "타슈켄트 시내",
+          "en": "Central Tashkent"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 3,
+      "title": {
+        "ko": "타슈켄트 — 레이크사이드 골프 2게임",
+        "en": "Tashkent — two more rounds at Lakeside"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "07:30",
+          "text": {
+            "ko": "호텔 조식",
+            "en": "Breakfast at the hotel"
+          }
+        },
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "레이크사이드 골프클럽 이동",
+            "en": "Transfer to Lakeside Golf Club"
+          }
+        },
+        {
+          "t": "09:30",
+          "text": {
+            "ko": "골프 2게임",
+            "en": "Two rounds"
+          }
+        },
+        {
+          "t": "17:00",
+          "text": {
+            "ko": "호텔 귀환 · 휴식 · 자유시간",
+            "en": "Back to the hotel, rest and free time"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔식",
+          "en": "Hotel"
+        },
+        "l": {
+          "ko": "불포함",
+          "en": "Not included"
+        },
+        "d": {
+          "ko": "불포함",
+          "en": "Not included"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "Wyndham Tashkent 또는 동급",
+          "en": "Wyndham Tashkent or similar"
+        },
+        "grade": "5",
+        "area": {
+          "ko": "타슈켄트 시내",
+          "en": "Central Tashkent"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 4,
+      "title": {
+        "ko": "타슈켄트 → 사마르칸드 (고속열차)",
+        "en": "Tashkent → Samarkand by high-speed train"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "07:30",
+          "text": {
+            "ko": "호텔 조식 · 체크아웃",
+            "en": "Breakfast and check-out"
+          }
+        },
+        {
+          "t": "08:30",
+          "text": {
+            "ko": "역 이동 · 10:49 고속열차로 사마르칸드 이동",
+            "en": "To the station for the 10:49 high-speed train"
+          }
+        },
+        {
+          "t": "12:00",
+          "text": {
+            "ko": "도착 후 드라이버 미팅 · 사마르칸드 시내 관광 — 레기스탄 광장(울루그벡·틸라카리·셰르도르)",
+            "en": "Arrival, meet the driver: Registan square with Ulugbek, Tilya-Kori and Sher-Dor madrasahs"
+          }
+        },
+        {
+          "t": "14:00",
+          "text": {
+            "ko": "중식 — 현지식",
+            "en": "Lunch — local dishes"
+          }
+        },
+        {
+          "t": "15:00",
+          "text": {
+            "ko": "비비하눔 모스크 · 샤히진다 영묘군 · 구르 에 아미르 (티무르 묘소)",
+            "en": "Bibi-Khanym mosque, Shah-i-Zinda and Gur-e-Amir"
+          }
+        },
+        {
+          "t": "18:00",
+          "text": {
+            "ko": "시내 산책 또는 현지 바자르 · 저녁 자유시간 · 호텔 체크인",
+            "en": "City walk or the bazaar, free evening and hotel check-in"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔식",
+          "en": "Hotel"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "Local"
+        },
+        "d": {
+          "ko": "불포함",
+          "en": "Not included"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "사마르칸드 5성 또는 동급 (미노르 바이 민용 등)",
+          "en": "5-star hotel in Samarkand or similar"
+        },
+        "grade": "5",
+        "area": {
+          "ko": "사마르칸드",
+          "en": "Samarkand"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 5,
+      "title": {
+        "ko": "사마르칸드 → 타슈켄트",
+        "en": "Samarkand → Tashkent"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "08:00",
+          "text": {
+            "ko": "호텔 조식 · 10:00 가이드 미팅",
+            "en": "Breakfast and a 10:00 guide meeting"
+          }
+        },
+        {
+          "t": "10:30",
+          "text": {
+            "ko": "이터널 시티 — 음식·건축·공예·와인 테이스팅 복합 관광지",
+            "en": "Eternal City — food, architecture, crafts and wine tasting in one complex"
+          }
+        },
+        {
+          "t": "12:30",
+          "text": {
+            "ko": "중식 — 현지식 · 아프라시아브 박물관 · 울루그벡 천문대",
+            "en": "Lunch, then the Afrasiab museum and Ulugbek’s observatory"
+          }
+        },
+        {
+          "t": "14:30",
+          "text": {
+            "ko": "시아브 바자르 — 사마르칸드에서 가장 생동감 있는 전통시장",
+            "en": "Siab bazaar, the liveliest market in Samarkand"
+          }
+        },
+        {
+          "t": "16:56",
+          "text": {
+            "ko": "고속열차로 타슈켄트 귀환 (19:17 도착) · 호텔 이동 및 휴식",
+            "en": "High-speed train back to Tashkent (arrive 19:17), hotel and rest"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔식",
+          "en": "Hotel"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "Local"
+        },
+        "d": {
+          "ko": "불포함",
+          "en": "Not included"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "Wyndham Tashkent 또는 동급",
+          "en": "Wyndham Tashkent or similar"
+        },
+        "grade": "5",
+        "area": {
+          "ko": "타슈켄트 시내",
+          "en": "Central Tashkent"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 6,
+      "title": {
+        "ko": "타슈켄트 시내 → 인천",
+        "en": "Tashkent city → Incheon"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "호텔 조식 · 10:00 가이드 미팅",
+            "en": "Breakfast and a 10:00 guide meeting"
+          }
+        },
+        {
+          "t": "10:30",
+          "text": {
+            "ko": "하즈라티 이맘 콤플렉스 · 미노르 모스크 · 우즈베키스탄 역사 박물관",
+            "en": "Hazrati Imam complex, Minor mosque and the Museum of History"
+          }
+        },
+        {
+          "t": "13:00",
+          "text": {
+            "ko": "중식 — 현지식 · 아미르 티무르 광장 · 타슈켄트 타워 · 나보이 극장 · 티무르 왕조 박물관 · 코칼다시 메드레세",
+            "en": "Lunch, then Amir Timur square, Tashkent Tower, the Navoi theatre, the Timurid museum and Kukeldash madrasah"
+          }
+        },
+        {
+          "t": "18:30",
+          "text": {
+            "ko": "공항 이동 · 출국 수속",
+            "en": "To the airport for check-in"
+          }
+        },
+        {
+          "t": "21:40",
+          "text": {
+            "ko": "인천행 항공편 출발 (다음 날 오전 인천 도착)",
+            "en": "Depart for Incheon, arriving the next morning"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔식",
+          "en": "Hotel"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "Local"
+        },
+        "d": {
+          "ko": "기내식",
+          "en": "In-flight"
+        }
+      },
+      "stay": null,
+      "move": ""
+    }
+  ],
+  "hotels": [
+    {
+      "name": {
+        "ko": "Wyndham Tashkent (5성) 또는 동급",
+        "en": "Wyndham Tashkent (5-star) or similar"
+      },
+      "grade": "5",
+      "area": {
+        "ko": "타슈켄트 시내",
+        "en": "Central Tashkent"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [
+        {
+          "ko": "조식",
+          "en": "Breakfast"
+        },
+        {
+          "ko": "피트니스·수영장",
+          "en": "Gym and pool"
+        }
+      ],
+      "note": {
+        "ko": "확정 호텔명·객실은 예약 확정 시 안내드립니다.",
+        "en": "Final names and rooms are confirmed at booking."
+      },
+      "nights": 4
+    },
+    {
+      "name": {
+        "ko": "사마르칸드 5성 호텔 또는 동급",
+        "en": "5-star hotel in Samarkand or similar"
+      },
+      "grade": "5",
+      "area": {
+        "ko": "사마르칸드",
+        "en": "Samarkand"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [
+        {
+          "ko": "조식",
+          "en": "Breakfast"
+        }
+      ],
+      "note": {
+        "ko": "사마르칸드 시내 5성급으로 배정됩니다.",
+        "en": "Assigned at 5-star standard in central Samarkand."
+      },
+      "nights": 1
+    }
+  ],
+  "meals": {
+    "special": []
+  }
+},
+  /* MTA-OB-GZ5D */
+  "MTA-OB-GZ5D": {
+  "hotelGrade": {
+    "ko": "5성",
+    "en": "5-star"
+  },
+  "points": [
+    {
+      "ko": "리보 소칠공 (세계자연유산·5A)",
+      "en": "Libo Xiaoqikong (World Natural Heritage, 5A)"
+    },
+    {
+      "ko": "야오산 고채 야오왕연",
+      "en": "Yaoshan village and the Yao king’s banquet"
+    },
+    {
+      "ko": "서강천호묘채 환장·야경 촬영",
+      "en": "Xijiang Miao village welcome and night photography"
+    },
+    {
+      "ko": "하사고진 · 천하담 · 선셋카페",
+      "en": "Xiasi old town, Tianhetan and the sunset café"
+    },
+    {
+      "ko": "구이양 매일 커피 — 챔피언 커피·수설커피",
+      "en": "A Guiyang coffee every day — champion pour-over and forest café"
+    }
+  ],
+  "days": [
+    {
+      "n": 1,
+      "title": {
+        "ko": "인천 → 구이양",
+        "en": "Incheon → Guiyang"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "20:00",
+          "text": {
+            "ko": "인천국제공항 T1 집결 · 출국 수속",
+            "en": "Meet at Incheon T1 for check-in"
+          }
+        },
+        {
+          "t": "22:15",
+          "text": {
+            "ko": "9H8382 인천 출발",
+            "en": "9H8382 departs Incheon"
+          }
+        },
+        {
+          "t": "01:40",
+          "text": {
+            "ko": "구이양 룽둥바오 공항 도착(다음 날) · 가이드 미팅 · 호텔 이동",
+            "en": "Arrive Guiyang Longdongbao after midnight, meet the guide and transfer"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "귀주호텔 영빈루 체크인 · 휴식",
+            "en": "Check in at Guizhou Hotel Yingbin Building and rest"
+          }
+        }
+      ],
+      "meals": {
+        "b": "",
+        "l": "",
+        "d": {
+          "ko": "기내식",
+          "en": "In-flight"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "귀주호텔 영빈루 (5성)",
+          "en": "Guizhou Hotel Yingbin Building (5-star)"
+        },
+        "grade": "5",
+        "area": {
+          "ko": "구이양 시내",
+          "en": "Central Guiyang"
+        }
+      },
+      "move": "9H8382"
+    },
+    {
+      "n": 2,
+      "title": {
+        "ko": "구이양 → 리보 소칠공 → 야오산 고채",
+        "en": "Guiyang → Libo Xiaoqikong → Yaoshan"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "아윈둬창 — 세계 챔피언 바리스타(조지 대장) 핸드드립과 중식",
+            "en": "Ayunduocang — hand-drip by a world-champion barista, then lunch"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "고속철로 리보 이동 (약 2시간)",
+            "en": "High-speed train to Libo (about 2 hours)"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "소칠공 — 68단 폭포와 칠공교, 세계자연유산 5A",
+            "en": "Xiaoqikong — the 68-step falls and Seven-Arch bridge (5A)"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "야오산 고채 — 환영식과 야오왕연",
+            "en": "Yaoshan village — welcome ceremony and the Yao king’s banquet"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "리보 호텔 체크인 · 휴식",
+            "en": "Libo hotel check-in and rest"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔식",
+          "en": "Hotel"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "Local"
+        },
+        "d": {
+          "ko": "야오왕연",
+          "en": "Yao king’s banquet"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "리보 귀주호텔·진선 (5성)",
+          "en": "Libo Guizhou Hotel Select (5-star)"
+        },
+        "grade": "5",
+        "area": {
+          "ko": "리보",
+          "en": "Libo"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 3,
+      "title": {
+        "ko": "리보 → 서강천호묘채",
+        "en": "Libo → Xijiang Miao village"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "소칠공 심화 관람 — 라야폭포 · 수상림",
+            "en": "Xiaoqikong in depth — Laya falls and the water forest"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "서강천호묘채 이동 · 환장 의상과 야경 촬영",
+            "en": "Drive to Xijiang, costume change and night photography"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "석식 — 천호묘연 · 전망대 야경",
+            "en": "Dinner — thousand-household Miao banquet, then the viewpoint at night"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔식",
+          "en": "Hotel"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "Local"
+        },
+        "d": {
+          "ko": "천호묘연",
+          "en": "Miao banquet"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "서강 하오리웨이라 호텔 (5성)",
+          "en": "Xijiang Haoliweila Hotel (5-star)"
+        },
+        "grade": "5",
+        "area": {
+          "ko": "서강천호묘채",
+          "en": "Xijiang"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 4,
+      "title": {
+        "ko": "서강 → 하사고진 · 천하담 · 선셋카페 → 구이양",
+        "en": "Xijiang → Xiasi, Tianhetan, sunset café → Guiyang"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "",
+          "text": {
+            "ko": "하사고진 — 우왕궁·양명서원·묘족 조각루",
+            "en": "Xiasi old town — Yuwang palace and Yangming academy"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "천하담 — 1,400m 수용동 배와 은하궁, 와룡 폭포",
+            "en": "Tianhetan — 1,400 m boat ride through the water cave and Wolong falls"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "주이펑리(구도괴) 선셋카페 — 노을과 산등성이 커피",
+            "en": "Jiudaoguai sunset café on the ridge"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "구이양 귀환 · 마사지·강양으로 피로 회복 · 호텔",
+            "en": "Back to Guiyang for a massage and rest at the hotel"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔식",
+          "en": "Hotel"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "Local"
+        },
+        "d": {
+          "ko": "현지식",
+          "en": "Local"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "귀주호텔 영빈루 (5성)",
+          "en": "Guizhou Hotel Yingbin Building (5-star)"
+        },
+        "grade": "5",
+        "area": {
+          "ko": "구이양 시내",
+          "en": "Central Guiyang"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 5,
+      "title": {
+        "ko": "구이양 — 화과원 백궁 · 수설커피 · 다채귀주성 → 인천",
+        "en": "Guiyang — Huaguoyuan, forest café, Duocai Guizhou → Incheon"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "",
+          "text": {
+            "ko": "화과원 백궁 — 11층 프랑스식 궁전 외관",
+            "en": "Huaguoyuan White Palace — an 11-storey French-style landmark"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "수설커피(树说 Forest Say) — 숲속 4층 카페, 버터 라떼",
+            "en": "Forest Say — a four-storey café in the forest"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "다채귀주성 — 은공예·묘수·차 시음, 기념품 구입",
+            "en": "Duocai Guizhou city — silverwork, Miao embroidery and tea tasting"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "룽둥바오 공항 이동 · 16:40 9H8381 출발 · 21:15 인천 도착",
+            "en": "To Longdongbao airport: 9H8381 at 16:40, Incheon 21:15"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔식",
+          "en": "Hotel"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "Local"
+        },
+        "d": ""
+      },
+      "stay": null,
+      "move": "9H8381"
+    }
+  ],
+  "hotels": [
+    {
+      "name": {
+        "ko": "귀주호텔 영빈루 (5성)",
+        "en": "Guizhou Hotel Yingbin Building (5-star)"
+      },
+      "grade": "5",
+      "area": {
+        "ko": "구이양 시내",
+        "en": "Central Guiyang"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [
+        {
+          "ko": "조식 뷔페",
+          "en": "Breakfast buffet"
+        },
+        {
+          "ko": "무료 Wi-Fi",
+          "en": "Free Wi-Fi"
+        }
+      ],
+      "note": {
+        "ko": "확정 호텔명·객실은 예약 확정 시 안내드립니다.",
+        "en": "Final hotel names are confirmed at booking."
+      },
+      "nights": 2
+    },
+    {
+      "name": {
+        "ko": "리보 귀주호텔·진선 (5성)",
+        "en": "Libo Guizhou Hotel Select (5-star)"
+      },
+      "grade": "5",
+      "area": {
+        "ko": "리보",
+        "en": "Libo"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [
+        {
+          "ko": "조식 뷔페",
+          "en": "Breakfast buffet"
+        }
+      ],
+      "note": {
+        "ko": "동급 호텔로 변경될 수 있습니다.",
+        "en": "A hotel of the same grade may be used."
+      },
+      "nights": 1
+    },
+    {
+      "name": {
+        "ko": "서강 하오리웨이라 호텔 (5성)",
+        "en": "Xijiang Haoliweila Hotel (5-star)"
+      },
+      "grade": "5",
+      "area": {
+        "ko": "서강천호묘채",
+        "en": "Xijiang"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [
+        {
+          "ko": "조식",
+          "en": "Breakfast"
+        },
+        {
+          "ko": "마을 전망",
+          "en": "Village view"
+        }
+      ],
+      "note": {
+        "ko": "마을 안 숙소로 전망대와 가깝습니다.",
+        "en": "Inside the village, close to the viewpoint."
+      },
+      "nights": 1
+    }
+  ],
+  "meals": {
+    "special": [
+      {
+        "name": {
+          "ko": "야오왕연",
+          "en": "Yao king’s banquet"
+        },
+        "desc": {
+          "ko": "야오산 고채에서 손님을 위해 차리는 야오족 전통 만찬.",
+          "en": "The Yao people’s traditional banquet for guests at Yaoshan."
+        }
+      },
+      {
+        "name": {
+          "ko": "천호묘연",
+          "en": "Miao banquet"
+        },
+        "desc": {
+          "ko": "서강천호묘채의 장桌 요리와 민족 공연.",
+          "en": "The long-table dishes and folk performance of Xijiang."
+        }
+      }
+    ]
+  }
+},
+  /* MTA-OB-GZ4D */
+  "MTA-OB-GZ4D": {
+  "hotelGrade": {
+    "ko": "5성",
+    "en": "5-star"
+  },
+  "points": [
+    {
+      "ko": "리보 소칠공 (세계자연유산·5A)",
+      "en": "Libo Xiaoqikong (World Natural Heritage, 5A)"
+    },
+    {
+      "ko": "야오산 고채 야오왕연",
+      "en": "Yaoshan village and the Yao king’s banquet"
+    },
+    {
+      "ko": "서강천호묘채 환장·야경",
+      "en": "Xijiang costume photos and night views"
+    },
+    {
+      "ko": "수설커피 · 다채귀주성",
+      "en": "Forest café and Duocai Guizhou"
+    },
+    {
+      "ko": "매일 커피 1잔",
+      "en": "A daily coffee"
+    }
+  ],
+  "days": [
+    {
+      "n": 1,
+      "title": {
+        "ko": "인천 → 구이양",
+        "en": "Incheon → Guiyang"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "22:15",
+          "text": {
+            "ko": "9H8382 인천 출발",
+            "en": "9H8382 departs Incheon"
+          }
+        },
+        {
+          "t": "01:40",
+          "text": {
+            "ko": "구이양 도착(다음 날) · 가이드 미팅 · 호텔 이동",
+            "en": "Arrive Guiyang after midnight and transfer to the hotel"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "귀주호텔 영빈루 체크인 · 휴식",
+            "en": "Check in and rest at Guizhou Hotel Yingbin Building"
+          }
+        }
+      ],
+      "meals": {
+        "b": "",
+        "l": "",
+        "d": {
+          "ko": "기내식",
+          "en": "In-flight"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "귀주호텔 영빈루 (5성)",
+          "en": "Guizhou Hotel Yingbin Building (5-star)"
+        },
+        "grade": "5",
+        "area": {
+          "ko": "구이양 시내",
+          "en": "Central Guiyang"
+        }
+      },
+      "move": "9H8382"
+    },
+    {
+      "n": 2,
+      "title": {
+        "ko": "구이양 → 리보 → 야오산 고채",
+        "en": "Guiyang → Libo → Yaoshan"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "아윈둬창 — 세계 챔피언 커피와 중식",
+            "en": "Ayunduocang — champion coffee and lunch"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "고속철로 리보 이동 · 소칠공 관람",
+            "en": "High-speed train to Libo and Xiaoqikong"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "야오산 고채 — 환영식과 야오왕연 · 호텔",
+            "en": "Yaoshan village — welcome and Yao banquet, then the hotel"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔식",
+          "en": "Hotel"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "Local"
+        },
+        "d": {
+          "ko": "야오왕연",
+          "en": "Yao banquet"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "리보 귀주호텔·진선 (5성)",
+          "en": "Libo Guizhou Hotel Select (5-star)"
+        },
+        "grade": "5",
+        "area": {
+          "ko": "리보",
+          "en": "Libo"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 3,
+      "title": {
+        "ko": "리보 → 서강천호묘채",
+        "en": "Libo → Xijiang Miao village"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "소칠공 심화 관람",
+            "en": "Xiaoqikong in depth"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "서강천호묘채 이동 · 환장과 야경 촬영",
+            "en": "Xijiang — costume change and night photography"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "석식 — 천호묘연 · 전망대 야경",
+            "en": "Dinner: Miao banquet, then the viewpoint"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔식",
+          "en": "Hotel"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "Local"
+        },
+        "d": {
+          "ko": "천호묘연",
+          "en": "Miao banquet"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "서강 하오리웨이라 호텔 (5성)",
+          "en": "Xijiang Haoliweila Hotel (5-star)"
+        },
+        "grade": "5",
+        "area": {
+          "ko": "서강천호묘채",
+          "en": "Xijiang"
+        }
+      },
+      "move": ""
+    },
+    {
+      "n": 4,
+      "title": {
+        "ko": "서강 → 구이양 → 인천",
+        "en": "Xijiang → Guiyang → Incheon"
+      },
+      "sub": {
+        "ko": "",
+        "en": ""
+      },
+      "blocks": [
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "호텔 조식 · 구이양으로 이동",
+            "en": "Breakfast and drive to Guiyang"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "수설커피 — 숲속 카페에서 버터 라떼",
+            "en": "Forest Say — butter latte in the woods"
+          }
+        },
+        {
+          "t": "",
+          "text": {
+            "ko": "다채귀주성 — 은공예·묘수·차 시음 · 중식",
+            "en": "Duocai Guizhou — silverwork, embroidery and tea, then lunch"
+          }
+        },
+        {
+          "t": "16:40",
+          "text": {
+            "ko": "9H8381 구이양 출발 · 21:15 인천 도착",
+            "en": "9H8381 departs Guiyang, Incheon 21:15"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔식",
+          "en": "Hotel"
+        },
+        "l": {
+          "ko": "현지식",
+          "en": "Local"
+        },
+        "d": ""
+      },
+      "stay": null,
+      "move": "9H8381"
+    }
+  ],
+  "hotels": [
+    {
+      "name": {
+        "ko": "귀주호텔 영빈루 (5성)",
+        "en": "Guizhou Hotel Yingbin Building (5-star)"
+      },
+      "grade": "5",
+      "area": {
+        "ko": "구이양 시내",
+        "en": "Central Guiyang"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [
+        {
+          "ko": "조식 뷔페",
+          "en": "Breakfast buffet"
+        }
+      ],
+      "note": {
+        "ko": "확정 호텔명은 예약 확정 시 안내드립니다.",
+        "en": "Final names at booking."
+      },
+      "nights": 1
+    },
+    {
+      "name": {
+        "ko": "리보 귀주호텔·진선 (5성)",
+        "en": "Libo Guizhou Hotel Select (5-star)"
+      },
+      "grade": "5",
+      "area": {
+        "ko": "리보",
+        "en": "Libo"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [
+        {
+          "ko": "조식 뷔페",
+          "en": "Breakfast buffet"
+        }
+      ],
+      "note": {
+        "ko": "동급 호텔로 변경될 수 있습니다.",
+        "en": "Same-grade substitution possible."
+      },
+      "nights": 1
+    },
+    {
+      "name": {
+        "ko": "서강 하오리웨이라 호텔 (5성)",
+        "en": "Xijiang Haoliweila Hotel (5-star)"
+      },
+      "grade": "5",
+      "area": {
+        "ko": "서강천호묘채",
+        "en": "Xijiang"
+      },
+      "room": {
+        "ko": "2인 1실 기준",
+        "en": "Twin sharing"
+      },
+      "amen": [
+        {
+          "ko": "조식",
+          "en": "Breakfast"
+        }
+      ],
+      "note": {
+        "ko": "마을 안 숙소로 전망대와 가깝습니다.",
+        "en": "Inside the village, near the viewpoint."
+      },
+      "nights": 1
+    }
+  ],
+  "meals": {
+    "special": [
+      {
+        "name": {
+          "ko": "야오왕연 · 천호묘연",
+          "en": "Yao and Miao banquets"
+        },
+        "desc": {
+          "ko": "야오산 고채와 서강천호묘채에서 각각 차려지는 민족 만찬.",
+          "en": "The Yao and Miao banquets served in each village."
+        }
+      }
+    ]
+  }
+}
 };

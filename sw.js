@@ -6,7 +6,7 @@
   https://mantomankorea.com/rights.html
 */
 /* 맨투맨코리아 PWA 서비스워커 — 셸은 캐시, HTML은 네트워크 우선 */
-var CACHE = 'mantoman-v37';   /* 2026-12-15 v37 — MK MART 🍜 K-FOOD MALL 전용관(국내 배달 · 해외 직구 EMS · 13개 국어) */
+var CACHE = 'mantoman-v38';   /* 2026-12-15 v38 — 신규 인바운드 18종 · 해외 8종 · 구이저우 2종 + 방한 시장 권역 필터 */
 var SHELL = [
   './', './index.html', './zh.html', './lock-gate.js', './manifest.json',
   './images/logo-mark.png', './images/mantoman-logo.png', './images/logo-mark-96.png',

@@ -1669,6 +1669,7 @@ html[dir="rtl"] .wfx-c-wx, html[dir="rtl"] .wfx-c-fx { text-align: right; }
         <a class="more" href="#products" data-act="all">전체 보기 →</a>
       </div>
       <div class="chips" id="chips"></div>
+      <div class="chips" id="mktChips" hidden aria-label="방한 시장 권역"></div>
       <div class="ob-style-wrap" id="styleWrap" hidden>
         <div class="ob-style-h"><b>여행 스타일</b><span>걷는 양과 일정 속도로 골라 보세요</span></div>
         <div class="chips" id="styleChips"></div>
@@ -2127,6 +2128,9 @@ html[dir="rtl"] .tf-pax span,html[dir="rtl"] .cx-g b,html[dir="rtl"] .cx-g span{
 <script src="mm-markets.js?v=20261210c"></script>
 <script src="mm-africa.js?v=20261210a"></script>
 <script src="mm-china.js?v=20261215b"></script>
+<script src="mm-inbound.js?v=20261215d"></script>
+<script src="mm-world.js?v=20261215d"></script>
+<script src="mm-guizhou.js?v=20261215d"></script>
 <script src="mm-detail-data.js?v=20261215c"></script>
 <script src="mm-detail.js?v=20261215a"></script>
 <style id="mm-detail-20261215">
@@ -2482,11 +2486,12 @@ var SEED = [
    meet:[{t:'12:00',ko:'샤를 드골 공항 T2E 도착층',en:'Charles de Gaulle T2E arrivals'}, {t:'15:00',ko:'오페라 지구 호텔 로비',en:'Opéra district hotel lobby'}]}
 ];
 
-var PRODUCTS = SEED.slice().concat(window.MM_MKT || []).concat(window.MM_AF || []).concat(window.MM_CN || []);   /* 전통시장 8종 · 아프리카 15종(2026-12-10) · 장시성 2종(2026-12-12) */
+var PRODUCTS = SEED.slice().concat(window.MM_MKT || []).concat(window.MM_AF || []).concat(window.MM_CN || []).concat(window.MM_IB || []).concat(window.MM_WD || []).concat(window.MM_GZ || []);   /* 전통시장 8종 · 아프리카 15종(2026-12-10) · 장시성 2종(2026-12-12) */
 var REGIONS = [
-  ['all','전체','All'],['korea','국내','Korea'],['jeju','제주','Jeju'],['japan','일본','Japan'],['vietnam','베트남','Vietnam'],['china','중국','China'],
+  ['all','전체','All'],['korea','국내','Korea'],['inbound','인바운드','Inbound'],['jeju','제주','Jeju'],['japan','일본','Japan'],['vietnam','베트남','Vietnam'],['china','중국','China'],
   ['thailand','태국','Thailand'],['taiwan','대만','Taiwan'],['europe','유럽','Europe'],
-  ['oceania','남태평양','South Pacific'],['america','미주','Americas'],['africa','아프리카','Africa']
+  ['oceania','남태평양','South Pacific'],['america','미주','Americas'],['africa','아프리카','Africa'],
+  ['caucasus','코카서스','Caucasus'],['centralasia','중앙아시아','Central Asia']
 ];
 /* 상품 마스터(products)는 멤버스투어와 같은 테이블입니다. 멤버스투어 쪽 #partner 에서
    등록한 국내 상품은 region 이 seoul·gangwon 처럼 시·도 단위로 들어오므로, 맨투맨의
@@ -2500,6 +2505,7 @@ var REGION_ALIAS = {
 function normRegion(r) { var k = String(r || ''); return REGION_ALIAS[k] || k; }
 /* 국내여행 테마 묶음 — '국내' 필터에서 테마별 가로 레일로 보여 줍니다 */
 var THEMES = [
+  {key:'inbound', ko:'인바운드 (외국인 고객)', en:'Inbound (foreign guests)', em:'🌏'},
   {key:'jeju',   ko:'제주',            en:'Jeju',              em:'🍊'},
   {key:'city',   ko:'도시·역사',       en:'City & History',    em:'🏛️'},
   {key:'nature', ko:'자연·힐링',       en:'Nature & Healing',  em:'🌿'},
@@ -2513,7 +2519,7 @@ function themeOf(p) {
   if (p.region === 'jeju') return 'jeju';
   return '';
 }
-function isDomestic(p) { return p.region === 'korea' || p.region === 'jeju'; }
+function isDomestic(p) { return p.region === 'korea' || p.region === 'jeju' || p.region === 'inbound'; }
 function isFood(p) { return themeOf(p) === 'food'; }
 var L = {
   ko:{'ch.title':'여행 폴더 8개','ch.sub':'한 번 누르면 바로 열립니다 — 상품부터 항공·호텔·지도·쇼핑·AI 상담까지','pr.title':'지금 인기 있는 여행','pr.sub':'1인 기준 판매가 · 출발일과 인원에 따라 달라질 수 있어요',
@@ -2629,7 +2635,7 @@ function loadProducts() {
       if (!Array.isArray(rows) || !rows.length) { sbState = 'empty'; return; }
       var byCode = {};
       /* 전통시장 8종은 SEED 가 아니라 window.MM_MKT 에, 아프리카 15종은 window.MM_AF 에, 장시성 2종은 window.MM_CN 에 있으므로 함께 색인한다 */
-      SEED.concat(window.MM_MKT || []).concat(window.MM_AF || []).concat(window.MM_CN || []).forEach(function (p) { byCode[p.code] = p; });
+      SEED.concat(window.MM_MKT || []).concat(window.MM_AF || []).concat(window.MM_CN || []).concat(window.MM_IB || []).concat(window.MM_WD || []).concat(window.MM_GZ || []).forEach(function (p) { byCode[p.code] = p; });
       var out = [], seen = {};
       rows.forEach(function (r) {
         var base = byCode[r.code] || { code: r.code, it: [], inc: [], exc: [] };
@@ -2649,7 +2655,7 @@ function loadProducts() {
         }));
       });
       /* Supabase 에 없는 내장 상품은 뒤에 붙입니다 */
-      SEED.concat(window.MM_MKT || []).concat(window.MM_AF || []).concat(window.MM_CN || []).forEach(function (p) { if (!seen[p.code]) out.push(p); });
+      SEED.concat(window.MM_MKT || []).concat(window.MM_AF || []).concat(window.MM_CN || []).concat(window.MM_IB || []).concat(window.MM_WD || []).concat(window.MM_GZ || []).forEach(function (p) { if (!seen[p.code]) out.push(p); });
       /* 표시 순서는 내장 상품(SEED) 순서를 기준으로 — DB 전용 상품은 뒤로 */
       var ord = {};
       SEED.forEach(function (p, i) { ord[p.code] = i; });
@@ -2765,7 +2771,7 @@ function mmFolderSheet(kind) {
   showSheet('<button class="close" data-act="close-sheet" aria-label="닫기">✕</button>' +
     '<div class="body" style="padding-top:22px">' + h + '</div>');
 }
-var REGION_EMOJI = { korea: '🇰🇷', jeju: '🍊', japan: '🗾', vietnam: '🇻🇳', china: '🇨🇳', thailand: '🇹🇭',
+var REGION_EMOJI = { korea: '🇰🇷', inbound: '🌏', caucasus: '⛪', centralasia: '⛰️', jeju: '🍊', japan: '🗾', vietnam: '🇻🇳', china: '🇨🇳', thailand: '🇹🇭',
   taiwan: '🇹🇼', europe: '🇪🇺', oceania: '🏝️', america: '🗽', africa: '🌍' };
 
 function renderChips() {
@@ -2800,6 +2806,50 @@ function styleCount(s) {
   if (s === 'all') return list.length;
   return list.filter(function (p) { return styleOf(p).indexOf(s) >= 0; }).length;
 }
+
+/* 기존 국내 12종의 방한 시장 권역 (2026-12-15) */
+var MM_SEED_MK = {"MTA-D01": ["eu", "jp", "sea"], "MTA-D02": ["eu", "zh"], "MTA-1N01": ["jp", "eu", "zh", "sea"], "MTA-1N02": ["jp", "zh"], "MTA-1N03": ["sea", "zh", "jp", "eu"], "MTA-2N01": ["jp", "zh"], "MTA-2N02": ["sea", "jp", "zh", "eu"], "MTA-2N03": ["eu", "jp"], "MTA-G01": ["jp", "zh", "eu", "sea"], "MTA-P01": ["eu", "latam"], "MTA-S01": ["sea", "zh", "jp"], "MTA-M01": ["ru", "latam", "eu", "zh"]};
+(function () {
+  function tag(list) {
+    (list || []).forEach(function (p) {
+      if (p && MM_SEED_MK[p.code] && !p.markets) p.markets = MM_SEED_MK[p.code].slice();
+    });
+  }
+  tag(typeof SEED !== 'undefined' ? SEED : null);
+  tag(window.MM_MKT); tag(window.MM_AF); tag(window.MM_CN);
+})();
+
+/* ---- 방한 시장 권역 필터 (2026-12-15) ---------------------------------
+   국내·인바운드 목록 위에 권역 칩을 두고 상품의 markets 배열로 좁힙니다.
+   markets 가 없는 기존 국내 상품은 모든 권역에 노출해 어느 탭도 비지 않게 합니다. */
+var INB_MARKETS = [
+  ['all', '전체', 'All'], ['zh', '중화권', 'Greater China'], ['sea', '동남아권', 'Southeast Asia'],
+  ['jp', '일본', 'Japan'], ['eu', '미주·유럽', 'Americas & Europe'], ['ru', '러시아·CIS', 'Russia & CIS'],
+  ['latam', '중남미·중동', 'Latin America & Middle East']
+];
+var ALL_MK = ['zh', 'sea', 'jp', 'eu', 'ru', 'latam'];
+function marketsOf(p) { return (p && p.markets && p.markets.length) ? p.markets : ALL_MK; }
+function inInboundView() { return state.region === 'korea' || state.region === 'inbound'; }
+function marketCount(key) {
+  return PRODUCTS.filter(function (p) {
+    return isDomestic(p) && (key === 'all' || marketsOf(p).indexOf(key) >= 0);
+  }).length;
+}
+function renderMarketChips() {
+  var host = $('#mktChips');
+  if (!host) return;
+  var show = inInboundView();
+  host.hidden = !show;
+  if (!show) { state.market = 'all'; return; }
+  var mk = state.market || 'all';
+  host.innerHTML = INB_MARKETS.map(function (m) {
+    var n = marketCount(m[0]);
+    return '<button type="button" data-mk="' + m[0] + '"' + (mk === m[0] ? ' class="on"' : '') +
+      ' aria-pressed="' + (mk === m[0] ? 'true' : 'false') + '">' + (lang === 'en' ? m[2] : mmDict(m[1])) +
+      (m[0] === 'all' ? ' <em style="font-style:normal;opacity:.6;font-size:11px">' + n + '</em>' : '') + '</button>';
+  }).join('');
+}
+
 function renderStyleChips() {
   var wrap = $('#styleWrap'), box = $('#styleChips');
   if (!wrap || !box) return;
@@ -2828,6 +2878,9 @@ function filtered() {
   });
   if (state.style && state.style !== 'all') {
     list = list.filter(function (p) { return styleOf(p).indexOf(state.style) >= 0; });
+  }
+  if (inInboundView() && (state.market || 'all') !== 'all') {
+    list = list.filter(function (p) { return marketsOf(p).indexOf(state.market) >= 0; });
   }
   return list;
 }
@@ -3077,7 +3130,7 @@ function renderGrid() {
   note.textContent = t('all', { n: list.length }) + ' · ' + (lang === 'en' ? 'Final price is confirmed with our staff.' : '실제 확정 요금은 상담에서 안내합니다.');
 }
 
-function renderAll() { renderChips(); renderStyleChips(); renderGrid(); }
+function renderAll() { renderChips(); renderStyleChips(); renderMarketChips(); renderGrid(); }
 
 /* ---- product sheet ------------------------------------------------------ */
 function findProduct(code) { for (var i = 0; i < PRODUCTS.length; i++) if (PRODUCTS[i].code === code) return PRODUCTS[i]; return null; }
@@ -3808,7 +3861,7 @@ function startRealtime() {
 }
 
 function refreshProducts() {
-  PRODUCTS = SEED.slice().concat(window.MM_MKT || []).concat(window.MM_AF || []).concat(window.MM_CN || []);
+  PRODUCTS = SEED.slice().concat(window.MM_MKT || []).concat(window.MM_AF || []).concat(window.MM_CN || []).concat(window.MM_IB || []).concat(window.MM_WD || []).concat(window.MM_GZ || []);
   loadProducts().then(function () { renderAll(); });
 }
 
@@ -5494,8 +5547,9 @@ function goHome() {
 
 /* ---- events ------------------------------------------------------------- */
 document.addEventListener('click', function (e) {
-  var el = e.target.closest('[data-act],[data-r],[data-st],[data-tab],[data-code],[data-lang],[data-fr]');
+  var el = e.target.closest('[data-act],[data-r],[data-st],[data-tab],[data-code],[data-lang],[data-fr],[data-mk]');
   if (!el) return;
+  if (el.dataset.mk) { state.market = el.dataset.mk; renderAll(); return; }
   if (el.dataset.st) { state.style = el.dataset.st; renderAll(); return; }
   if (el.dataset.lang) { setLang(el.dataset.lang); return; }
   if (el.dataset.fr) {

@@ -6,7 +6,7 @@
   https://mantomankorea.com/rights.html
 */
 /* 맨투맨코리아 PWA 서비스워커 — 셸은 캐시, HTML은 네트워크 우선 */
-var CACHE = 'mantoman-v44';   /* 2026-12-16 v44 — 국가×세부지역 2단계 분류(해외 서브지역·국내 세부시장 칩) */
+var CACHE = 'mantoman-v45';   /* 2026-12-16 v45 — 첫 화면 정돈 · 바로가기 순서(항공·호텔·국내·해외) · 지상→파트너ERP */
 var SHELL = [
   './', './index.html', './zh.html', './lock-gate.js', './manifest.json',
   './images/logo-mark.png', './images/mantoman-logo.png', './images/logo-mark-96.png',

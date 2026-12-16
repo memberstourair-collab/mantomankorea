@@ -270,7 +270,12 @@
 
   function schedule(ms) {
     if (timer) clearTimeout(timer);
-    timer = setTimeout(function () { timer = null; applyAll(); }, ms == null ? 60 : ms);
+    timer = setTimeout(function () {
+      timer = null;
+      applyAll();
+      /* 사이트가 JS로 그리는 칩·목록도 같은 언어로 다시 (순서 경합 방지) */
+      try { if (window.MM_I18N_RERENDER) window.MM_I18N_RERENDER(); } catch (e) { }
+    }, ms == null ? 60 : ms);
   }
 
   /* ---- 헤더 언어 메뉴 ------------------------------------------------------ */

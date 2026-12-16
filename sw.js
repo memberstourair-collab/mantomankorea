@@ -6,14 +6,14 @@
   https://mantomankorea.com/rights.html
 */
 /* 맨투맨코리아 PWA 서비스워커 — 셸은 캐시, HTML은 네트워크 우선 */
-var CACHE = 'mantoman-v43';   /* 2026-12-16 v43 — 회원 탈퇴(계정 삭제) 2단계 확인 · Apple 5.1.1(v) */
+var CACHE = 'mantoman-v44';   /* 2026-12-16 v44 — 국가×세부지역 2단계 분류(해외 서브지역·국내 세부시장 칩) */
 var SHELL = [
   './', './index.html', './zh.html', './lock-gate.js', './manifest.json',
   './images/logo-mark.png', './images/mantoman-logo.png', './images/logo-mark-96.png',
   './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png',
   './images/hero-seoul.webp', './images/outbound-kyushu.webp', './images/outbound-danang.webp', './images/dom-jeju-signature.webp',
   './pass.css', './pass.js', './mm-pass-data.js', './mm-pass-i18n.js',
-  './mta-auth.js', './mta-reviews.js', './mta-seller.js'
+  './mta-taxonomy.js', './mta-auth.js', './mta-reviews.js', './mta-seller.js'
 ];
 
 self.addEventListener('install', function (e) {

@@ -6,13 +6,14 @@
   https://mantomankorea.com/rights.html
 */
 /* 맨투맨코리아 PWA 서비스워커 — 셸은 캐시, HTML은 네트워크 우선 */
-var CACHE = 'mantoman-v46';   /* 2026-12-16 v46 — 첫 화면 정돈 + 🛂 입국신고·QR 바로가기(pass.js 20261216e · pass.css 20261216b) */
+var CACHE = 'mantoman-v47';   /* 2026-12-17 v47 — AI 통역 · AI 맞춤 설계(pp-tools 20261217a · pass.js 20261217a) */
 var SHELL = [
   './', './index.html', './zh.html', './lock-gate.js', './manifest.json',
   './images/logo-mark.png', './images/mantoman-logo.png', './images/logo-mark-96.png',
   './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png',
   './images/hero-seoul.webp', './images/outbound-kyushu.webp', './images/outbound-danang.webp', './images/dom-jeju-signature.webp',
   './pass.css', './pass.js', './mm-pass-data.js', './mm-pass-i18n.js',
+  './pp-tools.css', './pp-tools.js', './pp-tools-data.js',
   './mta-taxonomy.js', './mta-auth.js', './mta-reviews.js', './mta-seller.js'
 ];
 

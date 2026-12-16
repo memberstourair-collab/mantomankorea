@@ -13,7 +13,7 @@
 */
 (function () {
   'use strict';
-  var V = '20261216a';
+  var V = '20261217a';
   if (window.MTA_REVIEWS && window.MTA_REVIEWS.v === V) return;
 
   var SB = {
@@ -267,7 +267,34 @@
     '.mtaR-note{font-size:10px;color:#8AA3A1;line-height:1.5;margin:2px 0 0}' +
     '.mtaR-chip{display:inline-flex;align-items:center;gap:3px;margin:5px 0 0;background:#FFF8E8;border:1px solid #F6E3B8;color:#8A5A00;border-radius:999px;padding:2px 8px;font-size:10.5px;font-weight:800}' +
     '.mtaR-chip.mut{background:#F4F8F8;border-color:#E4EDEC;color:#6C8684}' +
-    '.mtaR-chip b{color:#B8730A}';
+    '.mtaR-chip b{color:#B8730A}' +
+    /* 2026-12-17 — 후기 블록을 상세 맨 아래로 내리고 훨씬 콤팩트하게 (사용자 요청) */
+    '.mtaR{margin:12px 0 0;padding:10px 11px 9px;border-radius:13px;background:#fff;border:1px solid #E7F1F0;box-shadow:none}' +
+    '.mtaR-h{margin:0;gap:6px;flex-wrap:nowrap;align-items:center}' +
+    '.mtaR-h b{font-size:12px;letter-spacing:-.02em;white-space:nowrap}' +
+    '.mtaR-avg{padding:1px 6px;border-radius:8px}' +
+    '.mtaR-avg b{font-size:12.5px}' +
+    '.mtaR-avg span{font-size:9px}' +
+    '.mtaR-st{font-size:10.5px;letter-spacing:-1.5px}' +
+    '.mtaR-cnt{font-size:9.5px;font-weight:800;color:#7E9492;white-space:nowrap}' +
+    '.mtaR-write{margin-left:auto;flex:none;height:28px;padding:0 9px;border-radius:9px;border:1px solid #CFE6E2;background:#F4FBF9;color:#0D6E6B;font-size:10.5px;font-weight:900;cursor:pointer;font-family:inherit;white-space:nowrap}' +
+    '.mtaR-list{display:block;margin:5px 0 0}' +
+    '.mtaR-it{background:transparent;border:0;border-top:1px solid #F1F7F6;border-radius:0;padding:6px 0 5px}' +
+    '.mtaR-it:first-child{border-top:0}' +
+    '.mtaR-top{font-size:10px;gap:5px}' +
+    '.mtaR-top b{font-size:11px}' +
+    '.mtaR-one{margin:2px 0 0;font-size:11.5px}' +
+    '.mtaR-body{font-size:11px;line-height:1.5;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}' +
+    '.mtaR-item.on .mtaR-body,.mtaR-more-on .mtaR-body{-webkit-line-clamp:unset;display:block}' +
+    '.mtaR-more{margin:6px 0 0;height:28px;padding:0 10px;border-radius:9px;border:1px solid #E1EDEB;background:#fff;color:#3D6A66;font-size:10.5px;font-weight:900;cursor:pointer;font-family:inherit}' +
+    '.mtaR-empty{margin:6px 0 0;font-size:11px}' +
+    '.mtaR-btn{height:30px;padding:0 10px;font-size:11px;border-radius:9px;margin:7px 0 0}' +
+    '.mtaR-form{margin:8px 0 0;padding:10px;gap:7px;border-radius:12px}' +
+    '.mtaR-send{height:38px;font-size:12px}' +
+    '.mtaR-sub{display:none}' +
+    '.mtaR-form[hidden]{display:none!important}' +
+    '.mtaR-it.extra{display:none}' +
+    '.mtaR.alls .mtaR-it.extra{display:block}';
 
   function css() {
     if (document.getElementById('mtaRevCss')) return;
@@ -290,28 +317,33 @@
   function blockHTML(code) {
     var list = listFor(code);
     var st = statsOf(code);
-    var h = '<div class="mtaR" data-mta-rev="' + esc(code) + '">' +
-      '<div class="mtaR-h"><b>⭐ ' + esc(T('title')) + '</b>' +
-      (st.n ? '<span class="mtaR-avg"><b>' + st.avg.toFixed(1) + '</b><span>/ 5</span></span><span class="mtaR-st">' + starRow(st.avg) + '</span><span style="font-size:10.5px;color:#6C8684;font-weight:800">' + esc(T('count', { n: st.n })) + '</span>'
-        : '<span class="mtaR-avg"><b>—</b><span>/ 5</span></span><span style="font-size:10.5px;color:#6C8684;font-weight:800">' + esc(T('count', { n: 0 })) + '</span>') +
-      '</div><p class="mtaR-sub">' + esc(T('sub')) + '</p>';
+    var head = '<div class="mtaR-h"><b>⭐ ' + esc(T('title')) + '</b>' +
+      '<span class="mtaR-avg"><b>' + (st.n ? st.avg.toFixed(1) : '—') + '</b><span>/ 5</span></span>' +
+      (st.n ? '<span class="mtaR-st">' + starRow(st.avg) + '</span>' : '') +
+      '<span class="mtaR-cnt">' + esc(T('count', { n: st.n })) + '</span>' +
+      '<button type="button" class="mtaR-write" data-mta-rev-open="' + esc(code) + '">✏️ ' + esc(T('write')) + '</button>' +
+      '</div>';
+    var h = '<div class="mtaR" data-mta-rev="' + esc(code) + '">' + head;
     if (!list.length) h += '<p class="mtaR-empty">' + esc(T('none')) + '</p>';
     else {
-      h += '<div class="mtaR-list">' + list.slice(0, 8).map(function (r) {
-        return '<div class="mtaR-it">' +
+      h += '<div class="mtaR-list">' + list.map(function (r, i) {
+        return '<div class="mtaR-it' + (i > 2 ? ' extra' : '') + '">' +
           '<div class="mtaR-top"><b>' + esc(r.author_name || '—') + '</b>' +
-          '<span class="mtaR-st" style="font-size:11px">' + starRow(Number(r.rating) || 0) + '</span>' +
+          '<span class="mtaR-st" style="font-size:10px">' + starRow(Number(r.rating) || 0) + '</span>' +
           (r.pending ? '<span class="mtaR-tag">' + esc(T('syncWait')) + '</span>' : (r.receipt_tail ? '<span class="mtaR-tag">' + esc(T('verified')) + '</span>' : '')) +
           (r.mine ? '<span class="mtaR-tag mine">' + esc(T('mine')) + '</span>' : '') +
           '<span class="mtaR-date">' + esc(fmtDate(r.created_at)) + '</span></div>' +
           (r.title ? '<b class="mtaR-one">' + esc(r.title) + '</b>' : '') +
           '<p class="mtaR-body">' + esc(r.body || '') + '</p>' +
-          (r.travel_period ? '<span class="mtaR-when">🗓 ' + esc(T('when')) + ' ' + esc(r.travel_period) + '</span>' : '') +
+          (r.travel_period ? '<span class="mtaR-when">🗓 ' + esc(r.travel_period) + '</span>' : '') +
           '</div>';
       }).join('') + '</div>';
+      if (list.length > 3) {
+        h += '<button type="button" class="mtaR-more" data-mta-rev-more="' + esc(code) + '">' +
+          esc(T('count', { n: list.length - 3 })) + ' ↓</button>';
+      }
     }
-    h += '<button type="button" class="mtaR-btn" data-mta-rev-open="' + esc(code) + '">✏️ ' + esc(T('write')) + '</button>' +
-      revFormHTML(code) + '</div>';
+    h += revFormHTML(code) + '</div>';
     return h;
   }
 
@@ -415,9 +447,12 @@
       box.innerHTML = blockHTML(code);
       var node = box.firstChild;
       node.setAttribute('data-sig', code + '|' + listFor(code).length + '|' + ((listFor(code)[0] || {}).created_at || ''));
-      var pr = panel.querySelector('.price-box');
-      if (pr && pr.parentNode) pr.parentNode.insertBefore(node, pr);
-      else panel.appendChild(node);
+      /* 2026-12-17 — 상세 맨 아래(4탭·예약 버튼 뒤)로 내립니다 */
+      panel.appendChild(node);
+      /* 옛 위치에 남아 있던 블록이 있으면 함께 정리 */
+      Array.prototype.forEach.call(panel.querySelectorAll('[data-mta-rev]'), function (b) {
+        if (b !== node && b.parentNode) b.parentNode.removeChild(b);
+      });
     }
   }
   function paintMT() {
@@ -452,6 +487,17 @@
   document.addEventListener('click', function (e) {
     var t = e.target;
     if (!t || !t.closest) return;
+    var mo = t.closest('[data-mta-rev-more]');
+    if (mo) {
+      e.preventDefault();
+      var root = mo.closest('.mtaR');
+      if (root) {
+        var on = root.classList.toggle('alls');
+        if (!mo.getAttribute('data-lbl')) mo.setAttribute('data-lbl', mo.textContent);
+        mo.textContent = on ? '▲ ' + (T('close') || '닫기') : mo.getAttribute('data-lbl');
+      }
+      return;
+    }
     var op = t.closest('[data-mta-rev-open]');
     if (op) {
       e.preventDefault();

@@ -372,6 +372,8 @@
     }
     lang = saved;
     if (lang !== 'ko') {
+      /* ?lang=el 처럼 처음부터 다른 언어면, JS로 그린 칩도 그 언어로 다시 그립니다 */
+      try { if (window.MM_I18N_RERENDER) window.MM_I18N_RERENDER(); } catch (e) { }
       applyAll();
       schedule(400);
       schedule(1200);

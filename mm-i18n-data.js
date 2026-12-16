@@ -111,3 +111,8 @@ window.MM_I18N_DATA = (function (D) {
   for (var k in A) { D[k] = D[k] || {}; for (var l in A[k]) if (!D[k][l]) D[k][l] = A[k][l]; }
   return D;
 })(window.MM_I18N_DATA || {});
+window.MM_I18N_DATA = (function (D) {
+  var A = {"인바운드": {"el": "Εισερχόμενοι", "he": "נכנסים"}, "아웃바운드": {"el": "Εξερχόμενοι", "he": "יוצאים"}};
+  for (var k in A) { D[k] = D[k] || {}; for (var l in A[k]) if (!D[k][l]) D[k][l] = A[k][l]; }
+  return D;
+})(window.MM_I18N_DATA || {});

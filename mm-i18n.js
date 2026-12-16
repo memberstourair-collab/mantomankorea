@@ -12,7 +12,7 @@
    · 사전: mm-i18n-data.js (window.MM_I18N_DATA)
    · 상품 이름·요약은 기존 사이트 로직이 영어 필드로 보여 주고(ko/en 폴백),
      메뉴·버튼·안내문·폼 라벨은 이 엔진이 13개 국어로 바꿉니다.
-   · 아랍어는 RTL(dir=rtl), 나머지 11개 국어는 LTR로 복원합니다.
+   · 아랍어·히브리어는 RTL(dir=rtl), 나머지는 LTR로 복원합니다. (2026-12-17 15개 국어)
    ========================================================================== */
 (function () {
   'use strict';
@@ -31,7 +31,10 @@
     { code: 'id', label: 'Bahasa Indonesia', short: 'ID', locale: 'id-ID' },
     { code: 'fr', label: 'Français', short: 'FR', locale: 'fr-FR' },
     { code: 'ar', label: 'العربية', short: 'AR', locale: 'ar-SA' },
-    { code: 'hi', label: 'हिन्दी', short: 'HI', locale: 'hi-IN' }
+    { code: 'hi', label: 'हिन्दी', short: 'HI', locale: 'hi-IN' },
+    /* 2026-12-17 — 15개 국어: 그리스어 · 이스라엘 히브리어 */
+    { code: 'el', label: 'Ελληνικά', short: 'EL', locale: 'el-GR' },
+    { code: 'he', label: 'עברית', short: 'HE', locale: 'he-IL' }
   ];
   var D = window.MM_I18N_DATA || {};
   var HANGUL = /[가-힣]/;
@@ -57,7 +60,9 @@
     ja: 'ja', 'ja-jp': 'ja', jp: 'ja', japanese: 'ja',
     ru: 'ru', 'ru-ru': 'ru', es: 'es', 'es-es': 'es', vi: 'vi', 'vi-vn': 'vi',
     th: 'th', 'th-th': 'th', id: 'id', 'id-id': 'id', fr: 'fr', 'fr-fr': 'fr',
-    ar: 'ar', 'ar-sa': 'ar', hi: 'hi', 'hi-in': 'hi'
+    ar: 'ar', 'ar-sa': 'ar', hi: 'hi', 'hi-in': 'hi',
+    el: 'el', 'el-gr': 'el', greek: 'el', gr: 'el',
+    he: 'he', 'he-il': 'he', iw: 'he', hebrew: 'he'
   };
   function canonical(code) {
     var s = String(code || '').trim().toLowerCase().replace(/_/g, '-');
@@ -136,7 +141,8 @@
     var key = norm(text);
     if (!key) return null;
     var row = D[key];
-    if (row && row[lang]) return row[lang];
+    /* 2026-12-17 — 사전에 그 언어가 없으면 영어로 (그리스어·히브리어 등) */
+    if (row && (row[lang] || row.en)) return row[lang] || row.en;
     // "상품명 · 담당자가 확인 후 연락드립니다."
     var m2 = /^(.+?)\s*·\s*담당자가 확인 후 연락드립니다\.$/.exec(key);
     if (m2) {
@@ -243,7 +249,8 @@
     try {
       var de = document.documentElement;
       de.lang = langOf(lang).locale;
-      de.dir = (lang === 'ar') ? 'rtl' : 'ltr';
+      /* 아랍어와 히브리어는 오른쪽에서 왼쪽으로 읽습니다 */
+      de.dir = (lang === 'ar' || lang === 'he') ? 'rtl' : 'ltr';
       // 제목
       var t = document.title;
       if (lang === 'ko') {
@@ -289,6 +296,8 @@
     code = canonical(code) || 'ko';
     lang = code;
     try { localStorage.setItem('mm_lang', code); } catch (e) { /* private mode */ }
+    /* 동적으로 그리는 부분(바로가기 칩·지상 서비스·범위 탭)은 언어가 바뀐 뒤 다시 그립니다 */
+    try { if (window.MM_I18N_RERENDER) window.MM_I18N_RERENDER(); } catch (e) { }
     applyAll();
     if (!opts || !opts.silent) {
       // 사이트 자체 setLang이 다시 그리는 화면까지 따라가기 위해 한 번 더
@@ -307,7 +316,7 @@
     var r = btn.getBoundingClientRect();
     var vw = window.innerWidth, vh = window.innerHeight;
     var w = Math.min(vw - 16, 392);
-    var left = (lang === 'ar') ? Math.min(Math.max(8, r.left), vw - w - 8)
+    var left = (lang === 'ar' || lang === 'he') ? Math.min(Math.max(8, r.left), vw - w - 8)
                                : Math.min(Math.max(8, r.right - w), vw - w - 8);
     var h = menu.scrollHeight || 320;
     var top = r.bottom + 8;
@@ -380,7 +389,7 @@
   else boot();
 
   window.MM_I18N = {
-    v: '20261215a',
+    v: '20261217b',
     langs: LANGS,
     lang: function () { return lang; },
     set: setLang,

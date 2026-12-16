@@ -536,7 +536,7 @@ ul.list li:before{content:"";position:absolute;left:2px;top:8px;width:5px;height
 
 
 
-/* ===== 13개 국어 선택 (2026-12-08) ===== */
+/* ===== 15개 국어 선택 (2026-12-08) ===== */
 .lang{position:relative;border:0;background:none;overflow:visible}
 .topbar .brand{min-width:0;flex:0 1 auto;overflow:hidden}
 .topbar .brand b,.topbar .brand span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;display:block}
@@ -960,7 +960,7 @@ html.mmmn-lock,html.mmmn-lock body{overflow:hidden!important}
 <style id="mm-living-hub-20261209">
 /* =====================================================================
    🏠 외국인 생활관 · Korea Living Hub (#living) — mantomankorea B2C · 2026-12-09
-   12 생활 서비스 × 13개 국어 · B2C 상담 접수 + 파트너 제휴 밴드
+   12 생활 서비스 × 15개 국어 · B2C 상담 접수 + 파트너 제휴 밴드
    모든 클래스는 lvh- 접두사 — 기존 mm 화면(.mm*, .mk*, .ch, .card)과 겹치지 않는다.
    ===================================================================== */
 
@@ -1514,8 +1514,8 @@ html[dir="rtl"] .wfx-c-wx, html[dir="rtl"] .wfx-c-fx { text-align: right; }
 .wx-toast.on{transform:translate(-50%,0)}
 .wx-toast b{display:block;font-size:12px;font-weight:700;opacity:.72;margin-bottom:3px}
 </style>
-<link rel="stylesheet" href="pass.css?v=20261217a">
-<link rel="stylesheet" href="pp-tools.css?v=20261217a">
+<link rel="stylesheet" href="pass.css?v=20261217b">
+<link rel="stylesheet" href="pp-tools.css?v=20261217b">
 <style id="wrap-cjk-2026-12-16">
 /* 2026-12-16 — 일본어·중국어는 띄어쓰기가 없어 word-break:keep-all 이면 한 줄이 끊기지 않습니다.
    그 긴 줄이 카드 폭을 밀어내 문서 폭이 510px 까지 벌어지던 문제(맨투맨 ?lang=ja)를 막습니다. */
@@ -1601,6 +1601,39 @@ body:has(#mmGate) #mbkFab{opacity:0!important;pointer-events:none!important}
   #heroBrandLine{display:none}
 }
 </style>
+<style id="polish-20261217">
+/* =====================================================================
+   2026-12-17 · 국내(인바운드)·해외(아웃바운드) 진입 — 지역·상품 먼저,
+   그 아래 지상·부가 서비스(공항 픽업 → 단체 → 배달 → 문서·비자 →
+   택스리펀드 → SOS → 여행자보험 맨 마지막) 순서로 다시 세웠습니다.
+   ===================================================================== */
+.scope-tabs{display:flex;gap:6px;margin:0 0 12px;padding:4px;background:#F1F8F6;border:1px solid #DCEDE9;border-radius:14px}
+.scope-tabs button{flex:1 1 0;min-width:0;height:42px;display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  border:0;border-radius:11px;background:transparent;color:#3C5B58;font:inherit;font-size:13px;font-weight:800;
+  letter-spacing:-.02em;cursor:pointer;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding:0 6px}
+.scope-tabs button.on{background:#fff;color:#0A6B69;box-shadow:0 6px 14px -8px rgba(9,46,51,.55)}
+.scope-tabs button:active{transform:scale(.99)}
+@media (max-width:400px){.scope-tabs button{font-size:12px;gap:4px}}
+
+.svc-sec{margin:22px 0 4px}
+.svc-h{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin:0 0 10px}
+.svc-h b{font-size:15px;font-weight:900;letter-spacing:-.02em;color:var(--ink)}
+.svc-h span{font-size:11px;font-weight:700;color:var(--muted);text-align:right}
+@media (max-width:520px){.svc-h span{display:none}}
+.svc-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.svc-c{display:flex;align-items:center;gap:10px;min-height:64px;padding:11px 12px;border-radius:15px;
+  border:1px solid #E2F0ED;background:#fff;text-align:start;font:inherit;text-decoration:none;color:inherit;
+  box-shadow:0 8px 18px -16px rgba(9,46,51,.6);cursor:pointer}
+.svc-c:hover{border-color:#9FD9D3}
+.svc-c:active{transform:scale(.99)}
+.svc-c .ic{flex:0 0 34px;width:34px;height:34px;display:grid;place-items:center;border-radius:11px;
+  background:#EFF9F7;font-size:17px;line-height:1}
+.svc-c .tx{min-width:0;display:flex;flex-direction:column;gap:2px}
+.svc-c .tx b{font-size:12.8px;font-weight:800;letter-spacing:-.02em;color:var(--ink);line-height:1.25;word-break:keep-all}
+.svc-c .tx small{font-size:10.5px;font-weight:600;color:var(--muted);line-height:1.35;word-break:keep-all}
+.svc-c.ins{background:linear-gradient(135deg,#F7FBFF,#EFF7F4);border-color:#D3E7E2}
+@media (min-width:760px){.svc-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+</style>
 </head>
 <body>
 <!-- 정식 오픈 전 관계자 전용 입장 잠금 (2026-12-15) · lock-gate.js -->
@@ -1662,7 +1695,7 @@ body:has(#mmGate) #mbkFab{opacity:0!important;pointer-events:none!important}
         </div>
 
         <div class="trust">
-          <div><b>13개 국어</b> 응대</div>
+          <div><b>15개 국어</b> 응대</div>
           <div><b>24시간</b> 카톡 상담</div>
           <div><b>실시간</b> 항공·호텔</div>
           <div><b>안전</b> 예약·환불 규정</div>
@@ -1756,7 +1789,8 @@ body:has(#mmGate) #mbkFab{opacity:0!important;pointer-events:none!important}
         <div><h2 data-i18n="pr.title">지금 인기 있는 여행</h2><p data-i18n="pr.sub">1인 기준 판매가 · 출발일과 인원에 따라 달라질 수 있어요</p></div>
         <a class="more" href="#products" data-act="all">전체 보기 →</a>
       </div>
-      <div id="passDash" hidden></div>
+      <!-- 2026-12-17 · 국내(인바운드)·해외(아웃바운드)로 들어오면 지역 칩과 상품이 가장 먼저 -->
+      <div class="scope-tabs" id="scopeTabs" role="tablist" aria-label="국내 · 해외"></div>
       <div class="chips" id="chips"></div>
       <div class="chips sub-chips" id="subChips" hidden aria-label="세부지역"></div>
       <div class="chips" id="mktChips" hidden aria-label="방한 시장 권역"></div>
@@ -1767,13 +1801,18 @@ body:has(#mmGate) #mbkFab{opacity:0!important;pointer-events:none!important}
       </div>
       <div class="grid-host" id="grid"></div>
       <p class="note" id="gridNote"></p>
+      <!-- 2026-12-17 · 지상·부가 서비스 — 공항 픽업 → 단체·MICE → 배달/K-푸드 → 문서/비자
+           → 택스리펀드 → 24시간 SOS → 여행자보험(맨 마지막). renderSvcRow() 가 채웁니다. -->
+      <div class="svc-sec" id="svcRow"></div>
+      <!-- Korea Pass · World Pass 도구 허브 (상품·지역을 가리지 않게 상품 아래에) -->
+      <div id="passDash" hidden></div>
     </div>
   </section>
 
   <section class="sec" id="talk">
     <div class="wrap">
       <div class="sec-h">
-        <div><h2 data-i18n="tk.title">Mtalk (엠톡)</h2><p data-i18n="tk.sub">여행자와 현지 담당자가 13개 국어로 이야기해요</p></div>
+        <div><h2 data-i18n="tk.title">Mtalk (엠톡)</h2><p data-i18n="tk.sub">여행자와 현지 담당자가 15개 국어로 이야기해요</p></div>
         <span class="more" id="talkState">연결 중…</span>
       </div>
       <a href="/talk.html" class="tkpromo" style="display:flex;align-items:center;gap:12px;background:linear-gradient(135deg,#0FA3A0,#06807D);color:#fff;border-radius:18px;padding:14px 16px;margin:0 0 14px;text-decoration:none;box-shadow:0 14px 28px -20px rgba(6,128,125,.95);word-break:keep-all">
@@ -1796,22 +1835,9 @@ body:has(#mmGate) #mbkFab{opacity:0!important;pointer-events:none!important}
     </div>
   </section>
 
-  <section class="sec" id="partner">
-    <div class="wrap">
-      <div class="partner">
-        <h2>나두 여행사다 · 나도 국가대표 사업가다</h2>
-        <p class="partner-concept">MAN TO MAN · 그 만남이 사업이 되는 융합 비즈니스 센터</p>
-        <p><b>파트너 제휴관</b> — 1인 창업부터 소규모 여행사까지. 내 이름·내 로고로 여행을 팔 수 있습니다. 상품·문서·정산까지 함께 갑니다.</p>
-        <div class="steps">
-          <div class="step"><i>1</i><div><b>파트너 제휴관 개설</b><small>내 로고만 정하면 제휴관 홈페이지가 열립니다</small></div></div>
-          <div class="step"><i>2</i><div><b>멤버스투어 상품 연동</b><small>검증된 상품과 요금을 그대로 받아 씁니다</small></div></div>
-          <div class="step"><i>3</i><div><b>예약·정산 자동</b><small>예약서·일정표·정산서까지 한 번에</small></div></div>
-        </div>
-        <button class="btn btn-primary btn-full" data-act="partner-inquiry">파트너 제휴관 문의하기</button>
-        <p class="note" style="color:#8FB3AF">세상에 하나만 있는 상생 어플 · 문의 memberstour@kakao.com</p>
-      </div>
-    </div>
-  </section>
+  <!-- 2026-12-17 · 맨투맨은 일반 고객(B2C) 사이트입니다. 파트너 제휴관·판매사·미니 ERP 는
+       멤버스투어(memberstourkorea.com/#partner)로 옮겼고, 여기에는 ☰ 메뉴·푸터의 등록 링크만 둡니다. -->
+
 
 
   <!-- 🏛️ MEMBERS TOUR GROUP — 모체 + 5개 브랜드 (2026-12-09 · Mtalk 추가 2026-12-14) -->
@@ -1827,7 +1853,7 @@ body:has(#mmGate) #mbkFab{opacity:0!important;pointer-events:none!important}
             <span class="mbg-tag">모체</span>
             <b>MEMBERS TOUR</b>
             <small>사람과 사람의 만남으로 여행을 만드는 회사</small>
-            <span class="mbg-meta">13개 국어 인바운드 여행 DMC · B2B</span>
+            <span class="mbg-meta">15개 국어 인바운드 여행 DMC · B2B</span>
           </span>
           <span class="mbg-go">멤버스투어 B2B <i aria-hidden="true">→</i></span>
         </a>
@@ -1884,7 +1910,7 @@ body:has(#mmGate) #mbkFab{opacity:0!important;pointer-events:none!important}
           <span class="ab-tag">모체</span>
           <b>MEMBERS TOUR</b>
           <p>사람과 사람의 만남으로 여행을 만드는 회사</p>
-          <small>13개 국어 인바운드 여행 DMC · B2B</small>
+          <small>15개 국어 인바운드 여행 DMC · B2B</small>
         </article>
         <article class="ab-def is-mm">
           <span class="ab-tag">센터</span>
@@ -1899,7 +1925,7 @@ body:has(#mmGate) #mbkFab{opacity:0!important;pointer-events:none!important}
         <div class="ab-tree">
           <div class="ab-root">
             <span class="mbg-badge" aria-hidden="true">MT</span>
-            <span><b>MEMBERS TOUR</b><br><small>13개 국어 인바운드 여행 DMC · B2B</small></span>
+            <span><b>MEMBERS TOUR</b><br><small>15개 국어 인바운드 여행 DMC · B2B</small></span>
           </div>
           <div class="ab-stem" aria-hidden="true"></div>
           <div class="ab-kids">
@@ -2013,7 +2039,7 @@ html[dir="rtl"] .tf-pax span,html[dir="rtl"] .cx-g b,html[dir="rtl"] .cx-g span{
     <div class="foot-links">
       <a href="#" data-act="inquiry">문의하기</a>
       <a href="#" data-act="mybookings">내 예약</a>
-      <a href="#partner">파트너 제휴관</a>
+      <a href="https://memberstourkorea.com/#partner" target="_blank" rel="noopener">파트너·판매사 등록 (멤버스투어) ↗</a>
       <a href="#about">브랜드 스토리</a>
       <a href="https://memberstourkorea.com" target="_blank" rel="noopener">멤버스투어 B2B</a>
       <a href="#bohun">국가유공자 · 보훈 우대</a>
@@ -2066,7 +2092,7 @@ html[dir="rtl"] .tf-pax span,html[dir="rtl"] .cx-g b,html[dir="rtl"] .cx-g span{
       <h4>여행 상품</h4>
       <a class="mmmn-i" href="#products" data-mmmn-go="#products"><span class="ic">🧳</span><span class="tx"><b>상품 둘러보기</b><small>국내 · 일본 · 베트남 · 태국 · 유럽 · 골프</small></span><span class="go">›</span></a>
       <a class="mmmn-i" href="#channels" data-mmmn-go="#channels"><span class="ic">🧭</span><span class="tx"><b>한 번에 예약</b><small>항공 · 호텔 · 입장권 · 단체</small></span><span class="go">›</span></a>
-      <a class="mmmn-i" href="/talk.html"><span class="ic">💬</span><span class="tx"><b>Mtalk (엠톡) — 전용 메신저</b><small>손님·가이드·인솔자 · 13개 국어 · 코드로 입장</small></span><span class="go">›</span></a>
+      <a class="mmmn-i" href="/talk.html"><span class="ic">💬</span><span class="tx"><b>Mtalk (엠톡) — 전용 메신저</b><small>손님·가이드·인솔자 · 15개 국어 · 코드로 입장</small></span><span class="go">›</span></a>
       <button type="button" class="mmmn-i" data-mmmn-act="inquiry"><span class="ic">📝</span><span class="tx"><b>단체 · 맞춤 문의</b><small>기업 · 골프 · 성지순례 · 학생단체</small></span><span class="go">›</span></button>
       <a class="mmmn-i" href="#bohun" data-mmmn-go="#bohun"><span class="ic">🎖️</span><span class="tx"><b>국가유공자 · 보훈 우대</b><small>KTX·철도 · 고궁·입장권 우대 · 보훈단체 맞춤</small></span><span class="go">›</span></a>
     </div>
@@ -2083,7 +2109,7 @@ html[dir="rtl"] .tf-pax span,html[dir="rtl"] .cx-g b,html[dir="rtl"] .cx-g span{
     </div>
     <div class="mmmn-g">
       <h4>비즈니스</h4>
-      <a class="mmmn-i" href="#partner" data-mmmn-go="#partner"><span class="ic">🤝</span><span class="tx"><b>파트너 제휴관</b><small>나두 여행사다 · 내 로고로 여행사 열기</small></span><span class="go">›</span></a>
+      <a class="mmmn-i" href="https://memberstourkorea.com/#partner" target="_blank" rel="noopener" data-mmmn-go="https://memberstourkorea.com/#partner"><span class="ic">🤝</span><span class="tx"><b>파트너·판매사 등록</b><small>나두 여행사다 · 내 로고로 여행사 열기 — 멤버스투어로 이동 ↗</small></span><span class="go">↗</span></a>
       <a class="mmmn-i" href="https://memberstourkorea.com" target="_blank" rel="noopener" data-mmmn-go="https://memberstourkorea.com"><span class="ic">🏢</span><span class="tx"><b>멤버스투어 B2B</b><small>memberstourkorea.com ↗</small></span><span class="go">↗</span></a>
     </div>
     <div class="mmmn-g">
@@ -2150,7 +2176,7 @@ html[dir="rtl"] .tf-pax span,html[dir="rtl"] .cx-g b,html[dir="rtl"] .cx-g span{
         <h5><i>5</i>내 예약 · 파트너 제휴관 <em>Bookings &amp; partner</em></h5>
         <ul>
           <li><b>내 예약</b> — 예약·견적 진행 상황을 확인합니다.</li>
-          <li><b>나두 여행사다 · 파트너 제휴관(#partner)</b> — 1인 창업부터 소규모 여행사까지, 내 이름·로고로 여행을 팔 수 있습니다. 상품·문서·정산까지 함께 갑니다.</li>
+          <li><b>나두 여행사다 · 파트너 제휴관</b> — 1인 창업부터 소규모 여행사까지, 내 이름·로고로 여행을 팔 수 있습니다. 멤버스투어(<b>memberstourkorea.com/#partner</b>)에서 등록합니다.</li>
         </ul>
         <button type="button" class="mmgb-go" data-mmmn-act="mybookings">내 예약 열기 →</button>
       </section>
@@ -2172,7 +2198,7 @@ html[dir="rtl"] .tf-pax span,html[dir="rtl"] .cx-g b,html[dir="rtl"] .cx-g span{
   <a class="tab on" href="#"><span>🏠</span>홈</a>
   <a class="tab" href="#products"><span>🧳</span>상품</a>
   <a class="tab" href="/talk.html"><span>💬</span>엠톡</a>
-  <a class="tab tab-erp" href="#" data-act="partner-erp"><span>📊</span>파트너ERP</a>
+  <a class="tab tab-erp" href="#" data-act="group-quote"><span>🧭</span>단체견적</a>
   <a class="tab" href="#" data-act="mybookings"><span>🎫</span>내 예약</a>
   <a class="tab" href="#" data-act="inquiry"><span>✉️</span>문의</a>
 </nav>
@@ -2181,7 +2207,7 @@ html[dir="rtl"] .tf-pax span,html[dir="rtl"] .cx-g b,html[dir="rtl"] .cx-g span{
   <button class="genie-fab" id="genieFab" aria-controls="geniePanel" aria-expanded="false" aria-label="지니 AI 상담"><span>🤖</span><b>지니 AI</b></button>
   <section class="genie-panel" id="geniePanel" aria-hidden="true">
     <header>
-      <div class="g-h"><b>지니 AI</b><small>상품 추천 · 일정 상담 · 13개 국어</small></div>
+      <div class="g-h"><b>지니 AI</b><small>상품 추천 · 일정 상담 · 15개 국어</small></div>
       <select id="genieLang" aria-label="언어">
         <option value="ko">한국어</option><option value="en">EN</option><option value="zh">中文</option>
         <option value="ja">日本語</option><option value="ru">RU</option><option value="es">ES</option><option value="vi">VI</option>
@@ -2232,7 +2258,7 @@ html[dir="rtl"] .tf-pax span,html[dir="rtl"] .cx-g b,html[dir="rtl"] .cx-g span{
 @keyframes mmskel{0%{background-position:100% 0}100%{background-position:0 0}}
 @media (prefers-reduced-motion:reduce){.mm-skel-card{animation:none}}
 </style>
-<script src="mta-taxonomy.js?v=20261216a"></script>
+<script src="mta-taxonomy.js?v=20261217a"></script>
 <script src="mm-markets.js?v=20261210c"></script>
 <script src="mm-africa.js?v=20261210a"></script>
 <script src="mm-china.js?v=20261216b"></script>
@@ -2244,9 +2270,9 @@ html[dir="rtl"] .tf-pax span,html[dir="rtl"] .cx-g b,html[dir="rtl"] .cx-g span{
 <!-- ✨ Korea Pass · World Pass — 상단 대시보드 (2026-12-16) -->
 <script>window.PP_SITE = 'mm';</script>
 <script src="mm-pass-data.js?v=20261216a"></script>
-<script src="pass.js?v=20261217a"></script>
-<script src="pp-tools-data.js?v=20261217a"></script>
-<script src="pp-tools.js?v=20261217a"></script>
+<script src="pass.js?v=20261217b"></script>
+<script src="pp-tools-data.js?v=20261217b"></script>
+<script src="pp-tools.js?v=20261217b"></script>
 <style id="mm-detail-20261215">
 /* ---- 상품 상세 4탭 (하나투어·모두투어형) — 상세일정 · 호텔 · 식사 · 포함 ---- */
 .mdt{margin:16px 0 6px}
@@ -2645,7 +2671,7 @@ function isDomestic(p) { return p.region === 'korea' || p.region === 'jeju' || p
 function isFood(p) { return themeOf(p) === 'food'; }
 var L = {
   ko:{'ch.title':'여행 폴더 8개','ch.sub':'한 번 누르면 바로 열립니다 — 상품부터 항공·호텔·지도·쇼핑·AI 상담까지','pr.title':'지금 인기 있는 여행','pr.sub':'1인 기준 판매가 · 출발일과 인원에 따라 달라질 수 있어요',
-      'tk.title':'Mtalk (엠톡)','tk.sub':'여행자와 현지 담당자가 13개 국어로 이야기해요',
+      'tk.title':'Mtalk (엠톡)','tk.sub':'여행자와 현지 담당자가 15개 국어로 이야기해요',
       'book':'예약 문의','from':'1인 기준','days':'{d}일','noRes':'해당 지역 상품이 곧 올라옵니다. 문의 주시면 맞춰 드려요.','f.open':'열기','all':'전체 상품 {n}개',
       'appbar.line':'앱으로 더 편하게 — 2026.12 출시 예정 · 설치 안내','appbar.cta':'앱 설치 안내'},
   en:{'ch.title':'Eight travel folders','ch.sub':'One tap opens it — tours, flights, hotels, map, shopping and AI help','pr.title':'Popular right now','pr.sub':'Per-person selling price. Final price depends on date and party size',
@@ -2662,7 +2688,7 @@ function $$(s, r) { return Array.prototype.slice.call((r || document).querySelec
 function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]; }); }
 function money(n) { return Number(n || 0).toLocaleString('ko-KR'); }
 function won(n) { return money(n) + '원'; }
-/* 13개 국어 사전(MM_I18N_DATA)에서 바로 찾는 짧은 문구 — 화면 언어가 한국어가 아니면 번역값 */
+/* 15개 국어 사전(MM_I18N_DATA)에서 바로 찾는 짧은 문구 — 화면 언어가 한국어가 아니면 번역값 */
 function mmDict(ko) {
   var l = (window.MM_I18N && window.MM_I18N.lang) ? window.MM_I18N.lang() : (typeof lang !== 'undefined' ? lang : 'ko');
   if (l === 'ko') return ko;
@@ -2671,7 +2697,7 @@ function mmDict(ko) {
 }
 /* 요금이 아직 없는 상품(파트너 입력 전) — 카드·상세에서 금액 대신 이 문구만 */
 /* ---- 전통시장 8종 (MTA-MKT-*) — 2026-12-10 -----------------------------
-   라벨은 mm-markets.js 의 window.MM_MKT_L 을 13개 국어로 읽고, 상품 글은 한국어·영어
+   라벨은 mm-markets.js 의 window.MM_MKT_L 을 15개 국어로 읽고, 상품 글은 한국어·영어
    (나머지 언어는 영어 폴백)로 보여 줍니다. */
 function mktT(k) {
   /* lang 이 'en-US' 처럼 지역 코드가 붙어 와도 영어로 떨어지지 않게 앞부분으로 한 번 더 찾고,
@@ -2806,7 +2832,8 @@ function dedupe(list) {
 }
 
 /* ---- render ------------------------------------------------------------- */
-var state = { region: 'all', style: 'all', sub: 'all', market: 'all', mktSub: 'all' };
+/* 2026-12-17 — scope: all(전체) · in(국내·인바운드) · out(해외·아웃바운드) */
+var state = { region: 'all', style: 'all', sub: 'all', market: 'all', mktSub: 'all', scope: 'all' };
 
 function renderChannels() {
   var SVG = {
@@ -2832,13 +2859,13 @@ function renderChannels() {
     { ico: SVG.globe, photo: 'images/folders/fold-overseas.webp', title: '해외(아웃바운드)', en: 'Overseas (Outbound)', sub: '일본 · 베트남 · 태국 · 유럽 · 미주', acts: 'fold-overseas' },
     { ico: SVG.map, photo: 'images/folders/fold-map.webp', title: '지도', en: 'Map', sub: '일정표 올리면 동선·길찾기', subEn: 'Upload a file · route · directions', href: 'https://memberstourkorea.com/#map' },
     { ico: SVG.cart, photo: 'images/folders/fold-mkmart.webp', title: 'MK 쇼핑', en: 'MK Shopping', sub: '멤버스코리아 마트 · 직구/유통', tag: 'NEW', acts: 'mkmart' },
-    { ico: SVG.chart, title: '파트너ERP', en: 'Partner ERP', sub: '파트너 제휴관 · 미니 ERP(모객·정산)', subEn: 'Partner centre · bookings & payouts', tag: 'B2B', acts: 'partner-erp', cls: 'ch-erp' },
+    { ico: SVG.chart, title: '단체·워크숍', en: 'Groups', sub: '45인승 차량 자동 계산 · 견적서 PDF', subEn: 'Coach count & printable quote', tag: 'NEW', acts: 'group-quote', cls: 'ch-erp' },
     { ico: SVG.spark, photo: 'images/folders/fold-ai.webp', title: 'AI 문의', en: 'AI', sub: '지니 AI · 내 키링 · Mtalk', acts: 'fold-ai' }
   ];
   /* 첫 화면 바로가기 — 같은 순서(항공·호텔·국내(인바운드)·해외(아웃바운드))를 히어로 맨 위에도 둔다 (2026-12-12 · 12-16 순서 변경) */
   var qc = document.getElementById('quickCats');
   if (qc) qc.innerHTML = ch.slice(0, 4).map(function (c) {
-    var qlabel = mmDict(c.title);   /* 13개 국어 전체 이름 — 국내(인바운드) · 해외(아웃바운드) */
+    var qlabel = mmDict(c.title);   /* 15개 국어 전체 이름 — 국내(인바운드) · 해외(아웃바운드) */
     /* 「국내(인바운드)」처럼 괄호가 붙은 이름은 두 줄로 — 폰 4칸에서도 잘리지 않게 */
     var mm = qlabel.match(/^(.+?)\s*[（(](.+?)[）)]$/);
     var inner = mm
@@ -2957,7 +2984,7 @@ var REGION_EMOJI = { korea: '🇰🇷', inbound: '🌏', caucasus: '⛪', centra
 
 /* ---- 2단계 국가×세부지역 라벨 (mta-taxonomy.js) ------------------------- */
 function taxOn() { return !!(window.MTA_TAX && window.MTA_TAX.out); }
-function taxLang() { return lang === 'en' ? 'en' : 'ko'; }
+function taxLang() { return lang === 'ko' ? 'ko' : 'en'; }   /* 2026-12-17 — el·he 등은 영어 지역명 */
 function chipLabel(k) {
   if (taxOn() && MTA_TAX.outGroup(k)) return MTA_TAX.groupLabel(k, taxLang());
   return regionLabel(k);
@@ -3104,6 +3131,7 @@ function renderStyleChips() {
 
 function filtered() {
   var list = PRODUCTS.filter(function (p) {
+    if (state.scope === 'out' && isDomestic(p)) return false;   /* 해외(아웃바운드) 범위 */
     if (state.region === 'all') return true;
     if (state.region === 'korea') return isDomestic(p);
     if (state.region === 'ski') return /^MTA-SK/.test(p.code || '');
@@ -3360,6 +3388,68 @@ function blockHTML(label, em, list) {
     '<div class="grid">' + list.map(cardHTML).join('') + '</div></div>';
 }
 
+
+/* ---- 2026-12-17 · 범위 탭(국내·인바운드 / 해외·아웃바운드 / 전체) -------------
+   국내나 해외를 눌러 들어오면 지역 칩과 상품 목록이 가장 먼저 보이게 하고,
+   그 아래에 지상·부가 서비스를 순서대로 둡니다. */
+function scopeLabel(k) {
+  if (k === 'in') return mmDict('국내(인바운드)');
+  if (k === 'out') return mmDict('해외(아웃바운드)');
+  return mmDict('전체');
+}
+function setScope(k) {
+  state.scope = (k === 'in' || k === 'out') ? k : 'all';
+  state.sub = 'all'; state.market = 'all'; state.mktSub = 'all';
+  if (state.scope === 'in') state.region = 'korea';
+  else if (state.scope === 'out') {
+    if (state.region === 'korea' || state.region === 'ski' || state.region === 'market') state.region = 'all';
+  }
+  renderAll();
+}
+/* 언어가 바뀌면 JS로 그린 영역도 그 언어로 다시 그립니다 (mm-i18n.js 가 호출) */
+window.MM_I18N_RERENDER = function () {
+  try { renderChannels(); } catch (e) { }
+  try { renderSvcRow(); } catch (e) { }
+  try { renderScopeTabs(); } catch (e) { }
+};
+function renderScopeTabs() {
+  var host = document.getElementById('scopeTabs');
+  if (!host) return;
+  var cur = state.scope;
+  if (state.region === 'korea') cur = 'in';
+  else if (state.scope === 'out') cur = 'out';
+  var items = [['in', '🇰🇷 ' + scopeLabel('in')], ['out', '✈️ ' + scopeLabel('out')], ['all', scopeLabel('all')]];
+  host.innerHTML = items.map(function (it) {
+    return '<button type="button" role="tab" data-scope="' + it[0] + '" aria-selected="' + (cur === it[0] ? 'true' : 'false') +
+      '" class="' + (cur === it[0] ? 'on' : '') + '">' + esc(it[1]) + '</button>';
+  }).join('');
+}
+
+/* ---- 지상·부가 서비스 줄 ---------------------------------------------------
+   순서: 공항 픽업 → 단체·MICE → 배달/K-푸드 → 문서·비자 → 택스리펀드 → SOS → 여행자보험(맨 마지막) */
+function renderSvcRow() {
+  var host = document.getElementById('svcRow');
+  if (!host) return;
+  var out = state.scope === 'out';
+  var rows = [
+    { ic: '🚐', t: '공항 픽업 · 전용차량', s: '공항·호텔 송영 · 렌터카 견적', href: 'https://memberstourkorea.com/#transfers', ext: 1 },
+    { ic: '🧭', t: '단체 · 워크숍 견적', s: '45인승 차량 자동 계산 · 견적서 PDF', act: 'group-quote' },
+    { ic: '🛵', t: '배달 · K-푸드', s: '한국 번호 없이 채팅으로 주문', act: 'mkkfood' },
+    { ic: '🛂', t: '문서 · 비자', s: '입국신고 QR · 비자 안내', href: 'https://memberstourkorea.com/#docs', ext: 1 },
+    { ic: '🧾', t: '택스리펀드 계산기', s: '예상 환급액 · QR 즉시환급 안내', act: 'tax-calc' },
+    { ic: '🆘', t: '24시간 긴급 SOS', s: out ? '영사콜센터 · 주요국 긴급번호' : '1330 · 112 · 119 · 120', act: out ? 'sos-out' : 'sos-in' },
+    { ic: '🛡️', t: '여행자보험', s: '해외·국내 여행자보험 한 번에', href: 'https://memberstourkorea.com/#insurance', ext: 1, cls: 'ins' }
+  ];
+  host.innerHTML = '<div class="svc-h"><b>' + esc(mmDict('지상 · 부가 서비스')) + '</b><span>' +
+    esc(mmDict('여행 준비에 필요한 것들을 한곳에')) + '</span></div><div class="svc-grid">' +
+    rows.map(function (r) {
+      var inner = '<span class="ic" aria-hidden="true">' + r.ic + '</span><span class="tx"><b>' + esc(mmDict(r.t)) +
+        '</b><small>' + esc(mmDict(r.s)) + '</small></span>';
+      if (r.href) return '<a class="svc-c' + (r.cls ? ' ' + r.cls : '') + '" href="' + r.href + '" target="_blank" rel="noopener">' + inner + '</a>';
+      return '<button type="button" class="svc-c' + (r.cls ? ' ' + r.cls : '') + '" data-act="' + r.act + '">' + inner + '</button>';
+    }).join('') + '</div>';
+}
+
 function renderGrid() {
   var list = filtered();
   var note = $('#gridNote');
@@ -3387,7 +3477,7 @@ function renderGrid() {
       return !THEMES.some(function (th) { return th.key === themeOf(p); });
     });
     if (rest.length) html += blockHTML(lang === 'en' ? 'More' : '그 외', '🗺️', rest);
-  } else if (state.region === 'all' && state.style === 'all') {
+  } else if (state.region === 'all' && state.style === 'all' && state.scope !== 'out') {
     var dom = list.filter(isDomestic);
     var abroad = list.filter(function (p) { return !isDomestic(p); });
     if (dom.length) html += blockHTML(lang === 'en' ? 'Korea' : '국내여행', '🇰🇷', dom);
@@ -3399,7 +3489,7 @@ function renderGrid() {
   note.textContent = t('all', { n: list.length }) + ' · ' + (lang === 'en' ? 'Final price is confirmed with our staff.' : '실제 확정 요금은 상담에서 안내합니다.');
 }
 
-function renderAll() { renderChips(); renderSubChips(); renderStyleChips(); renderMarketChips(); renderGrid(); if (window.PP && window.PP.draw) { try { window.PP.draw({ kind: inInboundView() ? 'korea' : ((state.region === 'all' || !!OB_REGION_KEYS[state.region]) ? 'world' : ''), lang: (window.MM_I18N && window.MM_I18N.lang) ? window.MM_I18N.lang() : lang, market: state.market || 'all', region: state.region }); } catch (e) {} } }
+function renderAll() { renderScopeTabs(); renderChips(); renderSubChips(); renderStyleChips(); renderMarketChips(); renderGrid(); renderSvcRow(); if (window.PP && window.PP.draw) { try { window.PP.draw({ kind: inInboundView() ? 'korea' : ((state.region === 'all' || !!OB_REGION_KEYS[state.region]) ? 'world' : ''), lang: (window.MM_I18N && window.MM_I18N.lang) ? window.MM_I18N.lang() : lang, market: state.market || 'all', region: state.region }); } catch (e) {} } }
 
 /* ---- product sheet ------------------------------------------------------ */
 function findProduct(code) { for (var i = 0; i < PRODUCTS.length; i++) if (PRODUCTS[i].code === code) return PRODUCTS[i]; return null; }
@@ -3891,7 +3981,7 @@ function submitBooking(form) {
 }
 
 function finishBooking(b) {
-  /* 문구 하나만 필요한 자리 — mm-i18n 사전에서 바로 찾습니다 (13개 국어) */
+  /* 문구 하나만 필요한 자리 — mm-i18n 사전에서 바로 찾습니다 (15개 국어) */
   function mmWord(ko) {
     var D = window.MM_I18N_DATA || {};
     var l = (window.MM_I18N && window.MM_I18N.lang) ? window.MM_I18N.lang() : 'ko';
@@ -4862,7 +4952,7 @@ function flAir(code) { return flPrep().by[String(code || '').toUpperCase()] || n
 function flLabel(a) {
   if (!a) return '';
   var ko = (typeof lang === 'undefined' || lang !== 'en');
-  /* 13개 국어 화면에서는 공항을 영어 도시명으로 (한국어만 남지 않게) */
+  /* 15개 국어 화면에서는 공항을 영어 도시명으로 (한국어만 남지 않게) */
   if (window.MM_I18N && window.MM_I18N.lang && window.MM_I18N.lang() !== 'ko') ko = false;
   var city = ko ? (a.ko || a.city) : (a.city || a.ko);
   var ap = ko ? a.ap : '';
@@ -5383,13 +5473,13 @@ document.addEventListener('click', function (e) {
 
 /* =====================================================================
    🏠 외국인 생활관 · Korea Living Hub — mantomankorea.com B2C (#living)
-   2026-12-09 · 12가지 생활 서비스(2026-12-12 법률·세무 · 2026-12-15 뷰티·교통·면세) · 13개 국어 · 상담 접수(inquiries, kind='living_inquiry')
-   · 화면 문구는 한국어 원문으로 그리고, 13개 국어 번역은 mm-i18n.js 가 사전
+   2026-12-09 · 12가지 생활 서비스(2026-12-12 법률·세무 · 2026-12-15 뷰티·교통·면세) · 15개 국어 · 상담 접수(inquiries, kind='living_inquiry')
+   · 화면 문구는 한국어 원문으로 그리고, 15개 국어 번역은 mm-i18n.js 가 사전
      (mm-i18n-data.js 의 living.* 문구)으로 바꿔 준다 → 언어를 바꾸면 자동 반영.
    · 접수: Supabase inquiries (kind·site·lang·name·phone·email·message·status)
      + localStorage(mm_living_inq_v1) 백업, 실패분은 다음 방문 때 재전송.
    ===================================================================== */
-var LV_KO = {"living.ask": "상담 신청", "living.b2b.body": "외국인 생활관에 입점해 13개 국어로 고객을 만나세요. 상품과 요금은 파트너가 정하고, MTA는 상담·통역·연결과 일정 조정을 맡습니다.", "living.b2b.cta": "입점·제휴 신청", "living.b2b.kicker": "B2B 파트너 모집", "living.b2b.link": "B2B 파트너 센터", "living.b2b.title": "부동산·통신사·어학원·병원·뷰티샵·택시·면세점·구인처를 찾습니다", "living.banner.cta": "생활관 열기", "living.banner.sub": "한국에 사는 외국인·다문화 가정을 위한 12가지 생활 서비스 · 주거·통신·교육·쇼핑·의료·뷰티·교통·면세·문화·일자리·창업·법률·세무", "living.banner.title": "외국인 생활관", "living.c1.desc": "원룸부터 레지던스까지, 체류 기간과 예산에 맞는 집을 찾아 드립니다.", "living.c1.list": "원룸·오피스텔 · 레지던스·셰어하우스 · 보증금·계약 조건 상담 · 단기체류·장기 임대", "living.c1.name": "주거 · 단기/장기 임대", "living.c2.desc": "도착하자마자 쓸 수 있는 유심부터 외국인등록증 후불 개통까지.", "living.c2.list": "선불 USIM·eSIM · 외국인등록증 후불 개통 · 요금제·데이터 상담 · 통신사 제휴", "living.c2.name": "모바일 · 통신 · 금융", "living.c3.desc": "생활 한국어부터 대학 어학당, 다문화 가정 자녀 학습까지 함께 설계합니다.", "living.c3.list": "대학 부설 한국어 어학당 · 생활 한국어·회화 · 다문화 자녀 학습 지원 · 학원·튜터 연결", "living.c3.name": "단기 어학 · 교육", "living.c4.desc": "생필품과 K-푸드, 한국 생활에 필요한 물건을 편하게 주문하세요.", "living.c4.list": "생필품·생활용품 · K-푸드·식료품 배달 · MK 쇼핑 연동 · 숙소까지 배달", "living.c4.name": "쇼핑 · 생활", "living.c5.desc": "외국인 진료가 가능한 병원과 의료 통역, 체류 기간 보험을 한 번에 안내합니다.", "living.c5.list": "외국인 진료 가능 병원 · 진료 예약·의료 통역 · 체류·여행자 보험 · 건강검진 안내", "living.c5.name": "의료 · 병원 동행 · 뷰티", "living.c6.desc": "한지를 만지고, 한식을 배우고, 동네 시장을 걷는 로컬 체험을 연결합니다.", "living.c6.list": "원데이 클래스 · 전통문화 체험 · 로컬 투어·시장 · 단체·기업 프로그램", "living.c6.name": "문화 · K-컬처 체험", "living.c7.desc": "구인처와 구직자를 잇고, 이력서·면접·비자 조건까지 상담합니다.", "living.c7.list": "외국인 구인·구직 상담 · 다문화 가정 취업 지원 · 이력서·면접 코칭 · 기업 채용 제휴", "living.c7.name": "일자리 · 다문화 취업", "living.c8.desc": "한국에서 창업을 꿈꾸는 외국인과 다문화 가정을 위해 창업 교육과 사업 기초를 안내합니다.", "living.c8.list": "창업 교육·멘토링 · 사업자등록·세무 기초 · 비자·체류 자격 안내 · 파트너·셀러 창업 상담", "living.c8.name": "창업 · 비즈니스 교육", "living.disc": "생활 서비스는 제휴 파트너가 제공하며, MTA는 상담 접수·통역·연결과 일정 조정을 지원합니다. 화면의 안내는 참고용이며 실제 조건은 파트너와 확정됩니다.", "living.form.catOther": "기타 · 상담 후 결정", "living.form.consent": "개인정보 수집·이용에 동의합니다 (상담 목적, 상담 완료 후 파기).", "living.form.contact": "연락처 (전화 · 이메일 · 메신저 ID)", "living.form.contactPh": "예: +82 10-1234-5678 · WhatsApp: abc", "living.form.errConsent": "개인정보 수집·이용에 동의해 주세요.", "living.form.errContact": "연락처를 입력해 주세요.", "living.form.errMsg": "문의 내용을 간단히 적어 주세요.", "living.form.errName": "이름을 입력해 주세요.", "living.form.msg": "문의 내용", "living.form.msgPh": "예: 3월부터 6개월간 서울에 머뭅니다. 보증금이 적은 원룸을 찾고 있어요.", "living.form.name": "이름", "living.form.namePh": "예: NGUYEN VAN AN", "living.form.sending": "접수 중…", "living.form.sent": "상담이 접수되었습니다.", "living.form.stay": "체류 기간", "living.form.stay1": "1개월 미만", "living.form.stay2": "1~3개월", "living.form.stay3": "3~6개월", "living.form.stay4": "6~12개월", "living.form.stay5": "1년 이상", "living.form.stay6": "이미 거주 중", "living.form.stayPh": "선택해 주세요", "living.form.sub": "아래 내용을 남겨 주시면 담당자가 확인 후 연락드립니다.", "living.form.submit": "상담 접수하기", "living.form.title": "상담 · 제휴 신청", "living.form.type": "구분", "living.form.typePartner": "파트너 입점·제휴", "living.form.typeService": "이용 문의", "living.hero.kicker": "외국인 · 다문화 가정 생활 지원", "living.hero.note": "상담은 13개 국어로 접수하며, 담당자가 영업일 기준 1일 안에 연락드립니다.", "living.hero.sub": "주거·통신·교육·쇼핑·의료·법률·세무에 뷰티·웰니스, 교통·택시, 면세·할인까지. 한국에 머무는 외국인과 다문화 가정을 위해 12가지 생활 서비스를 제휴 파트너와 함께 연결합니다.", "living.hero.title": "한국 생활의 시작, 여기서 한 번에", "living.hours": "평일 09:00–18:00 (KST) · 13개 국어 상담", "living.how.sub": "접수부터 파트너 연결까지, 담당자가 끝까지 함께합니다.", "living.how.title": "이렇게 진행됩니다", "living.how1s": "카테고리를 고르고 이름·연락처·체류 기간을 남겨 주세요. 13개 국어로 접수됩니다.", "living.how1t": "상담 접수", "living.how2s": "담당자가 내용을 확인하고, 조건에 맞는 제휴 파트너를 찾아 연락드립니다.", "living.how2t": "담당자 확인", "living.how3s": "파트너와 일정·비용을 확정하고, 통역과 조정은 MTA가 함께합니다.", "living.how3t": "진행 · 정산", "living.menu": "외국인 생활관", "living.menuSub": "주거·통신·교육·의료·뷰티·교통·면세·일자리·창업·법률·세무 — 12가지 생활 서비스", "living.ok.call": "급하시면 070-7547-5947로 전화 주세요.", "living.ok.close": "닫기", "living.ok.local": "서버 연결이 지연되어 이 기기에 먼저 저장했습니다. 이메일로도 보내 두시면 더 빠릅니다.", "living.ok.mail": "이메일로도 보내기", "living.ok.ref": "접수번호", "living.ok.sub": "담당자가 내용을 확인하고 영업일 1일 안에 연락드립니다.", "living.ok.title": "접수되었습니다", "living.sec.sub": "필요한 서비스를 고르면, 담당자가 조건에 맞는 제휴 파트너와 연결해 드립니다.", "living.sec.title": "12가지 생활 서비스", "living.shop.cta": "K-FOOD MALL 바로가기", "living.stat1": "생활 서비스", "living.stat2": "상담 언어", "living.stat3": "1:1 담당자", "living.tag": "Korea Living Hub · B2B 특별 전용관", "living.back": "홈으로", "living.c2.list5": "금융 · 계좌 개설·해외송금 안내", "living.c5.list5": "병원 동행 · 뷰티 클리닉", "living.c6.list5": "K-컬처 · K-POP 체험", "living.form.catLabel": "서비스 분야", "living.hero.scroll": "12가지 서비스 둘러보기", "living.hub.tag": "Korea Living Hub · 외국인 생활 지원 데스크", "living.menuGroup": "생활 · 정착", "living.startupSub": "사업자등록·세무·비자 기초 상담", "living.c9.name": "법률 · 세무", "living.c9.desc": "비자·체류 자격 변경과 연장, 임대차·근로계약·생활 분쟁 상담, 종합소득세·부가세·연말정산 세무 안내, 외국인 사업자·법인 설립까지 법률·세무 전문 파트너와 연결합니다.", "living.c9.list": "비자·체류 자격 변경·연장 · 임대차·근로계약·생활 분쟁 상담 · 종합소득세·부가세·연말정산 안내 · 외국인 사업자·법인 설립 세무·법률 연계", "living.c10.name": "뷰티 · 웰니스 · K-Beauty", "living.c10.desc": "강남·청담·신사 제휴 클리닉에서 성형·피부 시술을 상담하고, 청담·홍대·명동의 헤어·메이크업·네일과 필라테스·요가 클래스를 통역 예약으로 이용하세요.", "living.c10.list": "성형·피부 클리닉 상담/예약 · 헤어·메이크업·네일 · 퍼스널컬러 진단 · 필라테스·요가 클래스", "living.c11.name": "교통 · 택시 · 공항픽업", "living.c11.desc": "외국인 전용 교통카드부터 카카오T/K-ride 택시 호출, KTX·공항철도 예매와 공항 픽업·짐 배송까지 한 번에 안내합니다.", "living.c11.list": "외국인 교통카드(기후동행/티머니/와우패스) · 카카오T/K-ride 택시 호출 · KTX/공항철도 예매 · 공항 픽업/짐 배송", "living.c12.name": "면세 · 할인 · Tax Refund", "living.c12.desc": "시내·공항 면세점 VIP 할인 쿠폰과 즉시환급(Tax Free) 매장, 외국인 전용 관광패스와 K-패스 할인 혜택을 모아 안내합니다.", "living.c12.list": "시내/공항 면세점 할인 쿠폰 · 즉시환급(Tax Free) 매장 안내 · 외국인 전용 관광패스 · K-패스/제휴 할인"};
+var LV_KO = {"living.ask": "상담 신청", "living.b2b.body": "외국인 생활관에 입점해 15개 국어로 고객을 만나세요. 상품과 요금은 파트너가 정하고, MTA는 상담·통역·연결과 일정 조정을 맡습니다.", "living.b2b.cta": "입점·제휴 신청", "living.b2b.kicker": "B2B 파트너 모집", "living.b2b.link": "B2B 파트너 센터", "living.b2b.title": "부동산·통신사·어학원·병원·뷰티샵·택시·면세점·구인처를 찾습니다", "living.banner.cta": "생활관 열기", "living.banner.sub": "한국에 사는 외국인·다문화 가정을 위한 12가지 생활 서비스 · 주거·통신·교육·쇼핑·의료·뷰티·교통·면세·문화·일자리·창업·법률·세무", "living.banner.title": "외국인 생활관", "living.c1.desc": "원룸부터 레지던스까지, 체류 기간과 예산에 맞는 집을 찾아 드립니다.", "living.c1.list": "원룸·오피스텔 · 레지던스·셰어하우스 · 보증금·계약 조건 상담 · 단기체류·장기 임대", "living.c1.name": "주거 · 단기/장기 임대", "living.c2.desc": "도착하자마자 쓸 수 있는 유심부터 외국인등록증 후불 개통까지.", "living.c2.list": "선불 USIM·eSIM · 외국인등록증 후불 개통 · 요금제·데이터 상담 · 통신사 제휴", "living.c2.name": "모바일 · 통신 · 금융", "living.c3.desc": "생활 한국어부터 대학 어학당, 다문화 가정 자녀 학습까지 함께 설계합니다.", "living.c3.list": "대학 부설 한국어 어학당 · 생활 한국어·회화 · 다문화 자녀 학습 지원 · 학원·튜터 연결", "living.c3.name": "단기 어학 · 교육", "living.c4.desc": "생필품과 K-푸드, 한국 생활에 필요한 물건을 편하게 주문하세요.", "living.c4.list": "생필품·생활용품 · K-푸드·식료품 배달 · MK 쇼핑 연동 · 숙소까지 배달", "living.c4.name": "쇼핑 · 생활", "living.c5.desc": "외국인 진료가 가능한 병원과 의료 통역, 체류 기간 보험을 한 번에 안내합니다.", "living.c5.list": "외국인 진료 가능 병원 · 진료 예약·의료 통역 · 체류·여행자 보험 · 건강검진 안내", "living.c5.name": "의료 · 병원 동행 · 뷰티", "living.c6.desc": "한지를 만지고, 한식을 배우고, 동네 시장을 걷는 로컬 체험을 연결합니다.", "living.c6.list": "원데이 클래스 · 전통문화 체험 · 로컬 투어·시장 · 단체·기업 프로그램", "living.c6.name": "문화 · K-컬처 체험", "living.c7.desc": "구인처와 구직자를 잇고, 이력서·면접·비자 조건까지 상담합니다.", "living.c7.list": "외국인 구인·구직 상담 · 다문화 가정 취업 지원 · 이력서·면접 코칭 · 기업 채용 제휴", "living.c7.name": "일자리 · 다문화 취업", "living.c8.desc": "한국에서 창업을 꿈꾸는 외국인과 다문화 가정을 위해 창업 교육과 사업 기초를 안내합니다.", "living.c8.list": "창업 교육·멘토링 · 사업자등록·세무 기초 · 비자·체류 자격 안내 · 파트너·셀러 창업 상담", "living.c8.name": "창업 · 비즈니스 교육", "living.disc": "생활 서비스는 제휴 파트너가 제공하며, MTA는 상담 접수·통역·연결과 일정 조정을 지원합니다. 화면의 안내는 참고용이며 실제 조건은 파트너와 확정됩니다.", "living.form.catOther": "기타 · 상담 후 결정", "living.form.consent": "개인정보 수집·이용에 동의합니다 (상담 목적, 상담 완료 후 파기).", "living.form.contact": "연락처 (전화 · 이메일 · 메신저 ID)", "living.form.contactPh": "예: +82 10-1234-5678 · WhatsApp: abc", "living.form.errConsent": "개인정보 수집·이용에 동의해 주세요.", "living.form.errContact": "연락처를 입력해 주세요.", "living.form.errMsg": "문의 내용을 간단히 적어 주세요.", "living.form.errName": "이름을 입력해 주세요.", "living.form.msg": "문의 내용", "living.form.msgPh": "예: 3월부터 6개월간 서울에 머뭅니다. 보증금이 적은 원룸을 찾고 있어요.", "living.form.name": "이름", "living.form.namePh": "예: NGUYEN VAN AN", "living.form.sending": "접수 중…", "living.form.sent": "상담이 접수되었습니다.", "living.form.stay": "체류 기간", "living.form.stay1": "1개월 미만", "living.form.stay2": "1~3개월", "living.form.stay3": "3~6개월", "living.form.stay4": "6~12개월", "living.form.stay5": "1년 이상", "living.form.stay6": "이미 거주 중", "living.form.stayPh": "선택해 주세요", "living.form.sub": "아래 내용을 남겨 주시면 담당자가 확인 후 연락드립니다.", "living.form.submit": "상담 접수하기", "living.form.title": "상담 · 제휴 신청", "living.form.type": "구분", "living.form.typePartner": "파트너 입점·제휴", "living.form.typeService": "이용 문의", "living.hero.kicker": "외국인 · 다문화 가정 생활 지원", "living.hero.note": "상담은 15개 국어로 접수하며, 담당자가 영업일 기준 1일 안에 연락드립니다.", "living.hero.sub": "주거·통신·교육·쇼핑·의료·법률·세무에 뷰티·웰니스, 교통·택시, 면세·할인까지. 한국에 머무는 외국인과 다문화 가정을 위해 12가지 생활 서비스를 제휴 파트너와 함께 연결합니다.", "living.hero.title": "한국 생활의 시작, 여기서 한 번에", "living.hours": "평일 09:00–18:00 (KST) · 15개 국어 상담", "living.how.sub": "접수부터 파트너 연결까지, 담당자가 끝까지 함께합니다.", "living.how.title": "이렇게 진행됩니다", "living.how1s": "카테고리를 고르고 이름·연락처·체류 기간을 남겨 주세요. 15개 국어로 접수됩니다.", "living.how1t": "상담 접수", "living.how2s": "담당자가 내용을 확인하고, 조건에 맞는 제휴 파트너를 찾아 연락드립니다.", "living.how2t": "담당자 확인", "living.how3s": "파트너와 일정·비용을 확정하고, 통역과 조정은 MTA가 함께합니다.", "living.how3t": "진행 · 정산", "living.menu": "외국인 생활관", "living.menuSub": "주거·통신·교육·의료·뷰티·교통·면세·일자리·창업·법률·세무 — 12가지 생활 서비스", "living.ok.call": "급하시면 070-7547-5947로 전화 주세요.", "living.ok.close": "닫기", "living.ok.local": "서버 연결이 지연되어 이 기기에 먼저 저장했습니다. 이메일로도 보내 두시면 더 빠릅니다.", "living.ok.mail": "이메일로도 보내기", "living.ok.ref": "접수번호", "living.ok.sub": "담당자가 내용을 확인하고 영업일 1일 안에 연락드립니다.", "living.ok.title": "접수되었습니다", "living.sec.sub": "필요한 서비스를 고르면, 담당자가 조건에 맞는 제휴 파트너와 연결해 드립니다.", "living.sec.title": "12가지 생활 서비스", "living.shop.cta": "K-FOOD MALL 바로가기", "living.stat1": "생활 서비스", "living.stat2": "상담 언어", "living.stat3": "1:1 담당자", "living.tag": "Korea Living Hub · B2B 특별 전용관", "living.back": "홈으로", "living.c2.list5": "금융 · 계좌 개설·해외송금 안내", "living.c5.list5": "병원 동행 · 뷰티 클리닉", "living.c6.list5": "K-컬처 · K-POP 체험", "living.form.catLabel": "서비스 분야", "living.hero.scroll": "12가지 서비스 둘러보기", "living.hub.tag": "Korea Living Hub · 외국인 생활 지원 데스크", "living.menuGroup": "생활 · 정착", "living.startupSub": "사업자등록·세무·비자 기초 상담", "living.c9.name": "법률 · 세무", "living.c9.desc": "비자·체류 자격 변경과 연장, 임대차·근로계약·생활 분쟁 상담, 종합소득세·부가세·연말정산 세무 안내, 외국인 사업자·법인 설립까지 법률·세무 전문 파트너와 연결합니다.", "living.c9.list": "비자·체류 자격 변경·연장 · 임대차·근로계약·생활 분쟁 상담 · 종합소득세·부가세·연말정산 안내 · 외국인 사업자·법인 설립 세무·법률 연계", "living.c10.name": "뷰티 · 웰니스 · K-Beauty", "living.c10.desc": "강남·청담·신사 제휴 클리닉에서 성형·피부 시술을 상담하고, 청담·홍대·명동의 헤어·메이크업·네일과 필라테스·요가 클래스를 통역 예약으로 이용하세요.", "living.c10.list": "성형·피부 클리닉 상담/예약 · 헤어·메이크업·네일 · 퍼스널컬러 진단 · 필라테스·요가 클래스", "living.c11.name": "교통 · 택시 · 공항픽업", "living.c11.desc": "외국인 전용 교통카드부터 카카오T/K-ride 택시 호출, KTX·공항철도 예매와 공항 픽업·짐 배송까지 한 번에 안내합니다.", "living.c11.list": "외국인 교통카드(기후동행/티머니/와우패스) · 카카오T/K-ride 택시 호출 · KTX/공항철도 예매 · 공항 픽업/짐 배송", "living.c12.name": "면세 · 할인 · Tax Refund", "living.c12.desc": "시내·공항 면세점 VIP 할인 쿠폰과 즉시환급(Tax Free) 매장, 외국인 전용 관광패스와 K-패스 할인 혜택을 모아 안내합니다.", "living.c12.list": "시내/공항 면세점 할인 쿠폰 · 즉시환급(Tax Free) 매장 안내 · 외국인 전용 관광패스 · K-패스/제휴 할인"};
 /* 화면 문구는 이 표(한국어)에서 꺼내고, 한국어가 아니면 mm-i18n 사전
    (window.MM_I18N_DATA: 한국어 원문 → 12개 언어)에서 바로 찾아 쓴다.
    → 목록 문장을 ' · ' 로 나눠 카드에 넣어도 조각마다 번역이 어긋나지 않는다. */
@@ -5823,8 +5913,13 @@ function goHome() {
 
 /* ---- events ------------------------------------------------------------- */
 document.addEventListener('click', function (e) {
-  var el = e.target.closest('[data-act],[data-r],[data-st],[data-tab],[data-code],[data-lang],[data-fr],[data-mk],[data-sub],[data-mksub]');
+  var el = e.target.closest('[data-act],[data-r],[data-st],[data-tab],[data-code],[data-lang],[data-fr],[data-mk],[data-sub],[data-mksub],[data-scope]');
   if (!el) return;
+  if (el.dataset.scope) {
+    setScope(el.dataset.scope);
+    var pr0 = $('#products'); if (pr0) pr0.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    return;
+  }
   if (el.dataset.mksub !== undefined) { state.mktSub = el.dataset.mksub; renderAll(); return; }
   if (el.dataset.sub !== undefined) { state.sub = el.dataset.sub; renderAll(); return; }
   if (el.dataset.mk) { state.market = el.dataset.mk; state.mktSub = 'all'; renderAll(); return; }
@@ -5836,7 +5931,14 @@ document.addEventListener('click', function (e) {
     var pr = $('#products'); if (pr) setTimeout(function () { pr.scrollIntoView({ behavior: 'smooth' }); }, 80);
     return;
   }
-  if (el.dataset.r) { state.region = el.dataset.r; state.sub = 'all'; state.market = 'all'; state.mktSub = 'all'; renderAll(); return; }
+  if (el.dataset.r) {
+    state.region = el.dataset.r; state.sub = 'all'; state.market = 'all'; state.mktSub = 'all';
+    /* 칩을 누르면 범위도 함께 따라갑니다 */
+    if (el.dataset.r === 'korea' || el.dataset.r === 'ski' || el.dataset.r === 'market') state.scope = 'in';
+    else if (el.dataset.r === 'all') state.scope = (state.scope === 'out') ? 'out' : 'all';
+    else state.scope = 'out';
+    renderAll(); return;
+  }
   if (el.dataset.tab) { $$('.tabs button').forEach(function (b) { b.classList.toggle('on', b === el); }); renderMB(el.dataset.tab); return; }
   var act = el.dataset.act;
   if (!act) return;
@@ -5869,8 +5971,21 @@ document.addEventListener('click', function (e) {
   }
   else if (act === 'mkmart') { e.preventDefault(); if (window.MKMART) MKMART.open(); }
   /* ---- 홈 8개 폴더 ---- */
-  else if (act === 'fold-domestic') { mmFolderSheet('domestic'); }
-  else if (act === 'fold-overseas') { mmFolderSheet('overseas'); }
+  /* 2026-12-17 — 국내·해외 폴더는 시트 대신 바로 상품 목록(지역 칩 + 상품)으로 들어갑니다 */
+  else if (act === 'fold-domestic') {
+    e.preventDefault(); closeSheet(); setScope('in');
+    var pdi = $('#products'); if (pdi) setTimeout(function () { pdi.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 60);
+  }
+  else if (act === 'fold-overseas') {
+    e.preventDefault(); closeSheet(); setScope('out');
+    var pdo = $('#products'); if (pdo) setTimeout(function () { pdo.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 60);
+  }
+  /* 실속 3대 기능 — 단체·워크숍 견적 · 택스리펀드 계산기 · 24시간 긴급 SOS */
+  else if (act === 'group-quote') { e.preventDefault(); if (window.PPTOOLS && PPTOOLS.quote) PPTOOLS.quote({ mode: state.scope === 'out' ? 'out' : 'in', pax: 20 }); }
+  else if (act === 'tax-calc') { e.preventDefault(); if (window.PPTOOLS && PPTOOLS.tax) PPTOOLS.tax(); }
+  else if (act === 'sos-in') { e.preventDefault(); if (window.PPTOOLS && PPTOOLS.sos) PPTOOLS.sos({ mode: 'in' }); }
+  else if (act === 'sos-out') { e.preventDefault(); if (window.PPTOOLS && PPTOOLS.sos) PPTOOLS.sos({ mode: 'out' }); }
+  else if (act === 'mkkfood') { e.preventDefault(); if (window.MKMART && window.MKMART.open) window.MKMART.open('kfood'); }
   else if (act === 'fold-hotels') { mmFolderSheet('hotels'); }
   else if (act === 'fold-ground') { mmFolderSheet('ground'); }
   else if (act === 'partner-erp') { e.preventDefault(); mmPartnerErpSheet(); }
@@ -5924,6 +6039,7 @@ function setLang(l) {
   renderChannels();
   appBarText();
   renderAll(); loadTalk();
+  renderSvcRow();
 }
 
 /* ---- boot --------------------------------------------------------------- */
@@ -6471,7 +6587,7 @@ faInit();
    실시간 날씨 · 환율 (WFX) — 2026-12-09
    · 날씨: Open-Meteo (키 없음, CORS 허용)  https://api.open-meteo.com/v1/forecast
    · 환율: genie-api /api/rates (실패하면 open.er-api.com/v6/latest/KRW)
-   · 홈 요약 카드 + ☰ 메뉴 / #weather-fx 로 여는 시트. UI 라벨은 자체 13개 국어.
+   · 홈 요약 카드 + ☰ 메뉴 / #weather-fx 로 여는 시트. UI 라벨은 자체 15개 국어.
    · 이 파일은 두 사이트(memberstourkorea.com · mantomankorea.com)에 같은 내용으로 들어간다.
    ========================================================================== */
 (function () {
@@ -6487,7 +6603,7 @@ faInit();
 
   var LANGS = ['ko', 'en', 'zh', 'zh-TW', 'ja', 'ru', 'es', 'vi', 'th', 'id', 'fr', 'ar', 'hi'];
 
-  /* ---- 13개 국어 라벨 ---------------------------------------------------- */
+  /* ---- 15개 국어 라벨 ---------------------------------------------------- */
   var TXT = {
     title: { ko: '날씨 · 환율', en: 'Weather & exchange rates', zh: '天气与汇率', 'zh-TW': '天氣與匯率', ja: '天気・為替', ru: 'Погода и курсы валют', es: 'Clima y tipo de cambio', vi: 'Thời tiết & tỷ giá', th: 'สภาพอากาศและอัตราแลกเปลี่ยน', id: 'Cuaca & kurs', fr: 'Météo et taux de change', ar: 'الطقس وأسعار الصرف', hi: 'मौसम और विनिमय दर' },
     sub: { ko: '실시간 날씨 · 오늘의 환율', en: "Live weather · today's rates", zh: '实时天气 · 今日汇率', 'zh-TW': '即時天氣 · 今日匯率', ja: 'リアルタイム天気・本日の為替', ru: 'Погода в реальном времени · курсы на сегодня', es: 'Clima en vivo · tipos de hoy', vi: 'Thời tiết trực tiếp · tỷ giá hôm nay', th: 'อากาศสด · อัตราแลกเปลี่ยนวันนี้', id: 'Cuaca langsung · kurs hari ini', fr: 'Météo en direct · taux du jour', ar: 'طقس مباشر · أسعار اليوم', hi: 'लाइव मौसम · आज की दरें' },

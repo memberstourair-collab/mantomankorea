@@ -1634,6 +1634,86 @@ body:has(#mmGate) #mbkFab{opacity:0!important;pointer-events:none!important}
 .svc-c.ins{background:linear-gradient(135deg,#F7FBFF,#EFF7F4);border-color:#D3E7E2}
 @media (min-width:760px){.svc-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
 </style>
+<style id="cleanup-20261217b">
+/* =====================================================================
+   2026-12-17 (2차) · 사용자 피드백 + "전체 빼고 국내·해외 분리"
+   1) [hidden] 을 CSS display 가 덮지 않게 — 3줄 '전체' 칩 겹침의 원인 제거
+   2) 첫 화면: 매일 바뀌는 여행지 쇼케이스(.dst) + 여행 폴더 4개만
+   3) 국내(인바운드) / 해외(아웃바운드) 완전 분리 (범위 탭 2개, 전체 칩 없음)
+   4) 비여행 섹션은 ☰ 메뉴로 (홈 메인에서는 .mm-extra 숨김 · 메뉴로 오면 .mm-force-show)
+   ===================================================================== */
+[hidden]{display:none!important}
+
+/* ── 1) 메인 = 여행 폴더만 ─────────────────────────────────────────── */
+.sec.mm-extra{display:none!important}
+.sec.mm-extra.mm-force-show{display:block!important}
+.lvh-promo-wrap{display:none!important}
+
+/* ── 2) 여행 폴더 4개 (모바일 2×2 · 데스크톱 4열) ──────────────────── */
+@media (max-width:759px){
+  #channelsGrid.channels{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  #channelsGrid .ch{min-height:146px;padding:11px 12px 12px;border-radius:20px}
+  #channelsGrid .ch .ico{width:36px;height:36px;border-radius:12px;align-self:flex-start;flex:0 0 36px}
+  #channelsGrid .ch .ico svg{width:19px;height:19px}
+  #channelsGrid .ch b{font-size:15.5px;letter-spacing:-.03em;text-align:left}
+  #channelsGrid .ch small{display:block;font-size:11px;line-height:1.4;margin-top:2px;text-align:left}
+  #channelsGrid .ch .go{display:none}
+  #channelsGrid .ch:after{height:62%}
+}
+@media (min-width:1000px){
+  #channelsGrid.channels{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+  #channelsGrid .ch{min-height:196px;padding:16px 16px 14px}
+  #channelsGrid .ch .ico{width:44px;height:44px;border-radius:14px}
+  #channelsGrid .ch .ico svg{width:23px;height:23px}
+  #channelsGrid .ch b{font-size:17.5px}
+  #channelsGrid .ch small{font-size:12px}
+}
+
+/* ── 3) 오늘의 여행지 쇼케이스 (매일 회전 · 좌우 버튼 · 스와이프) ──── */
+.hero-art{display:block;min-width:0}
+.dst{position:relative;border-radius:24px;overflow:hidden;isolation:isolate;background:#0C3B39;
+  box-shadow:0 24px 48px -26px rgba(9,46,51,.6);aspect-ratio:16/10;min-height:214px;touch-action:pan-y;
+  -webkit-user-select:none;user-select:none}
+.dst-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.dst-shade{position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(180deg,rgba(6,30,28,0) 28%,rgba(6,30,28,.48) 58%,rgba(6,30,28,.88) 100%)}
+.dst-cap{position:absolute;left:0;right:0;bottom:0;padding:14px 14px 16px;color:#fff;display:flex;flex-direction:column;gap:4px;z-index:2}
+.dst-kick{display:inline-flex;align-self:flex-start;align-items:center;gap:5px;font-size:10.5px;font-weight:800;
+  background:rgba(255,255,255,.2);border:1px solid rgba(255,255,255,.38);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
+  border-radius:999px;padding:4px 9px;color:#fff}
+.dst-title{font-size:clamp(18px,5vw,25px);line-height:1.22;letter-spacing:-.035em;font-weight:800;word-break:keep-all;
+  text-shadow:0 2px 10px rgba(0,0,0,.4)}
+.dst-sub{font-size:12px;font-weight:600;color:#EAF7F4;line-height:1.4;word-break:keep-all}
+.dst-row{display:flex;align-items:center;gap:8px;margin-top:7px;flex-wrap:wrap}
+.dst-cta{height:34px;padding:0 14px;border-radius:999px;background:#fff;color:#0A5E5B;font-size:12.5px;font-weight:800;
+  display:inline-flex;align-items:center;gap:4px;box-shadow:0 8px 18px -8px rgba(0,0,0,.45);text-decoration:none}
+.dst-cta:active{transform:scale(.97)}
+.dst-nav{position:absolute;top:42%;transform:translateY(-50%);z-index:3;width:34px;height:34px;border-radius:50%;
+  background:rgba(255,255,255,.9);color:#0A4F4C;font-size:20px;line-height:1;display:grid;place-items:center;
+  box-shadow:0 6px 16px -6px rgba(0,0,0,.45);padding:0}
+.dst-nav.prev{left:10px}.dst-nav.next{right:10px}
+.dst-nav:active{transform:translateY(-50%) scale(.94)}
+.dst-dots{position:absolute;right:12px;top:12px;z-index:3;display:flex;gap:5px;align-items:center;flex-wrap:wrap;justify-content:flex-end;max-width:70%}
+.dst-dot{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.55);padding:0;border:0}
+.dst-dot.on{background:#fff;width:18px;border-radius:999px}
+.dst-count{position:absolute;left:12px;top:12px;z-index:3;font-size:10.5px;font-weight:800;color:#fff;
+  background:rgba(6,30,28,.5);border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:3px 8px;-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
+@media (min-width:760px){
+  .hero-grid{align-items:stretch}
+  .hero-art{min-height:330px}
+  .dst{aspect-ratio:auto;height:100%;min-height:330px}
+  .dst-cap{padding:20px 20px 20px}
+}
+
+/* ── 4) 칩 헤드 · 범위 탭(국내 / 해외 2개) ─────────────────────────── */
+.chip-head{margin:0 0 8px;font-size:12px;font-weight:700;color:var(--muted);line-height:1.4;word-break:keep-all}
+.scope-tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin:0 0 10px;padding:4px;background:#F1F8F6;border:1px solid #DCEDE9;border-radius:14px}
+.scope-tabs button{width:100%;height:42px;display:inline-flex;align-items:center;justify-content:center;gap:6px;border:0;border-radius:11px;background:transparent;color:#3C5B58;font:inherit;font-size:13px;font-weight:800;letter-spacing:-.02em;cursor:pointer;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding:0 6px}
+.scope-tabs button.on{background:linear-gradient(160deg,#F7E9B8 0%,#E2C56A 55%,#CBA435 100%);color:#3B2A05;box-shadow:0 6px 14px -8px rgba(176,134,26,.8)}
+.scope-tabs button:active{transform:scale(.99)}
+#products{scroll-margin-top:68px}
+#channels,.mm-extra,#hotels,#brand,#about,#bohun{scroll-margin-top:72px}
+</style>
 </head>
 <body>
 <!-- 정식 오픈 전 관계자 전용 입장 잠금 (2026-12-15) · lock-gate.js -->
@@ -1676,24 +1756,6 @@ body:has(#mmGate) #mbkFab{opacity:0!important;pointer-events:none!important}
         <p class="lead">새로운 만남, 설레는 만남. <b>맨투맨</b>이 항공·호텔·입장권부터 단체 맞춤 일정까지 한 번에 준비합니다.</p>
         <p class="hero-brand">사람이 사람을 만들고, 사람과 사람이 이어집니다. 그 만남이 모여 새로운 산업이 되는 곳.</p>
 
-        <div class="search">
-          <div class="search-row">
-            <select id="fRegion" aria-label="여행 지역"></select>
-            <input id="fMonth" type="month" aria-label="출발 월">
-            <button class="btn btn-primary" data-act="search" aria-label="상품 검색">검색</button>
-          </div>
-          <div class="mini-search" id="quickChips">
-            <button data-q="all" class="on">전체</button>
-            <button data-q="korea">국내</button>
-            <button data-q="japan">일본</button>
-            <button data-q="sea">동남아</button>
-            <button data-q="china">중국</button>
-            <button data-q="europe">유럽</button>
-            <button data-q="america">미주</button>
-            <button data-q="golf">골프</button>
-          </div>
-        </div>
-
         <div class="trust">
           <div><b>15개 국어</b> 응대</div>
           <div><b>24시간</b> 카톡 상담</div>
@@ -1703,10 +1765,9 @@ body:has(#mmGate) #mbkFab{opacity:0!important;pointer-events:none!important}
         <div class="fxbar" id="fxBar" hidden></div>
         <div class="wfx-wrap" id="wfx-home"></div>
       </div>
-      <div class="hero-art" aria-hidden="true">
-        <img src="images/hero-seoul.webp" alt="">
-        <img src="images/outbound-kyushu.webp" alt="">
-        <img src="images/outbound-danang.webp" alt="">
+      <div class="hero-art">
+        <!-- 2026-12-17 · 매일 바뀌는 여행지 쇼케이스 (일차로 시드 회전 · 좌우 버튼 · 스와이프) — renderDailyHero() -->
+        <div class="dst" id="dailyHero" role="group" aria-label="오늘의 추천 여행지"></div>
       </div>
     </div>
   </section>
@@ -1714,7 +1775,7 @@ body:has(#mmGate) #mbkFab{opacity:0!important;pointer-events:none!important}
   <section class="sec" id="channels">
     <div class="wrap">
       <div class="sec-h">
-        <div><h2 data-i18n="ch.title">한 번에 예약</h2><p data-i18n="ch.sub">항공·호텔·입장권을 파트너 최저가로</p></div>
+        <div><h2 data-i18n="ch.title">여행 폴더</h2><p data-i18n="ch.sub">항공 · 호텔 · 국내(인바운드) · 해외(아웃바운드) — 한 번 누르면 바로 열립니다</p></div>
       </div>
       <!-- 앱 설치 안내 띠 (2026-12-10) — 앱은 아직 스토어 게시 전입니다.
            설치 안내·출시 알림은 전용 페이지 /app(app.html) 한 곳에서 관리합니다.
@@ -1745,7 +1806,7 @@ body:has(#mmGate) #mbkFab{opacity:0!important;pointer-events:none!important}
   <!-- ===== 🏨 실시간 호텔 검색 · LiteAPI (2026-12-11) =====
        워커(genie-api)의 /api/hotels/search 로 실제 요금을 받고, 워커가 아직 없으면
        서울 실측 샘플을 배지와 함께 보여 줍니다. 스크립트: hotels-live.js -->
-  <section class="sec" id="hotels">
+  <section class="sec mm-extra" id="hotels">
     <div class="wrap">
       <div class="sec-h">
         <div><h2>실시간 호텔 검색</h2><p>서울·부산·제주·도쿄·오사카·방콕·다낭 — 원화 요금으로 바로 비교</p></div>
@@ -1757,7 +1818,7 @@ body:has(#mmGate) #mbkFab{opacity:0!important;pointer-events:none!important}
   </section>
 
   <!-- ===== 🔔 항공 특가 · 가격 하락 알림 (2026-12-07) ===== -->
-  <section class="sec" id="fareAlert" aria-labelledby="faTitle">
+  <section class="sec mm-extra" id="fareAlert" aria-labelledby="faTitle">
     <div class="wrap">
       <div class="fa-call">
         <div class="fa-call-l">
@@ -1783,16 +1844,18 @@ body:has(#mmGate) #mbkFab{opacity:0!important;pointer-events:none!important}
     </div>
   </section>
 
-  <section class="sec" id="products">
+  <section class="sec" id="products" hidden>
     <div class="wrap">
       <div class="sec-h">
         <div><h2 data-i18n="pr.title">지금 인기 있는 여행</h2><p data-i18n="pr.sub">1인 기준 판매가 · 출발일과 인원에 따라 달라질 수 있어요</p></div>
-        <a class="more" href="#products" data-act="all">전체 보기 →</a>
       </div>
-      <!-- 2026-12-17 · 국내(인바운드)·해외(아웃바운드)로 들어오면 지역 칩과 상품이 가장 먼저 -->
-      <div class="scope-tabs" id="scopeTabs" role="tablist" aria-label="국내 · 해외"></div>
-      <div class="chips" id="chips"></div>
-      <div class="chips sub-chips" id="subChips" hidden aria-label="세부지역"></div>
+      <!-- 2026-12-17 · 국내(인바운드)·해외(아웃바운드) 완전 분리 — 범위 탭 2개(전체 없음) -->
+      <div class="scope-tabs" id="scopeTabs" role="tablist" aria-label="국내(인바운드) · 해외(아웃바운드)"></div>
+      <p class="chip-head" id="chipHead"></p>
+      <!-- 해외(아웃바운드) 국가 칩 + 2단계 세부지역(국가 선택 시에만) — 전체 칩 없음 -->
+      <div class="chips" id="chips" hidden aria-label="해외 국가"></div>
+      <div class="chips sub-chips" id="subChips" hidden aria-label="해외 세부지역"></div>
+      <!-- 국내(인바운드) 방한 시장 권역 + 2단계 세부 시장(권역 선택 시에만) — 전체 칩 없음 -->
       <div class="chips" id="mktChips" hidden aria-label="방한 시장 권역"></div>
       <div class="chips sub-chips" id="mktSubChips" hidden aria-label="방한 세부 시장"></div>
       <div class="ob-style-wrap" id="styleWrap" hidden>
@@ -1801,15 +1864,14 @@ body:has(#mmGate) #mbkFab{opacity:0!important;pointer-events:none!important}
       </div>
       <div class="grid-host" id="grid"></div>
       <p class="note" id="gridNote"></p>
-      <!-- 2026-12-17 · 지상·부가 서비스 — 공항 픽업 → 단체·MICE → 배달/K-푸드 → 문서/비자
-           → 택스리펀드 → 24시간 SOS → 여행자보험(맨 마지막). renderSvcRow() 가 채웁니다. -->
-      <div class="svc-sec" id="svcRow"></div>
-      <!-- Korea Pass · World Pass 도구 허브 (상품·지역을 가리지 않게 상품 아래에) -->
+      <!-- Korea Pass(국내) · World Pass(해외) — 입국신고·QR · 통역 · 택스리펀드 · SOS · 단체견적 -->
       <div id="passDash" hidden></div>
+      <!-- 2026-12-17 · 범위별 지상·부가 서비스 — 맨 마지막은 여행자보험 (renderSvcRow) -->
+      <div class="svc-sec" id="svcRow"></div>
     </div>
   </section>
 
-  <section class="sec" id="talk">
+  <section class="sec mm-extra" id="talk">
     <div class="wrap">
       <div class="sec-h">
         <div><h2 data-i18n="tk.title">Mtalk (엠톡)</h2><p data-i18n="tk.sub">여행자와 현지 담당자가 15개 국어로 이야기해요</p></div>
@@ -1841,7 +1903,7 @@ body:has(#mmGate) #mbkFab{opacity:0!important;pointer-events:none!important}
 
 
   <!-- 🏛️ MEMBERS TOUR GROUP — 모체 + 5개 브랜드 (2026-12-09 · Mtalk 추가 2026-12-14) -->
-  <section class="sec" id="brand">
+  <section class="sec mm-extra" id="brand">
     <div class="wrap">
       <div class="sec-h">
         <div><h2>브랜드 · 그룹</h2><p>만남이 모여 산업이 되는 곳 — MEMBERS TOUR와 다섯 개의 브랜드</p></div>
@@ -1893,7 +1955,7 @@ body:has(#mmGate) #mbkFab{opacity:0!important;pointer-events:none!important}
   </section>
 
   <!-- 📘 #about — 브랜드 스토리 (2026-12-09) -->
-  <section class="sec" id="about">
+  <section class="sec mm-extra" id="about">
     <div class="wrap">
       <div class="ab-hero">
         <span class="kicker"><i></i> ABOUT · 브랜드 스토리</span>
@@ -2004,7 +2066,7 @@ html[dir="rtl"] .tf-pax span,html[dir="rtl"] .cx-g b,html[dir="rtl"] .cx-g span{
 </style>
 
   <!-- 🎖️ 국가유공자·보훈대상자 우대 안내 (2026-12-09) -->
-  <section class="sec" id="bohun">
+  <section class="sec mm-extra" id="bohun">
     <div class="wrap">
       <div class="sec-h">
         <div>
@@ -2090,7 +2152,8 @@ html[dir="rtl"] .tf-pax span,html[dir="rtl"] .cx-g b,html[dir="rtl"] .cx-g span{
     </div>
     <div class="mmmn-g">
       <h4>여행 상품</h4>
-      <a class="mmmn-i" href="#products" data-mmmn-go="#products"><span class="ic">🧳</span><span class="tx"><b>상품 둘러보기</b><small>국내 · 일본 · 베트남 · 태국 · 유럽 · 골프</small></span><span class="go">›</span></a>
+      <button type="button" class="mmmn-i" data-mmmn-scope="in"><span class="ic">🇰🇷</span><span class="tx"><b>국내(인바운드) 상품</b><small>방한 시장 권역 칩 · 국내 여행 상품</small></span><span class="go">›</span></button>
+      <button type="button" class="mmmn-i" data-mmmn-scope="out"><span class="ic">✈️</span><span class="tx"><b>해외(아웃바운드) 상품</b><small>국가 · 세부지역 칩 · 해외 여행 상품</small></span><span class="go">›</span></button>
       <a class="mmmn-i" href="#channels" data-mmmn-go="#channels"><span class="ic">🧭</span><span class="tx"><b>한 번에 예약</b><small>항공 · 호텔 · 입장권 · 단체</small></span><span class="go">›</span></a>
       <a class="mmmn-i" href="/talk.html"><span class="ic">💬</span><span class="tx"><b>Mtalk (엠톡) — 전용 메신저</b><small>손님·가이드·인솔자 · 15개 국어 · 코드로 입장</small></span><span class="go">›</span></a>
       <button type="button" class="mmmn-i" data-mmmn-act="inquiry"><span class="ic">📝</span><span class="tx"><b>단체 · 맞춤 문의</b><small>기업 · 골프 · 성지순례 · 학생단체</small></span><span class="go">›</span></button>
@@ -2134,7 +2197,7 @@ html[dir="rtl"] .tf-pax span,html[dir="rtl"] .cx-g b,html[dir="rtl"] .cx-g span{
       <section>
         <h5><i>1</i>상품 둘러보기 &amp; 문의 <em>Browse &amp; ask</em></h5>
         <ol>
-          <li>홈 위쪽 <b>지역 칩</b>(전체·국내·일본·베트남·태국·중국·유럽·골프)으로 상품을 좁힙니다.</li>
+          <li>홈 <b>여행 폴더</b>에서 <b>국내(인바운드)</b> 또는 <b>해외(아웃바운드)</b>를 누르면 상품과 지역 칩이 열립니다. 권역·국가 칩을 누르면 더 좁혀지고, 같은 칩을 다시 누르면 해제됩니다.</li>
           <li>카드를 누르면 <b>일정 · 포함사항 · 불포함</b>이 열립니다. 요금은 1인 기준이며 출발일·인원에 따라 달라집니다.</li>
           <li><b>예약 문의</b>에서 날짜·인원·연락처를 적어 보내면 담당자가 24시간 안에 확정해 드립니다.</li>
           <li>바로 상담하려면 오른쪽 아래 <b>🤖 지니 AI</b> 또는 <b>💬 문의</b>를 누르세요.</li>
@@ -2270,7 +2333,7 @@ html[dir="rtl"] .tf-pax span,html[dir="rtl"] .cx-g b,html[dir="rtl"] .cx-g span{
 <!-- ✨ Korea Pass · World Pass — 상단 대시보드 (2026-12-16) -->
 <script>window.PP_SITE = 'mm';</script>
 <script src="mm-pass-data.js?v=20261216a"></script>
-<script src="pass.js?v=20261217b"></script>
+<script src="pass.js?v=20261217c"></script>
 <script src="pp-tools-data.js?v=20261217b"></script>
 <script src="pp-tools.js?v=20261217b"></script>
 <style id="mm-detail-20261215">
@@ -2670,13 +2733,13 @@ function themeOf(p) {
 function isDomestic(p) { return p.region === 'korea' || p.region === 'jeju' || p.region === 'inbound'; }
 function isFood(p) { return themeOf(p) === 'food'; }
 var L = {
-  ko:{'ch.title':'여행 폴더 8개','ch.sub':'한 번 누르면 바로 열립니다 — 상품부터 항공·호텔·지도·쇼핑·AI 상담까지','pr.title':'지금 인기 있는 여행','pr.sub':'1인 기준 판매가 · 출발일과 인원에 따라 달라질 수 있어요',
+  ko:{'ch.title':'여행 폴더','ch.sub':'항공 · 호텔 · 국내(인바운드) · 해외(아웃바운드) — 한 번 누르면 바로 열립니다','pr.title':'지금 인기 있는 여행','pr.sub':'1인 기준 판매가 · 출발일과 인원에 따라 달라질 수 있어요',
       'tk.title':'Mtalk (엠톡)','tk.sub':'여행자와 현지 담당자가 15개 국어로 이야기해요',
-      'book':'예약 문의','from':'1인 기준','days':'{d}일','noRes':'해당 지역 상품이 곧 올라옵니다. 문의 주시면 맞춰 드려요.','f.open':'열기','all':'전체 상품 {n}개',
+      'book':'예약 문의','from':'1인 기준','days':'{d}일','noRes':'해당 지역 상품이 곧 올라옵니다. 문의 주시면 맞춰 드려요.','f.open':'열기','all':'{n}개 여행 상품','note':'{n}개 상품 · 실제 확정 요금은 상담에서 안내합니다.',
       'appbar.line':'앱으로 더 편하게 — 2026.12 출시 예정 · 설치 안내','appbar.cta':'앱 설치 안내'},
-  en:{'ch.title':'Eight travel folders','ch.sub':'One tap opens it — tours, flights, hotels, map, shopping and AI help','pr.title':'Popular right now','pr.sub':'Per-person selling price. Final price depends on date and party size',
+  en:{'ch.title':'Travel folders','ch.sub':'Flights · Hotels · Korea (Inbound) · Overseas (Outbound) — one tap opens it','pr.title':'Popular right now','pr.sub':'Per-person selling price. Final price depends on date and party size',
       'tk.title':'Mtalk','tk.sub':'Travellers and local staff, seven languages',
-      'book':'Request','from':'per person','days':'{d} days','noRes':'No product in this region yet — ask us and we will tailor one.','f.open':'Open','all':'{n} products',
+      'book':'Request','from':'per person','days':'{d} days','noRes':'No product in this region yet — ask us and we will tailor one.','f.open':'Open','all':'{n} travel products','note':'{n} products · final price confirmed by our staff',
       'appbar.line':'Get the app — App Store · Google Play, launching Dec 2026','appbar.cta':'Get launch alert'}
 };
 var lang = localStorage.getItem('mm_lang') || 'ko';
@@ -2833,7 +2896,7 @@ function dedupe(list) {
 
 /* ---- render ------------------------------------------------------------- */
 /* 2026-12-17 — scope: all(전체) · in(국내·인바운드) · out(해외·아웃바운드) */
-var state = { region: 'all', style: 'all', sub: 'all', market: 'all', mktSub: 'all', scope: 'all' };
+var state = { region: 'all', style: 'all', sub: 'all', market: 'all', mktSub: 'all', scope: 'home' };
 
 function renderChannels() {
   var SVG = {
@@ -2847,20 +2910,13 @@ function renderChannels() {
     spark: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.4l1.9 4.7 4.7 1.9-4.7 1.9L12 16.6l-1.9-4.7L5.4 10l4.7-1.9z"/><path d="M18.6 15.4l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg>',
     chart: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V9.5M9.4 20V4.5M14.8 20v-7.5M20.2 20V7"/><path d="M3 20h18"/></svg>'
   };
-  /* 홈 폴더 8개 — 국내 · 해외 · 항공 · 호텔 · 지도 · MK 쇼핑 · 지상 · AI 문의
-     (입장권 Klook·단체 문의는 지상 폴더 안쪽, 여행지도는 멤버스투어 지도로) */
-  /* 2026-12-16 · 순서 통일 — 항공 → 호텔 → 국내(인바운드) → 해외(아웃바운드)
-     · 「지상」 폴더 자리는 파트너ERP(파트너 제휴관 + 미니 ERP)로 바꾸고,
-       지상 서비스(픽업·단체·입장권·보험)는 국내·해외 폴더 안으로 옮겼습니다. */
+  /* 2026-12-17 · 메인 화면은 여행 폴더 4개만 — 항공 · 호텔 · 국내(인바운드) · 해외(아웃바운드)
+     나머지(지도·MK 쇼핑·단체·워크숍·AI 문의·생활관·K-FOOD)는 ☰ 메뉴로 옮겼습니다. */
   var ch = [
     { ico: SVG.plane, photo: 'images/folders/fold-flights.webp', title: '항공', en: 'Flights', sub: '구글 플라이트 실시간 최저가', tag: '실시간', acts: 'flights' },
     { ico: SVG.bed, photo: 'images/folders/fold-hotels.webp', title: '호텔', en: 'Hotels', sub: '트립닷컴 · 부킹닷컴 최저가', acts: 'fold-hotels' },
-    { ico: SVG.pin, photo: 'images/folders/fold-domestic.webp', title: '국내(인바운드)', en: 'Korea (Inbound)', sub: '제주 · 도시 · 미식 · 국내골프 · 스키', acts: 'fold-domestic' },
-    { ico: SVG.globe, photo: 'images/folders/fold-overseas.webp', title: '해외(아웃바운드)', en: 'Overseas (Outbound)', sub: '일본 · 베트남 · 태국 · 유럽 · 미주', acts: 'fold-overseas' },
-    { ico: SVG.map, photo: 'images/folders/fold-map.webp', title: '지도', en: 'Map', sub: '일정표 올리면 동선·길찾기', subEn: 'Upload a file · route · directions', href: 'https://memberstourkorea.com/#map' },
-    { ico: SVG.cart, photo: 'images/folders/fold-mkmart.webp', title: 'MK 쇼핑', en: 'MK Shopping', sub: '멤버스코리아 마트 · 직구/유통', tag: 'NEW', acts: 'mkmart' },
-    { ico: SVG.chart, title: '단체·워크숍', en: 'Groups', sub: '45인승 차량 자동 계산 · 견적서 PDF', subEn: 'Coach count & printable quote', tag: 'NEW', acts: 'group-quote', cls: 'ch-erp' },
-    { ico: SVG.spark, photo: 'images/folders/fold-ai.webp', title: 'AI 문의', en: 'AI', sub: '지니 AI · 내 키링 · Mtalk', acts: 'fold-ai' }
+    { ico: SVG.pin, photo: 'images/folders/fold-domestic.webp', title: '국내(인바운드)', en: 'Korea (Inbound)', sub: '방한 시장 · 제주 · 도시 · 미식 · 골프 · 스키', subEn: 'Inbound markets · Jeju · cities · food · golf · ski', acts: 'fold-domestic' },
+    { ico: SVG.globe, photo: 'images/folders/fold-overseas.webp', title: '해외(아웃바운드)', en: 'Overseas (Outbound)', sub: '중국 · 일본 · 동남아 · 유럽 · 미주 · 대양주 · 아프리카', subEn: 'China · Japan · Southeast Asia · Europe · Americas · Oceania · Africa', acts: 'fold-overseas' }
   ];
   /* 첫 화면 바로가기 — 같은 순서(항공·호텔·국내(인바운드)·해외(아웃바운드))를 히어로 맨 위에도 둔다 (2026-12-12 · 12-16 순서 변경) */
   var qc = document.getElementById('quickCats');
@@ -2883,6 +2939,84 @@ function renderChannels() {
     if (c.href) return '<a class="ch" href="' + c.href + '" target="_blank" rel="noopener">' + inner + '</a>';
     return '<button class="ch' + (c.cls ? ' ' + c.cls : '') + '" data-act="' + c.acts + '" style="text-align:left">' + inner + '</button>';
   }).join('');
+}
+
+/* ---- 2026-12-17 · 오늘의 여행지 쇼케이스 — 일차(day of year)로 시드 회전 -------
+   매일 날짜가 바뀌면 다른 여행지 사진·홍보가 첫 화면에 나옵니다.
+   좌우 버튼·점·스와이프로 그날 안에서 다른 여행지도 넘겨볼 수 있습니다. */
+var HERO_SLIDES = [
+  { code: 'MTA-DM-JEJ3', img: 'images/dom-jeju-signature.webp', scope: 'in', ko: '화산섬 제주에서의 2박 3일', en: 'Two unhurried nights on Jeju' },
+  { code: 'MTA-OB-KYU4', img: 'images/outbound-kyushu.webp', scope: 'out', ko: '온천과 미식, 규슈 3박 4일', en: 'Onsen and food in Kyushu' },
+  { code: 'MTA-OB-DAD', img: 'images/outbound-danang.webp', scope: 'out', ko: '다낭·호이안 3박 5일', en: 'Da Nang & Hoi An, five days' },
+  { code: 'MTA-OB-KIX', img: 'images/outbound-osaka.webp', scope: 'out', ko: '오사카·교토·나라 3박 4일', en: 'Osaka, Kyoto & Nara' },
+  { code: 'MTA-OB-CTS4', img: 'images/outbound-hokkaido.webp', scope: 'out', ko: '홋카이도 3박 4일', en: 'Hokkaido in four days' },
+  { code: 'MTA-OB-TPE4', img: 'images/outbound-taipei.webp', scope: 'out', ko: '타이베이·지우펀 3박 4일', en: 'Taipei & Jiufen' },
+  { code: 'MTA-OB-BKK5', img: 'images/outbound-bangkok.webp', scope: 'out', ko: '방콕·파타야 3박 5일', en: 'Bangkok & Pattaya' },
+  { code: 'MTA-OB-HKG4', img: 'images/outbound-hongkong.webp', scope: 'out', ko: '홍콩·마카오 3박 4일', en: 'Hong Kong & Macau' },
+  { code: 'MTA-DM-SEL1', img: 'images/dom-seoul-day.webp', scope: 'in', ko: '서울의 하루 — 궁궐과 골목', en: 'A day in Seoul' },
+  { code: 'MTA-OB-EUR10', img: 'images/outbound-europe.webp', scope: 'out', ko: '동유럽 4개국 8박 10일', en: 'Eastern Europe, ten days' },
+  { code: 'MTA-DM-BUS2', img: 'images/dom-busan.webp', scope: 'in', ko: '바다와 시장, 부산', en: 'Busan by the sea' },
+  { code: 'MTA-OB-ESP9', img: 'images/outbound-spain.webp', scope: 'out', ko: '스페인·포르투갈 7박 9일', en: 'Spain & Portugal' },
+  { code: 'MTA-OB-SYD6', img: 'images/outbound-sydney.webp', scope: 'out', ko: '시드니 4박 6일', en: 'Sydney, six days' },
+  { code: 'MTA-OB-GUM4', img: 'images/outbound-guam.webp', scope: 'out', ko: '괌 3박 4일', en: 'Guam' },
+  { code: 'MTA-OB-HNL6', img: 'images/outbound-hawaii.webp', scope: 'out', ko: '하와이 4박 6일', en: 'Hawaii' },
+  { code: 'MTA-OB-GZ5', img: 'images/outbound-guizhou.webp', scope: 'out', ko: '구이저우 4박 5일', en: 'Guizhou' },
+  { code: 'MTA-OB-HAK3', img: 'images/outbound-haikou.webp', scope: 'out', ko: '하이커우 3박 4일', en: 'Haikou' },
+  { code: 'MTA-DM-GJU2', img: 'images/dom-gyeongju.webp', scope: 'in', ko: '경주 역사 기행', en: 'Gyeongju heritage' }
+];
+var heroOff = 0;
+function heroDayOfYear() {
+  var d = new Date();
+  return Math.floor((Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) - Date.UTC(d.getFullYear(), 0, 0)) / 86400000);
+}
+function heroTodayIndex() {
+  var n = HERO_SLIDES.length;
+  var i = (heroDayOfYear() - 1 + heroOff) % n;
+  return i < 0 ? i + n : i;
+}
+function renderDailyHero() {
+  var host = document.getElementById('dailyHero');
+  if (!host) return;
+  var n = HERO_SLIDES.length, i = heroTodayIndex(), s = HERO_SLIDES[i];
+  var p = (typeof findProduct === 'function') ? findProduct(s.code) : null;
+  var title = p ? pName(p) : (lang === 'ko' ? s.ko : s.en);
+  var tag = s.scope === 'in' ? mmDict('국내(인바운드)') : mmDict('해외(아웃바운드)');
+  var kick = mmDict('오늘의 여행지');
+  if (kick === '오늘의 여행지' && lang !== 'ko') kick = "Today's pick";
+  var line = lang === 'ko' ? s.ko : s.en;
+  var price = (p && Number(p.price) > 0) ? money(p.price) + (lang === 'ko' ? '원~' : ' KRW~') : '';
+  var d = new Date();
+  var dayTxt = lang === 'ko' ? (d.getMonth() + 1) + '월 ' + d.getDate() + '일' : (d.getMonth() + 1) + '/' + d.getDate();
+  var dots = HERO_SLIDES.map(function (_, j) {
+    return '<button type="button" class="dst-dot' + (j === i ? ' on' : '') + '" data-dst-dot="' + j + '" aria-label="' + (j + 1) + '" aria-pressed="' + (j === i ? 'true' : 'false') + '"></button>';
+  }).join('');
+  host.innerHTML = '<img class="dst-img" src="' + esc(s.img) + '" alt="' + esc(title) + '" loading="eager" decoding="async" onerror="this.onerror=null;this.src=\'images/hero-seoul.webp\'">' +
+    '<div class="dst-shade"></div>' +
+    '<span class="dst-count">' + esc(dayTxt) + ' · ' + (i + 1) + ' / ' + n + '</span>' +
+    '<div class="dst-dots" role="group" aria-label="' + esc(kick) + '">' + dots + '</div>' +
+    '<button type="button" class="dst-nav prev" data-dst="-1" aria-label="' + (lang === 'ko' ? '이전 여행지' : 'Previous') + '">‹</button>' +
+    '<button type="button" class="dst-nav next" data-dst="1" aria-label="' + (lang === 'ko' ? '다음 여행지' : 'Next') + '">›</button>' +
+    '<div class="dst-cap">' +
+      '<span class="dst-kick">✦ ' + esc(kick) + ' · ' + esc(tag) + '</span>' +
+      '<b class="dst-title">' + esc(title) + '</b>' +
+      '<span class="dst-sub">' + esc(line) + (price ? ' · ' + esc(price) : '') + '</span>' +
+      '<div class="dst-row"><button type="button" class="dst-cta" data-act="dst-go" data-code="' + esc(s.code) + '">' + (lang === 'ko' ? '상품 보기' : 'View trip') + ' →</button></div>' +
+    '</div>';
+}
+function heroStep(d) { heroOff += d; renderDailyHero(); }
+function heroGoDot(i) { var n = HERO_SLIDES.length; var cur = heroTodayIndex(); heroOff += (i - cur); renderDailyHero(); }
+function heroSwipeInit() {
+  var host = document.getElementById('dailyHero');
+  if (!host || host._sw) return;
+  host._sw = true;
+  var sx = null, sy = null;
+  host.addEventListener('touchstart', function (e) { if (e.touches && e.touches[0]) { sx = e.touches[0].clientX; sy = e.touches[0].clientY; } }, { passive: true });
+  host.addEventListener('touchend', function (e) {
+    if (sx == null || !e.changedTouches || !e.changedTouches[0]) return;
+    var dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy;
+    sx = null; sy = null;
+    if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) heroStep(dx < 0 ? 1 : -1);
+  }, { passive: true });
 }
 
 /* ---- 🤝 파트너ERP — 파트너 제휴관 + 미니 ERP + 판매사 코드 (2026-12-16) ---- */
@@ -3010,27 +3144,36 @@ function subCountOf(g, sub) {
   });
   return list.length;
 }
+/* 2026-12-17 (2차) — 해외(아웃바운드) 국가 칩: 중국·일본·동남아·유럽·미주·대양주·러시아·중앙아·대만·홍콩·아프리카
+   '전체' 칩 없음 · 국내 없음 · 골프/스키/전통시장 같은 중복 칩 없음 */
+var OUT_CHIPS = ['china', 'japan', 'sea', 'europe', 'america', 'oceania', 'russia_ca', 'taiwan', 'africa'];
 function renderChips() {
-  var keys = primaryKeys();
-  $('#chips').innerHTML = keys.map(function (k) {
-    return '<button type="button" data-r="' + k + '"' + (state.region === k ? ' class="on"' : '') + ' aria-pressed="' + (state.region === k ? 'true' : 'false') + '">' + esc(chipLabel(k)) + '</button>';
+  var host = $('#chips');
+  if (!host) return;
+  if (state.scope !== 'out') { host.hidden = true; host.innerHTML = ''; if (state.scope !== 'in') state.region = 'all'; state.sub = 'all'; return; }
+  if (state.region && state.region !== 'all' && OUT_CHIPS.indexOf(state.region) < 0) state.region = 'all';
+  host.hidden = false;
+  host.innerHTML = OUT_CHIPS.map(function (k) {
+    var on = state.region === k;
+    return '<button type="button" data-r="' + k + '"' + (on ? ' class="on"' : '') + ' aria-pressed="' + (on ? 'true' : 'false') + '">' + esc(chipLabel(k)) + '</button>';
   }).join('');
 }
 function renderSubChips() {
   var host = $('#subChips');
   if (!host) return;
+  if (state.scope !== 'out' || !state.region || state.region === 'all') { host.hidden = true; host.innerHTML = ''; state.sub = 'all'; return; }
   var subs = subListOf(state.region);
   if (!subs.length) { host.hidden = true; host.innerHTML = ''; state.sub = 'all'; return; }
   if (state.sub !== 'all' && !subs.some(function (s) { return s.key === state.sub; })) state.sub = 'all';
   host.hidden = false;
   var g = state.region;
-  var html = '<button type="button" data-sub="all"' + (state.sub === 'all' ? ' class="on"' : '') + '>' + (lang === 'en' ? 'All' : (taxOn() ? MTA_TAX.label('g.all', 'ko') : '전체')) + '</button>';
-  subs.forEach(function (s) {
+  /* 2단계 세부지역 — '전체' 칩 없음. 고른 세부지역을 다시 누르면 국가 전체로 복귀 */
+  host.innerHTML = subs.map(function (s) {
     var n = subCountOf(g, s.key);
     var lab = taxOn() ? MTA_TAX.subLabel(g, s.key, taxLang()) : s.key;
-    html += '<button type="button" data-sub="' + s.key + '"' + (state.sub === s.key ? ' class="on"' : '') + (n ? '' : ' style="opacity:.62"') + '>' + esc(lab) + '<em>' + n + '</em></button>';
-  });
-  host.innerHTML = html;
+    var on = state.sub === s.key;
+    return '<button type="button" data-sub="' + s.key + '"' + (on ? ' class="on"' : '') + (n ? '' : ' style="opacity:.62"') + ' aria-pressed="' + (on ? 'true' : 'false') + '">' + esc(lab) + '<em>' + n + '</em></button>';
+  }).join('');
 }
 
 var OB_STYLES = [['all', '전체'], ['senior', '효도 · 여유일정'], ['family', '가족'], ['golf', '골프'], ['group', '모임 · 단체']];
@@ -3065,18 +3208,15 @@ var MM_SEED_MK = {"MTA-D01": ["eu", "jp", "sea"], "MTA-D02": ["eu", "zh"], "MTA-
   tag(window.MM_MKT); tag(window.MM_AF); tag(window.MM_CN);
 })();
 
-/* ---- 방한 시장 권역 필터 (2026-12-15) + 2차 세부 시장 (2026-12-16) --------
-   국내·인바운드 목록 위에 권역 칩을 두고 상품의 markets 배열로 좁힙니다.
-   그 아래 #mktSubChips : 중화권 → 중국(본토)·홍콩·대만 / 동남아권 → 베트남·태국·필리핀·싱가포르·기타
-   markets 가 없는 기존 국내 상품은 모든 권역에 노출해 어느 탭도 비지 않게 합니다. */
+/* 2026-12-17 (2차) — 국내(인바운드) 방한 시장 권역 칩: '전체' 없음, 같은 칩을 다시 누르면 해제 */
 var INB_MARKETS = [
-  ['all', '전체', 'All'], ['zh', '중화권', 'Greater China'], ['sea', '동남아권', 'Southeast Asia'],
+  ['zh', '중화권', 'Greater China'], ['sea', '동남아권', 'Southeast Asia'],
   ['jp', '일본', 'Japan'], ['eu', '미주·유럽', 'Americas & Europe'], ['ru', '러시아·CIS', 'Russia & CIS'],
   ['latam', '중남미·중동', 'Latin America & Middle East']
 ];
 var ALL_MK = ['zh', 'sea', 'jp', 'eu', 'ru', 'latam'];
 function marketsOf(p) { return (p && p.markets && p.markets.length) ? p.markets : ALL_MK; }
-function inInboundView() { return state.region === 'korea' || state.region === 'inbound'; }
+function inInboundView() { return state.scope === 'in' || state.region === 'korea' || state.region === 'inbound'; }
 function marketCount(key, sub) {
   return PRODUCTS.filter(function (p) {
     if (!isDomestic(p)) return false;
@@ -3087,65 +3227,55 @@ function marketCount(key, sub) {
 function renderMarketChips() {
   var host = $('#mktChips');
   if (!host) return;
-  var show = inInboundView();
+  var show = state.scope === 'in';
   host.hidden = !show;
   var sh = $('#mktSubChips');
-  if (!show) { state.market = 'all'; state.mktSub = 'all'; if (sh) { sh.hidden = true; sh.innerHTML = ''; } return; }
+  if (!show) { state.market = 'all'; state.mktSub = 'all'; host.innerHTML = ''; if (sh) { sh.hidden = true; sh.innerHTML = ''; } return; }
   var mk = state.market || 'all';
+  if (mk !== 'all' && !INB_MARKETS.some(function (m) { return m[0] === mk; })) mk = state.market = 'all';
   host.innerHTML = INB_MARKETS.map(function (m) {
-    var n = marketCount(m[0]);
-    return '<button type="button" data-mk="' + m[0] + '"' + (mk === m[0] ? ' class="on"' : '') +
-      ' aria-pressed="' + (mk === m[0] ? 'true' : 'false') + '">' + (lang === 'en' ? m[2] : mmDict(m[1])) +
-      (m[0] === 'all' ? ' <em style="font-style:normal;opacity:.6;font-size:11px">' + n + '</em>' : '') + '</button>';
+    var on = mk === m[0];
+    return '<button type="button" data-mk="' + m[0] + '"' + (on ? ' class="on"' : '') +
+      ' aria-pressed="' + (on ? 'true' : 'false') + '">' + (lang === 'en' ? m[2] : mmDict(m[1])) + '</button>';
   }).join('');
   if (!sh) return;
   var subs = (taxOn() && mk !== 'all') ? MTA_TAX.marketSubs(mk) : [];
   if (!subs.length) { sh.hidden = true; sh.innerHTML = ''; state.mktSub = 'all'; return; }
   if (state.mktSub !== 'all' && !subs.some(function (s) { return s.key === state.mktSub; })) state.mktSub = 'all';
   sh.hidden = false;
-  var html = '<button type="button" data-mksub="all"' + (state.mktSub === 'all' ? ' class="on"' : '') + '>' + (lang === 'en' ? 'All' : '전체') + '</button>';
-  subs.forEach(function (s) {
+  /* 2단계 세부 시장 — '전체' 칩 없음. 고른 세부 시장을 다시 누르면 권역 전체로 복귀 */
+  sh.innerHTML = subs.map(function (s) {
     var n = marketCount(mk, s.key);
     var lab = MTA_TAX.marketSubLabel(mk, s.key, taxLang());
-    html += '<button type="button" data-mksub="' + s.key + '"' + (state.mktSub === s.key ? ' class="on"' : '') + (n ? '' : ' style="opacity:.62"') + '>' + esc(lab) + '<em>' + n + '</em></button>';
-  });
-  sh.innerHTML = html;
+    var on = state.mktSub === s.key;
+    return '<button type="button" data-mksub="' + s.key + '"' + (on ? ' class="on"' : '') + (n ? '' : ' style="opacity:.62"') + ' aria-pressed="' + (on ? 'true' : 'false') + '">' + esc(lab) + '<em>' + n + '</em></button>';
+  }).join('');
 }
 
 function renderStyleChips() {
+  /* 2026-12-17 (2차) — 스타일 칩 줄은 칩 체계 정리로 메인에서 내림 (숨김) */
   var wrap = $('#styleWrap'), box = $('#styleChips');
-  if (!wrap || !box) return;
-  /* 해외 파트(해외 지역 또는 전체)에서만 — 국내를 고르면 숨깁니다 */
-  var show = state.region === 'all' || !!OB_REGION_KEYS[state.region];
-  wrap.hidden = !show;
-  if (!show) { state.style = 'all'; return; }
-  box.innerHTML = OB_STYLES.filter(function (c) {
-    return c[0] === 'all' || styleCount(c[0]) > 0;
-  }).map(function (c) {
-    var on = state.style === c[0];
-    return '<button type="button" data-st="' + c[0] + '"' + (on ? ' class="on"' : '') +
-      ' aria-pressed="' + (on ? 'true' : 'false') + '">' + c[1] +
-      (c[0] === 'all' ? '' : '<em>' + styleCount(c[0]) + '</em>') + '</button>';
-  }).join('');
+  if (wrap) wrap.hidden = true;
+  if (box) box.innerHTML = '';
+  state.style = 'all';
 }
 
 function filtered() {
   var list = PRODUCTS.filter(function (p) {
-    if (state.scope === 'out' && isDomestic(p)) return false;   /* 해외(아웃바운드) 범위 */
-    if (state.region === 'all') return true;
-    if (state.region === 'korea') return isDomestic(p);
-    if (state.region === 'ski') return /^MTA-SK/.test(p.code || '');
-    if (state.region === 'market') return /^MTA-MKT-/.test(p.code || '');   /* 전통시장 8종 */
-    return taxOn() ? MTA_TAX.matchOutbound(p, state.region, state.sub || 'all') : p.region === state.region;
+    if (state.scope === 'in') {
+      if (!isDomestic(p)) return false;
+      if (state.market && state.market !== 'all') {
+        return taxOn() ? MTA_TAX.matchSubmarket(p, state.market, state.mktSub || 'all') : marketsOf(p).indexOf(state.market) >= 0;
+      }
+      return true;
+    }
+    if (state.scope === 'out') {
+      if (isDomestic(p)) return false;   /* 해외(아웃바운드) 범위 — 국내 상품 없음 */
+      if (!state.region || state.region === 'all') return true;
+      return taxOn() ? MTA_TAX.matchOutbound(p, state.region, state.sub || 'all') : p.region === state.region;
+    }
+    return false;
   });
-  if (state.style && state.style !== 'all') {
-    list = list.filter(function (p) { return styleOf(p).indexOf(state.style) >= 0; });
-  }
-  if (inInboundView() && (state.market || 'all') !== 'all') {
-    list = list.filter(function (p) {
-      return taxOn() ? MTA_TAX.matchSubmarket(p, state.market, state.mktSub || 'all') : marketsOf(p).indexOf(state.market) >= 0;
-    });
-  }
   return list;
 }
 
@@ -3389,57 +3519,93 @@ function blockHTML(label, em, list) {
 }
 
 
-/* ---- 2026-12-17 · 범위 탭(국내·인바운드 / 해외·아웃바운드 / 전체) -------------
-   국내나 해외를 눌러 들어오면 지역 칩과 상품 목록이 가장 먼저 보이게 하고,
-   그 아래에 지상·부가 서비스를 순서대로 둡니다. */
+/* ---- 2026-12-17 (2차) · 범위 탭 — 국내(인바운드) / 해외(아웃바운드) 두 개만 (전체 없음) ----
+   홈(scope 'home')에서는 상품 섹션을 숨기고 여행 폴더 4개만 보여 줍니다.
+   국내(인바운드)를 누르면 방한 시장 권역 칩 + 인바운드 상품, 해외(아웃바운드)를 누르면
+   국가 칩(+선택 시 세부지역) + 해외 상품, 그 아래에 Korea Pass / World Pass 와 범위별 지상 서비스. */
 function scopeLabel(k) {
   if (k === 'in') return mmDict('국내(인바운드)');
   if (k === 'out') return mmDict('해외(아웃바운드)');
-  return mmDict('전체');
+  return '';
 }
 function setScope(k) {
-  state.scope = (k === 'in' || k === 'out') ? k : 'all';
-  state.sub = 'all'; state.market = 'all'; state.mktSub = 'all';
-  if (state.scope === 'in') state.region = 'korea';
-  else if (state.scope === 'out') {
-    if (state.region === 'korea' || state.region === 'ski' || state.region === 'market') state.region = 'all';
-  }
+  if (k === 'in') { state.scope = 'in'; state.region = 'korea'; }
+  else if (k === 'out') { state.scope = 'out'; state.region = 'all'; }
+  else { state.scope = 'home'; state.region = 'all'; }
+  state.sub = 'all'; state.market = 'all'; state.mktSub = 'all'; state.style = 'all';
   renderAll();
 }
+/* 상품 섹션으로 이동 — sticky 상단바에 제목이 가리지 않게 scroll-margin(#products 68px) 사용 */
+function mmGoProducts() {
+  var p = document.getElementById('products');
+  if (!p || p.hidden) return;
+  try { p.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) { p.scrollIntoView(); }
+}
+/* World Pass의 「9개국 한눈에」 버튼 등에서 해외 지역을 바꿀 때 (pass.js 가 호출) */
+window.MM_SET_REGION = function (r) {
+  if (!r || r === 'all') { state.region = 'all'; state.sub = 'all'; }
+  else { state.scope = 'out'; state.region = r; state.sub = 'all'; state.market = 'all'; state.mktSub = 'all'; }
+  renderAll();
+  return true;
+};
 /* 언어가 바뀌면 JS로 그린 영역도 그 언어로 다시 그립니다 (mm-i18n.js 가 호출) */
 window.MM_I18N_RERENDER = function () {
   try { renderChannels(); } catch (e) { }
+  try { renderDailyHero(); } catch (e) { }
   try { renderSvcRow(); } catch (e) { }
   try { renderScopeTabs(); } catch (e) { }
+  try { renderChipHead(); } catch (e) { }
 };
 function renderScopeTabs() {
   var host = document.getElementById('scopeTabs');
   if (!host) return;
-  var cur = state.scope;
-  if (state.region === 'korea') cur = 'in';
-  else if (state.scope === 'out') cur = 'out';
-  var items = [['in', '🇰🇷 ' + scopeLabel('in')], ['out', '✈️ ' + scopeLabel('out')], ['all', scopeLabel('all')]];
+  var cur = state.scope === 'in' ? 'in' : (state.scope === 'out' ? 'out' : '');
+  /* 범위 탭은 국내(인바운드) · 해외(아웃바운드) 두 개만 — 전체 탭 없음 */
+  var items = [['in', '🇰🇷 ' + scopeLabel('in')], ['out', '✈️ ' + scopeLabel('out')]];
   host.innerHTML = items.map(function (it) {
     return '<button type="button" role="tab" data-scope="' + it[0] + '" aria-selected="' + (cur === it[0] ? 'true' : 'false') +
       '" class="' + (cur === it[0] ? 'on' : '') + '">' + esc(it[1]) + '</button>';
   }).join('');
 }
+function renderChipHead() {
+  var el = document.getElementById('chipHead');
+  if (!el) return;
+  var s = '';
+  if (state.scope === 'in') s = lang === 'en' ? 'Choose an inbound market — tap the same chip again to clear' : '방한 시장 권역을 고르면 상품이 좁혀집니다 · 같은 칩을 다시 누르면 해제';
+  else if (state.scope === 'out') s = lang === 'en' ? 'Choose a country — the sub-regions appear below; tap again to clear' : '국가를 고르면 세부지역 칩이 열립니다 · 같은 칩을 다시 누르면 해제';
+  el.textContent = s;
+  el.hidden = !s;
+}
 
-/* ---- 지상·부가 서비스 줄 ---------------------------------------------------
-   순서: 공항 픽업 → 단체·MICE → 배달/K-푸드 → 문서·비자 → 택스리펀드 → SOS → 여행자보험(맨 마지막) */
+/* ---- 지상·부가 서비스 줄 — 국내(인바운드) / 해외(아웃바운드) 완전 분리 -------------
+   국내: 공항 픽업 → 단체·워크숍 → 한국 입국 비자·체류 → 방한 AI 통역 → 택스리펀드 → SOS → 여행자보험(맨 마지막)
+   해외: 공항 픽업 → 단체·워크숍 → 해외 입국신고·QR → 해외 AI 통역 → SOS → 여행자보험(맨 마지막)
+   (해외 란에는 K-ETA·한국 전자입국신고 등 한국 입국 정보를 넣지 않습니다) */
 function renderSvcRow() {
   var host = document.getElementById('svcRow');
   if (!host) return;
-  var out = state.scope === 'out';
-  var rows = [
-    { ic: '🚐', t: '공항 픽업 · 전용차량', s: '공항·호텔 송영 · 렌터카 견적', href: 'https://memberstourkorea.com/#transfers', ext: 1 },
-    { ic: '🧭', t: '단체 · 워크숍 견적', s: '45인승 차량 자동 계산 · 견적서 PDF', act: 'group-quote' },
-    { ic: '🛵', t: '배달 · K-푸드', s: '한국 번호 없이 채팅으로 주문', act: 'mkkfood' },
-    { ic: '🛂', t: '문서 · 비자', s: '입국신고 QR · 비자 안내', href: 'https://memberstourkorea.com/#docs', ext: 1 },
-    { ic: '🧾', t: '택스리펀드 계산기', s: '예상 환급액 · QR 즉시환급 안내', act: 'tax-calc' },
-    { ic: '🆘', t: '24시간 긴급 SOS', s: out ? '영사콜센터 · 주요국 긴급번호' : '1330 · 112 · 119 · 120', act: out ? 'sos-out' : 'sos-in' },
-    { ic: '🛡️', t: '여행자보험', s: '해외·국내 여행자보험 한 번에', href: 'https://memberstourkorea.com/#insurance', ext: 1, cls: 'ins' }
-  ];
+  if (state.scope === 'home') { host.innerHTML = ''; return; }
+  var rows;
+  if (state.scope === 'in') {
+    rows = [
+      { ic: '🚐', t: '공항 픽업 · 전용차량', s: '공항·호텔 송영 · 렌터카 견적', href: 'https://memberstourkorea.com/#transfers', ext: 1 },
+      { ic: '🧭', t: '단체 · 워크숍 견적', s: '45인승 차량 자동 계산 · 견적서 PDF', act: 'group-quote' },
+      { ic: '🛂', t: '한국 입국 비자 · 체류 안내', s: '전자입국신고 · K-ETA · 비자 · 체류', act: 'korea-entry' },
+      { ic: '🗣', t: '방한 AI 통역', s: '외국어 ↔ 한국어 · 18문장 · 듣기', act: 'ai-tr-in' },
+      { ic: '🧾', t: '택스리펀드 계산기', s: '예상 환급액 · QR 즉시환급 안내', act: 'tax-calc' },
+      { ic: '🆘', t: '24시간 긴급 SOS', s: '1330 · 112 · 119 · 120', act: 'sos-in' },
+      { ic: '🛡️', t: '여행자보험', s: '국내·해외 여행자보험 한 번에', href: 'https://memberstourkorea.com/#insurance', ext: 1, cls: 'ins' }
+    ];
+  } else if (state.scope === 'out') {
+    rows = [
+      { ic: '🚐', t: '공항 픽업 · 전용차량', s: '공항·호텔 송영 · 렌터카 견적', href: 'https://memberstourkorea.com/#transfers', ext: 1 },
+      { ic: '🧭', t: '단체 · 워크숍 견적', s: '45인승 차량 자동 계산 · 견적서 PDF', act: 'group-quote' },
+      { ic: '🗣', t: '해외 AI 통역', s: '한국어 ↔ 현지어 · 18문장 · 듣기', act: 'ai-tr-out' },
+      { ic: '🛂', t: '해외 입국신고 · QR 바로가기', s: '중국·베트남·대만·필리핀·일본·태국·인도네시아·싱가포르·미국', act: 'out-entry' },
+      { ic: '🆘', t: '24시간 긴급 SOS', s: '영사콜센터 · 주요국 긴급번호', act: 'sos-out' },
+      { ic: '🛡️', t: '여행자보험', s: '해외여행자보험 · 1일 2,900원부터', href: 'https://memberstourkorea.com/#insurance', ext: 1, cls: 'ins' }
+    ];
+  } else { host.innerHTML = ''; return; }
   host.innerHTML = '<div class="svc-h"><b>' + esc(mmDict('지상 · 부가 서비스')) + '</b><span>' +
     esc(mmDict('여행 준비에 필요한 것들을 한곳에')) + '</span></div><div class="svc-grid">' +
     rows.map(function (r) {
@@ -3454,6 +3620,8 @@ function renderGrid() {
   var list = filtered();
   var note = $('#gridNote');
   var host = $('#grid');
+  if (!host) return;
+  if (state.scope === 'home') { host.innerHTML = ''; if (note) note.textContent = ''; return; }
   if (!list.length) {
     if (state.sub && state.sub !== 'all' && isOutboundGroup(state.region)) {
       var subLab = taxOn() ? MTA_TAX.subLabel(state.region, state.sub, taxLang()) : state.sub;
@@ -3463,12 +3631,12 @@ function renderGrid() {
     } else {
       host.innerHTML = '<div class="empty">' + t('noRes') + '</div>';
     }
-    note.textContent = '';
+    if (note) note.textContent = '';
     return;
   }
   var html = '';
-  if (state.region === 'korea') {
-    /* 국내는 테마별 가로 레일로 한눈에 */
+  if (state.scope === 'in') {
+    /* 국내(인바운드) — 테마별 가로 레일 */
     THEMES.forEach(function (th) {
       var g = list.filter(function (p) { return themeOf(p) === th.key; });
       if (g.length) html += blockHTML(lang === 'en' ? th.en : th.ko, th.em, g);
@@ -3477,19 +3645,44 @@ function renderGrid() {
       return !THEMES.some(function (th) { return th.key === themeOf(p); });
     });
     if (rest.length) html += blockHTML(lang === 'en' ? 'More' : '그 외', '🗺️', rest);
-  } else if (state.region === 'all' && state.style === 'all' && state.scope !== 'out') {
-    var dom = list.filter(isDomestic);
-    var abroad = list.filter(function (p) { return !isDomestic(p); });
-    if (dom.length) html += blockHTML(lang === 'en' ? 'Korea' : '국내여행', '🇰🇷', dom);
-    if (abroad.length) html += blockHTML(lang === 'en' ? 'Overseas' : '해외여행', '✈️', abroad);
+  } else if (state.scope === 'out' && state.region === 'all') {
+    /* 해외(아웃바운드) 전체 — 국가(권역)별 묶음으로 한눈에 */
+    OUT_CHIPS.forEach(function (g) {
+      var gl = list.filter(function (p) { return taxOn() ? MTA_TAX.groupOf(p) === g : p.region === g; });
+      if (gl.length) html += blockHTML(chipLabel(g), REGION_EMOJI[g] || '✈️', gl);
+    });
+    var other = list.filter(function (p) {
+      return OUT_CHIPS.indexOf(taxOn() ? MTA_TAX.groupOf(p) : p.region) < 0;
+    });
+    if (other.length) html += blockHTML(lang === 'en' ? 'More' : '그 외', '🌍', other);
   } else {
     html = '<div class="grid">' + list.map(cardHTML).join('') + '</div>';
   }
   host.innerHTML = html;
-  note.textContent = t('all', { n: list.length }) + ' · ' + (lang === 'en' ? 'Final price is confirmed with our staff.' : '실제 확정 요금은 상담에서 안내합니다.');
+  if (note) note.textContent = t('note', { n: list.length });
 }
 
-function renderAll() { renderScopeTabs(); renderChips(); renderSubChips(); renderStyleChips(); renderMarketChips(); renderGrid(); renderSvcRow(); if (window.PP && window.PP.draw) { try { window.PP.draw({ kind: inInboundView() ? 'korea' : ((state.region === 'all' || !!OB_REGION_KEYS[state.region]) ? 'world' : ''), lang: (window.MM_I18N && window.MM_I18N.lang) ? window.MM_I18N.lang() : lang, market: state.market || 'all', region: state.region }); } catch (e) {} } }
+function renderAll() {
+  var prod = document.getElementById('products');
+  if (prod) prod.hidden = (state.scope === 'home');
+  renderScopeTabs();
+  renderChipHead();
+  renderChips();
+  renderSubChips();
+  renderStyleChips();
+  renderMarketChips();
+  renderGrid();
+  renderSvcRow();
+  if (window.PP && window.PP.draw) {
+    try {
+      window.PP.draw({
+        kind: state.scope === 'in' ? 'korea' : (state.scope === 'out' ? 'world' : ''),
+        lang: (window.MM_I18N && window.MM_I18N.lang) ? window.MM_I18N.lang() : lang,
+        market: state.market || 'all', region: state.scope === 'out' ? state.region : 'all'
+      });
+    } catch (e) { }
+  }
+}
 
 /* ---- product sheet ------------------------------------------------------ */
 function findProduct(code) { for (var i = 0; i < PRODUCTS.length; i++) if (PRODUCTS[i].code === code) return PRODUCTS[i]; return null; }
@@ -5898,7 +6091,9 @@ function goHome() {
     try { if (history.replaceState) history.replaceState(null, '', location.pathname + location.search); }
     catch (e) { location.hash = ''; }
   }
-  if (state.region !== 'all') { state.region = 'all'; renderAll(); }
+  /* 메인 홈으로 — 여행 폴더 4개만 보이는 첫 화면으로 돌아가고, 열어 두었던 섹션도 다시 접습니다 */
+  Array.prototype.forEach.call(document.querySelectorAll('.mm-force-show'), function (el) { el.classList.remove('mm-force-show'); });
+  setScope('home');
   window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 (function () {
@@ -5911,32 +6106,75 @@ function goHome() {
   });
 })();
 
+/* ---- ☰·해시로 숨겨 둔 여행 외 섹션 열기 (호텔 실시간 · 브랜드 · 보훈 등) ---- */
+function mmReveal(hash) {
+  if (!hash || String(hash).charAt(0) !== '#') return null;
+  var el = null;
+  try { el = document.querySelector(hash); } catch (e) { return null; }
+  if (!el) return null;
+  if (hash === '#products') {
+    if (state.scope === 'home') setScope('in');
+    return document.getElementById('products');
+  }
+  if (el.classList.contains('mm-extra')) el.classList.add('mm-force-show');
+  return el;
+}
+window.MM_REVEAL = mmReveal;
+window.addEventListener('hashchange', function () {
+  var el = mmReveal(location.hash);
+  if (el) setTimeout(function () { try { el.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) { el.scrollIntoView(); } }, 60);
+});
+
+/* ---- 한국 입국 비자 · 체류 안내 (국내(인바운드) 전용) ---- */
+function mmKoreaEntrySheet() {
+  var ko = lang !== 'en';
+  var h = '<h3 class="fsheet-h">' + (ko ? '한국 입국 · 비자 · 체류 안내' : 'Korea entry, visa & stay') + '</h3>' +
+    '<p class="fsheet-s">' + (ko ? '외국인 방한객을 위한 정부 공식 안내입니다 — 유료 대행·사칭 사이트를 조심하세요.' : 'Official government guidance for visitors to Korea — beware paid look-alike sites.') + '</p>' +
+    '<a class="frow" href="https://www.e-arrivalcard.go.kr" target="_blank" rel="noopener noreferrer"><span class="fi">🛂</span><span class="ft"><b>' + (ko ? '전자입국신고 (e-Arrival Card)' : 'e-Arrival Card') + '</b><small>' + (ko ? 'e-arrivalcard.go.kr · 무료 · 도착 3일 전부터' : 'e-arrivalcard.go.kr · free · from 3 days before arrival') + '</small></span><span class="fg">↗</span></a>' +
+    '<a class="frow" href="https://www.k-eta.go.kr" target="_blank" rel="noopener noreferrer"><span class="fi">🪪</span><span class="ft"><b>' + (ko ? 'K-ETA 전자여행허가' : 'K-ETA travel authorisation') + '</b><small>' + (ko ? 'k-eta.go.kr · 10,000원 · 유효 3년' : 'k-eta.go.kr · ₩10,000 · valid 3 years') + '</small></span><span class="fg">↗</span></a>' +
+    '<a class="frow" href="https://www.hikorea.go.kr" target="_blank" rel="noopener noreferrer"><span class="fi">🏛️</span><span class="ft"><b>' + (ko ? '비자 · 체류 안내 (하이코리아)' : 'Visa & stay (Hi Korea)') + '</b><small>' + (ko ? 'hikorea.go.kr · 출입국·외국인정책본부' : 'hikorea.go.kr · Korea Immigration Service') + '</small></span><span class="fg">↗</span></a>' +
+    '<a class="frow" href="https://www.visa.go.kr" target="_blank" rel="noopener noreferrer"><span class="fi">📄</span><span class="ft"><b>' + (ko ? '대한민국 비자포털' : 'Korea Visa Portal') + '</b><small>' + (ko ? 'visa.go.kr · 비자 종류 · 신청 안내' : 'visa.go.kr · visa types and applications') + '</small></span><span class="fg">↗</span></a>' +
+    '<p class="note" style="margin-top:6px">' + (ko ? '전자입국신고(e-Arrival Card)는 2027-01-06까지 시스템 점검 중입니다. 그동안은 기내·공항의 종이 입국신고서를 작성하세요. K-ETA가 있으면 입국신고서가 면제됩니다.' : 'The e-Arrival Card system is under maintenance until 6 Jan 2027 — use the paper arrival card on the plane or at the airport. K-ETA holders are exempt from the arrival card.') + '</p>';
+  showSheet('<button class="close" data-act="close-sheet" aria-label="닫기">✕</button>' + '<div class="body" style="padding-top:22px">' + h + '</div>');
+}
+function mmOutEntryGo() {
+  /* 해외(아웃바운드) — 국가 선택을 풀고 World Pass의 입국신고·QR 바로가기(9개국)로 이동 */
+  state.scope = 'out'; state.region = 'all'; state.sub = 'all';
+  renderAll();
+  setTimeout(function () {
+    var t = document.querySelector('#passDash .pp-ent-sec');
+    if (t) { try { t.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) { t.scrollIntoView(); } }
+  }, 80);
+}
+
 /* ---- events ------------------------------------------------------------- */
 document.addEventListener('click', function (e) {
-  var el = e.target.closest('[data-act],[data-r],[data-st],[data-tab],[data-code],[data-lang],[data-fr],[data-mk],[data-sub],[data-mksub],[data-scope]');
+  var el = e.target.closest('[data-act],[data-r],[data-st],[data-tab],[data-code],[data-lang],[data-fr],[data-mk],[data-sub],[data-mksub],[data-scope],[data-dst],[data-dst-dot]');
   if (!el) return;
+  if (el.dataset.dst) { e.preventDefault(); heroStep(Number(el.dataset.dst) || 1); return; }
+  if (el.dataset.dstDot !== undefined) { e.preventDefault(); heroGoDot(Number(el.dataset.dstDot) || 0); return; }
   if (el.dataset.scope) {
     setScope(el.dataset.scope);
-    var pr0 = $('#products'); if (pr0) pr0.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    mmGoProducts();
     return;
   }
-  if (el.dataset.mksub !== undefined) { state.mktSub = el.dataset.mksub; renderAll(); return; }
-  if (el.dataset.sub !== undefined) { state.sub = el.dataset.sub; renderAll(); return; }
-  if (el.dataset.mk) { state.market = el.dataset.mk; state.mktSub = 'all'; renderAll(); return; }
+  if (el.dataset.mksub !== undefined) { state.mktSub = (state.mktSub === el.dataset.mksub) ? 'all' : el.dataset.mksub; renderAll(); return; }
+  if (el.dataset.sub !== undefined) { state.sub = (state.sub === el.dataset.sub) ? 'all' : el.dataset.sub; renderAll(); return; }
+  if (el.dataset.mk) { state.market = (state.market === el.dataset.mk) ? 'all' : el.dataset.mk; state.mktSub = 'all'; renderAll(); return; }
   if (el.dataset.st) { state.style = el.dataset.st; renderAll(); return; }
   if (el.dataset.lang) { setLang(el.dataset.lang); return; }
   if (el.dataset.fr) {
     /* 해외 폴더 시트에서 지역을 고르면 그 지역 상품으로 */
-    state.region = el.dataset.fr; state.sub = 'all'; state.market = 'all'; state.mktSub = 'all'; renderAll(); closeSheet();
-    var pr = $('#products'); if (pr) setTimeout(function () { pr.scrollIntoView({ behavior: 'smooth' }); }, 80);
+    state.scope = 'out'; state.region = el.dataset.fr; state.sub = 'all'; state.market = 'all'; state.mktSub = 'all'; renderAll(); closeSheet();
+    setTimeout(mmGoProducts, 80);
     return;
   }
   if (el.dataset.r) {
-    state.region = el.dataset.r; state.sub = 'all'; state.market = 'all'; state.mktSub = 'all';
-    /* 칩을 누르면 범위도 함께 따라갑니다 */
-    if (el.dataset.r === 'korea' || el.dataset.r === 'ski' || el.dataset.r === 'market') state.scope = 'in';
-    else if (el.dataset.r === 'all') state.scope = (state.scope === 'out') ? 'out' : 'all';
-    else state.scope = 'out';
+    /* 해외 국가 칩 — 같은 칩을 다시 누르면 해외 전체로 복귀 (전체 칩 없음) */
+    var r0 = el.dataset.r;
+    state.scope = 'out';
+    state.region = (state.region === r0) ? 'all' : r0;
+    state.sub = 'all'; state.market = 'all'; state.mktSub = 'all';
     renderAll(); return;
   }
   if (el.dataset.tab) { $$('.tabs button').forEach(function (b) { b.classList.toggle('on', b === el); }); renderMB(el.dataset.tab); return; }
@@ -5945,7 +6183,7 @@ document.addEventListener('click', function (e) {
   if (act === 'close-sheet') closeSheet();
   else if (act === 'hotel-live-go') {
     e.preventDefault(); closeSheet();
-    var hh = document.getElementById('hotels');
+    var hh = mmReveal('#hotels');
     if (hh) setTimeout(function () { hh.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 60);
   }
   else if (act === 'book') { e.stopPropagation(); bookingForm(el.dataset.code); }
@@ -5957,8 +6195,9 @@ document.addEventListener('click', function (e) {
   else if (act === 'inquiry') { e.preventDefault(); openInquiry('general'); }
   else if (act === 'partner-inquiry') { openInquiry('partner'); }
   else if (act === 'bohun-inquiry') { e.preventDefault(); openInquiry('bohun'); }
-  else if (act === 'search') { $('#products').scrollIntoView({ behavior: 'smooth' }); }
+  else if (act === 'search') { mmGoProducts(); }
   else if (act === 'all') { state.region = 'all'; state.sub = 'all'; state.market = 'all'; state.mktSub = 'all'; renderAll(); }
+  else if (act === 'dst-go') { e.preventDefault(); openProduct(el.dataset.code); return; }
   else if (act === 'flights') { mmFlightsSheet(); }
   else if (act === 'fare-alert') {
     e.preventDefault();
@@ -5970,16 +6209,20 @@ document.addEventListener('click', function (e) {
     faOpen(faPre);
   }
   else if (act === 'mkmart') { e.preventDefault(); if (window.MKMART) MKMART.open(); }
-  /* ---- 홈 8개 폴더 ---- */
-  /* 2026-12-17 — 국내·해외 폴더는 시트 대신 바로 상품 목록(지역 칩 + 상품)으로 들어갑니다 */
+  /* ---- 홈 여행 폴더 ---- */
+  /* 2026-12-17 — 국내·해외 폴더는 바로 상품 목록(범위 탭 + 권역/국가 칩 + 상품)으로 들어갑니다 */
   else if (act === 'fold-domestic') {
     e.preventDefault(); closeSheet(); setScope('in');
-    var pdi = $('#products'); if (pdi) setTimeout(function () { pdi.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 60);
+    setTimeout(mmGoProducts, 40);
   }
   else if (act === 'fold-overseas') {
     e.preventDefault(); closeSheet(); setScope('out');
-    var pdo = $('#products'); if (pdo) setTimeout(function () { pdo.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 60);
+    setTimeout(mmGoProducts, 40);
   }
+  else if (act === 'korea-entry') { e.preventDefault(); mmKoreaEntrySheet(); }
+  else if (act === 'out-entry') { e.preventDefault(); mmOutEntryGo(); }
+  else if (act === 'ai-tr-in') { e.preventDefault(); if (window.PPTOOLS && PPTOOLS.translator) PPTOOLS.translator({ mode: 'in' }); }
+  else if (act === 'ai-tr-out') { e.preventDefault(); if (window.PPTOOLS && PPTOOLS.translator) PPTOOLS.translator({ mode: 'out' }); }
   /* 실속 3대 기능 — 단체·워크숍 견적 · 택스리펀드 계산기 · 24시간 긴급 SOS */
   else if (act === 'group-quote') { e.preventDefault(); if (window.PPTOOLS && PPTOOLS.quote) PPTOOLS.quote({ mode: state.scope === 'out' ? 'out' : 'in', pax: 20 }); }
   else if (act === 'tax-calc') { e.preventDefault(); if (window.PPTOOLS && PPTOOLS.tax) PPTOOLS.tax(); }
@@ -6023,44 +6266,39 @@ function setLang(l) {
   lang = l; localStorage.setItem('mm_lang', l);
   $$('.lang button').forEach(function (b) { b.classList.toggle('on', b.dataset.lang === l); });
   $$('[data-i18n]').forEach(function (n) { n.textContent = t(n.dataset.i18n); });
-  var selEl = $('#fRegion');
-  if (selEl) {
-    var keep = selEl.value;
-    selEl.innerHTML = '<option value="all">' + (lang === 'en' ? 'All regions' : '전체 지역') + '</option>' +
-      REGIONS.filter(function (r) { return r[0] !== 'all'; }).map(function (r) { return '<option value="' + r[0] + '">' + regionLabel(r[0]) + '</option>'; }).join('');
-    selEl.value = keep;
-  }
-  var qmap = { all: ['전체', 'All'], korea: ['국내', 'Korea'], china: ['중국', 'China'], japan: ['일본', 'Japan'], sea: ['동남아', 'Southeast Asia'],
-    europe: ['유럽', 'Europe'], america: ['미주', 'Americas'], golf: ['골프', 'Golf'] };
-  $$('#quickChips button').forEach(function (b) {
-    var m = qmap[b._q || b.dataset.q];
-    if (m) b.textContent = lang === 'en' ? m[1] : m[0];
-  });
   renderChannels();
   appBarText();
+  renderDailyHero();
   renderAll(); loadTalk();
   renderSvcRow();
+}
+
+/* 하단 탭바 — 홈: 첫 화면으로 · 상품: 여행 폴더(국내(인바운드)/해외(아웃바운드) 분리)로 */
+function mmTabbarInit() {
+  document.addEventListener('click', function (e) {
+    var tb = e.target.closest ? e.target.closest('.tabbar a.tab') : null;
+    if (!tb || tb.dataset.act) return;
+    var href = tb.getAttribute('href') || '';
+    if (href === '#') { e.preventDefault(); goHome(); return; }
+    if (href === '#products') {
+      e.preventDefault();
+      if (state.scope === 'in' || state.scope === 'out') mmGoProducts();
+      else { var chn = document.getElementById('channels'); if (chn) chn.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+    }
+  }, true);
 }
 
 /* ---- boot --------------------------------------------------------------- */
 function boot() {
   appBarInit();
   renderChannels();
-  renderChips();
-  renderGrid();
-  var sel = $('#fRegion');
-  sel.innerHTML = '<option value="all">' + (lang === 'en' ? 'All regions' : '전체 지역') + '</option>' + REGIONS.filter(function (r) { return r[0] !== 'all'; }).map(function (r) { return '<option value="' + r[0] + '">' + regionLabel(r[0]) + '</option>'; }).join('');
-  sel.addEventListener('change', function () { state.region = sel.value; state.sub = 'all'; state.market = 'all'; state.mktSub = 'all'; renderAll(); });
-  $('#quickChips').addEventListener('click', function (e) {
-    var b = e.target.closest('button'); if (!b) return;
-    $$('#quickChips button').forEach(function (x) { x.classList.toggle('on', x === b); });
-    state.region = b.dataset.q; state.sub = 'all'; state.market = 'all'; state.mktSub = 'all'; renderAll();
-    $('#products').scrollIntoView({ behavior: 'smooth' });
-  });
-  $('#fMonth').value = new Date().toISOString().slice(0, 7);
+  renderDailyHero();
+  heroSwipeInit();
+  renderAll();
   loadTalk();
   loadProducts().then(function () {
     renderAll();
+    renderDailyHero();
     if (sbState === 'on') console.log('[mm] products synced from Supabase');
     /* ?tour=코드 — 일행에게 공유한 링크로 들어오면 그 상품을 바로 연다 (2026-12-09) */
     try {
@@ -6070,6 +6308,9 @@ function boot() {
   });
   startRealtime();
   setLang(lang);
+  mmTabbarInit();
+  /* 들어올 때 해시가 붙어 있으면(예: #hotels · #bohun · #products) 해당 섹션을 열어 스크롤 */
+  if (location.hash) setTimeout(function () { var h = mmReveal(location.hash); if (h) h.scrollIntoView(); }, 120);
   genieBoot();
   krBoot();
   loadRatesMM();
@@ -6499,9 +6740,10 @@ faInit();
   function navigate(target) {
     if (!target) return;
     if (target.charAt(0) === '#') {
-      var el = document.querySelector(target);
+      /* 숨겨 둔 섹션이면 먼저 열고(MM_REVEAL) 스크롤 — #products 는 국내(인바운드) 상품으로 */
+      var el = (window.MM_REVEAL && window.MM_REVEAL(target)) || document.querySelector(target);
       if (el) {
-        el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        try { el.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) { el.scrollIntoView(); }
         if (history.replaceState) { try { history.replaceState(null, '', target); } catch (e) {} }
       } else {
         location.hash = target;
@@ -6518,6 +6760,18 @@ faInit();
   document.addEventListener('click', function (e) {
     var closer = e.target.closest ? e.target.closest('[data-mmgb-close]') : null;
     if (closer) { e.preventDefault(); closeGuide(); return; }
+
+    var sc = e.target.closest ? e.target.closest('[data-mmmn-scope]') : null;
+    if (sc) {
+      if (!drawer.contains(sc)) return;
+      e.preventDefault();
+      var sk = sc.getAttribute('data-mmmn-scope') === 'out' ? 'out' : 'in';
+      closeMenu(false);
+      setTimeout(function () {
+        if (typeof window.setScope === 'function') { window.setScope(sk); setTimeout(function () { if (window.mmGoProducts) window.mmGoProducts(); }, 50); }
+      }, 200);
+      return;
+    }
 
     var go = e.target.closest ? e.target.closest('[data-mmmn-go]') : null;
     if (go) {
@@ -6547,7 +6801,7 @@ faInit();
         var hit = null;
         if (kind === 'flights') hit = document.querySelector('#channelsGrid [data-act="flights"]');
         else if (kind === 'farealert') hit = document.querySelector('#fareAlert [data-act="fare-alert"]');
-        else if (kind === 'mkmart') hit = document.querySelector('#channelsGrid [data-act="mkmart"]');
+        else if (kind === 'mkmart') { if (window.MKMART && window.MKMART.open) window.MKMART.open(); return; }
         else if (kind === 'mkkfood') { if (window.MKMART && window.MKMART.open) window.MKMART.open('kfood'); return; }
         else if (kind === 'mybookings') hit = document.querySelector('[data-act="mybookings"]');
         else if (kind === 'inquiry') hit = document.querySelector('[data-act="inquiry"]');
@@ -6573,10 +6827,10 @@ faInit();
   });
 })();
 </script>
-<script src="mm-i18n-data.js?v=20261217b"></script>
+<script src="mm-i18n-data.js?v=20261217c"></script>
 <script src="mm-pass-i18n.js?v=20261216a"></script>
 <script src="brand-i18n.js?v=20261209"></script>
-<script src="mm-i18n.js?v=20261217b" defer></script>
+<script src="mm-i18n.js?v=20261217c" defer></script>
 <!-- 🏨 LiteAPI 실시간 호텔 검색 (#hotels 섹션) — 워커 없으면 실측 샘플 -->
 <script src="hotels-live.js?v=20261216a" defer></script>
 <div data-mtm-origin="MTM-ORIGIN-20261209-CAB98972" hidden aria-hidden="true"></div>

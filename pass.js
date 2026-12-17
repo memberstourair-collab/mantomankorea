@@ -8,7 +8,7 @@
    ========================================================================== */
 (function () {
   'use strict';
-  if (window.PP && window.PP.v === '20261217a') return;
+  if (window.PP && window.PP.v === '20261217c') return;
 
   var SITE = window.PP_SITE || (/mantomankorea/.test(location.hostname) ? 'mm' : 'mt');
   var LANG_CODES = ['ko', 'en', 'zh', 'zh-TW', 'ja', 'ru', 'es', 'vi', 'th', 'id', 'fr', 'ar', 'hi'];
@@ -69,6 +69,8 @@
 
     /* 2026-12-17 — AI 통역 · AI 맞춤 설계 (pp-tools.js 와 같은 이름) */
     'tool.tr': { ko: 'AI 통역', en: 'AI interpreter', zh: 'AI 翻译', 'zh-TW': 'AI 翻譯', ja: 'AI 通訳', ru: 'AI-переводчик', es: 'Intérprete IA', vi: 'Phiên dịch AI', th: 'ล่าม AI', id: 'Penerjemah AI', fr: 'Interprète IA', de: 'KI-Dolmetscher', ar: 'مترجم ذكي', hi: 'AI दुभाषिया' },
+    'tool.tr.in': { ko: '방한 AI 통역', en: 'Inbound AI interpreter', zh: '访韩 AI 翻译', 'zh-TW': '訪韓 AI 翻譯', ja: '訪韓 AI 通訳', ru: 'AI-переводчик для Кореи', es: 'Intérprete IA para Corea', vi: 'Phiên dịch AI cho khách đến Hàn', th: 'ล่าม AI สำหรับผู้มาเกาหลี', id: 'Penerjemah AI untuk Korea', fr: 'Interprète IA pour la Corée', ar: 'مترجم ذكي للقادمين إلى كوريا', hi: 'कोरिया आगमन AI दुभाषिया' },
+    'tool.tr.out': { ko: '해외 AI 통역', en: 'AI interpreter abroad', zh: '海外 AI 翻译', 'zh-TW': '海外 AI 翻譯', ja: '海外 AI 通訳', ru: 'AI-переводчик за рубежом', es: 'Intérprete IA en el extranjero', vi: 'Phiên dịch AI ở nước ngoài', th: 'ล่าม AI ต่างประเทศ', id: 'Penerjemah AI di luar negeri', fr: 'Interprète IA à l’étranger', ar: 'مترجم ذكي في الخارج', hi: 'विदेश में AI दुभाषिया' },
     'tool.tr.sub': { ko: '18문장 · 듣기 · 크게 보기', en: '18 phrases · listen · show big' },
     'tool.pl': { ko: 'AI 맞춤 설계', en: 'AI trip design', zh: 'AI 定制行程', 'zh-TW': 'AI 訂製行程', ja: 'AI オーダーメイド', ru: 'AI-подбор', es: 'Diseño IA', vi: 'Thiết kế AI', th: 'ออกแบบทริป AI', id: 'Desain AI', fr: 'Voyage IA', de: 'KI-Reise', ar: 'تصميم ذكي', hi: 'AI यात्रा' },
     'tool.pl.sub': { ko: '도시·기간·스타일로 일정', en: 'city · length · style' },
@@ -448,7 +450,7 @@
     'en.of': { ko: '공식', en: 'Official', zh: '官方', 'zh-TW': '官方', ja: '公式', ru: 'Офиц.', es: 'Oficial', vi: 'Chính thức', th: 'ทางการ', id: 'Resmi', fr: 'Officiel', ar: 'رسمي', hi: 'आधिकारिक' },
     'en.paid': { ko: '유료', en: 'Paid', zh: '收费', 'zh-TW': '收費', ja: '有料', ru: 'Платно', es: 'De pago', vi: 'Có phí', th: 'มีค่าใช้จ่าย', id: 'Berbayar', fr: 'Payant', ar: 'مدفوع', hi: 'शुल्क' },
     'en.more': { ko: '전체 보기', en: 'See all', zh: '查看全部', 'zh-TW': '查看全部', ja: 'すべて見る', ru: 'Все страны', es: 'Ver todo', vi: 'Xem tất cả', th: 'ดูทั้งหมด', id: 'Lihat semua', fr: 'Voir tout', ar: 'عرض الكل', hi: 'सभी देखें' },
-    'en.none': { ko: '이 권역의 입국 서류는 국가마다 다릅니다. 「전체」에서 자주 가는 9개국을 한눈에 보세요.', en: 'Entry rules here differ by country. Open “All” to see the nine most-booked countries.', zh: '该地区的入境手续各国不同。请在“全部”中一次查看常去的9个国家。', 'zh-TW': '該地區的入境手續各國不同。請在「全部」中一次查看常去的9個國家。', ja: 'この地域の入国手続きは国ごとに異なります。「すべて」でよく行く9か国を一覧できます。', ru: 'Правила въезда здесь различаются по странам. Откройте «Все», чтобы увидеть девять популярных стран.', es: 'Los requisitos varían según el país. Abre «Todos» para ver los nueve países más frecuentes.', vi: 'Thủ tục nhập cảnh khác nhau theo từng nước. Mở “Tất cả” để xem 9 nước phổ biến.', th: 'ขั้นตอนเข้าเมืองต่างกันในแต่ละประเทศ เปิด “ทั้งหมด” เพื่อดู 9 ประเทศยอดนิยม', id: 'Aturan masuk berbeda tiap negara. Buka “Semua” untuk melihat sembilan negara populer.', fr: 'Les formalités varient selon le pays. Ouvrez « Tout » pour voir les neuf pays les plus demandés.', ar: 'تختلف إجراءات الدخول بين البلدان. افتح «الكل» لرؤية البلدان التسعة الأكثر طلباً.', hi: 'यहाँ प्रवेश नियम देश के अनुसार बदलते हैं। “सभी” खोलकर लोकप्रिय नौ देश देखें।' },
+    'en.none': { ko: '이 권역의 입국 서류는 국가마다 다릅니다. 「9개국 한눈에」에서 자주 가는 9개국을 확인하세요.', en: 'Entry rules here differ by country. Tap “9 countries at a glance” to see the nine most-booked countries.', zh: '该地区的入境手续各国不同。请在“全部”中一次查看常去的9个国家。', 'zh-TW': '該地區的入境手續各國不同。請在「全部」中一次查看常去的9個國家。', ja: 'この地域の入国手続きは国ごとに異なります。「すべて」でよく行く9か国を一覧できます。', ru: 'Правила въезда здесь различаются по странам. Откройте «Все», чтобы увидеть девять популярных стран.', es: 'Los requisitos varían según el país. Abre «Todos» para ver los nueve países más frecuentes.', vi: 'Thủ tục nhập cảnh khác nhau theo từng nước. Mở “Tất cả” để xem 9 nước phổ biến.', th: 'ขั้นตอนเข้าเมืองต่างกันในแต่ละประเทศ เปิด “ทั้งหมด” เพื่อดู 9 ประเทศยอดนิยม', id: 'Aturan masuk berbeda tiap negara. Buka “Semua” untuk melihat sembilan negara populer.', fr: 'Les formalités varient selon le pays. Ouvrez « Tout » pour voir les neuf pays les plus demandés.', ar: 'تختلف إجراءات الدخول بين البلدان. افتح «الكل» لرؤية البلدان التسعة الأكثر طلباً.', hi: 'यहाँ प्रवेश नियम देश के अनुसार बदलते हैं। “सभी” खोलकर लोकप्रिय नौ देश देखें।' },
     'en.kr.title': { ko: '한국 입국신고 · 전자여행허가', en: 'Korea entry card & K-ETA', zh: '韩国入境申报 · 电子旅行许可', 'zh-TW': '韓國入境申報 · 電子旅行許可', ja: '韓国入国申告・K-ETA', ru: 'Въезд в Корею: карта и K-ETA', es: 'Entrada a Corea: tarjeta y K-ETA', vi: 'Khai báo nhập cảnh Hàn Quốc & K-ETA', th: 'บัตรขาเข้าเกาหลีและ K-ETA', id: 'Kartu kedatangan Korea & K-ETA', fr: 'Carte d’arrivée Corée et K-ETA', ar: 'بطاقة الدخول إلى كوريا وK-ETA', hi: 'कोरिया एंट्री कार्ड और K-ETA' },
     'en.kr.sub': { ko: '외국인 방한객이 출발 전에 하는 절차', en: 'What foreign visitors complete before flying to Korea', zh: '外国旅客访韩前需要办理的手续', 'zh-TW': '外國旅客訪韓前需要辦理的流程', ja: '訪韓前に済ませておく手続き', ru: 'Что оформляют иностранцы до вылета в Корею', es: 'Trámites que hacen los visitantes antes de volar a Corea', vi: 'Thủ tục khách nước ngoài làm trước khi đến Hàn Quốc', th: 'ขั้นตอนที่ชาวต่างชาติทำก่อนเดินทางเข้าเกาหลี', id: 'Prosedur yang diselesaikan wisatawan asing sebelum ke Korea', fr: 'Démarches des visiteurs étrangers avant le vol pour la Corée', ar: 'الإجراءات التي يكملها الزائر الأجنبي قبل السفر إلى كوريا', hi: 'कोरिया जाने से पहले विदेशी यात्री क्या करते हैं' },
     'en.eacwarn': { ko: '전자입국신고(e-Arrival Card)는 2027-01-06까지 시스템 점검 중입니다. 그동안은 기내·공항의 종이 입국신고서를 작성하세요.', en: 'The e-Arrival Card system is under maintenance until 6 Jan 2027. Use the paper arrival card on the plane or at the airport.', zh: '电子入境申报系统维护至2027年1月6日。期间请在机上或机场填写纸质入境卡。', 'zh-TW': '電子入境申報系統維護至2027年1月6日。期間請在機上或機場填寫紙本入境卡。', ja: '電子入国申告は2027年1月6日までメンテナンス中です。期間中は機内・空港の紙の入国カードをご利用ください。', ru: 'Система e-Arrival Card на техобслуживании до 6 января 2027 г. Используйте бумажную карту в самолёте или аэропорту.', es: 'El sistema de tarjeta electrónica está en mantenimiento hasta el 6 de enero de 2027. Use la tarjeta de papel en el avión o el aeropuerto.', vi: 'Hệ thống khai báo điện tử đang bảo trì đến 06/01/2027. Trong thời gian này hãy điền thẻ giấy trên máy bay hoặc tại sân bay.', th: 'ระบบบัตรขาเข้าอิเล็กทรอนิกส์ปิดปรับปรุงถึง 6 ม.ค. 2027 ระหว่างนี้ใช้บัตรกระดาษบนเครื่องหรือที่สนามบิน', id: 'Sistem kartu kedatangan elektronik dalam perawatan hingga 6 Jan 2027. Gunakan kartu kertas di pesawat atau bandara.', fr: 'Le système de carte d’arrivée électronique est en maintenance jusqu’au 6 janvier 2027. Utilisez la carte papier dans l’avion ou à l’aéroport.', ar: 'نظام بطاقة الدخول الإلكترونية قيد الصيانة حتى 6 يناير 2027. استخدم البطاقة الورقية في الطائرة أو المطار.', hi: 'ई-अराइवल कार्ड सिस्टम 6 जनवरी 2027 तक रखरखाव में है। तब तक विमान या हवाई अड्डे पर कागज़ी कार्ड भरें।' },
@@ -551,7 +553,7 @@
     var k = kind === 'world' ? 'out' : 'in';
     return '<div class="pp-tools">' +
       '<button type="button" class="pp-tool" data-pp-act="tool" data-pp-tool="tr" data-pp-mode="' + k + '">' +
-      '<i aria-hidden="true">🗣</i><span><b>' + esc(T('tool.tr')) + '</b><small>' + esc(T('tool.tr.sub')) + '</small></span></button>' +
+      '<i aria-hidden="true">🗣</i><span><b>' + esc(T(k === 'out' ? 'tool.tr.out' : 'tool.tr.in')) + '</b><small>' + esc(T('tool.tr.sub')) + '</small></span></button>' +
       '<button type="button" class="pp-tool pl" data-pp-act="tool" data-pp-tool="pl" data-pp-mode="' + k + '">' +
       '<i aria-hidden="true">✨</i><span><b>' + esc(T('tool.pl')) + '</b><small>' + esc(T('tool.pl.sub')) + '</small></span></button>' +
       '</div>';
@@ -743,6 +745,7 @@
   var MK = [['all', 'mk.all'], ['zh', 'mk.zh'], ['sea', 'mk.sea'], ['jp', 'mk.jp'], ['eu', 'mk.eu'], ['ru', 'mk.ru'], ['latam', 'mk.latam']];
 
   function koreaChips(market) {
+    if (SITE === 'mm') return '';   /* 2026-12-17 (2차) — mm 상단 방한 시장 칩이 같은 역할 (패스 안 중복 칩·전체 칩 없음) */
     return '<div class="pp-cap">' + esc(T('mk.pick')) + '</div>' +
       '<div class="pp-chips" role="group" aria-label="' + esc(T('mk.pick')) + '">' +
       MK.map(function (m) {
@@ -793,6 +796,7 @@
   }
 
   function worldChips(region) {
+    if (SITE === 'mm') return '';   /* 2026-12-17 (2차) — mm 상단 해외 국가 칩이 같은 역할 (패스 안 중복 칩·전체 칩 없음) */
     var cur = worldKey(region);
     return '<div class="pp-cap">' + esc(T('wp.pick')) + '</div>' +
       '<div class="pp-chips" role="group" aria-label="' + esc(T('wp.pick')) + '">' +
@@ -912,6 +916,7 @@
       /* 2026-12-16 — 사이트 필터는 대권역(동남아·러시아·중앙아) 단위입니다 */
       var g = (r === 'vietnam' || r === 'thailand') ? 'sea' : ((r === 'caucasus' || r === 'centralasia') ? 'russia_ca' : r);
       if (SITE === 'mm') {
+        if (typeof window.MM_SET_REGION === 'function') { window.MM_SET_REGION(g); return true; }
         var b = document.querySelector('#chips [data-r="' + g + '"]') || document.querySelector('#chips [data-r="' + r + '"]');
         if (b) { b.click(); return true; }
       } else {
@@ -1041,7 +1046,7 @@
   } catch (e) { }
 
   window.PP = {
-    v: '20261217a',
+    v: '20261217c',
     korea: korea,
     world: world,
     draw: draw,

@@ -116,3 +116,18 @@ window.MM_I18N_DATA = (function (D) {
   for (var k in A) { D[k] = D[k] || {}; for (var l in A[k]) if (!D[k][l]) D[k][l] = A[k][l]; }
   return D;
 })(window.MM_I18N_DATA || {});
+
+/* 2026-12-17 (2차) — 여행 폴더 4개 · 국내/해외 분리 · 오늘의 여행지 쇼케이스 · 범위별 지상 서비스 */
+Object.assign(window.MM_I18N_DATA, {
+ "여행 폴더": {"en":"Travel folders","zh":"旅行文件夹","zh-TW":"旅行資料夾","ja":"旅行フォルダ"},
+ "항공 · 호텔 · 국내(인바운드) · 해외(아웃바운드) — 한 번 누르면 바로 열립니다": {"en":"Flights · Hotels · Korea (Inbound) · Overseas (Outbound) — one tap opens it","zh":"机票 · 酒店 · 韩国(入境) · 海外(出境) — 一键打开","zh-TW":"機票 · 飯店 · 韓國(入境) · 海外(出境) — 一鍵開啟","ja":"航空券 · ホテル · 韓国(インバウンド) · 海外(アウトバウンド) — ワンタップで開きます"},
+ "오늘의 여행지": {"en":"Today's pick","zh":"今日推荐旅行地","zh-TW":"今日推薦旅遊地","ja":"今日の旅先"},
+ "한국 입국 비자 · 체류 안내": {"en":"Korea entry, visa & stay","zh":"韩国入境·签证·居留指南","zh-TW":"韓國入境·簽證·居留指南","ja":"韓国入国・ビザ・滞在案内"},
+ "방한 AI 통역": {"en":"Inbound AI interpreter","zh":"访韩 AI 翻译","zh-TW":"訪韓 AI 翻譯","ja":"訪韓 AI 通訳"},
+ "해외 AI 통역": {"en":"AI interpreter abroad","zh":"海外 AI 翻译","zh-TW":"海外 AI 翻譯","ja":"海外 AI 通訳"},
+ "해외 입국신고 · QR 바로가기": {"en":"Foreign entry card & QR","zh":"海外入境申报 · 二维码直达","zh-TW":"海外入境申報 · 二維碼直達","ja":"海外入国申告・QR"},
+ "방한 시장 권역을 고르면 상품이 좁혀집니다 · 같은 칩을 다시 누르면 해제": {"en":"Choose an inbound market — tap the same chip again to clear","zh":"选择访韩客源市场以缩小范围 — 再次点击同一标签即可取消","zh-TW":"選擇訪韓客源市場以縮小範圍 — 再次點擊同一標籤即可取消","ja":"訪韓市場を選ぶと絞り込まれます · 同じチップをもう一度押すと解除"},
+ "국가를 고르면 세부지역 칩이 열립니다 · 같은 칩을 다시 누르면 해제": {"en":"Choose a country — the sub-regions appear below; tap again to clear","zh":"选择国家即展开下级地区标签 — 再次点击同一标签即可取消","zh-TW":"選擇國家即展開下級地區標籤 — 再次點擊同一標籤即可取消","ja":"国を選ぶと詳細地域のチップが開きます · 同じチップをもう一度押すと解除"},
+ "한국 입국 · 비자 · 체류 안내": {"en":"Korea entry, visa & stay","zh":"韩国入境·签证·居留指南","zh-TW":"韓國入境·簽證·居留指南","ja":"韓国入国・ビザ・滞在案内"},
+ "외국인 방한객을 위한 정부 공식 안내입니다 — 유료 대행·사칭 사이트를 조심하세요.": {"en":"Official government guidance for visitors to Korea — beware paid look-alike sites.","zh":"面向外国访韩游客的政府官方指南 — 谨防收费代理和仿冒网站。","zh-TW":"面向外國訪韓遊客的政府官方指南 — 慎防收費代理與仿冒網站。","ja":"外国人訪韓客向けの政府公式案内です — 有料代行・偽サイトにご注意ください。"}
+});

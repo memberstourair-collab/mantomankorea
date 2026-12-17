@@ -102,6 +102,13 @@
       en: '{d} days · {n} nights', zh: '{d} 天 · {n} 晚', 'zh-TW': '{d} 天 · {n} 晚', ja: '{d}日 · {n}泊', ru: '{d} дн. · {n} ноч.',
       es: '{d} días · {n} noches', vi: '{d} ngày · {n} đêm', th: '{d} วัน · {n} คืน', id: '{d} hari · {n} malam',
       fr: '{d} jours · {n} nuits', ar: '{d} يوم · {n} ليلة' } },
+    { re: /^([\d,]+)개 상품 · 실제 확정 요금은 상담에서 안내합니다\.$/, t: {
+      en: '{n} products · final price confirmed by our staff', zh: '{n} 个商品 · 最终价格由专员确认',
+      'zh-TW': '{n} 個商品 · 最終價格由專員確認', ja: '{n}商品 · 確定料金は担当者がご案内します',
+      ru: '{n} товаров · окончательную цену подтверждает наш сотрудник', es: '{n} productos · precio final confirmado por nuestro equipo',
+      vi: '{n} sản phẩm · giá cuối cùng do nhân viên xác nhận', th: '{n} สินค้า · ยืนยันราคาสุดท้ายโดยเจ้าหน้าที่',
+      id: '{n} produk · harga akhir dikonfirmasi staf kami', fr: '{n} produits · prix final confirmé par notre équipe',
+      ar: '{n} منتج · يؤكد فريقنا السعر النهائي', hi: '{n} उत्पाद · अंतिम मूल्य हमारा स्टाफ़ पुष्टि करता है' } },
     { re: /^(\d+)\s*일$/, t: {
       en: '{n} days', zh: '{n} 天', 'zh-TW': '{n} 天', ja: '{n}日', ru: '{n} дн.', es: '{n} días',
       vi: '{n} ngày', th: '{n} วัน', id: '{n} hari', fr: '{n} jours', ar: '{n} يوم' } },

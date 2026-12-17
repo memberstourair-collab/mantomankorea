@@ -6,7 +6,7 @@
   https://mantomankorea.com/rights.html
 */
 /* 맨투맨코리아 PWA 서비스워커 — 셸은 캐시, HTML은 네트워크 우선 */
-var CACHE = 'mantoman-v48';   /* 2026-12-17 v48 — 15개 국어 · 단체견적/택스리펀드/SOS · 지역/상품 먼저(pp-tools 20261217b) */
+var CACHE = 'mantoman-v49';   /* 2026-12-17 v49 — 여행 폴더 4개 · 국내/해외 분리(전체 칩 제거) · 매일 바뀌는 여행지 쇼케이스 · 입국신고 분리(pass 20261217c) */
 var SHELL = [
   './', './index.html', './zh.html', './lock-gate.js', './manifest.json',
   './images/logo-mark.png', './images/mantoman-logo.png', './images/logo-mark-96.png',

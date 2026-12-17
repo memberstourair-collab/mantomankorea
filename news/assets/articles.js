@@ -51,7 +51,7 @@ window.HLT_ARTICLES = [
   "body": {
    "ko": [
     "김해국제공항의 국제선 여객은 지난해에 이어 올해도 1천만 명을 넘었다. 도착장 유리문을 나서면, 먼저 다른 도시를 떠올리기는 어려운 풍경이 이어진다. 올해 1월부터 10월까지 김해공항과 부산항으로 들어온 외국인 관광객은 271만여 명으로 지난해 같은 기간보다 30%가량 늘었다. 같은 기간 인천공항의 외국인 입국 비중은 줄고, 김해공항과 부산항의 비중은 늘었다.",
-    "숫자를 뒤집어 보면 변화가 더 분명하다. 한 플랫폼 택시 가맹사업자가 한국갤럽에 의뢰한 조사에서, 지난 9월 부산을 찾은 외국인 312명 가운데 61.2%가 김해공항이나 부산항으로 바로 입국했다고 답했다. 이 가운데 43.3%는 부산에 머문 뒤 서울·제주·경주 등으로 이동했고, 부산 체류일은 평균 3.8일이었다. 부산이 목적지이자 출발점이 된 것이다. 한국문화관광연구원 손신욱 연구위원은 부산이 관문이면서 경남·울산 등 인근 지역으로 손님을 보내는 송출 역할을 한다고 설명했다.",
+    "숫자를 뒤집어 보면 변화가 더 분명하다. 한 플랫폼 택시 가맹사업자가 한국갤럽에 의뢰한 조사에서, 지난 9월 부산을 찾은 외국인 312명 가운데 61.2%가 김해공항이나 부산항으로 바로 입국했다고 답했다. 이 가운데 43.3%는 부산에 머문 뒤 서울·제주·경주 등으로 이동했고, 부산 체류일은 평균 3.8일이었다. 부산이 목적지이자 출발점이 된 것이다. 한국문화관광연구원은 부산이 관문이면서 경남·울산 등 인근 지역으로 손님을 보내는 송출 역할을 한다고 짚었다.",
     "관문이 바뀌면 첫날의 동선도 바뀐다. 어느 공항에 내리느냐가 첫 숙소와 첫 끼니를 정하기 때문이다. 김해공항은 부산김해경전철로 사상역과 이어지고, 사상역에서 도시철도 2호선으로 갈아타면 서면과 해운대 방면으로 갈 수 있다. 공항에서 시내까지의 이동이 짧아지면, 그만큼 여행의 첫 반나절이 남는다.",
     "해운대의 준비도 이 흐름과 맞물린다. 해운대구는 지난 8월 전국 1호 글로벌 관광특구로 선정된 뒤 국비 등 60억원을 투입해 내년부터 관광 콘텐츠 확충과 서비스 개선에 나선다고 밝혔다. 해운대해수욕장과 구남로에 몰린 동선을 송정해수욕장, 달맞이길, 해리단길로 넓히고 미식·야간 체험 행사를 개발한다. 옛 해운대역사인 '해운대 플랫폼'에는 관광 정보와 짐 보관, 휴식을 한곳에서 해결하는 통합 라운지가 들어선다. 내년 초에는 신해운대역~장산역~청사포를 잇는 마을버스 운행이 늘고, 주요 관광지의 보행로와 조명도 정비된다.",
     "과제도 분명하다. 김해공항은 슬롯이 포화에 가까워 노선을 더 늘리기 어렵고, 동남권을 잇는 교통망은 아직 부족하다는 지적이 나온다. 관문이 넓어지는 일과 그 손님이 지역 안에서 소비하는 일은 다른 문제다. 평균 3.8일이 하루짜리 경유로 끝나지 않으려면, 철길 끝의 골목과 시장이 그 시간을 받아낼 준비가 되어 있어야 한다.",
@@ -59,7 +59,7 @@ window.HLT_ARTICLES = [
    ],
    "en": [
     "Gimhae International Airport has passed ten million international passengers two years running. Step out of the arrivals hall and it is hard to think of another city first. Between January and October, 2.71 million foreign visitors entered through Gimhae airport and Busan port, about thirty per cent more than a year earlier. Over the same months, Incheon's share of foreign arrivals fell while the share arriving through Gimhae and Busan port rose.",
-    "Turn the numbers around and the shift is clearer. In a poll commissioned from Gallup Korea by a taxi platform franchise, 61.2 per cent of the 312 foreign visitors to Busan in September said they had entered directly through Gimhae airport or Busan port. Of those surveyed, 43.3 per cent moved on to Seoul, Jeju or Gyeongju after Busan, and the average stay in the city was 3.8 days. Busan has become both a destination and a starting point. Sohn Shin-wook, a research fellow at the Korea Culture and Tourism Institute, describes the city as a gateway that also sends visitors on to South Gyeongsang and Ulsan.",
+    "Turn the numbers around and the shift is clearer. In a poll commissioned from Gallup Korea by a taxi platform franchise, 61.2 per cent of the 312 foreign visitors to Busan in September said they had entered directly through Gimhae airport or Busan port. Of those surveyed, 43.3 per cent moved on to Seoul, Jeju or Gyeongju after Busan, and the average stay in the city was 3.8 days. Busan has become both a destination and a starting point. The Korea Culture and Tourism Institute describes the city as a gateway that also sends visitors on to South Gyeongsang and Ulsan.",
     "When the gateway changes, the first day changes with it. Which airport you land at decides the first bed and the first meal. Gimhae connects to Sasang station on the Busan–Gimhae light rail, and from Sasang metro Line 2 runs toward Seomyeon and Haeundae. A shorter run into the city leaves half a day more at the front of the trip.",
     "Haeundae is preparing on the same line. Designated the country's first global tourism zone in August, the district says it will put in 6 billion won, national funding included, from next year to expand content and improve services. Routes now concentrated on Haeundae beach and Gunam-ro will widen toward Songjeong beach, Dalmaji-gil and Haeridan-gil, with food and night programmes. The old Haeundae station, refitted as 'Haeundae Platform', will hold an integrated lounge for information, luggage storage and rest. Early next year village buses linking Sin-Haeundae, Jangsan and Cheongsapo will run more often, and walkways and lighting at key sites will be repaired.",
     "The problems are just as plain. Gimhae's slots are close to full, making new routes hard, and transport links across the south-east are still thin, critics say. A wider gateway and spending inside the region are two different things. For 3.8 days not to end as a one-day transit, the alleys and markets at the end of the rail line have to be ready to hold that time.",
@@ -67,7 +67,7 @@ window.HLT_ARTICLES = [
    ],
    "ja": [
     "金海国際空港の国際線旅客は二年連続で一千万人を超えた。到着ロビーの扉を出ても、まず別の街を思い浮かべるのは難しい。今年一月から十月までに金海空港と釜山港から入国した外国人観光客は271万人余りで、前年同期より約30％増えた。同じ期間、仁川空港の外国人入国の割合は下がり、金海空港と釜山港の割合は上がった。",
-    "数字を裏返すと変化はもっとはっきりする。あるタクシープラットフォーム加盟事業者が韓国ギャラップに委託した調査で、九月に釜山を訪れた外国人312人のうち61.2％が金海空港か釜山港から直接入国したと答えた。このうち43.3％は釜山の後、ソウル・済州・慶州などへ移動し、釜山の滞在日数は平均3.8日だった。釜山は目的地であり、出発点にもなったのだ。韓国文化観光研究院のソン・シンヌク研究委員は、釜山が玄関口でありながら慶南・蔚山など周辺地域へ客を送り出す役割も担うと説明する。",
+    "数字を裏返すと変化はもっとはっきりする。あるタクシープラットフォーム加盟事業者が韓国ギャラップに委託した調査で、九月に釜山を訪れた外国人312人のうち61.2％が金海空港か釜山港から直接入国したと答えた。このうち43.3％は釜山の後、ソウル・済州・慶州などへ移動し、釜山の滞在日数は平均3.8日だった。釜山は目的地であり、出発点にもなったのだ。韓国文化観光研究院は、釜山が玄関口でありながら慶南・蔚山など周辺地域へ客を送り出す役割も担うと指摘する。",
     "玄関口が変われば初日の動線も変わる。どの空港に降りるかが最初の宿と最初の食事を決めるからだ。金海空港は釜山-金海軽電鉄で沙上（ササン）駅とつながり、沙上駅から都市鉄道2号線に乗り換えれば西面（ソミョン）・海雲台方面へ行ける。空港から市内までの移動が短くなれば、その分だけ旅の最初の半日が残る。",
     "海雲台の準備も同じ流れにある。海雲台区は八月に全国第一号のグローバル観光特区に選ばれた後、国費など60億ウォンを投じて来年から観光コンテンツの拡充とサービス改善に乗り出すと明らかにした。海雲台海水浴場とクナムロに集中する動線を松亭（ソンジョン）海水浴場、タルマジキル、ヘリダンキルへ広げ、美食・夜間の体験イベントを開発する。旧海雲台駅舎「海雲台プラットフォーム」には、観光案内と荷物預かり、休憩を一か所で済ませる統合ラウンジが入る。来年初めには新海雲台駅〜萇山（チャンサン）駅〜青沙浦（チョンサポ）を結ぶ村バスの運行が増え、主要観光地の歩道と照明も整備される。",
     "課題も明確だ。金海空港はスロットが飽和に近く路線を増やしにくい上、南東圏を結ぶ交通網はまだ薄いという指摘がある。玄関口が広がることと、その客が地域内で消費することは別問題だ。平均3.8日が一日だけの乗り継ぎで終わらないためには、線路の先の路地と市場がその時間を受け止める用意を持っていなければならない。",
@@ -75,7 +75,7 @@ window.HLT_ARTICLES = [
    ],
    "zh": [
     "金海国际机场的国际航线旅客连续两年超过一千万人次。走出到达大厅，很难先想到别的城市。今年1月至10月，经金海机场和釜山港入境的外国游客为271万余人，比去年同期增加约30%。同一时期，仁川机场的外国人入境比重下降，金海机场与釜山港则上升。",
-    "把数字倒过来看，变化更清楚。一家网约车平台加盟企业委托韩国盖洛普所做的调查显示，9月到访釜山的312名外国人中，61.2%是经金海机场或釜山港直接入境的。其中43.3%在釜山之后前往首尔、济州、庆州等地，在釜山的停留时间平均为3.8天。釜山既是目的地，也成了出发点。韩国文化观光研究院研究委员孙信旭说明，釜山既是门户，也承担着向庆南、蔚山等周边地区输送客人的角色。",
+    "把数字倒过来看，变化更清楚。一家网约车平台加盟企业委托韩国盖洛普所做的调查显示，9月到访釜山的312名外国人中，61.2%是经金海机场或釜山港直接入境的。其中43.3%在釜山之后前往首尔、济州、庆州等地，在釜山的停留时间平均为3.8天。釜山既是目的地，也成了出发点。韩国文化观光研究院指出，釜山既是门户，也承担着向庆南、蔚山等周边地区输送客人的角色。",
     "门户变了，第一天的动线也变。降落在哪个机场，决定了第一晚住哪里、第一餐吃什么。金海机场通过釜山—金海轻轨连接沙上站，在沙上换乘地铁2号线即可前往西面、海云台方向。从机场进城的时间缩短，旅途开头就多出半天。",
     "海云台的准备与这一趋势同步。海云台区8月被选为全国首个全球旅游特区后表示，将投入包括国费在内的60亿韩元，从明年起扩充观光内容、改善服务。把集中在海云台海水浴场和龟南路的人流引向松亭海水浴场、迎月路与海边小路，开发美食与夜间体验活动。旧海云台站舍“海云台平台”将设置集合旅游咨询、行李寄存与休息的综合休息室。明年初，连接新海云台站—萇山站—青沙浦的村巴士将增加班次，主要景点的步道与照明也将整修。",
     "课题同样明确。金海机场时刻接近饱和，难以增开航线；连接东南圈的交通网仍显不足。门户扩大，与客人在区域内消费，是两件事。要让平均3.8天不只是一次过境，铁路尽头的巷子与市场必须准备好承接这段时间。",

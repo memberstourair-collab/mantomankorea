@@ -176,7 +176,7 @@
       if (rule.f) return rule.f(mm);
       var tpl = rule.t[lang];
       if (!tpl) return null;
-      var out2 = tpl.replace(/\{n\}/g, mm[1] || '').replace(/\{d\}/g, mm[1] || '');
+      var out2 = tpl.replace(/\{d\}/g, mm[1] || '').replace(/\{n\}/g, (mm[2] || mm[1]) || '');
       if (/\{[hm]\}/.test(out2)) out2 = out2.replace(/\{h\}/g, mm[1] || '0').replace(/\{m\}/g, mm[2] || '0');
       return out2;
     }

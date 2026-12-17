@@ -17,7 +17,7 @@
    ========================================================================== */
 (function () {
   'use strict';
-  if (window.MMDetail && window.MMDetail.v === '20261215a') return;
+  if (window.MMDetail && window.MMDetail.v === '20261218a') return;
 
   /* ---- 13개 국어 라벨 ---------------------------------------------------- */
   var KO = 'ko', EN = 'en';
@@ -305,7 +305,10 @@
     (function () {
       var mc = mealCountsFromInc(lang !== 'ko' && p && p.incEn ? p.incEn : (p && p.inc));
       if (!(mc.b || mc.l || mc.d)) return;
+      /* 2026-12-18 — 이미 채워진 식사 칸을 먼저 세고, 모자란 만큼만 보완합니다(예전에는 빈 칸을 세지 않아
+         포함사항의 횟수보다 요약 집계가 많아질 수 있었습니다). */
       var bi = 0, li = 0, di = 0;
+      days.forEach(function (d) { if (d.meals.b) bi++; if (d.meals.l) li++; if (d.meals.d) di++; });
       days.forEach(function (d, i) {
         /* 조식은 첫날 밤을 보낸 다음 날부터 — 첫날 아침은 없습니다 */
         if (i > 0 && !d.meals.b && bi < mc.b) { d.meals.b = L('brkFull', lang); bi++; }
@@ -734,6 +737,6 @@
   }
 
   window.MMDetail = {
-    v: '20261215a', build: build, html: html, printDoc: printDoc, L: L, esc: esc
+    v: '20261218a', build: build, html: html, printDoc: printDoc, L: L, esc: esc
   };
 })();

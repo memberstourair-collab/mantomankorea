@@ -53,10 +53,10 @@
     emptyTitle: { ko: '조건에 맞는 기사가 없습니다.', en: 'No stories match this filter.', ja: '条件に合う記事がありません。', zh: '没有符合条件的报道。' },
     emptyReset: { ko: '전체 기사 보기', en: 'Show all stories', ja: 'すべての記事を見る', zh: '查看全部报道' },
     footLaw: {
-      ko: '히든로컬타임즈 · 로컬 트래블 매거진은 주식회사 에이맨컴퍼니가 발행·운영하는 여행 매거진입니다. 취재와 제보로 만든 기사를 싣고, 창간 준비호에는 지역을 소개하는 샘플 콘텐츠와 자료사진이 함께 들어 있습니다.',
-      en: 'Hidden Local Times is a local travel magazine published and run by AMEN COMPANY. It runs stories made from reporting and reader tips; this launch edition also carries sample features and reference photographs.',
-      ja: 'ヒドゥンローカルタイムズは株式会社エイメンカンパニーが発行・運営する旅行マガジンです。取材と情報提供から作った記事を掲載し、創刊準備号には地域紹介のサンプルと資料写真も含まれます。',
-      zh: '隐藏本地时报是由（株）AMEN COMPANY 发行运营的旅行杂志。刊登取材与读者提供的报道，创刊准备号还包含地区介绍的样例内容与资料照片。'
+      ko: '히든로컬타임즈 · 로컬 트래블 매거진은 멤버스투어(MEMBERS Tour)가 발행·운영하는 여행 매거진입니다. 취재와 제보로 만든 기사를 싣고, 창간 준비호에는 지역을 소개하는 샘플 콘텐츠와 자료사진이 함께 들어 있습니다.',
+      en: 'Hidden Local Times is a local travel magazine published and run by MEMBERS Tour. It runs stories made from reporting and reader tips; this launch edition also carries sample features and reference photographs.',
+      ja: 'ヒドゥンローカルタイムズはメンバースツアー（MEMBERS Tour）が発行・運営する旅行マガジンです。取材と情報提供から作った記事を掲載し、創刊準備号には地域紹介のサンプルと資料写真も含まれます。',
+      zh: '隐藏本地时报是由 MEMBERS Tour（成员旅行社）发行运营的旅行杂志。刊登取材与读者提供的报道，创刊准备号还包含地区介绍的样例内容与资料照片。'
     },
     footYouth: { ko: '청소년보호정책', en: 'Youth protection policy', ja: '青少年保護方針', zh: '青少年保护政策' },
     footEthics: { ko: '기사 윤리·정정 보도', en: 'Ethics & corrections', ja: '記事倫理・訂正方針', zh: '报道伦理·更正' },

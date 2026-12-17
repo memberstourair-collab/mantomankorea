@@ -1,6 +1,6 @@
 # 히든로컬타임즈 · 로컬 트래블 매거진 (news/)
 
-`https://mantomankorea.com/news/` — 맨투맨코리아(주식회사 에이맨컴퍼니)가 발행·운영하는
+`https://mantomankorea.com/news/` — 멤버스투어(MEMBERS Tour)가 발행·운영하는
 로컬 트래블 매거진입니다. 이 폴더는 서브페이지로 배포되며, 원본 시안은
 `memberstour/king-language-apps` 의 `gh-pages` `news/` 였습니다.
 
@@ -16,4 +16,4 @@
 - 기사 상세·레일의 `Korea Pass` 링크는 `https://mantomankorea.com/` 으로 연결됩니다.
 - 기사 송고 데모는 브라우저 localStorage(`hlt.savedArticles.v1`)에만 저장됩니다. 서버 전송은 없습니다.
 - 다국어 전환은 UI와 기사 제목·요약·본문에 모두 적용되며, 편집국에서 송고한 기사는 한국어 원문으로 표시됩니다.
-- 발행·운영: 주식회사 에이맨컴퍼니 · 대표/편집: 이승우 · 문의 memberstour@kakao.com
+- 발행·운영: 멤버스투어 (MEMBERS Tour) · 대표/편집: 이승우 · 문의 memberstour@kakao.com

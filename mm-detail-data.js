@@ -17063,5 +17063,6409 @@ window.MM_DT = {
       "en": "Hotels are shown by grade; the confirmed hotel is advised 7 days before departure."
     }
   ]
-}
+},
+
+  /* ===== 5대 그랜드 투어 (2026-12-18) ===== */
+  /* ======================================================================
+     1. 정통 실크로드 9일 — 우루무치·천산천지·투루판·돈황·서안 (8박 9일)
+     ====================================================================== */
+  'MTA-OB-SILK': {
+    "hotelGrade": {
+      "ko": "4~5성 (투루판 4성)",
+      "en": "4–5 star (Turpan 4-star)"
+    },
+    "flight": [
+      {
+        "no": "",
+        "dep": "",
+        "arr": "",
+        "from": {
+          "ko": "인천",
+          "en": "Incheon"
+        },
+        "to": {
+          "ko": "우루무치",
+          "en": "Urumqi"
+        },
+        "days": {
+          "ko": "직항",
+          "en": "nonstop"
+        },
+        "note": {
+          "ko": "편명·시각은 출발일 확정 시 안내",
+          "en": "Flight number and time confirmed at booking"
+        }
+      },
+      {
+        "no": "",
+        "dep": "",
+        "arr": "",
+        "from": {
+          "ko": "서안",
+          "en": "Xi'an"
+        },
+        "to": {
+          "ko": "인천",
+          "en": "Incheon"
+        },
+        "days": {
+          "ko": "직항",
+          "en": "nonstop"
+        },
+        "note": {
+          "ko": "편명·시각은 출발일 확정 시 안내",
+          "en": "Flight number and time confirmed at booking"
+        }
+      }
+    ],
+    "points": [
+      {
+        "ko": "천산천지 설산과 호수 — 셔틀·유람선 포함",
+        "en": "Tianchi's snow peaks and lake, shuttle and boat included"
+      },
+      {
+        "ko": "화염산 아래 가오창고성 · 포도골 · 칸트 마을",
+        "en": "Gaochang ruins, Grape Valley and the karez village below the Flaming Mountains"
+      },
+      {
+        "ko": "명사산 낙타 트레킹과 월아천 석양",
+        "en": "Camels on the Mingsha dunes and sunset at Crescent Lake"
+      },
+      {
+        "ko": "막고굴 해설사 동행 8개 굴",
+        "en": "Eight caves of Mogao with a site guide"
+      },
+      {
+        "ko": "고속철 4구간으로 잇는 우루무치–돈황–서안",
+        "en": "Urumqi–Dunhuang–Xi'an joined by four high-speed rail sectors"
+      },
+      {
+        "ko": "병마용 · 서안 성벽 자전거 · 대안탑",
+        "en": "Terracotta Army, the city wall by bicycle and the Big Wild Goose Pagoda"
+      }
+    ],
+    "days": [
+      {
+        "n": 1,
+        "dow": {
+          "ko": "출발일",
+          "en": "Dep"
+        },
+        "title": {
+          "ko": "인천 → 우루무치 · 서역의 첫 저녁",
+          "en": "Incheon → Urumqi · first evening in the Western Regions"
+        },
+        "sub": {
+          "ko": "오후 편으로 인천을 떠나 저녁에 우루무치에 닿습니다. 첫 끼는 신장 특식으로 열고, 다음 날 아침 천산으로 갑니다.",
+          "en": "An afternoon flight lands in Urumqi by evening; the first meal is Xinjiang cooking before Tianchi in the morning."
+        },
+        "blocks": [
+          {
+            "t": "13:00",
+            "text": {
+              "ko": "인천국제공항 제1여객터미널 출발층 집결 · 단체 수속 · 인솔자 미팅",
+              "en": "Meet at Incheon Terminal 1 departure floor for group check-in and the tour-leader briefing"
+            }
+          },
+          {
+            "t": "오후",
+            "text": {
+              "ko": "인천 출발 — 우루무치까지 약 6시간 (편명·시각은 출발일 확정 시 안내)",
+              "en": "Afternoon departure for Urumqi, about 6 hours (flight number and time confirmed at booking)"
+            }
+          },
+          {
+            "t": "저녁",
+            "text": {
+              "ko": "우루무치 디워푸 국제공항 도착 · 입국 수속 · 현지 가이드 미팅",
+              "en": "Arrive Urumqi Diwopu, immigration, meet the local guide"
+            }
+          },
+          {
+            "t": "20:00",
+            "text": {
+              "ko": "전용차량으로 시내 이동 — 약 20km / 40분",
+              "en": "Private coach into the city — about 20 km / 40 min"
+            }
+          },
+          {
+            "t": "20:50",
+            "text": {
+              "ko": "석식 — 신장 특식 (양꼬치 · 라그만 · 낭)",
+              "en": "Dinner — Xinjiang specialities (lamb skewers, laghman, naan)"
+            }
+          },
+          {
+            "t": "22:00",
+            "text": {
+              "ko": "호텔 체크인 · 휴식",
+              "en": "Hotel check-in and rest"
+            }
+          }
+        ],
+        "meals": {
+          "b": "",
+          "l": "",
+          "d": {
+            "ko": "신장 특식",
+            "en": "Xinjiang specialities"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "우루무치 5성 호텔 (확정 예정)",
+            "en": "Urumqi 5-star hotel (to be confirmed)"
+          },
+          "grade": "5성",
+          "area": {
+            "ko": "시내 중심·대바자르 인근",
+            "en": "City centre near the Grand Bazaar"
+          }
+        }
+      },
+      {
+        "n": 2,
+        "dow": {
+          "ko": "2일차",
+          "en": "Day 2"
+        },
+        "title": {
+          "ko": "천산천지 · 우루무치 시내",
+          "en": "Tianchi · Urumqi"
+        },
+        "sub": {
+          "ko": "해발 1,980m 천산천지로 올라 설산이 호수에 비치는 아침을 보고, 오후에는 바자르와 박물관에서 신장의 역사를 봅니다.",
+          "en": "Up to Tianchi at 1,980 m for snow peaks mirrored in the lake, then the bazaar and museum for Xinjiang's history."
+        },
+        "blocks": [
+          {
+            "t": "07:30",
+            "text": {
+              "ko": "호텔 조식 (뷔페)",
+              "en": "Hotel breakfast (buffet)"
+            }
+          },
+          {
+            "t": "08:30",
+            "text": {
+              "ko": "천산천지(天山天池) 국립공원 — 입장 후 셔틀버스로 호수 전망대",
+              "en": "Tianchi national park — shuttle bus up to the lake viewpoint"
+            }
+          },
+          {
+            "t": "09:40",
+            "text": {
+              "ko": "천지 유람선 · 서왕모 사당 · 보광동 전망",
+              "en": "Lake cruise, Xiwangmu shrine and the Bogda peak view"
+            }
+          },
+          {
+            "t": "12:40",
+            "text": {
+              "ko": "중식 — 현지식 (천지 산채 요리)",
+              "en": "Lunch — mountain vegetables at Tianchi"
+            }
+          },
+          {
+            "t": "14:30",
+            "text": {
+              "ko": "국제대바자르 — 신장 특산품과 향신료 시장",
+              "en": "International Grand Bazaar — spices and Xinjiang goods"
+            }
+          },
+          {
+            "t": "17:00",
+            "text": {
+              "ko": "신장위구르자치구박물관 — 미라와 실크로드 유물",
+              "en": "Xinjiang Regional Museum — mummies and Silk Road finds"
+            }
+          },
+          {
+            "t": "18:40",
+            "text": {
+              "ko": "석식 — 신장 꼬치구이 · 양탕",
+              "en": "Dinner — grilled skewers and lamb soup"
+            }
+          },
+          {
+            "t": "20:00",
+            "text": {
+              "ko": "호텔 복귀 · 휴식",
+              "en": "Back to the hotel and rest"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "호텔 뷔페",
+            "en": "Hotel buffet"
+          },
+          "l": {
+            "ko": "천지 산채 요리",
+            "en": "Mountain vegetables"
+          },
+          "d": {
+            "ko": "신장 꼬치구이",
+            "en": "Grilled skewers"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "우루무치 5성 호텔 (확정 예정)",
+            "en": "Urumqi 5-star hotel (to be confirmed)"
+          },
+          "grade": "5성",
+          "area": {
+            "ko": "시내 중심·대바자르 인근",
+            "en": "City centre near the Grand Bazaar"
+          }
+        }
+      },
+      {
+        "n": 3,
+        "dow": {
+          "ko": "3일차",
+          "en": "Day 3"
+        },
+        "title": {
+          "ko": "우루무치 → 투루판 · 화염산 · 가오창고성",
+          "en": "Urumqi → Turpan · Flaming Mountains · Gaochang"
+        },
+        "sub": {
+          "ko": "고속철로 한 시간이면 투루판 분지입니다. 붉은 산 아래 고성과 포도골, 땅속 수로 칸트를 하루에 봅니다.",
+          "en": "An hour by high-speed rail drops into the Turpan basin: red mountains, ruined city, grape valley and underground karez channels."
+        },
+        "blocks": [
+          {
+            "t": "07:20",
+            "text": {
+              "ko": "호텔 조식 후 우루무치역 이동",
+              "en": "Breakfast, then transfer to Urumqi station"
+            }
+          },
+          {
+            "t": "08:10",
+            "text": {
+              "ko": "고속철 우루무치 → 투루판북 (약 1시간)",
+              "en": "High-speed rail Urumqi → Turpan North (about 1 h)"
+            }
+          },
+          {
+            "t": "09:30",
+            "text": {
+              "ko": "화염산(火焰山) — 서유기의 산, 지표 70℃의 붉은 단층",
+              "en": "Flaming Mountains — the Journey to the West ridge where the ground reaches 70 °C"
+            }
+          },
+          {
+            "t": "11:40",
+            "text": {
+              "ko": "중식 — 투루판 향토식 (누른 국수 · 멜론)",
+              "en": "Lunch — Turpan noodles and melon"
+            }
+          },
+          {
+            "t": "13:00",
+            "text": {
+              "ko": "가오창고성(高昌故城) — 당나라 때 서역 최대 도시 유적",
+              "en": "Gaochang ruins — the largest Western Regions city of Tang times"
+            }
+          },
+          {
+            "t": "15:00",
+            "text": {
+              "ko": "포도골(葡萄沟) — 포도밭 그늘과 우구르 민가",
+              "en": "Grape Valley — trellised vineyards and Uyghur homes"
+            }
+          },
+          {
+            "t": "16:40",
+            "text": {
+              "ko": "칸트 마을 — 지하 수로와 건조 주거",
+              "en": "Karez village — underground channels and earthen houses"
+            }
+          },
+          {
+            "t": "18:20",
+            "text": {
+              "ko": "석식 — 투루판 특식 (통구이 양고기)",
+              "en": "Dinner — Turpan roast lamb"
+            }
+          },
+          {
+            "t": "19:40",
+            "text": {
+              "ko": "호텔 체크인 (투루판)",
+              "en": "Hotel check-in in Turpan"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "호텔 뷔페",
+            "en": "Hotel buffet"
+          },
+          "l": {
+            "ko": "투루판 향토식",
+            "en": "Turpan local"
+          },
+          "d": {
+            "ko": "통구이 양고기",
+            "en": "Roast lamb"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "투루판 4성 호텔 (확정 예정)",
+            "en": "Turpan 4-star hotel (to be confirmed)"
+          },
+          "grade": "4성",
+          "area": {
+            "ko": "투루판 시내",
+            "en": "Turpan city centre"
+          }
+        }
+      },
+      {
+        "n": 4,
+        "dow": {
+          "ko": "4일차",
+          "en": "Day 4"
+        },
+        "title": {
+          "ko": "투루판 → 돈황 · 명사산 낙타 · 월아천 석양",
+          "en": "Turpan → Dunhuang · camels on the dunes · Crescent Lake at sunset"
+        },
+        "sub": {
+          "ko": "고속철로 고비를 넘어 돈황에 닿습니다. 오후에는 모래능선을 낙타로 오르고, 해질녘 초승달 호수를 봅니다.",
+          "en": "High-speed rail across the Gobi to Dunhuang, then camels up the dunes and the crescent lake at dusk."
+        },
+        "blocks": [
+          {
+            "t": "07:00",
+            "text": {
+              "ko": "호텔 조식 · 투루판북역 이동",
+              "en": "Breakfast and transfer to Turpan North"
+            }
+          },
+          {
+            "t": "08:20",
+            "text": {
+              "ko": "고속철 투루판북 → 류위안남 (약 3시간)",
+              "en": "High-speed rail Turpan North → Liuyuan South (about 3 h)"
+            }
+          },
+          {
+            "t": "11:30",
+            "text": {
+              "ko": "류위안 도착 · 전용차량으로 돈황 이동 (약 130km / 1시간 30분)",
+              "en": "Arrive Liuyuan, private coach to Dunhuang (about 130 km / 1 h 30 min)"
+            }
+          },
+          {
+            "t": "12:30",
+            "text": {
+              "ko": "중식 — 돈황 향토식 (닭 요리 · 수타면)",
+              "en": "Lunch — Dunhuang chicken and hand-pulled noodles"
+            }
+          },
+          {
+            "t": "16:00",
+            "text": {
+              "ko": "명사산(鸣沙山) — 낙타 트레킹으로 모래능선 정상",
+              "en": "Mingsha dunes — camel trek up the singing sand ridge"
+            }
+          },
+          {
+            "t": "18:30",
+            "text": {
+              "ko": "월아천(月牙泉) — 초승달 호수와 사막 석양",
+              "en": "Crescent Lake — the crescent oasis at sunset"
+            }
+          },
+          {
+            "t": "20:00",
+            "text": {
+              "ko": "석식 — 양고기 요리 · 사주 특산주",
+              "en": "Dinner — lamb dishes and Shazhou wine"
+            }
+          },
+          {
+            "t": "21:20",
+            "text": {
+              "ko": "호텔 체크인 (돈황)",
+              "en": "Hotel check-in in Dunhuang"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "호텔 뷔페",
+            "en": "Hotel buffet"
+          },
+          "l": {
+            "ko": "돈황 향토식",
+            "en": "Dunhuang local"
+          },
+          "d": {
+            "ko": "양고기 요리",
+            "en": "Lamb dishes"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "돈황 5성 호텔 (확정 예정)",
+            "en": "Dunhuang 5-star hotel (to be confirmed)"
+          },
+          "grade": "5성",
+          "area": {
+            "ko": "시내·사주야시장 인근",
+            "en": "City centre near Shazhou market"
+          }
+        }
+      },
+      {
+        "n": 5,
+        "dow": {
+          "ko": "5일차",
+          "en": "Day 5"
+        },
+        "title": {
+          "ko": "막고굴 · 돈황",
+          "en": "Mogao Caves · Dunhuang"
+        },
+        "sub": {
+          "ko": "오전은 막고굴. 예약제로 하루 인원이 제한되어 입장 시간을 미리 잡습니다. 오후는 박물관과 야시장.",
+          "en": "Morning at the Mogao Caves, timed in advance because daily numbers are capped; the afternoon is the museum and night market."
+        },
+        "blocks": [
+          {
+            "t": "07:40",
+            "text": {
+              "ko": "호텔 조식",
+              "en": "Hotel breakfast"
+            }
+          },
+          {
+            "t": "08:40",
+            "text": {
+              "ko": "막고굴(莫高窟) 디지털센터 → 셔틀 → 굴 관람 (해설사 동행 8개 굴)",
+              "en": "Mogao digital centre, shuttle, then eight caves with a site guide"
+            }
+          },
+          {
+            "t": "12:30",
+            "text": {
+              "ko": "중식 — 돈황 향토식",
+              "en": "Lunch — Dunhuang local"
+            }
+          },
+          {
+            "t": "14:00",
+            "text": {
+              "ko": "돈황박물관 — 실크로드 교역과 사본",
+              "en": "Dunhuang Museum — Silk Road trade and manuscripts"
+            }
+          },
+          {
+            "t": "15:40",
+            "text": {
+              "ko": "사주야시장(沙州夜市) — 향신료·건과·기념품",
+              "en": "Shazhou night market — spices, dried fruit and gifts"
+            }
+          },
+          {
+            "t": "18:00",
+            "text": {
+              "ko": "석식 — 돈황 만찬",
+              "en": "Dinner — Dunhuang banquet"
+            }
+          },
+          {
+            "t": "19:30",
+            "text": {
+              "ko": "호텔 복귀 · 휴식",
+              "en": "Back to the hotel"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "호텔 뷔페",
+            "en": "Hotel buffet"
+          },
+          "l": {
+            "ko": "돈황 향토식",
+            "en": "Dunhuang local"
+          },
+          "d": {
+            "ko": "돈황 만찬",
+            "en": "Dunhuang banquet"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "돈황 5성 호텔 (확정 예정)",
+            "en": "Dunhuang 5-star hotel (to be confirmed)"
+          },
+          "grade": "5성",
+          "area": {
+            "ko": "시내·사주야시장 인근",
+            "en": "City centre near Shazhou market"
+          }
+        }
+      },
+      {
+        "n": 6,
+        "dow": {
+          "ko": "6일차",
+          "en": "Day 6"
+        },
+        "title": {
+          "ko": "돈황 → 란저우 · 황허 철교",
+          "en": "Dunhuang → Lanzhou · the Yellow River bridge"
+        },
+        "sub": {
+          "ko": "고속철로 란저우까지. 오후에는 중산교와 수차, 저녁에는 우육면 한 그릇.",
+          "en": "High-speed rail to Lanzhou for the Zhongshan bridge, the waterwheels and a bowl of beef noodles."
+        },
+        "blocks": [
+          {
+            "t": "07:30",
+            "text": {
+              "ko": "호텔 조식 · 류위안남역 이동 (약 130km)",
+              "en": "Breakfast and transfer to Liuyuan South (about 130 km)"
+            }
+          },
+          {
+            "t": "09:30",
+            "text": {
+              "ko": "고속철 류위안남 → 란저우서 (약 5시간)",
+              "en": "High-speed rail Liuyuan South → Lanzhou West (about 5 h)"
+            }
+          },
+          {
+            "t": "14:30",
+            "text": {
+              "ko": "중식 — 란저우 우육면",
+              "en": "Lunch — Lanzhou beef noodles"
+            }
+          },
+          {
+            "t": "15:40",
+            "text": {
+              "ko": "황허 철교(중산교) — 1909년 세워진 황허 최초의 철교",
+              "en": "Zhongshan bridge — the Yellow River's first steel bridge, 1909"
+            }
+          },
+          {
+            "t": "16:40",
+            "text": {
+              "ko": "황허 수차박물관 · 빈허로 산책",
+              "en": "Yellow River waterwheel museum and the Binhe river walk"
+            }
+          },
+          {
+            "t": "18:00",
+            "text": {
+              "ko": "석식 — 서북 향토식",
+              "en": "Dinner — northwest cooking"
+            }
+          },
+          {
+            "t": "19:30",
+            "text": {
+              "ko": "호텔 체크인 (란저우)",
+              "en": "Hotel check-in in Lanzhou"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "호텔 뷔페",
+            "en": "Hotel buffet"
+          },
+          "l": {
+            "ko": "란저우 우육면",
+            "en": "Lanzhou beef noodles"
+          },
+          "d": {
+            "ko": "서북 향토식",
+            "en": "Northwest local"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "란저우 5성 호텔 (확정 예정)",
+            "en": "Lanzhou 5-star hotel (to be confirmed)"
+          },
+          "grade": "5성",
+          "area": {
+            "ko": "황허변·시내 중심",
+            "en": "Riverside, city centre"
+          }
+        }
+      },
+      {
+        "n": 7,
+        "dow": {
+          "ko": "7일차",
+          "en": "Day 7"
+        },
+        "title": {
+          "ko": "란저우 → 서안 · 대안탑 · 회족거리",
+          "en": "Lanzhou → Xi'an · Big Wild Goose Pagoda · Muslim Quarter"
+        },
+        "sub": {
+          "ko": "세 시간이면 당나라 수도 서안입니다. 오후는 대안탑과 회족거리, 저녁은 양러우파오모.",
+          "en": "Three hours to the Tang capital: the Big Wild Goose Pagoda, the Muslim Quarter and yangrou paomo for dinner."
+        },
+        "blocks": [
+          {
+            "t": "07:50",
+            "text": {
+              "ko": "호텔 조식 · 란저우서역 이동",
+              "en": "Breakfast and transfer to Lanzhou West"
+            }
+          },
+          {
+            "t": "08:40",
+            "text": {
+              "ko": "고속철 란저우서 → 시안북 (약 3시간 20분)",
+              "en": "High-speed rail Lanzhou West → Xi'an North (about 3 h 20 min)"
+            }
+          },
+          {
+            "t": "12:40",
+            "text": {
+              "ko": "중식 — 시안 향토식 (량피 · 로우자모)",
+              "en": "Lunch — liangpi and roujiamo"
+            }
+          },
+          {
+            "t": "14:00",
+            "text": {
+              "ko": "대안탑(大雁塔) · 대자은사 — 현장이 인도에서 가져온 경전 보관",
+              "en": "Big Wild Goose Pagoda and Daci'en Temple, built for Xuanzang's scriptures"
+            }
+          },
+          {
+            "t": "16:30",
+            "text": {
+              "ko": "회족거리(回民街) — 거리 음식과 야경",
+              "en": "Muslim Quarter — street food and lanterns"
+            }
+          },
+          {
+            "t": "18:20",
+            "text": {
+              "ko": "석식 — 양러우파오모(羊肉泡馍)",
+              "en": "Dinner — yangrou paomo"
+            }
+          },
+          {
+            "t": "20:00",
+            "text": {
+              "ko": "호텔 체크인 (서안)",
+              "en": "Hotel check-in in Xi'an"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "호텔 뷔페",
+            "en": "Hotel buffet"
+          },
+          "l": {
+            "ko": "시안 향토식",
+            "en": "Xi'an local"
+          },
+          "d": {
+            "ko": "양러우파오모",
+            "en": "Yangrou paomo"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "서안 5성 호텔 (확정 예정)",
+            "en": "Xi'an 5-star hotel (to be confirmed)"
+          },
+          "grade": "5성",
+          "area": {
+            "ko": "종루·성벽 인근",
+            "en": "Near the Bell Tower and city wall"
+          }
+        }
+      },
+      {
+        "n": 8,
+        "dow": {
+          "ko": "8일차",
+          "en": "Day 8"
+        },
+        "title": {
+          "ko": "병마용 · 화청지 · 서안 성벽",
+          "en": "Terracotta Army · Huaqing Palace · the city wall"
+        },
+        "sub": {
+          "ko": "오전은 병마용 1~3호갱. 오후에는 화청지와 성벽 자전거, 밤에는 종루 야경.",
+          "en": "The three pits in the morning, Huaqing and a bicycle on the wall in the afternoon, the Bell Tower at night."
+        },
+        "blocks": [
+          {
+            "t": "07:40",
+            "text": {
+              "ko": "호텔 조식",
+              "en": "Hotel breakfast"
+            }
+          },
+          {
+            "t": "08:40",
+            "text": {
+              "ko": "진시황병마용박물관 — 1·2·3호갱과 청동마차",
+              "en": "Terracotta Army Museum — pits 1–3 and the bronze chariots"
+            }
+          },
+          {
+            "t": "12:20",
+            "text": {
+              "ko": "중식 — 임동 향토식",
+              "en": "Lunch — Lintong local"
+            }
+          },
+          {
+            "t": "14:00",
+            "text": {
+              "ko": "화청지(華清池) — 당현종과 양귀비의 온천궁",
+              "en": "Huaqing Palace — the Tang hot-spring palace"
+            }
+          },
+          {
+            "t": "16:20",
+            "text": {
+              "ko": "서안 성벽(영녕문) — 13.7km 성벽 자전거",
+              "en": "Xi'an city wall from Yongning Gate — 13.7 km by bicycle"
+            }
+          },
+          {
+            "t": "18:00",
+            "text": {
+              "ko": "석식 — 비앙비앙면 · 진미 량피",
+              "en": "Dinner — biangbiang noodles and liangpi"
+            }
+          },
+          {
+            "t": "19:40",
+            "text": {
+              "ko": "종루 · 고루 야경 산책",
+              "en": "Bell and Drum towers lit up"
+            }
+          },
+          {
+            "t": "21:00",
+            "text": {
+              "ko": "호텔 복귀",
+              "en": "Back to the hotel"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "호텔 뷔페",
+            "en": "Hotel buffet"
+          },
+          "l": {
+            "ko": "임동 향토식",
+            "en": "Lintong local"
+          },
+          "d": {
+            "ko": "비앙비앙면",
+            "en": "Biangbiang noodles"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "서안 5성 호텔 (확정 예정)",
+            "en": "Xi'an 5-star hotel (to be confirmed)"
+          },
+          "grade": "5성",
+          "area": {
+            "ko": "종루·성벽 인근",
+            "en": "Near the Bell Tower and city wall"
+          }
+        }
+      },
+      {
+        "n": 9,
+        "dow": {
+          "ko": "귀국일",
+          "en": "Return"
+        },
+        "title": {
+          "ko": "서안 → 인천",
+          "en": "Xi'an → Incheon"
+        },
+        "sub": {
+          "ko": "오전에 여유 있게 체크아웃하고 공항으로. 실크로드 9일을 닫습니다.",
+          "en": "An unhurried morning check-out and the airport — the Silk Road closes here."
+        },
+        "blocks": [
+          {
+            "t": "08:00",
+            "text": {
+              "ko": "호텔 조식",
+              "en": "Hotel breakfast"
+            }
+          },
+          {
+            "t": "09:30",
+            "text": {
+              "ko": "체크아웃 · 시안 셴양공항 이동 (약 45km / 1시간)",
+              "en": "Check out and transfer to Xi'an Xianyang airport (about 45 km / 1 h)"
+            }
+          },
+          {
+            "t": "10:40",
+            "text": {
+              "ko": "공항 도착 · 단체 수속 · 면세점",
+              "en": "Airport check-in and duty free"
+            }
+          },
+          {
+            "t": "오후",
+            "text": {
+              "ko": "서안 출발 — 인천 도착 (편명·시각은 출발일 확정 시 안내)",
+              "en": "Afternoon departure, arriving Incheon (confirmed at booking)"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "호텔 뷔페",
+            "en": "Hotel buffet"
+          },
+          "l": "",
+          "d": ""
+        },
+        "move": "서안 → 인천"
+      }
+    ],
+    "hotels": [
+      {
+        "name": {
+          "ko": "우루무치 5성 호텔 (확정 예정)",
+          "en": "Urumqi 5-star hotel (to be confirmed)"
+        },
+        "grade": "5성",
+        "area": {
+          "ko": "시내 중심·대바자르 인근",
+          "en": "City centre near the Grand Bazaar"
+        },
+        "room": {
+          "ko": "2인 1실 트윈",
+          "en": "Twin, 2 per room"
+        },
+        "amen": [
+          "조식 뷔페",
+          "Wi-Fi",
+          "피트니스"
+        ],
+        "nights": 2
+      },
+      {
+        "name": {
+          "ko": "투루판 4성 호텔 (확정 예정)",
+          "en": "Turpan 4-star hotel (to be confirmed)"
+        },
+        "grade": "4성",
+        "area": {
+          "ko": "투루판 시내",
+          "en": "Turpan city centre"
+        },
+        "room": {
+          "ko": "2인 1실 트윈",
+          "en": "Twin, 2 per room"
+        },
+        "amen": [
+          "조식",
+          "Wi-Fi"
+        ],
+        "nights": 1
+      },
+      {
+        "name": {
+          "ko": "돈황 5성 호텔 (확정 예정)",
+          "en": "Dunhuang 5-star hotel (to be confirmed)"
+        },
+        "grade": "5성",
+        "area": {
+          "ko": "시내·사주야시장 인근",
+          "en": "City centre near Shazhou market"
+        },
+        "room": {
+          "ko": "2인 1실 트윈",
+          "en": "Twin, 2 per room"
+        },
+        "amen": [
+          "조식 뷔페",
+          "Wi-Fi",
+          "수영장"
+        ],
+        "nights": 2
+      },
+      {
+        "name": {
+          "ko": "란저우 5성 호텔 (확정 예정)",
+          "en": "Lanzhou 5-star hotel (to be confirmed)"
+        },
+        "grade": "5성",
+        "area": {
+          "ko": "황허변·시내 중심",
+          "en": "Riverside, city centre"
+        },
+        "room": {
+          "ko": "2인 1실 트윈",
+          "en": "Twin, 2 per room"
+        },
+        "amen": [
+          "조식 뷔페",
+          "Wi-Fi"
+        ],
+        "nights": 1
+      },
+      {
+        "name": {
+          "ko": "서안 5성 호텔 (확정 예정)",
+          "en": "Xi'an 5-star hotel (to be confirmed)"
+        },
+        "grade": "5성",
+        "area": {
+          "ko": "종루·성벽 인근",
+          "en": "Near the Bell Tower and city wall"
+        },
+        "room": {
+          "ko": "2인 1실 트윈",
+          "en": "Twin, 2 per room"
+        },
+        "amen": [
+          "조식 뷔페",
+          "Wi-Fi",
+          "피트니스"
+        ],
+        "nights": 2
+      }
+    ],
+    "meals": {
+      "special": [
+        {
+          "name": {
+            "ko": "신장 양꼬치 · 라그만",
+            "en": "Xinjiang lamb skewers and laghman"
+          },
+          "desc": {
+            "ko": "우루무치 첫 저녁과 둘째 날 식탁에 오르는 지글거리는 꼬치와 손으로 뽑은 국수",
+            "en": "Sizzling skewers and hand-pulled noodles on the first two evenings"
+          }
+        },
+        {
+          "name": {
+            "ko": "투루판 통구이 양고기",
+            "en": "Turpan roast lamb"
+          },
+          "desc": {
+            "ko": "칸트 마을에서 돌아와 먹는 화덕 통구이와 멜론",
+            "en": "Oven-roasted lamb with Turpan melon after the karez village"
+          }
+        },
+        {
+          "name": {
+            "ko": "돈황 양고기 요리",
+            "en": "Dunhuang lamb"
+          },
+          "desc": {
+            "ko": "사막을 건넌 저녁, 사주 향토 양고기와 수타면",
+            "en": "Shazhou lamb and hand-pulled noodles after the desert"
+          }
+        },
+        {
+          "name": {
+            "ko": "란저우 우육면",
+            "en": "Lanzhou beef noodles"
+          },
+          "desc": {
+            "ko": "청량한 소고기 육수에 손으로 뽑은 면 — 서북의 아침",
+            "en": "Clear beef broth with hand-pulled noodles, the northwest staple"
+          }
+        },
+        {
+          "name": {
+            "ko": "시안 비앙비앙면 · 양러우파오모",
+            "en": "Xi'an biangbiang noodles and yangrou paomo"
+          },
+          "desc": {
+            "ko": "넓적한 면과 양고기 국물에 빵을 찢어 넣는 파오모",
+            "en": "Wide belt noodles, and lamb broth with torn flatbread"
+          }
+        }
+      ],
+      "note": {
+        "ko": "식사는 일정표에 표기된 횟수만 제공됩니다. 내륙 항공편과 기차 구간에는 기내식·차내식이 없어 간식을 챙기시는 것이 좋습니다. 현지 사정으로 식당이 변경될 수 있습니다.",
+        "en": "Meals are provided as listed. Domestic flights and trains on this route do not include meals, so bring snacks; restaurants may change locally."
+      }
+    },
+    "notes": [
+      {
+        "ko": "천산천지·막고굴은 예약제입니다. 막고굴은 하루 입장 인원이 제한되어 출발 30일 전에 시간을 확정합니다. 만실이면 대체 굴(서천불동 등)로 안내합니다.",
+        "en": "Tianchi and the Mogao Caves are timed-entry. Mogao daily numbers are capped, so the slot is fixed 30 days before departure; if full, a comparable site (Western Thousand Buddha Caves) is substituted."
+      },
+      {
+        "ko": "투루판·돈황은 낮과 밤 기온 차가 큽니다. 4~5월과 9~10월은 아침 8℃, 낮 28℃까지 벌어지므로 겹쳐 입을 수 있는 옷과 모자·선크림을 준비하세요.",
+        "en": "Turpan and Dunhuang swing widely between day and night. In spring and autumn mornings can be 8 °C and afternoons 28 °C — bring layers, a hat and sun cream."
+      },
+      {
+        "ko": "명사산 낙타 트레킹은 모래 위에서 40분 정도 걷습니다. 운동화보다 발목이 덮이는 신발과 먼지 가리개를 권합니다.",
+        "en": "The Mingsha camel trek is about 40 minutes on sand; covered shoes and a dust scarf work better than trainers."
+      },
+      {
+        "ko": "중국 입국 비자·무비자 조건은 국적과 시기에 따라 달라집니다. 출발 전 담당자가 확인해 드립니다.",
+        "en": "Visa or visa-free entry depends on nationality and timing; we confirm before departure."
+      },
+      {
+        "ko": "호텔은 등급 기준으로 안내하며, 확정 호텔명은 출발 7일 전에 안내드립니다.",
+        "en": "Hotels are shown by grade; the confirmed hotel is advised 7 days before departure."
+      }
+    ]
+  },
+  /* ======================================================================
+     2. 중국 전국일주 12일 — 베이징·서안·장가계·청두·상하이 (11박 12일)
+     ====================================================================== */
+  'MTA-OB-CNALL': {
+    "hotelGrade": {
+      "ko": "5성 (장자제 5성)",
+      "en": "5-star (5-star in Zhangjiajie)"
+    },
+    "flight": [
+      {
+        "no": "",
+        "dep": "",
+        "arr": "",
+        "from": {
+          "ko": "인천",
+          "en": "Incheon"
+        },
+        "to": {
+          "ko": "베이징",
+          "en": "Beijing"
+        },
+        "days": {
+          "ko": "직항",
+          "en": "nonstop"
+        },
+        "note": {
+          "ko": "편명·시각은 출발일 확정 시 안내",
+          "en": "Flight number and time confirmed at booking"
+        }
+      },
+      {
+        "no": "",
+        "dep": "",
+        "arr": "",
+        "from": {
+          "ko": "상하이",
+          "en": "Shanghai"
+        },
+        "to": {
+          "ko": "인천",
+          "en": "Incheon"
+        },
+        "days": {
+          "ko": "직항",
+          "en": "nonstop"
+        },
+        "note": {
+          "ko": "편명·시각은 출발일 확정 시 안내",
+          "en": "Flight number and time confirmed at booking"
+        }
+      }
+    ],
+    "points": [
+      {
+        "ko": "자금성 3대전과 무톈위 만리장성",
+        "en": "The Forbidden City's great halls and the Mutianyu Great Wall"
+      },
+      {
+        "ko": "고속철로 잇는 베이징–서안 · 병마용과 명나라 성벽",
+        "en": "Beijing–Xi'an by high-speed rail, the Terracotta Army and the Ming wall"
+      },
+      {
+        "ko": "장자제 톈먼산 999계단 · 위안자제 아바타 봉우리",
+        "en": "The 999 steps of Tianmen Mountain and the Avatar pillars of Yuanjiajie"
+      },
+      {
+        "ko": "청두 판다기지 · 두장옌 2,200년 관개 유적 · 사천 훠궈",
+        "en": "Chengdu's panda base, the 2,200-year Dujiangyan works and Sichuan hotpot"
+      },
+      {
+        "ko": "상하이타워 118층 · 와이탄 야경 · 주자자오 수향",
+        "en": "Shanghai Tower 118F, the Bund at night and Zhujiajiao water town"
+      },
+      {
+        "ko": "국내선 3구간으로 5대 도시를 한 번에",
+        "en": "Five great cities joined by three domestic flights"
+      }
+    ],
+    "days": [
+      {
+        "n": 1,
+        "dow": {
+          "ko": "출발일",
+          "en": "Dep"
+        },
+        "title": {
+          "ko": "인천 → 베이징 · 왕푸징의 첫 밤",
+          "en": "Incheon → Beijing · first night on Wangfujing"
+        },
+        "sub": {
+          "ko": "두 시간이면 베이징입니다. 도착 후 짐을 풀고 왕푸징 거리에서 첫 저녁을 먹습니다.",
+          "en": "Two hours to Beijing; drop the bags and take the first dinner on Wangfujing street."
+        },
+        "blocks": [
+          {
+            "t": "12:30",
+            "text": {
+              "ko": "인천국제공항 제1여객터미널 집결 · 단체 수속 · 인솔자 미팅",
+              "en": "Meet at Incheon Terminal 1 for group check-in and the tour-leader briefing"
+            }
+          },
+          {
+            "t": "오후",
+            "text": {
+              "ko": "인천 출발 — 베이징 수도공항까지 약 2시간 (편명·시각은 출발일 확정 시 안내)",
+              "en": "Afternoon departure for Beijing, about 2 hours (confirmed at booking)"
+            }
+          },
+          {
+            "t": "저녁",
+            "text": {
+              "ko": "베이징 서우두 국제공항 도착 · 입국 수속 · 가이드 미팅",
+              "en": "Arrive Beijing Capital, immigration, meet the guide"
+            }
+          },
+          {
+            "t": "18:40",
+            "text": {
+              "ko": "전용차량으로 시내 이동 — 약 30km / 50분",
+              "en": "Private coach into the city — about 30 km / 50 min"
+            }
+          },
+          {
+            "t": "19:40",
+            "text": {
+              "ko": "석식 — 베이징 카오야(오리구이)",
+              "en": "Dinner — Peking duck"
+            }
+          },
+          {
+            "t": "21:00",
+            "text": {
+              "ko": "왕푸징 · 둥화먼 야시장 산책 후 호텔 체크인",
+              "en": "Wangfujing and Donghuamen night market, then hotel check-in"
+            }
+          }
+        ],
+        "meals": {
+          "b": "",
+          "l": "",
+          "d": {
+            "ko": "베이징 카오야",
+            "en": "Peking duck"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "베이징 5성 호텔 (확정 예정)",
+            "en": "Beijing 5-star hotel (to be confirmed)"
+          },
+          "grade": "5성",
+          "area": {
+            "ko": "왕푸징·둥청 일대",
+            "en": "Wangfujing · Dongcheng"
+          }
+        }
+      },
+      {
+        "n": 2,
+        "dow": {
+          "ko": "2일차",
+          "en": "Day 2"
+        },
+        "title": {
+          "ko": "자금성 · 천안문 · 경산",
+          "en": "Forbidden City · Tiananmen · Jingshan"
+        },
+        "sub": {
+          "ko": "아침 일찍 광장을 지나 자금성으로 들어가 하루를 황제의 성 안에서 보냅니다.",
+          "en": "Through the square early and into the Forbidden City for a full morning inside the emperor's palace."
+        },
+        "blocks": [
+          {
+            "t": "07:30",
+            "text": {
+              "ko": "호텔 조식 (뷔페)",
+              "en": "Hotel breakfast (buffet)"
+            }
+          },
+          {
+            "t": "08:30",
+            "text": {
+              "ko": "천안문광장 · 인민영웅기념비",
+              "en": "Tiananmen Square and the Monument to the People's Heroes"
+            }
+          },
+          {
+            "t": "09:20",
+            "text": {
+              "ko": "자금성(고궁박물원) — 태화전·중화전·보화전과 후궁",
+              "en": "Forbidden City — the Halls of Supreme Harmony and Preserving Harmony, and the inner courts"
+            }
+          },
+          {
+            "t": "12:30",
+            "text": {
+              "ko": "중식 — 궁정식",
+              "en": "Lunch — court-style cooking"
+            }
+          },
+          {
+            "t": "14:00",
+            "text": {
+              "ko": "경산공원 — 자금성 지붕이 한눈에 보이는 정상",
+              "en": "Jingshan Park — the summit view over the Forbidden City roofs"
+            }
+          },
+          {
+            "t": "15:40",
+            "text": {
+              "ko": "북해공원 · 백탑",
+              "en": "Beihai Park and the White Pagoda"
+            }
+          },
+          {
+            "t": "18:00",
+            "text": {
+              "ko": "석식 — 베이징 가정식",
+              "en": "Dinner — Beijing home cooking"
+            }
+          },
+          {
+            "t": "19:30",
+            "text": {
+              "ko": "호텔 복귀 · 휴식",
+              "en": "Back to the hotel"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "호텔 뷔페",
+            "en": "Hotel buffet"
+          },
+          "l": {
+            "ko": "궁정식",
+            "en": "Court-style"
+          },
+          "d": {
+            "ko": "베이징 가정식",
+            "en": "Beijing home cooking"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "베이징 5성 호텔 (확정 예정)",
+            "en": "Beijing 5-star hotel (to be confirmed)"
+          },
+          "grade": "5성",
+          "area": {
+            "ko": "왕푸징·둥청 일대",
+            "en": "Wangfujing · Dongcheng"
+          }
+        }
+      },
+      {
+        "n": 3,
+        "dow": {
+          "ko": "3일차",
+          "en": "Day 3"
+        },
+        "title": {
+          "ko": "무톈위 만리장성 · 명13릉 → 서안",
+          "en": "Mutianyu Great Wall · Ming tombs → Xi'an"
+        },
+        "sub": {
+          "ko": "오전에 만리장성을 걷고 오후에 명13릉을 본 뒤, 저녁 고속철로 서안까지 내려갑니다.",
+          "en": "Walk the wall in the morning, see a Ming tomb after lunch, then the evening high-speed train to Xi'an."
+        },
+        "blocks": [
+          {
+            "t": "07:00",
+            "text": {
+              "ko": "호텔 조식 후 출발",
+              "en": "Breakfast and departure"
+            }
+          },
+          {
+            "t": "08:00",
+            "text": {
+              "ko": "무톈위 만리장성 — 케이블카 왕복, 20~23호 적루 구간 산책",
+              "en": "Mutianyu Great Wall — cable car both ways, walking towers 20–23"
+            }
+          },
+          {
+            "t": "12:30",
+            "text": {
+              "ko": "중식 — 농가식(처삼선 등)",
+              "en": "Lunch — farmhouse cooking"
+            }
+          },
+          {
+            "t": "14:00",
+            "text": {
+              "ko": "명13릉 정릉 — 만력제의 지하궁",
+              "en": "Dingling tomb — the Wanli emperor's underground palace"
+            }
+          },
+          {
+            "t": "16:30",
+            "text": {
+              "ko": "베이징남역 이동 · 탑승 수속",
+              "en": "Transfer to Beijing South station"
+            }
+          },
+          {
+            "t": "17:20",
+            "text": {
+              "ko": "고속철 베이징남 → 서안북 (약 4시간 30분)",
+              "en": "High-speed rail Beijing South → Xi'an North (about 4 h 30 min)"
+            }
+          },
+          {
+            "t": "22:10",
+            "text": {
+              "ko": "호텔 체크인 (서안) · 간단한 야식",
+              "en": "Hotel check-in in Xi'an with a light late supper"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "호텔 뷔페",
+            "en": "Hotel buffet"
+          },
+          "l": {
+            "ko": "농가식",
+            "en": "Farmhouse"
+          },
+          "d": {
+            "ko": "기차 내 간식",
+            "en": "Snacks on board"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "서안 5성 호텔 (확정 예정)",
+            "en": "Xi'an 5-star hotel (to be confirmed)"
+          },
+          "grade": "5성",
+          "area": {
+            "ko": "종루·성벽 인근",
+            "en": "Near the Bell Tower and city wall"
+          }
+        },
+        "move": "베이징 → 서안 (고속철)"
+      },
+      {
+        "n": 4,
+        "dow": {
+          "ko": "4일차",
+          "en": "Day 4"
+        },
+        "title": {
+          "ko": "병마용 · 화청지 · 성벽",
+          "en": "Terracotta Army · Huaqing · the city wall"
+        },
+        "sub": {
+          "ko": "진시황의 군단을 오전에, 당나라 온천궁과 명나라 성벽을 오후에 봅니다.",
+          "en": "The First Emperor's army in the morning, a Tang hot-spring palace and a Ming wall in the afternoon."
+        },
+        "blocks": [
+          {
+            "t": "07:40",
+            "text": {
+              "ko": "호텔 조식",
+              "en": "Hotel breakfast"
+            }
+          },
+          {
+            "t": "08:40",
+            "text": {
+              "ko": "진시황병마용박물관 — 1·2·3호갱과 청동마차",
+              "en": "Terracotta Army Museum — pits 1–3 and the bronze chariots"
+            }
+          },
+          {
+            "t": "12:20",
+            "text": {
+              "ko": "중식 — 임동 향토식",
+              "en": "Lunch — Lintong local"
+            }
+          },
+          {
+            "t": "14:00",
+            "text": {
+              "ko": "화청지 — 당현종과 양귀비의 온천궁",
+              "en": "Huaqing Palace — the Tang imperial hot springs"
+            }
+          },
+          {
+            "t": "16:20",
+            "text": {
+              "ko": "서안 성벽(영녕문) — 13.7km 성벽 자전거",
+              "en": "Xi'an city wall from Yongning Gate — 13.7 km by bicycle"
+            }
+          },
+          {
+            "t": "18:20",
+            "text": {
+              "ko": "석식 — 양러우파오모",
+              "en": "Dinner — yangrou paomo"
+            }
+          },
+          {
+            "t": "20:00",
+            "text": {
+              "ko": "회족거리 야경 · 종루",
+              "en": "Muslim Quarter and the Bell Tower at night"
+            }
+          },
+          {
+            "t": "21:20",
+            "text": {
+              "ko": "호텔 복귀",
+              "en": "Back to the hotel"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "호텔 뷔페",
+            "en": "Hotel buffet"
+          },
+          "l": {
+            "ko": "임동 향토식",
+            "en": "Lintong local"
+          },
+          "d": {
+            "ko": "양러우파오모",
+            "en": "Yangrou paomo"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "서안 5성 호텔 (확정 예정)",
+            "en": "Xi'an 5-star hotel (to be confirmed)"
+          },
+          "grade": "5성",
+          "area": {
+            "ko": "종루·성벽 인근",
+            "en": "Near the Bell Tower and city wall"
+          }
+        }
+      },
+      {
+        "n": 5,
+        "dow": {
+          "ko": "5일차",
+          "en": "Day 5"
+        },
+        "title": {
+          "ko": "서안 → 장자제 · 톈먼산",
+          "en": "Xi'an → Zhangjiajie · Tianmen Mountain"
+        },
+        "sub": {
+          "ko": "국내선으로 장자제에 들어가 오후에 톈먼산 케이블카와 999계단을 오릅니다.",
+          "en": "A domestic flight to Zhangjiajie, then the Tianmen cable car and 999 steps in the afternoon."
+        },
+        "blocks": [
+          {
+            "t": "07:30",
+            "text": {
+              "ko": "호텔 조식 · 셴양공항 이동 (약 45km)",
+              "en": "Breakfast and transfer to Xianyang airport (about 45 km)"
+            }
+          },
+          {
+            "t": "10:40",
+            "text": {
+              "ko": "국내선 서안 → 장자제 (약 2시간)",
+              "en": "Domestic flight Xi'an → Zhangjiajie (about 2 h)"
+            }
+          },
+          {
+            "t": "13:30",
+            "text": {
+              "ko": "중식 — 후난 향토요리",
+              "en": "Lunch — Hunan cooking"
+            }
+          },
+          {
+            "t": "14:40",
+            "text": {
+              "ko": "톈먼산 케이블카 7,455m — 유리잔도 · 톈먼사",
+              "en": "The 7,455 m Tianmen cable car, glass walkway and Tianmen Temple"
+            }
+          },
+          {
+            "t": "16:20",
+            "text": {
+              "ko": "톈먼동(天門洞) 999계단 — 에스컬레이터 선택 가능",
+              "en": "The 999 steps to Tianmen Cave, with an escalator option"
+            }
+          },
+          {
+            "t": "19:00",
+            "text": {
+              "ko": "석식 — 투자족 요리",
+              "en": "Dinner — Tujia cooking"
+            }
+          },
+          {
+            "t": "20:20",
+            "text": {
+              "ko": "호텔 체크인 (장자제)",
+              "en": "Hotel check-in in Zhangjiajie"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "호텔 뷔페",
+            "en": "Hotel buffet"
+          },
+          "l": {
+            "ko": "후난 향토요리",
+            "en": "Hunan local"
+          },
+          "d": {
+            "ko": "투자족 요리",
+            "en": "Tujia cooking"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "장자제 5성 호텔 (확정 예정)",
+            "en": "Zhangjiajie 5-star hotel (to be confirmed)"
+          },
+          "grade": "5성",
+          "area": {
+            "ko": "우링위안 입구",
+            "en": "Wulingyuan entrance"
+          }
+        },
+        "move": "서안 → 장자제 (국내선)"
+      },
+      {
+        "n": 6,
+        "dow": {
+          "ko": "6일차",
+          "en": "Day 6"
+        },
+        "title": {
+          "ko": "우링위안 · 위안자제 · 톈쯔산",
+          "en": "Wulingyuan · Yuanjiajie · Tianzi Mountain"
+        },
+        "sub": {
+          "ko": "백룡 엘리베이터로 326m 절벽을 오르고, 아바타 봉우리와 톈쯔산을 종일 걷습니다.",
+          "en": "The 326 m Bailong elevator up the cliff, then a full day among the Avatar pillars and Tianzi Mountain."
+        },
+        "blocks": [
+          {
+            "t": "07:40",
+            "text": {
+              "ko": "호텔 조식 (뷔페)",
+              "en": "Hotel breakfast (buffet)"
+            }
+          },
+          {
+            "t": "08:40",
+            "text": {
+              "ko": "백룡 엘리베이터 — 326m · 66초",
+              "en": "Bailong elevator — 326 m in 66 seconds"
+            }
+          },
+          {
+            "t": "09:30",
+            "text": {
+              "ko": "위안자제(袁家界) — 아바타 봉우리 · 천하제일교",
+              "en": "Yuanjiajie — the Avatar pillars and the First Bridge under Heaven"
+            }
+          },
+          {
+            "t": "12:00",
+            "text": {
+              "ko": "중식 — 공원 내 식당",
+              "en": "Lunch — inside the park"
+            }
+          },
+          {
+            "t": "13:20",
+            "text": {
+              "ko": "톈쯔산(天子山) 케이블카 · 어필봉 · 하룡공원",
+              "en": "Tianzi Mountain cable car, Imperial Writing Brush Peak and Helong Park"
+            }
+          },
+          {
+            "t": "17:00",
+            "text": {
+              "ko": "호텔 복귀 · 휴식",
+              "en": "Back to the hotel"
+            }
+          },
+          {
+            "t": "18:30",
+            "text": {
+              "ko": "석식 — 후난 가정식",
+              "en": "Dinner — Hunan home cooking"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "호텔 뷔페",
+            "en": "Hotel buffet"
+          },
+          "l": {
+            "ko": "공원 내 식당",
+            "en": "Park restaurant"
+          },
+          "d": {
+            "ko": "후난 가정식",
+            "en": "Hunan home cooking"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "장자제 5성 호텔 (확정 예정)",
+            "en": "Zhangjiajie 5-star hotel (to be confirmed)"
+          },
+          "grade": "5성",
+          "area": {
+            "ko": "우링위안 입구",
+            "en": "Wulingyuan entrance"
+          }
+        }
+      },
+      {
+        "n": 7,
+        "dow": {
+          "ko": "7일차",
+          "en": "Day 7"
+        },
+        "title": {
+          "ko": "진볜시 · 바오펑호 → 청두",
+          "en": "Golden Whip Stream · Baofeng Lake → Chengdu"
+        },
+        "sub": {
+          "ko": "계곡을 따라 걷는 오전, 호수 유람 뒤 저녁 비행으로 청두에 닿습니다.",
+          "en": "A morning walk along the stream, a lake cruise, then the evening flight to Chengdu."
+        },
+        "blocks": [
+          {
+            "t": "07:40",
+            "text": {
+              "ko": "호텔 조식",
+              "en": "Hotel breakfast"
+            }
+          },
+          {
+            "t": "09:00",
+            "text": {
+              "ko": "진볜시(金鞭溪) 계곡 산책 — 약 2.5km",
+              "en": "Golden Whip Stream walk — about 2.5 km"
+            }
+          },
+          {
+            "t": "11:40",
+            "text": {
+              "ko": "중식 — 향토식",
+              "en": "Lunch — local"
+            }
+          },
+          {
+            "t": "12:50",
+            "text": {
+              "ko": "바오펑호(宝峰湖) 유람선 · 토가족 노래",
+              "en": "Baofeng Lake cruise and Tujia songs"
+            }
+          },
+          {
+            "t": "15:40",
+            "text": {
+              "ko": "장자제 허화공항 이동 · 수속",
+              "en": "Transfer to Zhangjiajie Hehua airport"
+            }
+          },
+          {
+            "t": "18:20",
+            "text": {
+              "ko": "국내선 장자제 → 청두 (약 1시간 40분)",
+              "en": "Flight Zhangjiajie → Chengdu (about 1 h 40 min)"
+            }
+          },
+          {
+            "t": "20:30",
+            "text": {
+              "ko": "호텔 체크인 (청두) · 늦은 저녁",
+              "en": "Hotel check-in in Chengdu with a late supper"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "호텔 뷔페",
+            "en": "Hotel buffet"
+          },
+          "l": {
+            "ko": "향토식",
+            "en": "Local"
+          },
+          "d": {
+            "ko": "청두 늦은 저녁",
+            "en": "Late supper in Chengdu"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "청두 5성 호텔 (확정 예정)",
+            "en": "Chengdu 5-star hotel (to be confirmed)"
+          },
+          "grade": "5성",
+          "area": {
+            "ko": "춘시루·톈푸광장",
+            "en": "Chunxi Road · Tianfu Square"
+          }
+        },
+        "move": "장자제 → 청두 (국내선)"
+      },
+      {
+        "n": 8,
+        "dow": {
+          "ko": "8일차",
+          "en": "Day 8"
+        },
+        "title": {
+          "ko": "판다기지 · 진리 · 콴자이샹쯔",
+          "en": "Panda base · Jinli · Kuanzhai"
+        },
+        "sub": {
+          "ko": "판다가 가장 활발한 아침에 기지로 들어가고, 오후는 삼국지의 도시와 청나라 골목, 사천 훠궈.",
+          "en": "The panda base while the animals are active, then a Three Kingdoms shrine, Qing lanes and hotpot."
+        },
+        "blocks": [
+          {
+            "t": "07:30",
+            "text": {
+              "ko": "호텔 조식 (뷔페)",
+              "en": "Hotel breakfast (buffet)"
+            }
+          },
+          {
+            "t": "08:20",
+            "text": {
+              "ko": "청두 자이언트판다 번식연구기지 — 새끼 판다방과 야외 방사장",
+              "en": "Chengdu panda breeding base — nursery and outdoor enclosures"
+            }
+          },
+          {
+            "t": "11:40",
+            "text": {
+              "ko": "우허사(武侯祠) — 삼국지 유적",
+              "en": "Wuhou Shrine — Three Kingdoms halls"
+            }
+          },
+          {
+            "t": "12:50",
+            "text": {
+              "ko": "중식 — 사천 반점",
+              "en": "Lunch — Sichuan noodles"
+            }
+          },
+          {
+            "t": "14:20",
+            "text": {
+              "ko": "진리거리(锦里) — 삼국 문화 거리",
+              "en": "Jinli street — Three Kingdoms crafts"
+            }
+          },
+          {
+            "t": "16:30",
+            "text": {
+              "ko": "콴자이샹쯔(宽窄巷子) — 청나라 골목과 찻집",
+              "en": "Kuanzhai Alley — Qing lanes and teahouses"
+            }
+          },
+          {
+            "t": "18:40",
+            "text": {
+              "ko": "석식 — 사천 훠궈",
+              "en": "Dinner — Sichuan hotpot"
+            }
+          },
+          {
+            "t": "20:30",
+            "text": {
+              "ko": "호텔 복귀",
+              "en": "Back to the hotel"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "호텔 뷔페",
+            "en": "Hotel buffet"
+          },
+          "l": {
+            "ko": "사천 반점",
+            "en": "Sichuan noodles"
+          },
+          "d": {
+            "ko": "사천 훠궈",
+            "en": "Sichuan hotpot"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "청두 5성 호텔 (확정 예정)",
+            "en": "Chengdu 5-star hotel (to be confirmed)"
+          },
+          "grade": "5성",
+          "area": {
+            "ko": "춘시루·톈푸광장",
+            "en": "Chunxi Road · Tianfu Square"
+          }
+        }
+      },
+      {
+        "n": 9,
+        "dow": {
+          "ko": "9일차",
+          "en": "Day 9"
+        },
+        "title": {
+          "ko": "두장옌 · 칭청산 → 상하이",
+          "en": "Dujiangyan · Qingcheng → Shanghai"
+        },
+        "sub": {
+          "ko": "2,200년 전 관개 유적과 도교의 산을 보고, 저녁 비행으로 상하이로 넘어갑니다.",
+          "en": "Irrigation works 2,200 years old and a Taoist mountain, then an evening flight to Shanghai."
+        },
+        "blocks": [
+          {
+            "t": "07:20",
+            "text": {
+              "ko": "호텔 조식",
+              "en": "Hotel breakfast"
+            }
+          },
+          {
+            "t": "08:30",
+            "text": {
+              "ko": "두장옌 — 어저우언 · 안란삭교 · 이왕묘",
+              "en": "Dujiangyan — Fish Mouth levee, Anlan bridge and Erwang Temple"
+            }
+          },
+          {
+            "t": "11:50",
+            "text": {
+              "ko": "중식 — 두장옌 향토요리",
+              "en": "Lunch — Dujiangyan local"
+            }
+          },
+          {
+            "t": "13:10",
+            "text": {
+              "ko": "칭청산 케이블카 · 상청궁",
+              "en": "Qingcheng Mountain cable car and Shangqing Palace"
+            }
+          },
+          {
+            "t": "17:00",
+            "text": {
+              "ko": "청두 시내 복귀 · 공항 이동",
+              "en": "Back to Chengdu and on to the airport"
+            }
+          },
+          {
+            "t": "19:20",
+            "text": {
+              "ko": "국내선 청두 → 상하이 (약 3시간)",
+              "en": "Flight Chengdu → Shanghai (about 3 h)"
+            }
+          },
+          {
+            "t": "23:00",
+            "text": {
+              "ko": "호텔 체크인 (상하이)",
+              "en": "Hotel check-in in Shanghai"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "호텔 뷔페",
+            "en": "Hotel buffet"
+          },
+          "l": {
+            "ko": "두장옌 향토요리",
+            "en": "Dujiangyan local"
+          },
+          "d": {
+            "ko": "공항 간식",
+            "en": "Airport snacks"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "상하이 5성 호텔 (확정 예정)",
+            "en": "Shanghai 5-star hotel (to be confirmed)"
+          },
+          "grade": "5성",
+          "area": {
+            "ko": "인민광장·난징루",
+            "en": "People's Square · Nanjing Road"
+          }
+        },
+        "move": "청두 → 상하이 (국내선)"
+      },
+      {
+        "n": 10,
+        "dow": {
+          "ko": "10일차",
+          "en": "Day 10"
+        },
+        "title": {
+          "ko": "예원 · 푸둥 · 와이탄 야경",
+          "en": "Yu Garden · Pudong · the Bund at night"
+        },
+        "sub": {
+          "ko": "명나라 정원에서 시작해 118층 전망대, 마지막은 황푸강 야경.",
+          "en": "A Ming garden, a 118th-floor deck and a night on the Huangpu."
+        },
+        "blocks": [
+          {
+            "t": "07:40",
+            "text": {
+              "ko": "호텔 조식 (뷔페)",
+              "en": "Hotel breakfast (buffet)"
+            }
+          },
+          {
+            "t": "09:00",
+            "text": {
+              "ko": "예원(豫園)과 성황묘 — 명나라 정원과 상점가",
+              "en": "Yu Garden and Chenghuang Miao — a Ming garden and market lanes"
+            }
+          },
+          {
+            "t": "12:20",
+            "text": {
+              "ko": "중식 — 상하이 딤섬(샤오롱바오)",
+              "en": "Lunch — Shanghai dumplings"
+            }
+          },
+          {
+            "t": "14:00",
+            "text": {
+              "ko": "난징루 · 인민광장",
+              "en": "Nanjing Road and People's Square"
+            }
+          },
+          {
+            "t": "16:00",
+            "text": {
+              "ko": "상하이타워 118층 전망대 — 546m",
+              "en": "Shanghai Tower 118th floor — 546 m"
+            }
+          },
+          {
+            "t": "18:30",
+            "text": {
+              "ko": "석식 — 상하이 요리",
+              "en": "Dinner — Shanghai cooking"
+            }
+          },
+          {
+            "t": "20:00",
+            "text": {
+              "ko": "와이탄 야경 · 황푸강 유람선(약 50분)",
+              "en": "The Bund by night and a Huangpu cruise (about 50 min)"
+            }
+          },
+          {
+            "t": "21:40",
+            "text": {
+              "ko": "호텔 복귀",
+              "en": "Back to the hotel"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "호텔 뷔페",
+            "en": "Hotel buffet"
+          },
+          "l": {
+            "ko": "상하이 딤섬",
+            "en": "Shanghai dumplings"
+          },
+          "d": {
+            "ko": "상하이 요리",
+            "en": "Shanghai cooking"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "상하이 5성 호텔 (확정 예정)",
+            "en": "Shanghai 5-star hotel (to be confirmed)"
+          },
+          "grade": "5성",
+          "area": {
+            "ko": "인민광장·난징루",
+            "en": "People's Square · Nanjing Road"
+          }
+        }
+      },
+      {
+        "n": 11,
+        "dow": {
+          "ko": "11일차",
+          "en": "Day 11"
+        },
+        "title": {
+          "ko": "주자자오 수향 · 상하이 자유",
+          "en": "Zhujiajiao water town · free Shanghai"
+        },
+        "sub": {
+          "ko": "배를 타고 수향 마을을 돌고, 오후에는 신톈디와 시내를 천천히.",
+          "en": "A boat through the water town, then an easy afternoon in Xintiandi and the city."
+        },
+        "blocks": [
+          {
+            "t": "07:40",
+            "text": {
+              "ko": "호텔 조식",
+              "en": "Hotel breakfast"
+            }
+          },
+          {
+            "t": "09:00",
+            "text": {
+              "ko": "주자자오(朱家角) 수향 마을 — 방생교 · 수로 보트",
+              "en": "Zhujiajiao water town — Fangsheng bridge and a canal boat"
+            }
+          },
+          {
+            "t": "12:30",
+            "text": {
+              "ko": "중식 — 수향 요리(자오바이위 · 생선 요리)",
+              "en": "Lunch — water-town cooking"
+            }
+          },
+          {
+            "t": "15:00",
+            "text": {
+              "ko": "상하이 복귀 · 신톈디 산책",
+              "en": "Back to Shanghai and a walk in Xintiandi"
+            }
+          },
+          {
+            "t": "16:30",
+            "text": {
+              "ko": "자유시간 — 쇼핑·카페 (가이드 상담)",
+              "en": "Free time for shopping and cafés, with guide advice"
+            }
+          },
+          {
+            "t": "18:30",
+            "text": {
+              "ko": "석식 — 상하이 해산물",
+              "en": "Dinner — Shanghai seafood"
+            }
+          },
+          {
+            "t": "20:00",
+            "text": {
+              "ko": "호텔 복귀 · 짐 정리",
+              "en": "Back to the hotel and pack"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "호텔 뷔페",
+            "en": "Hotel buffet"
+          },
+          "l": {
+            "ko": "수향 요리",
+            "en": "Water-town cooking"
+          },
+          "d": {
+            "ko": "상하이 해산물",
+            "en": "Shanghai seafood"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "상하이 5성 호텔 (확정 예정)",
+            "en": "Shanghai 5-star hotel (to be confirmed)"
+          },
+          "grade": "5성",
+          "area": {
+            "ko": "인민광장·난징루",
+            "en": "People's Square · Nanjing Road"
+          }
+        }
+      },
+      {
+        "n": 12,
+        "dow": {
+          "ko": "귀국일",
+          "en": "Return"
+        },
+        "title": {
+          "ko": "상하이 → 인천",
+          "en": "Shanghai → Incheon"
+        },
+        "sub": {
+          "ko": "푸둥공항으로 이동해 12일 여정을 닫습니다.",
+          "en": "To Pudong airport and home, closing twelve days."
+        },
+        "blocks": [
+          {
+            "t": "08:00",
+            "text": {
+              "ko": "호텔 조식",
+              "en": "Hotel breakfast"
+            }
+          },
+          {
+            "t": "09:30",
+            "text": {
+              "ko": "체크아웃 · 푸둥 국제공항 이동 (약 35km / 50분)",
+              "en": "Check out and transfer to Pudong airport (about 35 km / 50 min)"
+            }
+          },
+          {
+            "t": "10:40",
+            "text": {
+              "ko": "공항 도착 · 단체 수속 · 면세점",
+              "en": "Airport check-in and duty free"
+            }
+          },
+          {
+            "t": "오후",
+            "text": {
+              "ko": "상하이 출발 — 인천 도착 (편명·시각은 출발일 확정 시 안내)",
+              "en": "Afternoon departure, arriving Incheon (confirmed at booking)"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "호텔 뷔페",
+            "en": "Hotel buffet"
+          },
+          "l": "",
+          "d": ""
+        },
+        "move": "상하이 → 인천"
+      }
+    ],
+    "hotels": [
+      {
+        "name": {
+          "ko": "베이징 5성 호텔 (확정 예정)",
+          "en": "Beijing 5-star hotel (to be confirmed)"
+        },
+        "grade": "5성",
+        "area": {
+          "ko": "왕푸징·둥청 일대",
+          "en": "Wangfujing · Dongcheng"
+        },
+        "room": {
+          "ko": "2인 1실 트윈",
+          "en": "Twin, 2 per room"
+        },
+        "amen": [
+          "조식 뷔페",
+          "Wi-Fi",
+          "피트니스"
+        ],
+        "nights": 2
+      },
+      {
+        "name": {
+          "ko": "서안 5성 호텔 (확정 예정)",
+          "en": "Xi'an 5-star hotel (to be confirmed)"
+        },
+        "grade": "5성",
+        "area": {
+          "ko": "종루·성벽 인근",
+          "en": "Near the Bell Tower and city wall"
+        },
+        "room": {
+          "ko": "2인 1실 트윈",
+          "en": "Twin, 2 per room"
+        },
+        "amen": [
+          "조식 뷔페",
+          "Wi-Fi"
+        ],
+        "nights": 2
+      },
+      {
+        "name": {
+          "ko": "장자제 5성 호텔 (확정 예정)",
+          "en": "Zhangjiajie 5-star hotel (to be confirmed)"
+        },
+        "grade": "5성",
+        "area": {
+          "ko": "우링위안 입구",
+          "en": "Wulingyuan entrance"
+        },
+        "room": {
+          "ko": "2인 1실 트윈",
+          "en": "Twin, 2 per room"
+        },
+        "amen": [
+          "조식 뷔페",
+          "Wi-Fi"
+        ],
+        "nights": 2
+      },
+      {
+        "name": {
+          "ko": "청두 5성 호텔 (확정 예정)",
+          "en": "Chengdu 5-star hotel (to be confirmed)"
+        },
+        "grade": "5성",
+        "area": {
+          "ko": "춘시루·톈푸광장",
+          "en": "Chunxi Road · Tianfu Square"
+        },
+        "room": {
+          "ko": "2인 1실 트윈",
+          "en": "Twin, 2 per room"
+        },
+        "amen": [
+          "조식 뷔페",
+          "Wi-Fi",
+          "수영장"
+        ],
+        "nights": 2
+      },
+      {
+        "name": {
+          "ko": "상하이 5성 호텔 (확정 예정)",
+          "en": "Shanghai 5-star hotel (to be confirmed)"
+        },
+        "grade": "5성",
+        "area": {
+          "ko": "인민광장·난징루",
+          "en": "People's Square · Nanjing Road"
+        },
+        "room": {
+          "ko": "2인 1실 트윈",
+          "en": "Twin, 2 per room"
+        },
+        "amen": [
+          "조식 뷔페",
+          "Wi-Fi",
+          "피트니스"
+        ],
+        "nights": 3
+      }
+    ],
+    "meals": {
+      "special": [
+        {
+          "name": {
+            "ko": "베이징 카오야",
+            "en": "Peking duck"
+          },
+          "desc": {
+            "ko": "첫 저녁에 오르는 바삭한 오리구이와 전병",
+            "en": "Crisp roast duck with pancakes on the first evening"
+          }
+        },
+        {
+          "name": {
+            "ko": "시안 비앙비앙면 · 양러우파오모",
+            "en": "Xi'an biangbiang noodles and yangrou paomo"
+          },
+          "desc": {
+            "ko": "넓적한 면과 양고기 국물에 빵을 찢어 넣는 파오모",
+            "en": "Wide belt noodles and lamb broth with torn flatbread"
+          }
+        },
+        {
+          "name": {
+            "ko": "장자제 투자족 요리",
+            "en": "Zhangjiajie Tujia cooking"
+          },
+          "desc": {
+            "ko": "훈제 고기와 고구마 줄기, 산나물",
+            "en": "Smoked pork, sweet-potato stems and mountain greens"
+          }
+        },
+        {
+          "name": {
+            "ko": "사천 훠궈",
+            "en": "Sichuan hotpot"
+          },
+          "desc": {
+            "ko": "청두의 저녁, 마라 국물에 고기와 두부",
+            "en": "Chengdu's evening: meat and tofu in a ma-la broth"
+          }
+        },
+        {
+          "name": {
+            "ko": "상하이 샤오롱바오 · 해산물",
+            "en": "Shanghai dumplings and seafood"
+          },
+          "desc": {
+            "ko": "국물이 든 딤섬과 황푸강 저녁 식탁",
+            "en": "Soup dumplings and a Huangpu-side seafood dinner"
+          }
+        }
+      ],
+      "note": {
+        "ko": "식사는 일정표에 표기된 횟수만 제공됩니다. 국내선 구간에는 기내식이 없어 간식을 챙기시는 것이 좋습니다. 현지 사정으로 식당이 변경될 수 있습니다.",
+        "en": "Meals are provided as listed. Domestic flights on this route do not include meals, so bring snacks; restaurants may change locally."
+      }
+    },
+    "notes": [
+      {
+        "ko": "자금성은 월요일 휴관입니다. 출발일이 월요일과 겹치면 2일차와 3일차 일정을 맞바꿉니다.",
+        "en": "The Forbidden City closes on Mondays; if a departure falls on a Monday, days 2 and 3 are swapped."
+      },
+      {
+        "ko": "장자제 톈먼산은 산 위 기상에 따라 케이블카 운행이 중단될 수 있습니다. 이 경우 셔틀과 에스컬레이터로 대체합니다.",
+        "en": "Tianmen Mountain's cable car can stop in high wind; shuttles and the escalator are used instead."
+      },
+      {
+        "ko": "국내선 3구간은 위탁 수하물 20kg까지 포함이며 초과분은 별도입니다. 액체류는 기내 반입 규정을 확인하세요.",
+        "en": "The three domestic flights include 20 kg of checked baggage; excess is charged. Check the liquid rules for cabin bags."
+      },
+      {
+        "ko": "중국 입국 비자·무비자 조건은 국적과 시기에 따라 달라집니다. 출발 전 담당자가 확인해 드립니다.",
+        "en": "Visa or visa-free entry depends on nationality and timing; we confirm before departure."
+      },
+      {
+        "ko": "호텔은 등급 기준으로 안내하며, 확정 호텔명은 출발 7일 전에 안내드립니다.",
+        "en": "Hotels are shown by grade; the confirmed hotel is advised 7 days before departure."
+      }
+    ]
+  },
+  /* ======================================================================
+     3. 베트남 종단 전국일주 8일 — 하노이·하롱베이·다낭·호이안·달랏·호치민 (6박 8일)
+     ====================================================================== */
+  'MTA-OB-VNALL': {
+    "hotelGrade": {
+      "ko": "4~5성 (하롱베이 크루즈 1박)",
+      "en": "4–5 star (one night on a Halong cruise)"
+    },
+    "flight": [
+      {
+        "no": "",
+        "dep": "",
+        "arr": "",
+        "from": {
+          "ko": "인천",
+          "en": "Incheon"
+        },
+        "to": {
+          "ko": "하노이",
+          "en": "Hanoi"
+        },
+        "days": {
+          "ko": "직항",
+          "en": "nonstop"
+        },
+        "note": {
+          "ko": "편명·시각은 출발일 확정 시 안내",
+          "en": "Flight number and time confirmed at booking"
+        }
+      },
+      {
+        "no": "",
+        "dep": "",
+        "arr": "",
+        "from": {
+          "ko": "호치민",
+          "en": "Ho Chi Minh City"
+        },
+        "to": {
+          "ko": "인천",
+          "en": "Incheon"
+        },
+        "days": {
+          "ko": "심야 출발",
+          "en": "late night"
+        },
+        "note": {
+          "ko": "귀국편은 심야 출발 — 마지막 날 저녁까지 일정",
+          "en": "The return is a late-night flight, so the last day runs until evening"
+        }
+      }
+    ],
+    "points": [
+      {
+        "ko": "하롱베이 크루즈 1박 — 석회암 섬과 동굴, 선상 석식",
+        "en": "One night on a Halong Bay cruise — limestone islands, caves and dinner on deck"
+      },
+      {
+        "ko": "호이안 등불 골목과 야시장",
+        "en": "Hoi An's lantern lanes and night market"
+      },
+      {
+        "ko": "바나힐 황금다리 · 오행산 · 미케 해변",
+        "en": "The Golden Bridge at Ba Na Hills, Marble Mountains and My Khe beach"
+      },
+      {
+        "ko": "달랏 고원 — 쑤언흐엉호 · 크레이지하우스 · 다딴라 폭포",
+        "en": "Da Lat's plateau — Xuan Huong lake, the Crazy House and Datanla falls"
+      },
+      {
+        "ko": "꾸찌 터널과 사이공강 야경",
+        "en": "The Cu Chi tunnels and the Saigon river by night"
+      },
+      {
+        "ko": "국내선 3구간으로 북부–중부–고원–남부 종단",
+        "en": "North, centre, highlands and south joined by three domestic flights"
+      }
+    ],
+    "days": [
+      {
+        "n": 1,
+        "dow": {
+          "ko": "출발일",
+          "en": "Dep"
+        },
+        "title": {
+          "ko": "인천 → 하노이 · 36거리의 첫 밤",
+          "en": "Incheon → Hanoi · first night in the 36 streets"
+        },
+        "sub": {
+          "ko": "저녁에 하노이에 닿아 호안끼엠호수를 한 바퀴 돌고 쩌 한 그릇으로 첫 끼를 먹습니다.",
+          "en": "Land in Hanoi by evening, walk Hoan Kiem lake and take a first bowl of pho."
+        },
+        "blocks": [
+          {
+            "t": "13:00",
+            "text": {
+              "ko": "인천국제공항 제1여객터미널 집결 · 단체 수속 · 인솔자 미팅",
+              "en": "Meet at Incheon Terminal 1 for group check-in and the tour-leader briefing"
+            }
+          },
+          {
+            "t": "오후",
+            "text": {
+              "ko": "인천 출발 — 하노이까지 약 5시간 (편명·시각은 출발일 확정 시 안내)",
+              "en": "Afternoon departure for Hanoi, about 5 hours (confirmed at booking)"
+            }
+          },
+          {
+            "t": "저녁",
+            "text": {
+              "ko": "하노이 노이바이 국제공항 도착 · 입국 수속 · 가이드 미팅",
+              "en": "Arrive Noi Bai, immigration, meet the guide"
+            }
+          },
+          {
+            "t": "19:20",
+            "text": {
+              "ko": "전용차량으로 시내 이동 — 약 30km / 45분",
+              "en": "Private coach into the city — about 30 km / 45 min"
+            }
+          },
+          {
+            "t": "20:10",
+            "text": {
+              "ko": "석식 — 쩌(쌀국수) · 넴(튀김춘권)",
+              "en": "Dinner — pho and nem"
+            }
+          },
+          {
+            "t": "21:20",
+            "text": {
+              "ko": "호안끼엠호수 · 36거리 야간 산책 후 호텔 체크인",
+              "en": "Hoan Kiem lake and the 36 streets by night, then hotel check-in"
+            }
+          }
+        ],
+        "meals": {
+          "b": "",
+          "l": "",
+          "d": {
+            "ko": "쩌 · 넴",
+            "en": "Pho and nem"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "하노이 5성 호텔 (확정 예정)",
+            "en": "Hanoi 5-star hotel (to be confirmed)"
+          },
+          "grade": "5성",
+          "area": {
+            "ko": "호안끼엠호수 인근",
+            "en": "Near Hoan Kiem lake"
+          }
+        }
+      },
+      {
+        "n": 2,
+        "dow": {
+          "ko": "2일차",
+          "en": "Day 2"
+        },
+        "title": {
+          "ko": "하노이 → 하롱베이 크루즈",
+          "en": "Hanoi → Halong Bay cruise"
+        },
+        "sub": {
+          "ko": "두 시간 반이면 하롱베이입니다. 배에 오르면 석회암 섬 사이로 저녁까지 흘러갑니다.",
+          "en": "Two and a half hours to Halong Bay; once aboard, the evening drifts between limestone islands."
+        },
+        "blocks": [
+          {
+            "t": "07:30",
+            "text": {
+              "ko": "호텔 조식 (뷔페)",
+              "en": "Hotel breakfast (buffet)"
+            }
+          },
+          {
+            "t": "08:00",
+            "text": {
+              "ko": "하롱베이로 이동 — 약 160km / 2시간 30분",
+              "en": "Drive to Halong Bay — about 160 km / 2 h 30 min"
+            }
+          },
+          {
+            "t": "11:30",
+            "text": {
+              "ko": "크루즈 승선 · 선실 배정 · 중식(해산물)",
+              "en": "Board the cruise, cabin check-in, seafood lunch"
+            }
+          },
+          {
+            "t": "14:00",
+            "text": {
+              "ko": "석회암 섬 유람 — 동굴 탐방 · 카약 · 선상 선셋",
+              "en": "Limestone islands, cave visit, kayaking and sunset on deck"
+            }
+          },
+          {
+            "t": "17:30",
+            "text": {
+              "ko": "선상 석식 · 야경 · 조용한 밤",
+              "en": "Dinner on board and a quiet night at anchor"
+            }
+          },
+          {
+            "t": "",
+            "text": {
+              "ko": "선박 1박 (2인 1실 캐빈)",
+              "en": "One night aboard (twin cabin)"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "호텔 뷔페",
+            "en": "Hotel buffet"
+          },
+          "l": {
+            "ko": "해산물 중식",
+            "en": "Seafood lunch"
+          },
+          "d": {
+            "ko": "선상 석식",
+            "en": "Dinner on board"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "하롱베이 크루즈 (확정 예정)",
+            "en": "Halong Bay cruise (to be confirmed)"
+          },
+          "grade": "4성급 크루즈",
+          "area": {
+            "ko": "하롱베이 선상",
+            "en": "On Halong Bay"
+          }
+        }
+      },
+      {
+        "n": 3,
+        "dow": {
+          "ko": "3일차",
+          "en": "Day 3"
+        },
+        "title": {
+          "ko": "하롱베이 → 다낭 · 호이안",
+          "en": "Halong Bay → Da Nang · Hoi An"
+        },
+        "sub": {
+          "ko": "아침 물 위에서 태극권을 하고 하선, 오후 비행으로 중부에 내려 호이안 등불 골목으로 갑니다.",
+          "en": "Tai chi on the water, then ashore and a flight to the centre for Hoi An's lantern lanes."
+        },
+        "blocks": [
+          {
+            "t": "06:30",
+            "text": {
+              "ko": "선상 태극권 · 카약 (선택)",
+              "en": "Tai chi on deck and optional kayaking"
+            }
+          },
+          {
+            "t": "07:30",
+            "text": {
+              "ko": "선상 조식",
+              "en": "Breakfast on board"
+            }
+          },
+          {
+            "t": "09:30",
+            "text": {
+              "ko": "하선 · 하노이 공항으로 이동 — 약 3시간",
+              "en": "Disembark and drive to Hanoi airport — about 3 h"
+            }
+          },
+          {
+            "t": "15:30",
+            "text": {
+              "ko": "국내선 하노이 → 다낭 (약 1시간 20분)",
+              "en": "Flight Hanoi → Da Nang (about 1 h 20 min)"
+            }
+          },
+          {
+            "t": "17:30",
+            "text": {
+              "ko": "호이안 이동 — 약 30km / 40분",
+              "en": "Transfer to Hoi An — about 30 km / 40 min"
+            }
+          },
+          {
+            "t": "19:00",
+            "text": {
+              "ko": "호이안 등불 골목 · 야시장 · 석식",
+              "en": "Hoi An lantern lanes, night market and dinner"
+            }
+          },
+          {
+            "t": "21:00",
+            "text": {
+              "ko": "호텔 체크인 (호이안)",
+              "en": "Hotel check-in in Hoi An"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상 조식",
+            "en": "Breakfast on board"
+          },
+          "l": {
+            "ko": "공항 이동 중 식사",
+            "en": "Meal en route to the airport"
+          },
+          "d": {
+            "ko": "호이안 향토식",
+            "en": "Hoi An local"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "호이안 4성 호텔 (확정 예정)",
+            "en": "Hoi An 4-star hotel (to be confirmed)"
+          },
+          "grade": "4성",
+          "area": {
+            "ko": "호이안 구시가",
+            "en": "Hoi An old town"
+          }
+        },
+        "move": "하노이 → 다낭 (국내선)"
+      },
+      {
+        "n": 4,
+        "dow": {
+          "ko": "4일차",
+          "en": "Day 4"
+        },
+        "title": {
+          "ko": "바나힐 황금다리 · 다낭",
+          "en": "Ba Na Hills · the Golden Bridge · Da Nang"
+        },
+        "sub": {
+          "ko": "케이블카로 1,487m 산 위에 올라 황금다리를 걷고, 오후에는 오행산과 미케 해변.",
+          "en": "Cable car to the Golden Bridge at 1,487 m, then the Marble Mountains and My Khe beach."
+        },
+        "blocks": [
+          {
+            "t": "07:40",
+            "text": {
+              "ko": "호텔 조식",
+              "en": "Hotel breakfast"
+            }
+          },
+          {
+            "t": "08:30",
+            "text": {
+              "ko": "바나힐 — 케이블카 · 황금다리 · 프렌치 빌리지",
+              "en": "Ba Na Hills — cable car, Golden Bridge and French Village"
+            }
+          },
+          {
+            "t": "12:00",
+            "text": {
+              "ko": "중식 — 바나힐 뷔페",
+              "en": "Lunch — Ba Na buffet"
+            }
+          },
+          {
+            "t": "14:30",
+            "text": {
+              "ko": "오행산(응우하인선) · 응우옌 사원",
+              "en": "Marble Mountains and Linh Ung pagoda"
+            }
+          },
+          {
+            "t": "16:40",
+            "text": {
+              "ko": "미케 해변 산책",
+              "en": "My Khe beach walk"
+            }
+          },
+          {
+            "t": "18:30",
+            "text": {
+              "ko": "석식 — 미꽝 · 반쎄오",
+              "en": "Dinner — mi quang and banh xeo"
+            }
+          },
+          {
+            "t": "20:00",
+            "text": {
+              "ko": "호텔 체크인 (다낭)",
+              "en": "Hotel check-in in Da Nang"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "호텔 뷔페",
+            "en": "Hotel buffet"
+          },
+          "l": {
+            "ko": "바나힐 뷔페",
+            "en": "Ba Na buffet"
+          },
+          "d": {
+            "ko": "미꽝 · 반쎄오",
+            "en": "Mi quang and banh xeo"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "다낭 5성 호텔 (확정 예정)",
+            "en": "Da Nang 5-star hotel (to be confirmed)"
+          },
+          "grade": "5성",
+          "area": {
+            "ko": "미케 해변",
+            "en": "My Khe beach"
+          }
+        }
+      },
+      {
+        "n": 5,
+        "dow": {
+          "ko": "5일차",
+          "en": "Day 5"
+        },
+        "title": {
+          "ko": "다낭 → 달랏 고원",
+          "en": "Da Nang → the Da Lat plateau"
+        },
+        "sub": {
+          "ko": "한 시간 비행으로 기후가 달라집니다. 소나무 고원의 호수와 폭포, 프랑스식 성당.",
+          "en": "An hour's flight changes the climate: a pine plateau of lakes, waterfalls and a French cathedral."
+        },
+        "blocks": [
+          {
+            "t": "07:30",
+            "text": {
+              "ko": "호텔 조식 · 다낭공항 이동",
+              "en": "Breakfast and transfer to Da Nang airport"
+            }
+          },
+          {
+            "t": "09:40",
+            "text": {
+              "ko": "국내선 다낭 → 달랏 (약 1시간 10분)",
+              "en": "Flight Da Nang → Da Lat (about 1 h 10 min)"
+            }
+          },
+          {
+            "t": "11:30",
+            "text": {
+              "ko": "중식 — 달랏 향토식",
+              "en": "Lunch — Da Lat local"
+            }
+          },
+          {
+            "t": "13:00",
+            "text": {
+              "ko": "쑤언흐엉호수 · 크레이지하우스",
+              "en": "Xuan Huong lake and the Crazy House"
+            }
+          },
+          {
+            "t": "15:40",
+            "text": {
+              "ko": "다딴라 폭포 — 알파인 코스터 선택",
+              "en": "Datanla falls, with an optional alpine coaster"
+            }
+          },
+          {
+            "t": "17:30",
+            "text": {
+              "ko": "달랏 대성당 · 달랏 시장",
+              "en": "Da Lat cathedral and market"
+            }
+          },
+          {
+            "t": "19:00",
+            "text": {
+              "ko": "석식 — 고원 채소 요리 · 와인",
+              "en": "Dinner — highland vegetables and wine"
+            }
+          },
+          {
+            "t": "20:20",
+            "text": {
+              "ko": "호텔 체크인 (달랏)",
+              "en": "Hotel check-in in Da Lat"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "호텔 뷔페",
+            "en": "Hotel buffet"
+          },
+          "l": {
+            "ko": "달랏 향토식",
+            "en": "Da Lat local"
+          },
+          "d": {
+            "ko": "고원 채소 요리",
+            "en": "Highland vegetables"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "달랏 4성 호텔 (확정 예정)",
+            "en": "Da Lat 4-star hotel (to be confirmed)"
+          },
+          "grade": "4성",
+          "area": {
+            "ko": "쑤언흐엉호수 인근",
+            "en": "Near Xuan Huong lake"
+          }
+        },
+        "move": "다낭 → 달랏 (국내선)"
+      },
+      {
+        "n": 6,
+        "dow": {
+          "ko": "6일차",
+          "en": "Day 6"
+        },
+        "title": {
+          "ko": "달랏 → 호치민",
+          "en": "Da Lat → Ho Chi Minh City"
+        },
+        "sub": {
+          "ko": "오전에 랑비앙산 전망을 보고, 오후 비행으로 남부의 도시 호치민에 내려갑니다.",
+          "en": "The Lang Biang view in the morning, then an afternoon flight to the southern metropolis."
+        },
+        "blocks": [
+          {
+            "t": "07:40",
+            "text": {
+              "ko": "호텔 조식",
+              "en": "Hotel breakfast"
+            }
+          },
+          {
+            "t": "08:40",
+            "text": {
+              "ko": "랑비앙산 전망대 · 티엔다오 사원",
+              "en": "Lang Biang viewpoint and Thien Dao temple"
+            }
+          },
+          {
+            "t": "11:40",
+            "text": {
+              "ko": "중식 — 달랏 쌀국수",
+              "en": "Lunch — Da Lat noodles"
+            }
+          },
+          {
+            "t": "13:30",
+            "text": {
+              "ko": "리엔크엉공항 이동 · 수속",
+              "en": "Transfer to Lien Khuong airport"
+            }
+          },
+          {
+            "t": "15:00",
+            "text": {
+              "ko": "국내선 달랏 → 호치민 (약 1시간)",
+              "en": "Flight Da Lat → Ho Chi Minh City (about 1 h)"
+            }
+          },
+          {
+            "t": "17:00",
+            "text": {
+              "ko": "노트르담 대성당 · 중앙우체국 · 동커이 거리",
+              "en": "Notre-Dame cathedral, the Central Post Office and Dong Khoi street"
+            }
+          },
+          {
+            "t": "19:00",
+            "text": {
+              "ko": "석식 — 남부 향토식",
+              "en": "Dinner — southern cooking"
+            }
+          },
+          {
+            "t": "20:30",
+            "text": {
+              "ko": "호텔 체크인 (호치민)",
+              "en": "Hotel check-in in Ho Chi Minh City"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "호텔 뷔페",
+            "en": "Hotel buffet"
+          },
+          "l": {
+            "ko": "달랏 쌀국수",
+            "en": "Da Lat noodles"
+          },
+          "d": {
+            "ko": "남부 향토식",
+            "en": "Southern cooking"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "호치민 5성 호텔 (확정 예정)",
+            "en": "Ho Chi Minh City 5-star hotel (to be confirmed)"
+          },
+          "grade": "5성",
+          "area": {
+            "ko": "1군 동커이·벤탄시장",
+            "en": "District 1, Dong Khoi"
+          }
+        },
+        "move": "달랏 → 호치민 (국내선)"
+      },
+      {
+        "n": 7,
+        "dow": {
+          "ko": "7일차",
+          "en": "Day 7"
+        },
+        "title": {
+          "ko": "꾸찌 터널 · 호치민 시내 · 심야 출발",
+          "en": "Cu Chi tunnels · Ho Chi Minh City · late-night flight"
+        },
+        "sub": {
+          "ko": "오전 꾸찌 터널, 오후 시내 유적과 시장. 저녁 사이공강 야경을 보고 공항으로 갑니다.",
+          "en": "Cu Chi in the morning, the city's landmarks and market after lunch, the Saigon river at night and then the airport."
+        },
+        "blocks": [
+          {
+            "t": "07:30",
+            "text": {
+              "ko": "호텔 조식",
+              "en": "Hotel breakfast"
+            }
+          },
+          {
+            "t": "08:30",
+            "text": {
+              "ko": "꾸찌 터널 — 약 70km / 1시간 30분",
+              "en": "Cu Chi tunnels — about 70 km / 1 h 30 min"
+            }
+          },
+          {
+            "t": "12:30",
+            "text": {
+              "ko": "중식 — 꾸찌 향토식",
+              "en": "Lunch — Cu Chi local"
+            }
+          },
+          {
+            "t": "14:30",
+            "text": {
+              "ko": "통일궁 · 전쟁기념관",
+              "en": "Reunification Palace and the War Remnants Museum"
+            }
+          },
+          {
+            "t": "16:40",
+            "text": {
+              "ko": "벤탄시장 — 커피·건과·기념품",
+              "en": "Ben Thanh market — coffee, dried fruit and gifts"
+            }
+          },
+          {
+            "t": "18:30",
+            "text": {
+              "ko": "석식 — 분짜 · 반쎄오",
+              "en": "Dinner — bun cha and banh xeo"
+            }
+          },
+          {
+            "t": "21:00",
+            "text": {
+              "ko": "사이공강 야경 · 랜드마크81 전망",
+              "en": "The Saigon river at night and the Landmark 81 skyline"
+            }
+          },
+          {
+            "t": "23:50",
+            "text": {
+              "ko": "떤선녓공항 이동 · 심야편 출발",
+              "en": "Transfer to Tan Son Nhat airport for the late-night flight"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "호텔 뷔페",
+            "en": "Hotel buffet"
+          },
+          "l": {
+            "ko": "꾸찌 향토식",
+            "en": "Cu Chi local"
+          },
+          "d": {
+            "ko": "분짜 · 반쎄오",
+            "en": "Bun cha and banh xeo"
+          }
+        },
+        "move": "호치민 → 인천 (심야편)"
+      },
+      {
+        "n": 8,
+        "dow": {
+          "ko": "귀국일",
+          "en": "Return"
+        },
+        "title": {
+          "ko": "인천 도착",
+          "en": "Arrive Incheon"
+        },
+        "sub": {
+          "ko": "새벽에 인천에 닿아 8일 종단 일주를 마칩니다.",
+          "en": "A dawn landing in Incheon closes the eight-day run."
+        },
+        "blocks": [
+          {
+            "t": "07:00",
+            "text": {
+              "ko": "인천국제공항 도착 · 입국 수속 · 해산",
+              "en": "Arrive Incheon, immigration and the tour ends"
+            }
+          }
+        ],
+        "meals": {
+          "b": "",
+          "l": "",
+          "d": ""
+        },
+        "move": "인천 도착"
+      }
+    ],
+    "hotels": [
+      {
+        "name": {
+          "ko": "하노이 5성 호텔 (확정 예정)",
+          "en": "Hanoi 5-star hotel (to be confirmed)"
+        },
+        "grade": "5성",
+        "area": {
+          "ko": "호안끼엠호수 인근",
+          "en": "Near Hoan Kiem lake"
+        },
+        "room": {
+          "ko": "2인 1실 트윈",
+          "en": "Twin, 2 per room"
+        },
+        "amen": [
+          "조식 뷔페",
+          "Wi-Fi",
+          "수영장"
+        ],
+        "nights": 1
+      },
+      {
+        "name": {
+          "ko": "하롱베이 크루즈 (확정 예정)",
+          "en": "Halong Bay cruise (to be confirmed)"
+        },
+        "grade": "4성급 크루즈",
+        "area": {
+          "ko": "하롱베이 선상",
+          "en": "On Halong Bay"
+        },
+        "room": {
+          "ko": "2인 1실 캐빈",
+          "en": "Twin cabin"
+        },
+        "amen": [
+          "전 식사",
+          "카약",
+          "선상 태극권"
+        ],
+        "nights": 1
+      },
+      {
+        "name": {
+          "ko": "호이안 4성 호텔 (확정 예정)",
+          "en": "Hoi An 4-star hotel (to be confirmed)"
+        },
+        "grade": "4성",
+        "area": {
+          "ko": "호이안 구시가",
+          "en": "Hoi An old town"
+        },
+        "room": {
+          "ko": "2인 1실 트윈",
+          "en": "Twin, 2 per room"
+        },
+        "amen": [
+          "조식",
+          "Wi-Fi",
+          "수영장"
+        ],
+        "nights": 1
+      },
+      {
+        "name": {
+          "ko": "다낭 5성 호텔 (확정 예정)",
+          "en": "Da Nang 5-star hotel (to be confirmed)"
+        },
+        "grade": "5성",
+        "area": {
+          "ko": "미케 해변",
+          "en": "My Khe beach"
+        },
+        "room": {
+          "ko": "2인 1실 트윈",
+          "en": "Twin, 2 per room"
+        },
+        "amen": [
+          "조식 뷔페",
+          "Wi-Fi",
+          "수영장"
+        ],
+        "nights": 1
+      },
+      {
+        "name": {
+          "ko": "달랏 4성 호텔 (확정 예정)",
+          "en": "Da Lat 4-star hotel (to be confirmed)"
+        },
+        "grade": "4성",
+        "area": {
+          "ko": "쑤언흐엉호수 인근",
+          "en": "Near Xuan Huong lake"
+        },
+        "room": {
+          "ko": "2인 1실 트윈",
+          "en": "Twin, 2 per room"
+        },
+        "amen": [
+          "조식",
+          "Wi-Fi"
+        ],
+        "nights": 1
+      },
+      {
+        "name": {
+          "ko": "호치민 5성 호텔 (확정 예정)",
+          "en": "Ho Chi Minh City 5-star hotel (to be confirmed)"
+        },
+        "grade": "5성",
+        "area": {
+          "ko": "1군 동커이·벤탄시장",
+          "en": "District 1, Dong Khoi"
+        },
+        "room": {
+          "ko": "2인 1실 트윈",
+          "en": "Twin, 2 per room"
+        },
+        "amen": [
+          "조식 뷔페",
+          "Wi-Fi",
+          "피트니스"
+        ],
+        "nights": 1
+      }
+    ],
+    "meals": {
+      "special": [
+        {
+          "name": {
+            "ko": "하노이 쩌 · 넴",
+            "en": "Hanoi pho and nem"
+          },
+          "desc": {
+            "ko": "첫 저녁의 소고기 쌀국수와 튀김 춘권",
+            "en": "Beef noodle soup and fried spring rolls on the first evening"
+          }
+        },
+        {
+          "name": {
+            "ko": "하롱베이 해산물",
+            "en": "Halong Bay seafood"
+          },
+          "desc": {
+            "ko": "선상에서 오르는 새우·게·조개 요리",
+            "en": "Prawn, crab and shellfish served on deck"
+          }
+        },
+        {
+          "name": {
+            "ko": "호이안 미꽝 · 반쎄오",
+            "en": "Hoi An mi quang and banh xeo"
+          },
+          "desc": {
+            "ko": "강황 국수와 바삭한 베트남 부침개",
+            "en": "Turmeric noodles and crisp Vietnamese pancakes"
+          }
+        },
+        {
+          "name": {
+            "ko": "달랏 고원 채소 요리",
+            "en": "Da Lat highland vegetables"
+          },
+          "desc": {
+            "ko": "서늘한 고원에서 자란 채소와 현지 와인",
+            "en": "Vegetables grown on the cool plateau, with local wine"
+          }
+        },
+        {
+          "name": {
+            "ko": "호치민 분짜 · 반쎄오",
+            "en": "Ho Chi Minh bun cha and banh xeo"
+          },
+          "desc": {
+            "ko": "숯불 돼지고기와 국수, 마지막 저녁",
+            "en": "Grilled pork with noodles on the last evening"
+          }
+        }
+      ],
+      "note": {
+        "ko": "식사는 일정표에 표기된 횟수만 제공됩니다. 국내선 구간에는 기내식이 없어 간식을 챙기시는 것이 좋습니다. 현지 사정으로 식당이 변경될 수 있습니다.",
+        "en": "Meals are provided as listed. Domestic flights on this route do not include meals, so bring snacks; restaurants may change locally."
+      }
+    },
+    "notes": [
+      {
+        "ko": "귀국편은 호치민 23:50 전후 심야 출발입니다. 마지막 날 저녁까지 일정을 쓰고 공항으로 이동하므로, 8일차는 기내에서 보내는 밤 1박으로 계산합니다(6박 8일).",
+        "en": "The return is a late-night departure from Ho Chi Minh City around 23:50, so the last day runs until evening and the night is spent on board (6 nights, 8 days)."
+      },
+      {
+        "ko": "하롱베이 크루즈는 기상에 따라 항로가 바뀔 수 있습니다. 태풍·강풍으로 출항이 막히면 하롱 시내 호텔 + 당일 유람으로 대체합니다.",
+        "en": "Halong cruise routes change with weather; if sailing is stopped by storm or high wind, a Halong hotel with a day cruise is substituted."
+      },
+      {
+        "ko": "베트남 무비자 체류는 45일입니다(2026년 기준). 여권 만료 6개월 이상 남아 있어야 합니다.",
+        "en": "Visa-free stay in Vietnam is 45 days (2026); passports must have six months' validity."
+      },
+      {
+        "ko": "5~10월은 우기로 오후 소나기가 잦습니다. 우산과 얇은 방수 재킷을 챙기세요.",
+        "en": "May to October is the rainy season with frequent afternoon showers; bring an umbrella and a light rain jacket."
+      },
+      {
+        "ko": "호텔은 등급 기준으로 안내하며, 확정 호텔명은 출발 7일 전에 안내드립니다.",
+        "en": "Hotels are shown by grade; the confirmed hotel is advised 7 days before departure."
+      }
+    ]
+  },
+  /* ======================================================================
+     4. 한국 전국일주 7일 — 서울·강원·경주·부산·여수·전주·제주 (6박 7일 · 인바운드)
+     ====================================================================== */
+  'MTA-IB-KRALL': {
+    "hotelGrade": {
+      "ko": "4~5성 (지역별 최고 등급)",
+      "en": "4–5 star (best available in each region)"
+    },
+    "flight": [
+      {
+        "no": "",
+        "dep": "",
+        "arr": "",
+        "from": {
+          "ko": "광주",
+          "en": "Gwangju"
+        },
+        "to": {
+          "ko": "제주",
+          "en": "Jeju"
+        },
+        "days": {
+          "ko": "국내선",
+          "en": "domestic"
+        },
+        "note": {
+          "ko": "편명·시각은 출발일 확정 시 안내",
+          "en": "Flight number and time confirmed at booking"
+        }
+      },
+      {
+        "no": "",
+        "dep": "",
+        "arr": "",
+        "from": {
+          "ko": "제주",
+          "en": "Jeju"
+        },
+        "to": {
+          "ko": "김포",
+          "en": "Gimpo"
+        },
+        "days": {
+          "ko": "국내선",
+          "en": "domestic"
+        },
+        "note": {
+          "ko": "편명·시각은 출발일 확정 시 안내",
+          "en": "Flight number and time confirmed at booking"
+        }
+      }
+    ],
+    "points": [
+      {
+        "ko": "경복궁 · 북촌 한옥마을 · 남산 · 한강 야경",
+        "en": "Gyeongbokgung, Bukchon hanok village, Namsan and the Han River at night"
+      },
+      {
+        "ko": "설악산 권금성 케이블카와 동해안 7번 국도",
+        "en": "The Gwongeumseong cable car on Seorak and Route 7 down the east coast"
+      },
+      {
+        "ko": "경주 불국사·석굴암과 첨성대 야경",
+        "en": "Bulguksa, Seokguram and Cheomseongdae at night"
+      },
+      {
+        "ko": "부산 해동용궁사 · 감천문화마을 · 자갈치시장",
+        "en": "Haedong Yonggungsa, Gamcheon village and Jagalchi market in Busan"
+      },
+      {
+        "ko": "여수 오동도·향일암 · 전주 한옥마을",
+        "en": "Odongdo and Hyangiram in Yeosu, the hanok lanes of Jeonju"
+      },
+      {
+        "ko": "제주 성산일출봉 · 섭지코지",
+        "en": "Seongsan Ilchulbong and Seopjikoji on Jeju"
+      }
+    ],
+    "days": [
+      {
+        "n": 1,
+        "dow": {
+          "ko": "1일차",
+          "en": "Day 1"
+        },
+        "title": {
+          "ko": "인천공항 → 서울 · 고궁과 한강",
+          "en": "Incheon airport → Seoul · palaces and the Han River"
+        },
+        "sub": {
+          "ko": "공항에서 바로 경복궁으로. 조선의 법궁과 북촌 골목, 시장 점심, 남산과 한강 야경으로 서울의 하루를 채웁니다.",
+          "en": "Straight from the airport to Gyeongbokgung, then Bukchon lanes, a market lunch, Namsan and the Han River at night."
+        },
+        "blocks": [
+          {
+            "t": "09:00",
+            "text": {
+              "ko": "인천국제공항 도착층 미팅 · 전용차량 탑승 · 가이드 인사",
+              "en": "Meet at Incheon arrivals, board the private vehicle, guide introduction"
+            }
+          },
+          {
+            "t": "10:40",
+            "text": {
+              "ko": "경복궁 — 근정전·경회루, 수문장 교대식(시간 확인)",
+              "en": "Gyeongbokgung — Geunjeongjeon and Gyeonghoeru, royal guard change"
+            }
+          },
+          {
+            "t": "12:20",
+            "text": {
+              "ko": "광장시장 점심 — 빈대떡·마약김밥·육회",
+              "en": "Lunch at Gwangjang market — bindaetteok, gimbap and yukhoe"
+            }
+          },
+          {
+            "t": "13:40",
+            "text": {
+              "ko": "북촌 한옥마을 · 인사동",
+              "en": "Bukchon hanok village and Insadong"
+            }
+          },
+          {
+            "t": "16:00",
+            "text": {
+              "ko": "호텔 체크인 · 짐 정리 · 휴식",
+              "en": "Hotel check-in and rest"
+            }
+          },
+          {
+            "t": "17:40",
+            "text": {
+              "ko": "남산 N서울타워 전망대",
+              "en": "N Seoul Tower observatory"
+            }
+          },
+          {
+            "t": "19:20",
+            "text": {
+              "ko": "석식 — 한정식",
+              "en": "Dinner — hanjeongsik"
+            }
+          },
+          {
+            "t": "20:40",
+            "text": {
+              "ko": "한강 유람선 야간 코스 (약 50분)",
+              "en": "Han River night cruise (about 50 min)"
+            }
+          }
+        ],
+        "meals": {
+          "b": "",
+          "l": {
+            "ko": "광장시장",
+            "en": "Gwangjang market"
+          },
+          "d": {
+            "ko": "한정식",
+            "en": "Hanjeongsik"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "서울 5성 호텔 (확정 예정)",
+            "en": "Seoul 5-star hotel (to be confirmed)"
+          },
+          "grade": "5성",
+          "area": {
+            "ko": "명동·시청 일대",
+            "en": "Myeongdong · City Hall"
+          }
+        }
+      },
+      {
+        "n": 2,
+        "dow": {
+          "ko": "2일차",
+          "en": "Day 2"
+        },
+        "title": {
+          "ko": "서울 → 설악산",
+          "en": "Seoul → Seorak Mountain"
+        },
+        "sub": {
+          "ko": "두 시간 반이면 설악입니다. 신흥사 숲길과 권금성 케이블카, 속초 아바이마을.",
+          "en": "Two and a half hours to Seorak: the Sinheungsa forest path, the Gwongeumseong cable car and Sokcho's Abai village."
+        },
+        "blocks": [
+          {
+            "t": "07:30",
+            "text": {
+              "ko": "호텔 조식 (뷔페)",
+              "en": "Hotel breakfast (buffet)"
+            }
+          },
+          {
+            "t": "08:30",
+            "text": {
+              "ko": "설악으로 이동 — 약 190km / 2시간 30분 (남이섬 경유 선택)",
+              "en": "Drive to Seorak — about 190 km / 2 h 30 min, optional Nami Island stop"
+            }
+          },
+          {
+            "t": "11:40",
+            "text": {
+              "ko": "신흥사 · 권금성 케이블카",
+              "en": "Sinheungsa temple and the Gwongeumseong cable car"
+            }
+          },
+          {
+            "t": "13:20",
+            "text": {
+              "ko": "중식 — 속초 물회·오징어순대",
+              "en": "Lunch — Sokcho mulhoe and squid sausage"
+            }
+          },
+          {
+            "t": "15:00",
+            "text": {
+              "ko": "속초 아바이마을 · 영금정 해안",
+              "en": "Abai village and the Yeonggeumjeong shore"
+            }
+          },
+          {
+            "t": "17:00",
+            "text": {
+              "ko": "호텔 체크인 (설악) · 온천(선택)",
+              "en": "Hotel check-in in Seorak, optional hot spring"
+            }
+          },
+          {
+            "t": "18:40",
+            "text": {
+              "ko": "석식 — 강원 향토식",
+              "en": "Dinner — Gangwon cooking"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "호텔 뷔페",
+            "en": "Hotel buffet"
+          },
+          "l": {
+            "ko": "속초 물회",
+            "en": "Sokcho mulhoe"
+          },
+          "d": {
+            "ko": "강원 향토식",
+            "en": "Gangwon local"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "설악 5성 호텔 (확정 예정)",
+            "en": "Seorak 5-star hotel (to be confirmed)"
+          },
+          "grade": "5성",
+          "area": {
+            "ko": "설악동·소노문 인근",
+            "en": "Seorak-dong"
+          }
+        }
+      },
+      {
+        "n": 3,
+        "dow": {
+          "ko": "3일차",
+          "en": "Day 3"
+        },
+        "title": {
+          "ko": "강릉 → 경주 · 동해안 7번 국도",
+          "en": "Gangneung → Gyeongju · Route 7"
+        },
+        "sub": {
+          "ko": "경포대와 주문진 시장을 지나 7번 국도를 따라 남쪽으로. 저녁에는 경주 첨성대와 동궁과 월지.",
+          "en": "Gyeongpo and Jumunjin market, then south on Route 7 to Cheomseongdae and Donggung palace at night."
+        },
+        "blocks": [
+          {
+            "t": "07:30",
+            "text": {
+              "ko": "호텔 조식",
+              "en": "Hotel breakfast"
+            }
+          },
+          {
+            "t": "08:40",
+            "text": {
+              "ko": "경포대 · 경포호수 산책",
+              "en": "Gyeongpo pavilion and lake walk"
+            }
+          },
+          {
+            "t": "10:20",
+            "text": {
+              "ko": "주문진 수산시장 — 건어물과 커피거리",
+              "en": "Jumunjin fish market and the coffee street"
+            }
+          },
+          {
+            "t": "12:00",
+            "text": {
+              "ko": "중식 — 초당두부",
+              "en": "Lunch — soft tofu"
+            }
+          },
+          {
+            "t": "13:20",
+            "text": {
+              "ko": "7번 국도로 경주 이동 — 약 3시간",
+              "en": "Route 7 south to Gyeongju — about 3 h"
+            }
+          },
+          {
+            "t": "17:00",
+            "text": {
+              "ko": "호텔 체크인 (경주) · 휴식",
+              "en": "Hotel check-in in Gyeongju"
+            }
+          },
+          {
+            "t": "18:30",
+            "text": {
+              "ko": "석식 — 경주 한정식",
+              "en": "Dinner — Gyeongju hanjeongsik"
+            }
+          },
+          {
+            "t": "20:00",
+            "text": {
+              "ko": "첨성대 · 동궁과 월지 야경",
+              "en": "Cheomseongdae and Donggung palace at night"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "호텔 뷔페",
+            "en": "Hotel buffet"
+          },
+          "l": {
+            "ko": "초당두부",
+            "en": "Soft tofu"
+          },
+          "d": {
+            "ko": "경주 한정식",
+            "en": "Gyeongju hanjeongsik"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "경주 5성 호텔 (확정 예정)",
+            "en": "Gyeongju 5-star hotel (to be confirmed)"
+          },
+          "grade": "5성",
+          "area": {
+            "ko": "보문단지",
+            "en": "Bomun resort area"
+          }
+        }
+      },
+      {
+        "n": 4,
+        "dow": {
+          "ko": "4일차",
+          "en": "Day 4"
+        },
+        "title": {
+          "ko": "불국사 · 석굴암 → 부산",
+          "en": "Bulguksa · Seokguram → Busan"
+        },
+        "sub": {
+          "ko": "천년 고도의 두 사찰을 오전에, 오후에는 한옥 골목을 지나 부산 바다로.",
+          "en": "Two temples of the Silla capital in the morning, hanok lanes after lunch and then the sea at Busan."
+        },
+        "blocks": [
+          {
+            "t": "07:30",
+            "text": {
+              "ko": "호텔 조식",
+              "en": "Hotel breakfast"
+            }
+          },
+          {
+            "t": "08:30",
+            "text": {
+              "ko": "불국사 — 다보탑·석가탑·청운교",
+              "en": "Bulguksa — Dabotap and Seokgatap pagodas, Cheongungyo bridge"
+            }
+          },
+          {
+            "t": "11:00",
+            "text": {
+              "ko": "석굴암 — 토함산 본존불",
+              "en": "Seokguram — the Buddha on Toham mountain"
+            }
+          },
+          {
+            "t": "12:40",
+            "text": {
+              "ko": "중식 — 경주 쌈밥",
+              "en": "Lunch — Gyeongju ssambap"
+            }
+          },
+          {
+            "t": "14:00",
+            "text": {
+              "ko": "교촌 한옥마을 · 황리단길",
+              "en": "Gyochon hanok village and Hwangnidan-gil"
+            }
+          },
+          {
+            "t": "16:00",
+            "text": {
+              "ko": "부산 이동 — 약 1시간",
+              "en": "Drive to Busan — about 1 h"
+            }
+          },
+          {
+            "t": "17:20",
+            "text": {
+              "ko": "해운대 해변 · 광안대교 야경",
+              "en": "Haeundae beach and Gwangan bridge at night"
+            }
+          },
+          {
+            "t": "19:00",
+            "text": {
+              "ko": "석식 — 부산 해산물",
+              "en": "Dinner — Busan seafood"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "호텔 뷔페",
+            "en": "Hotel buffet"
+          },
+          "l": {
+            "ko": "경주 쌈밥",
+            "en": "Gyeongju ssambap"
+          },
+          "d": {
+            "ko": "부산 해산물",
+            "en": "Busan seafood"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "부산 5성 호텔 (확정 예정)",
+            "en": "Busan 5-star hotel (to be confirmed)"
+          },
+          "grade": "5성",
+          "area": {
+            "ko": "해운대",
+            "en": "Haeundae"
+          }
+        }
+      },
+      {
+        "n": 5,
+        "dow": {
+          "ko": "5일차",
+          "en": "Day 5"
+        },
+        "title": {
+          "ko": "부산 → 여수",
+          "en": "Busan → Yeosu"
+        },
+        "sub": {
+          "ko": "바닷가 절과 산비탈 마을, 자갈치 시장. 오후에는 남해안을 따라 여수로.",
+          "en": "A seaside temple, a hillside village and Jagalchi market, then along the south coast to Yeosu."
+        },
+        "blocks": [
+          {
+            "t": "07:30",
+            "text": {
+              "ko": "호텔 조식",
+              "en": "Hotel breakfast"
+            }
+          },
+          {
+            "t": "08:40",
+            "text": {
+              "ko": "해동용궁사 — 바다 위 사찰",
+              "en": "Haedong Yonggungsa — the temple above the sea"
+            }
+          },
+          {
+            "t": "10:20",
+            "text": {
+              "ko": "감천문화마을 — 산비탈 골목과 벽화",
+              "en": "Gamcheon culture village — hillside lanes and murals"
+            }
+          },
+          {
+            "t": "12:00",
+            "text": {
+              "ko": "자갈치시장 점심 — 회·조개구이",
+              "en": "Lunch at Jagalchi market — raw fish and grilled shellfish"
+            }
+          },
+          {
+            "t": "14:00",
+            "text": {
+              "ko": "여수 이동 — 약 2시간 30분",
+              "en": "Drive to Yeosu — about 2 h 30 min"
+            }
+          },
+          {
+            "t": "16:40",
+            "text": {
+              "ko": "오동도 — 동백섬 산책",
+              "en": "Odongdo — the camellia island walk"
+            }
+          },
+          {
+            "t": "18:40",
+            "text": {
+              "ko": "석식 — 여수 게장·서대회",
+              "en": "Dinner — Yeosu crab and beltfish"
+            }
+          },
+          {
+            "t": "20:00",
+            "text": {
+              "ko": "여수 밤바다 · 낭만포차 거리",
+              "en": "Yeosu night sea and the pocha street"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "호텔 뷔페",
+            "en": "Hotel buffet"
+          },
+          "l": {
+            "ko": "자갈치 회",
+            "en": "Jagalchi raw fish"
+          },
+          "d": {
+            "ko": "여수 게장",
+            "en": "Yeosu crab"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "여수 4성 호텔 (확정 예정)",
+            "en": "Yeosu 4-star hotel (to be confirmed)"
+          },
+          "grade": "4성",
+          "area": {
+            "ko": "여수 엑스포·오동도",
+            "en": "Expo · Odongdo"
+          }
+        }
+      },
+      {
+        "n": 6,
+        "dow": {
+          "ko": "6일차",
+          "en": "Day 6"
+        },
+        "title": {
+          "ko": "여수 → 전주 → 제주",
+          "en": "Yeosu → Jeonju → Jeju"
+        },
+        "sub": {
+          "ko": "향일암 일출 바다를 보고 전주 한옥마을에서 비빔밥 점심, 저녁에는 제주 동문시장.",
+          "en": "The sunrise sea at Hyangiram, bibimbap in Jeonju's hanok village and Jeju's Dongmun market by night."
+        },
+        "blocks": [
+          {
+            "t": "07:00",
+            "text": {
+              "ko": "호텔 조식",
+              "en": "Hotel breakfast"
+            }
+          },
+          {
+            "t": "08:00",
+            "text": {
+              "ko": "향일암 — 금오산 절벽 사찰",
+              "en": "Hyangiram — the cliff temple on Geumo mountain"
+            }
+          },
+          {
+            "t": "10:00",
+            "text": {
+              "ko": "전주 이동 — 약 2시간",
+              "en": "Drive to Jeonju — about 2 h"
+            }
+          },
+          {
+            "t": "12:20",
+            "text": {
+              "ko": "전주 한옥마을 · 경기전 · 비빔밥 점심",
+              "en": "Jeonju hanok village, Gyeonggijeon and bibimbap lunch"
+            }
+          },
+          {
+            "t": "14:40",
+            "text": {
+              "ko": "광주공항 이동 — 약 40분",
+              "en": "Transfer to Gwangju airport — about 40 min"
+            }
+          },
+          {
+            "t": "16:40",
+            "text": {
+              "ko": "국내선 광주 → 제주 (약 55분)",
+              "en": "Flight Gwangju → Jeju (about 55 min)"
+            }
+          },
+          {
+            "t": "18:20",
+            "text": {
+              "ko": "호텔 체크인 (제주) · 동문시장 야시장",
+              "en": "Hotel check-in in Jeju and Dongmun night market"
+            }
+          },
+          {
+            "t": "20:00",
+            "text": {
+              "ko": "석식 — 제주 흑돼지",
+              "en": "Dinner — Jeju black pork"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "호텔 조식",
+            "en": "Hotel breakfast"
+          },
+          "l": {
+            "ko": "전주 비빔밥",
+            "en": "Jeonju bibimbap"
+          },
+          "d": {
+            "ko": "제주 흑돼지",
+            "en": "Jeju black pork"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "제주 5성 호텔 (확정 예정)",
+            "en": "Jeju 5-star hotel (to be confirmed)"
+          },
+          "grade": "5성",
+          "area": {
+            "ko": "제주시·중문",
+            "en": "Jeju city · Jungmun"
+          }
+        },
+        "move": "광주 → 제주 (국내선)"
+      },
+      {
+        "n": 7,
+        "dow": {
+          "ko": "7일차",
+          "en": "Day 7"
+        },
+        "title": {
+          "ko": "제주 → 인천",
+          "en": "Jeju → Incheon"
+        },
+        "sub": {
+          "ko": "성산일출봉에 올라 화산섬을 보고, 섭지코지를 지나 김포로 돌아갑니다.",
+          "en": "Climb Seongsan Ilchulbong, cross Seopjikoji and fly back through Gimpo."
+        },
+        "blocks": [
+          {
+            "t": "07:30",
+            "text": {
+              "ko": "호텔 조식 · 체크아웃",
+              "en": "Hotel breakfast and check out"
+            }
+          },
+          {
+            "t": "08:40",
+            "text": {
+              "ko": "성산일출봉 — 분화구 등반(약 40분)",
+              "en": "Seongsan Ilchulbong — crater climb (about 40 min)"
+            }
+          },
+          {
+            "t": "11:00",
+            "text": {
+              "ko": "섭지코지 · 성산 해안도로",
+              "en": "Seopjikoji and the Seongsan coast road"
+            }
+          },
+          {
+            "t": "12:30",
+            "text": {
+              "ko": "중식 — 제주 해물뚝배기",
+              "en": "Lunch — Jeju seafood pot"
+            }
+          },
+          {
+            "t": "14:20",
+            "text": {
+              "ko": "제주공항 이동 · 수속",
+              "en": "Transfer to Jeju airport"
+            }
+          },
+          {
+            "t": "16:20",
+            "text": {
+              "ko": "국내선 제주 → 김포 (약 1시간)",
+              "en": "Flight Jeju → Gimpo (about 1 h)"
+            }
+          },
+          {
+            "t": "18:00",
+            "text": {
+              "ko": "김포공항 → 인천공항 이동 · 해산 (출국편 연결)",
+              "en": "Gimpo to Incheon airport and the tour ends, with onward flight connection"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "호텔 뷔페",
+            "en": "Hotel buffet"
+          },
+          "l": {
+            "ko": "제주 해물뚝배기",
+            "en": "Jeju seafood pot"
+          },
+          "d": ""
+        },
+        "move": "제주 → 김포 (국내선)"
+      }
+    ],
+    "hotels": [
+      {
+        "name": {
+          "ko": "서울 5성 호텔 (확정 예정)",
+          "en": "Seoul 5-star hotel (to be confirmed)"
+        },
+        "grade": "5성",
+        "area": {
+          "ko": "명동·시청 일대",
+          "en": "Myeongdong · City Hall"
+        },
+        "room": {
+          "ko": "2인 1실 트윈",
+          "en": "Twin, 2 per room"
+        },
+        "amen": [
+          "조식 뷔페",
+          "Wi-Fi",
+          "피트니스"
+        ],
+        "nights": 1
+      },
+      {
+        "name": {
+          "ko": "설악 5성 호텔 (확정 예정)",
+          "en": "Seorak 5-star hotel (to be confirmed)"
+        },
+        "grade": "5성",
+        "area": {
+          "ko": "설악동",
+          "en": "Seorak-dong"
+        },
+        "room": {
+          "ko": "2인 1실 트윈",
+          "en": "Twin, 2 per room"
+        },
+        "amen": [
+          "조식",
+          "온천",
+          "Wi-Fi"
+        ],
+        "nights": 1
+      },
+      {
+        "name": {
+          "ko": "경주 5성 호텔 (확정 예정)",
+          "en": "Gyeongju 5-star hotel (to be confirmed)"
+        },
+        "grade": "5성",
+        "area": {
+          "ko": "보문단지",
+          "en": "Bomun resort area"
+        },
+        "room": {
+          "ko": "2인 1실 트윈",
+          "en": "Twin, 2 per room"
+        },
+        "amen": [
+          "조식 뷔페",
+          "Wi-Fi"
+        ],
+        "nights": 1
+      },
+      {
+        "name": {
+          "ko": "부산 5성 호텔 (확정 예정)",
+          "en": "Busan 5-star hotel (to be confirmed)"
+        },
+        "grade": "5성",
+        "area": {
+          "ko": "해운대",
+          "en": "Haeundae"
+        },
+        "room": {
+          "ko": "2인 1실 트윈",
+          "en": "Twin, 2 per room"
+        },
+        "amen": [
+          "조식 뷔페",
+          "Wi-Fi",
+          "피트니스"
+        ],
+        "nights": 1
+      },
+      {
+        "name": {
+          "ko": "여수 4성 호텔 (확정 예정)",
+          "en": "Yeosu 4-star hotel (to be confirmed)"
+        },
+        "grade": "4성",
+        "area": {
+          "ko": "여수 엑스포·오동도",
+          "en": "Expo · Odongdo"
+        },
+        "room": {
+          "ko": "2인 1실 트윈",
+          "en": "Twin, 2 per room"
+        },
+        "amen": [
+          "조식",
+          "Wi-Fi"
+        ],
+        "nights": 1
+      },
+      {
+        "name": {
+          "ko": "제주 5성 호텔 (확정 예정)",
+          "en": "Jeju 5-star hotel (to be confirmed)"
+        },
+        "grade": "5성",
+        "area": {
+          "ko": "제주시·중문",
+          "en": "Jeju city · Jungmun"
+        },
+        "room": {
+          "ko": "2인 1실 트윈",
+          "en": "Twin, 2 per room"
+        },
+        "amen": [
+          "조식 뷔페",
+          "Wi-Fi",
+          "수영장"
+        ],
+        "nights": 1
+      }
+    ],
+    "meals": {
+      "special": [
+        {
+          "name": {
+            "ko": "광장시장 빈대떡 · 육회",
+            "en": "Gwangjang market bindaetteok and yukhoe"
+          },
+          "desc": {
+            "ko": "서울 첫 점심, 시장 안 철판과 육회 접시",
+            "en": "The first Seoul lunch: griddle pancakes and seasoned raw beef"
+          }
+        },
+        {
+          "name": {
+            "ko": "속초 오징어순대 · 물회",
+            "en": "Sokcho squid sausage and mulhoe"
+          },
+          "desc": {
+            "ko": "동해 항구의 아침과 차가운 물회",
+            "en": "East coast harbour food and a cold raw-fish soup"
+          }
+        },
+        {
+          "name": {
+            "ko": "경주 한정식",
+            "en": "Gyeongju hanjeongsik"
+          },
+          "desc": {
+            "ko": "천년 고도의 상차림, 열두 가지 반찬",
+            "en": "A Silla-capital table with a dozen side dishes"
+          }
+        },
+        {
+          "name": {
+            "ko": "자갈치 회 · 조개구이",
+            "en": "Jagalchi raw fish and grilled shellfish"
+          },
+          "desc": {
+            "ko": "부산 시장 2층 식당에서 바로 뜬 회",
+            "en": "Fish cut to order upstairs at Busan's market"
+          }
+        },
+        {
+          "name": {
+            "ko": "전주 비빔밥 · 제주 흑돼지",
+            "en": "Jeonju bibimbap and Jeju black pork"
+          },
+          "desc": {
+            "ko": "한옥마을 점심과 제주 첫 저녁",
+            "en": "Lunch in the hanok village and the first Jeju dinner"
+          }
+        }
+      ],
+      "note": {
+        "ko": "식사는 일정표에 표기된 횟수만 제공됩니다. 종교·알레르기·채식 요청은 출발 7일 전까지 알려 주시면 식당을 바꿔 드립니다.",
+        "en": "Meals are provided as listed. Religious, allergy and vegetarian requests made 7 days before departure are arranged with substitute restaurants."
+      }
+    },
+    "notes": [
+      {
+        "ko": "인바운드 상품입니다. 외국인 고객의 도착·출발 항공편 시간에 맞춰 1일차와 7일차 일정을 조정합니다.",
+        "en": "This is an inbound product; days 1 and 7 are adjusted to each guest's arrival and departure flights."
+      },
+      {
+        "ko": "가이드 언어는 영어·중국어·일본어·러시아어 중 선택합니다. 그 외 언어는 통역 가이드 비용을 별도 안내합니다.",
+        "en": "The guide speaks English, Chinese, Japanese or Russian; other languages are quoted separately."
+      },
+      {
+        "ko": "설악산 케이블카와 성산일출봉은 기상에 따라 운행·등반이 제한될 수 있습니다. 대체 일정(설악 박물관·우도 등)을 준비합니다.",
+        "en": "The Seorak cable car and the Seongsan crater climb can close in bad weather; alternatives (Seorak museum, Udo) are prepared."
+      },
+      {
+        "ko": "단체·기업 인센티브·VIP 일정은 호텔 등급과 차량(벤·대형버스)을 조정해 견적합니다. 최소 4명부터 출발합니다.",
+        "en": "Group, corporate incentive and VIP itineraries are quoted with adjusted hotels and vehicles; departures from 4 guests."
+      },
+      {
+        "ko": "호텔은 등급 기준으로 안내하며, 확정 호텔명은 출발 7일 전에 안내드립니다.",
+        "en": "Hotels are shown by grade; the confirmed hotel is advised 7 days before departure."
+      }
+    ]
+  },
+  /* ======================================================================
+     5. 버킷리스트 세계일주 21일 — 아시아·중동·유럽·미주 4대륙 (19박 21일)
+     ====================================================================== */
+  'MTA-OB-WORLD': {
+    "hotelGrade": {
+      "ko": "4~5성 (도시별 중심 5성)",
+      "en": "4–5 star (central 5-star where available)"
+    },
+    "flight": [
+      {
+        "no": "",
+        "dep": "",
+        "arr": "",
+        "from": {
+          "ko": "인천",
+          "en": "Incheon"
+        },
+        "to": {
+          "ko": "두바이",
+          "en": "Dubai"
+        },
+        "days": {
+          "ko": "직항",
+          "en": "nonstop"
+        },
+        "note": {
+          "ko": "편명·시각은 출발일 확정 시 안내",
+          "en": "Flight number and time confirmed at booking"
+        }
+      },
+      {
+        "no": "",
+        "dep": "",
+        "arr": "",
+        "from": {
+          "ko": "로스앤젤레스",
+          "en": "Los Angeles"
+        },
+        "to": {
+          "ko": "인천",
+          "en": "Incheon"
+        },
+        "days": {
+          "ko": "야간",
+          "en": "overnight"
+        },
+        "note": {
+          "ko": "마지막 날 밤 출발 — 21일차 저녁 인천 도착",
+          "en": "Departs on the last night, arriving Incheon on day 21"
+        }
+      }
+    ],
+    "points": [
+      {
+        "ko": "두바이 부르즈 할리파 124층 · 사막 사파리",
+        "en": "Burj Khalifa 124F and a desert safari in Dubai"
+      },
+      {
+        "ko": "파리 루브르 · 베르사유 · 센강 유람",
+        "en": "The Louvre, Versailles and a Seine cruise in Paris"
+      },
+      {
+        "ko": "로마 콜로세움 · 바티칸 시스티나 예배당",
+        "en": "The Colosseum and the Sistine Chapel in Rome"
+      },
+      {
+        "ko": "스위스 융프라우요흐 3,454m · 루체른 호수",
+        "en": "Jungfraujoch at 3,454 m and Lake Lucerne"
+      },
+      {
+        "ko": "뉴욕 자유의 여신상 · 브루클린 브리지 · 센트럴파크",
+        "en": "The Statue of Liberty, Brooklyn Bridge and Central Park"
+      },
+      {
+        "ko": "그랜드캐년 사우스림 · 로스앤젤레스 태평양 해변",
+        "en": "The Grand Canyon's South Rim and the Pacific at Los Angeles"
+      }
+    ],
+    "days": [
+      {
+        "n": 1,
+        "dow": {
+          "ko": "출발일",
+          "en": "Dep"
+        },
+        "title": {
+          "ko": "인천 → 두바이",
+          "en": "Incheon → Dubai"
+        },
+        "sub": {
+          "ko": "아침에 인천을 떠나 오후 두바이에 닿습니다. 첫 밤은 두바이몰과 분수쇼.",
+          "en": "A morning departure lands in Dubai in the afternoon; the first night is the Dubai Mall and its fountains."
+        },
+        "blocks": [
+          {
+            "t": "06:30",
+            "text": {
+              "ko": "인천국제공항 제1여객터미널 집결 · 단체 수속 · 인솔자 미팅",
+              "en": "Meet at Incheon Terminal 1 for group check-in and the tour-leader briefing"
+            }
+          },
+          {
+            "t": "09:30",
+            "text": {
+              "ko": "인천 출발 — 두바이까지 약 9시간 30분",
+              "en": "Depart Incheon for Dubai — about 9 h 30 min"
+            }
+          },
+          {
+            "t": "14:30",
+            "text": {
+              "ko": "두바이 국제공항 도착 · 입국 수속 · 가이드 미팅",
+              "en": "Arrive Dubai International, immigration, meet the guide"
+            }
+          },
+          {
+            "t": "16:00",
+            "text": {
+              "ko": "호텔 체크인 · 짐 정리 · 휴식",
+              "en": "Hotel check-in and rest"
+            }
+          },
+          {
+            "t": "18:00",
+            "text": {
+              "ko": "두바이몰 · 아쿠아리움 외관 · 분수쇼",
+              "en": "Dubai Mall, the aquarium facade and the fountain show"
+            }
+          },
+          {
+            "t": "19:30",
+            "text": {
+              "ko": "석식 — 아랍 요리(후무스 · 그릴)",
+              "en": "Dinner — Arabic mezze and grills"
+            }
+          }
+        ],
+        "meals": {
+          "b": "",
+          "l": {
+            "ko": "기내식",
+            "en": "On board"
+          },
+          "d": {
+            "ko": "아랍 요리",
+            "en": "Arabic"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "두바이 5성 호텔 (확정 예정)",
+            "en": "Dubai 5-star hotel (to be confirmed)"
+          },
+          "grade": "5성",
+          "area": {
+            "ko": "다운타운·비즈니스베이",
+            "en": "Downtown · Business Bay"
+          }
+        }
+      },
+      {
+        "n": 2,
+        "dow": {
+          "ko": "2일차",
+          "en": "Day 2"
+        },
+        "title": {
+          "ko": "두바이 · 부르즈 할리파 · 사막 사파리",
+          "en": "Dubai · Burj Khalifa · desert safari"
+        },
+        "sub": {
+          "ko": "낮에는 828m 전망대, 오후에는 모래언덕을 4WD로 넘고 사막에서 저녁을 먹습니다.",
+          "en": "The 828 m observation deck by day, then 4WD over the dunes and dinner in the desert."
+        },
+        "blocks": [
+          {
+            "t": "07:30",
+            "text": {
+              "ko": "호텔 조식 (뷔페)",
+              "en": "Hotel breakfast (buffet)"
+            }
+          },
+          {
+            "t": "09:30",
+            "text": {
+              "ko": "부르즈 할리파 124층 전망대 — 828m",
+              "en": "Burj Khalifa 124th floor — 828 m"
+            }
+          },
+          {
+            "t": "11:40",
+            "text": {
+              "ko": "두바이 프레임 · 자메이라 해변",
+              "en": "Dubai Frame and Jumeirah beach"
+            }
+          },
+          {
+            "t": "13:00",
+            "text": {
+              "ko": "중식 — 레바논식",
+              "en": "Lunch — Lebanese"
+            }
+          },
+          {
+            "t": "15:00",
+            "text": {
+              "ko": "사막 사파리 — 4WD 듄 배싱 · 낙타 · 전통 복장",
+              "en": "Desert safari — 4WD dune bashing, camels and traditional dress"
+            }
+          },
+          {
+            "t": "18:30",
+            "text": {
+              "ko": "사막 캠프 석식 — BBQ · 벨리댄스",
+              "en": "Dinner at the desert camp — BBQ and belly dance"
+            }
+          },
+          {
+            "t": "21:30",
+            "text": {
+              "ko": "호텔 복귀",
+              "en": "Back to the hotel"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "호텔 뷔페",
+            "en": "Hotel buffet"
+          },
+          "l": {
+            "ko": "레바논식",
+            "en": "Lebanese"
+          },
+          "d": {
+            "ko": "사막 BBQ",
+            "en": "Desert BBQ"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "두바이 5성 호텔 (확정 예정)",
+            "en": "Dubai 5-star hotel (to be confirmed)"
+          },
+          "grade": "5성",
+          "area": {
+            "ko": "다운타운·비즈니스베이",
+            "en": "Downtown · Business Bay"
+          }
+        }
+      },
+      {
+        "n": 3,
+        "dow": {
+          "ko": "3일차",
+          "en": "Day 3"
+        },
+        "title": {
+          "ko": "두바이 → 파리",
+          "en": "Dubai → Paris"
+        },
+        "sub": {
+          "ko": "오전 비행으로 파리에. 도착 후 센강을 따라 걷고 첫 프렌치 코스를 먹습니다.",
+          "en": "A morning flight to Paris, a walk along the Seine and a first French dinner."
+        },
+        "blocks": [
+          {
+            "t": "06:30",
+            "text": {
+              "ko": "호텔 조식 · 공항 이동",
+              "en": "Breakfast and transfer to the airport"
+            }
+          },
+          {
+            "t": "09:20",
+            "text": {
+              "ko": "두바이 출발 — 파리까지 약 7시간",
+              "en": "Depart Dubai for Paris — about 7 h"
+            }
+          },
+          {
+            "t": "14:20",
+            "text": {
+              "ko": "파리 샤를드골 공항 도착 · 시내 이동(약 50분)",
+              "en": "Arrive Paris CDG and transfer into the city (about 50 min)"
+            }
+          },
+          {
+            "t": "16:00",
+            "text": {
+              "ko": "호텔 체크인 · 센강변·노트르담 외관 산책",
+              "en": "Hotel check-in and a walk along the Seine past Notre-Dame"
+            }
+          },
+          {
+            "t": "19:00",
+            "text": {
+              "ko": "석식 — 프렌치 코스",
+              "en": "Dinner — a French course"
+            }
+          },
+          {
+            "t": "20:40",
+            "text": {
+              "ko": "에펠탑 야경 (정각 점등)",
+              "en": "The Eiffel Tower lit up on the hour"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "호텔 조식",
+            "en": "Hotel breakfast"
+          },
+          "l": {
+            "ko": "기내식",
+            "en": "On board"
+          },
+          "d": {
+            "ko": "프렌치 코스",
+            "en": "French course"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "파리 5성 호텔 (확정 예정)",
+            "en": "Paris 5-star hotel (to be confirmed)"
+          },
+          "grade": "5성",
+          "area": {
+            "ko": "오페라·루브르 인근",
+            "en": "Opéra · near the Louvre"
+          }
+        },
+        "move": "두바이 → 파리"
+      },
+      {
+        "n": 4,
+        "dow": {
+          "ko": "4일차",
+          "en": "Day 4"
+        },
+        "title": {
+          "ko": "루브르 · 오르세 · 센강",
+          "en": "The Louvre · Orsay · the Seine"
+        },
+        "sub": {
+          "ko": "오전 루브르, 오후 오르세, 저녁 센강 유람선. 파리의 하루를 미술관으로 채웁니다.",
+          "en": "The Louvre in the morning, Orsay after lunch and a Seine cruise in the evening."
+        },
+        "blocks": [
+          {
+            "t": "07:40",
+            "text": {
+              "ko": "호텔 조식 (뷔페)",
+              "en": "Hotel breakfast (buffet)"
+            }
+          },
+          {
+            "t": "09:00",
+            "text": {
+              "ko": "루브르 박물관 — 모나리자 · 사모트라케의 니케 · 밀로의 비너스",
+              "en": "The Louvre — Mona Lisa, Winged Victory and Venus de Milo"
+            }
+          },
+          {
+            "t": "12:30",
+            "text": {
+              "ko": "중식 — 비스트로",
+              "en": "Lunch — a bistro"
+            }
+          },
+          {
+            "t": "14:00",
+            "text": {
+              "ko": "오르세 미술관 — 인상파 컬렉션",
+              "en": "Musée d'Orsay — the Impressionists"
+            }
+          },
+          {
+            "t": "16:20",
+            "text": {
+              "ko": "튈르리 정원 산책",
+              "en": "Walk the Tuileries"
+            }
+          },
+          {
+            "t": "18:00",
+            "text": {
+              "ko": "석식 — 리옹식 비스트로",
+              "en": "Dinner — a Lyonnaise bistro"
+            }
+          },
+          {
+            "t": "20:00",
+            "text": {
+              "ko": "센강 유람선 (약 1시간)",
+              "en": "Seine cruise (about 1 h)"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "호텔 뷔페",
+            "en": "Hotel buffet"
+          },
+          "l": {
+            "ko": "비스트로",
+            "en": "Bistro"
+          },
+          "d": {
+            "ko": "리옹식",
+            "en": "Lyonnaise"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "파리 5성 호텔 (확정 예정)",
+            "en": "Paris 5-star hotel (to be confirmed)"
+          },
+          "grade": "5성",
+          "area": {
+            "ko": "오페라·루브르 인근",
+            "en": "Opéra · near the Louvre"
+          }
+        }
+      },
+      {
+        "n": 5,
+        "dow": {
+          "ko": "5일차",
+          "en": "Day 5"
+        },
+        "title": {
+          "ko": "베르사유 · 몽마르트르",
+          "en": "Versailles · Montmartre"
+        },
+        "sub": {
+          "ko": "오전 베르사유 궁전과 정원, 오후 몽마르트르 언덕과 사크레쾨르.",
+          "en": "Versailles and its gardens in the morning, Montmartre and Sacré-Cœur in the afternoon."
+        },
+        "blocks": [
+          {
+            "t": "07:20",
+            "text": {
+              "ko": "호텔 조식",
+              "en": "Hotel breakfast"
+            }
+          },
+          {
+            "t": "08:20",
+            "text": {
+              "ko": "베르사유 이동 — RER 약 40분",
+              "en": "Train to Versailles — about 40 min"
+            }
+          },
+          {
+            "t": "09:20",
+            "text": {
+              "ko": "베르사유 궁전 — 거울의 방 · 왕궁 아파트 · 정원",
+              "en": "Versailles — Hall of Mirrors, state apartments and gardens"
+            }
+          },
+          {
+            "t": "12:40",
+            "text": {
+              "ko": "중식 — 베르사유 시내",
+              "en": "Lunch — in Versailles"
+            }
+          },
+          {
+            "t": "14:30",
+            "text": {
+              "ko": "파리 복귀 · 몽마르트르 · 사크레쾨르",
+              "en": "Back to Paris, Montmartre and Sacré-Cœur"
+            }
+          },
+          {
+            "t": "17:30",
+            "text": {
+              "ko": "화가의 광장 · 자유시간",
+              "en": "Place du Tertre and free time"
+            }
+          },
+          {
+            "t": "19:00",
+            "text": {
+              "ko": "석식 — 몽마르트르 카페",
+              "en": "Dinner — a Montmartre café"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "호텔 조식",
+            "en": "Hotel breakfast"
+          },
+          "l": {
+            "ko": "베르사유 시내",
+            "en": "In Versailles"
+          },
+          "d": {
+            "ko": "몽마르트르 카페",
+            "en": "Montmartre café"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "파리 5성 호텔 (확정 예정)",
+            "en": "Paris 5-star hotel (to be confirmed)"
+          },
+          "grade": "5성",
+          "area": {
+            "ko": "오페라·루브르 인근",
+            "en": "Opéra · near the Louvre"
+          }
+        }
+      },
+      {
+        "n": 6,
+        "dow": {
+          "ko": "6일차",
+          "en": "Day 6"
+        },
+        "title": {
+          "ko": "마레 · 라탱 · 자유시간",
+          "en": "Marais · Latin Quarter · free time"
+        },
+        "sub": {
+          "ko": "파리의 골목을 천천히. 오후는 자유시간으로 비워 둡니다.",
+          "en": "Paris at walking pace, with the afternoon left free."
+        },
+        "blocks": [
+          {
+            "t": "08:00",
+            "text": {
+              "ko": "호텔 조식",
+              "en": "Hotel breakfast"
+            }
+          },
+          {
+            "t": "09:30",
+            "text": {
+              "ko": "노트르담 대성당 외관 · 시테섬",
+              "en": "Notre-Dame exterior and Île de la Cité"
+            }
+          },
+          {
+            "t": "11:00",
+            "text": {
+              "ko": "라탱지구 · 소르본 · 생제르맹",
+              "en": "The Latin Quarter, Sorbonne and Saint-Germain"
+            }
+          },
+          {
+            "t": "12:30",
+            "text": {
+              "ko": "중식 — 크레페",
+              "en": "Lunch — crêpes"
+            }
+          },
+          {
+            "t": "14:00",
+            "text": {
+              "ko": "마레지구 · 퐁피두 센터 외관 · 보주 광장",
+              "en": "Le Marais, the Pompidou and Place des Vosges"
+            }
+          },
+          {
+            "t": "16:30",
+            "text": {
+              "ko": "자유시간 — 쇼핑·카페 (가이드 상담)",
+              "en": "Free time for shopping and cafés, with guide advice"
+            }
+          },
+          {
+            "t": "19:00",
+            "text": {
+              "ko": "석식 — 자유 식사",
+              "en": "Dinner — free"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "호텔 조식",
+            "en": "Hotel breakfast"
+          },
+          "l": {
+            "ko": "크레페",
+            "en": "Crêpes"
+          },
+          "d": ""
+        },
+        "stay": {
+          "name": {
+            "ko": "파리 5성 호텔 (확정 예정)",
+            "en": "Paris 5-star hotel (to be confirmed)"
+          },
+          "grade": "5성",
+          "area": {
+            "ko": "오페라·루브르 인근",
+            "en": "Opéra · near the Louvre"
+          }
+        }
+      },
+      {
+        "n": 7,
+        "dow": {
+          "ko": "7일차",
+          "en": "Day 7"
+        },
+        "title": {
+          "ko": "파리 → 로마 · 콜로세움",
+          "en": "Paris → Rome · the Colosseum"
+        },
+        "sub": {
+          "ko": "두 시간 비행으로 로마에. 오후에 콜로세움과 포로 로마노를 걷습니다.",
+          "en": "Two hours to Rome, then the Colosseum and the Forum in the afternoon."
+        },
+        "blocks": [
+          {
+            "t": "07:00",
+            "text": {
+              "ko": "호텔 조식 · 공항 이동",
+              "en": "Breakfast and transfer to the airport"
+            }
+          },
+          {
+            "t": "09:30",
+            "text": {
+              "ko": "파리 출발 — 로마까지 약 2시간",
+              "en": "Depart Paris for Rome — about 2 h"
+            }
+          },
+          {
+            "t": "11:50",
+            "text": {
+              "ko": "로마 피우미치노 도착 · 시내 이동(약 40분)",
+              "en": "Arrive Rome Fiumicino and transfer into the city"
+            }
+          },
+          {
+            "t": "13:20",
+            "text": {
+              "ko": "중식 — 로마 파스타(카르보나라 · 아마트리치아나)",
+              "en": "Lunch — Roman pasta"
+            }
+          },
+          {
+            "t": "14:40",
+            "text": {
+              "ko": "콜로세움 · 콘스탄티누스 개선문",
+              "en": "The Colosseum and the Arch of Constantine"
+            }
+          },
+          {
+            "t": "16:20",
+            "text": {
+              "ko": "포로 로마노 · 캄피돌리오 언덕",
+              "en": "The Roman Forum and the Capitoline"
+            }
+          },
+          {
+            "t": "18:20",
+            "text": {
+              "ko": "트레비 분수 · 스페인 광장",
+              "en": "Trevi Fountain and the Spanish Steps"
+            }
+          },
+          {
+            "t": "19:40",
+            "text": {
+              "ko": "석식 — 로마 가정식",
+              "en": "Dinner — Roman home cooking"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "호텔 조식",
+            "en": "Hotel breakfast"
+          },
+          "l": {
+            "ko": "로마 파스타",
+            "en": "Roman pasta"
+          },
+          "d": {
+            "ko": "로마 가정식",
+            "en": "Roman home cooking"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "로마 5성 호텔 (확정 예정)",
+            "en": "Rome 5-star hotel (to be confirmed)"
+          },
+          "grade": "5성",
+          "area": {
+            "ko": "비아나치오날레·테르미니",
+            "en": "Via Nazionale · Termini"
+          }
+        },
+        "move": "파리 → 로마"
+      },
+      {
+        "n": 8,
+        "dow": {
+          "ko": "8일차",
+          "en": "Day 8"
+        },
+        "title": {
+          "ko": "바티칸 · 시스티나 예배당",
+          "en": "The Vatican · the Sistine Chapel"
+        },
+        "sub": {
+          "ko": "오전 바티칸 박물관과 시스티나, 오후 성베드로 대성당과 산탄젤로성.",
+          "en": "The Vatican Museums and the Sistine Chapel in the morning, St Peter's and Castel Sant'Angelo after lunch."
+        },
+        "blocks": [
+          {
+            "t": "07:20",
+            "text": {
+              "ko": "호텔 조식",
+              "en": "Hotel breakfast"
+            }
+          },
+          {
+            "t": "08:20",
+            "text": {
+              "ko": "바티칸 박물관 입장 — 라파엘로의 방 · 지도 갤러리",
+              "en": "Vatican Museums — Raphael Rooms and the Gallery of Maps"
+            }
+          },
+          {
+            "t": "10:40",
+            "text": {
+              "ko": "시스티나 예배당 — 미켈란젤로 천장화",
+              "en": "The Sistine Chapel — Michelangelo's ceiling"
+            }
+          },
+          {
+            "t": "12:00",
+            "text": {
+              "ko": "중식 — 바티칸 인근",
+              "en": "Lunch — near the Vatican"
+            }
+          },
+          {
+            "t": "13:40",
+            "text": {
+              "ko": "성베드로 대성당 · 광장",
+              "en": "St Peter's Basilica and the square"
+            }
+          },
+          {
+            "t": "16:00",
+            "text": {
+              "ko": "산탄젤로성 · 테베레강",
+              "en": "Castel Sant'Angelo and the Tiber"
+            }
+          },
+          {
+            "t": "18:30",
+            "text": {
+              "ko": "석식 — 피자 알 탈리오",
+              "en": "Dinner — pizza al taglio"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "호텔 조식",
+            "en": "Hotel breakfast"
+          },
+          "l": {
+            "ko": "바티칸 인근",
+            "en": "Near the Vatican"
+          },
+          "d": {
+            "ko": "피자",
+            "en": "Pizza"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "로마 5성 호텔 (확정 예정)",
+            "en": "Rome 5-star hotel (to be confirmed)"
+          },
+          "grade": "5성",
+          "area": {
+            "ko": "비아나치오날레·테르미니",
+            "en": "Via Nazionale · Termini"
+          }
+        }
+      },
+      {
+        "n": 9,
+        "dow": {
+          "ko": "9일차",
+          "en": "Day 9"
+        },
+        "title": {
+          "ko": "판테온 · 나보나 · 자유시간",
+          "en": "Pantheon · Navona · free time"
+        },
+        "sub": {
+          "ko": "로마의 광장을 도는 반나절, 오후는 쇼핑과 카페로 비웁니다.",
+          "en": "Half a day through Rome's squares, the afternoon free for shopping and coffee."
+        },
+        "blocks": [
+          {
+            "t": "08:30",
+            "text": {
+              "ko": "호텔 조식",
+              "en": "Hotel breakfast"
+            }
+          },
+          {
+            "t": "09:40",
+            "text": {
+              "ko": "판테온 — 2,000년 된 돔",
+              "en": "The Pantheon — a 2,000-year-old dome"
+            }
+          },
+          {
+            "t": "11:00",
+            "text": {
+              "ko": "나보나 광장 · 베르니니의 분수",
+              "en": "Piazza Navona and Bernini's fountains"
+            }
+          },
+          {
+            "t": "12:30",
+            "text": {
+              "ko": "중식 — 카르초네",
+              "en": "Lunch — a trattoria"
+            }
+          },
+          {
+            "t": "14:00",
+            "text": {
+              "ko": "자유시간 — 비아 델 코르소 쇼핑",
+              "en": "Free time on Via del Corso"
+            }
+          },
+          {
+            "t": "18:30",
+            "text": {
+              "ko": "석식 — 자유 식사",
+              "en": "Dinner — free"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "호텔 조식",
+            "en": "Hotel breakfast"
+          },
+          "l": {
+            "ko": "카르초네",
+            "en": "Trattoria"
+          },
+          "d": ""
+        },
+        "stay": {
+          "name": {
+            "ko": "로마 5성 호텔 (확정 예정)",
+            "en": "Rome 5-star hotel (to be confirmed)"
+          },
+          "grade": "5성",
+          "area": {
+            "ko": "비아나치오날레·테르미니",
+            "en": "Via Nazionale · Termini"
+          }
+        }
+      },
+      {
+        "n": 10,
+        "dow": {
+          "ko": "10일차",
+          "en": "Day 10"
+        },
+        "title": {
+          "ko": "로마 → 루체른",
+          "en": "Rome → Lucerne"
+        },
+        "sub": {
+          "ko": "알프스로 넘어갑니다. 카펠교와 빈사의 사자상, 호수 위 저녁.",
+          "en": "Into the Alps: the Chapel Bridge, the Lion Monument and dinner above the lake."
+        },
+        "blocks": [
+          {
+            "t": "06:40",
+            "text": {
+              "ko": "호텔 조식 · 공항 이동",
+              "en": "Breakfast and transfer to the airport"
+            }
+          },
+          {
+            "t": "08:40",
+            "text": {
+              "ko": "로마 출발 — 취리히까지 약 1시간 40분",
+              "en": "Depart Rome for Zurich — about 1 h 40 min"
+            }
+          },
+          {
+            "t": "11:00",
+            "text": {
+              "ko": "취리히 도착 · 루체른 이동(약 1시간)",
+              "en": "Arrive Zurich and drive to Lucerne (about 1 h)"
+            }
+          },
+          {
+            "t": "12:30",
+            "text": {
+              "ko": "중식 — 스위스 뢰스티",
+              "en": "Lunch — rösti"
+            }
+          },
+          {
+            "t": "14:00",
+            "text": {
+              "ko": "카펠교 · 빈사의 사자상 · 구시가",
+              "en": "Chapel Bridge, the Lion Monument and the old town"
+            }
+          },
+          {
+            "t": "16:00",
+            "text": {
+              "ko": "루체른 호수 유람선 (약 1시간)",
+              "en": "Lake Lucerne cruise (about 1 h)"
+            }
+          },
+          {
+            "t": "18:30",
+            "text": {
+              "ko": "석식 — 퐁뒤",
+              "en": "Dinner — fondue"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "호텔 조식",
+            "en": "Hotel breakfast"
+          },
+          "l": {
+            "ko": "뢰스티",
+            "en": "Rösti"
+          },
+          "d": {
+            "ko": "퐁뒤",
+            "en": "Fondue"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "루체른 4성 호텔 (확정 예정)",
+            "en": "Lucerne 4-star hotel (to be confirmed)"
+          },
+          "grade": "4성",
+          "area": {
+            "ko": "루체른 호수변",
+            "en": "Lakeside Lucerne"
+          }
+        },
+        "move": "로마 → 취리히"
+      },
+      {
+        "n": 11,
+        "dow": {
+          "ko": "11일차",
+          "en": "Day 11"
+        },
+        "title": {
+          "ko": "융프라우요흐 3,454m",
+          "en": "Jungfraujoch at 3,454 m"
+        },
+        "sub": {
+          "ko": "산악열차로 유럽의 지붕에 오릅니다. 아이거 북벽과 아레 빙하를 봅니다.",
+          "en": "The mountain railway to the Top of Europe, with the Eiger north face and the Aletsch glacier."
+        },
+        "blocks": [
+          {
+            "t": "06:50",
+            "text": {
+              "ko": "호텔 조식",
+              "en": "Hotel breakfast"
+            }
+          },
+          {
+            "t": "07:50",
+            "text": {
+              "ko": "인터라켄 경유 그린델발트 이동 (약 1시간 40분)",
+              "en": "Drive to Grindelwald via Interlaken (about 1 h 40 min)"
+            }
+          },
+          {
+            "t": "09:30",
+            "text": {
+              "ko": "융프라우요흐 산악열차 — 3,454m",
+              "en": "Jungfraujoch mountain railway — 3,454 m"
+            }
+          },
+          {
+            "t": "11:00",
+            "text": {
+              "ko": "스핑크스 전망대 · 아레 빙하 · 얼음궁전",
+              "en": "Sphinx terrace, Aletsch glacier and the Ice Palace"
+            }
+          },
+          {
+            "t": "13:00",
+            "text": {
+              "ko": "중식 — 산상 식당",
+              "en": "Lunch — on the mountain"
+            }
+          },
+          {
+            "t": "15:00",
+            "text": {
+              "ko": "하산 · 인터라켄 이동 · 호엔마트 호수 산책",
+              "en": "Descend to Interlaken and walk the Höhematte"
+            }
+          },
+          {
+            "t": "18:30",
+            "text": {
+              "ko": "석식 — 스위스 가정식",
+              "en": "Dinner — Swiss home cooking"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "호텔 조식",
+            "en": "Hotel breakfast"
+          },
+          "l": {
+            "ko": "산상 식당",
+            "en": "Mountain restaurant"
+          },
+          "d": {
+            "ko": "스위스 가정식",
+            "en": "Swiss home cooking"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "인터라켄 4성 호텔 (확정 예정)",
+            "en": "Interlaken 4-star hotel (to be confirmed)"
+          },
+          "grade": "4성",
+          "area": {
+            "ko": "인터라켄 중심",
+            "en": "Central Interlaken"
+          }
+        }
+      },
+      {
+        "n": 12,
+        "dow": {
+          "ko": "12일차",
+          "en": "Day 12"
+        },
+        "title": {
+          "ko": "티틀리스 · 라인 폭포",
+          "en": "Titlis · the Rhine Falls"
+        },
+        "sub": {
+          "ko": "회전 케이블카로 빙하 위를 걷고, 저녁에는 유럽 최대 폭포.",
+          "en": "A rotating cable car over the glacier, and Europe's largest waterfall by evening."
+        },
+        "blocks": [
+          {
+            "t": "07:30",
+            "text": {
+              "ko": "호텔 조식",
+              "en": "Hotel breakfast"
+            }
+          },
+          {
+            "t": "08:40",
+            "text": {
+              "ko": "엥겔베르크 이동 (약 1시간)",
+              "en": "Drive to Engelberg (about 1 h)"
+            }
+          },
+          {
+            "t": "10:00",
+            "text": {
+              "ko": "티틀리스 로테어 — 회전 케이블카 · 클리프 워크",
+              "en": "Titlis Rotair and the Cliff Walk"
+            }
+          },
+          {
+            "t": "12:40",
+            "text": {
+              "ko": "중식 — 엥겔베르크",
+              "en": "Lunch — in Engelberg"
+            }
+          },
+          {
+            "t": "14:20",
+            "text": {
+              "ko": "루체른 복귀 · 자유시간",
+              "en": "Back to Lucerne and free time"
+            }
+          },
+          {
+            "t": "16:20",
+            "text": {
+              "ko": "라인 폭포 — 보트 접근(선택)",
+              "en": "The Rhine Falls, with an optional boat"
+            }
+          },
+          {
+            "t": "19:00",
+            "text": {
+              "ko": "석식 — 취리히 소시지·뢰스티",
+              "en": "Dinner — Zurich sausage and rösti"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "호텔 조식",
+            "en": "Hotel breakfast"
+          },
+          "l": {
+            "ko": "엥겔베르크",
+            "en": "Engelberg"
+          },
+          "d": {
+            "ko": "취리히 요리",
+            "en": "Zurich cooking"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "취리히 4성 호텔 (확정 예정)",
+            "en": "Zurich 4-star hotel (to be confirmed)"
+          },
+          "grade": "4성",
+          "area": {
+            "ko": "취리히 중앙역 인근",
+            "en": "Near Zurich HB"
+          }
+        }
+      },
+      {
+        "n": 13,
+        "dow": {
+          "ko": "13일차",
+          "en": "Day 13"
+        },
+        "title": {
+          "ko": "취리히 → 뉴욕",
+          "en": "Zurich → New York"
+        },
+        "sub": {
+          "ko": "대서양을 건너 뉴욕에. 도착 저녁은 타임스퀘어.",
+          "en": "Across the Atlantic to New York, with Times Square on the first evening."
+        },
+        "blocks": [
+          {
+            "t": "07:30",
+            "text": {
+              "ko": "호텔 조식 · 공항 이동",
+              "en": "Breakfast and transfer to the airport"
+            }
+          },
+          {
+            "t": "10:00",
+            "text": {
+              "ko": "취리히 출발 — 뉴욕까지 약 8시간",
+              "en": "Depart Zurich for New York — about 8 h"
+            }
+          },
+          {
+            "t": "13:00",
+            "text": {
+              "ko": "뉴욕 JFK 도착 · 입국 수속 · 맨해튼 이동",
+              "en": "Arrive JFK, immigration and transfer to Manhattan"
+            }
+          },
+          {
+            "t": "15:30",
+            "text": {
+              "ko": "호텔 체크인 · 휴식",
+              "en": "Hotel check-in and rest"
+            }
+          },
+          {
+            "t": "18:00",
+            "text": {
+              "ko": "타임스퀘어 · 브로드웨이 야경",
+              "en": "Times Square and Broadway at night"
+            }
+          },
+          {
+            "t": "19:30",
+            "text": {
+              "ko": "석식 — 뉴욕 스테이크",
+              "en": "Dinner — a New York steak"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "호텔 조식",
+            "en": "Hotel breakfast"
+          },
+          "l": {
+            "ko": "기내식",
+            "en": "On board"
+          },
+          "d": {
+            "ko": "뉴욕 스테이크",
+            "en": "New York steak"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "뉴욕 4성 호텔 (확정 예정)",
+            "en": "New York 4-star hotel (to be confirmed)"
+          },
+          "grade": "4성",
+          "area": {
+            "ko": "미드타운",
+            "en": "Midtown"
+          }
+        },
+        "move": "취리히 → 뉴욕"
+      },
+      {
+        "n": 14,
+        "dow": {
+          "ko": "14일차",
+          "en": "Day 14"
+        },
+        "title": {
+          "ko": "자유의 여신상 · 브루클린 브리지",
+          "en": "Statue of Liberty · Brooklyn Bridge"
+        },
+        "sub": {
+          "ko": "페리를 타고 자유의 여신상으로, 오후에는 월가와 브루클린 브리지, 911 메모리얼.",
+          "en": "Ferry to the Statue of Liberty, then Wall Street, Brooklyn Bridge and the 9/11 Memorial."
+        },
+        "blocks": [
+          {
+            "t": "07:30",
+            "text": {
+              "ko": "호텔 조식",
+              "en": "Hotel breakfast"
+            }
+          },
+          {
+            "t": "08:40",
+            "text": {
+              "ko": "배터리 파크 · 자유의 여신상 페리",
+              "en": "Battery Park and the Statue of Liberty ferry"
+            }
+          },
+          {
+            "t": "10:00",
+            "text": {
+              "ko": "자유의 여신상 · 엘리스섬 이민자 박물관",
+              "en": "Statue of Liberty and the Ellis Island museum"
+            }
+          },
+          {
+            "t": "12:40",
+            "text": {
+              "ko": "중식 — 로어맨해튼",
+              "en": "Lunch — Lower Manhattan"
+            }
+          },
+          {
+            "t": "14:00",
+            "text": {
+              "ko": "월스트리트 · 황소상 · 911 메모리얼",
+              "en": "Wall Street, the Charging Bull and the 9/11 Memorial"
+            }
+          },
+          {
+            "t": "16:20",
+            "text": {
+              "ko": "브루클린 브리지 도보",
+              "en": "Walk the Brooklyn Bridge"
+            }
+          },
+          {
+            "t": "18:40",
+            "text": {
+              "ko": "석식 — 브루클린 피자",
+              "en": "Dinner — Brooklyn pizza"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "호텔 조식",
+            "en": "Hotel breakfast"
+          },
+          "l": {
+            "ko": "로어맨해튼",
+            "en": "Lower Manhattan"
+          },
+          "d": {
+            "ko": "브루클린 피자",
+            "en": "Brooklyn pizza"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "뉴욕 4성 호텔 (확정 예정)",
+            "en": "New York 4-star hotel (to be confirmed)"
+          },
+          "grade": "4성",
+          "area": {
+            "ko": "미드타운",
+            "en": "Midtown"
+          }
+        }
+      },
+      {
+        "n": 15,
+        "dow": {
+          "ko": "15일차",
+          "en": "Day 15"
+        },
+        "title": {
+          "ko": "센트럴파크 · 메트로폴리탄",
+          "en": "Central Park · the Met"
+        },
+        "sub": {
+          "ko": "오전 메트로폴리탄, 오후 센트럴파크와 록펠러 전망.",
+          "en": "The Met in the morning, Central Park and Top of the Rock in the afternoon."
+        },
+        "blocks": [
+          {
+            "t": "08:00",
+            "text": {
+              "ko": "호텔 조식",
+              "en": "Hotel breakfast"
+            }
+          },
+          {
+            "t": "09:20",
+            "text": {
+              "ko": "메트로폴리탄 미술관 — 이집트관·유럽 회화",
+              "en": "The Metropolitan Museum — Egyptian wing and European painting"
+            }
+          },
+          {
+            "t": "12:30",
+            "text": {
+              "ko": "중식 — 5번가 델리",
+              "en": "Lunch — a Fifth Avenue deli"
+            }
+          },
+          {
+            "t": "14:00",
+            "text": {
+              "ko": "센트럴파크 마차·보트 하우스 산책",
+              "en": "Central Park by carriage or the Boathouse walk"
+            }
+          },
+          {
+            "t": "16:00",
+            "text": {
+              "ko": "록펠러 센터 톱 오브 더 락 전망",
+              "en": "Top of the Rock at Rockefeller Center"
+            }
+          },
+          {
+            "t": "18:00",
+            "text": {
+              "ko": "5번가 쇼핑 · 자유시간",
+              "en": "Fifth Avenue shopping and free time"
+            }
+          },
+          {
+            "t": "19:30",
+            "text": {
+              "ko": "석식 — 브로드웨이 뮤지컬(선택) 또는 자유",
+              "en": "Dinner with an optional Broadway show"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "호텔 조식",
+            "en": "Hotel breakfast"
+          },
+          "l": {
+            "ko": "델리",
+            "en": "Deli"
+          },
+          "d": {
+            "ko": "뉴욕 다이너",
+            "en": "New York diner"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "뉴욕 4성 호텔 (확정 예정)",
+            "en": "New York 4-star hotel (to be confirmed)"
+          },
+          "grade": "4성",
+          "area": {
+            "ko": "미드타운",
+            "en": "Midtown"
+          }
+        }
+      },
+      {
+        "n": 16,
+        "dow": {
+          "ko": "16일차",
+          "en": "Day 16"
+        },
+        "title": {
+          "ko": "뉴욕 → 라스베이거스",
+          "en": "New York → Las Vegas"
+        },
+        "sub": {
+          "ko": "다섯 시간 비행으로 사막의 도시에. 밤에는 스트립과 벨라지오 분수.",
+          "en": "Five hours to the desert city, then the Strip and the Bellagio fountains at night."
+        },
+        "blocks": [
+          {
+            "t": "06:30",
+            "text": {
+              "ko": "호텔 조식 · 공항 이동",
+              "en": "Breakfast and transfer to the airport"
+            }
+          },
+          {
+            "t": "08:40",
+            "text": {
+              "ko": "뉴욕 출발 — 라스베이거스까지 약 5시간",
+              "en": "Depart New York for Las Vegas — about 5 h"
+            }
+          },
+          {
+            "t": "11:40",
+            "text": {
+              "ko": "라스베이거스 도착 · 호텔 이동",
+              "en": "Arrive Las Vegas and transfer to the hotel"
+            }
+          },
+          {
+            "t": "13:00",
+            "text": {
+              "ko": "중식 — 멕시칸",
+              "en": "Lunch — Mexican"
+            }
+          },
+          {
+            "t": "15:00",
+            "text": {
+              "ko": "스트립 산책 — 벨라지오·시저스팰리스·베네시안",
+              "en": "The Strip — Bellagio, Caesars Palace and the Venetian"
+            }
+          },
+          {
+            "t": "19:00",
+            "text": {
+              "ko": "석식 — 스테이크하우스",
+              "en": "Dinner — a steakhouse"
+            }
+          },
+          {
+            "t": "20:40",
+            "text": {
+              "ko": "벨라지오 분수쇼 · 프리몬트 스트리트 조명쇼",
+              "en": "Bellagio fountains and the Fremont Street light show"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "호텔 조식",
+            "en": "Hotel breakfast"
+          },
+          "l": {
+            "ko": "멕시칸",
+            "en": "Mexican"
+          },
+          "d": {
+            "ko": "스테이크하우스",
+            "en": "Steakhouse"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "라스베이거스 5성 호텔 (확정 예정)",
+            "en": "Las Vegas 5-star hotel (to be confirmed)"
+          },
+          "grade": "5성",
+          "area": {
+            "ko": "스트립 중심",
+            "en": "Central Strip"
+          }
+        },
+        "move": "뉴욕 → 라스베이거스"
+      },
+      {
+        "n": 17,
+        "dow": {
+          "ko": "17일차",
+          "en": "Day 17"
+        },
+        "title": {
+          "ko": "그랜드캐년 사우스림",
+          "en": "The Grand Canyon, South Rim"
+        },
+        "sub": {
+          "ko": "새벽에 출발해 사우스림 마더포인트에 섭니다. 저녁에 라스베이거스로 돌아옵니다.",
+          "en": "An early start to Mather Point on the South Rim, back in Las Vegas by evening."
+        },
+        "blocks": [
+          {
+            "t": "05:30",
+            "text": {
+              "ko": "호텔 조식(도시락) · 그랜드캐년으로 출발 (약 4시간 30분)",
+              "en": "Breakfast box and departure for the Grand Canyon (about 4 h 30 min)"
+            }
+          },
+          {
+            "t": "10:30",
+            "text": {
+              "ko": "사우스림 입장 · 마더포인트 전망",
+              "en": "South Rim entry and Mather Point"
+            }
+          },
+          {
+            "t": "12:00",
+            "text": {
+              "ko": "중식 — 그랜드캐년 빌리지",
+              "en": "Lunch — Grand Canyon Village"
+            }
+          },
+          {
+            "t": "13:20",
+            "text": {
+              "ko": "림 트레일 산책 · 헬기 투어(선택)",
+              "en": "Rim Trail walk with an optional helicopter flight"
+            }
+          },
+          {
+            "t": "15:30",
+            "text": {
+              "ko": "라스베이거스 복귀 (약 4시간 30분)",
+              "en": "Return to Las Vegas (about 4 h 30 min)"
+            }
+          },
+          {
+            "t": "20:30",
+            "text": {
+              "ko": "석식 — 뷔페",
+              "en": "Dinner — buffet"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "도시락",
+            "en": "Breakfast box"
+          },
+          "l": {
+            "ko": "그랜드캐년 빌리지",
+            "en": "Canyon Village"
+          },
+          "d": {
+            "ko": "뷔페",
+            "en": "Buffet"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "라스베이거스 5성 호텔 (확정 예정)",
+            "en": "Las Vegas 5-star hotel (to be confirmed)"
+          },
+          "grade": "5성",
+          "area": {
+            "ko": "스트립 중심",
+            "en": "Central Strip"
+          }
+        }
+      },
+      {
+        "n": 18,
+        "dow": {
+          "ko": "18일차",
+          "en": "Day 18"
+        },
+        "title": {
+          "ko": "라스베이거스 → 로스앤젤레스",
+          "en": "Las Vegas → Los Angeles"
+        },
+        "sub": {
+          "ko": "한 시간 비행으로 LA. 할리우드와 그리피스 천문대에서 도시를 내려다봅니다.",
+          "en": "An hour's flight to LA, then Hollywood and Griffith Observatory above the city."
+        },
+        "blocks": [
+          {
+            "t": "08:00",
+            "text": {
+              "ko": "호텔 조식 · 공항 이동",
+              "en": "Breakfast and transfer to the airport"
+            }
+          },
+          {
+            "t": "10:30",
+            "text": {
+              "ko": "라스베이거스 출발 — LA까지 약 1시간 20분",
+              "en": "Depart Las Vegas for LA — about 1 h 20 min"
+            }
+          },
+          {
+            "t": "11:50",
+            "text": {
+              "ko": "LA 도착 · 시내 이동",
+              "en": "Arrive LA and transfer into the city"
+            }
+          },
+          {
+            "t": "13:00",
+            "text": {
+              "ko": "중식 — 인앤아웃 버거",
+              "en": "Lunch — In-N-Out"
+            }
+          },
+          {
+            "t": "14:30",
+            "text": {
+              "ko": "할리우드 명예의 거리 · 차이니즈 시어터",
+              "en": "Hollywood Walk of Fame and the Chinese Theatre"
+            }
+          },
+          {
+            "t": "16:30",
+            "text": {
+              "ko": "그리피스 천문대 — LA 전경",
+              "en": "Griffith Observatory over Los Angeles"
+            }
+          },
+          {
+            "t": "19:00",
+            "text": {
+              "ko": "석식 — 한식당 또는 스테이크",
+              "en": "Dinner — Korean or steak"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "호텔 조식",
+            "en": "Hotel breakfast"
+          },
+          "l": {
+            "ko": "인앤아웃",
+            "en": "In-N-Out"
+          },
+          "d": {
+            "ko": "한식 또는 스테이크",
+            "en": "Korean or steak"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "로스앤젤레스 4성 호텔 (확정 예정)",
+            "en": "Los Angeles 4-star hotel (to be confirmed)"
+          },
+          "grade": "4성",
+          "area": {
+            "ko": "다운타운·할리우드",
+            "en": "Downtown · Hollywood"
+          }
+        },
+        "move": "라스베이거스 → LA"
+      },
+      {
+        "n": 19,
+        "dow": {
+          "ko": "19일차",
+          "en": "Day 19"
+        },
+        "title": {
+          "ko": "게티센터 · 산타모니카",
+          "en": "The Getty · Santa Monica"
+        },
+        "sub": {
+          "ko": "언덕 위 미술관에서 태평양을 보고, 오후에는 산타모니카 부두.",
+          "en": "Art on the hill above the Pacific, then Santa Monica pier in the afternoon."
+        },
+        "blocks": [
+          {
+            "t": "08:30",
+            "text": {
+              "ko": "호텔 조식",
+              "en": "Hotel breakfast"
+            }
+          },
+          {
+            "t": "09:40",
+            "text": {
+              "ko": "게티센터 — 서양 미술과 정원",
+              "en": "The Getty Center — European art and gardens"
+            }
+          },
+          {
+            "t": "12:30",
+            "text": {
+              "ko": "중식 — 게티 카페",
+              "en": "Lunch — the Getty café"
+            }
+          },
+          {
+            "t": "14:20",
+            "text": {
+              "ko": "산타모니카 해변 · 부두 · 태평양",
+              "en": "Santa Monica beach, pier and the Pacific"
+            }
+          },
+          {
+            "t": "16:40",
+            "text": {
+              "ko": "자유시간 — 쇼핑·카페",
+              "en": "Free time for shopping and cafés"
+            }
+          },
+          {
+            "t": "18:40",
+            "text": {
+              "ko": "석식 — 해산물",
+              "en": "Dinner — seafood"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "호텔 조식",
+            "en": "Hotel breakfast"
+          },
+          "l": {
+            "ko": "게티 카페",
+            "en": "Getty café"
+          },
+          "d": {
+            "ko": "해산물",
+            "en": "Seafood"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "로스앤젤레스 4성 호텔 (확정 예정)",
+            "en": "Los Angeles 4-star hotel (to be confirmed)"
+          },
+          "grade": "4성",
+          "area": {
+            "ko": "다운타운·할리우드",
+            "en": "Downtown · Hollywood"
+          }
+        }
+      },
+      {
+        "n": 20,
+        "dow": {
+          "ko": "20일차",
+          "en": "Day 20"
+        },
+        "title": {
+          "ko": "로스앤젤레스 → 인천",
+          "en": "Los Angeles → Incheon"
+        },
+        "sub": {
+          "ko": "오전은 자유시간, 밤 비행으로 인천에 돌아갑니다.",
+          "en": "A free morning, then the night flight home."
+        },
+        "blocks": [
+          {
+            "t": "08:30",
+            "text": {
+              "ko": "호텔 조식 · 자유시간",
+              "en": "Hotel breakfast and free time"
+            }
+          },
+          {
+            "t": "12:00",
+            "text": {
+              "ko": "중식 — 자유 식사",
+              "en": "Lunch — free"
+            }
+          },
+          {
+            "t": "16:00",
+            "text": {
+              "ko": "체크아웃 · LAX 공항 이동 (약 40분)",
+              "en": "Check out and transfer to LAX (about 40 min)"
+            }
+          },
+          {
+            "t": "18:30",
+            "text": {
+              "ko": "공항 도착 · 수속 · 면세점",
+              "en": "Airport check-in and duty free"
+            }
+          },
+          {
+            "t": "밤",
+            "text": {
+              "ko": "로스앤젤레스 출발 — 인천까지 약 13시간",
+              "en": "Late-evening departure from LA — about 13 h to Incheon"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "호텔 조식",
+            "en": "Hotel breakfast"
+          },
+          "l": {
+            "ko": "자유 식사",
+            "en": "Free"
+          },
+          "d": {
+            "ko": "기내식",
+            "en": "On board"
+          }
+        },
+        "move": "로스앤젤레스 → 인천"
+      },
+      {
+        "n": 21,
+        "dow": {
+          "ko": "귀국일",
+          "en": "Return"
+        },
+        "title": {
+          "ko": "인천 도착",
+          "en": "Arrive Incheon"
+        },
+        "sub": {
+          "ko": "오후 늦게 인천에 닿아 21일 세계일주를 마칩니다.",
+          "en": "A late-afternoon landing in Incheon closes the 21-day loop."
+        },
+        "blocks": [
+          {
+            "t": "18:30",
+            "text": {
+              "ko": "인천국제공항 도착 · 입국 수속 · 해산",
+              "en": "Arrive Incheon, immigration and the tour ends"
+            }
+          }
+        ],
+        "meals": {
+          "b": "",
+          "l": "",
+          "d": ""
+        },
+        "move": "인천 도착"
+      }
+    ],
+    "hotels": [
+      {
+        "name": {
+          "ko": "두바이 5성 호텔 (확정 예정)",
+          "en": "Dubai 5-star hotel (to be confirmed)"
+        },
+        "grade": "5성",
+        "area": {
+          "ko": "다운타운·비즈니스베이",
+          "en": "Downtown · Business Bay"
+        },
+        "room": {
+          "ko": "2인 1실 트윈",
+          "en": "Twin, 2 per room"
+        },
+        "amen": [
+          "조식 뷔페",
+          "Wi-Fi",
+          "수영장"
+        ],
+        "nights": 2
+      },
+      {
+        "name": {
+          "ko": "파리 5성 호텔 (확정 예정)",
+          "en": "Paris 5-star hotel (to be confirmed)"
+        },
+        "grade": "5성",
+        "area": {
+          "ko": "오페라·루브르 인근",
+          "en": "Opéra · near the Louvre"
+        },
+        "room": {
+          "ko": "2인 1실 트윈",
+          "en": "Twin, 2 per room"
+        },
+        "amen": [
+          "조식 뷔페",
+          "Wi-Fi"
+        ],
+        "nights": 4
+      },
+      {
+        "name": {
+          "ko": "로마 5성 호텔 (확정 예정)",
+          "en": "Rome 5-star hotel (to be confirmed)"
+        },
+        "grade": "5성",
+        "area": {
+          "ko": "비아나치오날레·테르미니",
+          "en": "Via Nazionale · Termini"
+        },
+        "room": {
+          "ko": "2인 1실 트윈",
+          "en": "Twin, 2 per room"
+        },
+        "amen": [
+          "조식 뷔페",
+          "Wi-Fi"
+        ],
+        "nights": 3
+      },
+      {
+        "name": {
+          "ko": "루체른 4성 호텔 + 인터라켄 4성 + 취리히 4성",
+          "en": "Lucerne, Interlaken and Zurich 4-star hotels"
+        },
+        "grade": "4성",
+        "area": {
+          "ko": "호수변·중심역 인근",
+          "en": "Lakeside · near the main station"
+        },
+        "room": {
+          "ko": "2인 1실 트윈",
+          "en": "Twin, 2 per room"
+        },
+        "amen": [
+          "조식",
+          "Wi-Fi"
+        ],
+        "nights": 3
+      },
+      {
+        "name": {
+          "ko": "뉴욕 4성 호텔 (확정 예정)",
+          "en": "New York 4-star hotel (to be confirmed)"
+        },
+        "grade": "4성",
+        "area": {
+          "ko": "미드타운",
+          "en": "Midtown"
+        },
+        "room": {
+          "ko": "2인 1실 트윈",
+          "en": "Twin, 2 per room"
+        },
+        "amen": [
+          "조식",
+          "Wi-Fi",
+          "피트니스"
+        ],
+        "nights": 3
+      },
+      {
+        "name": {
+          "ko": "라스베이거스 5성 호텔 (확정 예정)",
+          "en": "Las Vegas 5-star hotel (to be confirmed)"
+        },
+        "grade": "5성",
+        "area": {
+          "ko": "스트립 중심",
+          "en": "Central Strip"
+        },
+        "room": {
+          "ko": "2인 1실 트윈",
+          "en": "Twin, 2 per room"
+        },
+        "amen": [
+          "Wi-Fi",
+          "수영장",
+          "카지노"
+        ],
+        "nights": 2
+      },
+      {
+        "name": {
+          "ko": "로스앤젤레스 4성 호텔 (확정 예정)",
+          "en": "Los Angeles 4-star hotel (to be confirmed)"
+        },
+        "grade": "4성",
+        "area": {
+          "ko": "다운타운·할리우드",
+          "en": "Downtown · Hollywood"
+        },
+        "room": {
+          "ko": "2인 1실 트윈",
+          "en": "Twin, 2 per room"
+        },
+        "amen": [
+          "조식",
+          "Wi-Fi",
+          "피트니스"
+        ],
+        "nights": 2
+      }
+    ],
+    "meals": {
+      "special": [
+        {
+          "name": {
+            "ko": "두바이 사막 BBQ",
+            "en": "Dubai desert BBQ"
+          },
+          "desc": {
+            "ko": "모래언덕 위 캠프에서 먹는 그릴과 아랍 디저트",
+            "en": "Grills and Arabic sweets at a camp on the dunes"
+          }
+        },
+        {
+          "name": {
+            "ko": "파리 프렌치 코스",
+            "en": "Paris French course"
+          },
+          "desc": {
+            "ko": "도착 첫 저녁의 코스 요리와 와인",
+            "en": "A full course with wine on the first Paris evening"
+          }
+        },
+        {
+          "name": {
+            "ko": "로마 카르보나라 · 아마트리치아나",
+            "en": "Roman carbonara and amatriciana"
+          },
+          "desc": {
+            "ko": "콜로세움 근처 트라토리아의 파스타",
+            "en": "Pasta at a trattoria near the Colosseum"
+          }
+        },
+        {
+          "name": {
+            "ko": "스위스 퐁뒤",
+            "en": "Swiss fondue"
+          },
+          "desc": {
+            "ko": "루체른 호수변의 치즈 퐁뒤",
+            "en": "Cheese fondue above Lake Lucerne"
+          }
+        },
+        {
+          "name": {
+            "ko": "뉴욕 스테이크 · 브루클린 피자",
+            "en": "New York steak and Brooklyn pizza"
+          },
+          "desc": {
+            "ko": "미드타운 스테이크하우스와 브루클린 피자",
+            "en": "A Midtown steakhouse and Brooklyn pizza"
+          }
+        }
+      ],
+      "note": {
+        "ko": "식사는 일정표에 표기된 횟수만 제공됩니다. 장거리 항공 구간에는 기내식이 포함되며, 자유시간 식사는 별도입니다. 종교·알레르기 요청은 출발 14일 전까지 알려 주세요.",
+        "en": "Meals are provided as listed. Long-haul flights include on-board meals; meals during free time are extra. Religious and allergy requests by 14 days before departure."
+      }
+    },
+    "notes": [
+      {
+        "ko": "미국 입국은 ESTA 사전 승인이 필요합니다. 여권 사본을 출발 30일 전까지 보내 주시면 신청을 대행합니다(수수료 포함).",
+        "en": "US entry needs an approved ESTA; send a passport copy 30 days before departure and we handle the application (fee included)."
+      },
+      {
+        "ko": "21일 중 항공 8회를 이용합니다. 장거리 구간 뒤에는 호텔 체크인과 휴식 시간을 두어 시차에 적응하도록 짰습니다.",
+        "en": "Eight flights over 21 days; each long-haul sector is followed by hotel check-in and rest to absorb the time change."
+      },
+      {
+        "ko": "융프라우요흐·티틀리스는 산상 기상에 따라 운행이 중단될 수 있습니다. 이 경우 루체른·인터라켄 대체 일정으로 바꿉니다.",
+        "en": "Jungfraujoch and Titlis can close in mountain weather; Lucerne and Interlaken alternatives are used instead."
+      },
+      {
+        "ko": "그랜드캐년은 당일 왕복(약 9시간 이동)입니다. 이동이 부담되시면 캐년 내 숙박 1박으로 바꿀 수 있습니다(추가 비용).",
+        "en": "The Grand Canyon is a day return with about nine hours of driving; an overnight at the rim can be substituted at extra cost."
+      },
+      {
+        "ko": "최소 출발 인원은 6명이며, 5명 이하일 때는 소형차량으로 조정해 견적합니다.",
+        "en": "The minimum is six travellers; with five or fewer the itinerary is quoted with smaller vehicles."
+      },
+      {
+        "ko": "호텔은 등급 기준으로 안내하며, 확정 호텔명은 출발 14일 전에 안내드립니다.",
+        "en": "Hotels are shown by grade; the confirmed hotels are advised 14 days before departure."
+      }
+    ]
+  }
 };

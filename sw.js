@@ -6,7 +6,7 @@
   https://mantomankorea.com/rights.html
 */
 /* 맨투맨코리아 PWA 서비스워커 — 셸은 캐시, HTML은 네트워크 우선 */
-var CACHE = 'mantoman-v53';   /* 2026-12-18 v53 — 해남항공 하이커우 4종 요약 중국어·일본어·러시아어 추가 · 이전 v52 — 하이커우 4종 + /news/ 로컬 트래블 매거진 + 엠튜브·엠라이브 */
+var CACHE = 'mantoman-v54';   /* 2026-12-18 v54 — 5대 그랜드 투어(실크로드·중국 전국일주·베트남 종단·한국 전국일주 인바운드·세계일주 21일) + 세계일주 세부지역 + /news/ 발행·운영 멤버스투어 · 이전 v53 — 하이커우 4종 요약 다국어 */
 var SHELL = [
   './', './index.html', './zh.html', './lock-gate.js', './manifest.json',
   './images/logo-mark.png', './images/mantoman-logo.png', './images/logo-mark-96.png',
@@ -14,7 +14,7 @@ var SHELL = [
   './images/hero-seoul.webp', './images/outbound-kyushu.webp', './images/outbound-danang.webp', './images/dom-jeju-signature.webp',
   './pass.css', './pass.js', './mm-pass-data.js', './mm-pass-i18n.js',
   './pp-tools.css', './pp-tools.js', './pp-tools-data.js',
-  './mta-taxonomy.js', './mta-auth.js', './mta-reviews.js', './mta-seller.js'
+  './mta-taxonomy.js', './grand-tours.js', './mm-detail-data.js', './mta-auth.js', './mta-reviews.js', './mta-seller.js'
 ];
 
 self.addEventListener('install', function (e) {

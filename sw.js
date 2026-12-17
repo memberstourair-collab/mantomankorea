@@ -6,7 +6,7 @@
   https://mantomankorea.com/rights.html
 */
 /* 맨투맨코리아 PWA 서비스워커 — 셸은 캐시, HTML은 네트워크 우선 */
-var CACHE = 'mantoman-v51';   /* 2026-12-18 v51 — 중국 4대 도시 12일(MTA-OB-CN12) · 서남·화남 일주 세부지역(mta-taxonomy 20261218a) · 이전 v50 — 메인 화면 상품 제거(여행지 쇼케이스만) · 상품은 국내/해외 안에서만 · 앱 띠 App Store 출시 반영 */
+var CACHE = 'mantoman-v52';   /* 2026-12-18 v52 — 해남항공(HU) 하이커우 4종 + /news/ 로컬 트래블 매거진(mantomankorea.com/news) + 엠튜브·엠라이브 이름 반영 · 이전 v51 — 중국 4대 도시 12일(MTA-OB-CN12) · 서남·화남 일주 세부지역 */
 var SHELL = [
   './', './index.html', './zh.html', './lock-gate.js', './manifest.json',
   './images/logo-mark.png', './images/mantoman-logo.png', './images/logo-mark-96.png',

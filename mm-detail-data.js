@@ -540,6 +540,197 @@ window.MM_DT = {
   },
 
   /* ======================================================================
+     7-b. 해남항공(HU) 하이커우 4종 — 2박3일 에어텔 · 3박4일 반자유/풀관광 · 4박5일 반자유 (2026-12-18)
+     ====================================================================== */
+  'MTA-OB-HAK23': {
+    hotelGrade: { ko: '4성급 / 5성급 선택', en: '4-star or 5-star (your choice)' },
+    points: [
+      { ko: '밤 비행기로 떠나 새벽 도착 — 첫날을 아끼지 않는 일정', en: 'Evening flight, pre-dawn arrival — no day lost' },
+      { ko: '공항 왕복 미팅·샌딩 차량과 안내 포함', en: 'Meet & greet car and assistance both ways' },
+      { ko: '이튿날은 온전히 자유 — 해변·온천·시내', en: 'A full free day for beach, hot springs or town' }
+    ],
+    days: [
+      { n: 1, title: { ko: '인천 → 하이커우', en: 'Incheon → Haikou' },
+        blocks: [
+          { t: '19:00', text: { ko: '인천공항 제2여객터미널 집결·수속', en: 'Meet and check in at Incheon Terminal 2' } },
+          { t: '21:20', text: { ko: '해남항공 HU450 출발', en: 'Hainan Airlines HU450 departs' } },
+          { t: '01:00', text: { ko: '하이커우 메이란공항 도착(+1) · 미팅 후 호텔로', en: 'Land at Haikou Meilan (+1), met and driven to the hotel' } }
+        ],
+        meals: { d: { ko: '기내식', en: 'In-flight meal' } },
+        stay: { name: { ko: '하이커우 시내 4성급 또는 5성급 호텔', en: '4- or 5-star hotel in central Haikou' }, grade: '4·5성', area: { ko: '시내 중심 (선택)', en: 'City centre (your choice)' } } },
+      { n: 2, free: true,
+        blocks: [
+          { t: '09:00', text: { ko: '호텔 조식 후 전일 자유 — 하이뎬 해변·홀리데이비치·기루노가·온천', en: 'Breakfast, then a free day — Haidian Beach, Holiday Beach, Qilou street or a hot spring' } }
+        ],
+        meals: { b: { ko: '호텔식', en: 'Hotel' } },
+        stay: { name: { ko: '하이커우 시내 4성급 또는 5성급 호텔', en: '4- or 5-star hotel in central Haikou' }, grade: '4·5성' } },
+      { n: 3, title: { ko: '하이커우 → 인천', en: 'Haikou → Incheon' },
+        blocks: [
+          { t: '11:30', text: { ko: '체크아웃 후 공항 샌딩(약 40분)', en: 'Check out and airport transfer (about 40 min)' } },
+          { t: '15:15', text: { ko: '해남항공 HU449 출발 → 20:15 인천 도착', en: 'HU449 departs → Incheon 20:15' } }
+        ],
+        meals: { b: { ko: '호텔식', en: 'Hotel' }, l: { ko: '기내식', en: 'In-flight meal' } } }
+    ],
+    hotels: [
+      { name: { ko: '하이커우 시내 4성급 호텔 (확정 예정)', en: '4-star hotel in central Haikou (to be confirmed)' }, grade: '4성', area: { ko: '기루노가·만록원 도보권', en: 'Walking distance to Qilou street and Evergreen Park' }, room: { ko: '2인 1실', en: 'Twin sharing' }, amen: [{ ko: '조식', en: 'Breakfast' }, { ko: '무료 Wi-Fi', en: 'Free Wi-Fi' }, { ko: '수영장', en: 'Pool' }], nights: 2 },
+      { name: { ko: '하이커우 시내 5성급 호텔 (선택 · 확정 예정)', en: '5-star hotel in central Haikou (option, to be confirmed)' }, grade: '5성', area: { ko: '하이뎬·시내 중심', en: 'Haidian / city centre' }, room: { ko: '2인 1실', en: 'Twin sharing' }, amen: [{ ko: '조식', en: 'Breakfast' }, { ko: '수영장', en: 'Pool' }, { ko: '피트니스', en: 'Gym' }], nights: 2 }
+    ],
+    meals: { special: [{ name: { ko: '하이난 지방요리', en: 'Hainanese local dishes' }, desc: { ko: '닭고기 쌀밥(지볼리)·해산물·열대과일 — 자유일정 중 개별 식사.', en: 'Chicken rice, seafood and tropical fruit — own cost on the free day.' } }] }
+  },
+  'MTA-OB-HAK34F': {
+    hotelGrade: { ko: '4성', en: '4-star' },
+    points: [
+      { ko: '2일차 시내 관광 + 3일차 전일 자유', en: 'City tour on day 2, a whole free day on day 3' },
+      { ko: '자유일에는 차량·가이드 미제공 (원하는 대로)', en: 'No car or guide on the free day' },
+      { ko: '4일차 시내투어 후 중식 → 공항', en: 'Day 4 city tour, lunch, then the airport' }
+    ],
+    days: [
+      { n: 1, title: { ko: '인천 → 하이커우', en: 'Incheon → Haikou' },
+        blocks: [
+          { t: '19:00', text: { ko: '인천공항 제2여객터미널 집결', en: 'Meet at Incheon Terminal 2' } },
+          { t: '21:20', text: { ko: 'HU450 출발 → 01:00(+1) 하이커우 도착', en: 'HU450 departs → Haikou 01:00 (+1)' } },
+          { t: '02:00', text: { ko: '미팅 후 시내 호텔 체크인', en: 'Met at arrivals, check in at the city hotel' } }
+        ],
+        meals: { d: { ko: '기내식', en: 'In-flight meal' } },
+        stay: { name: { ko: '하이커우 시내 4성 호텔', en: '4-star hotel in central Haikou' }, grade: '4성', area: { ko: '시내 중심', en: 'City centre' } } },
+      { n: 2, title: { ko: '하이커우 시내 관광', en: 'Haikou city tour' },
+        blocks: [
+          { t: '09:00', text: { ko: '기루노가(치러우라오지에) 옛 아케이드 거리', en: 'Qilou old arcade street' } },
+          { t: '10:40', text: { ko: '펑샤오강 영화공사', en: 'Feng Xiaogang Movie Town' } },
+          { t: '12:20', text: { ko: '중식 — 하이난 지방요리', en: 'Lunch — Hainanese dishes' } },
+          { t: '13:40', text: { ko: '화산구 지질공원(마르 화산 분화구)', en: 'Volcanic crater geopark' } },
+          { t: '16:10', text: { ko: '만록원 산책', en: 'Evergreen Park walk' } },
+          { t: '17:40', text: { ko: '석식 후 호텔', en: 'Dinner, then the hotel' } }
+        ],
+        meals: { b: { ko: '호텔식', en: 'Hotel' }, l: { ko: '현지식', en: 'Local' }, d: { ko: '현지식', en: 'Local' } },
+        stay: { name: { ko: '하이커우 시내 4성 호텔', en: '4-star hotel in central Haikou' }, grade: '4성' } },
+      { n: 3, free: true, title: { ko: '전일 자유', en: 'A full free day' },
+        blocks: [
+          { t: '09:00', text: { ko: '호텔 조식 후 전일 자유 — 차량·가이드 미제공', en: 'Breakfast, then free all day — no car or guide' } }
+        ],
+        meals: { b: { ko: '호텔식', en: 'Hotel' } },
+        stay: { name: { ko: '하이커우 시내 4성 호텔', en: '4-star hotel in central Haikou' }, grade: '4성' } },
+      { n: 4, title: { ko: '하이커우 → 인천', en: 'Haikou → Incheon' },
+        blocks: [
+          { t: '09:00', text: { ko: '오공사(五公祠)와 하이뎬 해변 산책', en: 'Wugong Ci shrine and Haidian Beach walk' } },
+          { t: '12:00', text: { ko: '중식 후 공항 이동(약 40분)', en: 'Lunch, then airport transfer (about 40 min)' } },
+          { t: '15:15', text: { ko: 'HU449 출발 → 20:15 인천 도착', en: 'HU449 departs → Incheon 20:15' } }
+        ],
+        meals: { b: { ko: '호텔식', en: 'Hotel' }, l: { ko: '현지식', en: 'Local' }, d: { ko: '기내식', en: 'In-flight meal' } } }
+    ],
+    hotels: [
+      { name: { ko: '하이커우 시내 4성 호텔 (확정 예정)', en: '4-star hotel in central Haikou (to be confirmed)' }, grade: '4성', area: { ko: '기루노가·만록원 도보권', en: 'Walking distance to Qilou street and Evergreen Park' }, room: { ko: '2인 1실', en: 'Twin sharing' }, amen: [{ ko: '조식', en: 'Breakfast' }, { ko: '무료 Wi-Fi', en: 'Free Wi-Fi' }], nights: 3 }
+    ],
+    meals: { special: [{ name: { ko: '하이난 지방요리', en: 'Hainanese local dishes' }, desc: { ko: '지볼리(닭고기 쌀밥), 청보리 해산물, 열대과일 디저트.', en: 'Wenchang chicken rice, seafood and tropical fruit desserts.' } }] }
+  },
+  'MTA-OB-HAK34T': {
+    hotelGrade: { ko: '4성', en: '4-star' },
+    points: [
+      { ko: '2·3일차 전일정 관광 — 차량·가이드 동행', en: 'Full sightseeing on days 2 and 3 with car and guide' },
+      { ko: '열대야생동물원·관란호·화산구 지질공원', en: 'Tropical Wildlife Park, Mission Hills and the volcanic geopark' },
+      { ko: '4일차 시내투어 후 중식 → 공항', en: 'Day 4 city tour, lunch, then the airport' }
+    ],
+    days: [
+      { n: 1, title: { ko: '인천 → 하이커우', en: 'Incheon → Haikou' },
+        blocks: [
+          { t: '19:00', text: { ko: '인천공항 제2여객터미널 집결', en: 'Meet at Incheon Terminal 2' } },
+          { t: '21:20', text: { ko: 'HU450 출발 → 01:00(+1) 하이커우 도착', en: 'HU450 departs → Haikou 01:00 (+1)' } },
+          { t: '02:00', text: { ko: '미팅 후 시내 호텔 체크인', en: 'Met at arrivals, check in at the city hotel' } }
+        ],
+        meals: { d: { ko: '기내식', en: 'In-flight meal' } },
+        stay: { name: { ko: '하이커우 시내 4성 호텔', en: '4-star hotel in central Haikou' }, grade: '4성' } },
+      { n: 2, title: { ko: '하이커우 시내 관광', en: 'Haikou city tour' },
+        blocks: [
+          { t: '09:00', text: { ko: '기루노가 옛 아케이드 거리', en: 'Qilou old arcade street' } },
+          { t: '10:40', text: { ko: '펑샤오강 영화공사', en: 'Feng Xiaogang Movie Town' } },
+          { t: '12:20', text: { ko: '중식 — 하이난 지방요리', en: 'Lunch — Hainanese dishes' } },
+          { t: '13:40', text: { ko: '화산구 지질공원', en: 'Volcanic crater geopark' } },
+          { t: '16:10', text: { ko: '만록원 산책', en: 'Evergreen Park walk' } },
+          { t: '17:40', text: { ko: '석식 후 호텔', en: 'Dinner, then the hotel' } }
+        ],
+        meals: { b: { ko: '호텔식', en: 'Hotel' }, l: { ko: '현지식', en: 'Local' }, d: { ko: '현지식', en: 'Local' } },
+        stay: { name: { ko: '하이커우 시내 4성 호텔', en: '4-star hotel in central Haikou' }, grade: '4성' } },
+      { n: 3, title: { ko: '하이커우 전일 관광', en: 'A full day of sightseeing' },
+        blocks: [
+          { t: '09:00', text: { ko: '하이난 열대야생동물원', en: 'Hainan Tropical Wildlife Park' } },
+          { t: '11:50', text: { ko: '중식', en: 'Lunch' } },
+          { t: '13:10', text: { ko: '관란호(미션힐스) 리조트 지구 산책', en: 'Mission Hills resort district walk' } },
+          { t: '16:30', text: { ko: '치러우 샤오츠지에(骑楼小吃街) 먹자거리', en: 'Qilou food lanes' } },
+          { t: '18:00', text: { ko: '석식 후 호텔', en: 'Dinner, then the hotel' } }
+        ],
+        meals: { b: { ko: '호텔식', en: 'Hotel' }, l: { ko: '현지식', en: 'Local' }, d: { ko: '현지식', en: 'Local' } },
+        stay: { name: { ko: '하이커우 시내 4성 호텔', en: '4-star hotel in central Haikou' }, grade: '4성' } },
+      { n: 4, title: { ko: '하이커우 → 인천', en: 'Haikou → Incheon' },
+        blocks: [
+          { t: '09:00', text: { ko: '오공사(五公祠)와 하이뎬 해변 산책', en: 'Wugong Ci shrine and Haidian Beach walk' } },
+          { t: '12:00', text: { ko: '중식 후 공항 이동(약 40분)', en: 'Lunch, then airport transfer (about 40 min)' } },
+          { t: '15:15', text: { ko: 'HU449 출발 → 20:15 인천 도착', en: 'HU449 departs → Incheon 20:15' } }
+        ],
+        meals: { b: { ko: '호텔식', en: 'Hotel' }, l: { ko: '현지식', en: 'Local' }, d: { ko: '기내식', en: 'In-flight meal' } } }
+    ],
+    hotels: [
+      { name: { ko: '하이커우 시내 4성 호텔 (확정 예정)', en: '4-star hotel in central Haikou (to be confirmed)' }, grade: '4성', area: { ko: '기루노가·만록원 도보권', en: 'Walking distance to Qilou street and Evergreen Park' }, room: { ko: '2인 1실 (룸조인 가능)', en: 'Twin sharing (room share available)' }, amen: [{ ko: '조식', en: 'Breakfast' }, { ko: '무료 Wi-Fi', en: 'Free Wi-Fi' }, { ko: '수영장', en: 'Pool' }], nights: 3 }
+    ],
+    meals: { special: [{ name: { ko: '하이난 지방요리', en: 'Hainanese local dishes' }, desc: { ko: '지볼리(닭고기 쌀밥), 해산물 요리, 치러우 거리 간식.', en: 'Wenchang chicken rice, seafood dishes and Qilou street snacks.' } }] }
+  },
+  'MTA-OB-HAK45': {
+    hotelGrade: { ko: '4성', en: '4-star' },
+    points: [
+      { ko: '2·3일차 관광 + 4일차 전일 자유', en: 'Sightseeing on days 2–3, a whole free day on day 4' },
+      { ko: '4박으로 여유 있게 — 해변·온천 하루', en: 'Four nights, with a full day for beach or hot springs' },
+      { ko: '5일차 시내투어 후 중식 → 공항', en: 'Day 5 city tour, lunch, then the airport' }
+    ],
+    days: [
+      { n: 1, title: { ko: '인천 → 하이커우', en: 'Incheon → Haikou' },
+        blocks: [
+          { t: '19:00', text: { ko: '인천공항 제2여객터미널 집결', en: 'Meet at Incheon Terminal 2' } },
+          { t: '21:20', text: { ko: 'HU450 출발 → 01:00(+1) 하이커우 도착', en: 'HU450 departs → Haikou 01:00 (+1)' } },
+          { t: '02:00', text: { ko: '미팅 후 시내 호텔 체크인', en: 'Met at arrivals, check in at the city hotel' } }
+        ],
+        meals: { d: { ko: '기내식', en: 'In-flight meal' } },
+        stay: { name: { ko: '하이커우 시내 4성 호텔', en: '4-star hotel in central Haikou' }, grade: '4성' } },
+      { n: 2, title: { ko: '하이커우 시내 관광', en: 'Haikou city tour' },
+        blocks: [
+          { t: '09:00', text: { ko: '기루노가 옛 아케이드 거리', en: 'Qilou old arcade street' } },
+          { t: '10:40', text: { ko: '펑샤오강 영화공사', en: 'Feng Xiaogang Movie Town' } },
+          { t: '12:20', text: { ko: '중식 — 하이난 지방요리', en: 'Lunch — Hainanese dishes' } },
+          { t: '13:40', text: { ko: '만록원 산책', en: 'Evergreen Park walk' } },
+          { t: '15:40', text: { ko: '시내 자유 (하이뎬 해변)', en: 'Free time in town (Haidian Beach)' } },
+          { t: '17:40', text: { ko: '석식 후 호텔', en: 'Dinner, then the hotel' } }
+        ],
+        meals: { b: { ko: '호텔식', en: 'Hotel' }, l: { ko: '현지식', en: 'Local' }, d: { ko: '현지식', en: 'Local' } },
+        stay: { name: { ko: '하이커우 시내 4성 호텔', en: '4-star hotel in central Haikou' }, grade: '4성' } },
+      { n: 3, title: { ko: '하이커우 관광', en: 'Haikou sightseeing' },
+        blocks: [
+          { t: '09:00', text: { ko: '화산구 지질공원(마르 화산 분화구)', en: 'Volcanic crater geopark' } },
+          { t: '11:40', text: { ko: '중식', en: 'Lunch' } },
+          { t: '13:00', text: { ko: '오공사(五公祠)', en: 'Wugong Ci shrine' } },
+          { t: '14:40', text: { ko: '하이뎬 해변·홀리데이비치 산책', en: 'Haidian and Holiday Beach walk' } },
+          { t: '17:30', text: { ko: '석식 후 호텔', en: 'Dinner, then the hotel' } }
+        ],
+        meals: { b: { ko: '호텔식', en: 'Hotel' }, l: { ko: '현지식', en: 'Local' }, d: { ko: '현지식', en: 'Local' } },
+        stay: { name: { ko: '하이커우 시내 4성 호텔', en: '4-star hotel in central Haikou' }, grade: '4성' } },
+      { n: 4, free: true, title: { ko: '전일 자유', en: 'A full free day' },
+        blocks: [
+          { t: '09:00', text: { ko: '호텔 조식 후 전일 자유 — 차량·가이드 미제공', en: 'Breakfast, then free all day — no car or guide' } }
+        ],
+        meals: { b: { ko: '호텔식', en: 'Hotel' } },
+        stay: { name: { ko: '하이커우 시내 4성 호텔', en: '4-star hotel in central Haikou' }, grade: '4성' } },
+      { n: 5, title: { ko: '하이커우 → 인천', en: 'Haikou → Incheon' },
+        blocks: [
+          { t: '09:30', text: { ko: '치러우 샤오츠지에 먹자거리 또는 시내 산책', en: 'Qilou food lanes or a city walk' } },
+          { t: '12:00', text: { ko: '중식 후 공항 이동(약 40분)', en: 'Lunch, then airport transfer (about 40 min)' } },
+          { t: '15:15', text: { ko: 'HU449 출발 → 20:15 인천 도착', en: 'HU449 departs → Incheon 20:15' } }
+        ],
+        meals: { b: { ko: '호텔식', en: 'Hotel' }, l: { ko: '현지식', en: 'Local' }, d: { ko: '기내식', en: 'In-flight meal' } } }
+    ],
+    hotels: [
+      { name: { ko: '하이커우 시내 4성 호텔 (확정 예정)', en: '4-star hotel in central Haikou (to be confirmed)' }, grade: '4성', area: { ko: '기루노가·만록원 도보권', en: 'Walking distance to Qilou street and Evergreen Park' }, room: { ko: '2인 1실', en: 'Twin sharing' }, amen: [{ ko: '조식', en: 'Breakfast' }, { ko: '무료 Wi-Fi', en: 'Free Wi-Fi' }, { ko: '수영장', en: 'Pool' }], nights: 4 }
+    ],
+    meals: { special: [{ name: { ko: '하이난 지방요리', en: 'Hainanese local dishes' }, desc: { ko: '지볼리(닭고기 쌀밥), 청보리 해산물, 열대과일.', en: 'Wenchang chicken rice, seafood and tropical fruit.' } }] }
+  },
+
+  /* ======================================================================
      8. 일본·동남아 대표 상품 — 식사·숙박 표기 보강
      ====================================================================== */
   'MTA-OB-KIX': {

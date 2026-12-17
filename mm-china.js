@@ -812,5 +812,471 @@ window.MM_CN = [
  "sumZh": "从仁川飞抵成都，先看大熊猫繁育研究基地与锦里，再用一天走都江堰两千两百年的水利工程和青城山。高铁两小时抵达重庆：磁器口古镇、洪崖洞十一层夜景、穿楼而过的李子坝轻轨、长江索道，再乘两江游船看双江交汇。随后三天留给张家界——天门山7,455米索道与999级天梯的通天洞、袁家界“阿凡达”峰林与天子山、金鞭溪与宝峰湖。最后在广州以陈家祠、荔枝湾早茶、永庆坊、广州塔488米观景台和珠江夜游收尾。全程专车、韩语领队与当地导游、11晚酒店（含早餐）、国际机票与三段高铁、门票和旅行保险均已包含，可按家庭、情侣或小团的人数与日期调整行程。",
  "sumJa": "仁川から成都へ飛び、ジャイアントパンダ繁育研究基地と錦里で四川省の第一印象を味わい、都江堰の二千年余りの水利遺構と青城山でもう一日。高速鉄道で二時間の重慶では、磁器口の古鎮と洪崖洞の十一層の夜景、ビルを貫く李子垻のモノレールと長江ロープウェイ、両江遊覧船から二つの川が出会う街を眺めます。張家界では天门山の7,455mロープウェイと999段の階段の天門洞、袁家界の「アバター」の峰林と天子山、金鞭渓と宝峰湖まで三日間をゆっくり使います。最後の広州では陳氏書院と茘枝湾の飲茶、永慶坊、広州塔488mの展望台、珠江ナイトクルーズで旅を閉じます。全日専用車、韓国語添乗員と現地ガイド、ホテル11泊（朝食付き）、国際線航空券と高速鉄道三区間、入場料、旅行保険を含む完全プライベート商品で、ご家族・カップル・少人数の人数と日程に合わせて調整します。",
  "sumRu": "Из Инчхона вы летите в Чэнду — питомник больших панд и переулки Цзиньли, затем целый день на ирригационных сооружениях Дуцзянъяня возрастом 2200 лет и горе Цинчэн. Два часа на скоростном поезде — и вы в Чунцине: старый город Цыцикоу, одиннадцать этажей Хунъядуна в огнях, монорельс Лицзыба, проходящий сквозь дом, канатная дорога через Янцзы и ночной круиз по двум рекам. Три неторопливых дня в Чжанцзяцзе: канатная дорога Тяньмэнь 7455 м и 999 ступеней к пещере Тяньмэнь, столбы Юаньцзяцзе и гора Тяньцзы, ручей Цзиньбянь и озеро Баофэн. Гуанчжоу завершает путь храмом Чэнь, утренним чаем в Личживань, кварталом Юнцинфан, смотровой площадкой Кантон-Тауэр 488 м и круизом по Жемчужной реке. Включены частный транспорт на всём маршруте, корейскоговорящий сопровождающий с местным гидом, 11 ночей с завтраками, международные перелёты, три участка скоростной железной дороги, входные билеты и страховка."
+},
+{
+ "code": "MTA-OB-HAK23",
+ "ko": "[해남항공 2박3일] 하이커우 시내 4·5성급 에어텔 — 미팅·샌딩 포함",
+ "en": "[Hainan Airlines 3D2N] Haikou City Air-tel, 4 or 5 star — meet & greet transfers included",
+ "zh": "【海南航空·3天2晚】海口市区4·5星机+酒 — 含接送机",
+ "ja": "【海南航空・2泊3日】海口市内4・5つ星エアテル — 送迎付き",
+ "ru": "[Hainan Airlines, 3 дня] Хаоукоу: отель 4–5* в центре + перелёт, трансферы включены",
+ "region": "china",
+ "subregion": "haikou",
+ "style": [
+  "family",
+  "senior"
+ ],
+ "days": 3,
+ "nights": 2,
+ "dur": "",
+ "price": null,
+ "photo": "images/outbound-haikou.webp",
+ "badge": "해남항공 직항",
+ "min": 2,
+ "priv": true,
+ "three": false,
+ "sum": "인천에서 밤 비행기로 떠나 하이커우에 새벽 1시에 닿는 2박 3일 에어텔입니다. 공항에서 미팅해 전용차량으로 시내 호텔까지 모셔다 드리고, 이틀째는 하이뎬 해변과 홀리데이비치, 기루노가(치러우라오지에), 시내 온천 가운데 원하는 곳을 골라 자유롭게 다니시면 됩니다. 시내 4성급과 5성급 가운데 고르실 수 있고 조식과 공항 왕복 샌딩, 여행자보험이 포함됩니다. 마지막 날은 오후 3시 15분 해남항공 편으로 돌아옵니다.",
+ "sumEn": "A two-night air-and-hotel package that leaves Incheon on the evening flight and reaches Haikou at 01:00. We meet you at the airport and drive you to a city hotel; day two is free for Haidian Beach, Holiday Beach, the Qilou old street arcades or a hot spring in town. Choose a 4-star or 5-star hotel in the city — breakfast, return airport transfers and travel insurance are included. The last afternoon departs on Hainan Airlines at 15:15.",
+ "it": [
+  "1일차 인천 → 하이커우 — 19:00 인천공항 제2여객터미널 집결 · 21:20 해남항공 HU450 출발 · 01:00(+1) 하이커우 메이란공항 도착 · 입국 수속 후 미팅 · 전용차량으로 시내 호텔 이동(약 40분) · 02:00 체크인",
+  "2일차 하이커우 자유 — 호텔 조식 · 전일 자유일정(하이뎬 해변 · 홀리데이비치 · 기루노가 · 시내 온천 중 선택) · 차량·가이드 미제공 · 호텔 1박",
+  "3일차 하이커우 → 인천 — 호텔 조식 · 11:30 체크아웃 · 12:00 공항 샌딩(약 40분) · 13:00 메이란공항 도착 · 단체 수속 · 15:15 해남항공 HU449 출발 · 20:15 인천 도착"
+ ],
+ "itEn": [
+  "Day 1 Incheon → Haikou — 19:00 meet at Incheon Terminal 2 · 21:20 Hainan Airlines HU450 departs · 01:00 (+1) land at Haikou Meilan · immigration, meet and greet · private car to the city hotel (about 40 min) · 02:00 check-in",
+  "Day 2 Haikou at leisure — hotel breakfast · free day (Haidian Beach, Holiday Beach, Qilou old street or a city hot spring) · no car or guide · hotel night",
+  "Day 3 Haikou → Incheon — hotel breakfast · 11:30 check-out · 12:00 airport transfer (about 40 min) · 13:00 Meilan airport and group check-in · 15:15 Hainan Airlines HU449 departs · 20:15 arrive Incheon"
+ ],
+ "inc": [
+  "왕복 항공료 (해남항공 HU450 인천 21:20 → 하이커우 01:00+1 · HU449 하이커우 15:15 → 인천 20:15) · 유류할증료 · 공항세",
+  "위탁 수하물 23kg + 기내 10kg (해남항공 동계 기준 2026.10.25~2027.03.27)",
+  "하이커우 시내 4성급 또는 5성급 호텔 2박 (2인 1실 트윈 · 조식 포함)",
+  "공항 ↔ 호텔 왕복 미팅·샌딩 전용차량 + 현지 안내",
+  "여행자보험 (국내 원 보험 기준)"
+ ],
+ "incEn": [
+  "Return air fare on Hainan Airlines HU450 Incheon 21:20 → Haikou 01:00 (+1) / HU449 Haikou 15:15 → Incheon 20:15, fuel surcharge and airport tax",
+  "23 kg checked baggage plus 10 kg carry-on (Hainan Airlines winter season 2026.10.25–2027.03.27)",
+  "2 nights at a 4-star or 5-star hotel in central Haikou (twin sharing, breakfast included)",
+  "Return airport–hotel meet & greet transfers by private car with local assistance",
+  "Travel insurance (Korean domestic insurer basis)"
+ ],
+ "exc": [
+  "조식 외 식사",
+  "개인 경비 · 음료 · 주류",
+  "선택 관광 · 일정 외 입장료",
+  "가이드 · 기사 팁",
+  "1인 1실 사용 시 싱글차지",
+  "비자 발급 비용 (필요 시)",
+  "천재지변 · 결항에 따른 추가 비용"
+ ],
+ "excEn": [
+  "Meals other than breakfast",
+  "Personal expenses, drinks and alcohol",
+  "Optional tours and admissions outside the itinerary",
+  "Guide and driver tips",
+  "Single supplement for sole use of a room",
+  "Visa fees where required",
+  "Extra costs from natural disasters or cancelled flights"
+ ],
+ "tags": [
+  "#해남항공",
+  "#하이커우",
+  "#하이난",
+  "#에어텔",
+  "#2박3일"
+ ],
+ "dep": {
+  "ko": "월~수 / 토~월 출발 · HU450 인천 21:20 → 하이커우 01:00+1 · HU449 하이커우 15:15 → 인천 20:15 · 최소 2명",
+  "en": "Mon–Wed and Sat–Mon departures · HU450 Incheon 21:20 → Haikou 01:00 (+1) · HU449 Haikou 15:15 → Incheon 20:15 · min. 2 travellers"
+ },
+ "city": {
+  "ko": "하이커우",
+  "en": "Haikou"
+ },
+ "meet": [
+  {
+   "t": "19:00",
+   "ko": "인천공항 제2여객터미널 출발층",
+   "en": "Incheon Terminal 2 departure hall"
+  },
+  {
+   "t": "02:00",
+   "ko": "하이커우 메이란공항 도착층 미팅",
+   "en": "Haikou Meilan arrivals meeting point"
+  }
+ ],
+ "tz": "Asia/Shanghai",
+ "rooms": [
+  1,
+  2
+ ],
+ "roomJoin": false,
+ "care": [
+  "airportPickup",
+  "transfer",
+  "emergency"
+ ],
+ "guide": false
+},
+{
+ "code": "MTA-OB-HAK34F",
+ "ko": "[해남항공 3박4일] 하이커우 반자유 투어 — 3일차 전일 자유시간",
+ "en": "[Hainan Airlines 4D3N] Haikou Semi-free Tour — day 3 completely free",
+ "zh": "【海南航空·4天3晚】海口半自由行 — 第3天全天自由",
+ "ja": "【海南航空・3泊4日】海口セミフリーツアー — 3日目は終日フリー",
+ "ru": "[Hainan Airlines, 4 дня] Хаоукоу: полусамостоятельный тур — 3-й день полностью свободен",
+ "region": "china",
+ "subregion": "haikou",
+ "style": [
+  "family",
+  "senior",
+  "group"
+ ],
+ "days": 4,
+ "nights": 3,
+ "dur": "",
+ "price": null,
+ "photo": "images/outbound-haikou.webp",
+ "badge": "해남항공 직항",
+ "min": 2,
+ "priv": true,
+ "three": false,
+ "sum": "이틀은 함께 다니고 하루는 온전히 내 시간으로 쓰는 3박 4일입니다. 첫날 밤 비행기로 하이커우에 들어와 시내 호텔에 묵고, 둘째 날은 기루노가 옛 거리와 펑샤오강 영화공사, 화산구 지질공원, 만록원을 차량과 가이드와 함께 돕니다. 셋째 날은 차량과 가이드 없이 전일 자유시간이라 하이뎬 해변에서 쉬거나 시내 온천, 쇼핑을 마음대로 즐기실 수 있습니다. 마지막 날은 시내를 한 바퀴 돈 뒤 점심을 먹고 공항으로 가 3시 15분 편으로 돌아옵니다.",
+ "sumEn": "Two guided days and one completely free day in four days. The first night flight lands after midnight and puts you in a city hotel; day two covers the Qilou old arcade street, Feng Xiaogang Movie Town, the volcanic crater geopark and Evergreen Park with a private car and guide. Day three is free — no car, no guide — for Haidian Beach, a hot spring or shopping at your own pace. The last day loops the city, stops for lunch and transfers to the airport for the 15:15 flight home.",
+ "it": [
+  "1일차 인천 → 하이커우 — 19:00 인천공항 제2여객터미널 집결 · 21:20 해남항공 HU450 출발 · 01:00(+1) 메이란공항 도착 · 미팅 후 전용차량으로 시내 호텔 이동 · 02:00 체크인",
+  "2일차 하이커우 시내 관광 — 호텔 조식 · 09:00 기루노가(치러우라오지에) 옛 아케이드 거리 · 10:40 펑샤오강 영화공사(풍소강전영공사) · 12:20 중식 하이난 지방요리 · 13:40 화산구 지질공원(마르 화산 분화구) · 16:10 만록원 산책 · 17:40 석식 · 19:00 호텔",
+  "3일차 전일 자유 — 호텔 조식 · 차량·가이드 미제공 · 하이뎬 해변·홀리데이비치·온천·시내 쇼핑 자유 · 호텔 1박",
+  "4일차 하이커우 → 인천 — 호텔 조식 · 09:00 오공사(五公祠)와 하이뎬 해변 산책 · 11:20 시내투어 마무리 · 12:00 중식 · 12:40 공항 이동(약 40분) · 13:40 수속 · 15:15 해남항공 HU449 출발 · 20:15 인천 도착"
+ ],
+ "itEn": [
+  "Day 1 Incheon → Haikou — 19:00 meet at Incheon Terminal 2 · 21:20 Hainan Airlines HU450 departs · 01:00 (+1) land at Meilan · meet and greet, private car to the city hotel · 02:00 check-in",
+  "Day 2 Haikou city tour — hotel breakfast · 09:00 Qilou old arcade street · 10:40 Feng Xiaogang Movie Town · 12:20 Hainanese lunch · 13:40 volcanic crater geopark · 16:10 Evergreen Park walk · 17:40 dinner · 19:00 hotel",
+  "Day 3 fully free — hotel breakfast · no car or guide · Haidian Beach, Holiday Beach, hot springs or city shopping at leisure · hotel night",
+  "Day 4 Haikou → Incheon — hotel breakfast · 09:00 Five Officials' Shrine (Wugong Ci) and Haidian Beach walk · 11:20 city tour ends · 12:00 lunch · 12:40 airport transfer (about 40 min) · 13:40 check-in · 15:15 Hainan Airlines HU449 departs · 20:15 arrive Incheon"
+ ],
+ "inc": [
+  "왕복 항공료 (해남항공 HU450 인천 21:20 → 하이커우 01:00+1 · HU449 하이커우 15:15 → 인천 20:15) · 유류할증료 · 공항세",
+  "위탁 수하물 23kg + 기내 10kg (해남항공 동계 기준 2026.10.25~2027.03.27)",
+  "하이커우 시내 4성급 호텔 3박 (2인 1실 트윈 · 조식 포함)",
+  "공항 ↔ 호텔 왕복 미팅·샌딩 전용차량 + 현지 안내",
+  "2일차·4일차 전일정 전용차량과 한국어 가능 가이드 동행",
+  "일정표 기재 식사 (조식 3 · 중식 2 · 석식 1)",
+  "기루노가 · 펑샤오강 영화공사 · 화산구 지질공원 · 만록원 · 오공사 입장료",
+  "여행자보험 (국내 원 보험 기준)"
+ ],
+ "incEn": [
+  "Return air fare on Hainan Airlines HU450 Incheon 21:20 → Haikou 01:00 (+1) / HU449 Haikou 15:15 → Incheon 20:15, fuel surcharge and airport tax",
+  "23 kg checked baggage plus 10 kg carry-on (Hainan Airlines winter season 2026.10.25–2027.03.27)",
+  "3 nights at a 4-star hotel in central Haikou (twin sharing, breakfast included)",
+  "Return airport–hotel meet & greet transfers by private car with local assistance",
+  "Private car and Korean-speaking local guide on days 2 and 4",
+  "Meals listed in the itinerary (3 breakfasts, 2 lunches, 1 dinner)",
+  "Admissions — Qilou street, Movie Town, volcanic geopark, Evergreen Park, Wugong Ci",
+  "Travel insurance (Korean domestic insurer basis)"
+ ],
+ "exc": [
+  "조식 외 식사",
+  "개인 경비 · 음료 · 주류",
+  "선택 관광 · 일정 외 입장료",
+  "가이드 · 기사 팁",
+  "1인 1실 사용 시 싱글차지",
+  "비자 발급 비용 (필요 시)",
+  "천재지변 · 결항에 따른 추가 비용",
+  "3일차 자유시간의 차량·가이드·식사"
+ ],
+ "excEn": [
+  "Meals other than breakfast",
+  "Personal expenses, drinks and alcohol",
+  "Optional tours and admissions outside the itinerary",
+  "Guide and driver tips",
+  "Single supplement for sole use of a room",
+  "Visa fees where required",
+  "Extra costs from natural disasters or cancelled flights",
+  "Car, guide and meals on the free third day"
+ ],
+ "tags": [
+  "#해남항공",
+  "#하이커우",
+  "#하이난",
+  "#반자유",
+  "#3박4일"
+ ],
+ "dep": {
+  "ko": "수~토 / 금~월 출발 · HU450 인천 21:20 → 하이커우 01:00+1 · HU449 하이커우 15:15 → 인천 20:15 · 최소 2명",
+  "en": "Wed–Sat and Fri–Mon departures · HU450 Incheon 21:20 → Haikou 01:00 (+1) · HU449 Haikou 15:15 → Incheon 20:15 · min. 2 travellers"
+ },
+ "city": {
+  "ko": "하이커우",
+  "en": "Haikou"
+ },
+ "meet": [
+  {
+   "t": "19:00",
+   "ko": "인천공항 제2여객터미널 출발층",
+   "en": "Incheon Terminal 2 departure hall"
+  },
+  {
+   "t": "02:00",
+   "ko": "하이커우 메이란공항 도착층 미팅",
+   "en": "Haikou Meilan arrivals meeting point"
+  },
+  {
+   "t": "09:00",
+   "ko": "2일차 호텔 로비 (가이드 미팅)",
+   "en": "Day 2 hotel lobby, guide meeting"
+  }
+ ],
+ "tz": "Asia/Shanghai",
+ "rooms": [
+  1,
+  2
+ ],
+ "roomJoin": false,
+ "care": [
+  "airportPickup",
+  "car",
+  "guide",
+  "emergency"
+ ],
+ "guide": true
+},
+{
+ "code": "MTA-OB-HAK34T",
+ "ko": "[해남항공 3박4일] 하이커우 풀관광 투어 — 2·3일차 전일정 관광",
+ "en": "[Hainan Airlines 4D3N] Haikou Full Sightseeing Tour — full days on days 2 and 3",
+ "zh": "【海南航空·4天3晚】海口全景跟团 — 第2·3天全天游览",
+ "ja": "【海南航空・3泊4日】海口フル観光ツアー — 2・3日目は終日観光",
+ "ru": "[Hainan Airlines, 4 дня] Хаоукоу: полная экскурсионная программа — 2-й и 3-й дни целиком",
+ "region": "china",
+ "subregion": "haikou",
+ "style": [
+  "senior",
+  "family",
+  "group"
+ ],
+ "days": 4,
+ "nights": 3,
+ "dur": "",
+ "price": null,
+ "photo": "images/outbound-haikou.webp",
+ "badge": "해남항공 직항",
+ "min": 2,
+ "priv": true,
+ "three": false,
+ "sum": "하이커우를 이틀 내내 차량과 가이드와 함께 도는 3박 4일입니다. 둘째 날은 기루노가 옛 거리와 펑샤오강 영화공사, 화산구 지질공원, 만록원을 돌고, 셋째 날은 하이난 열대야생동물원과 관란호 리조트 지구, 치러우 샤오츠지에 먹자거리까지 이어집니다. 첫날 밤 비행기로 들어와 시내 호텔에 사흘 묵고, 마지막 날은 오공사와 하이뎬 해변을 본 뒤 점심을 먹고 공항으로 갑니다. 차량·가이드·입장료·일정표 기재 식사와 여행자보험이 모두 포함됩니다.",
+ "sumEn": "Two full days of sightseeing with a car and guide in four days. Day two runs through the Qilou arcade street, Feng Xiaogang Movie Town, the volcanic geopark and Evergreen Park; day three takes in the Hainan Tropical Wildlife Park, the Mission Hills resort district and the Qilou food lanes. You arrive on the late flight and stay three nights in the city, and the last day visits Wugong Ci and Haidian Beach before lunch and the airport. Car, guide, admissions, the listed meals and travel insurance are all included.",
+ "it": [
+  "1일차 인천 → 하이커우 — 19:00 인천공항 제2여객터미널 집결 · 21:20 해남항공 HU450 출발 · 01:00(+1) 메이란공항 도착 · 미팅 후 전용차량으로 시내 호텔 이동 · 02:00 체크인",
+  "2일차 하이커우 시내 관광 — 호텔 조식 · 09:00 기루노가(치러우라오지에) 옛 아케이드 거리 · 10:40 펑샤오강 영화공사 · 12:20 중식 하이난 지방요리 · 13:40 화산구 지질공원 · 16:10 만록원 · 17:40 석식 · 19:00 호텔",
+  "3일차 하이커우 전일 관광 — 호텔 조식 · 09:00 하이난 열대야생동물원 · 11:50 중식 · 13:10 관란호(미션힐스) 리조트 지구 산책 · 16:30 치러우 샤오츠지에(骑楼小吃街) 먹자거리 · 18:00 석식 · 19:30 호텔",
+  "4일차 하이커우 → 인천 — 호텔 조식 · 09:00 오공사(五公祠) · 10:20 하이뎬 해변 산책 · 11:20 시내투어 마무리 · 12:00 중식 · 12:40 공항 이동(약 40분) · 13:40 수속 · 15:15 해남항공 HU449 출발 · 20:15 인천 도착"
+ ],
+ "itEn": [
+  "Day 1 Incheon → Haikou — 19:00 meet at Incheon Terminal 2 · 21:20 Hainan Airlines HU450 departs · 01:00 (+1) land at Meilan · meet and greet, private car to the city hotel · 02:00 check-in",
+  "Day 2 Haikou city tour — hotel breakfast · 09:00 Qilou old arcade street · 10:40 Feng Xiaogang Movie Town · 12:20 Hainanese lunch · 13:40 volcanic crater geopark · 16:10 Evergreen Park · 17:40 dinner · 19:00 hotel",
+  "Day 3 full-day sightseeing — hotel breakfast · 09:00 Hainan Tropical Wildlife Park · 11:50 lunch · 13:10 Mission Hills resort district walk · 16:30 Qilou food lanes · 18:00 dinner · 19:30 hotel",
+  "Day 4 Haikou → Incheon — hotel breakfast · 09:00 Wugong Ci shrine · 10:20 Haidian Beach walk · 11:20 city tour ends · 12:00 lunch · 12:40 airport transfer (about 40 min) · 13:40 check-in · 15:15 Hainan Airlines HU449 departs · 20:15 arrive Incheon"
+ ],
+ "inc": [
+  "왕복 항공료 (해남항공 HU450 인천 21:20 → 하이커우 01:00+1 · HU449 하이커우 15:15 → 인천 20:15) · 유류할증료 · 공항세",
+  "위탁 수하물 23kg + 기내 10kg (해남항공 동계 기준 2026.10.25~2027.03.27)",
+  "하이커우 시내 4성급 호텔 3박 (2인 1실 트윈 · 조식 포함)",
+  "공항 ↔ 호텔 왕복 미팅·샌딩 전용차량 + 현지 안내",
+  "2·3·4일차 전일정 전용차량과 한국어 가능 가이드 동행",
+  "일정표 기재 식사 (조식 3 · 중식 3 · 석식 2)",
+  "기루노가 · 펑샤오강 영화공사 · 화산구 지질공원 · 만록원 · 열대야생동물원 · 관란호 · 오공사 입장료",
+  "여행자보험 (국내 원 보험 기준)"
+ ],
+ "incEn": [
+  "Return air fare on Hainan Airlines HU450 Incheon 21:20 → Haikou 01:00 (+1) / HU449 Haikou 15:15 → Incheon 20:15, fuel surcharge and airport tax",
+  "23 kg checked baggage plus 10 kg carry-on (Hainan Airlines winter season 2026.10.25–2027.03.27)",
+  "3 nights at a 4-star hotel in central Haikou (twin sharing, breakfast included)",
+  "Return airport–hotel meet & greet transfers by private car with local assistance",
+  "Private car and Korean-speaking local guide on days 2, 3 and 4",
+  "Meals listed in the itinerary (3 breakfasts, 3 lunches, 2 dinners)",
+  "Admissions — Qilou street, Movie Town, volcanic geopark, Evergreen Park, Tropical Wildlife Park, Mission Hills, Wugong Ci",
+  "Travel insurance (Korean domestic insurer basis)"
+ ],
+ "exc": [
+  "조식 외 식사",
+  "개인 경비 · 음료 · 주류",
+  "선택 관광 · 일정 외 입장료",
+  "가이드 · 기사 팁",
+  "1인 1실 사용 시 싱글차지",
+  "비자 발급 비용 (필요 시)",
+  "천재지변 · 결항에 따른 추가 비용"
+ ],
+ "excEn": [
+  "Meals other than breakfast",
+  "Personal expenses, drinks and alcohol",
+  "Optional tours and admissions outside the itinerary",
+  "Guide and driver tips",
+  "Single supplement for sole use of a room",
+  "Visa fees where required",
+  "Extra costs from natural disasters or cancelled flights"
+ ],
+ "tags": [
+  "#해남항공",
+  "#하이커우",
+  "#하이난",
+  "#풀관광",
+  "#3박4일"
+ ],
+ "dep": {
+  "ko": "수~토 / 금~월 출발 · HU450 인천 21:20 → 하이커우 01:00+1 · HU449 하이커우 15:15 → 인천 20:15 · 최소 2명",
+  "en": "Wed–Sat and Fri–Mon departures · HU450 Incheon 21:20 → Haikou 01:00 (+1) · HU449 Haikou 15:15 → Incheon 20:15 · min. 2 travellers"
+ },
+ "city": {
+  "ko": "하이커우",
+  "en": "Haikou"
+ },
+ "meet": [
+  {
+   "t": "19:00",
+   "ko": "인천공항 제2여객터미널 출발층",
+   "en": "Incheon Terminal 2 departure hall"
+  },
+  {
+   "t": "02:00",
+   "ko": "하이커우 메이란공항 도착층 미팅",
+   "en": "Haikou Meilan arrivals meeting point"
+  }
+ ],
+ "tz": "Asia/Shanghai",
+ "rooms": [
+  1,
+  2,
+  3
+ ],
+ "roomJoin": true,
+ "care": [
+  "airportPickup",
+  "car",
+  "guide",
+  "emergency"
+ ],
+ "guide": true
+},
+{
+ "code": "MTA-OB-HAK45",
+ "ko": "[해남항공 4박5일] 하이커우 반자유 투어 — 2·3일차 관광 + 4일차 자유",
+ "en": "[Hainan Airlines 5D4N] Haikou Semi-free Tour — sightseeing days 2–3, free day 4",
+ "zh": "【海南航空·5天4晚】海口半自由行 — 第2·3天游览 + 第4天自由",
+ "ja": "【海南航空・4泊5日】海口セミフリーツアー — 2・3日目観光 + 4日目フリー",
+ "ru": "[Hainan Airlines, 5 дней] Хаоукоу: полусамостоятельный тур — экскурсии 2–3 дни, 4-й свободен",
+ "region": "china",
+ "subregion": "haikou",
+ "style": [
+  "senior",
+  "family",
+  "group"
+ ],
+ "days": 5,
+ "nights": 4,
+ "dur": "",
+ "price": null,
+ "photo": "images/outbound-haikou.webp",
+ "badge": "해남항공 직항",
+ "min": 2,
+ "priv": true,
+ "three": false,
+ "sum": "이틀 관광하고 하루를 비워 두는 4박 5일입니다. 둘째 날은 기루노가와 펑샤오강 영화공사, 만록원을, 셋째 날은 화산구 지질공원과 오공사, 하이뎬 해변을 차량과 가이드와 함께 돌고, 넷째 날은 차량·가이드 없이 전일 자유시간으로 하이난을 천천히 즐기실 수 있습니다. 다섯째 날은 시내를 한 바퀴 돌고 점심을 먹은 뒤 공항으로 가 3시 15분 편으로 인천에 돌아옵니다. 조식 4회와 관광일 식사, 입장료, 여행자보험이 포함됩니다.",
+ "sumEn": "Two sightseeing days with one day left open in five days. Day two takes the Qilou arcade street, Movie Town and Evergreen Park; day three the volcanic geopark, Wugong Ci and Haidian Beach, both with a private car and guide. Day four is free with no car or guide, and the last day loops the city, stops for lunch and reaches the airport for the 15:15 flight. Four breakfasts, meals on touring days, admissions and travel insurance are included.",
+ "it": [
+  "1일차 인천 → 하이커우 — 19:00 인천공항 제2여객터미널 집결 · 21:20 해남항공 HU450 출발 · 01:00(+1) 메이란공항 도착 · 미팅 후 전용차량으로 시내 호텔 이동 · 02:00 체크인",
+  "2일차 하이커우 시내 관광 — 호텔 조식 · 09:00 기루노가(치러우라오지에) 옛 아케이드 거리 · 10:40 펑샤오강 영화공사 · 12:20 중식 하이난 지방요리 · 13:40 만록원 · 15:40 시내 자유(하이뎬 해변) · 17:40 석식 · 19:00 호텔",
+  "3일차 하이커우 관광 — 호텔 조식 · 09:00 화산구 지질공원(마르 화산 분화구) · 11:40 중식 · 13:00 오공사(五公祠) · 14:40 하이뎬 해변·홀리데이비치 산책 · 17:30 석식 · 19:00 호텔",
+  "4일차 전일 자유 — 호텔 조식 · 차량·가이드 미제공 · 온천·해변·쇼핑·시내 자유 · 호텔 1박",
+  "5일차 하이커우 → 인천 — 호텔 조식 · 09:30 치러우 샤오츠지에 먹자거리 또는 시내 산책 · 11:20 시내투어 마무리 · 12:00 중식 · 12:40 공항 이동(약 40분) · 13:40 수속 · 15:15 해남항공 HU449 출발 · 20:15 인천 도착"
+ ],
+ "itEn": [
+  "Day 1 Incheon → Haikou — 19:00 meet at Incheon Terminal 2 · 21:20 Hainan Airlines HU450 departs · 01:00 (+1) land at Meilan · meet and greet, private car to the city hotel · 02:00 check-in",
+  "Day 2 Haikou city tour — hotel breakfast · 09:00 Qilou old arcade street · 10:40 Feng Xiaogang Movie Town · 12:20 Hainanese lunch · 13:40 Evergreen Park · 15:40 free time in town (Haidian Beach) · 17:40 dinner · 19:00 hotel",
+  "Day 3 Haikou sightseeing — hotel breakfast · 09:00 volcanic crater geopark · 11:40 lunch · 13:00 Wugong Ci shrine · 14:40 Haidian and Holiday Beach walk · 17:30 dinner · 19:00 hotel",
+  "Day 4 fully free — hotel breakfast · no car or guide · hot springs, beach, shopping in town at leisure · hotel night",
+  "Day 5 Haikou → Incheon — hotel breakfast · 09:30 Qilou food lanes or a city walk · 11:20 city tour ends · 12:00 lunch · 12:40 airport transfer (about 40 min) · 13:40 check-in · 15:15 Hainan Airlines HU449 departs · 20:15 arrive Incheon"
+ ],
+ "inc": [
+  "왕복 항공료 (해남항공 HU450 인천 21:20 → 하이커우 01:00+1 · HU449 하이커우 15:15 → 인천 20:15) · 유류할증료 · 공항세",
+  "위탁 수하물 23kg + 기내 10kg (해남항공 동계 기준 2026.10.25~2027.03.27)",
+  "하이커우 시내 4성급 호텔 4박 (2인 1실 트윈 · 조식 포함)",
+  "공항 ↔ 호텔 왕복 미팅·샌딩 전용차량 + 현지 안내",
+  "2·3·5일차 전일정 전용차량과 한국어 가능 가이드 동행",
+  "일정표 기재 식사 (조식 4 · 중식 3 · 석식 2)",
+  "기루노가 · 펑샤오강 영화공사 · 만록원 · 화산구 지질공원 · 오공사 입장료",
+  "여행자보험 (국내 원 보험 기준)"
+ ],
+ "incEn": [
+  "Return air fare on Hainan Airlines HU450 Incheon 21:20 → Haikou 01:00 (+1) / HU449 Haikou 15:15 → Incheon 20:15, fuel surcharge and airport tax",
+  "23 kg checked baggage plus 10 kg carry-on (Hainan Airlines winter season 2026.10.25–2027.03.27)",
+  "4 nights at a 4-star hotel in central Haikou (twin sharing, breakfast included)",
+  "Return airport–hotel meet & greet transfers by private car with local assistance",
+  "Private car and Korean-speaking local guide on days 2, 3 and 5",
+  "Meals listed in the itinerary (4 breakfasts, 3 lunches, 2 dinners)",
+  "Admissions — Qilou street, Movie Town, Evergreen Park, volcanic geopark, Wugong Ci",
+  "Travel insurance (Korean domestic insurer basis)"
+ ],
+ "exc": [
+  "조식 외 식사",
+  "개인 경비 · 음료 · 주류",
+  "선택 관광 · 일정 외 입장료",
+  "가이드 · 기사 팁",
+  "1인 1실 사용 시 싱글차지",
+  "비자 발급 비용 (필요 시)",
+  "천재지변 · 결항에 따른 추가 비용",
+  "4일차 자유시간의 차량·가이드·식사"
+ ],
+ "excEn": [
+  "Meals other than breakfast",
+  "Personal expenses, drinks and alcohol",
+  "Optional tours and admissions outside the itinerary",
+  "Guide and driver tips",
+  "Single supplement for sole use of a room",
+  "Visa fees where required",
+  "Extra costs from natural disasters or cancelled flights",
+  "Car, guide and meals on the free fourth day"
+ ],
+ "tags": [
+  "#해남항공",
+  "#하이커우",
+  "#하이난",
+  "#반자유",
+  "#4박5일"
+ ],
+ "dep": {
+  "ko": "월~금 / 토~수 출발 · HU450 인천 21:20 → 하이커우 01:00+1 · HU449 하이커우 15:15 → 인천 20:15 · 최소 2명",
+  "en": "Mon–Fri and Sat–Wed departures · HU450 Incheon 21:20 → Haikou 01:00 (+1) · HU449 Haikou 15:15 → Incheon 20:15 · min. 2 travellers"
+ },
+ "city": {
+  "ko": "하이커우",
+  "en": "Haikou"
+ },
+ "meet": [
+  {
+   "t": "19:00",
+   "ko": "인천공항 제2여객터미널 출발층",
+   "en": "Incheon Terminal 2 departure hall"
+  },
+  {
+   "t": "02:00",
+   "ko": "하이커우 메이란공항 도착층 미팅",
+   "en": "Haikou Meilan arrivals meeting point"
+  }
+ ],
+ "tz": "Asia/Shanghai",
+ "rooms": [
+  1,
+  2
+ ],
+ "roomJoin": false,
+ "care": [
+  "airportPickup",
+  "car",
+  "guide",
+  "emergency"
+ ],
+ "guide": true
 }
 ];

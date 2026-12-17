@@ -6,7 +6,7 @@
   https://mantomankorea.com/rights.html
 */
 /* 맨투맨코리아 PWA 서비스워커 — 셸은 캐시, HTML은 네트워크 우선 */
-var CACHE = 'mantoman-v54';   /* 2026-12-18 v54 — 5대 그랜드 투어(실크로드·중국 전국일주·베트남 종단·한국 전국일주 인바운드·세계일주 21일) + 세계일주 세부지역 + /news/ 발행·운영 멤버스투어 · 이전 v53 — 하이커우 4종 요약 다국어 */
+var CACHE = 'mantoman-v55';   /* 2026-12-18 v55 — /news/ 12/18 여행뉴스 2건(부산 김해공항·부산항 인바운드 관문, 외국인 QR 결제 11만 개) · 이전 v54 — 5대 그랜드 투어(실크로드·중국 전국일주·베트남 종단·한국 전국일주 인바운드·세계일주 21일) + 세계일주 세부지역 + /news/ 발행·운영 멤버스투어 · 이전 v53 — 하이커우 4종 요약 다국어 */
 var SHELL = [
   './', './index.html', './zh.html', './lock-gate.js', './manifest.json',
   './images/logo-mark.png', './images/mantoman-logo.png', './images/logo-mark-96.png',

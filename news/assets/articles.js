@@ -1,6 +1,191 @@
 /* Hidden Local Times — sample articles (창간 준비호 샘플 콘텐츠) */
 window.HLT_ARTICLES = [
  {
+  "id": "busan-gimhae-gateway",
+  "cat": "korea",
+  "featured": "hero",
+  "date": "2026-12-18T07:20:00+09:00",
+  "read": 8,
+  "byline": {
+   "ko": "취재·글 히든로컬타임즈 부산 취재팀 / 사진 자료사진",
+   "en": "Reporting by the Hidden Local Times Busan desk / Photos: file",
+   "ja": "取材・文 ヒドゥンローカルタイムズ釜山取材班／写真＝資料",
+   "zh": "采访·文 隐藏本地时报釜山采访组／照片＝资料"
+  },
+  "place": {
+   "ko": "부산 해운대·강서",
+   "en": "Haeundae & Gangseo, Busan",
+   "ja": "釜山・海雲台・江西",
+   "zh": "釜山·海云台·江西"
+  },
+  "title": {
+   "ko": "인천을 거치지 않는다 — 김해공항과 부산항이 다시 그린 동남권 지도",
+   "en": "No stop in Incheon: Gimhae airport and Busan port are redrawing the south-east",
+   "ja": "仁川を経由しない——金海空港と釜山港が描き直す南東圏の地図",
+   "zh": "不再经停仁川——金海机场与釜山港重画东南圈地图"
+  },
+  "dek": {
+   "ko": "올해 1~10월 김해공항과 부산항으로 들어온 외국인은 271만여 명, 지난해보다 30% 늘었다. 9월 부산을 찾은 외국인 열 명 중 여섯 명은 인천을 거치지 않고 곧장 부산으로 들어왔다. 관문이 바뀌면 여행의 첫날도 바뀐다.",
+   "en": "Between January and October, 2.71 million foreigners entered through Gimhae airport and Busan port, thirty per cent more than last year. In September, six in ten visitors to Busan arrived directly, without passing through Incheon. When the gateway changes, the first day of the trip changes with it.",
+   "ja": "今年一月から十月までに金海空港と釜山港から入国した外国人は271万人余り、前年より30％増えた。九月に釜山を訪れた外国人の十人のうち六人は仁川を経由せず、直接釜山に入った。玄関口が変われば旅の初日も変わる。",
+   "zh": "今年1月至10月，经金海机场和釜山港入境的外国人为271万余人，比去年增加30%。9月到访釜山的外国人中，十人里有六人不经仁川，直接进入釜山。门户一变，旅程的第一天也跟着变。"
+  },
+  "img": {
+   "src": "assets/img/haeundae.jpg",
+   "cap": {
+    "ko": "해운대해수욕장. 부산을 찾은 외국인 열 명 중 여섯 명은 김해공항이나 부산항으로 곧장 들어온다. (자료사진)",
+    "en": "Haeundae beach. Six in ten foreign visitors to Busan now arrive directly through Gimhae airport or Busan port. (File photo)",
+    "ja": "海雲台海水浴場。釜山を訪れる外国人の十人のうち六人は金海空港か釜山港から直接入国する。（資料写真）",
+    "zh": "海云台海水浴场。到访釜山的外国人中，十人里有六人经金海机场或釜山港直接入境。（资料照片）"
+   }
+  },
+  "inline": {
+   "src": "assets/img/gimhae.jpg",
+   "cap": {
+    "ko": "김해국제공항 국제선 출국장. 국제선 여객은 2년 연속 1천만 명을 넘었다. (자료사진)",
+    "en": "The international departure hall at Gimhae. International passengers have passed ten million two years running. (File photo)",
+    "ja": "金海国際空港の国際線出発ロビー。国際線旅客は二年連続で一千万人を超えた。（資料写真）",
+    "zh": "金海国际机场国际出发大厅。国际航线旅客连续两年超过一千万人次。（资料照片）"
+   }
+  },
+  "body": {
+   "ko": [
+    "김해국제공항의 국제선 여객은 지난해에 이어 올해도 1천만 명을 넘었다. 도착장 유리문을 나서면, 먼저 다른 도시를 떠올리기는 어려운 풍경이 이어진다. 올해 1월부터 10월까지 김해공항과 부산항으로 들어온 외국인 관광객은 271만여 명으로 지난해 같은 기간보다 30%가량 늘었다. 같은 기간 인천공항의 외국인 입국 비중은 줄고, 김해공항과 부산항의 비중은 늘었다.",
+    "숫자를 뒤집어 보면 변화가 더 분명하다. 한 플랫폼 택시 가맹사업자가 한국갤럽에 의뢰한 조사에서, 지난 9월 부산을 찾은 외국인 312명 가운데 61.2%가 김해공항이나 부산항으로 바로 입국했다고 답했다. 이 가운데 43.3%는 부산에 머문 뒤 서울·제주·경주 등으로 이동했고, 부산 체류일은 평균 3.8일이었다. 부산이 목적지이자 출발점이 된 것이다. 한국문화관광연구원 손신욱 연구위원은 부산이 관문이면서 경남·울산 등 인근 지역으로 손님을 보내는 송출 역할을 한다고 설명했다.",
+    "관문이 바뀌면 첫날의 동선도 바뀐다. 어느 공항에 내리느냐가 첫 숙소와 첫 끼니를 정하기 때문이다. 김해공항은 부산김해경전철로 사상역과 이어지고, 사상역에서 도시철도 2호선으로 갈아타면 서면과 해운대 방면으로 갈 수 있다. 공항에서 시내까지의 이동이 짧아지면, 그만큼 여행의 첫 반나절이 남는다.",
+    "해운대의 준비도 이 흐름과 맞물린다. 해운대구는 지난 8월 전국 1호 글로벌 관광특구로 선정된 뒤 국비 등 60억원을 투입해 내년부터 관광 콘텐츠 확충과 서비스 개선에 나선다고 밝혔다. 해운대해수욕장과 구남로에 몰린 동선을 송정해수욕장, 달맞이길, 해리단길로 넓히고 미식·야간 체험 행사를 개발한다. 옛 해운대역사인 '해운대 플랫폼'에는 관광 정보와 짐 보관, 휴식을 한곳에서 해결하는 통합 라운지가 들어선다. 내년 초에는 신해운대역~장산역~청사포를 잇는 마을버스 운행이 늘고, 주요 관광지의 보행로와 조명도 정비된다.",
+    "과제도 분명하다. 김해공항은 슬롯이 포화에 가까워 노선을 더 늘리기 어렵고, 동남권을 잇는 교통망은 아직 부족하다는 지적이 나온다. 관문이 넓어지는 일과 그 손님이 지역 안에서 소비하는 일은 다른 문제다. 평균 3.8일이 하루짜리 경유로 끝나지 않으려면, 철길 끝의 골목과 시장이 그 시간을 받아낼 준비가 되어 있어야 한다.",
+    "실용 정보: 김해국제공항 국제선 도착층에서 부산김해경전철을 타고 사상역에서 도시철도 2호선으로 환승하면 서면·광안리·해운대 방면으로 이동할 수 있다. 해운대 통합 라운지와 마을버스 확대는 내년 추진 예정이므로 방문 전 운영 여부를 확인하는 편이 좋다. 부산에서 3~4일을 쓸 계획이라면 첫날은 도심, 다음 날은 해안, 마지막 날은 경주·울산으로 넘어가는 순서가 이동 시간을 줄인다."
+   ],
+   "en": [
+    "Gimhae International Airport has passed ten million international passengers two years running. Step out of the arrivals hall and it is hard to think of another city first. Between January and October, 2.71 million foreign visitors entered through Gimhae airport and Busan port, about thirty per cent more than a year earlier. Over the same months, Incheon's share of foreign arrivals fell while the share arriving through Gimhae and Busan port rose.",
+    "Turn the numbers around and the shift is clearer. In a poll commissioned from Gallup Korea by a taxi platform franchise, 61.2 per cent of the 312 foreign visitors to Busan in September said they had entered directly through Gimhae airport or Busan port. Of those surveyed, 43.3 per cent moved on to Seoul, Jeju or Gyeongju after Busan, and the average stay in the city was 3.8 days. Busan has become both a destination and a starting point. Sohn Shin-wook, a research fellow at the Korea Culture and Tourism Institute, describes the city as a gateway that also sends visitors on to South Gyeongsang and Ulsan.",
+    "When the gateway changes, the first day changes with it. Which airport you land at decides the first bed and the first meal. Gimhae connects to Sasang station on the Busan–Gimhae light rail, and from Sasang metro Line 2 runs toward Seomyeon and Haeundae. A shorter run into the city leaves half a day more at the front of the trip.",
+    "Haeundae is preparing on the same line. Designated the country's first global tourism zone in August, the district says it will put in 6 billion won, national funding included, from next year to expand content and improve services. Routes now concentrated on Haeundae beach and Gunam-ro will widen toward Songjeong beach, Dalmaji-gil and Haeridan-gil, with food and night programmes. The old Haeundae station, refitted as 'Haeundae Platform', will hold an integrated lounge for information, luggage storage and rest. Early next year village buses linking Sin-Haeundae, Jangsan and Cheongsapo will run more often, and walkways and lighting at key sites will be repaired.",
+    "The problems are just as plain. Gimhae's slots are close to full, making new routes hard, and transport links across the south-east are still thin, critics say. A wider gateway and spending inside the region are two different things. For 3.8 days not to end as a one-day transit, the alleys and markets at the end of the rail line have to be ready to hold that time.",
+    "Practical notes: from Gimhae's international arrivals, take the Busan–Gimhae light rail to Sasang and change to metro Line 2 for Seomyeon, Gwangalli and Haeundae. The Haeundae lounge and the extra village buses are planned for next year, so check before you go. With three or four days in Busan, the smoother order is city centre first, coast second, then Gyeongju or Ulsan on the last day."
+   ],
+   "ja": [
+    "金海国際空港の国際線旅客は二年連続で一千万人を超えた。到着ロビーの扉を出ても、まず別の街を思い浮かべるのは難しい。今年一月から十月までに金海空港と釜山港から入国した外国人観光客は271万人余りで、前年同期より約30％増えた。同じ期間、仁川空港の外国人入国の割合は下がり、金海空港と釜山港の割合は上がった。",
+    "数字を裏返すと変化はもっとはっきりする。あるタクシープラットフォーム加盟事業者が韓国ギャラップに委託した調査で、九月に釜山を訪れた外国人312人のうち61.2％が金海空港か釜山港から直接入国したと答えた。このうち43.3％は釜山の後、ソウル・済州・慶州などへ移動し、釜山の滞在日数は平均3.8日だった。釜山は目的地であり、出発点にもなったのだ。韓国文化観光研究院のソン・シンヌク研究委員は、釜山が玄関口でありながら慶南・蔚山など周辺地域へ客を送り出す役割も担うと説明する。",
+    "玄関口が変われば初日の動線も変わる。どの空港に降りるかが最初の宿と最初の食事を決めるからだ。金海空港は釜山-金海軽電鉄で沙上（ササン）駅とつながり、沙上駅から都市鉄道2号線に乗り換えれば西面（ソミョン）・海雲台方面へ行ける。空港から市内までの移動が短くなれば、その分だけ旅の最初の半日が残る。",
+    "海雲台の準備も同じ流れにある。海雲台区は八月に全国第一号のグローバル観光特区に選ばれた後、国費など60億ウォンを投じて来年から観光コンテンツの拡充とサービス改善に乗り出すと明らかにした。海雲台海水浴場とクナムロに集中する動線を松亭（ソンジョン）海水浴場、タルマジキル、ヘリダンキルへ広げ、美食・夜間の体験イベントを開発する。旧海雲台駅舎「海雲台プラットフォーム」には、観光案内と荷物預かり、休憩を一か所で済ませる統合ラウンジが入る。来年初めには新海雲台駅〜萇山（チャンサン）駅〜青沙浦（チョンサポ）を結ぶ村バスの運行が増え、主要観光地の歩道と照明も整備される。",
+    "課題も明確だ。金海空港はスロットが飽和に近く路線を増やしにくい上、南東圏を結ぶ交通網はまだ薄いという指摘がある。玄関口が広がることと、その客が地域内で消費することは別問題だ。平均3.8日が一日だけの乗り継ぎで終わらないためには、線路の先の路地と市場がその時間を受け止める用意を持っていなければならない。",
+    "実用情報：金海国際空港の国際線到着階から釜山-金海軽電鉄で沙上駅へ、都市鉄道2号線に乗り換えれば西面・広安里・海雲台方面へ移動できる。海雲台の統合ラウンジと村バスの拡大は来年の予定なので、訪問前に運営状況を確認したい。釜山で三日から四日使うなら、初日は都心、翌日は海岸、最終日は慶州・蔚山へ抜ける順が移動時間を減らす。"
+   ],
+   "zh": [
+    "金海国际机场的国际航线旅客连续两年超过一千万人次。走出到达大厅，很难先想到别的城市。今年1月至10月，经金海机场和釜山港入境的外国游客为271万余人，比去年同期增加约30%。同一时期，仁川机场的外国人入境比重下降，金海机场与釜山港则上升。",
+    "把数字倒过来看，变化更清楚。一家网约车平台加盟企业委托韩国盖洛普所做的调查显示，9月到访釜山的312名外国人中，61.2%是经金海机场或釜山港直接入境的。其中43.3%在釜山之后前往首尔、济州、庆州等地，在釜山的停留时间平均为3.8天。釜山既是目的地，也成了出发点。韩国文化观光研究院研究委员孙信旭说明，釜山既是门户，也承担着向庆南、蔚山等周边地区输送客人的角色。",
+    "门户变了，第一天的动线也变。降落在哪个机场，决定了第一晚住哪里、第一餐吃什么。金海机场通过釜山—金海轻轨连接沙上站，在沙上换乘地铁2号线即可前往西面、海云台方向。从机场进城的时间缩短，旅途开头就多出半天。",
+    "海云台的准备与这一趋势同步。海云台区8月被选为全国首个全球旅游特区后表示，将投入包括国费在内的60亿韩元，从明年起扩充观光内容、改善服务。把集中在海云台海水浴场和龟南路的人流引向松亭海水浴场、迎月路与海边小路，开发美食与夜间体验活动。旧海云台站舍“海云台平台”将设置集合旅游咨询、行李寄存与休息的综合休息室。明年初，连接新海云台站—萇山站—青沙浦的村巴士将增加班次，主要景点的步道与照明也将整修。",
+    "课题同样明确。金海机场时刻接近饱和，难以增开航线；连接东南圈的交通网仍显不足。门户扩大，与客人在区域内消费，是两件事。要让平均3.8天不只是一次过境，铁路尽头的巷子与市场必须准备好承接这段时间。",
+    "实用信息：从金海国际机场国际到达层乘釜山—金海轻轨至沙上站，换乘地铁2号线可往西面、广安里、海云台方向。海云台综合休息室与村巴士扩容是明年的计划，访问前宜确认运营情况。在釜山安排三四天时，先市中心、再海岸、最后一天转往庆州或蔚山的顺序能减少路上时间。"
+   ]
+  },
+  "pass": {
+   "city": {
+    "ko": "부산",
+    "en": "Busan",
+    "ja": "釜山",
+    "zh": "釜山"
+   },
+   "note": {
+    "ko": "김해공항 도착부터 시작하는 부산·경주 3박4일 일정을 Korea Pass에서 확인하세요.",
+    "en": "See Busan and Gyeongju itineraries starting at Gimhae arrivals on Korea Pass.",
+    "ja": "金海空港到着から始まる釜山・慶州3泊4日の日程はKorea Passで。",
+    "zh": "在Korea Pass查看从金海机场抵达开始的釜山·庆州四天三夜行程。"
+   }
+  }
+ },
+ {
+  "id": "inbound-qr-payment",
+  "cat": "industry",
+  "featured": "top",
+  "date": "2026-12-18T06:40:00+09:00",
+  "read": 7,
+  "byline": {
+   "ko": "취재·글 히든로컬타임즈 산업팀 / 사진 자료사진",
+   "en": "Reporting by the Hidden Local Times industry desk / Photos: file",
+   "ja": "取材・文 ヒドゥンローカルタイムズ産業班／写真＝資料",
+   "zh": "采访·文 隐藏本地时报产业组／照片＝资料"
+  },
+  "place": {
+   "ko": "한국 지역 상권",
+   "en": "Korea's local high streets",
+   "ja": "韓国の地方商店街",
+   "zh": "韩国地方商圈"
+  },
+  "title": {
+   "ko": "‘중국은 폰만 있으면 되는데’ — QR 11만 개가 바꾸는 지역 결제",
+   "en": "‘In China the phone does everything’: 110,000 QR codes, and the local shops they open",
+   "ja": "「中国はスマホだけで済むのに」——11万枚のQRが変える地方の決済",
+   "zh": "“在中国一部手机就够了”——11万个二维码改变地方支付"
+  },
+  "dek": {
+   "ko": "한국관광공사가 2023년부터 전국에 깐 모바일 간편결제 QR은 11만여 개. 안내 키트가 보급된 매장의 해외 결제는 1년 새 16배로 늘었다. 결제는 관광의 마지막 3미터다.",
+   "en": "Some 110,000 mobile payment QR codes have gone up across Korea since 2023. At shops supplied with the guide kit, overseas payments rose sixteenfold in a year. Payment is the last three metres of a trip.",
+   "ja": "韓国観光公社が2023年から全国に設置したモバイル簡易決済のQRは11万枚余り。案内キットが普及した店舗の海外決済は一年で16倍に増えた。支払いは旅の最後の3メートルだ。",
+   "zh": "韩国观光公社自2023年起在全国铺设的移动便捷支付二维码约11万个。在普及了指南套装的店铺，海外支付一年内增长16倍。支付是旅行的最后三米。"
+  },
+  "img": {
+   "src": "assets/img/gwangjang.jpg",
+   "cap": {
+    "ko": "서울 광장시장. 결제 인프라는 서울을 넘어 지역 상권으로 넓어지고 있다. (자료사진)",
+    "en": "Gwangjang Market in Seoul. Payment infrastructure is spreading past the capital into regional high streets. (File photo)",
+    "ja": "ソウルの広蔵（クァンジャン）市場。決済インフラはソウルを超えて地方の商店街へ広がっている。（資料写真）",
+    "zh": "首尔广藏市场。支付基础设施正越过首尔，扩展到地方商圈。（资料照片）"
+   }
+  },
+  "body": {
+   "ko": [
+    "“한국은 예쁘고 맛있는 게 너무 많은데 돈 쓰기가 불편해요. 중국은 핸드폰만 있으면 다 되는데.” 머니투데이가 지난 17일 전한 중국인 관광객 쩌우찌링(24)씨의 말이다. 그는 올해 여수와 대전, 청주, 부산을 다니며 지역 음식점과 전통시장에서 계산할 때마다 언어와 카드 문제로 멈춰야 했다. 여행이 관광지에서 끊긴 것이 아니라, 결제에서 끊긴 셈이다.",
+    "문화체육관광부와 한국관광공사는 이 지점을 겨냥했다. 관광공사에 따르면 2023년부터 올해까지 전국 곳곳에 새로 설치된 모바일 간편결제 QR은 11만여 개다. 부산과 강원에서 시작해 제주, 전북, 청주, 인천 등 주요 관문과 연결된 지역까지 범위가 넓어졌다. 제로페이와 연계한 해외 결제사도 중국, 베트남, 독일, 사우디 등 24개 지역의 79곳으로 늘었다.",
+    "핵심은 ‘여기서도 결제 앱을 쓸 수 있다’는 사실을 눈에 보이게 만드는 일이었다. QR 거치대에 알리페이·위챗페이·유니온페이 로고와 할인 안내 QR을 배치하고, 가게 밖에는 스티커와 안내 포스터를 붙였다. 통합 관광 안내 플랫폼 ‘비짓코리아’에는 영어·중국어 등 다국어 페이지를 열어 결제 가능 매장을 소개한다.",
+    "성과는 숫자로 확인된다. 관광공사가 만든 QR 결제 안내 키트가 보급된 매장에서 이뤄진 해외 결제는 올해 11만 7천여 건으로, 전년 사업 기간보다 16배 늘었다. 결제액은 52억여 원. 액수는 아직 크지 않다. 그러나 증가율은 이야기가 다르다. 관광공사는 내년 지역 ‘메가 관광권’을 중심으로 8만여 개의 QR 키트를 더 보급한다. 올해 설치량의 약 두 배 규모다.",
+    "관광공사 송은경 쇼핑숙박팀장은 “외국인 관광객 유치만큼 중요한 일은 편리하게 소비할 수 있는 환경을 만드는 것”이라며 지역 공항·항만과 주요 관광지, 골목 상권을 잇는 결제 인프라를 계속 넓히겠다고 말했다. 결제는 여행의 마지막 3미터다. 그 3미터가 막히면, 앞의 3일이 소용없어진다.",
+    "실용 정보: 외국인 손님의 입장에서 결제 가능 여부는 매장 입구의 스티커와 계산대의 QR 거치대로 확인할 수 있다. 거치대에 알리페이·위챗페이·유니온페이 로고가 있으면 해당 앱으로 결제가 된다. 매장을 운영하는 쪽이라면 안내 키트와 함께 다국어 안내, 결제가 통하지 않을 때의 대체 수단(현금·카드)을 준비해 두는 편이 좋다. QR 결제 안내 키트는 관광공사가 제작해 지역에 배포한다."
+   ],
+   "en": [
+    "“Korea has so many beautiful and delicious things, but paying is inconvenient. In China the phone does everything.” So said Zhou Zhiling, a 24-year-old Chinese visitor, in a Money Today report on 17 December. Travelling through Yeosu, Daejeon, Cheongju and Busan this year, she stalled at the till in local restaurants and traditional markets over language and cards. The trip did not break at the attraction; it broke at payment.",
+    "The Ministry of Culture, Sports and Tourism and the Korea Tourism Organization aimed at exactly that point. According to the organization, some 110,000 mobile payment QR codes have been installed across the country since 2023, spreading from Busan and Gangwon to areas linked to the main gateways in Jeju, North Jeolla, Cheongju and Incheon. Foreign payment providers linked to ZeroPay have grown to 79 across 24 markets, including China, Vietnam, Germany and Saudi Arabia.",
+    "The point was to make “you can pay with your app here” visible. QR stands carry the logos of Alipay, WeChat Pay and UnionPay alongside a discount QR, and shops put stickers and posters outside. VisitKorea, the national tourism portal, opened English, Chinese and other language pages listing shops that accept them.",
+    "The results show up in the numbers. Overseas payments at shops supplied with the organization's QR payment kit reached about 117,000 this year, sixteen times the previous programme period, worth some 5.2 billion won. The sum is not large yet; the rate is the story. Next year the organization will distribute 80,000 more kits, concentrated on regional “mega tourism zones” — about twice this year's volume.",
+    "Song Eun-kyung, head of the organization's shopping and accommodation team, said that making it easy to spend matters as much as attracting visitors, and that payment infrastructure linking regional airports and ports, key attractions and alley high streets will keep expanding. Payment is the last three metres of a trip. Block those, and the three days before them come to nothing.",
+    "Practical notes: visitors can check a shop's entrance stickers and the QR stand at the counter. A stand carrying Alipay, WeChat Pay or UnionPay logos means those apps work there. For shopkeepers, the guide kit is made and distributed by the Korea Tourism Organization; alongside it, prepare multilingual signage and a fallback such as cash or card in case a payment fails."
+   ],
+   "ja": [
+    "「韓国はきれいでおいしいものが多すぎるのに、お金を使いにくい。中国はスマホだけで全部できるのに」。머니투데이が17日に伝えた中国人観光客チョウ・ズーリンさん（24）の言葉だ。今年、麗水（ヨス）と大田（テジョン）、清州（チョンジュ）、釜山を巡り、地域の食堂や伝統市場で会計のたびに言葉とカードの問題で止まった。旅は観光地で途切れたのではなく、支払いで途切れていた。",
+    "文化体育観光部と韓国観光公社はこの点を狙った。公社によれば、2023年から今年までに全国に新設されたモバイル簡易決済のQRは11万枚余り。釜山と江原から始まり、済州、全北、清州、仁川など主要な玄関口とつながる地域へ広がった。ゼロペイと連携した海外決済事業者も、中国・ベトナム・ドイツ・サウジアラビアなど24地域の79社に増えた。",
+    "要点は「ここでも決済アプリが使える」と目に見える形にすることだった。QRスタンドにアリペイ、微信支付（ウィーチャットペイ）、銀聯（ユニオンペイ）のロゴと割引案内のQRを並べ、店の外にはステッカーと案内ポスターを貼った。観光案内プラットフォーム「ビジットコリア」には英語・中国語などの多言語ページを開き、決済できる店舗を紹介している。",
+    "成果は数字に出ている。公社が作ったQR決済案内キットが普及した店舗での海外決済は、今年11万7000件余りと前年の事業期間の16倍に増えた。決済額は52億ウォン余り。金額はまだ大きくない。増加率が物語だ。公社は来年、地域の「メガ観光圏」を中心に8万枚余りのキットを追加配布する。今年の約2倍の規模になる。",
+    "公社のショッピング宿泊チーム長、ソン・ウンギョン氏は「外国人観光客を呼ぶことと同じくらい大切なのは、気持ちよく消費できる環境をつくることだ」と述べ、地域の空港・港湾と主要観光地、路地の商店街を結ぶ決済インフラを広げ続けると話した。支払いは旅の最後の3メートルだ。そこが詰まれば、その前の3日が無駄になる。",
+    "実用情報：外国人客の立場では、決済の可否は店の入口のステッカーとレジ横のQRスタンドで分かる。アリペイ、微信支付、銀聯のロゴがあるスタンドなら、そのアプリで支払える。店を営む側は、案内キットは韓国観光公社が製作し地域に配布しているので、多言語の案内と、決済が通らない場合の現金・カードという代替手段も用意しておきたい。"
+   ],
+   "zh": [
+    "“韩国漂亮又好吃的东西太多了，可是花钱不方便。在中国一部手机就全办得到。”这是《Money Today》17日报道中，中国游客周紫玲（24岁）说的话。她今年走过丽水、大田、清州和釜山，在地方餐厅和传统市场每次结账都卡在语言和刷卡上。旅行的中断不在景点，而在支付。",
+    "文化体育观光部与韩国观光公社正瞄准这一点。据公社介绍，2023年至今年在全国新装的移动便捷支付二维码约11万个，范围从釜山、江原扩展到与济州、全北、清州、仁川等主要门户相连的地区。与ZeroPay对接的海外支付机构也增至24个地区的79家，包括中国、越南、德国、沙特阿拉伯等。",
+    "重点是让“这里也能用支付App”看得见。二维码立牌上并排贴着支付宝、微信支付、银联的标志与优惠二维码，店外张贴贴纸和说明海报。综合旅游咨询平台“VisitKorea”开设英语、中文等多语言页面，介绍可支付的店铺。",
+    "成果体现在数字上。在公社制作的“二维码支付指南套装”普及的店铺，今年海外支付达11.7万余笔，是上一项目期间的16倍，金额约52亿韩元。金额还不大，增长率才是关键。公社明年将以地方“超级观光圈”为中心再发放8万套，约为今年的两倍。",
+    "公社购物住宿团队长宋恩京表示：“吸引外国游客固然重要，营造方便消费的环境同样重要。”她说，将持续扩充连接地方机场、港口、主要景点与巷弄商圈的支付基础设施。支付是旅行的最后三米；这三米堵住，前面的三天就白费了。",
+    "实用信息：从游客角度，能否支付可看店门口的贴纸和收银台的二维码立牌。立牌上有支付宝、微信支付或银联标志，就可用相应App支付。对店家来说，指南套装由韩国观光公社制作并发放，同时应准备多语言说明，以及支付失败时的现金、刷卡等替代方式。"
+   ]
+  },
+  "pass": {
+   "city": {
+    "ko": "부산·강원·제주",
+    "en": "Busan, Gangwon & Jeju",
+    "ja": "釜山・江原・済州",
+    "zh": "釜山·江原·济州"
+   },
+   "note": {
+    "ko": "지역 골목 상권을 도는 일정과 예약은 Korea Pass에서 한 번에 확인할 수 있습니다.",
+    "en": "Local high-street itineraries and bookings sit in one place on Korea Pass.",
+    "ja": "地方の商店街を巡る日程と予約はKorea Passでまとめて確認できます。",
+    "zh": "逛地方巷弄商圈的行程与预订，可在Korea Pass一站式查看。"
+   }
+  }
+ },
+ {
   "id": "shanghai-nanxiang",
   "cat": "global",
   "featured": "hero",

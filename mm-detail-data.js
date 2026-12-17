@@ -17090,10 +17090,6 @@ window.MM_DT = {
         "days": {
           "ko": "직항",
           "en": "nonstop"
-        },
-        "note": {
-          "ko": "편명·시각은 출발일 확정 시 안내",
-          "en": "Flight number and time confirmed at booking"
         }
       },
       {
@@ -17111,10 +17107,6 @@ window.MM_DT = {
         "days": {
           "ko": "직항",
           "en": "nonstop"
-        },
-        "note": {
-          "ko": "편명·시각은 출발일 확정 시 안내",
-          "en": "Flight number and time confirmed at booking"
         }
       }
     ],
@@ -18160,10 +18152,6 @@ window.MM_DT = {
         "days": {
           "ko": "직항",
           "en": "nonstop"
-        },
-        "note": {
-          "ko": "편명·시각은 출발일 확정 시 안내",
-          "en": "Flight number and time confirmed at booking"
         }
       },
       {
@@ -18181,10 +18169,6 @@ window.MM_DT = {
         "days": {
           "ko": "직항",
           "en": "nonstop"
-        },
-        "note": {
-          "ko": "편명·시각은 출발일 확정 시 안내",
-          "en": "Flight number and time confirmed at booking"
         }
       }
     ],
@@ -19500,10 +19484,6 @@ window.MM_DT = {
         "days": {
           "ko": "직항",
           "en": "nonstop"
-        },
-        "note": {
-          "ko": "편명·시각은 출발일 확정 시 안내",
-          "en": "Flight number and time confirmed at booking"
         }
       },
       {
@@ -19521,10 +19501,6 @@ window.MM_DT = {
         "days": {
           "ko": "심야 출발",
           "en": "late night"
-        },
-        "note": {
-          "ko": "귀국편은 심야 출발 — 마지막 날 저녁까지 일정",
-          "en": "The return is a late-night flight, so the last day runs until evening"
         }
       }
     ],
@@ -20449,10 +20425,6 @@ window.MM_DT = {
         "days": {
           "ko": "국내선",
           "en": "domestic"
-        },
-        "note": {
-          "ko": "편명·시각은 출발일 확정 시 안내",
-          "en": "Flight number and time confirmed at booking"
         }
       },
       {
@@ -20470,10 +20442,6 @@ window.MM_DT = {
         "days": {
           "ko": "국내선",
           "en": "domestic"
-        },
-        "note": {
-          "ko": "편명·시각은 출발일 확정 시 안내",
-          "en": "Flight number and time confirmed at booking"
         }
       }
     ],
@@ -21393,10 +21361,6 @@ window.MM_DT = {
         "days": {
           "ko": "직항",
           "en": "nonstop"
-        },
-        "note": {
-          "ko": "편명·시각은 출발일 확정 시 안내",
-          "en": "Flight number and time confirmed at booking"
         }
       },
       {
@@ -21414,10 +21378,6 @@ window.MM_DT = {
         "days": {
           "ko": "야간",
           "en": "overnight"
-        },
-        "note": {
-          "ko": "마지막 날 밤 출발 — 21일차 저녁 인천 도착",
-          "en": "Departs on the last night, arriving Incheon on day 21"
         }
       }
     ],

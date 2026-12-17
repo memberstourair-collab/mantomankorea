@@ -6,7 +6,7 @@
   https://mantomankorea.com/rights.html
 */
 /* 맨투맨코리아 PWA 서비스워커 — 셸은 캐시, HTML은 네트워크 우선 */
-var CACHE = 'mantoman-v49';   /* 2026-12-17 v49 — 여행 폴더 4개 · 국내/해외 분리(전체 칩 제거) · 매일 바뀌는 여행지 쇼케이스 · 입국신고 분리(pass 20261217c) */
+var CACHE = 'mantoman-v50';   /* 2026-12-17 v50 — 메인 화면 상품 제거(여행지 쇼케이스만: 가격·상품 보기 없음) · 상품은 국내/해외 안에서만 · 앱 띠 App Store 출시 반영 · /app App Store 링크(app-status.json) */
 var SHELL = [
   './', './index.html', './zh.html', './lock-gate.js', './manifest.json',
   './images/logo-mark.png', './images/mantoman-logo.png', './images/logo-mark-96.png',

@@ -1,7 +1,7 @@
 {
-  "published": false,
+  "published": true,
   "android": "",
-  "ios": "",
-  "updated": "2026-12-10",
-  "note": "앱이 스토어에 공개되면 published를 true로 바꾸고 스토어 주소를 채우세요. /app 페이지가 자동으로 스토어로 이동합니다."
+  "ios": "https://apps.apple.com/kr/app/id6846962315",
+  "updated": "2026-12-17",
+  "note": "2026-12-17 — 아이폰 앱(맨투맨코리아 1.0)이 App Store에 출시되어 ios 주소를 채우고 published를 true로 바꿨습니다. /app 은 아이폰에서 바로 App Store로 이동합니다. 안드로이드는 아직 비공개 테스트 중이라 android 주소를 비워 두었습니다 — 공개되면 https://play.google.com/store/apps/details?id=com.mantomankorea.app 를 넣으면 됩니다."
 }

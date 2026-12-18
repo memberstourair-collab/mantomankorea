@@ -6,7 +6,7 @@
   https://mantomankorea.com/rights.html
 */
 /* 맨투맨코리아 PWA 서비스워커 — 셸은 캐시, HTML은 네트워크 우선 */
-var CACHE = 'mantoman-v80';   /* 2026-12-19 v80 — 📎 단체·맞춤 문의 일정표·견적 파일 올리기(📄 파일명 칩·삭제) + 브라우저 본문 추출(PDF·Excel·Word·TXT·이미지 OCR) → 메모 채우고 ✨ AI 자동 채우기 실행 · 문의 inquiries에 첨부 파일명·요약 기록 · vendor/ 파서 · 이전 v79 — 여긴 어디지? v=c · 견적 메모 중복 지역명 정리 */
+var CACHE = 'mantoman-v81';   /* 2026-12-19 v81 — 📋 국내·해외 목록 하단 단체·맞춤 문의 카드(지역 미리 채우기) · 이전 v80 — 📎 단체·맞춤 문의 일정표·견적 파일 올리기 + 브라우저 본문 추출 → ✨ AI 자동 채우기 */
 var SHELL = [
   './', './index.html', './zh.html', './lock-gate.js', './manifest.json',
   './images/logo-mark.png', './images/mantoman-logo.png', './images/logo-mark-96.png',

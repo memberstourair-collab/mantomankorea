@@ -114,8 +114,9 @@
     var v = Number(n);
     if (!isFinite(v)) return '—';
     var d = dp == null ? 0 : dp;
+    /* 사이트의 다른 금액 표기와 같게 천단위 쉼표·소수점 마침표로 통일 (언어와 무관) */
     try {
-      return v.toLocaleString(LOC[curLang()] || 'en-US', { minimumFractionDigits: d, maximumFractionDigits: d });
+      return v.toLocaleString('en-US', { minimumFractionDigits: d, maximumFractionDigits: d });
     } catch (e) {
       return v.toFixed(d);
     }
@@ -690,7 +691,7 @@
     wrap.setAttribute('data-fin-bar', '1');
     wrap.innerHTML = '<button type="button" class="mfn-bar" data-fin-open aria-label="' + esc(tr('환율 · 주식 — 오늘의 환율 · 증시 · 여행자 계산기')) + '">'
       + '<span class="mfn-ic" aria-hidden="true">📈</span>'
-      + '<span class="mfn-tx"><b>' + esc(tr('📈 환율 · 주식')) + '</b>'
+      + '<span class="mfn-tx"><b>' + esc(tr('환율 · 주식')) + '</b>'
       + '<small>' + esc(tr('오늘의 환율 · 증시 · 여행자 계산기')) + '</small></span>'
       + '<span class="mfn-go">' + esc(tr('열기')) + '</span>'
       + '</button>';

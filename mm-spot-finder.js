@@ -20,7 +20,7 @@
 */
 (function () {
   'use strict';
-  var V = '20261219a';
+  var V = '20261219b';
   if (window.MM_SPOT && window.MM_SPOT.v === V) return;
 
   /* ------------------------------------------------------------ i18n 사전 보태기 */
@@ -713,7 +713,8 @@
     if (typeof window.openGroupInquiry !== 'function') { location.hash = '#channels'; return; }
     window.openGroupInquiry();
     setTimeout(function () {
-      var memo = [sp.country, sp.area, sp.city, sp.place].filter(Boolean).join(' ') + (sp.recommended_days ? ' — ' + sp.recommended_days : '');
+      var bits = []; [sp.country, sp.area, sp.city, sp.place].forEach(function (x) { x = String(x || '').trim(); if (x && bits.indexOf(x) < 0) bits.push(x); });
+      var memo = bits.join(' ') + (sp.recommended_days ? ' — ' + sp.recommended_days : '');
       var ta = $('#gaiText'); if (ta) ta.value = memo;
       var obj = {
         dest: [sp.place, sp.city].filter(function (x, i, a) { return x && a.indexOf(x) === i; }).join(' '),

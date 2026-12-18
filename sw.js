@@ -6,7 +6,7 @@
   https://mantomankorea.com/rights.html
 */
 /* 맨투맨코리아 PWA 서비스워커 — 셸은 캐시, HTML은 네트워크 우선 */
-var CACHE = 'mantoman-v78';   /* 2026-12-19 v78 — 📍 여긴 어디지? — 영상·사진 올리면 여행지 바로 찾기 (mm-spot-finder.js · genie-api POST /api/spot · 홈 배너·엠라이브·☰ 메뉴·지니 AI 빠른 버튼) · 이전 v77 — 📺 엠라이브 일반 영상 파일(.mp4·.mov·.webm) HTML5 <video> 재생 — 멤버스투어 영상 파일 직접 올리기(Supabase Storage 공개 버킷 mlive-videos) 대응 · 가로 16:9 / 세로 9:16 자동 */
+var CACHE = 'mantoman-v79';   /* 2026-12-19 v79 — 여긴 어디지? v=c · 견적 메모 중복 지역명 정리 · 이전 v78 — 📍 여긴 어디지? — 영상·사진 올리면 여행지 바로 찾기 (mm-spot-finder.js · genie-api POST /api/spot · 홈 배너·엠라이브·☰ 메뉴·지니 AI 빠른 버튼) · 이전 v77 — 📺 엠라이브 일반 영상 파일(.mp4·.mov·.webm) HTML5 <video> 재생 — 멤버스투어 영상 파일 직접 올리기(Supabase Storage 공개 버킷 mlive-videos) 대응 · 가로 16:9 / 세로 9:16 자동 */
 var SHELL = [
   './', './index.html', './zh.html', './lock-gate.js', './manifest.json',
   './images/logo-mark.png', './images/mantoman-logo.png', './images/logo-mark-96.png',

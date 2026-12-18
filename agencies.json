@@ -1,0 +1,6 @@
+{
+  "_doc": "화이트라벨 여행사 목록 (2026-12-18) — 새 여행사 1곳 추가 = agencies 배열에 한 줄 추가 + /<슬러그>/ 폴더에 index.html(공용 부트스트랩 복사)·logo.png 넣기. 도우미: python3 mm/tools/new-agency.py <슬러그> <로고파일> --code AGT-XXX --name 회사명",
+  "agencies": [
+    {"slug": "amen", "code": "AGT-AMEN", "name": "에이맨컴퍼니", "nameEn": "AMEN COMPANY", "legal": "주식회사 에이맨컴퍼니", "ceo": "김현미", "bizNo": "890-86-03758", "license": "통신판매업 제2026-서울중구-1797호 · 관광사업자 종합여행업 제2024-000075호", "address": "서울특별시 중구 세종대로21길 49, 오양수산빌딩 별관 317호(3층)", "tel": "070-7547-5947", "telHref": "+827075475947", "email": "amencompany0702@naver.com", "logo": "/amen/logo.png", "home": "/amen/", "title": "에이맨컴퍼니 AMEN COMPANY | 여행·항공·호텔 예약", "kicker": "사람과 사람을 이어주는 매칭 여행", "active": true}
+  ]
+}

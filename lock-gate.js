@@ -125,6 +125,19 @@
     + '<a href="/rights.html">저작권 정책</a><a href="/credits.html">사진 출처</a></div>'
     + '<p class="mmg-copy">© 2026 MAN TO MAN Korea · MEMBERS Tour. All rights reserved.</p>';
 
+  /* 2026-12-18 — 화이트라벨(/amen/ 등)에서는 잠금 화면도 그 여행사 로고·이름으로 */
+  function agencyGateHTML(ag) {
+    var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
+    var name = ag.name || '', en = ag.nameEn || '', legal = ag.legal || name;
+    return HTML
+      .replace('/images/logo-mark.png', esc(ag.logo || '/images/logo-mark.png'))
+      .replace('alt="MAN TO MAN Korea"', 'alt="' + esc(en || name) + '"')
+      .replace('>MAN TO MAN KOREA<', '>' + esc(en || name) + '<')
+      .replace('<h1>맨투맨코리아', '<h1>' + esc(name))
+      .replace('MAN TO MAN KOREA — Authorized access only', esc(en || name) + ' — Authorized access only')
+      .replace('© 2026 MAN TO MAN Korea · MEMBERS Tour. All rights reserved.', '© 2026 ' + esc(legal) + '. All rights reserved.');
+  }
+
   /* 우리가 inert/aria-hidden을 건 요소만 되돌립니다(페이지 자체 설정 보존) */
   var touched = [];
 
@@ -206,8 +219,9 @@
     gate.id = 'mmGate';
     gate.setAttribute('role', 'dialog');
     gate.setAttribute('aria-modal', 'true');
-    gate.setAttribute('aria-label', '맨투맨코리아 정식 오픈 준비 중 · 관계자 전용 입장');
-    gate.innerHTML = '<div class="mmg-card">' + HTML + '</div>';
+    var wlAg = window.__MM_AGENCY__ || null;
+    gate.setAttribute('aria-label', (wlAg ? (wlAg.name || '') : '맨투맨코리아') + ' 정식 오픈 준비 중 · 관계자 전용 입장');
+    gate.innerHTML = '<div class="mmg-card">' + (wlAg ? agencyGateHTML(wlAg) : HTML) + '</div>';
     document.body.insertBefore(gate, document.body.firstChild);
 
     document.documentElement.classList.add('mm-locked');

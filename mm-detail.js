@@ -189,10 +189,16 @@
     var re = lang === 'ko' ? RE_HOTEL_KO : RE_HOTEL_EN;
     re.lastIndex = 0;
     var last = null;
+    function badHotel(c) {
+      /* 「전용차량으로 호텔 이동」·「21:40 호텔 체크인」처럼 이름 없이 남은 조각 */
+      if (!c) return true;
+      if (/(으로|에서|까지|부터)\s/.test(c) || /(이동|체크인|도착)\s*$/.test(c)) return true;
+      if (/^[\d:.,\s]+(호텔|리조트|콘도|숙소|료칸)/.test(c)) return true;
+      return false;
+    }
     while ((m = re.exec(t)) !== null) {
       var cand = m[1].trim();
-      /* 「전용차량으로 호텔 이동」 같은 수식어는 호텔명이 아닙니다 */
-      if (/(으로|에서|까지|부터)\s/.test(cand) || /(이동|체크인|도착)\s*$/.test(cand)) continue;
+      if (badHotel(cand)) continue;
       last = cand;
     }
     if (!last) {
@@ -200,7 +206,7 @@
       var k = /([가-힣A-Za-z0-9()·\s]{2,26}?(?:호텔|리조트|콘도|료칸))/g, kk = null, klast = null;
       while ((kk = k.exec(t)) !== null) {
         var c2 = kk[1].trim();
-        if (/(으로|에서|까지|부터)\s/.test(c2) || /(이동|체크인|도착)\s*$/.test(c2)) continue;
+        if (badHotel(c2)) continue;
         klast = c2;
       }
       last = klast;

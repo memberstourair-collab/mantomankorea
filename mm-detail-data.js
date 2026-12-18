@@ -39756,5 +39756,13977 @@ window.MM_DT = {
         "en": "The Serengeti–Ngorongoro border run takes six to eight hours of driving; bring motion-sickness tablets."
       }
     ]
+  },
+
+  /* <MM_DT_CRUISE_START> 크루즈 라인업 (2026-12-18) */
+  'MTA-CR-WMED1': {
+    "hotelGrade": {
+      "ko": "코스타 토스카나 선상 8박",
+      "en": "Costa Toscana · 8 nights aboard"
+    },
+    "hotels": [
+      {
+        "name": {
+          "ko": "코스타 토스카나 (Costa Toscana)",
+          "en": "Costa Toscana"
+        },
+        "grade": {
+          "ko": "18.6만톤",
+          "en": "186,000 GT"
+        },
+        "area": {
+          "ko": "로마 승선 · 선상 8박",
+          "en": "Embark Rome · 8 nights aboard"
+        },
+        "room": {
+          "ko": "내측 · 발코니 · 2인 1실",
+          "en": "Inside · Balcony · twin sharing"
+        },
+        "amen": [
+          {
+            "ko": "전 일정 기항지 관광 포함",
+            "en": "Shore excursions included"
+          },
+          {
+            "ko": "선박 Tax 불포함",
+            "en": "Port taxes not included"
+          },
+          {
+            "ko": "선내 팁 불포함",
+            "en": "Gratuities not included"
+          },
+          {
+            "ko": "선상 조·중·석 식사",
+            "en": "Breakfast, lunch and dinner aboard"
+          }
+        ],
+        "nights": 8,
+        "note": ""
+      }
+    ],
+    "days": [
+      {
+        "n": 1,
+        "title": {
+          "ko": "인천 → 로마 · 코스타 토스카나 탑승",
+          "en": "Incheon → Rome · board Costa Toscana"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "인천국제공항 출발 · 카타르항공(QR) 편",
+              "en": "Depart Incheon International Airport on Qatar Airways (QR)"
+            }
+          },
+          {
+            "t": "",
+            "text": {
+              "ko": "로마 도착 · 코스타 토스카나 탑승 수속 · 출항",
+              "en": "Arrive Rome · check in for Costa Toscana · sets sail"
+            }
+          }
+        ],
+        "meals": {
+          "b": "",
+          "l": "",
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (코스타 토스카나)",
+            "en": "Abroad Costa Toscana"
+          },
+          "grade": {
+            "ko": "18.6만톤",
+            "en": "186,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 2,
+        "title": {
+          "ko": "사보나 기항",
+          "en": "Call at Savona"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "사보나 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Savona · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (코스타 토스카나)",
+            "en": "Abroad Costa Toscana"
+          },
+          "grade": {
+            "ko": "18.6만톤",
+            "en": "186,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 3,
+        "title": {
+          "ko": "마르세유 기항",
+          "en": "Call at Marseille"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "마르세유 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Marseille · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (코스타 토스카나)",
+            "en": "Abroad Costa Toscana"
+          },
+          "grade": {
+            "ko": "18.6만톤",
+            "en": "186,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 4,
+        "title": {
+          "ko": "바르셀로나 기항",
+          "en": "Call at Barcelona"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "바르셀로나 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Barcelona · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (코스타 토스카나)",
+            "en": "Abroad Costa Toscana"
+          },
+          "grade": {
+            "ko": "18.6만톤",
+            "en": "186,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 5,
+        "title": {
+          "ko": "바르셀로나 (선상 체류)",
+          "en": "Barcelona (overnight in port)"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "바르셀로나 기항 · 선상 체류 · 자유 관광",
+              "en": "At Barcelona · overnight aboard · free time ashore"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (코스타 토스카나)",
+            "en": "Abroad Costa Toscana"
+          },
+          "grade": {
+            "ko": "18.6만톤",
+            "en": "186,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 6,
+        "title": {
+          "ko": "마요르카 기항",
+          "en": "Call at Mallorca"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "마요르카 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Mallorca · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (코스타 토스카나)",
+            "en": "Abroad Costa Toscana"
+          },
+          "grade": {
+            "ko": "18.6만톤",
+            "en": "186,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 7,
+        "title": {
+          "ko": "팔레르모 기항",
+          "en": "Call at Palermo"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "팔레르모 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Palermo · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (코스타 토스카나)",
+            "en": "Abroad Costa Toscana"
+          },
+          "grade": {
+            "ko": "18.6만톤",
+            "en": "186,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 8,
+        "title": {
+          "ko": "해상 — 종일 항해",
+          "en": "At sea"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "선내 시설·공연·식사 등 자유 일정",
+              "en": "Free time aboard — dining, pools, shows"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (코스타 토스카나)",
+            "en": "Abroad Costa Toscana"
+          },
+          "grade": {
+            "ko": "18.6만톤",
+            "en": "186,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 9,
+        "title": {
+          "ko": "로마 하선 · 인천 출발",
+          "en": "Disembark Rome · fly home"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "코스타 토스카나 하선 · 공항으로 이동",
+              "en": "Disembark Costa Toscana · transfer to the airport"
+            }
+          },
+          {
+            "t": "",
+            "text": {
+              "ko": "카타르항공(QR) 편 출발 (기내 1박)",
+              "en": "Depart on Qatar Airways (QR) (overnight flight)"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "현지",
+            "en": "Local"
+          },
+          "d": {
+            "ko": "기내식",
+            "en": "In-flight"
+          }
+        },
+        "stay": null,
+        "move": ""
+      },
+      {
+        "n": 10,
+        "title": {
+          "ko": "인천 도착",
+          "en": "Arrive Incheon"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "인천국제공항 도착 · 입국 수속 후 해산",
+              "en": "Arrive Incheon International Airport · immigration · tour ends"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "기내식",
+            "en": "In-flight"
+          },
+          "l": "",
+          "d": ""
+        },
+        "stay": null,
+        "move": ""
+      }
+    ],
+    "meals": {
+      "note": {
+        "ko": "선상 기본 레스토랑의 조식·중식·석식을 포함합니다. 기항지 관광 일정에 따라 일부 식사는 현지식으로 대체될 수 있고, 음료·주류·유료 레스토랑은 별도입니다.",
+        "en": "Breakfast, lunch and dinner in the main dining rooms aboard are included. Some meals may be local on excursion days; drinks, alcohol and speciality restaurants are extra."
+      },
+      "special": []
+    },
+    "points": [
+      {
+        "ko": "코스타 토스카나 18.6만톤 크루즈",
+        "en": "Costa Toscana 186,000 GT cruise"
+      },
+      {
+        "ko": "로마 · 사보나 · 마르세유 · 바르셀로나 · 마요르카 · 팔레르모 기항",
+        "en": "Calls at Rome · Savona · Marseille · Barcelona · Mallorca · Palermo"
+      },
+      {
+        "ko": "전 일정 기항지 관광 포함",
+        "en": "Shore excursions included throughout"
+      },
+      {
+        "ko": "카타르항공(QR) 항공",
+        "en": "Qatar Airways (QR) flights"
+      }
+    ],
+    "notes": [
+      {
+        "ko": "기항 순서와 해상일은 선사 사정과 기상에 따라 달라질 수 있습니다.",
+        "en": "Port order and sea days may change with the cruise line and weather."
+      },
+      {
+        "ko": "여권 유효기간은 출발일 기준 6개월 이상 남아 있어야 하며, 국가별 비자·입국 조건은 예약 시 확인해 드립니다.",
+        "en": "Your passport must be valid for at least 6 months beyond departure; visa and entry rules are confirmed at booking."
+      },
+      {
+        "ko": "선실 등급별 요금과 잔여 객실은 출항일·선사 사정에 따라 달라집니다. 최소 출발 인원과 취소·변경 규정은 예약 시 안내드립니다.",
+        "en": "Rates and availability vary by cabin grade, departure and cruise line; minimum numbers and cancellation terms are advised at booking."
+      },
+      {
+        "ko": "선박 Tax(항만세)는 상품가에 포함되지 않습니다.",
+        "en": "Port taxes are not included in the price."
+      },
+      {
+        "ko": "선내 팁은 상품가에 포함되지 않습니다.",
+        "en": "Onboard gratuities are not included in the price."
+      }
+    ],
+    "hotelNote": {
+      "ko": "선실 등급·위치는 선사 배정에 따라 달라질 수 있으며, 확정 선실은 출발 전 안내드립니다. 선박 사정에 따라 동급 선박·선실로 변경될 수 있습니다.",
+      "en": "Cabin grade and location are assigned by the cruise line and confirmed before departure; the ship or cabin may be changed to an equivalent category."
+    }
+  },
+  'MTA-CR-WMED2': {
+    "hotelGrade": {
+      "ko": "코스타 토스카나 선상 8박",
+      "en": "Costa Toscana · 8 nights aboard"
+    },
+    "hotels": [
+      {
+        "name": {
+          "ko": "코스타 토스카나 (Costa Toscana)",
+          "en": "Costa Toscana"
+        },
+        "grade": {
+          "ko": "18.6만톤",
+          "en": "186,000 GT"
+        },
+        "area": {
+          "ko": "로마 승선 · 선상 8박",
+          "en": "Embark Rome · 8 nights aboard"
+        },
+        "room": {
+          "ko": "내측 · 발코니 · 2인 1실",
+          "en": "Inside · Balcony · twin sharing"
+        },
+        "amen": [
+          {
+            "ko": "전 일정 기항지 관광 포함",
+            "en": "Shore excursions included"
+          },
+          {
+            "ko": "선박 Tax 불포함",
+            "en": "Port taxes not included"
+          },
+          {
+            "ko": "선내 팁 불포함",
+            "en": "Gratuities not included"
+          },
+          {
+            "ko": "선상 조·중·석 식사",
+            "en": "Breakfast, lunch and dinner aboard"
+          }
+        ],
+        "nights": 8,
+        "note": ""
+      }
+    ],
+    "days": [
+      {
+        "n": 1,
+        "title": {
+          "ko": "인천 → 로마 · 코스타 토스카나 탑승",
+          "en": "Incheon → Rome · board Costa Toscana"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "인천국제공항 출발 · 카타르항공(QR) 편",
+              "en": "Depart Incheon International Airport on Qatar Airways (QR)"
+            }
+          },
+          {
+            "t": "",
+            "text": {
+              "ko": "로마 도착 · 코스타 토스카나 탑승 수속 · 출항",
+              "en": "Arrive Rome · check in for Costa Toscana · sets sail"
+            }
+          }
+        ],
+        "meals": {
+          "b": "",
+          "l": "",
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (코스타 토스카나)",
+            "en": "Abroad Costa Toscana"
+          },
+          "grade": {
+            "ko": "18.6만톤",
+            "en": "186,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 2,
+        "title": {
+          "ko": "제노아 기항",
+          "en": "Call at Genoa"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "제노아 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Genoa · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (코스타 토스카나)",
+            "en": "Abroad Costa Toscana"
+          },
+          "grade": {
+            "ko": "18.6만톤",
+            "en": "186,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 3,
+        "title": {
+          "ko": "마르세유 기항",
+          "en": "Call at Marseille"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "마르세유 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Marseille · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (코스타 토스카나)",
+            "en": "Abroad Costa Toscana"
+          },
+          "grade": {
+            "ko": "18.6만톤",
+            "en": "186,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 4,
+        "title": {
+          "ko": "프로방스 기항",
+          "en": "Call at Provence"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "프로방스 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Provence · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (코스타 토스카나)",
+            "en": "Abroad Costa Toscana"
+          },
+          "grade": {
+            "ko": "18.6만톤",
+            "en": "186,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 5,
+        "title": {
+          "ko": "프로방스 (선상 체류)",
+          "en": "Provence (overnight in port)"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "프로방스 기항 · 선상 체류 · 자유 관광",
+              "en": "At Provence · overnight aboard · free time ashore"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (코스타 토스카나)",
+            "en": "Abroad Costa Toscana"
+          },
+          "grade": {
+            "ko": "18.6만톤",
+            "en": "186,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 6,
+        "title": {
+          "ko": "바르셀로나 기항",
+          "en": "Call at Barcelona"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "바르셀로나 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Barcelona · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (코스타 토스카나)",
+            "en": "Abroad Costa Toscana"
+          },
+          "grade": {
+            "ko": "18.6만톤",
+            "en": "186,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 7,
+        "title": {
+          "ko": "이비자 기항",
+          "en": "Call at Ibiza"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "이비자 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Ibiza · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (코스타 토스카나)",
+            "en": "Abroad Costa Toscana"
+          },
+          "grade": {
+            "ko": "18.6만톤",
+            "en": "186,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 8,
+        "title": {
+          "ko": "팔레르모 기항",
+          "en": "Call at Palermo"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "팔레르모 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Palermo · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (코스타 토스카나)",
+            "en": "Abroad Costa Toscana"
+          },
+          "grade": {
+            "ko": "18.6만톤",
+            "en": "186,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 9,
+        "title": {
+          "ko": "로마 하선 · 인천 출발",
+          "en": "Disembark Rome · fly home"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "코스타 토스카나 하선 · 공항으로 이동",
+              "en": "Disembark Costa Toscana · transfer to the airport"
+            }
+          },
+          {
+            "t": "",
+            "text": {
+              "ko": "카타르항공(QR) 편 출발 (기내 1박)",
+              "en": "Depart on Qatar Airways (QR) (overnight flight)"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "현지",
+            "en": "Local"
+          },
+          "d": {
+            "ko": "기내식",
+            "en": "In-flight"
+          }
+        },
+        "stay": null,
+        "move": ""
+      },
+      {
+        "n": 10,
+        "title": {
+          "ko": "인천 도착",
+          "en": "Arrive Incheon"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "인천국제공항 도착 · 입국 수속 후 해산",
+              "en": "Arrive Incheon International Airport · immigration · tour ends"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "기내식",
+            "en": "In-flight"
+          },
+          "l": "",
+          "d": ""
+        },
+        "stay": null,
+        "move": ""
+      }
+    ],
+    "meals": {
+      "note": {
+        "ko": "선상 기본 레스토랑의 조식·중식·석식을 포함합니다. 기항지 관광 일정에 따라 일부 식사는 현지식으로 대체될 수 있고, 음료·주류·유료 레스토랑은 별도입니다.",
+        "en": "Breakfast, lunch and dinner in the main dining rooms aboard are included. Some meals may be local on excursion days; drinks, alcohol and speciality restaurants are extra."
+      },
+      "special": []
+    },
+    "points": [
+      {
+        "ko": "코스타 토스카나 18.6만톤 크루즈",
+        "en": "Costa Toscana 186,000 GT cruise"
+      },
+      {
+        "ko": "로마 · 제노아 · 마르세유 · 프로방스 · 바르셀로나 · 이비자 · 팔레르모 기항",
+        "en": "Calls at Rome · Genoa · Marseille · Provence · Barcelona · Ibiza · Palermo"
+      },
+      {
+        "ko": "전 일정 기항지 관광 포함",
+        "en": "Shore excursions included throughout"
+      },
+      {
+        "ko": "카타르항공(QR) 항공",
+        "en": "Qatar Airways (QR) flights"
+      }
+    ],
+    "notes": [
+      {
+        "ko": "기항 순서와 해상일은 선사 사정과 기상에 따라 달라질 수 있습니다.",
+        "en": "Port order and sea days may change with the cruise line and weather."
+      },
+      {
+        "ko": "여권 유효기간은 출발일 기준 6개월 이상 남아 있어야 하며, 국가별 비자·입국 조건은 예약 시 확인해 드립니다.",
+        "en": "Your passport must be valid for at least 6 months beyond departure; visa and entry rules are confirmed at booking."
+      },
+      {
+        "ko": "선실 등급별 요금과 잔여 객실은 출항일·선사 사정에 따라 달라집니다. 최소 출발 인원과 취소·변경 규정은 예약 시 안내드립니다.",
+        "en": "Rates and availability vary by cabin grade, departure and cruise line; minimum numbers and cancellation terms are advised at booking."
+      },
+      {
+        "ko": "선박 Tax(항만세)는 상품가에 포함되지 않습니다.",
+        "en": "Port taxes are not included in the price."
+      },
+      {
+        "ko": "선내 팁은 상품가에 포함되지 않습니다.",
+        "en": "Onboard gratuities are not included in the price."
+      }
+    ],
+    "hotelNote": {
+      "ko": "선실 등급·위치는 선사 배정에 따라 달라질 수 있으며, 확정 선실은 출발 전 안내드립니다. 선박 사정에 따라 동급 선박·선실로 변경될 수 있습니다.",
+      "en": "Cabin grade and location are assigned by the cruise line and confirmed before departure; the ship or cabin may be changed to an equivalent category."
+    }
+  },
+  'MTA-CR-EMED1': {
+    "hotelGrade": {
+      "ko": "MSC 디비나 선상 8박",
+      "en": "MSC Divina · 8 nights aboard"
+    },
+    "hotels": [
+      {
+        "name": {
+          "ko": "MSC 디비나 (MSC Divina)",
+          "en": "MSC Divina"
+        },
+        "grade": {
+          "ko": "14만톤",
+          "en": "140,000 GT"
+        },
+        "area": {
+          "ko": "로마 승선 · 선상 8박",
+          "en": "Embark Rome · 8 nights aboard"
+        },
+        "room": {
+          "ko": "발코니 · 2인 1실",
+          "en": "Balcony · twin sharing"
+        },
+        "amen": [
+          {
+            "ko": "전 일정 기항지 관광 포함",
+            "en": "Shore excursions included"
+          },
+          {
+            "ko": "선박 Tax 포함",
+            "en": "Port taxes included"
+          },
+          {
+            "ko": "선내 팁 포함(금액 변동)",
+            "en": "Gratuities included (rate varies)"
+          },
+          {
+            "ko": "선상 조·중·석 식사",
+            "en": "Breakfast, lunch and dinner aboard"
+          }
+        ],
+        "nights": 8,
+        "note": ""
+      }
+    ],
+    "days": [
+      {
+        "n": 1,
+        "title": {
+          "ko": "인천 → 로마 · MSC 디비나 탑승",
+          "en": "Incheon → Rome · board MSC Divina"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "인천국제공항 출발 · 에티하드항공(EY) 편",
+              "en": "Depart Incheon International Airport on Etihad Airways (EY)"
+            }
+          },
+          {
+            "t": "",
+            "text": {
+              "ko": "로마 도착 · MSC 디비나 탑승 수속 · 출항",
+              "en": "Arrive Rome · check in for MSC Divina · sets sail"
+            }
+          }
+        ],
+        "meals": {
+          "b": "",
+          "l": "",
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 디비나)",
+            "en": "Abroad MSC Divina"
+          },
+          "grade": {
+            "ko": "14만톤",
+            "en": "140,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 2,
+        "title": {
+          "ko": "미코노스 기항",
+          "en": "Call at Mykonos"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "미코노스 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Mykonos · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 디비나)",
+            "en": "Abroad MSC Divina"
+          },
+          "grade": {
+            "ko": "14만톤",
+            "en": "140,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 3,
+        "title": {
+          "ko": "마르마리스(튀르키예) 기항",
+          "en": "Call at Marmaris"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "마르마리스(터키) 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Marmaris · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 디비나)",
+            "en": "Abroad MSC Divina"
+          },
+          "grade": {
+            "ko": "14만톤",
+            "en": "140,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 4,
+        "title": {
+          "ko": "해상 — 종일 항해",
+          "en": "At sea"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "선내 시설·공연·식사 등 자유 일정",
+              "en": "Free time aboard — dining, pools, shows"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 디비나)",
+            "en": "Abroad MSC Divina"
+          },
+          "grade": {
+            "ko": "14만톤",
+            "en": "140,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 5,
+        "title": {
+          "ko": "마르마리스(튀르키예) (선상 체류)",
+          "en": "Marmaris (overnight in port)"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "마르마리스(튀르키예) 기항 · 선상 체류 · 자유 관광",
+              "en": "At Marmaris · overnight aboard · free time ashore"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 디비나)",
+            "en": "Abroad MSC Divina"
+          },
+          "grade": {
+            "ko": "14만톤",
+            "en": "140,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 6,
+        "title": {
+          "ko": "해상 — 종일 항해",
+          "en": "At sea"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "선내 시설·공연·식사 등 자유 일정",
+              "en": "Free time aboard — dining, pools, shows"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 디비나)",
+            "en": "Abroad MSC Divina"
+          },
+          "grade": {
+            "ko": "14만톤",
+            "en": "140,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 7,
+        "title": {
+          "ko": "산토리니 기항",
+          "en": "Call at Santorini"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "산토리니 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Santorini · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 디비나)",
+            "en": "Abroad MSC Divina"
+          },
+          "grade": {
+            "ko": "14만톤",
+            "en": "140,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 8,
+        "title": {
+          "ko": "나폴리 기항",
+          "en": "Call at Naples"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "나폴리 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Naples · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 디비나)",
+            "en": "Abroad MSC Divina"
+          },
+          "grade": {
+            "ko": "14만톤",
+            "en": "140,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 9,
+        "title": {
+          "ko": "해상 — 종일 항해",
+          "en": "At sea"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "선내 시설·공연·식사 등 자유 일정",
+              "en": "Free time aboard — dining, pools, shows"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 디비나)",
+            "en": "Abroad MSC Divina"
+          },
+          "grade": {
+            "ko": "14만톤",
+            "en": "140,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 10,
+        "title": {
+          "ko": "로마 하선 · 인천 출발",
+          "en": "Disembark Rome · fly home"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "MSC 디비나 하선 · 공항으로 이동",
+              "en": "Disembark MSC Divina · transfer to the airport"
+            }
+          },
+          {
+            "t": "",
+            "text": {
+              "ko": "에티하드항공(EY) 편 출발 (기내 1박)",
+              "en": "Depart on Etihad Airways (EY) (overnight flight)"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "현지",
+            "en": "Local"
+          },
+          "d": {
+            "ko": "기내식",
+            "en": "In-flight"
+          }
+        },
+        "stay": null,
+        "move": ""
+      },
+      {
+        "n": 11,
+        "title": {
+          "ko": "인천 도착",
+          "en": "Arrive Incheon"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "인천국제공항 도착 · 입국 수속 후 해산",
+              "en": "Arrive Incheon International Airport · immigration · tour ends"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "기내식",
+            "en": "In-flight"
+          },
+          "l": "",
+          "d": ""
+        },
+        "stay": null,
+        "move": ""
+      }
+    ],
+    "meals": {
+      "note": {
+        "ko": "선상 기본 레스토랑의 조식·중식·석식을 포함합니다. 기항지 관광 일정에 따라 일부 식사는 현지식으로 대체될 수 있고, 음료·주류·유료 레스토랑은 별도입니다.",
+        "en": "Breakfast, lunch and dinner in the main dining rooms aboard are included. Some meals may be local on excursion days; drinks, alcohol and speciality restaurants are extra."
+      },
+      "special": []
+    },
+    "points": [
+      {
+        "ko": "MSC 디비나 14만톤 크루즈",
+        "en": "MSC Divina 140,000 GT cruise"
+      },
+      {
+        "ko": "로마 · 미코노스 · 마르마리스(튀르키예) · 산토리니 · 나폴리 · 로마 기항",
+        "en": "Calls at Rome · Mykonos · Marmaris · Santorini · Naples · Rome"
+      },
+      {
+        "ko": "전 일정 기항지 관광 포함",
+        "en": "Shore excursions included throughout"
+      },
+      {
+        "ko": "에티하드항공(EY) 항공",
+        "en": "Etihad Airways (EY) flights"
+      }
+    ],
+    "notes": [
+      {
+        "ko": "기항 순서와 해상일은 선사 사정과 기상에 따라 달라질 수 있습니다.",
+        "en": "Port order and sea days may change with the cruise line and weather."
+      },
+      {
+        "ko": "여권 유효기간은 출발일 기준 6개월 이상 남아 있어야 하며, 국가별 비자·입국 조건은 예약 시 확인해 드립니다.",
+        "en": "Your passport must be valid for at least 6 months beyond departure; visa and entry rules are confirmed at booking."
+      },
+      {
+        "ko": "선실 등급별 요금과 잔여 객실은 출항일·선사 사정에 따라 달라집니다. 최소 출발 인원과 취소·변경 규정은 예약 시 안내드립니다.",
+        "en": "Rates and availability vary by cabin grade, departure and cruise line; minimum numbers and cancellation terms are advised at booking."
+      },
+      {
+        "ko": "선내 팁은 포함이지만 출항일·선실에 따라 금액이 달라질 수 있습니다.",
+        "en": "Gratuities are included, though the amount may vary by departure and cabin."
+      }
+    ],
+    "hotelNote": {
+      "ko": "선실 등급·위치는 선사 배정에 따라 달라질 수 있으며, 확정 선실은 출발 전 안내드립니다. 선박 사정에 따라 동급 선박·선실로 변경될 수 있습니다.",
+      "en": "Cabin grade and location are assigned by the cruise line and confirmed before departure; the ship or cabin may be changed to an equivalent category."
+    }
+  },
+  'MTA-CR-EMED2': {
+    "hotelGrade": {
+      "ko": "로얄캐리비안 오디세이 선상 8박",
+      "en": "Royal Caribbean Odyssey of the Seas · 8 nights aboard"
+    },
+    "hotels": [
+      {
+        "name": {
+          "ko": "로얄캐리비안 오디세이 (Royal Caribbean Odyssey of the Seas)",
+          "en": "Royal Caribbean Odyssey of the Seas"
+        },
+        "grade": {
+          "ko": "17만톤",
+          "en": "170,000 GT"
+        },
+        "area": {
+          "ko": "로마 승선 · 선상 8박",
+          "en": "Embark Rome · 8 nights aboard"
+        },
+        "room": {
+          "ko": "발코니 · 2인 1실",
+          "en": "Balcony · twin sharing"
+        },
+        "amen": [
+          {
+            "ko": "전 일정 기항지 관광 포함",
+            "en": "Shore excursions included"
+          },
+          {
+            "ko": "선박 Tax 포함",
+            "en": "Port taxes included"
+          },
+          {
+            "ko": "선내 팁 포함",
+            "en": "Gratuities included"
+          },
+          {
+            "ko": "선상 조·중·석 식사",
+            "en": "Breakfast, lunch and dinner aboard"
+          }
+        ],
+        "nights": 8,
+        "note": ""
+      }
+    ],
+    "days": [
+      {
+        "n": 1,
+        "title": {
+          "ko": "인천 → 로마 · 로얄캐리비안 오디세이 탑승",
+          "en": "Incheon → Rome · board Royal Caribbean Odyssey of the Seas"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "인천국제공항 출발 · 카타르항공(QR) 편",
+              "en": "Depart Incheon International Airport on Qatar Airways (QR)"
+            }
+          },
+          {
+            "t": "",
+            "text": {
+              "ko": "로마 도착 · 로얄캐리비안 오디세이 탑승 수속 · 출항",
+              "en": "Arrive Rome · check in for Royal Caribbean Odyssey of the Seas · sets sail"
+            }
+          }
+        ],
+        "meals": {
+          "b": "",
+          "l": "",
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (로얄캐리비안 오디세이)",
+            "en": "Abroad Royal Caribbean Odyssey of the Seas"
+          },
+          "grade": {
+            "ko": "17만톤",
+            "en": "170,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 2,
+        "title": {
+          "ko": "산토리니 기항",
+          "en": "Call at Santorini"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "산토리니 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Santorini · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (로얄캐리비안 오디세이)",
+            "en": "Abroad Royal Caribbean Odyssey of the Seas"
+          },
+          "grade": {
+            "ko": "17만톤",
+            "en": "170,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 3,
+        "title": {
+          "ko": "에페소 기항",
+          "en": "Call at Ephesus"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "에페소 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Ephesus · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (로얄캐리비안 오디세이)",
+            "en": "Abroad Royal Caribbean Odyssey of the Seas"
+          },
+          "grade": {
+            "ko": "17만톤",
+            "en": "170,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 4,
+        "title": {
+          "ko": "해상 — 종일 항해",
+          "en": "At sea"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "선내 시설·공연·식사 등 자유 일정",
+              "en": "Free time aboard — dining, pools, shows"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (로얄캐리비안 오디세이)",
+            "en": "Abroad Royal Caribbean Odyssey of the Seas"
+          },
+          "grade": {
+            "ko": "17만톤",
+            "en": "170,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 5,
+        "title": {
+          "ko": "미코노스 기항",
+          "en": "Call at Mykonos"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "미코노스 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Mykonos · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (로얄캐리비안 오디세이)",
+            "en": "Abroad Royal Caribbean Odyssey of the Seas"
+          },
+          "grade": {
+            "ko": "17만톤",
+            "en": "170,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 6,
+        "title": {
+          "ko": "해상 — 종일 항해",
+          "en": "At sea"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "선내 시설·공연·식사 등 자유 일정",
+              "en": "Free time aboard — dining, pools, shows"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (로얄캐리비안 오디세이)",
+            "en": "Abroad Royal Caribbean Odyssey of the Seas"
+          },
+          "grade": {
+            "ko": "17만톤",
+            "en": "170,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 7,
+        "title": {
+          "ko": "미코노스 (선상 체류)",
+          "en": "Mykonos (overnight in port)"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "미코노스 기항 · 선상 체류 · 자유 관광",
+              "en": "At Mykonos · overnight aboard · free time ashore"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (로얄캐리비안 오디세이)",
+            "en": "Abroad Royal Caribbean Odyssey of the Seas"
+          },
+          "grade": {
+            "ko": "17만톤",
+            "en": "170,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 8,
+        "title": {
+          "ko": "나폴리 기항",
+          "en": "Call at Naples"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "나폴리 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Naples · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (로얄캐리비안 오디세이)",
+            "en": "Abroad Royal Caribbean Odyssey of the Seas"
+          },
+          "grade": {
+            "ko": "17만톤",
+            "en": "170,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 9,
+        "title": {
+          "ko": "해상 — 종일 항해",
+          "en": "At sea"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "선내 시설·공연·식사 등 자유 일정",
+              "en": "Free time aboard — dining, pools, shows"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (로얄캐리비안 오디세이)",
+            "en": "Abroad Royal Caribbean Odyssey of the Seas"
+          },
+          "grade": {
+            "ko": "17만톤",
+            "en": "170,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 10,
+        "title": {
+          "ko": "로마 하선 · 인천 출발",
+          "en": "Disembark Rome · fly home"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "로얄캐리비안 오디세이 하선 · 공항으로 이동",
+              "en": "Disembark Royal Caribbean Odyssey of the Seas · transfer to the airport"
+            }
+          },
+          {
+            "t": "",
+            "text": {
+              "ko": "카타르항공(QR) 편 출발 (기내 1박)",
+              "en": "Depart on Qatar Airways (QR) (overnight flight)"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "현지",
+            "en": "Local"
+          },
+          "d": {
+            "ko": "기내식",
+            "en": "In-flight"
+          }
+        },
+        "stay": null,
+        "move": ""
+      },
+      {
+        "n": 11,
+        "title": {
+          "ko": "인천 도착",
+          "en": "Arrive Incheon"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "인천국제공항 도착 · 입국 수속 후 해산",
+              "en": "Arrive Incheon International Airport · immigration · tour ends"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "기내식",
+            "en": "In-flight"
+          },
+          "l": "",
+          "d": ""
+        },
+        "stay": null,
+        "move": ""
+      }
+    ],
+    "meals": {
+      "note": {
+        "ko": "선상 기본 레스토랑의 조식·중식·석식을 포함합니다. 기항지 관광 일정에 따라 일부 식사는 현지식으로 대체될 수 있고, 음료·주류·유료 레스토랑은 별도입니다.",
+        "en": "Breakfast, lunch and dinner in the main dining rooms aboard are included. Some meals may be local on excursion days; drinks, alcohol and speciality restaurants are extra."
+      },
+      "special": []
+    },
+    "points": [
+      {
+        "ko": "로얄캐리비안 오디세이 17만톤 크루즈",
+        "en": "Royal Caribbean Odyssey of the Seas 170,000 GT cruise"
+      },
+      {
+        "ko": "로마 · 산토리니 · 에페소 · 미코노스 · 나폴리 기항",
+        "en": "Calls at Rome · Santorini · Ephesus · Mykonos · Naples"
+      },
+      {
+        "ko": "전 일정 기항지 관광 포함",
+        "en": "Shore excursions included throughout"
+      },
+      {
+        "ko": "카타르항공(QR) 항공",
+        "en": "Qatar Airways (QR) flights"
+      }
+    ],
+    "notes": [
+      {
+        "ko": "기항 순서와 해상일은 선사 사정과 기상에 따라 달라질 수 있습니다.",
+        "en": "Port order and sea days may change with the cruise line and weather."
+      },
+      {
+        "ko": "여권 유효기간은 출발일 기준 6개월 이상 남아 있어야 하며, 국가별 비자·입국 조건은 예약 시 확인해 드립니다.",
+        "en": "Your passport must be valid for at least 6 months beyond departure; visa and entry rules are confirmed at booking."
+      },
+      {
+        "ko": "선실 등급별 요금과 잔여 객실은 출항일·선사 사정에 따라 달라집니다. 최소 출발 인원과 취소·변경 규정은 예약 시 안내드립니다.",
+        "en": "Rates and availability vary by cabin grade, departure and cruise line; minimum numbers and cancellation terms are advised at booking."
+      }
+    ],
+    "hotelNote": {
+      "ko": "선실 등급·위치는 선사 배정에 따라 달라질 수 있으며, 확정 선실은 출발 전 안내드립니다. 선박 사정에 따라 동급 선박·선실로 변경될 수 있습니다.",
+      "en": "Cabin grade and location are assigned by the cruise line and confirmed before departure; the ship or cabin may be changed to an equivalent category."
+    }
+  },
+  'MTA-CR-WASIA1': {
+    "hotelGrade": {
+      "ko": "MSC 월드아시아 선상 8박",
+      "en": "MSC World Asia · 8 nights aboard"
+    },
+    "hotels": [
+      {
+        "name": {
+          "ko": "MSC 월드아시아 (MSC World Asia)",
+          "en": "MSC World Asia"
+        },
+        "grade": {
+          "ko": "21.6만톤",
+          "en": "216,000 GT"
+        },
+        "area": {
+          "ko": "바르셀로나 승선 · 선상 8박",
+          "en": "Embark Barcelona · 8 nights aboard"
+        },
+        "room": {
+          "ko": "내측 · 발코니 · 2인 1실",
+          "en": "Inside · Balcony · twin sharing"
+        },
+        "amen": [
+          {
+            "ko": "전 일정 기항지 관광 포함",
+            "en": "Shore excursions included"
+          },
+          {
+            "ko": "선박 Tax 불포함",
+            "en": "Port taxes not included"
+          },
+          {
+            "ko": "선내 팁 불포함",
+            "en": "Gratuities not included"
+          },
+          {
+            "ko": "선상 조·중·석 식사",
+            "en": "Breakfast, lunch and dinner aboard"
+          }
+        ],
+        "nights": 8,
+        "note": ""
+      }
+    ],
+    "days": [
+      {
+        "n": 1,
+        "title": {
+          "ko": "인천 → 바르셀로나 · MSC 월드아시아 탑승",
+          "en": "Incheon → Barcelona · board MSC World Asia"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "인천국제공항 출발 · 카타르항공(QR) 편",
+              "en": "Depart Incheon International Airport on Qatar Airways (QR)"
+            }
+          },
+          {
+            "t": "",
+            "text": {
+              "ko": "바르셀로나 도착 · MSC 월드아시아 탑승 수속 · 출항",
+              "en": "Arrive Barcelona · check in for MSC World Asia · sets sail"
+            }
+          }
+        ],
+        "meals": {
+          "b": "",
+          "l": "",
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 월드아시아)",
+            "en": "Abroad MSC World Asia"
+          },
+          "grade": {
+            "ko": "21.6만톤",
+            "en": "216,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 2,
+        "title": {
+          "ko": "마르세유 기항",
+          "en": "Call at Marseille"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "마르세유 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Marseille · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 월드아시아)",
+            "en": "Abroad MSC World Asia"
+          },
+          "grade": {
+            "ko": "21.6만톤",
+            "en": "216,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 3,
+        "title": {
+          "ko": "제노아 기항",
+          "en": "Call at Genoa"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "제노아 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Genoa · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 월드아시아)",
+            "en": "Abroad MSC World Asia"
+          },
+          "grade": {
+            "ko": "21.6만톤",
+            "en": "216,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 4,
+        "title": {
+          "ko": "나폴리 기항",
+          "en": "Call at Naples"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "나폴리 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Naples · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 월드아시아)",
+            "en": "Abroad MSC World Asia"
+          },
+          "grade": {
+            "ko": "21.6만톤",
+            "en": "216,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 5,
+        "title": {
+          "ko": "나폴리 (선상 체류)",
+          "en": "Naples (overnight in port)"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "나폴리 기항 · 선상 체류 · 자유 관광",
+              "en": "At Naples · overnight aboard · free time ashore"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 월드아시아)",
+            "en": "Abroad MSC World Asia"
+          },
+          "grade": {
+            "ko": "21.6만톤",
+            "en": "216,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 6,
+        "title": {
+          "ko": "소렌토 기항",
+          "en": "Call at Sorrento"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "소렌토 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Sorrento · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 월드아시아)",
+            "en": "Abroad MSC World Asia"
+          },
+          "grade": {
+            "ko": "21.6만톤",
+            "en": "216,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 7,
+        "title": {
+          "ko": "타오르미나 기항",
+          "en": "Call at Taormina"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "타오르미나 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Taormina · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 월드아시아)",
+            "en": "Abroad MSC World Asia"
+          },
+          "grade": {
+            "ko": "21.6만톤",
+            "en": "216,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 8,
+        "title": {
+          "ko": "발레타 기항",
+          "en": "Call at Valletta"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "발레타 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Valletta · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 월드아시아)",
+            "en": "Abroad MSC World Asia"
+          },
+          "grade": {
+            "ko": "21.6만톤",
+            "en": "216,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 9,
+        "title": {
+          "ko": "바르셀로나 하선 · 인천 출발",
+          "en": "Disembark Barcelona · fly home"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "MSC 월드아시아 하선 · 공항으로 이동",
+              "en": "Disembark MSC World Asia · transfer to the airport"
+            }
+          },
+          {
+            "t": "",
+            "text": {
+              "ko": "카타르항공(QR) 편 출발 (기내 1박)",
+              "en": "Depart on Qatar Airways (QR) (overnight flight)"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "현지",
+            "en": "Local"
+          },
+          "d": {
+            "ko": "기내식",
+            "en": "In-flight"
+          }
+        },
+        "stay": null,
+        "move": ""
+      },
+      {
+        "n": 10,
+        "title": {
+          "ko": "인천 도착",
+          "en": "Arrive Incheon"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "인천국제공항 도착 · 입국 수속 후 해산",
+              "en": "Arrive Incheon International Airport · immigration · tour ends"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "기내식",
+            "en": "In-flight"
+          },
+          "l": "",
+          "d": ""
+        },
+        "stay": null,
+        "move": ""
+      }
+    ],
+    "meals": {
+      "note": {
+        "ko": "선상 기본 레스토랑의 조식·중식·석식을 포함합니다. 기항지 관광 일정에 따라 일부 식사는 현지식으로 대체될 수 있고, 음료·주류·유료 레스토랑은 별도입니다.",
+        "en": "Breakfast, lunch and dinner in the main dining rooms aboard are included. Some meals may be local on excursion days; drinks, alcohol and speciality restaurants are extra."
+      },
+      "special": []
+    },
+    "points": [
+      {
+        "ko": "MSC 월드아시아 21.6만톤 크루즈",
+        "en": "MSC World Asia 216,000 GT cruise"
+      },
+      {
+        "ko": "바르셀로나 · 마르세유 · 제노아 · 나폴리 · 소렌토 · 타오르미나 · 발레타 기항",
+        "en": "Calls at Barcelona · Marseille · Genoa · Naples · Sorrento · Taormina · Valletta"
+      },
+      {
+        "ko": "전 일정 기항지 관광 포함",
+        "en": "Shore excursions included throughout"
+      },
+      {
+        "ko": "카타르항공(QR) 항공",
+        "en": "Qatar Airways (QR) flights"
+      }
+    ],
+    "notes": [
+      {
+        "ko": "기항 순서와 해상일은 선사 사정과 기상에 따라 달라질 수 있습니다.",
+        "en": "Port order and sea days may change with the cruise line and weather."
+      },
+      {
+        "ko": "여권 유효기간은 출발일 기준 6개월 이상 남아 있어야 하며, 국가별 비자·입국 조건은 예약 시 확인해 드립니다.",
+        "en": "Your passport must be valid for at least 6 months beyond departure; visa and entry rules are confirmed at booking."
+      },
+      {
+        "ko": "선실 등급별 요금과 잔여 객실은 출항일·선사 사정에 따라 달라집니다. 최소 출발 인원과 취소·변경 규정은 예약 시 안내드립니다.",
+        "en": "Rates and availability vary by cabin grade, departure and cruise line; minimum numbers and cancellation terms are advised at booking."
+      },
+      {
+        "ko": "선박 Tax(항만세)는 상품가에 포함되지 않습니다.",
+        "en": "Port taxes are not included in the price."
+      },
+      {
+        "ko": "선내 팁은 상품가에 포함되지 않습니다.",
+        "en": "Onboard gratuities are not included in the price."
+      }
+    ],
+    "hotelNote": {
+      "ko": "선실 등급·위치는 선사 배정에 따라 달라질 수 있으며, 확정 선실은 출발 전 안내드립니다. 선박 사정에 따라 동급 선박·선실로 변경될 수 있습니다.",
+      "en": "Cabin grade and location are assigned by the cruise line and confirmed before departure; the ship or cabin may be changed to an equivalent category."
+    }
+  },
+  'MTA-CR-WASIA2': {
+    "hotelGrade": {
+      "ko": "MSC 월드아시아 선상 8박",
+      "en": "MSC World Asia · 8 nights aboard"
+    },
+    "hotels": [
+      {
+        "name": {
+          "ko": "MSC 월드아시아 (MSC World Asia)",
+          "en": "MSC World Asia"
+        },
+        "grade": {
+          "ko": "21.6만톤",
+          "en": "216,000 GT"
+        },
+        "area": {
+          "ko": "나폴리 승선 · 선상 8박",
+          "en": "Embark Naples · 8 nights aboard"
+        },
+        "room": {
+          "ko": "내측 · 발코니 · 2인 1실",
+          "en": "Inside · Balcony · twin sharing"
+        },
+        "amen": [
+          {
+            "ko": "전 일정 기항지 관광 포함",
+            "en": "Shore excursions included"
+          },
+          {
+            "ko": "선박 Tax 불포함",
+            "en": "Port taxes not included"
+          },
+          {
+            "ko": "선내 팁 불포함",
+            "en": "Gratuities not included"
+          },
+          {
+            "ko": "선상 조·중·석 식사",
+            "en": "Breakfast, lunch and dinner aboard"
+          }
+        ],
+        "nights": 8,
+        "note": ""
+      }
+    ],
+    "days": [
+      {
+        "n": 1,
+        "title": {
+          "ko": "인천 → 나폴리 · MSC 월드아시아 탑승",
+          "en": "Incheon → Naples · board MSC World Asia"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "인천국제공항 출발 · 카타르항공(QR) 편",
+              "en": "Depart Incheon International Airport on Qatar Airways (QR)"
+            }
+          },
+          {
+            "t": "",
+            "text": {
+              "ko": "나폴리 도착 · MSC 월드아시아 탑승 수속 · 출항",
+              "en": "Arrive Naples · check in for MSC World Asia · sets sail"
+            }
+          }
+        ],
+        "meals": {
+          "b": "",
+          "l": "",
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 월드아시아)",
+            "en": "Abroad MSC World Asia"
+          },
+          "grade": {
+            "ko": "21.6만톤",
+            "en": "216,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 2,
+        "title": {
+          "ko": "소렌토 기항",
+          "en": "Call at Sorrento"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "소렌토 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Sorrento · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 월드아시아)",
+            "en": "Abroad MSC World Asia"
+          },
+          "grade": {
+            "ko": "21.6만톤",
+            "en": "216,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 3,
+        "title": {
+          "ko": "발레타 기항",
+          "en": "Call at Valletta"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "발레타 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Valletta · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 월드아시아)",
+            "en": "Abroad MSC World Asia"
+          },
+          "grade": {
+            "ko": "21.6만톤",
+            "en": "216,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 4,
+        "title": {
+          "ko": "바르셀로나 기항",
+          "en": "Call at Barcelona"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "바르셀로나 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Barcelona · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 월드아시아)",
+            "en": "Abroad MSC World Asia"
+          },
+          "grade": {
+            "ko": "21.6만톤",
+            "en": "216,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 5,
+        "title": {
+          "ko": "바르셀로나 (선상 체류)",
+          "en": "Barcelona (overnight in port)"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "바르셀로나 기항 · 선상 체류 · 자유 관광",
+              "en": "At Barcelona · overnight aboard · free time ashore"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 월드아시아)",
+            "en": "Abroad MSC World Asia"
+          },
+          "grade": {
+            "ko": "21.6만톤",
+            "en": "216,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 6,
+        "title": {
+          "ko": "마르세유 기항",
+          "en": "Call at Marseille"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "마르세유 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Marseille · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 월드아시아)",
+            "en": "Abroad MSC World Asia"
+          },
+          "grade": {
+            "ko": "21.6만톤",
+            "en": "216,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 7,
+        "title": {
+          "ko": "프로방스 기항",
+          "en": "Call at Provence"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "프로방스 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Provence · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 월드아시아)",
+            "en": "Abroad MSC World Asia"
+          },
+          "grade": {
+            "ko": "21.6만톤",
+            "en": "216,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 8,
+        "title": {
+          "ko": "제노아 기항",
+          "en": "Call at Genoa"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "제노아 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Genoa · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 월드아시아)",
+            "en": "Abroad MSC World Asia"
+          },
+          "grade": {
+            "ko": "21.6만톤",
+            "en": "216,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 9,
+        "title": {
+          "ko": "나폴리 하선 · 인천 출발",
+          "en": "Disembark Naples · fly home"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "MSC 월드아시아 하선 · 공항으로 이동",
+              "en": "Disembark MSC World Asia · transfer to the airport"
+            }
+          },
+          {
+            "t": "",
+            "text": {
+              "ko": "카타르항공(QR) 편 출발 (기내 1박)",
+              "en": "Depart on Qatar Airways (QR) (overnight flight)"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "현지",
+            "en": "Local"
+          },
+          "d": {
+            "ko": "기내식",
+            "en": "In-flight"
+          }
+        },
+        "stay": null,
+        "move": ""
+      },
+      {
+        "n": 10,
+        "title": {
+          "ko": "인천 도착",
+          "en": "Arrive Incheon"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "인천국제공항 도착 · 입국 수속 후 해산",
+              "en": "Arrive Incheon International Airport · immigration · tour ends"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "기내식",
+            "en": "In-flight"
+          },
+          "l": "",
+          "d": ""
+        },
+        "stay": null,
+        "move": ""
+      }
+    ],
+    "meals": {
+      "note": {
+        "ko": "선상 기본 레스토랑의 조식·중식·석식을 포함합니다. 기항지 관광 일정에 따라 일부 식사는 현지식으로 대체될 수 있고, 음료·주류·유료 레스토랑은 별도입니다.",
+        "en": "Breakfast, lunch and dinner in the main dining rooms aboard are included. Some meals may be local on excursion days; drinks, alcohol and speciality restaurants are extra."
+      },
+      "special": []
+    },
+    "points": [
+      {
+        "ko": "MSC 월드아시아 21.6만톤 크루즈",
+        "en": "MSC World Asia 216,000 GT cruise"
+      },
+      {
+        "ko": "나폴리 · 소렌토 · 발레타 · 바르셀로나 · 마르세유 · 프로방스 · 제노아 기항",
+        "en": "Calls at Naples · Sorrento · Valletta · Barcelona · Marseille · Provence · Genoa"
+      },
+      {
+        "ko": "전 일정 기항지 관광 포함",
+        "en": "Shore excursions included throughout"
+      },
+      {
+        "ko": "카타르항공(QR) 항공",
+        "en": "Qatar Airways (QR) flights"
+      }
+    ],
+    "notes": [
+      {
+        "ko": "기항 순서와 해상일은 선사 사정과 기상에 따라 달라질 수 있습니다.",
+        "en": "Port order and sea days may change with the cruise line and weather."
+      },
+      {
+        "ko": "여권 유효기간은 출발일 기준 6개월 이상 남아 있어야 하며, 국가별 비자·입국 조건은 예약 시 확인해 드립니다.",
+        "en": "Your passport must be valid for at least 6 months beyond departure; visa and entry rules are confirmed at booking."
+      },
+      {
+        "ko": "선실 등급별 요금과 잔여 객실은 출항일·선사 사정에 따라 달라집니다. 최소 출발 인원과 취소·변경 규정은 예약 시 안내드립니다.",
+        "en": "Rates and availability vary by cabin grade, departure and cruise line; minimum numbers and cancellation terms are advised at booking."
+      },
+      {
+        "ko": "선박 Tax(항만세)는 상품가에 포함되지 않습니다.",
+        "en": "Port taxes are not included in the price."
+      },
+      {
+        "ko": "선내 팁은 상품가에 포함되지 않습니다.",
+        "en": "Onboard gratuities are not included in the price."
+      }
+    ],
+    "hotelNote": {
+      "ko": "선실 등급·위치는 선사 배정에 따라 달라질 수 있으며, 확정 선실은 출발 전 안내드립니다. 선박 사정에 따라 동급 선박·선실로 변경될 수 있습니다.",
+      "en": "Cabin grade and location are assigned by the cruise line and confirmed before departure; the ship or cabin may be changed to an equivalent category."
+    }
+  },
+  'MTA-CR-VIRTUOSA1': {
+    "hotelGrade": {
+      "ko": "MSC 버츄오사 선상 8박",
+      "en": "MSC Virtuosa · 8 nights aboard"
+    },
+    "hotels": [
+      {
+        "name": {
+          "ko": "MSC 버츄오사 (MSC Virtuosa)",
+          "en": "MSC Virtuosa"
+        },
+        "grade": {
+          "ko": "18만톤",
+          "en": "180,000 GT"
+        },
+        "area": {
+          "ko": "바르셀로나 승선 · 선상 8박",
+          "en": "Embark Barcelona · 8 nights aboard"
+        },
+        "room": {
+          "ko": "발코니 · 2인 1실",
+          "en": "Balcony · twin sharing"
+        },
+        "amen": [
+          {
+            "ko": "전 일정 기항지 관광 포함",
+            "en": "Shore excursions included"
+          },
+          {
+            "ko": "선박 Tax 포함",
+            "en": "Port taxes included"
+          },
+          {
+            "ko": "선내 팁 포함",
+            "en": "Gratuities included"
+          },
+          {
+            "ko": "선상 조·중·석 식사",
+            "en": "Breakfast, lunch and dinner aboard"
+          }
+        ],
+        "nights": 8,
+        "note": ""
+      }
+    ],
+    "days": [
+      {
+        "n": 1,
+        "title": {
+          "ko": "인천 → 바르셀로나 · MSC 버츄오사 탑승",
+          "en": "Incheon → Barcelona · board MSC Virtuosa"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "인천국제공항 출발 · 카타르항공(QR) 편",
+              "en": "Depart Incheon International Airport on Qatar Airways (QR)"
+            }
+          },
+          {
+            "t": "",
+            "text": {
+              "ko": "바르셀로나 도착 · MSC 버츄오사 탑승 수속 · 출항",
+              "en": "Arrive Barcelona · check in for MSC Virtuosa · sets sail"
+            }
+          }
+        ],
+        "meals": {
+          "b": "",
+          "l": "",
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 버츄오사)",
+            "en": "Abroad MSC Virtuosa"
+          },
+          "grade": {
+            "ko": "18만톤",
+            "en": "180,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 2,
+        "title": {
+          "ko": "라클레트 기항",
+          "en": "Call at Laclette"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "라클레트 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Laclette · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 버츄오사)",
+            "en": "Abroad MSC Virtuosa"
+          },
+          "grade": {
+            "ko": "18만톤",
+            "en": "180,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 3,
+        "title": {
+          "ko": "해상 — 종일 항해",
+          "en": "At sea"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "선내 시설·공연·식사 등 자유 일정",
+              "en": "Free time aboard — dining, pools, shows"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 버츄오사)",
+            "en": "Abroad MSC Virtuosa"
+          },
+          "grade": {
+            "ko": "18만톤",
+            "en": "180,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 4,
+        "title": {
+          "ko": "해상 — 종일 항해",
+          "en": "At sea"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "선내 시설·공연·식사 등 자유 일정",
+              "en": "Free time aboard — dining, pools, shows"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 버츄오사)",
+            "en": "Abroad MSC Virtuosa"
+          },
+          "grade": {
+            "ko": "18만톤",
+            "en": "180,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 5,
+        "title": {
+          "ko": "라클레트 (선상 체류)",
+          "en": "Laclette (overnight in port)"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "라클레트 기항 · 선상 체류 · 자유 관광",
+              "en": "At Laclette · overnight aboard · free time ashore"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 버츄오사)",
+            "en": "Abroad MSC Virtuosa"
+          },
+          "grade": {
+            "ko": "18만톤",
+            "en": "180,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 6,
+        "title": {
+          "ko": "이탈리아 기항",
+          "en": "Call at Italy"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "이탈리아 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Italy · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 버츄오사)",
+            "en": "Abroad MSC Virtuosa"
+          },
+          "grade": {
+            "ko": "18만톤",
+            "en": "180,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 7,
+        "title": {
+          "ko": "프랑스 기항",
+          "en": "Call at France"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "프랑스 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at France · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 버츄오사)",
+            "en": "Abroad MSC Virtuosa"
+          },
+          "grade": {
+            "ko": "18만톤",
+            "en": "180,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 8,
+        "title": {
+          "ko": "해상 — 종일 항해",
+          "en": "At sea"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "선내 시설·공연·식사 등 자유 일정",
+              "en": "Free time aboard — dining, pools, shows"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 버츄오사)",
+            "en": "Abroad MSC Virtuosa"
+          },
+          "grade": {
+            "ko": "18만톤",
+            "en": "180,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 9,
+        "title": {
+          "ko": "해상 — 종일 항해",
+          "en": "At sea"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "선내 시설·공연·식사 등 자유 일정",
+              "en": "Free time aboard — dining, pools, shows"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 버츄오사)",
+            "en": "Abroad MSC Virtuosa"
+          },
+          "grade": {
+            "ko": "18만톤",
+            "en": "180,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 10,
+        "title": {
+          "ko": "바르셀로나 하선 · 인천 출발",
+          "en": "Disembark Barcelona · fly home"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "MSC 버츄오사 하선 · 공항으로 이동",
+              "en": "Disembark MSC Virtuosa · transfer to the airport"
+            }
+          },
+          {
+            "t": "",
+            "text": {
+              "ko": "카타르항공(QR) 편 출발 (기내 1박)",
+              "en": "Depart on Qatar Airways (QR) (overnight flight)"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "현지",
+            "en": "Local"
+          },
+          "d": {
+            "ko": "기내식",
+            "en": "In-flight"
+          }
+        },
+        "stay": null,
+        "move": ""
+      },
+      {
+        "n": 11,
+        "title": {
+          "ko": "인천 도착",
+          "en": "Arrive Incheon"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "인천국제공항 도착 · 입국 수속 후 해산",
+              "en": "Arrive Incheon International Airport · immigration · tour ends"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "기내식",
+            "en": "In-flight"
+          },
+          "l": "",
+          "d": ""
+        },
+        "stay": null,
+        "move": ""
+      }
+    ],
+    "meals": {
+      "note": {
+        "ko": "선상 기본 레스토랑의 조식·중식·석식을 포함합니다. 기항지 관광 일정에 따라 일부 식사는 현지식으로 대체될 수 있고, 음료·주류·유료 레스토랑은 별도입니다.",
+        "en": "Breakfast, lunch and dinner in the main dining rooms aboard are included. Some meals may be local on excursion days; drinks, alcohol and speciality restaurants are extra."
+      },
+      "special": []
+    },
+    "points": [
+      {
+        "ko": "MSC 버츄오사 18만톤 크루즈",
+        "en": "MSC Virtuosa 180,000 GT cruise"
+      },
+      {
+        "ko": "바르셀로나 · 라클레트 · 이탈리아 · 프랑스 기항",
+        "en": "Calls at Barcelona · Laclette · Italy · France"
+      },
+      {
+        "ko": "전 일정 기항지 관광 포함",
+        "en": "Shore excursions included throughout"
+      },
+      {
+        "ko": "카타르항공(QR) 항공",
+        "en": "Qatar Airways (QR) flights"
+      }
+    ],
+    "notes": [
+      {
+        "ko": "기항 순서와 해상일은 선사 사정과 기상에 따라 달라질 수 있습니다.",
+        "en": "Port order and sea days may change with the cruise line and weather."
+      },
+      {
+        "ko": "여권 유효기간은 출발일 기준 6개월 이상 남아 있어야 하며, 국가별 비자·입국 조건은 예약 시 확인해 드립니다.",
+        "en": "Your passport must be valid for at least 6 months beyond departure; visa and entry rules are confirmed at booking."
+      },
+      {
+        "ko": "선실 등급별 요금과 잔여 객실은 출항일·선사 사정에 따라 달라집니다. 최소 출발 인원과 취소·변경 규정은 예약 시 안내드립니다.",
+        "en": "Rates and availability vary by cabin grade, departure and cruise line; minimum numbers and cancellation terms are advised at booking."
+      },
+      {
+        "ko": "기항지(이탈리아·프랑스) 상세 항구와 일정은 출항 확정 시 안내드립니다.",
+        "en": "The exact Italian and French ports and schedule are advised when the departure is confirmed."
+      }
+    ],
+    "hotelNote": {
+      "ko": "선실 등급·위치는 선사 배정에 따라 달라질 수 있으며, 확정 선실은 출발 전 안내드립니다. 선박 사정에 따라 동급 선박·선실로 변경될 수 있습니다.",
+      "en": "Cabin grade and location are assigned by the cruise line and confirmed before departure; the ship or cabin may be changed to an equivalent category."
+    }
+  },
+  'MTA-CR-VIRTUOSA2': {
+    "hotelGrade": {
+      "ko": "MSC 버츄오사 선상 8박",
+      "en": "MSC Virtuosa · 8 nights aboard"
+    },
+    "hotels": [
+      {
+        "name": {
+          "ko": "MSC 버츄오사 (MSC Virtuosa)",
+          "en": "MSC Virtuosa"
+        },
+        "grade": {
+          "ko": "18만톤",
+          "en": "180,000 GT"
+        },
+        "area": {
+          "ko": "바르셀로나 승선 · 선상 8박",
+          "en": "Embark Barcelona · 8 nights aboard"
+        },
+        "room": {
+          "ko": "발코니 · 2인 1실",
+          "en": "Balcony · twin sharing"
+        },
+        "amen": [
+          {
+            "ko": "전 일정 기항지 관광 포함",
+            "en": "Shore excursions included"
+          },
+          {
+            "ko": "선박 Tax 포함",
+            "en": "Port taxes included"
+          },
+          {
+            "ko": "선내 팁 포함(금액 변동)",
+            "en": "Gratuities included (rate varies)"
+          },
+          {
+            "ko": "선상 조·중·석 식사",
+            "en": "Breakfast, lunch and dinner aboard"
+          }
+        ],
+        "nights": 8,
+        "note": ""
+      }
+    ],
+    "days": [
+      {
+        "n": 1,
+        "title": {
+          "ko": "인천 → 바르셀로나 · MSC 버츄오사 탑승",
+          "en": "Incheon → Barcelona · board MSC Virtuosa"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "인천국제공항 출발 · 에티하드항공(EY) 편",
+              "en": "Depart Incheon International Airport on Etihad Airways (EY)"
+            }
+          },
+          {
+            "t": "",
+            "text": {
+              "ko": "바르셀로나 도착 · MSC 버츄오사 탑승 수속 · 출항",
+              "en": "Arrive Barcelona · check in for MSC Virtuosa · sets sail"
+            }
+          }
+        ],
+        "meals": {
+          "b": "",
+          "l": "",
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 버츄오사)",
+            "en": "Abroad MSC Virtuosa"
+          },
+          "grade": {
+            "ko": "18만톤",
+            "en": "180,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 2,
+        "title": {
+          "ko": "라굴레티 기항",
+          "en": "Call at La Goulette"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "라굴레티 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at La Goulette · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 버츄오사)",
+            "en": "Abroad MSC Virtuosa"
+          },
+          "grade": {
+            "ko": "18만톤",
+            "en": "180,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 3,
+        "title": {
+          "ko": "팔레르모 기항",
+          "en": "Call at Palermo"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "팔레르모 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Palermo · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 버츄오사)",
+            "en": "Abroad MSC Virtuosa"
+          },
+          "grade": {
+            "ko": "18만톤",
+            "en": "180,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 4,
+        "title": {
+          "ko": "나폴리 기항",
+          "en": "Call at Naples"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "나폴리 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Naples · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 버츄오사)",
+            "en": "Abroad MSC Virtuosa"
+          },
+          "grade": {
+            "ko": "18만톤",
+            "en": "180,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 5,
+        "title": {
+          "ko": "나폴리 (선상 체류)",
+          "en": "Naples (overnight in port)"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "나폴리 기항 · 선상 체류 · 자유 관광",
+              "en": "At Naples · overnight aboard · free time ashore"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 버츄오사)",
+            "en": "Abroad MSC Virtuosa"
+          },
+          "grade": {
+            "ko": "18만톤",
+            "en": "180,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 6,
+        "title": {
+          "ko": "해상 — 종일 항해",
+          "en": "At sea"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "선내 시설·공연·식사 등 자유 일정",
+              "en": "Free time aboard — dining, pools, shows"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 버츄오사)",
+            "en": "Abroad MSC Virtuosa"
+          },
+          "grade": {
+            "ko": "18만톤",
+            "en": "180,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 7,
+        "title": {
+          "ko": "리보르노 기항",
+          "en": "Call at Livorno"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "리보르노 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Livorno · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 버츄오사)",
+            "en": "Abroad MSC Virtuosa"
+          },
+          "grade": {
+            "ko": "18만톤",
+            "en": "180,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 8,
+        "title": {
+          "ko": "마르세유 기항",
+          "en": "Call at Marseille"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "마르세유 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Marseille · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 버츄오사)",
+            "en": "Abroad MSC Virtuosa"
+          },
+          "grade": {
+            "ko": "18만톤",
+            "en": "180,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 9,
+        "title": {
+          "ko": "해상 — 종일 항해",
+          "en": "At sea"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "선내 시설·공연·식사 등 자유 일정",
+              "en": "Free time aboard — dining, pools, shows"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 버츄오사)",
+            "en": "Abroad MSC Virtuosa"
+          },
+          "grade": {
+            "ko": "18만톤",
+            "en": "180,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 10,
+        "title": {
+          "ko": "바르셀로나 하선 · 인천 출발",
+          "en": "Disembark Barcelona · fly home"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "MSC 버츄오사 하선 · 공항으로 이동",
+              "en": "Disembark MSC Virtuosa · transfer to the airport"
+            }
+          },
+          {
+            "t": "",
+            "text": {
+              "ko": "에티하드항공(EY) 편 출발 (기내 1박)",
+              "en": "Depart on Etihad Airways (EY) (overnight flight)"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "현지",
+            "en": "Local"
+          },
+          "d": {
+            "ko": "기내식",
+            "en": "In-flight"
+          }
+        },
+        "stay": null,
+        "move": ""
+      },
+      {
+        "n": 11,
+        "title": {
+          "ko": "인천 도착",
+          "en": "Arrive Incheon"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "인천국제공항 도착 · 입국 수속 후 해산",
+              "en": "Arrive Incheon International Airport · immigration · tour ends"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "기내식",
+            "en": "In-flight"
+          },
+          "l": "",
+          "d": ""
+        },
+        "stay": null,
+        "move": ""
+      }
+    ],
+    "meals": {
+      "note": {
+        "ko": "선상 기본 레스토랑의 조식·중식·석식을 포함합니다. 기항지 관광 일정에 따라 일부 식사는 현지식으로 대체될 수 있고, 음료·주류·유료 레스토랑은 별도입니다.",
+        "en": "Breakfast, lunch and dinner in the main dining rooms aboard are included. Some meals may be local on excursion days; drinks, alcohol and speciality restaurants are extra."
+      },
+      "special": []
+    },
+    "points": [
+      {
+        "ko": "MSC 버츄오사 18만톤 크루즈",
+        "en": "MSC Virtuosa 180,000 GT cruise"
+      },
+      {
+        "ko": "바르셀로나 · 라굴레티 · 팔레르모 · 나폴리 · 리보르노 · 마르세유 · 바르셀로나 기항",
+        "en": "Calls at Barcelona · La Goulette · Palermo · Naples · Livorno · Marseille · Barcelona"
+      },
+      {
+        "ko": "전 일정 기항지 관광 포함",
+        "en": "Shore excursions included throughout"
+      },
+      {
+        "ko": "에티하드항공(EY) 항공",
+        "en": "Etihad Airways (EY) flights"
+      }
+    ],
+    "notes": [
+      {
+        "ko": "기항 순서와 해상일은 선사 사정과 기상에 따라 달라질 수 있습니다.",
+        "en": "Port order and sea days may change with the cruise line and weather."
+      },
+      {
+        "ko": "여권 유효기간은 출발일 기준 6개월 이상 남아 있어야 하며, 국가별 비자·입국 조건은 예약 시 확인해 드립니다.",
+        "en": "Your passport must be valid for at least 6 months beyond departure; visa and entry rules are confirmed at booking."
+      },
+      {
+        "ko": "선실 등급별 요금과 잔여 객실은 출항일·선사 사정에 따라 달라집니다. 최소 출발 인원과 취소·변경 규정은 예약 시 안내드립니다.",
+        "en": "Rates and availability vary by cabin grade, departure and cruise line; minimum numbers and cancellation terms are advised at booking."
+      },
+      {
+        "ko": "선내 팁은 포함이지만 출항일·선실에 따라 금액이 달라질 수 있습니다.",
+        "en": "Gratuities are included, though the amount may vary by departure and cabin."
+      }
+    ],
+    "hotelNote": {
+      "ko": "선실 등급·위치는 선사 배정에 따라 달라질 수 있으며, 확정 선실은 출발 전 안내드립니다. 선박 사정에 따라 동급 선박·선실로 변경될 수 있습니다.",
+      "en": "Cabin grade and location are assigned by the cruise line and confirmed before departure; the ship or cabin may be changed to an equivalent category."
+    }
+  },
+  'MTA-CR-LEGEND': {
+    "hotelGrade": {
+      "ko": "로얄캐리비안 레전드 선상 8박",
+      "en": "Royal Caribbean Legend of the Seas · 8 nights aboard"
+    },
+    "hotels": [
+      {
+        "name": {
+          "ko": "로얄캐리비안 레전드 (Royal Caribbean Legend of the Seas)",
+          "en": "Royal Caribbean Legend of the Seas"
+        },
+        "grade": {
+          "ko": "25만톤",
+          "en": "250,000 GT"
+        },
+        "area": {
+          "ko": "바르셀로나 승선 · 선상 8박",
+          "en": "Embark Barcelona · 8 nights aboard"
+        },
+        "room": {
+          "ko": "내측 · 2인 1실",
+          "en": "Inside · twin sharing"
+        },
+        "amen": [
+          {
+            "ko": "전 일정 기항지 관광 포함",
+            "en": "Shore excursions included"
+          },
+          {
+            "ko": "선박 Tax 포함",
+            "en": "Port taxes included"
+          },
+          {
+            "ko": "선내 팁 포함",
+            "en": "Gratuities included"
+          },
+          {
+            "ko": "선상 조·중·석 식사",
+            "en": "Breakfast, lunch and dinner aboard"
+          }
+        ],
+        "nights": 8,
+        "note": ""
+      }
+    ],
+    "days": [
+      {
+        "n": 1,
+        "title": {
+          "ko": "인천 → 바르셀로나 · 로얄캐리비안 레전드 탑승",
+          "en": "Incheon → Barcelona · board Royal Caribbean Legend of the Seas"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "인천국제공항 출발 · 카타르항공(QR) 편",
+              "en": "Depart Incheon International Airport on Qatar Airways (QR)"
+            }
+          },
+          {
+            "t": "",
+            "text": {
+              "ko": "바르셀로나 도착 · 로얄캐리비안 레전드 탑승 수속 · 출항",
+              "en": "Arrive Barcelona · check in for Royal Caribbean Legend of the Seas · sets sail"
+            }
+          }
+        ],
+        "meals": {
+          "b": "",
+          "l": "",
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (로얄캐리비안 레전드)",
+            "en": "Abroad Royal Caribbean Legend of the Seas"
+          },
+          "grade": {
+            "ko": "25만톤",
+            "en": "250,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 2,
+        "title": {
+          "ko": "팔마데마요르카 기항",
+          "en": "Call at Palma de Mallorca"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "팔마데마욜카 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Palma de Mallorca · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (로얄캐리비안 레전드)",
+            "en": "Abroad Royal Caribbean Legend of the Seas"
+          },
+          "grade": {
+            "ko": "25만톤",
+            "en": "250,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 3,
+        "title": {
+          "ko": "마르세유 기항",
+          "en": "Call at Marseille"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "마르세유 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Marseille · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (로얄캐리비안 레전드)",
+            "en": "Abroad Royal Caribbean Legend of the Seas"
+          },
+          "grade": {
+            "ko": "25만톤",
+            "en": "250,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 4,
+        "title": {
+          "ko": "마르세유 (선상 체류)",
+          "en": "Marseille (overnight in port)"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "마르세유 기항 · 선상 체류 · 자유 관광",
+              "en": "At Marseille · overnight aboard · free time ashore"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (로얄캐리비안 레전드)",
+            "en": "Abroad Royal Caribbean Legend of the Seas"
+          },
+          "grade": {
+            "ko": "25만톤",
+            "en": "250,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 5,
+        "title": {
+          "ko": "라스페치아 기항",
+          "en": "Call at La Spezia"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "라스패치아 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at La Spezia · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (로얄캐리비안 레전드)",
+            "en": "Abroad Royal Caribbean Legend of the Seas"
+          },
+          "grade": {
+            "ko": "25만톤",
+            "en": "250,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 6,
+        "title": {
+          "ko": "해상 — 종일 항해",
+          "en": "At sea"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "선내 시설·공연·식사 등 자유 일정",
+              "en": "Free time aboard — dining, pools, shows"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (로얄캐리비안 레전드)",
+            "en": "Abroad Royal Caribbean Legend of the Seas"
+          },
+          "grade": {
+            "ko": "25만톤",
+            "en": "250,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 7,
+        "title": {
+          "ko": "로마 기항",
+          "en": "Call at Rome"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "로마 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Rome · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (로얄캐리비안 레전드)",
+            "en": "Abroad Royal Caribbean Legend of the Seas"
+          },
+          "grade": {
+            "ko": "25만톤",
+            "en": "250,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 8,
+        "title": {
+          "ko": "나폴리 기항",
+          "en": "Call at Naples"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "나폴리 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Naples · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (로얄캐리비안 레전드)",
+            "en": "Abroad Royal Caribbean Legend of the Seas"
+          },
+          "grade": {
+            "ko": "25만톤",
+            "en": "250,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 9,
+        "title": {
+          "ko": "해상 — 종일 항해",
+          "en": "At sea"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "선내 시설·공연·식사 등 자유 일정",
+              "en": "Free time aboard — dining, pools, shows"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (로얄캐리비안 레전드)",
+            "en": "Abroad Royal Caribbean Legend of the Seas"
+          },
+          "grade": {
+            "ko": "25만톤",
+            "en": "250,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 10,
+        "title": {
+          "ko": "바르셀로나 하선 · 인천 출발",
+          "en": "Disembark Barcelona · fly home"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "로얄캐리비안 레전드 하선 · 공항으로 이동",
+              "en": "Disembark Royal Caribbean Legend of the Seas · transfer to the airport"
+            }
+          },
+          {
+            "t": "",
+            "text": {
+              "ko": "카타르항공(QR) 편 출발 (기내 1박)",
+              "en": "Depart on Qatar Airways (QR) (overnight flight)"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "현지",
+            "en": "Local"
+          },
+          "d": {
+            "ko": "기내식",
+            "en": "In-flight"
+          }
+        },
+        "stay": null,
+        "move": ""
+      },
+      {
+        "n": 11,
+        "title": {
+          "ko": "인천 도착",
+          "en": "Arrive Incheon"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "인천국제공항 도착 · 입국 수속 후 해산",
+              "en": "Arrive Incheon International Airport · immigration · tour ends"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "기내식",
+            "en": "In-flight"
+          },
+          "l": "",
+          "d": ""
+        },
+        "stay": null,
+        "move": ""
+      }
+    ],
+    "meals": {
+      "note": {
+        "ko": "선상 기본 레스토랑의 조식·중식·석식을 포함합니다. 기항지 관광 일정에 따라 일부 식사는 현지식으로 대체될 수 있고, 음료·주류·유료 레스토랑은 별도입니다.",
+        "en": "Breakfast, lunch and dinner in the main dining rooms aboard are included. Some meals may be local on excursion days; drinks, alcohol and speciality restaurants are extra."
+      },
+      "special": []
+    },
+    "points": [
+      {
+        "ko": "로얄캐리비안 레전드 25만톤 크루즈",
+        "en": "Royal Caribbean Legend of the Seas 250,000 GT cruise"
+      },
+      {
+        "ko": "바르셀로나 · 팔마데마요르카 · 마르세유 · 라스페치아 · 로마 · 나폴리 기항",
+        "en": "Calls at Barcelona · Palma de Mallorca · Marseille · La Spezia · Rome · Naples"
+      },
+      {
+        "ko": "전 일정 기항지 관광 포함",
+        "en": "Shore excursions included throughout"
+      },
+      {
+        "ko": "카타르항공(QR) 항공",
+        "en": "Qatar Airways (QR) flights"
+      }
+    ],
+    "notes": [
+      {
+        "ko": "기항 순서와 해상일은 선사 사정과 기상에 따라 달라질 수 있습니다.",
+        "en": "Port order and sea days may change with the cruise line and weather."
+      },
+      {
+        "ko": "여권 유효기간은 출발일 기준 6개월 이상 남아 있어야 하며, 국가별 비자·입국 조건은 예약 시 확인해 드립니다.",
+        "en": "Your passport must be valid for at least 6 months beyond departure; visa and entry rules are confirmed at booking."
+      },
+      {
+        "ko": "선실 등급별 요금과 잔여 객실은 출항일·선사 사정에 따라 달라집니다. 최소 출발 인원과 취소·변경 규정은 예약 시 안내드립니다.",
+        "en": "Rates and availability vary by cabin grade, departure and cruise line; minimum numbers and cancellation terms are advised at booking."
+      }
+    ],
+    "hotelNote": {
+      "ko": "선실 등급·위치는 선사 배정에 따라 달라질 수 있으며, 확정 선실은 출발 전 안내드립니다. 선박 사정에 따라 동급 선박·선실로 변경될 수 있습니다.",
+      "en": "Cabin grade and location are assigned by the cruise line and confirmed before departure; the ship or cabin may be changed to an equivalent category."
+    }
+  },
+  'MTA-CR-WEUROPA': {
+    "hotelGrade": {
+      "ko": "MSC 월드유로파 선상 8박",
+      "en": "MSC World Europa · 8 nights aboard"
+    },
+    "hotels": [
+      {
+        "name": {
+          "ko": "MSC 월드유로파 (MSC World Europa)",
+          "en": "MSC World Europa"
+        },
+        "grade": {
+          "ko": "21만톤",
+          "en": "210,000 GT"
+        },
+        "area": {
+          "ko": "로마 승선 · 선상 8박",
+          "en": "Embark Rome · 8 nights aboard"
+        },
+        "room": {
+          "ko": "내측 · 발코니 · 2인 1실",
+          "en": "Inside · Balcony · twin sharing"
+        },
+        "amen": [
+          {
+            "ko": "전 일정 기항지 관광 포함",
+            "en": "Shore excursions included"
+          },
+          {
+            "ko": "선박 Tax 포함",
+            "en": "Port taxes included"
+          },
+          {
+            "ko": "선내 팁 포함",
+            "en": "Gratuities included"
+          },
+          {
+            "ko": "선상 조·중·석 식사",
+            "en": "Breakfast, lunch and dinner aboard"
+          }
+        ],
+        "nights": 8,
+        "note": ""
+      }
+    ],
+    "days": [
+      {
+        "n": 1,
+        "title": {
+          "ko": "인천 → 로마 · MSC 월드유로파 탑승",
+          "en": "Incheon → Rome · board MSC World Europa"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "인천국제공항 출발 · 카타르항공(QR) 편",
+              "en": "Depart Incheon International Airport on Qatar Airways (QR)"
+            }
+          },
+          {
+            "t": "",
+            "text": {
+              "ko": "로마 도착 · MSC 월드유로파 탑승 수속 · 출항",
+              "en": "Arrive Rome · check in for MSC World Europa · sets sail"
+            }
+          }
+        ],
+        "meals": {
+          "b": "",
+          "l": "",
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 월드유로파)",
+            "en": "Abroad MSC World Europa"
+          },
+          "grade": {
+            "ko": "21만톤",
+            "en": "210,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 2,
+        "title": {
+          "ko": "메시나 기항",
+          "en": "Call at Messina"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "메시나 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Messina · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 월드유로파)",
+            "en": "Abroad MSC World Europa"
+          },
+          "grade": {
+            "ko": "21만톤",
+            "en": "210,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 3,
+        "title": {
+          "ko": "발레타 기항",
+          "en": "Call at Valletta"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "발레타 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Valletta · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 월드유로파)",
+            "en": "Abroad MSC World Europa"
+          },
+          "grade": {
+            "ko": "21만톤",
+            "en": "210,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 4,
+        "title": {
+          "ko": "바르셀로나 기항",
+          "en": "Call at Barcelona"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "바르셀로나 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Barcelona · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 월드유로파)",
+            "en": "Abroad MSC World Europa"
+          },
+          "grade": {
+            "ko": "21만톤",
+            "en": "210,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 5,
+        "title": {
+          "ko": "바르셀로나 (선상 체류)",
+          "en": "Barcelona (overnight in port)"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "바르셀로나 기항 · 선상 체류 · 자유 관광",
+              "en": "At Barcelona · overnight aboard · free time ashore"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 월드유로파)",
+            "en": "Abroad MSC World Europa"
+          },
+          "grade": {
+            "ko": "21만톤",
+            "en": "210,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 6,
+        "title": {
+          "ko": "해상 — 종일 항해",
+          "en": "At sea"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "선내 시설·공연·식사 등 자유 일정",
+              "en": "Free time aboard — dining, pools, shows"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 월드유로파)",
+            "en": "Abroad MSC World Europa"
+          },
+          "grade": {
+            "ko": "21만톤",
+            "en": "210,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 7,
+        "title": {
+          "ko": "마르세유 기항",
+          "en": "Call at Marseille"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "마르세유 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Marseille · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 월드유로파)",
+            "en": "Abroad MSC World Europa"
+          },
+          "grade": {
+            "ko": "21만톤",
+            "en": "210,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 8,
+        "title": {
+          "ko": "제노아 기항",
+          "en": "Call at Genoa"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "제노아 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Genoa · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 월드유로파)",
+            "en": "Abroad MSC World Europa"
+          },
+          "grade": {
+            "ko": "21만톤",
+            "en": "210,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 9,
+        "title": {
+          "ko": "해상 — 종일 항해",
+          "en": "At sea"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "선내 시설·공연·식사 등 자유 일정",
+              "en": "Free time aboard — dining, pools, shows"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 월드유로파)",
+            "en": "Abroad MSC World Europa"
+          },
+          "grade": {
+            "ko": "21만톤",
+            "en": "210,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 10,
+        "title": {
+          "ko": "로마 하선 · 인천 출발",
+          "en": "Disembark Rome · fly home"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "MSC 월드유로파 하선 · 공항으로 이동",
+              "en": "Disembark MSC World Europa · transfer to the airport"
+            }
+          },
+          {
+            "t": "",
+            "text": {
+              "ko": "카타르항공(QR) 편 출발 (기내 1박)",
+              "en": "Depart on Qatar Airways (QR) (overnight flight)"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "현지",
+            "en": "Local"
+          },
+          "d": {
+            "ko": "기내식",
+            "en": "In-flight"
+          }
+        },
+        "stay": null,
+        "move": ""
+      },
+      {
+        "n": 11,
+        "title": {
+          "ko": "인천 도착",
+          "en": "Arrive Incheon"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "인천국제공항 도착 · 입국 수속 후 해산",
+              "en": "Arrive Incheon International Airport · immigration · tour ends"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "기내식",
+            "en": "In-flight"
+          },
+          "l": "",
+          "d": ""
+        },
+        "stay": null,
+        "move": ""
+      }
+    ],
+    "meals": {
+      "note": {
+        "ko": "선상 기본 레스토랑의 조식·중식·석식을 포함합니다. 기항지 관광 일정에 따라 일부 식사는 현지식으로 대체될 수 있고, 음료·주류·유료 레스토랑은 별도입니다.",
+        "en": "Breakfast, lunch and dinner in the main dining rooms aboard are included. Some meals may be local on excursion days; drinks, alcohol and speciality restaurants are extra."
+      },
+      "special": []
+    },
+    "points": [
+      {
+        "ko": "MSC 월드유로파 21만톤 크루즈",
+        "en": "MSC World Europa 210,000 GT cruise"
+      },
+      {
+        "ko": "로마 · 메시나 · 발레타 · 바르셀로나 · 마르세유 · 제노아 기항",
+        "en": "Calls at Rome · Messina · Valletta · Barcelona · Marseille · Genoa"
+      },
+      {
+        "ko": "전 일정 기항지 관광 포함",
+        "en": "Shore excursions included throughout"
+      },
+      {
+        "ko": "카타르항공(QR) 항공",
+        "en": "Qatar Airways (QR) flights"
+      }
+    ],
+    "notes": [
+      {
+        "ko": "기항 순서와 해상일은 선사 사정과 기상에 따라 달라질 수 있습니다.",
+        "en": "Port order and sea days may change with the cruise line and weather."
+      },
+      {
+        "ko": "여권 유효기간은 출발일 기준 6개월 이상 남아 있어야 하며, 국가별 비자·입국 조건은 예약 시 확인해 드립니다.",
+        "en": "Your passport must be valid for at least 6 months beyond departure; visa and entry rules are confirmed at booking."
+      },
+      {
+        "ko": "선실 등급별 요금과 잔여 객실은 출항일·선사 사정에 따라 달라집니다. 최소 출발 인원과 취소·변경 규정은 예약 시 안내드립니다.",
+        "en": "Rates and availability vary by cabin grade, departure and cruise line; minimum numbers and cancellation terms are advised at booking."
+      }
+    ],
+    "hotelNote": {
+      "ko": "선실 등급·위치는 선사 배정에 따라 달라질 수 있으며, 확정 선실은 출발 전 안내드립니다. 선박 사정에 따라 동급 선박·선실로 변경될 수 있습니다.",
+      "en": "Cabin grade and location are assigned by the cruise line and confirmed before departure; the ship or cabin may be changed to an equivalent category."
+    }
+  },
+  'MTA-CR-ALASKA0': {
+    "hotelGrade": {
+      "ko": "선상 8박",
+      "en": "8 nights aboard"
+    },
+    "hotels": [
+      {
+        "name": {
+          "ko": "선사·선박 미정 (출항 확정 시 안내)",
+          "en": "Cruise line & ship TBA (advised on confirmation)"
+        },
+        "grade": "",
+        "area": {
+          "ko": "시애틀 승선 · 선상 8박",
+          "en": "Embark Seattle · 8 nights aboard"
+        },
+        "room": {
+          "ko": "내측 · 발코니 · 2인 1실",
+          "en": "Inside · Balcony · twin sharing"
+        },
+        "amen": [
+          {
+            "ko": "전 일정 기항지 관광 포함",
+            "en": "Shore excursions included"
+          },
+          {
+            "ko": "선박 Tax 불포함",
+            "en": "Port taxes not included"
+          },
+          {
+            "ko": "선내 팁 불포함",
+            "en": "Gratuities not included"
+          },
+          {
+            "ko": "선상 조·중·석 식사",
+            "en": "Breakfast, lunch and dinner aboard"
+          }
+        ],
+        "nights": 8,
+        "note": ""
+      }
+    ],
+    "days": [
+      {
+        "n": 1,
+        "title": {
+          "ko": "인천 → 시애틀 · 알래스카 크루즈(선사 미정) 탑승",
+          "en": "Incheon → Seattle · board Alaska cruise (line TBA)"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "인천국제공항 출발 · 델타항공(DL, 예정) 편",
+              "en": "Depart Incheon International Airport on Delta Air Lines (DL, planned)"
+            }
+          },
+          {
+            "t": "",
+            "text": {
+              "ko": "시애틀 도착 · 알래스카 크루즈(선사 미정) 탑승 수속 · 출항",
+              "en": "Arrive Seattle · check in for Alaska cruise (line TBA) · sets sail"
+            }
+          }
+        ],
+        "meals": {
+          "b": "",
+          "l": "",
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (선박 미정)",
+            "en": "Abroad ship TBA"
+          },
+          "grade": "",
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 2,
+        "title": {
+          "ko": "주노 기항",
+          "en": "Call at Juneau"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "주노 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Juneau · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (선박 미정)",
+            "en": "Abroad ship TBA"
+          },
+          "grade": "",
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 3,
+        "title": {
+          "ko": "스캐그웨이 기항",
+          "en": "Call at Skagway"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "스캐그웨이 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Skagway · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (선박 미정)",
+            "en": "Abroad ship TBA"
+          },
+          "grade": "",
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 4,
+        "title": {
+          "ko": "스캐그웨이 (선상 체류)",
+          "en": "Skagway (overnight in port)"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "스캐그웨이 기항 · 선상 체류 · 자유 관광",
+              "en": "At Skagway · overnight aboard · free time ashore"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (선박 미정)",
+            "en": "Abroad ship TBA"
+          },
+          "grade": "",
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 5,
+        "title": {
+          "ko": "해상 — 종일 항해",
+          "en": "At sea"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "선내 시설·공연·식사 등 자유 일정",
+              "en": "Free time aboard — dining, pools, shows"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (선박 미정)",
+            "en": "Abroad ship TBA"
+          },
+          "grade": "",
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 6,
+        "title": {
+          "ko": "캐치칸 기항",
+          "en": "Call at Ketchikan"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "캐치칸 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Ketchikan · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (선박 미정)",
+            "en": "Abroad ship TBA"
+          },
+          "grade": "",
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 7,
+        "title": {
+          "ko": "빅토리아 기항",
+          "en": "Call at Victoria"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "빅토리아 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Victoria · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (선박 미정)",
+            "en": "Abroad ship TBA"
+          },
+          "grade": "",
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 8,
+        "title": {
+          "ko": "해상 — 종일 항해",
+          "en": "At sea"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "선내 시설·공연·식사 등 자유 일정",
+              "en": "Free time aboard — dining, pools, shows"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (선박 미정)",
+            "en": "Abroad ship TBA"
+          },
+          "grade": "",
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 9,
+        "title": {
+          "ko": "시애틀 하선 · 인천 출발",
+          "en": "Disembark Seattle · fly home"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "알래스카 크루즈(선사 미정) 하선 · 공항으로 이동",
+              "en": "Disembark Alaska cruise (line TBA) · transfer to the airport"
+            }
+          },
+          {
+            "t": "",
+            "text": {
+              "ko": "델타항공(DL, 예정) 편 출발 (기내 1박)",
+              "en": "Depart on Delta Air Lines (DL, planned) (overnight flight)"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "현지",
+            "en": "Local"
+          },
+          "d": {
+            "ko": "기내식",
+            "en": "In-flight"
+          }
+        },
+        "stay": null,
+        "move": ""
+      },
+      {
+        "n": 10,
+        "title": {
+          "ko": "인천 도착",
+          "en": "Arrive Incheon"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "인천국제공항 도착 · 입국 수속 후 해산",
+              "en": "Arrive Incheon International Airport · immigration · tour ends"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "기내식",
+            "en": "In-flight"
+          },
+          "l": "",
+          "d": ""
+        },
+        "stay": null,
+        "move": ""
+      }
+    ],
+    "meals": {
+      "note": {
+        "ko": "선상 기본 레스토랑의 조식·중식·석식을 포함합니다. 기항지 관광 일정에 따라 일부 식사는 현지식으로 대체될 수 있고, 음료·주류·유료 레스토랑은 별도입니다.",
+        "en": "Breakfast, lunch and dinner in the main dining rooms aboard are included. Some meals may be local on excursion days; drinks, alcohol and speciality restaurants are extra."
+      },
+      "special": []
+    },
+    "points": [
+      {
+        "ko": "알래스카 크루즈(선사 미정) 크루즈",
+        "en": "Alaska cruise (line TBA) cruise"
+      },
+      {
+        "ko": "시애틀 · 주노 · 스캐그웨이 · 캐치칸 · 빅토리아 기항",
+        "en": "Calls at Seattle · Juneau · Skagway · Ketchikan · Victoria"
+      },
+      {
+        "ko": "전 일정 기항지 관광 포함",
+        "en": "Shore excursions included throughout"
+      },
+      {
+        "ko": "델타항공(DL, 예정) 항공",
+        "en": "Delta Air Lines (DL, planned) flights"
+      }
+    ],
+    "notes": [
+      {
+        "ko": "기항 순서와 해상일은 선사 사정과 기상에 따라 달라질 수 있습니다.",
+        "en": "Port order and sea days may change with the cruise line and weather."
+      },
+      {
+        "ko": "여권 유효기간은 출발일 기준 6개월 이상 남아 있어야 하며, 국가별 비자·입국 조건은 예약 시 확인해 드립니다.",
+        "en": "Your passport must be valid for at least 6 months beyond departure; visa and entry rules are confirmed at booking."
+      },
+      {
+        "ko": "선실 등급별 요금과 잔여 객실은 출항일·선사 사정에 따라 달라집니다. 최소 출발 인원과 취소·변경 규정은 예약 시 안내드립니다.",
+        "en": "Rates and availability vary by cabin grade, departure and cruise line; minimum numbers and cancellation terms are advised at booking."
+      },
+      {
+        "ko": "선박 Tax(항만세)는 상품가에 포함되지 않습니다.",
+        "en": "Port taxes are not included in the price."
+      },
+      {
+        "ko": "선내 팁은 상품가에 포함되지 않습니다.",
+        "en": "Onboard gratuities are not included in the price."
+      },
+      {
+        "ko": "선사·선박은 출항 확정 시 안내드립니다.",
+        "en": "The cruise line and ship are advised when the departure is confirmed."
+      }
+    ],
+    "hotelNote": {
+      "ko": "선실 등급·위치는 선사 배정에 따라 달라질 수 있으며, 확정 선실은 출발 전 안내드립니다. 선박 사정에 따라 동급 선박·선실로 변경될 수 있습니다.",
+      "en": "Cabin grade and location are assigned by the cruise line and confirmed before departure; the ship or cabin may be changed to an equivalent category."
+    }
+  },
+  'MTA-CR-ALASKA1': {
+    "hotelGrade": {
+      "ko": "로얄캐리비안 퀀텀 선상 8박",
+      "en": "Royal Caribbean Quantum of the Seas · 8 nights aboard"
+    },
+    "hotels": [
+      {
+        "name": {
+          "ko": "로얄캐리비안 퀀텀 (Royal Caribbean Quantum of the Seas)",
+          "en": "Royal Caribbean Quantum of the Seas"
+        },
+        "grade": {
+          "ko": "17만톤",
+          "en": "170,000 GT"
+        },
+        "area": {
+          "ko": "시애틀 승선 · 선상 8박",
+          "en": "Embark Seattle · 8 nights aboard"
+        },
+        "room": {
+          "ko": "내측 · 2인 1실",
+          "en": "Inside · twin sharing"
+        },
+        "amen": [
+          {
+            "ko": "전 일정 기항지 관광 포함",
+            "en": "Shore excursions included"
+          },
+          {
+            "ko": "선박 Tax 포함",
+            "en": "Port taxes included"
+          },
+          {
+            "ko": "선내 팁 포함",
+            "en": "Gratuities included"
+          },
+          {
+            "ko": "선상 조·중·석 식사",
+            "en": "Breakfast, lunch and dinner aboard"
+          }
+        ],
+        "nights": 8,
+        "note": ""
+      }
+    ],
+    "days": [
+      {
+        "n": 1,
+        "title": {
+          "ko": "인천 → 시애틀 · 로얄캐리비안 퀀텀 탑승",
+          "en": "Incheon → Seattle · board Royal Caribbean Quantum of the Seas"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "인천국제공항 출발 · 델타항공(DL) 편",
+              "en": "Depart Incheon International Airport on Delta Air Lines (DL)"
+            }
+          },
+          {
+            "t": "",
+            "text": {
+              "ko": "시애틀 도착 · 로얄캐리비안 퀀텀 탑승 수속 · 출항",
+              "en": "Arrive Seattle · check in for Royal Caribbean Quantum of the Seas · sets sail"
+            }
+          }
+        ],
+        "meals": {
+          "b": "",
+          "l": "",
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (로얄캐리비안 퀀텀)",
+            "en": "Abroad Royal Caribbean Quantum of the Seas"
+          },
+          "grade": {
+            "ko": "17만톤",
+            "en": "170,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 2,
+        "title": {
+          "ko": "싯카 기항",
+          "en": "Call at Sitka"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "싯카 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Sitka · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (로얄캐리비안 퀀텀)",
+            "en": "Abroad Royal Caribbean Quantum of the Seas"
+          },
+          "grade": {
+            "ko": "17만톤",
+            "en": "170,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 3,
+        "title": {
+          "ko": "스캐그웨이 기항",
+          "en": "Call at Skagway"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "스캐그웨이 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Skagway · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (로얄캐리비안 퀀텀)",
+            "en": "Abroad Royal Caribbean Quantum of the Seas"
+          },
+          "grade": {
+            "ko": "17만톤",
+            "en": "170,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 4,
+        "title": {
+          "ko": "스캐그웨이 (선상 체류)",
+          "en": "Skagway (overnight in port)"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "스캐그웨이 기항 · 선상 체류 · 자유 관광",
+              "en": "At Skagway · overnight aboard · free time ashore"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (로얄캐리비안 퀀텀)",
+            "en": "Abroad Royal Caribbean Quantum of the Seas"
+          },
+          "grade": {
+            "ko": "17만톤",
+            "en": "170,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 5,
+        "title": {
+          "ko": "해상 — 종일 항해",
+          "en": "At sea"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "선내 시설·공연·식사 등 자유 일정",
+              "en": "Free time aboard — dining, pools, shows"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (로얄캐리비안 퀀텀)",
+            "en": "Abroad Royal Caribbean Quantum of the Seas"
+          },
+          "grade": {
+            "ko": "17만톤",
+            "en": "170,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 6,
+        "title": {
+          "ko": "주노 기항",
+          "en": "Call at Juneau"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "주노 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Juneau · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (로얄캐리비안 퀀텀)",
+            "en": "Abroad Royal Caribbean Quantum of the Seas"
+          },
+          "grade": {
+            "ko": "17만톤",
+            "en": "170,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 7,
+        "title": {
+          "ko": "빅토리아 기항",
+          "en": "Call at Victoria"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "빅토리아 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Victoria · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (로얄캐리비안 퀀텀)",
+            "en": "Abroad Royal Caribbean Quantum of the Seas"
+          },
+          "grade": {
+            "ko": "17만톤",
+            "en": "170,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 8,
+        "title": {
+          "ko": "해상 — 종일 항해",
+          "en": "At sea"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "선내 시설·공연·식사 등 자유 일정",
+              "en": "Free time aboard — dining, pools, shows"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (로얄캐리비안 퀀텀)",
+            "en": "Abroad Royal Caribbean Quantum of the Seas"
+          },
+          "grade": {
+            "ko": "17만톤",
+            "en": "170,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 9,
+        "title": {
+          "ko": "시애틀 하선 · 인천 출발",
+          "en": "Disembark Seattle · fly home"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "로얄캐리비안 퀀텀 하선 · 공항으로 이동",
+              "en": "Disembark Royal Caribbean Quantum of the Seas · transfer to the airport"
+            }
+          },
+          {
+            "t": "",
+            "text": {
+              "ko": "델타항공(DL) 편 출발 (기내 1박)",
+              "en": "Depart on Delta Air Lines (DL) (overnight flight)"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "현지",
+            "en": "Local"
+          },
+          "d": {
+            "ko": "기내식",
+            "en": "In-flight"
+          }
+        },
+        "stay": null,
+        "move": ""
+      },
+      {
+        "n": 10,
+        "title": {
+          "ko": "인천 도착",
+          "en": "Arrive Incheon"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "인천국제공항 도착 · 입국 수속 후 해산",
+              "en": "Arrive Incheon International Airport · immigration · tour ends"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "기내식",
+            "en": "In-flight"
+          },
+          "l": "",
+          "d": ""
+        },
+        "stay": null,
+        "move": ""
+      }
+    ],
+    "meals": {
+      "note": {
+        "ko": "선상 기본 레스토랑의 조식·중식·석식을 포함합니다. 기항지 관광 일정에 따라 일부 식사는 현지식으로 대체될 수 있고, 음료·주류·유료 레스토랑은 별도입니다.",
+        "en": "Breakfast, lunch and dinner in the main dining rooms aboard are included. Some meals may be local on excursion days; drinks, alcohol and speciality restaurants are extra."
+      },
+      "special": []
+    },
+    "points": [
+      {
+        "ko": "로얄캐리비안 퀀텀 17만톤 크루즈",
+        "en": "Royal Caribbean Quantum of the Seas 170,000 GT cruise"
+      },
+      {
+        "ko": "시애틀 · 싯카 · 스캐그웨이 · 주노 · 빅토리아 기항",
+        "en": "Calls at Seattle · Sitka · Skagway · Juneau · Victoria"
+      },
+      {
+        "ko": "전 일정 기항지 관광 포함",
+        "en": "Shore excursions included throughout"
+      },
+      {
+        "ko": "델타항공(DL) 항공",
+        "en": "Delta Air Lines (DL) flights"
+      }
+    ],
+    "notes": [
+      {
+        "ko": "기항 순서와 해상일은 선사 사정과 기상에 따라 달라질 수 있습니다.",
+        "en": "Port order and sea days may change with the cruise line and weather."
+      },
+      {
+        "ko": "여권 유효기간은 출발일 기준 6개월 이상 남아 있어야 하며, 국가별 비자·입국 조건은 예약 시 확인해 드립니다.",
+        "en": "Your passport must be valid for at least 6 months beyond departure; visa and entry rules are confirmed at booking."
+      },
+      {
+        "ko": "선실 등급별 요금과 잔여 객실은 출항일·선사 사정에 따라 달라집니다. 최소 출발 인원과 취소·변경 규정은 예약 시 안내드립니다.",
+        "en": "Rates and availability vary by cabin grade, departure and cruise line; minimum numbers and cancellation terms are advised at booking."
+      }
+    ],
+    "hotelNote": {
+      "ko": "선실 등급·위치는 선사 배정에 따라 달라질 수 있으며, 확정 선실은 출발 전 안내드립니다. 선박 사정에 따라 동급 선박·선실로 변경될 수 있습니다.",
+      "en": "Cabin grade and location are assigned by the cruise line and confirmed before departure; the ship or cabin may be changed to an equivalent category."
+    }
+  },
+  'MTA-CR-ALASKA2': {
+    "hotelGrade": {
+      "ko": "로얄캐리비안 보이저 선상 8박",
+      "en": "Royal Caribbean Voyager of the Seas · 8 nights aboard"
+    },
+    "hotels": [
+      {
+        "name": {
+          "ko": "로얄캐리비안 보이저 (Royal Caribbean Voyager of the Seas)",
+          "en": "Royal Caribbean Voyager of the Seas"
+        },
+        "grade": {
+          "ko": "14만톤",
+          "en": "140,000 GT"
+        },
+        "area": {
+          "ko": "시애틀 승선 · 선상 8박",
+          "en": "Embark Seattle · 8 nights aboard"
+        },
+        "room": {
+          "ko": "내측 · 2인 1실",
+          "en": "Inside · twin sharing"
+        },
+        "amen": [
+          {
+            "ko": "전 일정 기항지 관광 포함",
+            "en": "Shore excursions included"
+          },
+          {
+            "ko": "선박 Tax 포함",
+            "en": "Port taxes included"
+          },
+          {
+            "ko": "선내 팁 포함",
+            "en": "Gratuities included"
+          },
+          {
+            "ko": "선상 조·중·석 식사",
+            "en": "Breakfast, lunch and dinner aboard"
+          }
+        ],
+        "nights": 8,
+        "note": ""
+      }
+    ],
+    "days": [
+      {
+        "n": 1,
+        "title": {
+          "ko": "인천 → 시애틀 · 로얄캐리비안 보이저 탑승",
+          "en": "Incheon → Seattle · board Royal Caribbean Voyager of the Seas"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "인천국제공항 출발 · 델타항공(DL) 편",
+              "en": "Depart Incheon International Airport on Delta Air Lines (DL)"
+            }
+          },
+          {
+            "t": "",
+            "text": {
+              "ko": "시애틀 도착 · 로얄캐리비안 보이저 탑승 수속 · 출항",
+              "en": "Arrive Seattle · check in for Royal Caribbean Voyager of the Seas · sets sail"
+            }
+          }
+        ],
+        "meals": {
+          "b": "",
+          "l": "",
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (로얄캐리비안 보이저)",
+            "en": "Abroad Royal Caribbean Voyager of the Seas"
+          },
+          "grade": {
+            "ko": "14만톤",
+            "en": "140,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 2,
+        "title": {
+          "ko": "주노 기항",
+          "en": "Call at Juneau"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "주노 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Juneau · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (로얄캐리비안 보이저)",
+            "en": "Abroad Royal Caribbean Voyager of the Seas"
+          },
+          "grade": {
+            "ko": "14만톤",
+            "en": "140,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 3,
+        "title": {
+          "ko": "스캐그웨이 기항",
+          "en": "Call at Skagway"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "스캐그웨이 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Skagway · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (로얄캐리비안 보이저)",
+            "en": "Abroad Royal Caribbean Voyager of the Seas"
+          },
+          "grade": {
+            "ko": "14만톤",
+            "en": "140,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 4,
+        "title": {
+          "ko": "스캐그웨이 (선상 체류)",
+          "en": "Skagway (overnight in port)"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "스캐그웨이 기항 · 선상 체류 · 자유 관광",
+              "en": "At Skagway · overnight aboard · free time ashore"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (로얄캐리비안 보이저)",
+            "en": "Abroad Royal Caribbean Voyager of the Seas"
+          },
+          "grade": {
+            "ko": "14만톤",
+            "en": "140,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 5,
+        "title": {
+          "ko": "해상 — 종일 항해",
+          "en": "At sea"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "선내 시설·공연·식사 등 자유 일정",
+              "en": "Free time aboard — dining, pools, shows"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (로얄캐리비안 보이저)",
+            "en": "Abroad Royal Caribbean Voyager of the Seas"
+          },
+          "grade": {
+            "ko": "14만톤",
+            "en": "140,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 6,
+        "title": {
+          "ko": "엔디콧 암 기항",
+          "en": "Call at Endicott Arm"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "엔디콧함 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Endicott Arm · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (로얄캐리비안 보이저)",
+            "en": "Abroad Royal Caribbean Voyager of the Seas"
+          },
+          "grade": {
+            "ko": "14만톤",
+            "en": "140,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 7,
+        "title": {
+          "ko": "빅토리아 기항",
+          "en": "Call at Victoria"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "빅토리아 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Victoria · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (로얄캐리비안 보이저)",
+            "en": "Abroad Royal Caribbean Voyager of the Seas"
+          },
+          "grade": {
+            "ko": "14만톤",
+            "en": "140,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 8,
+        "title": {
+          "ko": "해상 — 종일 항해",
+          "en": "At sea"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "선내 시설·공연·식사 등 자유 일정",
+              "en": "Free time aboard — dining, pools, shows"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (로얄캐리비안 보이저)",
+            "en": "Abroad Royal Caribbean Voyager of the Seas"
+          },
+          "grade": {
+            "ko": "14만톤",
+            "en": "140,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 9,
+        "title": {
+          "ko": "시애틀 하선 · 인천 출발",
+          "en": "Disembark Seattle · fly home"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "로얄캐리비안 보이저 하선 · 공항으로 이동",
+              "en": "Disembark Royal Caribbean Voyager of the Seas · transfer to the airport"
+            }
+          },
+          {
+            "t": "",
+            "text": {
+              "ko": "델타항공(DL) 편 출발 (기내 1박)",
+              "en": "Depart on Delta Air Lines (DL) (overnight flight)"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "현지",
+            "en": "Local"
+          },
+          "d": {
+            "ko": "기내식",
+            "en": "In-flight"
+          }
+        },
+        "stay": null,
+        "move": ""
+      },
+      {
+        "n": 10,
+        "title": {
+          "ko": "인천 도착",
+          "en": "Arrive Incheon"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "인천국제공항 도착 · 입국 수속 후 해산",
+              "en": "Arrive Incheon International Airport · immigration · tour ends"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "기내식",
+            "en": "In-flight"
+          },
+          "l": "",
+          "d": ""
+        },
+        "stay": null,
+        "move": ""
+      }
+    ],
+    "meals": {
+      "note": {
+        "ko": "선상 기본 레스토랑의 조식·중식·석식을 포함합니다. 기항지 관광 일정에 따라 일부 식사는 현지식으로 대체될 수 있고, 음료·주류·유료 레스토랑은 별도입니다.",
+        "en": "Breakfast, lunch and dinner in the main dining rooms aboard are included. Some meals may be local on excursion days; drinks, alcohol and speciality restaurants are extra."
+      },
+      "special": []
+    },
+    "points": [
+      {
+        "ko": "로얄캐리비안 보이저 14만톤 크루즈",
+        "en": "Royal Caribbean Voyager of the Seas 140,000 GT cruise"
+      },
+      {
+        "ko": "시애틀 · 주노 · 스캐그웨이 · 엔디콧 암 · 빅토리아 기항",
+        "en": "Calls at Seattle · Juneau · Skagway · Endicott Arm · Victoria"
+      },
+      {
+        "ko": "전 일정 기항지 관광 포함",
+        "en": "Shore excursions included throughout"
+      },
+      {
+        "ko": "델타항공(DL) 항공",
+        "en": "Delta Air Lines (DL) flights"
+      }
+    ],
+    "notes": [
+      {
+        "ko": "기항 순서와 해상일은 선사 사정과 기상에 따라 달라질 수 있습니다.",
+        "en": "Port order and sea days may change with the cruise line and weather."
+      },
+      {
+        "ko": "여권 유효기간은 출발일 기준 6개월 이상 남아 있어야 하며, 국가별 비자·입국 조건은 예약 시 확인해 드립니다.",
+        "en": "Your passport must be valid for at least 6 months beyond departure; visa and entry rules are confirmed at booking."
+      },
+      {
+        "ko": "선실 등급별 요금과 잔여 객실은 출항일·선사 사정에 따라 달라집니다. 최소 출발 인원과 취소·변경 규정은 예약 시 안내드립니다.",
+        "en": "Rates and availability vary by cabin grade, departure and cruise line; minimum numbers and cancellation terms are advised at booking."
+      }
+    ],
+    "hotelNote": {
+      "ko": "선실 등급·위치는 선사 배정에 따라 달라질 수 있으며, 확정 선실은 출발 전 안내드립니다. 선박 사정에 따라 동급 선박·선실로 변경될 수 있습니다.",
+      "en": "Cabin grade and location are assigned by the cruise line and confirmed before departure; the ship or cabin may be changed to an equivalent category."
+    }
+  },
+  'MTA-CR-ALASKA3': {
+    "hotelGrade": {
+      "ko": "MSC 월드유로파 선상 8박",
+      "en": "MSC World Europa · 8 nights aboard"
+    },
+    "hotels": [
+      {
+        "name": {
+          "ko": "MSC 월드유로파 (MSC World Europa)",
+          "en": "MSC World Europa"
+        },
+        "grade": {
+          "ko": "21만톤",
+          "en": "210,000 GT"
+        },
+        "area": {
+          "ko": "시애틀 승선 · 선상 8박",
+          "en": "Embark Seattle · 8 nights aboard"
+        },
+        "room": {
+          "ko": "내측 · 2인 1실",
+          "en": "Inside · twin sharing"
+        },
+        "amen": [
+          {
+            "ko": "전 일정 기항지 관광 포함",
+            "en": "Shore excursions included"
+          },
+          {
+            "ko": "선박 Tax 포함",
+            "en": "Port taxes included"
+          },
+          {
+            "ko": "선내 팁 포함",
+            "en": "Gratuities included"
+          },
+          {
+            "ko": "선상 조·중·석 식사",
+            "en": "Breakfast, lunch and dinner aboard"
+          }
+        ],
+        "nights": 8,
+        "note": ""
+      }
+    ],
+    "days": [
+      {
+        "n": 1,
+        "title": {
+          "ko": "인천 → 시애틀 · MSC 월드유로파 탑승",
+          "en": "Incheon → Seattle · board MSC World Europa"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "인천국제공항 출발 · 델타항공(DL) 편",
+              "en": "Depart Incheon International Airport on Delta Air Lines (DL)"
+            }
+          },
+          {
+            "t": "",
+            "text": {
+              "ko": "시애틀 도착 · MSC 월드유로파 탑승 수속 · 출항",
+              "en": "Arrive Seattle · check in for MSC World Europa · sets sail"
+            }
+          }
+        ],
+        "meals": {
+          "b": "",
+          "l": "",
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 월드유로파)",
+            "en": "Abroad MSC World Europa"
+          },
+          "grade": {
+            "ko": "21만톤",
+            "en": "210,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 2,
+        "title": {
+          "ko": "주노 기항",
+          "en": "Call at Juneau"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "주노 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Juneau · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 월드유로파)",
+            "en": "Abroad MSC World Europa"
+          },
+          "grade": {
+            "ko": "21만톤",
+            "en": "210,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 3,
+        "title": {
+          "ko": "스캐그웨이 기항",
+          "en": "Call at Skagway"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "스캐그웨이 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Skagway · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 월드유로파)",
+            "en": "Abroad MSC World Europa"
+          },
+          "grade": {
+            "ko": "21만톤",
+            "en": "210,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 4,
+        "title": {
+          "ko": "스캐그웨이 (선상 체류)",
+          "en": "Skagway (overnight in port)"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "스캐그웨이 기항 · 선상 체류 · 자유 관광",
+              "en": "At Skagway · overnight aboard · free time ashore"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 월드유로파)",
+            "en": "Abroad MSC World Europa"
+          },
+          "grade": {
+            "ko": "21만톤",
+            "en": "210,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 5,
+        "title": {
+          "ko": "해상 — 종일 항해",
+          "en": "At sea"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "선내 시설·공연·식사 등 자유 일정",
+              "en": "Free time aboard — dining, pools, shows"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 월드유로파)",
+            "en": "Abroad MSC World Europa"
+          },
+          "grade": {
+            "ko": "21만톤",
+            "en": "210,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 6,
+        "title": {
+          "ko": "엔디콧 암 기항",
+          "en": "Call at Endicott Arm"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "엔디콧함 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Endicott Arm · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 월드유로파)",
+            "en": "Abroad MSC World Europa"
+          },
+          "grade": {
+            "ko": "21만톤",
+            "en": "210,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 7,
+        "title": {
+          "ko": "빅토리아 기항",
+          "en": "Call at Victoria"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "빅토리아 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Victoria · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 월드유로파)",
+            "en": "Abroad MSC World Europa"
+          },
+          "grade": {
+            "ko": "21만톤",
+            "en": "210,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 8,
+        "title": {
+          "ko": "해상 — 종일 항해",
+          "en": "At sea"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "선내 시설·공연·식사 등 자유 일정",
+              "en": "Free time aboard — dining, pools, shows"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 월드유로파)",
+            "en": "Abroad MSC World Europa"
+          },
+          "grade": {
+            "ko": "21만톤",
+            "en": "210,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 9,
+        "title": {
+          "ko": "시애틀 하선 · 인천 출발",
+          "en": "Disembark Seattle · fly home"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "MSC 월드유로파 하선 · 공항으로 이동",
+              "en": "Disembark MSC World Europa · transfer to the airport"
+            }
+          },
+          {
+            "t": "",
+            "text": {
+              "ko": "델타항공(DL) 편 출발 (기내 1박)",
+              "en": "Depart on Delta Air Lines (DL) (overnight flight)"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "현지",
+            "en": "Local"
+          },
+          "d": {
+            "ko": "기내식",
+            "en": "In-flight"
+          }
+        },
+        "stay": null,
+        "move": ""
+      },
+      {
+        "n": 10,
+        "title": {
+          "ko": "인천 도착",
+          "en": "Arrive Incheon"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "인천국제공항 도착 · 입국 수속 후 해산",
+              "en": "Arrive Incheon International Airport · immigration · tour ends"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "기내식",
+            "en": "In-flight"
+          },
+          "l": "",
+          "d": ""
+        },
+        "stay": null,
+        "move": ""
+      }
+    ],
+    "meals": {
+      "note": {
+        "ko": "선상 기본 레스토랑의 조식·중식·석식을 포함합니다. 기항지 관광 일정에 따라 일부 식사는 현지식으로 대체될 수 있고, 음료·주류·유료 레스토랑은 별도입니다.",
+        "en": "Breakfast, lunch and dinner in the main dining rooms aboard are included. Some meals may be local on excursion days; drinks, alcohol and speciality restaurants are extra."
+      },
+      "special": []
+    },
+    "points": [
+      {
+        "ko": "MSC 월드유로파 21만톤 크루즈",
+        "en": "MSC World Europa 210,000 GT cruise"
+      },
+      {
+        "ko": "시애틀 · 주노 · 스캐그웨이 · 엔디콧 암 · 빅토리아 기항",
+        "en": "Calls at Seattle · Juneau · Skagway · Endicott Arm · Victoria"
+      },
+      {
+        "ko": "전 일정 기항지 관광 포함",
+        "en": "Shore excursions included throughout"
+      },
+      {
+        "ko": "델타항공(DL) 항공",
+        "en": "Delta Air Lines (DL) flights"
+      }
+    ],
+    "notes": [
+      {
+        "ko": "기항 순서와 해상일은 선사 사정과 기상에 따라 달라질 수 있습니다.",
+        "en": "Port order and sea days may change with the cruise line and weather."
+      },
+      {
+        "ko": "여권 유효기간은 출발일 기준 6개월 이상 남아 있어야 하며, 국가별 비자·입국 조건은 예약 시 확인해 드립니다.",
+        "en": "Your passport must be valid for at least 6 months beyond departure; visa and entry rules are confirmed at booking."
+      },
+      {
+        "ko": "선실 등급별 요금과 잔여 객실은 출항일·선사 사정에 따라 달라집니다. 최소 출발 인원과 취소·변경 규정은 예약 시 안내드립니다.",
+        "en": "Rates and availability vary by cabin grade, departure and cruise line; minimum numbers and cancellation terms are advised at booking."
+      }
+    ],
+    "hotelNote": {
+      "ko": "선실 등급·위치는 선사 배정에 따라 달라질 수 있으며, 확정 선실은 출발 전 안내드립니다. 선박 사정에 따라 동급 선박·선실로 변경될 수 있습니다.",
+      "en": "Cabin grade and location are assigned by the cruise line and confirmed before departure; the ship or cabin may be changed to an equivalent category."
+    }
+  },
+  'MTA-CR-NORWAY': {
+    "hotelGrade": {
+      "ko": "MSC 유리비아 선상 8박",
+      "en": "MSC Euribia · 8 nights aboard"
+    },
+    "hotels": [
+      {
+        "name": {
+          "ko": "MSC 유리비아 (MSC Euribia)",
+          "en": "MSC Euribia"
+        },
+        "grade": {
+          "ko": "18만톤",
+          "en": "180,000 GT"
+        },
+        "area": {
+          "ko": "함부르크 승선 · 선상 8박",
+          "en": "Embark Hamburg · 8 nights aboard"
+        },
+        "room": {
+          "ko": "내측 · 2인 1실",
+          "en": "Inside · twin sharing"
+        },
+        "amen": [
+          {
+            "ko": "전 일정 기항지 관광 포함",
+            "en": "Shore excursions included"
+          },
+          {
+            "ko": "선박 Tax 포함",
+            "en": "Port taxes included"
+          },
+          {
+            "ko": "선내 팁 포함",
+            "en": "Gratuities included"
+          },
+          {
+            "ko": "선상 조·중·석 식사",
+            "en": "Breakfast, lunch and dinner aboard"
+          }
+        ],
+        "nights": 8,
+        "note": ""
+      }
+    ],
+    "days": [
+      {
+        "n": 1,
+        "title": {
+          "ko": "인천 → 함부르크 · MSC 유리비아 탑승",
+          "en": "Incheon → Hamburg · board MSC Euribia"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "인천국제공항 출발 · 에미레이트항공(EK) 편",
+              "en": "Depart Incheon International Airport on Emirates (EK)"
+            }
+          },
+          {
+            "t": "",
+            "text": {
+              "ko": "함부르크 도착 · MSC 유리비아 탑승 수속 · 출항",
+              "en": "Arrive Hamburg · check in for MSC Euribia · sets sail"
+            }
+          }
+        ],
+        "meals": {
+          "b": "",
+          "l": "",
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 유리비아)",
+            "en": "Abroad MSC Euribia"
+          },
+          "grade": {
+            "ko": "18만톤",
+            "en": "180,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 2,
+        "title": {
+          "ko": "킬 기항",
+          "en": "Call at Kiel"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "킬 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Kiel · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 유리비아)",
+            "en": "Abroad MSC Euribia"
+          },
+          "grade": {
+            "ko": "18만톤",
+            "en": "180,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 3,
+        "title": {
+          "ko": "코펜하겐 기항",
+          "en": "Call at Copenhagen"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "코펜하겐 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Copenhagen · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 유리비아)",
+            "en": "Abroad MSC Euribia"
+          },
+          "grade": {
+            "ko": "18만톤",
+            "en": "180,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 4,
+        "title": {
+          "ko": "해레쉴트 기항",
+          "en": "Call at Hellesylt"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "해레쉴트 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Hellesylt · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 유리비아)",
+            "en": "Abroad MSC Euribia"
+          },
+          "grade": {
+            "ko": "18만톤",
+            "en": "180,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 5,
+        "title": {
+          "ko": "해레쉴트 (선상 체류)",
+          "en": "Hellesylt (overnight in port)"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "해레쉴트 기항 · 선상 체류 · 자유 관광",
+              "en": "At Hellesylt · overnight aboard · free time ashore"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 유리비아)",
+            "en": "Abroad MSC Euribia"
+          },
+          "grade": {
+            "ko": "18만톤",
+            "en": "180,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 6,
+        "title": {
+          "ko": "게이랑에르 기항",
+          "en": "Call at Geiranger"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "게이랑에르 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Geiranger · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 유리비아)",
+            "en": "Abroad MSC Euribia"
+          },
+          "grade": {
+            "ko": "18만톤",
+            "en": "180,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 7,
+        "title": {
+          "ko": "알레순드 기항",
+          "en": "Call at Ålesund"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "알레순드 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Ålesund · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 유리비아)",
+            "en": "Abroad MSC Euribia"
+          },
+          "grade": {
+            "ko": "18만톤",
+            "en": "180,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 8,
+        "title": {
+          "ko": "플롬 기항",
+          "en": "Call at Flåm"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "플롬 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Flåm · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 유리비아)",
+            "en": "Abroad MSC Euribia"
+          },
+          "grade": {
+            "ko": "18만톤",
+            "en": "180,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 9,
+        "title": {
+          "ko": "킬 기항",
+          "en": "Call at Kiel"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "킬 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Kiel · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 유리비아)",
+            "en": "Abroad MSC Euribia"
+          },
+          "grade": {
+            "ko": "18만톤",
+            "en": "180,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 10,
+        "title": {
+          "ko": "함부르크 하선 · 인천 출발",
+          "en": "Disembark Hamburg · fly home"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "MSC 유리비아 하선 · 공항으로 이동",
+              "en": "Disembark MSC Euribia · transfer to the airport"
+            }
+          },
+          {
+            "t": "",
+            "text": {
+              "ko": "에미레이트항공(EK) 편 출발 (기내 1박)",
+              "en": "Depart on Emirates (EK) (overnight flight)"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "현지",
+            "en": "Local"
+          },
+          "d": {
+            "ko": "기내식",
+            "en": "In-flight"
+          }
+        },
+        "stay": null,
+        "move": ""
+      },
+      {
+        "n": 11,
+        "title": {
+          "ko": "인천 도착",
+          "en": "Arrive Incheon"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "인천국제공항 도착 · 입국 수속 후 해산",
+              "en": "Arrive Incheon International Airport · immigration · tour ends"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "기내식",
+            "en": "In-flight"
+          },
+          "l": "",
+          "d": ""
+        },
+        "stay": null,
+        "move": ""
+      }
+    ],
+    "meals": {
+      "note": {
+        "ko": "선상 기본 레스토랑의 조식·중식·석식을 포함합니다. 기항지 관광 일정에 따라 일부 식사는 현지식으로 대체될 수 있고, 음료·주류·유료 레스토랑은 별도입니다.",
+        "en": "Breakfast, lunch and dinner in the main dining rooms aboard are included. Some meals may be local on excursion days; drinks, alcohol and speciality restaurants are extra."
+      },
+      "special": []
+    },
+    "points": [
+      {
+        "ko": "MSC 유리비아 18만톤 크루즈",
+        "en": "MSC Euribia 180,000 GT cruise"
+      },
+      {
+        "ko": "함부르크 · 킬 · 코펜하겐 · 해레쉴트 · 게이랑에르 · 알레순드 · 플롬 · 킬 · 함부르크 기항",
+        "en": "Calls at Hamburg · Kiel · Copenhagen · Hellesylt · Geiranger · Ålesund · Flåm · Kiel · Hamburg"
+      },
+      {
+        "ko": "전 일정 기항지 관광 포함",
+        "en": "Shore excursions included throughout"
+      },
+      {
+        "ko": "에미레이트항공(EK) 항공",
+        "en": "Emirates (EK) flights"
+      }
+    ],
+    "notes": [
+      {
+        "ko": "기항 순서와 해상일은 선사 사정과 기상에 따라 달라질 수 있습니다.",
+        "en": "Port order and sea days may change with the cruise line and weather."
+      },
+      {
+        "ko": "여권 유효기간은 출발일 기준 6개월 이상 남아 있어야 하며, 국가별 비자·입국 조건은 예약 시 확인해 드립니다.",
+        "en": "Your passport must be valid for at least 6 months beyond departure; visa and entry rules are confirmed at booking."
+      },
+      {
+        "ko": "선실 등급별 요금과 잔여 객실은 출항일·선사 사정에 따라 달라집니다. 최소 출발 인원과 취소·변경 규정은 예약 시 안내드립니다.",
+        "en": "Rates and availability vary by cabin grade, departure and cruise line; minimum numbers and cancellation terms are advised at booking."
+      }
+    ],
+    "hotelNote": {
+      "ko": "선실 등급·위치는 선사 배정에 따라 달라질 수 있으며, 확정 선실은 출발 전 안내드립니다. 선박 사정에 따라 동급 선박·선실로 변경될 수 있습니다.",
+      "en": "Cabin grade and location are assigned by the cruise line and confirmed before departure; the ship or cabin may be changed to an equivalent category."
+    }
+  },
+  'MTA-CR-USWEST': {
+    "hotelGrade": {
+      "ko": "로얄캐리비안 오베이션 선상 4박 · LA·라스베이거스 호텔 4박",
+      "en": "Ovation of the Seas 4 nights · Los Angeles & Las Vegas hotels 4 nights"
+    },
+    "hotels": [
+      {
+        "name": {
+          "ko": "로얄캐리비안 오베이션 (Royal Caribbean Ovation of the Seas)",
+          "en": "Royal Caribbean Ovation of the Seas"
+        },
+        "grade": {
+          "ko": "17만톤",
+          "en": "170,000 GT"
+        },
+        "area": {
+          "ko": "LA 승선 · 선상 8박",
+          "en": "Embark Los Angeles · 8 nights aboard"
+        },
+        "room": {
+          "ko": "발코니 · 2인 1실",
+          "en": "Balcony · twin sharing"
+        },
+        "amen": [
+          {
+            "ko": "전 일정 기항지 관광 포함",
+            "en": "Shore excursions included"
+          },
+          {
+            "ko": "선박 Tax 포함",
+            "en": "Port taxes included"
+          },
+          {
+            "ko": "선내 팁 포함",
+            "en": "Gratuities included"
+          },
+          {
+            "ko": "선상 조·중·석 식사",
+            "en": "Breakfast, lunch and dinner aboard"
+          }
+        ],
+        "nights": 4,
+        "note": ""
+      },
+      {
+        "name": {
+          "ko": "LA 호텔 (확정 예정)",
+          "en": "Los Angeles hotel (TBA)"
+        },
+        "grade": {
+          "ko": "4성급 (확정 예정)",
+          "en": "4-star (TBA)"
+        },
+        "area": {
+          "ko": "LA",
+          "en": "Los Angeles"
+        },
+        "room": {
+          "ko": "2인 1실",
+          "en": "Twin sharing"
+        },
+        "amen": [
+          {
+            "ko": "조식 포함",
+            "en": "Breakfast included"
+          }
+        ],
+        "nights": 3,
+        "note": ""
+      },
+      {
+        "name": {
+          "ko": "라스베이거스 호텔 (확정 예정)",
+          "en": "Las Vegas hotel (TBA)"
+        },
+        "grade": {
+          "ko": "4성급 (확정 예정)",
+          "en": "4-star (TBA)"
+        },
+        "area": {
+          "ko": "라스베이거스",
+          "en": "Las Vegas"
+        },
+        "room": {
+          "ko": "2인 1실",
+          "en": "Twin sharing"
+        },
+        "amen": [
+          {
+            "ko": "조식 포함",
+            "en": "Breakfast included"
+          }
+        ],
+        "nights": 1,
+        "note": ""
+      }
+    ],
+    "days": [
+      {
+        "n": 1,
+        "title": {
+          "ko": "인천 → LA",
+          "en": "Incheon → Los Angeles"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "인천국제공항 출발 · 에어프레미아(YP) 편",
+              "en": "Depart Incheon International Airport on Air Premia (YP)"
+            }
+          },
+          {
+            "t": "",
+            "text": {
+              "ko": "LA 도착 · 호텔 체크인 · 자유 시간",
+              "en": "Arrive Los Angeles · hotel check-in · free time"
+            }
+          }
+        ],
+        "meals": {
+          "b": "",
+          "l": "",
+          "d": {
+            "ko": "기내식",
+            "en": "In-flight"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "LA 호텔 (확정 예정)",
+            "en": "Los Angeles hotel (TBA)"
+          },
+          "grade": {
+            "ko": "4성급 (확정 예정)",
+            "en": "4-star (TBA)"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 2,
+        "title": {
+          "ko": "LA 시내 관광",
+          "en": "Los Angeles sightseeing"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "할리우드 · 그리피스 천문대 · 산타모니카 해변",
+              "en": "Hollywood · Griffith Observatory · Santa Monica beach"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "현지",
+            "en": "Local"
+          },
+          "l": {
+            "ko": "현지",
+            "en": "Local"
+          },
+          "d": {
+            "ko": "현지",
+            "en": "Local"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "LA 호텔 (확정 예정)",
+            "en": "Los Angeles hotel (TBA)"
+          },
+          "grade": {
+            "ko": "4성급 (확정 예정)",
+            "en": "4-star (TBA)"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 3,
+        "title": {
+          "ko": "LA → 라스베이거스",
+          "en": "Los Angeles → Las Vegas"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "전용차량으로 라스베이거스 이동 (약 4시간)",
+              "en": "Private transfer to Las Vegas (about 4 hours)"
+            }
+          },
+          {
+            "t": "",
+            "text": {
+              "ko": "라스베이거스 스트립 · 벨라지오 분수 야경",
+              "en": "Las Vegas Strip · Bellagio fountains"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "현지",
+            "en": "Local"
+          },
+          "l": {
+            "ko": "현지",
+            "en": "Local"
+          },
+          "d": {
+            "ko": "현지",
+            "en": "Local"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "라스베이거스 호텔 (확정 예정)",
+            "en": "Las Vegas hotel (TBA)"
+          },
+          "grade": {
+            "ko": "4성급 (확정 예정)",
+            "en": "4-star (TBA)"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 4,
+        "title": {
+          "ko": "그랜드캐년(페이지) → LA",
+          "en": "Grand Canyon from Page → Los Angeles"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "그랜드캐년 사우스림 · 앤텔로프 캐니언(선택)",
+              "en": "Grand Canyon South Rim · Antelope Canyon (optional)"
+            }
+          },
+          {
+            "t": "",
+            "text": {
+              "ko": "페이지 호수 · 후스벤드 · LA로 복귀",
+              "en": "Lake Powell · Horseshoe Bend · drive back to Los Angeles"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "현지",
+            "en": "Local"
+          },
+          "l": {
+            "ko": "현지",
+            "en": "Local"
+          },
+          "d": {
+            "ko": "현지",
+            "en": "Local"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "LA 호텔 (확정 예정)",
+            "en": "Los Angeles hotel (TBA)"
+          },
+          "grade": {
+            "ko": "4성급 (확정 예정)",
+            "en": "4-star (TBA)"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 5,
+        "title": {
+          "ko": "LA · 크루즈 탑승",
+          "en": "Los Angeles · board cruise"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "롱비치(또는 샌페드로) 항구로 이동 · 승선 수속",
+              "en": "Transfer to the Long Beach (or San Pedro) cruise terminal · check-in"
+            }
+          },
+          {
+            "t": "",
+            "text": {
+              "ko": "로얄캐리비안 오베이션 출항",
+              "en": "Royal Caribbean Ovation of the Seas sets sail"
+            }
+          }
+        ],
+        "meals": {
+          "b": "",
+          "l": "",
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (로얄캐리비안 오베이션)",
+            "en": "Abroad Royal Caribbean Ovation of the Seas"
+          },
+          "grade": {
+            "ko": "17만톤",
+            "en": "170,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 6,
+        "title": {
+          "ko": "카탈리나섬 기항",
+          "en": "Catalina Island"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "카탈리나 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Catalina Island · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (로얄캐리비안 오베이션)",
+            "en": "Abroad Royal Caribbean Ovation of the Seas"
+          },
+          "grade": {
+            "ko": "17만톤",
+            "en": "170,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 7,
+        "title": {
+          "ko": "엔세나다 기항",
+          "en": "Ensenada"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "엔세나다 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Ensenada · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (로얄캐리비안 오베이션)",
+            "en": "Abroad Royal Caribbean Ovation of the Seas"
+          },
+          "grade": {
+            "ko": "17만톤",
+            "en": "170,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 8,
+        "title": {
+          "ko": "해상 — 종일 항해",
+          "en": "At sea"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "선내 시설·공연·식사 등 자유 일정",
+              "en": "Free time aboard — dining, pools, shows"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (로얄캐리비안 오베이션)",
+            "en": "Abroad Royal Caribbean Ovation of the Seas"
+          },
+          "grade": {
+            "ko": "17만톤",
+            "en": "170,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 9,
+        "title": {
+          "ko": "LA 하선 · 시내 관광",
+          "en": "Disembark Los Angeles · sightseeing"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "로얄캐리비안 오베이션 하선 · 공항/호텔로 이동",
+              "en": "Disembark Royal Caribbean Ovation of the Seas · transfer to airport or hotel"
+            }
+          },
+          {
+            "t": "",
+            "text": {
+              "ko": "LA 시내 자유 관광",
+              "en": "Free time in Los Angeles"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "현지",
+            "en": "Local"
+          },
+          "d": {
+            "ko": "현지",
+            "en": "Local"
+          }
+        },
+        "stay": null,
+        "move": ""
+      },
+      {
+        "n": 10,
+        "title": {
+          "ko": "LA 출발",
+          "en": "Depart Los Angeles"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "에어프레미아(YP) 편 LA 출발 (기내 1박)",
+              "en": "Depart Los Angeles on Air Premia (YP) (overnight flight)"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "현지",
+            "en": "Local"
+          },
+          "l": {
+            "ko": "현지",
+            "en": "Local"
+          },
+          "d": {
+            "ko": "기내식",
+            "en": "In-flight"
+          }
+        },
+        "stay": null,
+        "move": ""
+      },
+      {
+        "n": 11,
+        "title": {
+          "ko": "인천 도착",
+          "en": "Arrive Incheon"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "인천국제공항 도착 · 입국 수속 후 해산",
+              "en": "Arrive Incheon International Airport · immigration · tour ends"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "기내식",
+            "en": "In-flight"
+          },
+          "l": "",
+          "d": ""
+        },
+        "stay": null,
+        "move": ""
+      }
+    ],
+    "meals": {
+      "note": {
+        "ko": "선상 기본 레스토랑의 조식·중식·석식을 포함합니다. 기항지 관광 일정에 따라 일부 식사는 현지식으로 대체될 수 있고, 음료·주류·유료 레스토랑은 별도입니다.",
+        "en": "Breakfast, lunch and dinner in the main dining rooms aboard are included. Some meals may be local on excursion days; drinks, alcohol and speciality restaurants are extra."
+      },
+      "special": []
+    },
+    "points": [
+      {
+        "ko": "로얄캐리비안 오베이션 17만톤 크루즈",
+        "en": "Royal Caribbean Ovation of the Seas 170,000 GT cruise"
+      },
+      {
+        "ko": "LA · 라스 · 페이지 · 카탈리나 · 엔세나다 기항",
+        "en": "Calls at Los Angeles · Las Vegas · Page · Catalina Island · Ensenada"
+      },
+      {
+        "ko": "전 일정 기항지 관광 포함",
+        "en": "Shore excursions included throughout"
+      },
+      {
+        "ko": "에어프레미아(YP) 항공",
+        "en": "Air Premia (YP) flights"
+      }
+    ],
+    "notes": [
+      {
+        "ko": "기항 순서와 해상일은 선사 사정과 기상에 따라 달라질 수 있습니다.",
+        "en": "Port order and sea days may change with the cruise line and weather."
+      },
+      {
+        "ko": "여권 유효기간은 출발일 기준 6개월 이상 남아 있어야 하며, 국가별 비자·입국 조건은 예약 시 확인해 드립니다.",
+        "en": "Your passport must be valid for at least 6 months beyond departure; visa and entry rules are confirmed at booking."
+      },
+      {
+        "ko": "선실 등급별 요금과 잔여 객실은 출항일·선사 사정에 따라 달라집니다. 최소 출발 인원과 취소·변경 규정은 예약 시 안내드립니다.",
+        "en": "Rates and availability vary by cabin grade, departure and cruise line; minimum numbers and cancellation terms are advised at booking."
+      },
+      {
+        "ko": "내륙 관광(LA·라스베이거스·그랜드캐년) 일정은 예시이며, 확정 일정은 출발 전 안내드립니다.",
+        "en": "The land portion (Los Angeles, Las Vegas, Grand Canyon) is indicative; the confirmed schedule is advised before departure."
+      }
+    ],
+    "hotelNote": {
+      "ko": "선실 등급·위치는 선사 배정에 따라 달라질 수 있으며, 확정 선실은 출발 전 안내드립니다. 선박 사정에 따라 동급 선박·선실로 변경될 수 있습니다.",
+      "en": "Cabin grade and location are assigned by the cruise line and confirmed before departure; the ship or cabin may be changed to an equivalent category."
+    }
+  },
+  'MTA-CR-SG7A': {
+    "hotelGrade": {
+      "ko": "로얄캐리비안 네비게이터 선상 5박",
+      "en": "Royal Caribbean Navigator of the Seas · 5 nights aboard"
+    },
+    "hotels": [
+      {
+        "name": {
+          "ko": "로얄캐리비안 네비게이터 (Royal Caribbean Navigator of the Seas)",
+          "en": "Royal Caribbean Navigator of the Seas"
+        },
+        "grade": {
+          "ko": "14만톤",
+          "en": "140,000 GT"
+        },
+        "area": {
+          "ko": "싱가포르 승선 · 선상 5박",
+          "en": "Embark Singapore · 5 nights aboard"
+        },
+        "room": {
+          "ko": "발코니 · 2인 1실",
+          "en": "Balcony · twin sharing"
+        },
+        "amen": [
+          {
+            "ko": "전 일정 기항지 관광 포함",
+            "en": "Shore excursions included"
+          },
+          {
+            "ko": "선박 Tax 포함",
+            "en": "Port taxes included"
+          },
+          {
+            "ko": "선내 팁 포함",
+            "en": "Gratuities included"
+          },
+          {
+            "ko": "선상 조·중·석 식사",
+            "en": "Breakfast, lunch and dinner aboard"
+          }
+        ],
+        "nights": 5,
+        "note": ""
+      }
+    ],
+    "days": [
+      {
+        "n": 1,
+        "title": {
+          "ko": "인천 → 싱가포르 · 로얄캐리비안 네비게이터 탑승",
+          "en": "Incheon → Singapore · board Royal Caribbean Navigator of the Seas"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "인천국제공항 출발 · 싱가포르항공(SQ, 예정) 편",
+              "en": "Depart Incheon International Airport on Singapore Airlines (SQ, planned)"
+            }
+          },
+          {
+            "t": "",
+            "text": {
+              "ko": "싱가포르 도착 · 로얄캐리비안 네비게이터 탑승 수속 · 출항",
+              "en": "Arrive Singapore · check in for Royal Caribbean Navigator of the Seas · sets sail"
+            }
+          }
+        ],
+        "meals": {
+          "b": "",
+          "l": "",
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (로얄캐리비안 네비게이터)",
+            "en": "Abroad Royal Caribbean Navigator of the Seas"
+          },
+          "grade": {
+            "ko": "14만톤",
+            "en": "140,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 2,
+        "title": {
+          "ko": "말레이시아 기항",
+          "en": "Call at Malaysia"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "말레이지아 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Malaysia · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (로얄캐리비안 네비게이터)",
+            "en": "Abroad Royal Caribbean Navigator of the Seas"
+          },
+          "grade": {
+            "ko": "14만톤",
+            "en": "140,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 3,
+        "title": {
+          "ko": "말레이시아 (선상 체류)",
+          "en": "Malaysia (overnight in port)"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "말레이시아 기항 · 선상 체류 · 자유 관광",
+              "en": "At Malaysia · overnight aboard · free time ashore"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (로얄캐리비안 네비게이터)",
+            "en": "Abroad Royal Caribbean Navigator of the Seas"
+          },
+          "grade": {
+            "ko": "14만톤",
+            "en": "140,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 4,
+        "title": {
+          "ko": "인도네시아 기항",
+          "en": "Call at Indonesia"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "인도네시아 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Indonesia · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (로얄캐리비안 네비게이터)",
+            "en": "Abroad Royal Caribbean Navigator of the Seas"
+          },
+          "grade": {
+            "ko": "14만톤",
+            "en": "140,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 5,
+        "title": {
+          "ko": "해상 — 종일 항해",
+          "en": "At sea"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "선내 시설·공연·식사 등 자유 일정",
+              "en": "Free time aboard — dining, pools, shows"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (로얄캐리비안 네비게이터)",
+            "en": "Abroad Royal Caribbean Navigator of the Seas"
+          },
+          "grade": {
+            "ko": "14만톤",
+            "en": "140,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 6,
+        "title": {
+          "ko": "싱가포르 하선 · 인천 출발",
+          "en": "Disembark Singapore · fly home"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "로얄캐리비안 네비게이터 하선 · 공항으로 이동",
+              "en": "Disembark Royal Caribbean Navigator of the Seas · transfer to the airport"
+            }
+          },
+          {
+            "t": "",
+            "text": {
+              "ko": "싱가포르항공(SQ, 예정) 편 출발 (기내 1박)",
+              "en": "Depart on Singapore Airlines (SQ, planned) (overnight flight)"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "현지",
+            "en": "Local"
+          },
+          "d": {
+            "ko": "기내식",
+            "en": "In-flight"
+          }
+        },
+        "stay": null,
+        "move": ""
+      },
+      {
+        "n": 7,
+        "title": {
+          "ko": "인천 도착",
+          "en": "Arrive Incheon"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "인천국제공항 도착 · 입국 수속 후 해산",
+              "en": "Arrive Incheon International Airport · immigration · tour ends"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "기내식",
+            "en": "In-flight"
+          },
+          "l": "",
+          "d": ""
+        },
+        "stay": null,
+        "move": ""
+      }
+    ],
+    "meals": {
+      "note": {
+        "ko": "선상 기본 레스토랑의 조식·중식·석식을 포함합니다. 기항지 관광 일정에 따라 일부 식사는 현지식으로 대체될 수 있고, 음료·주류·유료 레스토랑은 별도입니다.",
+        "en": "Breakfast, lunch and dinner in the main dining rooms aboard are included. Some meals may be local on excursion days; drinks, alcohol and speciality restaurants are extra."
+      },
+      "special": []
+    },
+    "points": [
+      {
+        "ko": "로얄캐리비안 네비게이터 14만톤 크루즈",
+        "en": "Royal Caribbean Navigator of the Seas 140,000 GT cruise"
+      },
+      {
+        "ko": "싱가포르 · 말레이시아 · 인도네시아 기항",
+        "en": "Calls at Singapore · Malaysia · Indonesia"
+      },
+      {
+        "ko": "전 일정 기항지 관광 포함",
+        "en": "Shore excursions included throughout"
+      },
+      {
+        "ko": "싱가포르항공(SQ, 예정) 항공",
+        "en": "Singapore Airlines (SQ, planned) flights"
+      }
+    ],
+    "notes": [
+      {
+        "ko": "기항 순서와 해상일은 선사 사정과 기상에 따라 달라질 수 있습니다.",
+        "en": "Port order and sea days may change with the cruise line and weather."
+      },
+      {
+        "ko": "여권 유효기간은 출발일 기준 6개월 이상 남아 있어야 하며, 국가별 비자·입국 조건은 예약 시 확인해 드립니다.",
+        "en": "Your passport must be valid for at least 6 months beyond departure; visa and entry rules are confirmed at booking."
+      },
+      {
+        "ko": "선실 등급별 요금과 잔여 객실은 출항일·선사 사정에 따라 달라집니다. 최소 출발 인원과 취소·변경 규정은 예약 시 안내드립니다.",
+        "en": "Rates and availability vary by cabin grade, departure and cruise line; minimum numbers and cancellation terms are advised at booking."
+      }
+    ],
+    "hotelNote": {
+      "ko": "선실 등급·위치는 선사 배정에 따라 달라질 수 있으며, 확정 선실은 출발 전 안내드립니다. 선박 사정에 따라 동급 선박·선실로 변경될 수 있습니다.",
+      "en": "Cabin grade and location are assigned by the cruise line and confirmed before departure; the ship or cabin may be changed to an equivalent category."
+    }
+  },
+  'MTA-CR-SG7B': {
+    "hotelGrade": {
+      "ko": "로얄캐리비안 네비게이터 선상 5박",
+      "en": "Royal Caribbean Navigator of the Seas · 5 nights aboard"
+    },
+    "hotels": [
+      {
+        "name": {
+          "ko": "로얄캐리비안 네비게이터 (Royal Caribbean Navigator of the Seas)",
+          "en": "Royal Caribbean Navigator of the Seas"
+        },
+        "grade": {
+          "ko": "14만톤",
+          "en": "140,000 GT"
+        },
+        "area": {
+          "ko": "싱가포르 승선 · 선상 5박",
+          "en": "Embark Singapore · 5 nights aboard"
+        },
+        "room": {
+          "ko": "발코니 · 2인 1실",
+          "en": "Balcony · twin sharing"
+        },
+        "amen": [
+          {
+            "ko": "전 일정 기항지 관광 포함",
+            "en": "Shore excursions included"
+          },
+          {
+            "ko": "선박 Tax 포함",
+            "en": "Port taxes included"
+          },
+          {
+            "ko": "선내 팁 포함",
+            "en": "Gratuities included"
+          },
+          {
+            "ko": "선상 조·중·석 식사",
+            "en": "Breakfast, lunch and dinner aboard"
+          }
+        ],
+        "nights": 5,
+        "note": ""
+      }
+    ],
+    "days": [
+      {
+        "n": 1,
+        "title": {
+          "ko": "인천 → 싱가포르 · 로얄캐리비안 네비게이터 탑승",
+          "en": "Incheon → Singapore · board Royal Caribbean Navigator of the Seas"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "인천국제공항 출발 · 싱가포르항공(SQ, 예정) 편",
+              "en": "Depart Incheon International Airport on Singapore Airlines (SQ, planned)"
+            }
+          },
+          {
+            "t": "",
+            "text": {
+              "ko": "싱가포르 도착 · 로얄캐리비안 네비게이터 탑승 수속 · 출항",
+              "en": "Arrive Singapore · check in for Royal Caribbean Navigator of the Seas · sets sail"
+            }
+          }
+        ],
+        "meals": {
+          "b": "",
+          "l": "",
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (로얄캐리비안 네비게이터)",
+            "en": "Abroad Royal Caribbean Navigator of the Seas"
+          },
+          "grade": {
+            "ko": "14만톤",
+            "en": "140,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 2,
+        "title": {
+          "ko": "말레이시아 기항",
+          "en": "Call at Malaysia"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "말레이지아 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Malaysia · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (로얄캐리비안 네비게이터)",
+            "en": "Abroad Royal Caribbean Navigator of the Seas"
+          },
+          "grade": {
+            "ko": "14만톤",
+            "en": "140,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 3,
+        "title": {
+          "ko": "말레이시아 (선상 체류)",
+          "en": "Malaysia (overnight in port)"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "말레이시아 기항 · 선상 체류 · 자유 관광",
+              "en": "At Malaysia · overnight aboard · free time ashore"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (로얄캐리비안 네비게이터)",
+            "en": "Abroad Royal Caribbean Navigator of the Seas"
+          },
+          "grade": {
+            "ko": "14만톤",
+            "en": "140,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 4,
+        "title": {
+          "ko": "태국 기항",
+          "en": "Call at Thailand"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "태국 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Thailand · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (로얄캐리비안 네비게이터)",
+            "en": "Abroad Royal Caribbean Navigator of the Seas"
+          },
+          "grade": {
+            "ko": "14만톤",
+            "en": "140,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 5,
+        "title": {
+          "ko": "해상 — 종일 항해",
+          "en": "At sea"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "선내 시설·공연·식사 등 자유 일정",
+              "en": "Free time aboard — dining, pools, shows"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (로얄캐리비안 네비게이터)",
+            "en": "Abroad Royal Caribbean Navigator of the Seas"
+          },
+          "grade": {
+            "ko": "14만톤",
+            "en": "140,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 6,
+        "title": {
+          "ko": "싱가포르 하선 · 인천 출발",
+          "en": "Disembark Singapore · fly home"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "로얄캐리비안 네비게이터 하선 · 공항으로 이동",
+              "en": "Disembark Royal Caribbean Navigator of the Seas · transfer to the airport"
+            }
+          },
+          {
+            "t": "",
+            "text": {
+              "ko": "싱가포르항공(SQ, 예정) 편 출발 (기내 1박)",
+              "en": "Depart on Singapore Airlines (SQ, planned) (overnight flight)"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "현지",
+            "en": "Local"
+          },
+          "d": {
+            "ko": "기내식",
+            "en": "In-flight"
+          }
+        },
+        "stay": null,
+        "move": ""
+      },
+      {
+        "n": 7,
+        "title": {
+          "ko": "인천 도착",
+          "en": "Arrive Incheon"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "인천국제공항 도착 · 입국 수속 후 해산",
+              "en": "Arrive Incheon International Airport · immigration · tour ends"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "기내식",
+            "en": "In-flight"
+          },
+          "l": "",
+          "d": ""
+        },
+        "stay": null,
+        "move": ""
+      }
+    ],
+    "meals": {
+      "note": {
+        "ko": "선상 기본 레스토랑의 조식·중식·석식을 포함합니다. 기항지 관광 일정에 따라 일부 식사는 현지식으로 대체될 수 있고, 음료·주류·유료 레스토랑은 별도입니다.",
+        "en": "Breakfast, lunch and dinner in the main dining rooms aboard are included. Some meals may be local on excursion days; drinks, alcohol and speciality restaurants are extra."
+      },
+      "special": []
+    },
+    "points": [
+      {
+        "ko": "로얄캐리비안 네비게이터 14만톤 크루즈",
+        "en": "Royal Caribbean Navigator of the Seas 140,000 GT cruise"
+      },
+      {
+        "ko": "싱가포르 · 말레이시아 · 태국 기항",
+        "en": "Calls at Singapore · Malaysia · Thailand"
+      },
+      {
+        "ko": "전 일정 기항지 관광 포함",
+        "en": "Shore excursions included throughout"
+      },
+      {
+        "ko": "싱가포르항공(SQ, 예정) 항공",
+        "en": "Singapore Airlines (SQ, planned) flights"
+      }
+    ],
+    "notes": [
+      {
+        "ko": "기항 순서와 해상일은 선사 사정과 기상에 따라 달라질 수 있습니다.",
+        "en": "Port order and sea days may change with the cruise line and weather."
+      },
+      {
+        "ko": "여권 유효기간은 출발일 기준 6개월 이상 남아 있어야 하며, 국가별 비자·입국 조건은 예약 시 확인해 드립니다.",
+        "en": "Your passport must be valid for at least 6 months beyond departure; visa and entry rules are confirmed at booking."
+      },
+      {
+        "ko": "선실 등급별 요금과 잔여 객실은 출항일·선사 사정에 따라 달라집니다. 최소 출발 인원과 취소·변경 규정은 예약 시 안내드립니다.",
+        "en": "Rates and availability vary by cabin grade, departure and cruise line; minimum numbers and cancellation terms are advised at booking."
+      }
+    ],
+    "hotelNote": {
+      "ko": "선실 등급·위치는 선사 배정에 따라 달라질 수 있으며, 확정 선실은 출발 전 안내드립니다. 선박 사정에 따라 동급 선박·선실로 변경될 수 있습니다.",
+      "en": "Cabin grade and location are assigned by the cruise line and confirmed before departure; the ship or cabin may be changed to an equivalent category."
+    }
+  },
+  'MTA-CR-SG7C': {
+    "hotelGrade": {
+      "ko": "로얄캐리비안 네비게이터 선상 5박",
+      "en": "Royal Caribbean Navigator of the Seas · 5 nights aboard"
+    },
+    "hotels": [
+      {
+        "name": {
+          "ko": "로얄캐리비안 네비게이터 (Royal Caribbean Navigator of the Seas)",
+          "en": "Royal Caribbean Navigator of the Seas"
+        },
+        "grade": {
+          "ko": "14만톤",
+          "en": "140,000 GT"
+        },
+        "area": {
+          "ko": "싱가포르 승선 · 선상 5박",
+          "en": "Embark Singapore · 5 nights aboard"
+        },
+        "room": {
+          "ko": "내측 · 오션뷰 · 발코니 · 2인 1실",
+          "en": "Inside · Ocean View · Balcony · twin sharing"
+        },
+        "amen": [
+          {
+            "ko": "전 일정 기항지 관광 포함",
+            "en": "Shore excursions included"
+          },
+          {
+            "ko": "선박 Tax 출항일별 상이",
+            "en": "Port taxes varies by departure"
+          },
+          {
+            "ko": "선내 팁 포함",
+            "en": "Gratuities included"
+          },
+          {
+            "ko": "선상 조·중·석 식사",
+            "en": "Breakfast, lunch and dinner aboard"
+          }
+        ],
+        "nights": 5,
+        "note": ""
+      }
+    ],
+    "days": [
+      {
+        "n": 1,
+        "title": {
+          "ko": "인천 → 싱가포르 · 로얄캐리비안 네비게이터 탑승",
+          "en": "Incheon → Singapore · board Royal Caribbean Navigator of the Seas"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "인천국제공항 출발 · 싱가포르항공(SQ, 예정) 편",
+              "en": "Depart Incheon International Airport on Singapore Airlines (SQ, planned)"
+            }
+          },
+          {
+            "t": "",
+            "text": {
+              "ko": "싱가포르 도착 · 로얄캐리비안 네비게이터 탑승 수속 · 출항",
+              "en": "Arrive Singapore · check in for Royal Caribbean Navigator of the Seas · sets sail"
+            }
+          }
+        ],
+        "meals": {
+          "b": "",
+          "l": "",
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (로얄캐리비안 네비게이터)",
+            "en": "Abroad Royal Caribbean Navigator of the Seas"
+          },
+          "grade": {
+            "ko": "14만톤",
+            "en": "140,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 2,
+        "title": {
+          "ko": "페낭 기항",
+          "en": "Call at Penang"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "페낭 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Penang · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (로얄캐리비안 네비게이터)",
+            "en": "Abroad Royal Caribbean Navigator of the Seas"
+          },
+          "grade": {
+            "ko": "14만톤",
+            "en": "140,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 3,
+        "title": {
+          "ko": "푸켓 기항",
+          "en": "Call at Phuket"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "푸켓 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Phuket · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (로얄캐리비안 네비게이터)",
+            "en": "Abroad Royal Caribbean Navigator of the Seas"
+          },
+          "grade": {
+            "ko": "14만톤",
+            "en": "140,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 4,
+        "title": {
+          "ko": "푸켓 (선상 체류)",
+          "en": "Phuket (overnight in port)"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "푸켓 기항 · 선상 체류 · 자유 관광",
+              "en": "At Phuket · overnight aboard · free time ashore"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (로얄캐리비안 네비게이터)",
+            "en": "Abroad Royal Caribbean Navigator of the Seas"
+          },
+          "grade": {
+            "ko": "14만톤",
+            "en": "140,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 5,
+        "title": {
+          "ko": "해상 — 종일 항해",
+          "en": "At sea"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "선내 시설·공연·식사 등 자유 일정",
+              "en": "Free time aboard — dining, pools, shows"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (로얄캐리비안 네비게이터)",
+            "en": "Abroad Royal Caribbean Navigator of the Seas"
+          },
+          "grade": {
+            "ko": "14만톤",
+            "en": "140,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 6,
+        "title": {
+          "ko": "싱가포르 하선 · 인천 출발",
+          "en": "Disembark Singapore · fly home"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "로얄캐리비안 네비게이터 하선 · 공항으로 이동",
+              "en": "Disembark Royal Caribbean Navigator of the Seas · transfer to the airport"
+            }
+          },
+          {
+            "t": "",
+            "text": {
+              "ko": "싱가포르항공(SQ, 예정) 편 출발 (기내 1박)",
+              "en": "Depart on Singapore Airlines (SQ, planned) (overnight flight)"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "현지",
+            "en": "Local"
+          },
+          "d": {
+            "ko": "기내식",
+            "en": "In-flight"
+          }
+        },
+        "stay": null,
+        "move": ""
+      },
+      {
+        "n": 7,
+        "title": {
+          "ko": "인천 도착",
+          "en": "Arrive Incheon"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "인천국제공항 도착 · 입국 수속 후 해산",
+              "en": "Arrive Incheon International Airport · immigration · tour ends"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "기내식",
+            "en": "In-flight"
+          },
+          "l": "",
+          "d": ""
+        },
+        "stay": null,
+        "move": ""
+      }
+    ],
+    "meals": {
+      "note": {
+        "ko": "선상 기본 레스토랑의 조식·중식·석식을 포함합니다. 기항지 관광 일정에 따라 일부 식사는 현지식으로 대체될 수 있고, 음료·주류·유료 레스토랑은 별도입니다.",
+        "en": "Breakfast, lunch and dinner in the main dining rooms aboard are included. Some meals may be local on excursion days; drinks, alcohol and speciality restaurants are extra."
+      },
+      "special": []
+    },
+    "points": [
+      {
+        "ko": "로얄캐리비안 네비게이터 14만톤 크루즈",
+        "en": "Royal Caribbean Navigator of the Seas 140,000 GT cruise"
+      },
+      {
+        "ko": "싱가포르 · 페낭 · 푸켓 · 싱가포르 기항",
+        "en": "Calls at Singapore · Penang · Phuket · Singapore"
+      },
+      {
+        "ko": "전 일정 기항지 관광 포함",
+        "en": "Shore excursions included throughout"
+      },
+      {
+        "ko": "싱가포르항공(SQ, 예정) 항공",
+        "en": "Singapore Airlines (SQ, planned) flights"
+      }
+    ],
+    "notes": [
+      {
+        "ko": "기항 순서와 해상일은 선사 사정과 기상에 따라 달라질 수 있습니다.",
+        "en": "Port order and sea days may change with the cruise line and weather."
+      },
+      {
+        "ko": "여권 유효기간은 출발일 기준 6개월 이상 남아 있어야 하며, 국가별 비자·입국 조건은 예약 시 확인해 드립니다.",
+        "en": "Your passport must be valid for at least 6 months beyond departure; visa and entry rules are confirmed at booking."
+      },
+      {
+        "ko": "선실 등급별 요금과 잔여 객실은 출항일·선사 사정에 따라 달라집니다. 최소 출발 인원과 취소·변경 규정은 예약 시 안내드립니다.",
+        "en": "Rates and availability vary by cabin grade, departure and cruise line; minimum numbers and cancellation terms are advised at booking."
+      },
+      {
+        "ko": "선박 Tax(항만세) 포함 여부는 출항일·선실에 따라 다릅니다.",
+        "en": "Whether port taxes are included varies by departure and cabin."
+      }
+    ],
+    "hotelNote": {
+      "ko": "선실 등급·위치는 선사 배정에 따라 달라질 수 있으며, 확정 선실은 출발 전 안내드립니다. 선박 사정에 따라 동급 선박·선실로 변경될 수 있습니다.",
+      "en": "Cabin grade and location are assigned by the cruise line and confirmed before departure; the ship or cabin may be changed to an equivalent category."
+    }
+  },
+  'MTA-CR-SG7D': {
+    "hotelGrade": {
+      "ko": "로얄캐리비안 네비게이터 선상 5박",
+      "en": "Royal Caribbean Navigator of the Seas · 5 nights aboard"
+    },
+    "hotels": [
+      {
+        "name": {
+          "ko": "로얄캐리비안 네비게이터 (Royal Caribbean Navigator of the Seas)",
+          "en": "Royal Caribbean Navigator of the Seas"
+        },
+        "grade": {
+          "ko": "14만톤",
+          "en": "140,000 GT"
+        },
+        "area": {
+          "ko": "싱가포르 승선 · 선상 5박",
+          "en": "Embark Singapore · 5 nights aboard"
+        },
+        "room": {
+          "ko": "내측 · 발코니 · 2인 1실",
+          "en": "Inside · Balcony · twin sharing"
+        },
+        "amen": [
+          {
+            "ko": "전 일정 기항지 관광 포함",
+            "en": "Shore excursions included"
+          },
+          {
+            "ko": "선박 Tax 불포함",
+            "en": "Port taxes not included"
+          },
+          {
+            "ko": "선상 조·중·석 식사",
+            "en": "Breakfast, lunch and dinner aboard"
+          }
+        ],
+        "nights": 5,
+        "note": ""
+      }
+    ],
+    "days": [
+      {
+        "n": 1,
+        "title": {
+          "ko": "인천 → 싱가포르 · 로얄캐리비안 네비게이터 탑승",
+          "en": "Incheon → Singapore · board Royal Caribbean Navigator of the Seas"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "인천국제공항 출발 · 싱가포르항공(SQ, 예정) 편",
+              "en": "Depart Incheon International Airport on Singapore Airlines (SQ, planned)"
+            }
+          },
+          {
+            "t": "",
+            "text": {
+              "ko": "싱가포르 도착 · 로얄캐리비안 네비게이터 탑승 수속 · 출항",
+              "en": "Arrive Singapore · check in for Royal Caribbean Navigator of the Seas · sets sail"
+            }
+          }
+        ],
+        "meals": {
+          "b": "",
+          "l": "",
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (로얄캐리비안 네비게이터)",
+            "en": "Abroad Royal Caribbean Navigator of the Seas"
+          },
+          "grade": {
+            "ko": "14만톤",
+            "en": "140,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 2,
+        "title": {
+          "ko": "쿠알라룸푸르 기항",
+          "en": "Call at Kuala Lumpur"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "쿠알라룸푸르 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Kuala Lumpur · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (로얄캐리비안 네비게이터)",
+            "en": "Abroad Royal Caribbean Navigator of the Seas"
+          },
+          "grade": {
+            "ko": "14만톤",
+            "en": "140,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 3,
+        "title": {
+          "ko": "쿠알라룸푸르 (선상 체류)",
+          "en": "Kuala Lumpur (overnight in port)"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "쿠알라룸푸르 기항 · 선상 체류 · 자유 관광",
+              "en": "At Kuala Lumpur · overnight aboard · free time ashore"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (로얄캐리비안 네비게이터)",
+            "en": "Abroad Royal Caribbean Navigator of the Seas"
+          },
+          "grade": {
+            "ko": "14만톤",
+            "en": "140,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 4,
+        "title": {
+          "ko": "페낭 기항",
+          "en": "Call at Penang"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "페낭 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Penang · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (로얄캐리비안 네비게이터)",
+            "en": "Abroad Royal Caribbean Navigator of the Seas"
+          },
+          "grade": {
+            "ko": "14만톤",
+            "en": "140,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 5,
+        "title": {
+          "ko": "해상 — 종일 항해",
+          "en": "At sea"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "선내 시설·공연·식사 등 자유 일정",
+              "en": "Free time aboard — dining, pools, shows"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (로얄캐리비안 네비게이터)",
+            "en": "Abroad Royal Caribbean Navigator of the Seas"
+          },
+          "grade": {
+            "ko": "14만톤",
+            "en": "140,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 6,
+        "title": {
+          "ko": "싱가포르 하선 · 인천 출발",
+          "en": "Disembark Singapore · fly home"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "로얄캐리비안 네비게이터 하선 · 공항으로 이동",
+              "en": "Disembark Royal Caribbean Navigator of the Seas · transfer to the airport"
+            }
+          },
+          {
+            "t": "",
+            "text": {
+              "ko": "싱가포르항공(SQ, 예정) 편 출발 (기내 1박)",
+              "en": "Depart on Singapore Airlines (SQ, planned) (overnight flight)"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "현지",
+            "en": "Local"
+          },
+          "d": {
+            "ko": "기내식",
+            "en": "In-flight"
+          }
+        },
+        "stay": null,
+        "move": ""
+      },
+      {
+        "n": 7,
+        "title": {
+          "ko": "인천 도착",
+          "en": "Arrive Incheon"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "인천국제공항 도착 · 입국 수속 후 해산",
+              "en": "Arrive Incheon International Airport · immigration · tour ends"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "기내식",
+            "en": "In-flight"
+          },
+          "l": "",
+          "d": ""
+        },
+        "stay": null,
+        "move": ""
+      }
+    ],
+    "meals": {
+      "note": {
+        "ko": "선상 기본 레스토랑의 조식·중식·석식을 포함합니다. 기항지 관광 일정에 따라 일부 식사는 현지식으로 대체될 수 있고, 음료·주류·유료 레스토랑은 별도입니다.",
+        "en": "Breakfast, lunch and dinner in the main dining rooms aboard are included. Some meals may be local on excursion days; drinks, alcohol and speciality restaurants are extra."
+      },
+      "special": []
+    },
+    "points": [
+      {
+        "ko": "로얄캐리비안 네비게이터 14만톤 크루즈",
+        "en": "Royal Caribbean Navigator of the Seas 140,000 GT cruise"
+      },
+      {
+        "ko": "싱가포르 · 쿠알라룸푸르 · 페낭 · 싱가포르 기항",
+        "en": "Calls at Singapore · Kuala Lumpur · Penang · Singapore"
+      },
+      {
+        "ko": "전 일정 기항지 관광 포함",
+        "en": "Shore excursions included throughout"
+      },
+      {
+        "ko": "싱가포르항공(SQ, 예정) 항공",
+        "en": "Singapore Airlines (SQ, planned) flights"
+      }
+    ],
+    "notes": [
+      {
+        "ko": "기항 순서와 해상일은 선사 사정과 기상에 따라 달라질 수 있습니다.",
+        "en": "Port order and sea days may change with the cruise line and weather."
+      },
+      {
+        "ko": "여권 유효기간은 출발일 기준 6개월 이상 남아 있어야 하며, 국가별 비자·입국 조건은 예약 시 확인해 드립니다.",
+        "en": "Your passport must be valid for at least 6 months beyond departure; visa and entry rules are confirmed at booking."
+      },
+      {
+        "ko": "선실 등급별 요금과 잔여 객실은 출항일·선사 사정에 따라 달라집니다. 최소 출발 인원과 취소·변경 규정은 예약 시 안내드립니다.",
+        "en": "Rates and availability vary by cabin grade, departure and cruise line; minimum numbers and cancellation terms are advised at booking."
+      },
+      {
+        "ko": "선박 Tax(항만세)는 상품가에 포함되지 않습니다.",
+        "en": "Port taxes are not included in the price."
+      }
+    ],
+    "hotelNote": {
+      "ko": "선실 등급·위치는 선사 배정에 따라 달라질 수 있으며, 확정 선실은 출발 전 안내드립니다. 선박 사정에 따라 동급 선박·선실로 변경될 수 있습니다.",
+      "en": "Cabin grade and location are assigned by the cruise line and confirmed before departure; the ship or cabin may be changed to an equivalent category."
+    }
+  },
+  'MTA-CR-SG7E': {
+    "hotelGrade": {
+      "ko": "로얄캐리비안 네비게이터 선상 5박",
+      "en": "Royal Caribbean Navigator of the Seas · 5 nights aboard"
+    },
+    "hotels": [
+      {
+        "name": {
+          "ko": "로얄캐리비안 네비게이터 (Royal Caribbean Navigator of the Seas)",
+          "en": "Royal Caribbean Navigator of the Seas"
+        },
+        "grade": {
+          "ko": "14만톤",
+          "en": "140,000 GT"
+        },
+        "area": {
+          "ko": "싱가포르 승선 · 선상 5박",
+          "en": "Embark Singapore · 5 nights aboard"
+        },
+        "room": {
+          "ko": "내측 · 발코니 · 2인 1실",
+          "en": "Inside · Balcony · twin sharing"
+        },
+        "amen": [
+          {
+            "ko": "전 일정 기항지 관광 포함",
+            "en": "Shore excursions included"
+          },
+          {
+            "ko": "선박 Tax 출항일별 상이",
+            "en": "Port taxes varies by departure"
+          },
+          {
+            "ko": "선내 팁 포함",
+            "en": "Gratuities included"
+          },
+          {
+            "ko": "선상 조·중·석 식사",
+            "en": "Breakfast, lunch and dinner aboard"
+          }
+        ],
+        "nights": 5,
+        "note": ""
+      }
+    ],
+    "days": [
+      {
+        "n": 1,
+        "title": {
+          "ko": "인천 → 싱가포르 · 로얄캐리비안 네비게이터 탑승",
+          "en": "Incheon → Singapore · board Royal Caribbean Navigator of the Seas"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "인천국제공항 출발 · 싱가포르항공(SQ, 예정) 편",
+              "en": "Depart Incheon International Airport on Singapore Airlines (SQ, planned)"
+            }
+          },
+          {
+            "t": "",
+            "text": {
+              "ko": "싱가포르 도착 · 로얄캐리비안 네비게이터 탑승 수속 · 출항",
+              "en": "Arrive Singapore · check in for Royal Caribbean Navigator of the Seas · sets sail"
+            }
+          }
+        ],
+        "meals": {
+          "b": "",
+          "l": "",
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (로얄캐리비안 네비게이터)",
+            "en": "Abroad Royal Caribbean Navigator of the Seas"
+          },
+          "grade": {
+            "ko": "14만톤",
+            "en": "140,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 2,
+        "title": {
+          "ko": "해상 — 종일 항해",
+          "en": "At sea"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "선내 시설·공연·식사 등 자유 일정",
+              "en": "Free time aboard — dining, pools, shows"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (로얄캐리비안 네비게이터)",
+            "en": "Abroad Royal Caribbean Navigator of the Seas"
+          },
+          "grade": {
+            "ko": "14만톤",
+            "en": "140,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 3,
+        "title": {
+          "ko": "호치민 기항",
+          "en": "Call at Ho Chi Minh City"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "호치민 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Ho Chi Minh City · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (로얄캐리비안 네비게이터)",
+            "en": "Abroad Royal Caribbean Navigator of the Seas"
+          },
+          "grade": {
+            "ko": "14만톤",
+            "en": "140,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 4,
+        "title": {
+          "ko": "호치민 (선상 체류)",
+          "en": "Ho Chi Minh City (overnight in port)"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "호치민 기항 · 선상 체류 · 자유 관광",
+              "en": "At Ho Chi Minh City · overnight aboard · free time ashore"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (로얄캐리비안 네비게이터)",
+            "en": "Abroad Royal Caribbean Navigator of the Seas"
+          },
+          "grade": {
+            "ko": "14만톤",
+            "en": "140,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 5,
+        "title": {
+          "ko": "해상 — 종일 항해",
+          "en": "At sea"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "선내 시설·공연·식사 등 자유 일정",
+              "en": "Free time aboard — dining, pools, shows"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (로얄캐리비안 네비게이터)",
+            "en": "Abroad Royal Caribbean Navigator of the Seas"
+          },
+          "grade": {
+            "ko": "14만톤",
+            "en": "140,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 6,
+        "title": {
+          "ko": "싱가포르 하선 · 인천 출발",
+          "en": "Disembark Singapore · fly home"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "로얄캐리비안 네비게이터 하선 · 공항으로 이동",
+              "en": "Disembark Royal Caribbean Navigator of the Seas · transfer to the airport"
+            }
+          },
+          {
+            "t": "",
+            "text": {
+              "ko": "싱가포르항공(SQ, 예정) 편 출발 (기내 1박)",
+              "en": "Depart on Singapore Airlines (SQ, planned) (overnight flight)"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "현지",
+            "en": "Local"
+          },
+          "d": {
+            "ko": "기내식",
+            "en": "In-flight"
+          }
+        },
+        "stay": null,
+        "move": ""
+      },
+      {
+        "n": 7,
+        "title": {
+          "ko": "인천 도착",
+          "en": "Arrive Incheon"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "인천국제공항 도착 · 입국 수속 후 해산",
+              "en": "Arrive Incheon International Airport · immigration · tour ends"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "기내식",
+            "en": "In-flight"
+          },
+          "l": "",
+          "d": ""
+        },
+        "stay": null,
+        "move": ""
+      }
+    ],
+    "meals": {
+      "note": {
+        "ko": "선상 기본 레스토랑의 조식·중식·석식을 포함합니다. 기항지 관광 일정에 따라 일부 식사는 현지식으로 대체될 수 있고, 음료·주류·유료 레스토랑은 별도입니다.",
+        "en": "Breakfast, lunch and dinner in the main dining rooms aboard are included. Some meals may be local on excursion days; drinks, alcohol and speciality restaurants are extra."
+      },
+      "special": []
+    },
+    "points": [
+      {
+        "ko": "로얄캐리비안 네비게이터 14만톤 크루즈",
+        "en": "Royal Caribbean Navigator of the Seas 140,000 GT cruise"
+      },
+      {
+        "ko": "싱가포르 · 호치민 · 싱가포르 기항",
+        "en": "Calls at Singapore · Ho Chi Minh City · Singapore"
+      },
+      {
+        "ko": "전 일정 기항지 관광 포함",
+        "en": "Shore excursions included throughout"
+      },
+      {
+        "ko": "싱가포르항공(SQ, 예정) 항공",
+        "en": "Singapore Airlines (SQ, planned) flights"
+      }
+    ],
+    "notes": [
+      {
+        "ko": "기항 순서와 해상일은 선사 사정과 기상에 따라 달라질 수 있습니다.",
+        "en": "Port order and sea days may change with the cruise line and weather."
+      },
+      {
+        "ko": "여권 유효기간은 출발일 기준 6개월 이상 남아 있어야 하며, 국가별 비자·입국 조건은 예약 시 확인해 드립니다.",
+        "en": "Your passport must be valid for at least 6 months beyond departure; visa and entry rules are confirmed at booking."
+      },
+      {
+        "ko": "선실 등급별 요금과 잔여 객실은 출항일·선사 사정에 따라 달라집니다. 최소 출발 인원과 취소·변경 규정은 예약 시 안내드립니다.",
+        "en": "Rates and availability vary by cabin grade, departure and cruise line; minimum numbers and cancellation terms are advised at booking."
+      },
+      {
+        "ko": "선박 Tax(항만세) 포함 여부는 출항일·선실에 따라 다릅니다.",
+        "en": "Whether port taxes are included varies by departure and cabin."
+      }
+    ],
+    "hotelNote": {
+      "ko": "선실 등급·위치는 선사 배정에 따라 달라질 수 있으며, 확정 선실은 출발 전 안내드립니다. 선박 사정에 따라 동급 선박·선실로 변경될 수 있습니다.",
+      "en": "Cabin grade and location are assigned by the cruise line and confirmed before departure; the ship or cabin may be changed to an equivalent category."
+    }
+  },
+  'MTA-CR-SG8': {
+    "hotelGrade": {
+      "ko": "로얄캐리비안 네비게이터 선상 6박",
+      "en": "Royal Caribbean Navigator of the Seas · 6 nights aboard"
+    },
+    "hotels": [
+      {
+        "name": {
+          "ko": "로얄캐리비안 네비게이터 (Royal Caribbean Navigator of the Seas)",
+          "en": "Royal Caribbean Navigator of the Seas"
+        },
+        "grade": {
+          "ko": "14만톤",
+          "en": "140,000 GT"
+        },
+        "area": {
+          "ko": "싱가포르 승선 · 선상 6박",
+          "en": "Embark Singapore · 6 nights aboard"
+        },
+        "room": {
+          "ko": "내측 · 발코니 · 2인 1실",
+          "en": "Inside · Balcony · twin sharing"
+        },
+        "amen": [
+          {
+            "ko": "전 일정 기항지 관광 포함",
+            "en": "Shore excursions included"
+          },
+          {
+            "ko": "선박 Tax 포함",
+            "en": "Port taxes included"
+          },
+          {
+            "ko": "선내 팁 포함",
+            "en": "Gratuities included"
+          },
+          {
+            "ko": "선상 조·중·석 식사",
+            "en": "Breakfast, lunch and dinner aboard"
+          }
+        ],
+        "nights": 6,
+        "note": ""
+      }
+    ],
+    "days": [
+      {
+        "n": 1,
+        "title": {
+          "ko": "인천 → 싱가포르 · 로얄캐리비안 네비게이터 탑승",
+          "en": "Incheon → Singapore · board Royal Caribbean Navigator of the Seas"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "인천국제공항 출발 · 싱가포르항공(SQ, 예정) 편",
+              "en": "Depart Incheon International Airport on Singapore Airlines (SQ, planned)"
+            }
+          },
+          {
+            "t": "",
+            "text": {
+              "ko": "싱가포르 도착 · 로얄캐리비안 네비게이터 탑승 수속 · 출항",
+              "en": "Arrive Singapore · check in for Royal Caribbean Navigator of the Seas · sets sail"
+            }
+          }
+        ],
+        "meals": {
+          "b": "",
+          "l": "",
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (로얄캐리비안 네비게이터)",
+            "en": "Abroad Royal Caribbean Navigator of the Seas"
+          },
+          "grade": {
+            "ko": "14만톤",
+            "en": "140,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 2,
+        "title": {
+          "ko": "페낭 기항",
+          "en": "Call at Penang"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "페낭 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Penang · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (로얄캐리비안 네비게이터)",
+            "en": "Abroad Royal Caribbean Navigator of the Seas"
+          },
+          "grade": {
+            "ko": "14만톤",
+            "en": "140,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 3,
+        "title": {
+          "ko": "푸켓 기항",
+          "en": "Call at Phuket"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "푸켓 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Phuket · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (로얄캐리비안 네비게이터)",
+            "en": "Abroad Royal Caribbean Navigator of the Seas"
+          },
+          "grade": {
+            "ko": "14만톤",
+            "en": "140,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 4,
+        "title": {
+          "ko": "푸켓 (선상 체류)",
+          "en": "Phuket (overnight in port)"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "푸켓 기항 · 선상 체류 · 자유 관광",
+              "en": "At Phuket · overnight aboard · free time ashore"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (로얄캐리비안 네비게이터)",
+            "en": "Abroad Royal Caribbean Navigator of the Seas"
+          },
+          "grade": {
+            "ko": "14만톤",
+            "en": "140,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 5,
+        "title": {
+          "ko": "해상 — 종일 항해",
+          "en": "At sea"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "선내 시설·공연·식사 등 자유 일정",
+              "en": "Free time aboard — dining, pools, shows"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (로얄캐리비안 네비게이터)",
+            "en": "Abroad Royal Caribbean Navigator of the Seas"
+          },
+          "grade": {
+            "ko": "14만톤",
+            "en": "140,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 6,
+        "title": {
+          "ko": "해상 — 종일 항해",
+          "en": "At sea"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "선내 시설·공연·식사 등 자유 일정",
+              "en": "Free time aboard — dining, pools, shows"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (로얄캐리비안 네비게이터)",
+            "en": "Abroad Royal Caribbean Navigator of the Seas"
+          },
+          "grade": {
+            "ko": "14만톤",
+            "en": "140,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 7,
+        "title": {
+          "ko": "싱가포르 하선 · 인천 출발",
+          "en": "Disembark Singapore · fly home"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "로얄캐리비안 네비게이터 하선 · 공항으로 이동",
+              "en": "Disembark Royal Caribbean Navigator of the Seas · transfer to the airport"
+            }
+          },
+          {
+            "t": "",
+            "text": {
+              "ko": "싱가포르항공(SQ, 예정) 편 출발 (기내 1박)",
+              "en": "Depart on Singapore Airlines (SQ, planned) (overnight flight)"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "현지",
+            "en": "Local"
+          },
+          "d": {
+            "ko": "기내식",
+            "en": "In-flight"
+          }
+        },
+        "stay": null,
+        "move": ""
+      },
+      {
+        "n": 8,
+        "title": {
+          "ko": "인천 도착",
+          "en": "Arrive Incheon"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "인천국제공항 도착 · 입국 수속 후 해산",
+              "en": "Arrive Incheon International Airport · immigration · tour ends"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "기내식",
+            "en": "In-flight"
+          },
+          "l": "",
+          "d": ""
+        },
+        "stay": null,
+        "move": ""
+      }
+    ],
+    "meals": {
+      "note": {
+        "ko": "선상 기본 레스토랑의 조식·중식·석식을 포함합니다. 기항지 관광 일정에 따라 일부 식사는 현지식으로 대체될 수 있고, 음료·주류·유료 레스토랑은 별도입니다.",
+        "en": "Breakfast, lunch and dinner in the main dining rooms aboard are included. Some meals may be local on excursion days; drinks, alcohol and speciality restaurants are extra."
+      },
+      "special": []
+    },
+    "points": [
+      {
+        "ko": "로얄캐리비안 네비게이터 14만톤 크루즈",
+        "en": "Royal Caribbean Navigator of the Seas 140,000 GT cruise"
+      },
+      {
+        "ko": "싱가포르 · 페낭 · 푸켓 · 싱가포르 기항",
+        "en": "Calls at Singapore · Penang · Phuket · Singapore"
+      },
+      {
+        "ko": "전 일정 기항지 관광 포함",
+        "en": "Shore excursions included throughout"
+      },
+      {
+        "ko": "싱가포르항공(SQ, 예정) 항공",
+        "en": "Singapore Airlines (SQ, planned) flights"
+      }
+    ],
+    "notes": [
+      {
+        "ko": "기항 순서와 해상일은 선사 사정과 기상에 따라 달라질 수 있습니다.",
+        "en": "Port order and sea days may change with the cruise line and weather."
+      },
+      {
+        "ko": "여권 유효기간은 출발일 기준 6개월 이상 남아 있어야 하며, 국가별 비자·입국 조건은 예약 시 확인해 드립니다.",
+        "en": "Your passport must be valid for at least 6 months beyond departure; visa and entry rules are confirmed at booking."
+      },
+      {
+        "ko": "선실 등급별 요금과 잔여 객실은 출항일·선사 사정에 따라 달라집니다. 최소 출발 인원과 취소·변경 규정은 예약 시 안내드립니다.",
+        "en": "Rates and availability vary by cabin grade, departure and cruise line; minimum numbers and cancellation terms are advised at booking."
+      }
+    ],
+    "hotelNote": {
+      "ko": "선실 등급·위치는 선사 배정에 따라 달라질 수 있으며, 확정 선실은 출발 전 안내드립니다. 선박 사정에 따라 동급 선박·선실로 변경될 수 있습니다.",
+      "en": "Cabin grade and location are assigned by the cruise line and confirmed before departure; the ship or cabin may be changed to an equivalent category."
+    }
+  },
+  'MTA-CR-GENTING': {
+    "hotelGrade": {
+      "ko": "겐팅 드림 선상 4박",
+      "en": "Genting Dream · 4 nights aboard"
+    },
+    "hotels": [
+      {
+        "name": {
+          "ko": "겐팅 드림 (Genting Dream)",
+          "en": "Genting Dream"
+        },
+        "grade": {
+          "ko": "15만톤",
+          "en": "150,000 GT"
+        },
+        "area": {
+          "ko": "싱가포르 승선 · 선상 4박",
+          "en": "Embark Singapore · 4 nights aboard"
+        },
+        "room": {
+          "ko": "발코니 · 2인 1실",
+          "en": "Balcony · twin sharing"
+        },
+        "amen": [
+          {
+            "ko": "전 일정 기항지 관광 포함",
+            "en": "Shore excursions included"
+          },
+          {
+            "ko": "선박 Tax 포함",
+            "en": "Port taxes included"
+          },
+          {
+            "ko": "선내 팁 불포함",
+            "en": "Gratuities not included"
+          },
+          {
+            "ko": "선상 조·중·석 식사",
+            "en": "Breakfast, lunch and dinner aboard"
+          }
+        ],
+        "nights": 4,
+        "note": ""
+      }
+    ],
+    "days": [
+      {
+        "n": 1,
+        "title": {
+          "ko": "인천 → 싱가포르 · 겐팅 드림 탑승",
+          "en": "Incheon → Singapore · board Genting Dream"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "인천국제공항 출발 · 제주항공(7C) 편",
+              "en": "Depart Incheon International Airport on Jeju Air (7C)"
+            }
+          },
+          {
+            "t": "",
+            "text": {
+              "ko": "싱가포르 도착 · 겐팅 드림 탑승 수속 · 출항",
+              "en": "Arrive Singapore · check in for Genting Dream · sets sail"
+            }
+          }
+        ],
+        "meals": {
+          "b": "",
+          "l": "",
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (겐팅 드림)",
+            "en": "Abroad Genting Dream"
+          },
+          "grade": {
+            "ko": "15만톤",
+            "en": "150,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 2,
+        "title": {
+          "ko": "태국 기항",
+          "en": "Call at Thailand"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "태국 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Thailand · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (겐팅 드림)",
+            "en": "Abroad Genting Dream"
+          },
+          "grade": {
+            "ko": "15만톤",
+            "en": "150,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 3,
+        "title": {
+          "ko": "해상 — 종일 항해",
+          "en": "At sea"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "선내 시설·공연·식사 등 자유 일정",
+              "en": "Free time aboard — dining, pools, shows"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (겐팅 드림)",
+            "en": "Abroad Genting Dream"
+          },
+          "grade": {
+            "ko": "15만톤",
+            "en": "150,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 4,
+        "title": {
+          "ko": "해상 — 종일 항해",
+          "en": "At sea"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "선내 시설·공연·식사 등 자유 일정",
+              "en": "Free time aboard — dining, pools, shows"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (겐팅 드림)",
+            "en": "Abroad Genting Dream"
+          },
+          "grade": {
+            "ko": "15만톤",
+            "en": "150,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 5,
+        "title": {
+          "ko": "싱가포르 하선 · 인천 출발",
+          "en": "Disembark Singapore · fly home"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "겐팅 드림 하선 · 공항으로 이동",
+              "en": "Disembark Genting Dream · transfer to the airport"
+            }
+          },
+          {
+            "t": "",
+            "text": {
+              "ko": "제주항공(7C) 편 출발 (기내 1박)",
+              "en": "Depart on Jeju Air (7C) (overnight flight)"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "현지",
+            "en": "Local"
+          },
+          "d": {
+            "ko": "기내식",
+            "en": "In-flight"
+          }
+        },
+        "stay": null,
+        "move": ""
+      },
+      {
+        "n": 6,
+        "title": {
+          "ko": "인천 도착",
+          "en": "Arrive Incheon"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "인천국제공항 도착 · 입국 수속 후 해산",
+              "en": "Arrive Incheon International Airport · immigration · tour ends"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "기내식",
+            "en": "In-flight"
+          },
+          "l": "",
+          "d": ""
+        },
+        "stay": null,
+        "move": ""
+      }
+    ],
+    "meals": {
+      "note": {
+        "ko": "선상 기본 레스토랑의 조식·중식·석식을 포함합니다. 기항지 관광 일정에 따라 일부 식사는 현지식으로 대체될 수 있고, 음료·주류·유료 레스토랑은 별도입니다.",
+        "en": "Breakfast, lunch and dinner in the main dining rooms aboard are included. Some meals may be local on excursion days; drinks, alcohol and speciality restaurants are extra."
+      },
+      "special": []
+    },
+    "points": [
+      {
+        "ko": "겐팅 드림 15만톤 크루즈",
+        "en": "Genting Dream 150,000 GT cruise"
+      },
+      {
+        "ko": "싱가포르 · 태국 · 싱가포르 기항",
+        "en": "Calls at Singapore · Thailand · Singapore"
+      },
+      {
+        "ko": "전 일정 기항지 관광 포함",
+        "en": "Shore excursions included throughout"
+      },
+      {
+        "ko": "제주항공(7C) 항공",
+        "en": "Jeju Air (7C) flights"
+      }
+    ],
+    "notes": [
+      {
+        "ko": "기항 순서와 해상일은 선사 사정과 기상에 따라 달라질 수 있습니다.",
+        "en": "Port order and sea days may change with the cruise line and weather."
+      },
+      {
+        "ko": "여권 유효기간은 출발일 기준 6개월 이상 남아 있어야 하며, 국가별 비자·입국 조건은 예약 시 확인해 드립니다.",
+        "en": "Your passport must be valid for at least 6 months beyond departure; visa and entry rules are confirmed at booking."
+      },
+      {
+        "ko": "선실 등급별 요금과 잔여 객실은 출항일·선사 사정에 따라 달라집니다. 최소 출발 인원과 취소·변경 규정은 예약 시 안내드립니다.",
+        "en": "Rates and availability vary by cabin grade, departure and cruise line; minimum numbers and cancellation terms are advised at booking."
+      },
+      {
+        "ko": "선내 팁은 상품가에 포함되지 않습니다.",
+        "en": "Onboard gratuities are not included in the price."
+      }
+    ],
+    "hotelNote": {
+      "ko": "선실 등급·위치는 선사 배정에 따라 달라질 수 있으며, 확정 선실은 출발 전 안내드립니다. 선박 사정에 따라 동급 선박·선실로 변경될 수 있습니다.",
+      "en": "Cabin grade and location are assigned by the cruise line and confirmed before departure; the ship or cabin may be changed to an equivalent category."
+    }
+  },
+  'MTA-CR-DISNEY': {
+    "hotelGrade": {
+      "ko": "디즈니 어드벤처 선상 4박",
+      "en": "Disney Adventure · 4 nights aboard"
+    },
+    "hotels": [
+      {
+        "name": {
+          "ko": "디즈니 어드벤처 (Disney Adventure)",
+          "en": "Disney Adventure"
+        },
+        "grade": {
+          "ko": "21만톤",
+          "en": "210,000 GT"
+        },
+        "area": {
+          "ko": "싱가포르 승선 · 선상 4박",
+          "en": "Embark Singapore · 4 nights aboard"
+        },
+        "room": {
+          "ko": "내측 · 2인 1실",
+          "en": "Inside · twin sharing"
+        },
+        "amen": [
+          {
+            "ko": "전 일정 기항지 관광 포함",
+            "en": "Shore excursions included"
+          },
+          {
+            "ko": "선박 Tax 불포함",
+            "en": "Port taxes not included"
+          },
+          {
+            "ko": "선내 팁 불포함",
+            "en": "Gratuities not included"
+          },
+          {
+            "ko": "선상 조·중·석 식사",
+            "en": "Breakfast, lunch and dinner aboard"
+          }
+        ],
+        "nights": 4,
+        "note": ""
+      }
+    ],
+    "days": [
+      {
+        "n": 1,
+        "title": {
+          "ko": "인천 → 싱가포르 · 디즈니 어드벤처 탑승",
+          "en": "Incheon → Singapore · board Disney Adventure"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "인천국제공항 출발 · 싱가포르항공(SQ, 예정) 편",
+              "en": "Depart Incheon International Airport on Singapore Airlines (SQ, planned)"
+            }
+          },
+          {
+            "t": "",
+            "text": {
+              "ko": "싱가포르 도착 · 크루즈 탑승 수속 · 출항",
+              "en": "Arrive Singapore · check in for the cruise · sets sail"
+            }
+          }
+        ],
+        "meals": {
+          "b": "",
+          "l": "",
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (디즈니 어드벤처)",
+            "en": "Abroad Disney Adventure"
+          },
+          "grade": {
+            "ko": "21만톤",
+            "en": "210,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 2,
+        "title": {
+          "ko": "해상 — 종일 항해",
+          "en": "At sea"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "선내 시설·공연·식사 등 자유 일정",
+              "en": "Free time aboard — dining, pools, shows"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (디즈니 어드벤처)",
+            "en": "Abroad Disney Adventure"
+          },
+          "grade": {
+            "ko": "21만톤",
+            "en": "210,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 3,
+        "title": {
+          "ko": "해상 — 종일 항해",
+          "en": "At sea"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "선내 시설·공연·식사 등 자유 일정",
+              "en": "Free time aboard — dining, pools, shows"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (디즈니 어드벤처)",
+            "en": "Abroad Disney Adventure"
+          },
+          "grade": {
+            "ko": "21만톤",
+            "en": "210,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 4,
+        "title": {
+          "ko": "해상 — 종일 항해",
+          "en": "At sea"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "선내 시설·공연·식사 등 자유 일정",
+              "en": "Free time aboard — dining, pools, shows"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (디즈니 어드벤처)",
+            "en": "Abroad Disney Adventure"
+          },
+          "grade": {
+            "ko": "21만톤",
+            "en": "210,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 5,
+        "title": {
+          "ko": "싱가포르 하선 · 인천 출발",
+          "en": "Disembark Singapore · fly home"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "디즈니 어드벤처 하선 · 공항으로 이동",
+              "en": "Disembark Disney Adventure · transfer to the airport"
+            }
+          },
+          {
+            "t": "",
+            "text": {
+              "ko": "싱가포르항공(SQ, 예정) 편 출발 (기내 1박)",
+              "en": "Depart on Singapore Airlines (SQ, planned) (overnight flight)"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "현지",
+            "en": "Local"
+          },
+          "d": {
+            "ko": "기내식",
+            "en": "In-flight"
+          }
+        },
+        "stay": null,
+        "move": ""
+      },
+      {
+        "n": 6,
+        "title": {
+          "ko": "인천 도착",
+          "en": "Arrive Incheon"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "인천국제공항 도착 · 입국 수속 후 해산",
+              "en": "Arrive Incheon International Airport · immigration · tour ends"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "기내식",
+            "en": "In-flight"
+          },
+          "l": "",
+          "d": ""
+        },
+        "stay": null,
+        "move": ""
+      }
+    ],
+    "meals": {
+      "note": {
+        "ko": "선상 기본 레스토랑의 조식·중식·석식을 포함합니다. 기항지 관광 일정에 따라 일부 식사는 현지식으로 대체될 수 있고, 음료·주류·유료 레스토랑은 별도입니다.",
+        "en": "Breakfast, lunch and dinner in the main dining rooms aboard are included. Some meals may be local on excursion days; drinks, alcohol and speciality restaurants are extra."
+      },
+      "special": []
+    },
+    "points": [
+      {
+        "ko": "디즈니 어드벤처 21만톤 크루즈",
+        "en": "Disney Adventure 210,000 GT cruise"
+      },
+      {
+        "ko": "싱가포르 출항",
+        "en": "Departing Singapore"
+      },
+      {
+        "ko": "전 일정 기항지 관광 포함",
+        "en": "Shore excursions included throughout"
+      },
+      {
+        "ko": "싱가포르항공(SQ, 예정) 항공",
+        "en": "Singapore Airlines (SQ, planned) flights"
+      }
+    ],
+    "notes": [
+      {
+        "ko": "기항 순서와 해상일은 선사 사정과 기상에 따라 달라질 수 있습니다.",
+        "en": "Port order and sea days may change with the cruise line and weather."
+      },
+      {
+        "ko": "여권 유효기간은 출발일 기준 6개월 이상 남아 있어야 하며, 국가별 비자·입국 조건은 예약 시 확인해 드립니다.",
+        "en": "Your passport must be valid for at least 6 months beyond departure; visa and entry rules are confirmed at booking."
+      },
+      {
+        "ko": "선실 등급별 요금과 잔여 객실은 출항일·선사 사정에 따라 달라집니다. 최소 출발 인원과 취소·변경 규정은 예약 시 안내드립니다.",
+        "en": "Rates and availability vary by cabin grade, departure and cruise line; minimum numbers and cancellation terms are advised at booking."
+      },
+      {
+        "ko": "선박 Tax(항만세)는 상품가에 포함되지 않습니다.",
+        "en": "Port taxes are not included in the price."
+      },
+      {
+        "ko": "선내 팁은 상품가에 포함되지 않습니다.",
+        "en": "Onboard gratuities are not included in the price."
+      },
+      {
+        "ko": "기항지는 선사 일정 확정 시 안내드립니다.",
+        "en": "Ports of call are advised once the cruise line publishes the schedule."
+      }
+    ],
+    "hotelNote": {
+      "ko": "선실 등급·위치는 선사 배정에 따라 달라질 수 있으며, 확정 선실은 출발 전 안내드립니다. 선박 사정에 따라 동급 선박·선실로 변경될 수 있습니다.",
+      "en": "Cabin grade and location are assigned by the cruise line and confirmed before departure; the ship or cabin may be changed to an equivalent category."
+    }
+  },
+  'MTA-CR-BELL5': {
+    "hotelGrade": {
+      "ko": "MSC 벨리시마 선상 4박",
+      "en": "MSC Bellissima · 4 nights aboard"
+    },
+    "hotels": [
+      {
+        "name": {
+          "ko": "MSC 벨리시마 (MSC Bellissima)",
+          "en": "MSC Bellissima"
+        },
+        "grade": {
+          "ko": "17만톤",
+          "en": "170,000 GT"
+        },
+        "area": {
+          "ko": "도쿄 승선 · 선상 4박",
+          "en": "Embark Tokyo · 4 nights aboard"
+        },
+        "room": {
+          "ko": "내측 · 발코니 · 2인 1실",
+          "en": "Inside · Balcony · twin sharing"
+        },
+        "amen": [
+          {
+            "ko": "전 일정 기항지 관광 포함",
+            "en": "Shore excursions included"
+          },
+          {
+            "ko": "선박 Tax 포함",
+            "en": "Port taxes included"
+          },
+          {
+            "ko": "선내 팁 불포함",
+            "en": "Gratuities not included"
+          },
+          {
+            "ko": "선상 조·중·석 식사",
+            "en": "Breakfast, lunch and dinner aboard"
+          }
+        ],
+        "nights": 4,
+        "note": ""
+      }
+    ],
+    "days": [
+      {
+        "n": 1,
+        "title": {
+          "ko": "인천 → 도쿄 · MSC 벨리시마 탑승",
+          "en": "Incheon → Tokyo · board MSC Bellissima"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "인천국제공항 출발 · 아시아나항공(OZ) 편",
+              "en": "Depart Incheon International Airport on Asiana Airlines (OZ)"
+            }
+          },
+          {
+            "t": "",
+            "text": {
+              "ko": "도쿄 도착 · MSC 벨리시마 탑승 수속 · 출항",
+              "en": "Arrive Tokyo · check in for MSC Bellissima · sets sail"
+            }
+          }
+        ],
+        "meals": {
+          "b": "",
+          "l": "",
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 벨리시마)",
+            "en": "Abroad MSC Bellissima"
+          },
+          "grade": {
+            "ko": "17만톤",
+            "en": "170,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 2,
+        "title": {
+          "ko": "해상 — 종일 항해",
+          "en": "At sea"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "선내 시설·공연·식사 등 자유 일정",
+              "en": "Free time aboard — dining, pools, shows"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 벨리시마)",
+            "en": "Abroad MSC Bellissima"
+          },
+          "grade": {
+            "ko": "17만톤",
+            "en": "170,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 3,
+        "title": {
+          "ko": "가고시마 기항",
+          "en": "Call at Kagoshima"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "가고시마 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Kagoshima · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 벨리시마)",
+            "en": "Abroad MSC Bellissima"
+          },
+          "grade": {
+            "ko": "17만톤",
+            "en": "170,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 4,
+        "title": {
+          "ko": "해상 — 종일 항해",
+          "en": "At sea"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "선내 시설·공연·식사 등 자유 일정",
+              "en": "Free time aboard — dining, pools, shows"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 벨리시마)",
+            "en": "Abroad MSC Bellissima"
+          },
+          "grade": {
+            "ko": "17만톤",
+            "en": "170,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 5,
+        "title": {
+          "ko": "인천 도착 · 하선",
+          "en": "Arrive Incheon · disembark"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "인천항 도착 · 하선 · 입국 수속 후 해산",
+              "en": "Arrive Incheon port · disembark · immigration · tour ends"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": "",
+          "d": ""
+        },
+        "stay": null,
+        "move": ""
+      }
+    ],
+    "meals": {
+      "note": {
+        "ko": "선상 기본 레스토랑의 조식·중식·석식을 포함합니다. 기항지 관광 일정에 따라 일부 식사는 현지식으로 대체될 수 있고, 음료·주류·유료 레스토랑은 별도입니다.",
+        "en": "Breakfast, lunch and dinner in the main dining rooms aboard are included. Some meals may be local on excursion days; drinks, alcohol and speciality restaurants are extra."
+      },
+      "special": []
+    },
+    "points": [
+      {
+        "ko": "MSC 벨리시마 17만톤 크루즈",
+        "en": "MSC Bellissima 170,000 GT cruise"
+      },
+      {
+        "ko": "도쿄 · 가고시마 · 인천 기항",
+        "en": "Calls at Tokyo · Kagoshima · Incheon"
+      },
+      {
+        "ko": "전 일정 기항지 관광 포함",
+        "en": "Shore excursions included throughout"
+      },
+      {
+        "ko": "아시아나항공(OZ) 편도 항공",
+        "en": "Asiana Airlines (OZ) one-way"
+      }
+    ],
+    "notes": [
+      {
+        "ko": "기항 순서와 해상일은 선사 사정과 기상에 따라 달라질 수 있습니다.",
+        "en": "Port order and sea days may change with the cruise line and weather."
+      },
+      {
+        "ko": "여권 유효기간은 출발일 기준 6개월 이상 남아 있어야 하며, 국가별 비자·입국 조건은 예약 시 확인해 드립니다.",
+        "en": "Your passport must be valid for at least 6 months beyond departure; visa and entry rules are confirmed at booking."
+      },
+      {
+        "ko": "선실 등급별 요금과 잔여 객실은 출항일·선사 사정에 따라 달라집니다. 최소 출발 인원과 취소·변경 규정은 예약 시 안내드립니다.",
+        "en": "Rates and availability vary by cabin grade, departure and cruise line; minimum numbers and cancellation terms are advised at booking."
+      },
+      {
+        "ko": "선내 팁은 상품가에 포함되지 않습니다.",
+        "en": "Onboard gratuities are not included in the price."
+      }
+    ],
+    "hotelNote": {
+      "ko": "선실 등급·위치는 선사 배정에 따라 달라질 수 있으며, 확정 선실은 출발 전 안내드립니다. 선박 사정에 따라 동급 선박·선실로 변경될 수 있습니다.",
+      "en": "Cabin grade and location are assigned by the cruise line and confirmed before departure; the ship or cabin may be changed to an equivalent category."
+    }
+  },
+  'MTA-CR-KR-BELL5': {
+    "hotelGrade": {
+      "ko": "MSC 벨리시마 선상 4박",
+      "en": "MSC Bellissima · 4 nights aboard"
+    },
+    "hotels": [
+      {
+        "name": {
+          "ko": "MSC 벨리시마 (MSC Bellissima)",
+          "en": "MSC Bellissima"
+        },
+        "grade": {
+          "ko": "17만톤",
+          "en": "170,000 GT"
+        },
+        "area": {
+          "ko": "부산 출도착 · 선상 4박",
+          "en": "Round trip from Busan · 4 nights aboard"
+        },
+        "room": {
+          "ko": "발코니 · 2인 1실",
+          "en": "Balcony · twin sharing"
+        },
+        "amen": [
+          {
+            "ko": "전 일정 기항지 관광 포함",
+            "en": "Shore excursions included"
+          },
+          {
+            "ko": "선박 Tax 포함",
+            "en": "Port taxes included"
+          },
+          {
+            "ko": "선내 팁 불포함",
+            "en": "Gratuities not included"
+          },
+          {
+            "ko": "선상 조·중·석 식사",
+            "en": "Breakfast, lunch and dinner aboard"
+          }
+        ],
+        "nights": 4,
+        "note": ""
+      }
+    ],
+    "days": [
+      {
+        "n": 1,
+        "title": {
+          "ko": "부산 출항 · MSC 벨리시마 탑승",
+          "en": "Depart Busan · board MSC Bellissima"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "부산 국제여객터미널 집합 · 승선 수속",
+              "en": "Meet at Busan international passenger terminal · boarding"
+            }
+          },
+          {
+            "t": "",
+            "text": {
+              "ko": "크루즈 출항 · 선상 석식",
+              "en": "Cruise sets sail · dinner aboard"
+            }
+          }
+        ],
+        "meals": {
+          "b": "",
+          "l": "",
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 벨리시마)",
+            "en": "Abroad MSC Bellissima"
+          },
+          "grade": {
+            "ko": "17만톤",
+            "en": "170,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 2,
+        "title": {
+          "ko": "해상 — 종일 항해",
+          "en": "At sea"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "선내 시설·공연·식사 등 자유 일정",
+              "en": "Free time aboard — dining, pools, shows"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 벨리시마)",
+            "en": "Abroad MSC Bellissima"
+          },
+          "grade": {
+            "ko": "17만톤",
+            "en": "170,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 3,
+        "title": {
+          "ko": "상해 기항",
+          "en": "Call at Shanghai"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "상해 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Shanghai · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 벨리시마)",
+            "en": "Abroad MSC Bellissima"
+          },
+          "grade": {
+            "ko": "17만톤",
+            "en": "170,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 4,
+        "title": {
+          "ko": "제주 기항",
+          "en": "Call at Jeju"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "제주 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Jeju · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 벨리시마)",
+            "en": "Abroad MSC Bellissima"
+          },
+          "grade": {
+            "ko": "17만톤",
+            "en": "170,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 5,
+        "title": {
+          "ko": "부산 도착 · 하선",
+          "en": "Arrive Busan · disembark"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "부산 도착 · 하선 · 해산",
+              "en": "Arrive Busan, disembark, tour ends"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": "",
+          "d": ""
+        },
+        "stay": null,
+        "move": ""
+      }
+    ],
+    "meals": {
+      "note": {
+        "ko": "선상 기본 레스토랑의 조식·중식·석식을 포함합니다. 기항지 관광 일정에 따라 일부 식사는 현지식으로 대체될 수 있고, 음료·주류·유료 레스토랑은 별도입니다.",
+        "en": "Breakfast, lunch and dinner in the main dining rooms aboard are included. Some meals may be local on excursion days; drinks, alcohol and speciality restaurants are extra."
+      },
+      "special": []
+    },
+    "points": [
+      {
+        "ko": "MSC 벨리시마 17만톤 크루즈",
+        "en": "MSC Bellissima 170,000 GT cruise"
+      },
+      {
+        "ko": "부산 · 상해 · 제주 · 부산 기항",
+        "en": "Calls at Busan · Shanghai · Jeju · Busan"
+      },
+      {
+        "ko": "전 일정 기항지 관광 포함",
+        "en": "Shore excursions included throughout"
+      },
+      {
+        "ko": "부산 출도착 — 항공 불필요",
+        "en": "Round trip from Busan — no flight needed"
+      }
+    ],
+    "notes": [
+      {
+        "ko": "기항 순서와 해상일은 선사 사정과 기상에 따라 달라질 수 있습니다.",
+        "en": "Port order and sea days may change with the cruise line and weather."
+      },
+      {
+        "ko": "여권 유효기간은 출발일 기준 6개월 이상 남아 있어야 하며, 국가별 비자·입국 조건은 예약 시 확인해 드립니다.",
+        "en": "Your passport must be valid for at least 6 months beyond departure; visa and entry rules are confirmed at booking."
+      },
+      {
+        "ko": "선실 등급별 요금과 잔여 객실은 출항일·선사 사정에 따라 달라집니다. 최소 출발 인원과 취소·변경 규정은 예약 시 안내드립니다.",
+        "en": "Rates and availability vary by cabin grade, departure and cruise line; minimum numbers and cancellation terms are advised at booking."
+      },
+      {
+        "ko": "선내 팁은 상품가에 포함되지 않습니다.",
+        "en": "Onboard gratuities are not included in the price."
+      }
+    ],
+    "hotelNote": {
+      "ko": "선실 등급·위치는 선사 배정에 따라 달라질 수 있으며, 확정 선실은 출발 전 안내드립니다. 선박 사정에 따라 동급 선박·선실로 변경될 수 있습니다.",
+      "en": "Cabin grade and location are assigned by the cruise line and confirmed before departure; the ship or cabin may be changed to an equivalent category."
+    }
+  },
+  'MTA-CR-KR-BELL7': {
+    "hotelGrade": {
+      "ko": "MSC 벨리시마 선상 6박",
+      "en": "MSC Bellissima · 6 nights aboard"
+    },
+    "hotels": [
+      {
+        "name": {
+          "ko": "MSC 벨리시마 (MSC Bellissima)",
+          "en": "MSC Bellissima"
+        },
+        "grade": {
+          "ko": "17만톤",
+          "en": "170,000 GT"
+        },
+        "area": {
+          "ko": "부산 출도착 · 선상 6박",
+          "en": "Round trip from Busan · 6 nights aboard"
+        },
+        "room": {
+          "ko": "발코니 · 2인 1실",
+          "en": "Balcony · twin sharing"
+        },
+        "amen": [
+          {
+            "ko": "전 일정 기항지 관광 포함",
+            "en": "Shore excursions included"
+          },
+          {
+            "ko": "선박 Tax 출항일별 상이",
+            "en": "Port taxes varies by departure"
+          },
+          {
+            "ko": "선내 팁 불포함",
+            "en": "Gratuities not included"
+          },
+          {
+            "ko": "선상 조·중·석 식사",
+            "en": "Breakfast, lunch and dinner aboard"
+          }
+        ],
+        "nights": 6,
+        "note": ""
+      }
+    ],
+    "days": [
+      {
+        "n": 1,
+        "title": {
+          "ko": "부산 출항 · MSC 벨리시마 탑승",
+          "en": "Depart Busan · board MSC Bellissima"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "부산 국제여객터미널 집합 · 승선 수속",
+              "en": "Meet at Busan international passenger terminal · boarding"
+            }
+          },
+          {
+            "t": "",
+            "text": {
+              "ko": "크루즈 출항 · 선상 석식",
+              "en": "Cruise sets sail · dinner aboard"
+            }
+          }
+        ],
+        "meals": {
+          "b": "",
+          "l": "",
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 벨리시마)",
+            "en": "Abroad MSC Bellissima"
+          },
+          "grade": {
+            "ko": "17만톤",
+            "en": "170,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 2,
+        "title": {
+          "ko": "사세보 기항",
+          "en": "Call at Sasebo"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "사세보 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Sasebo · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 벨리시마)",
+            "en": "Abroad MSC Bellissima"
+          },
+          "grade": {
+            "ko": "17만톤",
+            "en": "170,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 3,
+        "title": {
+          "ko": "해상 — 종일 항해",
+          "en": "At sea"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "선내 시설·공연·식사 등 자유 일정",
+              "en": "Free time aboard — dining, pools, shows"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 벨리시마)",
+            "en": "Abroad MSC Bellissima"
+          },
+          "grade": {
+            "ko": "17만톤",
+            "en": "170,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 4,
+        "title": {
+          "ko": "상해 기항",
+          "en": "Call at Shanghai"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "상해 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Shanghai · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 벨리시마)",
+            "en": "Abroad MSC Bellissima"
+          },
+          "grade": {
+            "ko": "17만톤",
+            "en": "170,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 5,
+        "title": {
+          "ko": "해상 — 종일 항해",
+          "en": "At sea"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "선내 시설·공연·식사 등 자유 일정",
+              "en": "Free time aboard — dining, pools, shows"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 벨리시마)",
+            "en": "Abroad MSC Bellissima"
+          },
+          "grade": {
+            "ko": "17만톤",
+            "en": "170,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 6,
+        "title": {
+          "ko": "가고시마 기항",
+          "en": "Call at Kagoshima"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "가고시마 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+              "en": "Call at Kagoshima · shore excursion included"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (MSC 벨리시마)",
+            "en": "Abroad MSC Bellissima"
+          },
+          "grade": {
+            "ko": "17만톤",
+            "en": "170,000 GT"
+          },
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 7,
+        "title": {
+          "ko": "부산 도착 · 하선",
+          "en": "Arrive Busan · disembark"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "부산 도착 · 하선 · 해산",
+              "en": "Arrive Busan, disembark, tour ends"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": "",
+          "d": ""
+        },
+        "stay": null,
+        "move": ""
+      }
+    ],
+    "meals": {
+      "note": {
+        "ko": "선상 기본 레스토랑의 조식·중식·석식을 포함합니다. 기항지 관광 일정에 따라 일부 식사는 현지식으로 대체될 수 있고, 음료·주류·유료 레스토랑은 별도입니다.",
+        "en": "Breakfast, lunch and dinner in the main dining rooms aboard are included. Some meals may be local on excursion days; drinks, alcohol and speciality restaurants are extra."
+      },
+      "special": []
+    },
+    "points": [
+      {
+        "ko": "MSC 벨리시마 17만톤 크루즈",
+        "en": "MSC Bellissima 170,000 GT cruise"
+      },
+      {
+        "ko": "부산 · 사세보 · 상해 · 가고시마 · 부산 기항",
+        "en": "Calls at Busan · Sasebo · Shanghai · Kagoshima · Busan"
+      },
+      {
+        "ko": "전 일정 기항지 관광 포함",
+        "en": "Shore excursions included throughout"
+      },
+      {
+        "ko": "부산 출도착 — 항공 불필요",
+        "en": "Round trip from Busan — no flight needed"
+      }
+    ],
+    "notes": [
+      {
+        "ko": "기항 순서와 해상일은 선사 사정과 기상에 따라 달라질 수 있습니다.",
+        "en": "Port order and sea days may change with the cruise line and weather."
+      },
+      {
+        "ko": "여권 유효기간은 출발일 기준 6개월 이상 남아 있어야 하며, 국가별 비자·입국 조건은 예약 시 확인해 드립니다.",
+        "en": "Your passport must be valid for at least 6 months beyond departure; visa and entry rules are confirmed at booking."
+      },
+      {
+        "ko": "선실 등급별 요금과 잔여 객실은 출항일·선사 사정에 따라 달라집니다. 최소 출발 인원과 취소·변경 규정은 예약 시 안내드립니다.",
+        "en": "Rates and availability vary by cabin grade, departure and cruise line; minimum numbers and cancellation terms are advised at booking."
+      },
+      {
+        "ko": "선박 Tax(항만세) 포함 여부는 출항일·선실에 따라 다릅니다.",
+        "en": "Whether port taxes are included varies by departure and cabin."
+      },
+      {
+        "ko": "선내 팁은 상품가에 포함되지 않습니다.",
+        "en": "Onboard gratuities are not included in the price."
+      }
+    ],
+    "hotelNote": {
+      "ko": "선실 등급·위치는 선사 배정에 따라 달라질 수 있으며, 확정 선실은 출발 전 안내드립니다. 선박 사정에 따라 동급 선박·선실로 변경될 수 있습니다.",
+      "en": "Cabin grade and location are assigned by the cruise line and confirmed before departure; the ship or cabin may be changed to an equivalent category."
+    }
+  },
+  'MTA-CR-KR-ADORA': {
+    "hotelGrade": {
+      "ko": "선상 5박",
+      "en": "5 nights aboard"
+    },
+    "hotels": [
+      {
+        "name": {
+          "ko": "아도라 크루즈 (Adora Cruises)",
+          "en": "Adora Cruises"
+        },
+        "grade": "",
+        "area": {
+          "ko": "부산 출도착 · 선상 5박",
+          "en": "Round trip from Busan · 5 nights aboard"
+        },
+        "room": {
+          "ko": "내측(클래식·프리미엄) · 오션뷰(클래식·프리미엄) · 발코니(클래식·프리미엄) · 스위트(베란다·그랜드) · 2인 1실",
+          "en": "Inside · Ocean View · Balcony · Suite (Classic / Premium / Veranda / Grand) · twin sharing"
+        },
+        "amen": [
+          {
+            "ko": "기항지 관광 불포함",
+            "en": "Shore excursions not included"
+          },
+          {
+            "ko": "선박 Tax 불포함",
+            "en": "Port taxes not included"
+          },
+          {
+            "ko": "선내 팁 불포함",
+            "en": "Gratuities not included"
+          },
+          {
+            "ko": "선상 조·중·석 식사",
+            "en": "Breakfast, lunch and dinner aboard"
+          }
+        ],
+        "nights": 5,
+        "note": ""
+      }
+    ],
+    "days": [
+      {
+        "n": 1,
+        "title": {
+          "ko": "부산 출항 · 아도라 크루즈 탑승",
+          "en": "Depart Busan · board Adora Cruises"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "부산 국제여객터미널 집합 · 승선 수속",
+              "en": "Meet at Busan international passenger terminal · boarding"
+            }
+          },
+          {
+            "t": "",
+            "text": {
+              "ko": "크루즈 출항 · 선상 석식",
+              "en": "Cruise sets sail · dinner aboard"
+            }
+          }
+        ],
+        "meals": {
+          "b": "",
+          "l": "",
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (아도라 크루즈)",
+            "en": "Abroad Adora Cruises"
+          },
+          "grade": "",
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 2,
+        "title": {
+          "ko": "사세보 기항",
+          "en": "Call at Sasebo"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "사세보 기항 · 기항지 관광은 불포함 (현지에서 선택)",
+              "en": "Call at Sasebo · shore excursions not included (optional locally)"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (아도라 크루즈)",
+            "en": "Abroad Adora Cruises"
+          },
+          "grade": "",
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 3,
+        "title": {
+          "ko": "해상 — 종일 항해",
+          "en": "At sea"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "선내 시설·공연·식사 등 자유 일정",
+              "en": "Free time aboard — dining, pools, shows"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (아도라 크루즈)",
+            "en": "Abroad Adora Cruises"
+          },
+          "grade": "",
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 4,
+        "title": {
+          "ko": "상해 기항",
+          "en": "Call at Shanghai"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "상해 기항 · 기항지 관광은 불포함 (현지에서 선택)",
+              "en": "Call at Shanghai · shore excursions not included (optional locally)"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (아도라 크루즈)",
+            "en": "Abroad Adora Cruises"
+          },
+          "grade": "",
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 5,
+        "title": {
+          "ko": "해상 — 종일 항해",
+          "en": "At sea"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "선내 시설·공연·식사 등 자유 일정",
+              "en": "Free time aboard — dining, pools, shows"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (아도라 크루즈)",
+            "en": "Abroad Adora Cruises"
+          },
+          "grade": "",
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 6,
+        "title": {
+          "ko": "부산 도착 · 하선",
+          "en": "Arrive Busan · disembark"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "부산 도착 · 하선 · 해산",
+              "en": "Arrive Busan, disembark, tour ends"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": "",
+          "d": ""
+        },
+        "stay": null,
+        "move": ""
+      }
+    ],
+    "meals": {
+      "note": {
+        "ko": "선상 기본 레스토랑의 조식·중식·석식을 포함합니다. 기항지 관광 일정에 따라 일부 식사는 현지식으로 대체될 수 있고, 음료·주류·유료 레스토랑은 별도입니다.",
+        "en": "Breakfast, lunch and dinner in the main dining rooms aboard are included. Some meals may be local on excursion days; drinks, alcohol and speciality restaurants are extra."
+      },
+      "special": []
+    },
+    "points": [
+      {
+        "ko": "아도라 크루즈 크루즈",
+        "en": "Adora Cruises cruise"
+      },
+      {
+        "ko": "부산 · 사세보 · 상해 · 부산 기항",
+        "en": "Calls at Busan · Sasebo · Shanghai · Busan"
+      },
+      {
+        "ko": "부산 출도착 — 항공 불필요",
+        "en": "Round trip from Busan — no flight needed"
+      }
+    ],
+    "notes": [
+      {
+        "ko": "기항 순서와 해상일은 선사 사정과 기상에 따라 달라질 수 있습니다.",
+        "en": "Port order and sea days may change with the cruise line and weather."
+      },
+      {
+        "ko": "여권 유효기간은 출발일 기준 6개월 이상 남아 있어야 하며, 국가별 비자·입국 조건은 예약 시 확인해 드립니다.",
+        "en": "Your passport must be valid for at least 6 months beyond departure; visa and entry rules are confirmed at booking."
+      },
+      {
+        "ko": "선실 등급별 요금과 잔여 객실은 출항일·선사 사정에 따라 달라집니다. 최소 출발 인원과 취소·변경 규정은 예약 시 안내드립니다.",
+        "en": "Rates and availability vary by cabin grade, departure and cruise line; minimum numbers and cancellation terms are advised at booking."
+      },
+      {
+        "ko": "선박 Tax(항만세)는 상품가에 포함되지 않습니다.",
+        "en": "Port taxes are not included in the price."
+      },
+      {
+        "ko": "선내 팁은 상품가에 포함되지 않습니다.",
+        "en": "Onboard gratuities are not included in the price."
+      },
+      {
+        "ko": "기항지 관광·선내 팁·일본 여객세(1인 3,000엔)는 불포함입니다. 3·4번째 승객 요금은 별도 문의해 주세요.",
+        "en": "Shore excursions, onboard gratuities and Japan passenger tax (JPY 3,000 per person) are not included. Fares for the 3rd and 4th guests are quoted separately."
+      }
+    ],
+    "hotelNote": {
+      "ko": "선실 등급·위치는 선사 배정에 따라 달라질 수 있으며, 확정 선실은 출발 전 안내드립니다. 선박 사정에 따라 동급 선박·선실로 변경될 수 있습니다.",
+      "en": "Cabin grade and location are assigned by the cruise line and confirmed before departure; the ship or cabin may be changed to an equivalent category."
+    }
+  },
+  'MTA-CR-KR-SEODO5A': {
+    "hotelGrade": {
+      "ko": "선상 4박",
+      "en": "4 nights aboard"
+    },
+    "hotels": [
+      {
+        "name": {
+          "ko": "석도페리 (Shidao Ferry)",
+          "en": "Shidao Ferry"
+        },
+        "grade": "",
+        "area": {
+          "ko": "군산 출도착 · 선상 4박",
+          "en": "Round trip from Gunsan · 4 nights aboard"
+        },
+        "room": {
+          "ko": "객실 등급 별도 안내 · 2인 1실",
+          "en": "Cabin grade on request · twin sharing"
+        },
+        "amen": [
+          {
+            "ko": "선박 Tax 불포함",
+            "en": "Port taxes not included"
+          },
+          {
+            "ko": "선상 조·중·석 식사",
+            "en": "Breakfast, lunch and dinner aboard"
+          }
+        ],
+        "nights": 4,
+        "note": ""
+      }
+    ],
+    "days": [
+      {
+        "n": 1,
+        "title": {
+          "ko": "군산 출항 · 석도페리 탑승",
+          "en": "Depart Gunsan · board Shidao Ferry"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "군산 국제여객터미널 집합 · 승선 수속",
+              "en": "Meet at Gunsan international passenger terminal · boarding"
+            }
+          },
+          {
+            "t": "",
+            "text": {
+              "ko": "크루즈 출항 · 선상 석식",
+              "en": "Cruise sets sail · dinner aboard"
+            }
+          }
+        ],
+        "meals": {
+          "b": "",
+          "l": "",
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (석도페리)",
+            "en": "Abroad Shidao Ferry"
+          },
+          "grade": "",
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 2,
+        "title": {
+          "ko": "위해 기항",
+          "en": "Call at Weihai"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "위해 기항 · 기항지 관광 포함 여부는 예약 시 안내",
+              "en": "Call at Weihai · shore excursion details advised at booking"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (석도페리)",
+            "en": "Abroad Shidao Ferry"
+          },
+          "grade": "",
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 3,
+        "title": {
+          "ko": "연태 기항",
+          "en": "Call at Yantai"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "연태 기항 · 기항지 관광 포함 여부는 예약 시 안내",
+              "en": "Call at Yantai · shore excursion details advised at booking"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (석도페리)",
+            "en": "Abroad Shidao Ferry"
+          },
+          "grade": "",
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 4,
+        "title": {
+          "ko": "봉래 기항",
+          "en": "Call at Penglai"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "봉래 기항 · 기항지 관광 포함 여부는 예약 시 안내",
+              "en": "Call at Penglai · shore excursion details advised at booking"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (석도페리)",
+            "en": "Abroad Shidao Ferry"
+          },
+          "grade": "",
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 5,
+        "title": {
+          "ko": "군산 도착 · 하선",
+          "en": "Arrive Gunsan · disembark"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "군산 도착 · 하선 · 해산",
+              "en": "Arrive Gunsan, disembark, tour ends"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": "",
+          "d": ""
+        },
+        "stay": null,
+        "move": ""
+      }
+    ],
+    "meals": {
+      "note": {
+        "ko": "선상 기본 레스토랑의 조식·중식·석식을 포함합니다. 기항지 관광 일정에 따라 일부 식사는 현지식으로 대체될 수 있고, 음료·주류·유료 레스토랑은 별도입니다.",
+        "en": "Breakfast, lunch and dinner in the main dining rooms aboard are included. Some meals may be local on excursion days; drinks, alcohol and speciality restaurants are extra."
+      },
+      "special": []
+    },
+    "points": [
+      {
+        "ko": "석도페리 크루즈",
+        "en": "Shidao Ferry cruise"
+      },
+      {
+        "ko": "군산 · 위해 · 연태 · 봉래 · 군산 기항",
+        "en": "Calls at Gunsan · Weihai · Yantai · Penglai · Gunsan"
+      },
+      {
+        "ko": "군산 출도착 — 항공 불필요",
+        "en": "Round trip from Gunsan — no flight needed"
+      }
+    ],
+    "notes": [
+      {
+        "ko": "기항 순서와 해상일은 선사 사정과 기상에 따라 달라질 수 있습니다.",
+        "en": "Port order and sea days may change with the cruise line and weather."
+      },
+      {
+        "ko": "여권 유효기간은 출발일 기준 6개월 이상 남아 있어야 하며, 국가별 비자·입국 조건은 예약 시 확인해 드립니다.",
+        "en": "Your passport must be valid for at least 6 months beyond departure; visa and entry rules are confirmed at booking."
+      },
+      {
+        "ko": "선실 등급별 요금과 잔여 객실은 출항일·선사 사정에 따라 달라집니다. 최소 출발 인원과 취소·변경 규정은 예약 시 안내드립니다.",
+        "en": "Rates and availability vary by cabin grade, departure and cruise line; minimum numbers and cancellation terms are advised at booking."
+      },
+      {
+        "ko": "선박 Tax(항만세)는 상품가에 포함되지 않습니다.",
+        "en": "Port taxes are not included in the price."
+      }
+    ],
+    "hotelNote": {
+      "ko": "선실 등급·위치는 선사 배정에 따라 달라질 수 있으며, 확정 선실은 출발 전 안내드립니다. 선박 사정에 따라 동급 선박·선실로 변경될 수 있습니다.",
+      "en": "Cabin grade and location are assigned by the cruise line and confirmed before departure; the ship or cabin may be changed to an equivalent category."
+    }
+  },
+  'MTA-CR-KR-SEODO5B': {
+    "hotelGrade": {
+      "ko": "선상 4박",
+      "en": "4 nights aboard"
+    },
+    "hotels": [
+      {
+        "name": {
+          "ko": "석도페리 (Shidao Ferry)",
+          "en": "Shidao Ferry"
+        },
+        "grade": "",
+        "area": {
+          "ko": "군산 출도착 · 선상 4박",
+          "en": "Round trip from Gunsan · 4 nights aboard"
+        },
+        "room": {
+          "ko": "객실 등급 별도 안내 · 2인 1실",
+          "en": "Cabin grade on request · twin sharing"
+        },
+        "amen": [
+          {
+            "ko": "선박 Tax 불포함",
+            "en": "Port taxes not included"
+          },
+          {
+            "ko": "선상 조·중·석 식사",
+            "en": "Breakfast, lunch and dinner aboard"
+          }
+        ],
+        "nights": 4,
+        "note": ""
+      }
+    ],
+    "days": [
+      {
+        "n": 1,
+        "title": {
+          "ko": "군산 출항 · 석도페리 탑승",
+          "en": "Depart Gunsan · board Shidao Ferry"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "군산 국제여객터미널 집합 · 승선 수속",
+              "en": "Meet at Gunsan international passenger terminal · boarding"
+            }
+          },
+          {
+            "t": "",
+            "text": {
+              "ko": "크루즈 출항 · 선상 석식",
+              "en": "Cruise sets sail · dinner aboard"
+            }
+          }
+        ],
+        "meals": {
+          "b": "",
+          "l": "",
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (석도페리)",
+            "en": "Abroad Shidao Ferry"
+          },
+          "grade": "",
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 2,
+        "title": {
+          "ko": "청도 기항",
+          "en": "Call at Qingdao"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "청도 기항 · 기항지 관광 포함 여부는 예약 시 안내",
+              "en": "Call at Qingdao · shore excursion details advised at booking"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (석도페리)",
+            "en": "Abroad Shidao Ferry"
+          },
+          "grade": "",
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 3,
+        "title": {
+          "ko": "서커스·온천 기항",
+          "en": "Call at Circus & hot springs"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "서커스.온천 기항 · 기항지 관광 포함 여부는 예약 시 안내",
+              "en": "Call at Circus & hot springs · shore excursion details advised at booking"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (석도페리)",
+            "en": "Abroad Shidao Ferry"
+          },
+          "grade": "",
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 4,
+        "title": {
+          "ko": "해상 — 종일 항해",
+          "en": "At sea"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "선내 시설·공연·식사 등 자유 일정",
+              "en": "Free time aboard — dining, pools, shows"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (석도페리)",
+            "en": "Abroad Shidao Ferry"
+          },
+          "grade": "",
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 5,
+        "title": {
+          "ko": "군산 도착 · 하선",
+          "en": "Arrive Gunsan · disembark"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "군산 도착 · 하선 · 해산",
+              "en": "Arrive Gunsan, disembark, tour ends"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": "",
+          "d": ""
+        },
+        "stay": null,
+        "move": ""
+      }
+    ],
+    "meals": {
+      "note": {
+        "ko": "선상 기본 레스토랑의 조식·중식·석식을 포함합니다. 기항지 관광 일정에 따라 일부 식사는 현지식으로 대체될 수 있고, 음료·주류·유료 레스토랑은 별도입니다.",
+        "en": "Breakfast, lunch and dinner in the main dining rooms aboard are included. Some meals may be local on excursion days; drinks, alcohol and speciality restaurants are extra."
+      },
+      "special": []
+    },
+    "points": [
+      {
+        "ko": "석도페리 크루즈",
+        "en": "Shidao Ferry cruise"
+      },
+      {
+        "ko": "군산 · 청도 · 서커스·온천 · 군산 기항",
+        "en": "Calls at Gunsan · Qingdao · Circus & hot springs · Gunsan"
+      },
+      {
+        "ko": "군산 출도착 — 항공 불필요",
+        "en": "Round trip from Gunsan — no flight needed"
+      }
+    ],
+    "notes": [
+      {
+        "ko": "기항 순서와 해상일은 선사 사정과 기상에 따라 달라질 수 있습니다.",
+        "en": "Port order and sea days may change with the cruise line and weather."
+      },
+      {
+        "ko": "여권 유효기간은 출발일 기준 6개월 이상 남아 있어야 하며, 국가별 비자·입국 조건은 예약 시 확인해 드립니다.",
+        "en": "Your passport must be valid for at least 6 months beyond departure; visa and entry rules are confirmed at booking."
+      },
+      {
+        "ko": "선실 등급별 요금과 잔여 객실은 출항일·선사 사정에 따라 달라집니다. 최소 출발 인원과 취소·변경 규정은 예약 시 안내드립니다.",
+        "en": "Rates and availability vary by cabin grade, departure and cruise line; minimum numbers and cancellation terms are advised at booking."
+      },
+      {
+        "ko": "선박 Tax(항만세)는 상품가에 포함되지 않습니다.",
+        "en": "Port taxes are not included in the price."
+      }
+    ],
+    "hotelNote": {
+      "ko": "선실 등급·위치는 선사 배정에 따라 달라질 수 있으며, 확정 선실은 출발 전 안내드립니다. 선박 사정에 따라 동급 선박·선실로 변경될 수 있습니다.",
+      "en": "Cabin grade and location are assigned by the cruise line and confirmed before departure; the ship or cabin may be changed to an equivalent category."
+    }
+  },
+  'MTA-CR-KR-SEODO5C': {
+    "hotelGrade": {
+      "ko": "선상 4박",
+      "en": "4 nights aboard"
+    },
+    "hotels": [
+      {
+        "name": {
+          "ko": "석도페리 (Shidao Ferry)",
+          "en": "Shidao Ferry"
+        },
+        "grade": "",
+        "area": {
+          "ko": "군산 출도착 · 선상 4박",
+          "en": "Round trip from Gunsan · 4 nights aboard"
+        },
+        "room": {
+          "ko": "객실 등급 별도 안내 · 2인 1실",
+          "en": "Cabin grade on request · twin sharing"
+        },
+        "amen": [
+          {
+            "ko": "선박 Tax 불포함",
+            "en": "Port taxes not included"
+          },
+          {
+            "ko": "선상 조·중·석 식사",
+            "en": "Breakfast, lunch and dinner aboard"
+          }
+        ],
+        "nights": 4,
+        "note": ""
+      }
+    ],
+    "days": [
+      {
+        "n": 1,
+        "title": {
+          "ko": "군산 출항 · 석도페리 탑승",
+          "en": "Depart Gunsan · board Shidao Ferry"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "군산 국제여객터미널 집합 · 승선 수속",
+              "en": "Meet at Gunsan international passenger terminal · boarding"
+            }
+          },
+          {
+            "t": "",
+            "text": {
+              "ko": "크루즈 출항 · 선상 석식",
+              "en": "Cruise sets sail · dinner aboard"
+            }
+          }
+        ],
+        "meals": {
+          "b": "",
+          "l": "",
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (석도페리)",
+            "en": "Abroad Shidao Ferry"
+          },
+          "grade": "",
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 2,
+        "title": {
+          "ko": "천목온천 기항",
+          "en": "Call at Tianmu Hot Springs"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "천목온천 기항 · 기항지 관광 포함 여부는 예약 시 안내",
+              "en": "Call at Tianmu Hot Springs · shore excursion details advised at booking"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (석도페리)",
+            "en": "Abroad Shidao Ferry"
+          },
+          "grade": "",
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 3,
+        "title": {
+          "ko": "위해 기항",
+          "en": "Call at Weihai"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "위해 기항 · 기항지 관광 포함 여부는 예약 시 안내",
+              "en": "Call at Weihai · shore excursion details advised at booking"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (석도페리)",
+            "en": "Abroad Shidao Ferry"
+          },
+          "grade": "",
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 4,
+        "title": {
+          "ko": "석도 기항",
+          "en": "Call at Shidao"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "석도 기항 · 기항지 관광 포함 여부는 예약 시 안내",
+              "en": "Call at Shidao · shore excursion details advised at booking"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (석도페리)",
+            "en": "Abroad Shidao Ferry"
+          },
+          "grade": "",
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 5,
+        "title": {
+          "ko": "군산 도착 · 하선",
+          "en": "Arrive Gunsan · disembark"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "군산 도착 · 하선 · 해산",
+              "en": "Arrive Gunsan, disembark, tour ends"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": "",
+          "d": ""
+        },
+        "stay": null,
+        "move": ""
+      }
+    ],
+    "meals": {
+      "note": {
+        "ko": "선상 기본 레스토랑의 조식·중식·석식을 포함합니다. 기항지 관광 일정에 따라 일부 식사는 현지식으로 대체될 수 있고, 음료·주류·유료 레스토랑은 별도입니다.",
+        "en": "Breakfast, lunch and dinner in the main dining rooms aboard are included. Some meals may be local on excursion days; drinks, alcohol and speciality restaurants are extra."
+      },
+      "special": []
+    },
+    "points": [
+      {
+        "ko": "석도페리 크루즈",
+        "en": "Shidao Ferry cruise"
+      },
+      {
+        "ko": "군산 · 천목온천 · 위해 · 석도 · 군산 기항",
+        "en": "Calls at Gunsan · Tianmu Hot Springs · Weihai · Shidao · Gunsan"
+      },
+      {
+        "ko": "군산 출도착 — 항공 불필요",
+        "en": "Round trip from Gunsan — no flight needed"
+      }
+    ],
+    "notes": [
+      {
+        "ko": "기항 순서와 해상일은 선사 사정과 기상에 따라 달라질 수 있습니다.",
+        "en": "Port order and sea days may change with the cruise line and weather."
+      },
+      {
+        "ko": "여권 유효기간은 출발일 기준 6개월 이상 남아 있어야 하며, 국가별 비자·입국 조건은 예약 시 확인해 드립니다.",
+        "en": "Your passport must be valid for at least 6 months beyond departure; visa and entry rules are confirmed at booking."
+      },
+      {
+        "ko": "선실 등급별 요금과 잔여 객실은 출항일·선사 사정에 따라 달라집니다. 최소 출발 인원과 취소·변경 규정은 예약 시 안내드립니다.",
+        "en": "Rates and availability vary by cabin grade, departure and cruise line; minimum numbers and cancellation terms are advised at booking."
+      },
+      {
+        "ko": "선박 Tax(항만세)는 상품가에 포함되지 않습니다.",
+        "en": "Port taxes are not included in the price."
+      }
+    ],
+    "hotelNote": {
+      "ko": "선실 등급·위치는 선사 배정에 따라 달라질 수 있으며, 확정 선실은 출발 전 안내드립니다. 선박 사정에 따라 동급 선박·선실로 변경될 수 있습니다.",
+      "en": "Cabin grade and location are assigned by the cruise line and confirmed before departure; the ship or cabin may be changed to an equivalent category."
+    }
+  },
+  'MTA-CR-KR-SEODO4A': {
+    "hotelGrade": {
+      "ko": "선상 3박",
+      "en": "3 nights aboard"
+    },
+    "hotels": [
+      {
+        "name": {
+          "ko": "석도페리 (Shidao Ferry)",
+          "en": "Shidao Ferry"
+        },
+        "grade": "",
+        "area": {
+          "ko": "군산 출도착 · 선상 3박",
+          "en": "Round trip from Gunsan · 3 nights aboard"
+        },
+        "room": {
+          "ko": "객실 등급 별도 안내 · 2인 1실",
+          "en": "Cabin grade on request · twin sharing"
+        },
+        "amen": [
+          {
+            "ko": "선박 Tax 불포함",
+            "en": "Port taxes not included"
+          },
+          {
+            "ko": "선상 조·중·석 식사",
+            "en": "Breakfast, lunch and dinner aboard"
+          }
+        ],
+        "nights": 3,
+        "note": ""
+      }
+    ],
+    "days": [
+      {
+        "n": 1,
+        "title": {
+          "ko": "군산 출항 · 석도페리 탑승",
+          "en": "Depart Gunsan · board Shidao Ferry"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "군산 국제여객터미널 집합 · 승선 수속",
+              "en": "Meet at Gunsan international passenger terminal · boarding"
+            }
+          },
+          {
+            "t": "",
+            "text": {
+              "ko": "크루즈 출항 · 선상 석식",
+              "en": "Cruise sets sail · dinner aboard"
+            }
+          }
+        ],
+        "meals": {
+          "b": "",
+          "l": "",
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (석도페리)",
+            "en": "Abroad Shidao Ferry"
+          },
+          "grade": "",
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 2,
+        "title": {
+          "ko": "신호산·화하성 기항",
+          "en": "Call at 신호산·화하성"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "신호산·화하성 기항 · 기항지 관광 포함 여부는 예약 시 안내",
+              "en": "Call at 신호산·화하성 · shore excursion details advised at booking"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (석도페리)",
+            "en": "Abroad Shidao Ferry"
+          },
+          "grade": "",
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 3,
+        "title": {
+          "ko": "선고정 기항",
+          "en": "Call at Xiangu Ding"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "선고정 기항 · 기항지 관광 포함 여부는 예약 시 안내",
+              "en": "Call at Xiangu Ding · shore excursion details advised at booking"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (석도페리)",
+            "en": "Abroad Shidao Ferry"
+          },
+          "grade": "",
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 4,
+        "title": {
+          "ko": "군산 도착 · 하선",
+          "en": "Arrive Gunsan · disembark"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "군산 도착 · 하선 · 해산",
+              "en": "Arrive Gunsan, disembark, tour ends"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": "",
+          "d": ""
+        },
+        "stay": null,
+        "move": ""
+      }
+    ],
+    "meals": {
+      "note": {
+        "ko": "선상 기본 레스토랑의 조식·중식·석식을 포함합니다. 기항지 관광 일정에 따라 일부 식사는 현지식으로 대체될 수 있고, 음료·주류·유료 레스토랑은 별도입니다.",
+        "en": "Breakfast, lunch and dinner in the main dining rooms aboard are included. Some meals may be local on excursion days; drinks, alcohol and speciality restaurants are extra."
+      },
+      "special": []
+    },
+    "points": [
+      {
+        "ko": "석도페리 크루즈",
+        "en": "Shidao Ferry cruise"
+      },
+      {
+        "ko": "군산 · 신호산·화하성 · 선고정 · 군산 기항",
+        "en": "Calls at Gunsan · 신호산·화하성 · Xiangu Ding · Gunsan"
+      },
+      {
+        "ko": "군산 출도착 — 항공 불필요",
+        "en": "Round trip from Gunsan — no flight needed"
+      }
+    ],
+    "notes": [
+      {
+        "ko": "기항 순서와 해상일은 선사 사정과 기상에 따라 달라질 수 있습니다.",
+        "en": "Port order and sea days may change with the cruise line and weather."
+      },
+      {
+        "ko": "여권 유효기간은 출발일 기준 6개월 이상 남아 있어야 하며, 국가별 비자·입국 조건은 예약 시 확인해 드립니다.",
+        "en": "Your passport must be valid for at least 6 months beyond departure; visa and entry rules are confirmed at booking."
+      },
+      {
+        "ko": "선실 등급별 요금과 잔여 객실은 출항일·선사 사정에 따라 달라집니다. 최소 출발 인원과 취소·변경 규정은 예약 시 안내드립니다.",
+        "en": "Rates and availability vary by cabin grade, departure and cruise line; minimum numbers and cancellation terms are advised at booking."
+      },
+      {
+        "ko": "선박 Tax(항만세)는 상품가에 포함되지 않습니다.",
+        "en": "Port taxes are not included in the price."
+      }
+    ],
+    "hotelNote": {
+      "ko": "선실 등급·위치는 선사 배정에 따라 달라질 수 있으며, 확정 선실은 출발 전 안내드립니다. 선박 사정에 따라 동급 선박·선실로 변경될 수 있습니다.",
+      "en": "Cabin grade and location are assigned by the cruise line and confirmed before departure; the ship or cabin may be changed to an equivalent category."
+    }
+  },
+  'MTA-CR-KR-SEODO4B': {
+    "hotelGrade": {
+      "ko": "선상 3박",
+      "en": "3 nights aboard"
+    },
+    "hotels": [
+      {
+        "name": {
+          "ko": "석도페리 (Shidao Ferry)",
+          "en": "Shidao Ferry"
+        },
+        "grade": "",
+        "area": {
+          "ko": "군산 출도착 · 선상 3박",
+          "en": "Round trip from Gunsan · 3 nights aboard"
+        },
+        "room": {
+          "ko": "객실 등급 별도 안내 · 2인 1실",
+          "en": "Cabin grade on request · twin sharing"
+        },
+        "amen": [
+          {
+            "ko": "선박 Tax 불포함",
+            "en": "Port taxes not included"
+          },
+          {
+            "ko": "선상 조·중·석 식사",
+            "en": "Breakfast, lunch and dinner aboard"
+          }
+        ],
+        "nights": 3,
+        "note": ""
+      }
+    ],
+    "days": [
+      {
+        "n": 1,
+        "title": {
+          "ko": "군산 출항 · 석도페리 탑승",
+          "en": "Depart Gunsan · board Shidao Ferry"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "군산 국제여객터미널 집합 · 승선 수속",
+              "en": "Meet at Gunsan international passenger terminal · boarding"
+            }
+          },
+          {
+            "t": "",
+            "text": {
+              "ko": "크루즈 출항 · 선상 석식",
+              "en": "Cruise sets sail · dinner aboard"
+            }
+          }
+        ],
+        "meals": {
+          "b": "",
+          "l": "",
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (석도페리)",
+            "en": "Abroad Shidao Ferry"
+          },
+          "grade": "",
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 2,
+        "title": {
+          "ko": "천목온천 기항",
+          "en": "Call at Tianmu Hot Springs"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "천목온천 기항 · 기항지 관광 포함 여부는 예약 시 안내",
+              "en": "Call at Tianmu Hot Springs · shore excursion details advised at booking"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (석도페리)",
+            "en": "Abroad Shidao Ferry"
+          },
+          "grade": "",
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 3,
+        "title": {
+          "ko": "위해 기항",
+          "en": "Call at Weihai"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "위해 기항 · 기항지 관광 포함 여부는 예약 시 안내",
+              "en": "Call at Weihai · shore excursion details advised at booking"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (석도페리)",
+            "en": "Abroad Shidao Ferry"
+          },
+          "grade": "",
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 4,
+        "title": {
+          "ko": "군산 도착 · 하선",
+          "en": "Arrive Gunsan · disembark"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "군산 도착 · 하선 · 해산",
+              "en": "Arrive Gunsan, disembark, tour ends"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": "",
+          "d": ""
+        },
+        "stay": null,
+        "move": ""
+      }
+    ],
+    "meals": {
+      "note": {
+        "ko": "선상 기본 레스토랑의 조식·중식·석식을 포함합니다. 기항지 관광 일정에 따라 일부 식사는 현지식으로 대체될 수 있고, 음료·주류·유료 레스토랑은 별도입니다.",
+        "en": "Breakfast, lunch and dinner in the main dining rooms aboard are included. Some meals may be local on excursion days; drinks, alcohol and speciality restaurants are extra."
+      },
+      "special": []
+    },
+    "points": [
+      {
+        "ko": "석도페리 크루즈",
+        "en": "Shidao Ferry cruise"
+      },
+      {
+        "ko": "군산 · 천목온천 · 위해 · 군산 기항",
+        "en": "Calls at Gunsan · Tianmu Hot Springs · Weihai · Gunsan"
+      },
+      {
+        "ko": "군산 출도착 — 항공 불필요",
+        "en": "Round trip from Gunsan — no flight needed"
+      }
+    ],
+    "notes": [
+      {
+        "ko": "기항 순서와 해상일은 선사 사정과 기상에 따라 달라질 수 있습니다.",
+        "en": "Port order and sea days may change with the cruise line and weather."
+      },
+      {
+        "ko": "여권 유효기간은 출발일 기준 6개월 이상 남아 있어야 하며, 국가별 비자·입국 조건은 예약 시 확인해 드립니다.",
+        "en": "Your passport must be valid for at least 6 months beyond departure; visa and entry rules are confirmed at booking."
+      },
+      {
+        "ko": "선실 등급별 요금과 잔여 객실은 출항일·선사 사정에 따라 달라집니다. 최소 출발 인원과 취소·변경 규정은 예약 시 안내드립니다.",
+        "en": "Rates and availability vary by cabin grade, departure and cruise line; minimum numbers and cancellation terms are advised at booking."
+      },
+      {
+        "ko": "선박 Tax(항만세)는 상품가에 포함되지 않습니다.",
+        "en": "Port taxes are not included in the price."
+      }
+    ],
+    "hotelNote": {
+      "ko": "선실 등급·위치는 선사 배정에 따라 달라질 수 있으며, 확정 선실은 출발 전 안내드립니다. 선박 사정에 따라 동급 선박·선실로 변경될 수 있습니다.",
+      "en": "Cabin grade and location are assigned by the cruise line and confirmed before departure; the ship or cabin may be changed to an equivalent category."
+    }
+  },
+  'MTA-CR-KR-SEODO4C': {
+    "hotelGrade": {
+      "ko": "선상 3박",
+      "en": "3 nights aboard"
+    },
+    "hotels": [
+      {
+        "name": {
+          "ko": "석도페리 (Shidao Ferry)",
+          "en": "Shidao Ferry"
+        },
+        "grade": "",
+        "area": {
+          "ko": "군산 출도착 · 선상 3박",
+          "en": "Round trip from Gunsan · 3 nights aboard"
+        },
+        "room": {
+          "ko": "객실 등급 별도 안내 · 2인 1실",
+          "en": "Cabin grade on request · twin sharing"
+        },
+        "amen": [
+          {
+            "ko": "선박 Tax 불포함",
+            "en": "Port taxes not included"
+          },
+          {
+            "ko": "선상 조·중·석 식사",
+            "en": "Breakfast, lunch and dinner aboard"
+          }
+        ],
+        "nights": 3,
+        "note": ""
+      }
+    ],
+    "days": [
+      {
+        "n": 1,
+        "title": {
+          "ko": "군산 출항 · 석도페리 탑승",
+          "en": "Depart Gunsan · board Shidao Ferry"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "군산 국제여객터미널 집합 · 승선 수속",
+              "en": "Meet at Gunsan international passenger terminal · boarding"
+            }
+          },
+          {
+            "t": "",
+            "text": {
+              "ko": "크루즈 출항 · 선상 석식",
+              "en": "Cruise sets sail · dinner aboard"
+            }
+          }
+        ],
+        "meals": {
+          "b": "",
+          "l": "",
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (석도페리)",
+            "en": "Abroad Shidao Ferry"
+          },
+          "grade": "",
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 2,
+        "title": {
+          "ko": "산동 기항",
+          "en": "Call at Shandong"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "산동 기항 · 기항지 관광 포함 여부는 예약 시 안내",
+              "en": "Call at Shandong · shore excursion details advised at booking"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (석도페리)",
+            "en": "Abroad Shidao Ferry"
+          },
+          "grade": "",
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 3,
+        "title": {
+          "ko": "선고정 기항",
+          "en": "Call at Xiangu Ding"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "선고정 기항 · 기항지 관광 포함 여부는 예약 시 안내",
+              "en": "Call at Xiangu Ding · shore excursion details advised at booking"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "d": {
+            "ko": "선상",
+            "en": "Aboard"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "선상 (석도페리)",
+            "en": "Abroad Shidao Ferry"
+          },
+          "grade": "",
+          "area": ""
+        },
+        "move": ""
+      },
+      {
+        "n": 4,
+        "title": {
+          "ko": "군산 도착 · 하선",
+          "en": "Arrive Gunsan · disembark"
+        },
+        "blocks": [
+          {
+            "t": "",
+            "text": {
+              "ko": "군산 도착 · 하선 · 해산",
+              "en": "Arrive Gunsan, disembark, tour ends"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "선상",
+            "en": "Aboard"
+          },
+          "l": "",
+          "d": ""
+        },
+        "stay": null,
+        "move": ""
+      }
+    ],
+    "meals": {
+      "note": {
+        "ko": "선상 기본 레스토랑의 조식·중식·석식을 포함합니다. 기항지 관광 일정에 따라 일부 식사는 현지식으로 대체될 수 있고, 음료·주류·유료 레스토랑은 별도입니다.",
+        "en": "Breakfast, lunch and dinner in the main dining rooms aboard are included. Some meals may be local on excursion days; drinks, alcohol and speciality restaurants are extra."
+      },
+      "special": []
+    },
+    "points": [
+      {
+        "ko": "석도페리 크루즈",
+        "en": "Shidao Ferry cruise"
+      },
+      {
+        "ko": "군산 · 산동 · 선고정 · 군산 기항",
+        "en": "Calls at Gunsan · Shandong · Xiangu Ding · Gunsan"
+      },
+      {
+        "ko": "군산 출도착 — 항공 불필요",
+        "en": "Round trip from Gunsan — no flight needed"
+      }
+    ],
+    "notes": [
+      {
+        "ko": "기항 순서와 해상일은 선사 사정과 기상에 따라 달라질 수 있습니다.",
+        "en": "Port order and sea days may change with the cruise line and weather."
+      },
+      {
+        "ko": "여권 유효기간은 출발일 기준 6개월 이상 남아 있어야 하며, 국가별 비자·입국 조건은 예약 시 확인해 드립니다.",
+        "en": "Your passport must be valid for at least 6 months beyond departure; visa and entry rules are confirmed at booking."
+      },
+      {
+        "ko": "선실 등급별 요금과 잔여 객실은 출항일·선사 사정에 따라 달라집니다. 최소 출발 인원과 취소·변경 규정은 예약 시 안내드립니다.",
+        "en": "Rates and availability vary by cabin grade, departure and cruise line; minimum numbers and cancellation terms are advised at booking."
+      },
+      {
+        "ko": "선박 Tax(항만세)는 상품가에 포함되지 않습니다.",
+        "en": "Port taxes are not included in the price."
+      }
+    ],
+    "hotelNote": {
+      "ko": "선실 등급·위치는 선사 배정에 따라 달라질 수 있으며, 확정 선실은 출발 전 안내드립니다. 선박 사정에 따라 동급 선박·선실로 변경될 수 있습니다.",
+      "en": "Cabin grade and location are assigned by the cruise line and confirmed before departure; the ship or cabin may be changed to an equivalent category."
+    }
   }
+  /* <MM_DT_CRUISE_END> */
 };

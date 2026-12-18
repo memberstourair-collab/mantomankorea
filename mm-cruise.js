@@ -1,0 +1,3039 @@
+/*
+  MAN TO MAN Korea / MEMBERS Tour — proprietary file: mm-cruise.js
+  Origin: MTM-ORIGIN-20261218-CRUISE34
+  © 2026 MAN TO MAN Korea · MEMBERS Tour. All rights reserved.
+  Unauthorized reproduction, distribution or automated collection is prohibited.
+  https://mantomankorea.com/rights.html
+*/
+/* ============================================================================
+   크루즈 라인업 (2026-12-18) — 「로터스 투어 상품 리스트(2026-12-09)」 크루즈 3개 시트 반영
+   · 장거리(지중해·알래스카·노르웨이·미서부) · 단거리(동남아·일본) · 한국출발(부산·군산)
+   · 엑셀의 출항일·선실별 행을 항해(상품) 단위 34종으로 묶었습니다. 출항일·객실은 상세에 표기.
+   · 상품가(price)는 null — 파트너가 입력합니다(공급사 원가·수수료·상호는 사이트에 넣지 않습니다).
+   · 상세일정·선박/선실·식사·포함 4탭 자료는 mm-detail-data.js (상품 코드로 연결).
+   · 세부지역(subregion) — med(지중해) · alaska(알래스카) · nordic(노르웨이·피오르드) ·
+     uswest(미서부) · sea(동남아) · japan(일본) · korea(한국출발)  — mta-taxonomy.js 「cruise」
+   ========================================================================== */
+window.MM_CR = [
+ {
+  "code": "MTA-CR-WMED1",
+  "ko": "[서부지중해 8박10일] 코스타 토스카나 — 로마 · 사보나 · 마르세유 · 바르셀로나 · 마요르카 · 팔레르모",
+  "en": "[Western Mediterranean 8N10D] Costa Toscana — Rome · Savona · Marseille · Barcelona · Mallorca · Palermo",
+  "region": "cruise",
+  "subregion": "med",
+  "style": [
+   "senior",
+   "family"
+  ],
+  "days": 10,
+  "nights": 8,
+  "dur": "",
+  "price": null,
+  "photo": "images/outbound-spain.webp",
+  "badge": "지중해 8박10일",
+  "min": 2,
+  "priv": false,
+  "three": false,
+  "sum": "서부지중해 크루즈 8박 10일 — 코스타 토스카나(18.6만톤)의 내측 · 발코니 객실로 로마 · 사보나 · 마르세유 · 바르셀로나 · 마요르카 · 팔레르모 코스를 도는 항해입니다. 카타르항공(QR) 왕복 항공이 포함되고, 선박 Tax는 불포함, 선내 팁은 불포함, 기항지 관광은 포함. 출항일 2027.4.8 · 4.29.",
+  "sumEn": "Western Mediterranean cruise, 8 nights / 10 days aboard Costa Toscana (186,000 GT) in Inside · Balcony cabins, calling at Rome · Savona · Marseille · Barcelona · Mallorca · Palermo. Return flights with Qatar Airways (QR) included; port taxes not included, onboard gratuities not included, shore excursions included. Departures: 2027.4.8 · 2027.4.29.",
+  "it": [
+   "1일차 인천 → 로마 · 코스타 토스카나 탑승 — 인천국제공항 출발 · 카타르항공(QR) 편 · 로마 도착 · 코스타 토스카나 탑승 수속 · 출항",
+   "2일차 사보나 기항 — 사보나 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "3일차 마르세유 기항 — 마르세유 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "4일차 바르셀로나 기항 — 바르셀로나 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "5일차 바르셀로나 (선상 체류) — 바르셀로나 기항 · 선상 체류 · 자유 관광",
+   "6일차 마요르카 기항 — 마요르카 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "7일차 팔레르모 기항 — 팔레르모 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "8일차 해상 — 종일 항해 — 선내 시설·공연·식사 등 자유 일정",
+   "9일차 로마 하선 · 인천 출발 — 코스타 토스카나 하선 · 공항으로 이동 · 카타르항공(QR) 편 출발 (기내 1박)",
+   "10일차 인천 도착 — 인천국제공항 도착 · 입국 수속 후 해산"
+  ],
+  "itEn": [
+   "Day 1 Incheon → Rome · board Costa Toscana — Depart Incheon International Airport on Qatar Airways (QR) · Arrive Rome · check in for Costa Toscana · sets sail",
+   "Day 2 Call at Savona — Call at Savona · shore excursion included",
+   "Day 3 Call at Marseille — Call at Marseille · shore excursion included",
+   "Day 4 Call at Barcelona — Call at Barcelona · shore excursion included",
+   "Day 5 Barcelona (overnight in port) — At Barcelona · overnight aboard · free time ashore",
+   "Day 6 Call at Mallorca — Call at Mallorca · shore excursion included",
+   "Day 7 Call at Palermo — Call at Palermo · shore excursion included",
+   "Day 8 At sea — Free time aboard — dining, pools, shows",
+   "Day 9 Disembark Rome · fly home — Disembark Costa Toscana · transfer to the airport · Depart on Qatar Airways (QR) (overnight flight)",
+   "Day 10 Arrive Incheon — Arrive Incheon International Airport · immigration · tour ends"
+  ],
+  "inc": [
+   "왕복 항공료 — 카타르항공(QR) 인천 ↔ 로마",
+   "크루즈 선실 8박 — 코스타 토스카나 내측 · 발코니 (2인 1실)",
+   "선상 식사 — 조식·중식·석식 (기본 레스토랑)",
+   "전 일정 기항지 관광"
+  ],
+  "incEn": [
+   "Return air fare — Qatar Airways (QR) Incheon ↔ Rome",
+   "Cruise cabin, 8 nights — Costa Toscana, Inside · Balcony (twin sharing)",
+   "Meals aboard — breakfast, lunch and dinner (main dining)",
+   "Shore excursions throughout"
+  ],
+  "exc": [
+   "여행자보험",
+   "개인 경비 · 음료 · 주류",
+   "유료 레스토랑 · 스파 · 마사지 등 선내 유료 시설",
+   "선박 Tax(항만세)",
+   "선내 팁",
+   "1인 1실 사용 시 싱글차지",
+   "비자 발급 비용 (필요 시)"
+  ],
+  "excEn": [
+   "Travel insurance",
+   "Personal expenses, drinks and alcohol",
+   "Speciality restaurants, spa and other paid onboard facilities",
+   "Port taxes",
+   "Onboard gratuities",
+   "Single supplement for sole cabin use",
+   "Visa fees where required"
+  ],
+  "tags": [
+   "#크루즈",
+   "#서부지중해",
+   "#코스타토스카나"
+  ],
+  "dep": {
+   "ko": "2027.4.8 · 4.29",
+   "en": "2027.4.8 · 2027.4.29"
+  },
+  "city": {
+   "ko": "로마",
+   "en": "Rome"
+  },
+  "rooms": [],
+  "roomJoin": false,
+  "care": [],
+  "guide": false
+ },
+ {
+  "code": "MTA-CR-WMED2",
+  "ko": "[서부지중해 8박10일] 코스타 토스카나 — 로마 · 제노아 · 마르세유 · 프로방스 · 바르셀로나 · 이비자 · 팔레르모",
+  "en": "[Western Mediterranean 8N10D] Costa Toscana — Rome · Genoa · Marseille · Provence · Barcelona · Ibiza · Palermo",
+  "region": "cruise",
+  "subregion": "med",
+  "style": [
+   "senior",
+   "family"
+  ],
+  "days": 10,
+  "nights": 8,
+  "dur": "",
+  "price": null,
+  "photo": "images/outbound-europe.webp",
+  "badge": "지중해 8박10일",
+  "min": 2,
+  "priv": false,
+  "three": false,
+  "sum": "서부지중해 크루즈 8박 10일 — 코스타 토스카나(18.6만톤)의 내측 · 발코니 객실로 로마 · 제노아 · 마르세유 · 프로방스 · 바르셀로나 · 이비자 · 팔레르모 코스를 도는 항해입니다. 카타르항공(QR) 왕복 항공이 포함되고, 선박 Tax는 불포함, 선내 팁은 불포함, 기항지 관광은 포함. 출항일 2027.5.13 · 6.3.",
+  "sumEn": "Western Mediterranean cruise, 8 nights / 10 days aboard Costa Toscana (186,000 GT) in Inside · Balcony cabins, calling at Rome · Genoa · Marseille · Provence · Barcelona · Ibiza · Palermo. Return flights with Qatar Airways (QR) included; port taxes not included, onboard gratuities not included, shore excursions included. Departures: 2027.5.13 · 2027.6.3.",
+  "it": [
+   "1일차 인천 → 로마 · 코스타 토스카나 탑승 — 인천국제공항 출발 · 카타르항공(QR) 편 · 로마 도착 · 코스타 토스카나 탑승 수속 · 출항",
+   "2일차 제노아 기항 — 제노아 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "3일차 마르세유 기항 — 마르세유 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "4일차 프로방스 기항 — 프로방스 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "5일차 프로방스 (선상 체류) — 프로방스 기항 · 선상 체류 · 자유 관광",
+   "6일차 바르셀로나 기항 — 바르셀로나 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "7일차 이비자 기항 — 이비자 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "8일차 팔레르모 기항 — 팔레르모 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "9일차 로마 하선 · 인천 출발 — 코스타 토스카나 하선 · 공항으로 이동 · 카타르항공(QR) 편 출발 (기내 1박)",
+   "10일차 인천 도착 — 인천국제공항 도착 · 입국 수속 후 해산"
+  ],
+  "itEn": [
+   "Day 1 Incheon → Rome · board Costa Toscana — Depart Incheon International Airport on Qatar Airways (QR) · Arrive Rome · check in for Costa Toscana · sets sail",
+   "Day 2 Call at Genoa — Call at Genoa · shore excursion included",
+   "Day 3 Call at Marseille — Call at Marseille · shore excursion included",
+   "Day 4 Call at Provence — Call at Provence · shore excursion included",
+   "Day 5 Provence (overnight in port) — At Provence · overnight aboard · free time ashore",
+   "Day 6 Call at Barcelona — Call at Barcelona · shore excursion included",
+   "Day 7 Call at Ibiza — Call at Ibiza · shore excursion included",
+   "Day 8 Call at Palermo — Call at Palermo · shore excursion included",
+   "Day 9 Disembark Rome · fly home — Disembark Costa Toscana · transfer to the airport · Depart on Qatar Airways (QR) (overnight flight)",
+   "Day 10 Arrive Incheon — Arrive Incheon International Airport · immigration · tour ends"
+  ],
+  "inc": [
+   "왕복 항공료 — 카타르항공(QR) 인천 ↔ 로마",
+   "크루즈 선실 8박 — 코스타 토스카나 내측 · 발코니 (2인 1실)",
+   "선상 식사 — 조식·중식·석식 (기본 레스토랑)",
+   "전 일정 기항지 관광"
+  ],
+  "incEn": [
+   "Return air fare — Qatar Airways (QR) Incheon ↔ Rome",
+   "Cruise cabin, 8 nights — Costa Toscana, Inside · Balcony (twin sharing)",
+   "Meals aboard — breakfast, lunch and dinner (main dining)",
+   "Shore excursions throughout"
+  ],
+  "exc": [
+   "여행자보험",
+   "개인 경비 · 음료 · 주류",
+   "유료 레스토랑 · 스파 · 마사지 등 선내 유료 시설",
+   "선박 Tax(항만세)",
+   "선내 팁",
+   "1인 1실 사용 시 싱글차지",
+   "비자 발급 비용 (필요 시)"
+  ],
+  "excEn": [
+   "Travel insurance",
+   "Personal expenses, drinks and alcohol",
+   "Speciality restaurants, spa and other paid onboard facilities",
+   "Port taxes",
+   "Onboard gratuities",
+   "Single supplement for sole cabin use",
+   "Visa fees where required"
+  ],
+  "tags": [
+   "#크루즈",
+   "#서부지중해",
+   "#코스타토스카나"
+  ],
+  "dep": {
+   "ko": "2027.5.13 · 6.3",
+   "en": "2027.5.13 · 2027.6.3"
+  },
+  "city": {
+   "ko": "로마",
+   "en": "Rome"
+  },
+  "rooms": [],
+  "roomJoin": false,
+  "care": [],
+  "guide": false
+ },
+ {
+  "code": "MTA-CR-EMED1",
+  "ko": "[동부지중해 8박11일] MSC 디비나 — 로마 · 미코노스 · 마르마리스(튀르키예) · 산토리니 · 나폴리 · 로마",
+  "en": "[Eastern Mediterranean 8N11D] MSC Divina — Rome · Mykonos · Marmaris · Santorini · Naples · Rome",
+  "region": "cruise",
+  "subregion": "med",
+  "style": [
+   "senior",
+   "family"
+  ],
+  "days": 11,
+  "nights": 8,
+  "dur": "",
+  "price": null,
+  "photo": "images/outbound-europe.webp",
+  "badge": "동부지중해 8박11일",
+  "min": 2,
+  "priv": false,
+  "three": false,
+  "sum": "동부지중해 크루즈 8박 11일 — MSC 디비나(14만톤)의 발코니 객실로 로마 · 미코노스 · 마르마리스(튀르키예) · 산토리니 · 나폴리 · 로마 코스를 도는 항해입니다. 에티하드항공(EY) 왕복 항공이 포함되고, 선박 Tax는 포함, 선내 팁은 포함(금액 변동), 기항지 관광은 포함. 출항일 2027.4.22.",
+  "sumEn": "Eastern Mediterranean cruise, 8 nights / 11 days aboard MSC Divina (140,000 GT) in Balcony cabins, calling at Rome · Mykonos · Marmaris · Santorini · Naples · Rome. Return flights with Etihad Airways (EY) included; port taxes included, onboard gratuities included (rate varies), shore excursions included. Departures: 2027.4.22.",
+  "it": [
+   "1일차 인천 → 로마 · MSC 디비나 탑승 — 인천국제공항 출발 · 에티하드항공(EY) 편 · 로마 도착 · MSC 디비나 탑승 수속 · 출항",
+   "2일차 미코노스 기항 — 미코노스 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "3일차 마르마리스(튀르키예) 기항 — 마르마리스(터키) 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "4일차 해상 — 종일 항해 — 선내 시설·공연·식사 등 자유 일정",
+   "5일차 마르마리스(튀르키예) (선상 체류) — 마르마리스(튀르키예) 기항 · 선상 체류 · 자유 관광",
+   "6일차 해상 — 종일 항해 — 선내 시설·공연·식사 등 자유 일정",
+   "7일차 산토리니 기항 — 산토리니 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "8일차 나폴리 기항 — 나폴리 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "9일차 해상 — 종일 항해 — 선내 시설·공연·식사 등 자유 일정",
+   "10일차 로마 하선 · 인천 출발 — MSC 디비나 하선 · 공항으로 이동 · 에티하드항공(EY) 편 출발 (기내 1박)",
+   "11일차 인천 도착 — 인천국제공항 도착 · 입국 수속 후 해산"
+  ],
+  "itEn": [
+   "Day 1 Incheon → Rome · board MSC Divina — Depart Incheon International Airport on Etihad Airways (EY) · Arrive Rome · check in for MSC Divina · sets sail",
+   "Day 2 Call at Mykonos — Call at Mykonos · shore excursion included",
+   "Day 3 Call at Marmaris — Call at Marmaris · shore excursion included",
+   "Day 4 At sea — Free time aboard — dining, pools, shows",
+   "Day 5 Marmaris (overnight in port) — At Marmaris · overnight aboard · free time ashore",
+   "Day 6 At sea — Free time aboard — dining, pools, shows",
+   "Day 7 Call at Santorini — Call at Santorini · shore excursion included",
+   "Day 8 Call at Naples — Call at Naples · shore excursion included",
+   "Day 9 At sea — Free time aboard — dining, pools, shows",
+   "Day 10 Disembark Rome · fly home — Disembark MSC Divina · transfer to the airport · Depart on Etihad Airways (EY) (overnight flight)",
+   "Day 11 Arrive Incheon — Arrive Incheon International Airport · immigration · tour ends"
+  ],
+  "inc": [
+   "왕복 항공료 — 에티하드항공(EY) 인천 ↔ 로마",
+   "크루즈 선실 8박 — MSC 디비나 발코니 (2인 1실)",
+   "선상 식사 — 조식·중식·석식 (기본 레스토랑)",
+   "전 일정 기항지 관광",
+   "선박 Tax(항만세)",
+   "선내 팁 (출항일·선실별 금액 변동)"
+  ],
+  "incEn": [
+   "Return air fare — Etihad Airways (EY) Incheon ↔ Rome",
+   "Cruise cabin, 8 nights — MSC Divina, Balcony (twin sharing)",
+   "Meals aboard — breakfast, lunch and dinner (main dining)",
+   "Shore excursions throughout",
+   "Port taxes",
+   "Onboard gratuities (rate varies by departure and cabin)"
+  ],
+  "exc": [
+   "여행자보험",
+   "개인 경비 · 음료 · 주류",
+   "유료 레스토랑 · 스파 · 마사지 등 선내 유료 시설",
+   "1인 1실 사용 시 싱글차지",
+   "비자 발급 비용 (필요 시)"
+  ],
+  "excEn": [
+   "Travel insurance",
+   "Personal expenses, drinks and alcohol",
+   "Speciality restaurants, spa and other paid onboard facilities",
+   "Single supplement for sole cabin use",
+   "Visa fees where required"
+  ],
+  "tags": [
+   "#크루즈",
+   "#동부지중해",
+   "#MSC디비나"
+  ],
+  "dep": {
+   "ko": "2027.4.22",
+   "en": "2027.4.22"
+  },
+  "city": {
+   "ko": "로마",
+   "en": "Rome"
+  },
+  "rooms": [],
+  "roomJoin": false,
+  "care": [],
+  "guide": false
+ },
+ {
+  "code": "MTA-CR-EMED2",
+  "ko": "[동부지중해 8박11일] 로얄캐리비안 오디세이 — 로마 · 산토리니 · 에페소 · 미코노스 · 나폴리",
+  "en": "[Eastern Mediterranean 8N11D] Royal Caribbean Odyssey of the Seas — Rome · Santorini · Ephesus · Mykonos · Naples",
+  "region": "cruise",
+  "subregion": "med",
+  "style": [
+   "senior",
+   "family"
+  ],
+  "days": 11,
+  "nights": 8,
+  "dur": "",
+  "price": null,
+  "photo": "images/outbound-spain.webp",
+  "badge": "동부지중해 8박11일",
+  "min": 2,
+  "priv": false,
+  "three": false,
+  "sum": "동부지중해 크루즈 8박 11일 — 로얄캐리비안 오디세이(17만톤)의 발코니 객실로 로마 · 산토리니 · 에페소 · 미코노스 · 나폴리 코스를 도는 항해입니다. 카타르항공(QR) 왕복 항공이 포함되고, 선박 Tax는 포함, 선내 팁은 포함, 기항지 관광은 포함. 출항일 2027.5.7 · 10.8.",
+  "sumEn": "Eastern Mediterranean cruise, 8 nights / 11 days aboard Royal Caribbean Odyssey of the Seas (170,000 GT) in Balcony cabins, calling at Rome · Santorini · Ephesus · Mykonos · Naples. Return flights with Qatar Airways (QR) included; port taxes included, onboard gratuities included, shore excursions included. Departures: 2027.5.7 · 2027.10.8.",
+  "it": [
+   "1일차 인천 → 로마 · 로얄캐리비안 오디세이 탑승 — 인천국제공항 출발 · 카타르항공(QR) 편 · 로마 도착 · 로얄캐리비안 오디세이 탑승 수속 · 출항",
+   "2일차 산토리니 기항 — 산토리니 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "3일차 에페소 기항 — 에페소 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "4일차 해상 — 종일 항해 — 선내 시설·공연·식사 등 자유 일정",
+   "5일차 미코노스 기항 — 미코노스 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "6일차 해상 — 종일 항해 — 선내 시설·공연·식사 등 자유 일정",
+   "7일차 미코노스 (선상 체류) — 미코노스 기항 · 선상 체류 · 자유 관광",
+   "8일차 나폴리 기항 — 나폴리 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "9일차 해상 — 종일 항해 — 선내 시설·공연·식사 등 자유 일정",
+   "10일차 로마 하선 · 인천 출발 — 로얄캐리비안 오디세이 하선 · 공항으로 이동 · 카타르항공(QR) 편 출발 (기내 1박)",
+   "11일차 인천 도착 — 인천국제공항 도착 · 입국 수속 후 해산"
+  ],
+  "itEn": [
+   "Day 1 Incheon → Rome · board Royal Caribbean Odyssey of the Seas — Depart Incheon International Airport on Qatar Airways (QR) · Arrive Rome · check in for Royal Caribbean Odyssey of the Seas · sets sail",
+   "Day 2 Call at Santorini — Call at Santorini · shore excursion included",
+   "Day 3 Call at Ephesus — Call at Ephesus · shore excursion included",
+   "Day 4 At sea — Free time aboard — dining, pools, shows",
+   "Day 5 Call at Mykonos — Call at Mykonos · shore excursion included",
+   "Day 6 At sea — Free time aboard — dining, pools, shows",
+   "Day 7 Mykonos (overnight in port) — At Mykonos · overnight aboard · free time ashore",
+   "Day 8 Call at Naples — Call at Naples · shore excursion included",
+   "Day 9 At sea — Free time aboard — dining, pools, shows",
+   "Day 10 Disembark Rome · fly home — Disembark Royal Caribbean Odyssey of the Seas · transfer to the airport · Depart on Qatar Airways (QR) (overnight flight)",
+   "Day 11 Arrive Incheon — Arrive Incheon International Airport · immigration · tour ends"
+  ],
+  "inc": [
+   "왕복 항공료 — 카타르항공(QR) 인천 ↔ 로마",
+   "크루즈 선실 8박 — 로얄캐리비안 오디세이 발코니 (2인 1실)",
+   "선상 식사 — 조식·중식·석식 (기본 레스토랑)",
+   "전 일정 기항지 관광",
+   "선박 Tax(항만세)",
+   "선내 팁"
+  ],
+  "incEn": [
+   "Return air fare — Qatar Airways (QR) Incheon ↔ Rome",
+   "Cruise cabin, 8 nights — Royal Caribbean Odyssey of the Seas, Balcony (twin sharing)",
+   "Meals aboard — breakfast, lunch and dinner (main dining)",
+   "Shore excursions throughout",
+   "Port taxes",
+   "Onboard gratuities"
+  ],
+  "exc": [
+   "여행자보험",
+   "개인 경비 · 음료 · 주류",
+   "유료 레스토랑 · 스파 · 마사지 등 선내 유료 시설",
+   "1인 1실 사용 시 싱글차지",
+   "비자 발급 비용 (필요 시)"
+  ],
+  "excEn": [
+   "Travel insurance",
+   "Personal expenses, drinks and alcohol",
+   "Speciality restaurants, spa and other paid onboard facilities",
+   "Single supplement for sole cabin use",
+   "Visa fees where required"
+  ],
+  "tags": [
+   "#크루즈",
+   "#동부지중해",
+   "#로얄캐리비안오디세이"
+  ],
+  "dep": {
+   "ko": "2027.5.7 · 10.8",
+   "en": "2027.5.7 · 2027.10.8"
+  },
+  "city": {
+   "ko": "로마",
+   "en": "Rome"
+  },
+  "rooms": [],
+  "roomJoin": false,
+  "care": [],
+  "guide": false
+ },
+ {
+  "code": "MTA-CR-WASIA1",
+  "ko": "[서부지중해 8박10일] MSC 월드아시아 — 바르셀로나 · 마르세유 · 제노아 · 나폴리 · 소렌토 · 타오르미나 · 발레타",
+  "en": "[Western Mediterranean 8N10D] MSC World Asia — Barcelona · Marseille · Genoa · Naples · Sorrento · Taormina · Valletta",
+  "region": "cruise",
+  "subregion": "med",
+  "style": [
+   "senior",
+   "family"
+  ],
+  "days": 10,
+  "nights": 8,
+  "dur": "",
+  "price": null,
+  "photo": "images/outbound-europe.webp",
+  "badge": "지중해 8박10일",
+  "min": 2,
+  "priv": false,
+  "three": false,
+  "sum": "서부지중해 크루즈 8박 10일 — MSC 월드아시아(21.6만톤)의 내측 · 발코니 객실로 바르셀로나 · 마르세유 · 제노아 · 나폴리 · 소렌토 · 타오르미나 · 발레타 코스를 도는 항해입니다. 카타르항공(QR) 왕복 항공이 포함되고, 선박 Tax는 불포함, 선내 팁은 불포함, 기항지 관광은 포함. 출항일 2027.4.22 · 5.20.",
+  "sumEn": "Western Mediterranean cruise, 8 nights / 10 days aboard MSC World Asia (216,000 GT) in Inside · Balcony cabins, calling at Barcelona · Marseille · Genoa · Naples · Sorrento · Taormina · Valletta. Return flights with Qatar Airways (QR) included; port taxes not included, onboard gratuities not included, shore excursions included. Departures: 2027.4.22 · 2027.5.20.",
+  "it": [
+   "1일차 인천 → 바르셀로나 · MSC 월드아시아 탑승 — 인천국제공항 출발 · 카타르항공(QR) 편 · 바르셀로나 도착 · MSC 월드아시아 탑승 수속 · 출항",
+   "2일차 마르세유 기항 — 마르세유 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "3일차 제노아 기항 — 제노아 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "4일차 나폴리 기항 — 나폴리 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "5일차 나폴리 (선상 체류) — 나폴리 기항 · 선상 체류 · 자유 관광",
+   "6일차 소렌토 기항 — 소렌토 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "7일차 타오르미나 기항 — 타오르미나 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "8일차 발레타 기항 — 발레타 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "9일차 바르셀로나 하선 · 인천 출발 — MSC 월드아시아 하선 · 공항으로 이동 · 카타르항공(QR) 편 출발 (기내 1박)",
+   "10일차 인천 도착 — 인천국제공항 도착 · 입국 수속 후 해산"
+  ],
+  "itEn": [
+   "Day 1 Incheon → Barcelona · board MSC World Asia — Depart Incheon International Airport on Qatar Airways (QR) · Arrive Barcelona · check in for MSC World Asia · sets sail",
+   "Day 2 Call at Marseille — Call at Marseille · shore excursion included",
+   "Day 3 Call at Genoa — Call at Genoa · shore excursion included",
+   "Day 4 Call at Naples — Call at Naples · shore excursion included",
+   "Day 5 Naples (overnight in port) — At Naples · overnight aboard · free time ashore",
+   "Day 6 Call at Sorrento — Call at Sorrento · shore excursion included",
+   "Day 7 Call at Taormina — Call at Taormina · shore excursion included",
+   "Day 8 Call at Valletta — Call at Valletta · shore excursion included",
+   "Day 9 Disembark Barcelona · fly home — Disembark MSC World Asia · transfer to the airport · Depart on Qatar Airways (QR) (overnight flight)",
+   "Day 10 Arrive Incheon — Arrive Incheon International Airport · immigration · tour ends"
+  ],
+  "inc": [
+   "왕복 항공료 — 카타르항공(QR) 인천 ↔ 바르셀로나",
+   "크루즈 선실 8박 — MSC 월드아시아 내측 · 발코니 (2인 1실)",
+   "선상 식사 — 조식·중식·석식 (기본 레스토랑)",
+   "전 일정 기항지 관광"
+  ],
+  "incEn": [
+   "Return air fare — Qatar Airways (QR) Incheon ↔ Barcelona",
+   "Cruise cabin, 8 nights — MSC World Asia, Inside · Balcony (twin sharing)",
+   "Meals aboard — breakfast, lunch and dinner (main dining)",
+   "Shore excursions throughout"
+  ],
+  "exc": [
+   "여행자보험",
+   "개인 경비 · 음료 · 주류",
+   "유료 레스토랑 · 스파 · 마사지 등 선내 유료 시설",
+   "선박 Tax(항만세)",
+   "선내 팁",
+   "1인 1실 사용 시 싱글차지",
+   "비자 발급 비용 (필요 시)"
+  ],
+  "excEn": [
+   "Travel insurance",
+   "Personal expenses, drinks and alcohol",
+   "Speciality restaurants, spa and other paid onboard facilities",
+   "Port taxes",
+   "Onboard gratuities",
+   "Single supplement for sole cabin use",
+   "Visa fees where required"
+  ],
+  "tags": [
+   "#크루즈",
+   "#서부지중해",
+   "#MSC월드아시아"
+  ],
+  "dep": {
+   "ko": "2027.4.22 · 5.20",
+   "en": "2027.4.22 · 2027.5.20"
+  },
+  "city": {
+   "ko": "바르셀로나",
+   "en": "Barcelona"
+  },
+  "rooms": [],
+  "roomJoin": false,
+  "care": [],
+  "guide": false
+ },
+ {
+  "code": "MTA-CR-WASIA2",
+  "ko": "[서부지중해 8박10일] MSC 월드아시아 — 나폴리 · 소렌토 · 발레타 · 바르셀로나 · 마르세유 · 프로방스 · 제노아",
+  "en": "[Western Mediterranean 8N10D] MSC World Asia — Naples · Sorrento · Valletta · Barcelona · Marseille · Provence · Genoa",
+  "region": "cruise",
+  "subregion": "med",
+  "style": [
+   "senior",
+   "family"
+  ],
+  "days": 10,
+  "nights": 8,
+  "dur": "",
+  "price": null,
+  "photo": "images/outbound-spain.webp",
+  "badge": "지중해 8박10일",
+  "min": 2,
+  "priv": false,
+  "three": false,
+  "sum": "서부지중해 크루즈 8박 10일 — MSC 월드아시아(21.6만톤)의 내측 · 발코니 객실로 나폴리 · 소렌토 · 발레타 · 바르셀로나 · 마르세유 · 프로방스 · 제노아 코스를 도는 항해입니다. 카타르항공(QR) 왕복 항공이 포함되고, 선박 Tax는 불포함, 선내 팁은 불포함, 기항지 관광은 포함. 출항일 2027.6.3.",
+  "sumEn": "Western Mediterranean cruise, 8 nights / 10 days aboard MSC World Asia (216,000 GT) in Inside · Balcony cabins, calling at Naples · Sorrento · Valletta · Barcelona · Marseille · Provence · Genoa. Return flights with Qatar Airways (QR) included; port taxes not included, onboard gratuities not included, shore excursions included. Departures: 2027.6.3.",
+  "it": [
+   "1일차 인천 → 나폴리 · MSC 월드아시아 탑승 — 인천국제공항 출발 · 카타르항공(QR) 편 · 나폴리 도착 · MSC 월드아시아 탑승 수속 · 출항",
+   "2일차 소렌토 기항 — 소렌토 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "3일차 발레타 기항 — 발레타 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "4일차 바르셀로나 기항 — 바르셀로나 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "5일차 바르셀로나 (선상 체류) — 바르셀로나 기항 · 선상 체류 · 자유 관광",
+   "6일차 마르세유 기항 — 마르세유 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "7일차 프로방스 기항 — 프로방스 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "8일차 제노아 기항 — 제노아 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "9일차 나폴리 하선 · 인천 출발 — MSC 월드아시아 하선 · 공항으로 이동 · 카타르항공(QR) 편 출발 (기내 1박)",
+   "10일차 인천 도착 — 인천국제공항 도착 · 입국 수속 후 해산"
+  ],
+  "itEn": [
+   "Day 1 Incheon → Naples · board MSC World Asia — Depart Incheon International Airport on Qatar Airways (QR) · Arrive Naples · check in for MSC World Asia · sets sail",
+   "Day 2 Call at Sorrento — Call at Sorrento · shore excursion included",
+   "Day 3 Call at Valletta — Call at Valletta · shore excursion included",
+   "Day 4 Call at Barcelona — Call at Barcelona · shore excursion included",
+   "Day 5 Barcelona (overnight in port) — At Barcelona · overnight aboard · free time ashore",
+   "Day 6 Call at Marseille — Call at Marseille · shore excursion included",
+   "Day 7 Call at Provence — Call at Provence · shore excursion included",
+   "Day 8 Call at Genoa — Call at Genoa · shore excursion included",
+   "Day 9 Disembark Naples · fly home — Disembark MSC World Asia · transfer to the airport · Depart on Qatar Airways (QR) (overnight flight)",
+   "Day 10 Arrive Incheon — Arrive Incheon International Airport · immigration · tour ends"
+  ],
+  "inc": [
+   "왕복 항공료 — 카타르항공(QR) 인천 ↔ 나폴리",
+   "크루즈 선실 8박 — MSC 월드아시아 내측 · 발코니 (2인 1실)",
+   "선상 식사 — 조식·중식·석식 (기본 레스토랑)",
+   "전 일정 기항지 관광"
+  ],
+  "incEn": [
+   "Return air fare — Qatar Airways (QR) Incheon ↔ Naples",
+   "Cruise cabin, 8 nights — MSC World Asia, Inside · Balcony (twin sharing)",
+   "Meals aboard — breakfast, lunch and dinner (main dining)",
+   "Shore excursions throughout"
+  ],
+  "exc": [
+   "여행자보험",
+   "개인 경비 · 음료 · 주류",
+   "유료 레스토랑 · 스파 · 마사지 등 선내 유료 시설",
+   "선박 Tax(항만세)",
+   "선내 팁",
+   "1인 1실 사용 시 싱글차지",
+   "비자 발급 비용 (필요 시)"
+  ],
+  "excEn": [
+   "Travel insurance",
+   "Personal expenses, drinks and alcohol",
+   "Speciality restaurants, spa and other paid onboard facilities",
+   "Port taxes",
+   "Onboard gratuities",
+   "Single supplement for sole cabin use",
+   "Visa fees where required"
+  ],
+  "tags": [
+   "#크루즈",
+   "#서부지중해",
+   "#MSC월드아시아"
+  ],
+  "dep": {
+   "ko": "2027.6.3",
+   "en": "2027.6.3"
+  },
+  "city": {
+   "ko": "나폴리",
+   "en": "Naples"
+  },
+  "rooms": [],
+  "roomJoin": false,
+  "care": [],
+  "guide": false
+ },
+ {
+  "code": "MTA-CR-VIRTUOSA1",
+  "ko": "[서부지중해 8박11일] MSC 버츄오사 — 바르셀로나 · 라클레트 · 이탈리아 · 프랑스",
+  "en": "[Western Mediterranean 8N11D] MSC Virtuosa — Barcelona · Laclette · Italy · France",
+  "region": "cruise",
+  "subregion": "med",
+  "style": [
+   "senior",
+   "family"
+  ],
+  "days": 11,
+  "nights": 8,
+  "dur": "",
+  "price": null,
+  "photo": "images/outbound-spain.webp",
+  "badge": "지중해 8박11일",
+  "min": 2,
+  "priv": false,
+  "three": false,
+  "sum": "서부지중해 크루즈 8박 11일 — MSC 버츄오사(18만톤)의 발코니 객실로 바르셀로나 · 라클레트 · 이탈리아 · 프랑스 코스를 도는 항해입니다. 카타르항공(QR) 왕복 항공이 포함되고, 선박 Tax는 포함, 선내 팁은 포함, 기항지 관광은 포함. 출항일 2027.5.9.",
+  "sumEn": "Western Mediterranean cruise, 8 nights / 11 days aboard MSC Virtuosa (180,000 GT) in Balcony cabins, calling at Barcelona · Laclette · Italy · France. Return flights with Qatar Airways (QR) included; port taxes included, onboard gratuities included, shore excursions included. Departures: 2027.5.9.",
+  "it": [
+   "1일차 인천 → 바르셀로나 · MSC 버츄오사 탑승 — 인천국제공항 출발 · 카타르항공(QR) 편 · 바르셀로나 도착 · MSC 버츄오사 탑승 수속 · 출항",
+   "2일차 라클레트 기항 — 라클레트 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "3일차 해상 — 종일 항해 — 선내 시설·공연·식사 등 자유 일정",
+   "4일차 해상 — 종일 항해 — 선내 시설·공연·식사 등 자유 일정",
+   "5일차 라클레트 (선상 체류) — 라클레트 기항 · 선상 체류 · 자유 관광",
+   "6일차 이탈리아 기항 — 이탈리아 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "7일차 프랑스 기항 — 프랑스 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "8일차 해상 — 종일 항해 — 선내 시설·공연·식사 등 자유 일정",
+   "9일차 해상 — 종일 항해 — 선내 시설·공연·식사 등 자유 일정",
+   "10일차 바르셀로나 하선 · 인천 출발 — MSC 버츄오사 하선 · 공항으로 이동 · 카타르항공(QR) 편 출발 (기내 1박)",
+   "11일차 인천 도착 — 인천국제공항 도착 · 입국 수속 후 해산"
+  ],
+  "itEn": [
+   "Day 1 Incheon → Barcelona · board MSC Virtuosa — Depart Incheon International Airport on Qatar Airways (QR) · Arrive Barcelona · check in for MSC Virtuosa · sets sail",
+   "Day 2 Call at Laclette — Call at Laclette · shore excursion included",
+   "Day 3 At sea — Free time aboard — dining, pools, shows",
+   "Day 4 At sea — Free time aboard — dining, pools, shows",
+   "Day 5 Laclette (overnight in port) — At Laclette · overnight aboard · free time ashore",
+   "Day 6 Call at Italy — Call at Italy · shore excursion included",
+   "Day 7 Call at France — Call at France · shore excursion included",
+   "Day 8 At sea — Free time aboard — dining, pools, shows",
+   "Day 9 At sea — Free time aboard — dining, pools, shows",
+   "Day 10 Disembark Barcelona · fly home — Disembark MSC Virtuosa · transfer to the airport · Depart on Qatar Airways (QR) (overnight flight)",
+   "Day 11 Arrive Incheon — Arrive Incheon International Airport · immigration · tour ends"
+  ],
+  "inc": [
+   "왕복 항공료 — 카타르항공(QR) 인천 ↔ 바르셀로나",
+   "크루즈 선실 8박 — MSC 버츄오사 발코니 (2인 1실)",
+   "선상 식사 — 조식·중식·석식 (기본 레스토랑)",
+   "전 일정 기항지 관광",
+   "선박 Tax(항만세)",
+   "선내 팁"
+  ],
+  "incEn": [
+   "Return air fare — Qatar Airways (QR) Incheon ↔ Barcelona",
+   "Cruise cabin, 8 nights — MSC Virtuosa, Balcony (twin sharing)",
+   "Meals aboard — breakfast, lunch and dinner (main dining)",
+   "Shore excursions throughout",
+   "Port taxes",
+   "Onboard gratuities"
+  ],
+  "exc": [
+   "여행자보험",
+   "개인 경비 · 음료 · 주류",
+   "유료 레스토랑 · 스파 · 마사지 등 선내 유료 시설",
+   "1인 1실 사용 시 싱글차지",
+   "비자 발급 비용 (필요 시)"
+  ],
+  "excEn": [
+   "Travel insurance",
+   "Personal expenses, drinks and alcohol",
+   "Speciality restaurants, spa and other paid onboard facilities",
+   "Single supplement for sole cabin use",
+   "Visa fees where required"
+  ],
+  "tags": [
+   "#크루즈",
+   "#서부지중해",
+   "#MSC버츄오사"
+  ],
+  "dep": {
+   "ko": "2027.5.9",
+   "en": "2027.5.9"
+  },
+  "city": {
+   "ko": "바르셀로나",
+   "en": "Barcelona"
+  },
+  "rooms": [],
+  "roomJoin": false,
+  "care": [],
+  "guide": false
+ },
+ {
+  "code": "MTA-CR-VIRTUOSA2",
+  "ko": "[서부지중해 8박11일] MSC 버츄오사 — 바르셀로나 · 라굴레티 · 팔레르모 · 나폴리 · 리보르노 · 마르세유 · 바르셀로나",
+  "en": "[Western Mediterranean 8N11D] MSC Virtuosa — Barcelona · La Goulette · Palermo · Naples · Livorno · Marseille · Barcelona",
+  "region": "cruise",
+  "subregion": "med",
+  "style": [
+   "senior",
+   "family"
+  ],
+  "days": 11,
+  "nights": 8,
+  "dur": "",
+  "price": null,
+  "photo": "images/outbound-europe.webp",
+  "badge": "지중해 8박11일",
+  "min": 2,
+  "priv": false,
+  "three": false,
+  "sum": "서부지중해 크루즈 8박 11일 — MSC 버츄오사(18만톤)의 발코니 객실로 바르셀로나 · 라굴레티 · 팔레르모 · 나폴리 · 리보르노 · 마르세유 · 바르셀로나 코스를 도는 항해입니다. 에티하드항공(EY) 왕복 항공이 포함되고, 선박 Tax는 포함, 선내 팁은 포함(금액 변동), 기항지 관광은 포함. 출항일 2027.5.10.",
+  "sumEn": "Western Mediterranean cruise, 8 nights / 11 days aboard MSC Virtuosa (180,000 GT) in Balcony cabins, calling at Barcelona · La Goulette · Palermo · Naples · Livorno · Marseille · Barcelona. Return flights with Etihad Airways (EY) included; port taxes included, onboard gratuities included (rate varies), shore excursions included. Departures: 2027.5.10.",
+  "it": [
+   "1일차 인천 → 바르셀로나 · MSC 버츄오사 탑승 — 인천국제공항 출발 · 에티하드항공(EY) 편 · 바르셀로나 도착 · MSC 버츄오사 탑승 수속 · 출항",
+   "2일차 라굴레티 기항 — 라굴레티 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "3일차 팔레르모 기항 — 팔레르모 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "4일차 나폴리 기항 — 나폴리 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "5일차 나폴리 (선상 체류) — 나폴리 기항 · 선상 체류 · 자유 관광",
+   "6일차 해상 — 종일 항해 — 선내 시설·공연·식사 등 자유 일정",
+   "7일차 리보르노 기항 — 리보르노 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "8일차 마르세유 기항 — 마르세유 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "9일차 해상 — 종일 항해 — 선내 시설·공연·식사 등 자유 일정",
+   "10일차 바르셀로나 하선 · 인천 출발 — MSC 버츄오사 하선 · 공항으로 이동 · 에티하드항공(EY) 편 출발 (기내 1박)",
+   "11일차 인천 도착 — 인천국제공항 도착 · 입국 수속 후 해산"
+  ],
+  "itEn": [
+   "Day 1 Incheon → Barcelona · board MSC Virtuosa — Depart Incheon International Airport on Etihad Airways (EY) · Arrive Barcelona · check in for MSC Virtuosa · sets sail",
+   "Day 2 Call at La Goulette — Call at La Goulette · shore excursion included",
+   "Day 3 Call at Palermo — Call at Palermo · shore excursion included",
+   "Day 4 Call at Naples — Call at Naples · shore excursion included",
+   "Day 5 Naples (overnight in port) — At Naples · overnight aboard · free time ashore",
+   "Day 6 At sea — Free time aboard — dining, pools, shows",
+   "Day 7 Call at Livorno — Call at Livorno · shore excursion included",
+   "Day 8 Call at Marseille — Call at Marseille · shore excursion included",
+   "Day 9 At sea — Free time aboard — dining, pools, shows",
+   "Day 10 Disembark Barcelona · fly home — Disembark MSC Virtuosa · transfer to the airport · Depart on Etihad Airways (EY) (overnight flight)",
+   "Day 11 Arrive Incheon — Arrive Incheon International Airport · immigration · tour ends"
+  ],
+  "inc": [
+   "왕복 항공료 — 에티하드항공(EY) 인천 ↔ 바르셀로나",
+   "크루즈 선실 8박 — MSC 버츄오사 발코니 (2인 1실)",
+   "선상 식사 — 조식·중식·석식 (기본 레스토랑)",
+   "전 일정 기항지 관광",
+   "선박 Tax(항만세)",
+   "선내 팁 (출항일·선실별 금액 변동)"
+  ],
+  "incEn": [
+   "Return air fare — Etihad Airways (EY) Incheon ↔ Barcelona",
+   "Cruise cabin, 8 nights — MSC Virtuosa, Balcony (twin sharing)",
+   "Meals aboard — breakfast, lunch and dinner (main dining)",
+   "Shore excursions throughout",
+   "Port taxes",
+   "Onboard gratuities (rate varies by departure and cabin)"
+  ],
+  "exc": [
+   "여행자보험",
+   "개인 경비 · 음료 · 주류",
+   "유료 레스토랑 · 스파 · 마사지 등 선내 유료 시설",
+   "1인 1실 사용 시 싱글차지",
+   "비자 발급 비용 (필요 시)"
+  ],
+  "excEn": [
+   "Travel insurance",
+   "Personal expenses, drinks and alcohol",
+   "Speciality restaurants, spa and other paid onboard facilities",
+   "Single supplement for sole cabin use",
+   "Visa fees where required"
+  ],
+  "tags": [
+   "#크루즈",
+   "#서부지중해",
+   "#MSC버츄오사"
+  ],
+  "dep": {
+   "ko": "2027.5.10",
+   "en": "2027.5.10"
+  },
+  "city": {
+   "ko": "바르셀로나",
+   "en": "Barcelona"
+  },
+  "rooms": [],
+  "roomJoin": false,
+  "care": [],
+  "guide": false
+ },
+ {
+  "code": "MTA-CR-LEGEND",
+  "ko": "[서부지중해 8박11일] 로얄캐리비안 레전드 — 바르셀로나 · 팔마데마요르카 · 마르세유 · 라스페치아 · 로마 · 나폴리",
+  "en": "[Western Mediterranean 8N11D] Royal Caribbean Legend of the Seas — Barcelona · Palma de Mallorca · Marseille · La Spezia · Rome · Naples",
+  "region": "cruise",
+  "subregion": "med",
+  "style": [
+   "senior",
+   "family"
+  ],
+  "days": 11,
+  "nights": 8,
+  "dur": "",
+  "price": null,
+  "photo": "images/outbound-spain.webp",
+  "badge": "지중해 8박11일",
+  "min": 2,
+  "priv": false,
+  "three": false,
+  "sum": "서부지중해 크루즈 8박 11일 — 로얄캐리비안 레전드(25만톤)의 내측 객실로 바르셀로나 · 팔마데마요르카 · 마르세유 · 라스페치아 · 로마 · 나폴리 코스를 도는 항해입니다. 카타르항공(QR) 왕복 항공이 포함되고, 선박 Tax는 포함, 선내 팁은 포함, 기항지 관광은 포함. 출항일 2027.5.21 · 5.28 · 6.4 · 6.11 · 6.18 · 6.25 · 9.3.",
+  "sumEn": "Western Mediterranean cruise, 8 nights / 11 days aboard Royal Caribbean Legend of the Seas (250,000 GT) in Inside cabins, calling at Barcelona · Palma de Mallorca · Marseille · La Spezia · Rome · Naples. Return flights with Qatar Airways (QR) included; port taxes included, onboard gratuities included, shore excursions included. Departures: 2027.5.21 · 2027.5.28 · 2027.6.4 · 2027.6.11 · 2027.6.18 · 2027.6.25 · 2027.9.3.",
+  "it": [
+   "1일차 인천 → 바르셀로나 · 로얄캐리비안 레전드 탑승 — 인천국제공항 출발 · 카타르항공(QR) 편 · 바르셀로나 도착 · 로얄캐리비안 레전드 탑승 수속 · 출항",
+   "2일차 팔마데마요르카 기항 — 팔마데마욜카 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "3일차 마르세유 기항 — 마르세유 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "4일차 마르세유 (선상 체류) — 마르세유 기항 · 선상 체류 · 자유 관광",
+   "5일차 라스페치아 기항 — 라스패치아 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "6일차 해상 — 종일 항해 — 선내 시설·공연·식사 등 자유 일정",
+   "7일차 로마 기항 — 로마 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "8일차 나폴리 기항 — 나폴리 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "9일차 해상 — 종일 항해 — 선내 시설·공연·식사 등 자유 일정",
+   "10일차 바르셀로나 하선 · 인천 출발 — 로얄캐리비안 레전드 하선 · 공항으로 이동 · 카타르항공(QR) 편 출발 (기내 1박)",
+   "11일차 인천 도착 — 인천국제공항 도착 · 입국 수속 후 해산"
+  ],
+  "itEn": [
+   "Day 1 Incheon → Barcelona · board Royal Caribbean Legend of the Seas — Depart Incheon International Airport on Qatar Airways (QR) · Arrive Barcelona · check in for Royal Caribbean Legend of the Seas · sets sail",
+   "Day 2 Call at Palma de Mallorca — Call at Palma de Mallorca · shore excursion included",
+   "Day 3 Call at Marseille — Call at Marseille · shore excursion included",
+   "Day 4 Marseille (overnight in port) — At Marseille · overnight aboard · free time ashore",
+   "Day 5 Call at La Spezia — Call at La Spezia · shore excursion included",
+   "Day 6 At sea — Free time aboard — dining, pools, shows",
+   "Day 7 Call at Rome — Call at Rome · shore excursion included",
+   "Day 8 Call at Naples — Call at Naples · shore excursion included",
+   "Day 9 At sea — Free time aboard — dining, pools, shows",
+   "Day 10 Disembark Barcelona · fly home — Disembark Royal Caribbean Legend of the Seas · transfer to the airport · Depart on Qatar Airways (QR) (overnight flight)",
+   "Day 11 Arrive Incheon — Arrive Incheon International Airport · immigration · tour ends"
+  ],
+  "inc": [
+   "왕복 항공료 — 카타르항공(QR) 인천 ↔ 바르셀로나",
+   "크루즈 선실 8박 — 로얄캐리비안 레전드 내측 (2인 1실)",
+   "선상 식사 — 조식·중식·석식 (기본 레스토랑)",
+   "전 일정 기항지 관광",
+   "선박 Tax(항만세)",
+   "선내 팁"
+  ],
+  "incEn": [
+   "Return air fare — Qatar Airways (QR) Incheon ↔ Barcelona",
+   "Cruise cabin, 8 nights — Royal Caribbean Legend of the Seas, Inside (twin sharing)",
+   "Meals aboard — breakfast, lunch and dinner (main dining)",
+   "Shore excursions throughout",
+   "Port taxes",
+   "Onboard gratuities"
+  ],
+  "exc": [
+   "여행자보험",
+   "개인 경비 · 음료 · 주류",
+   "유료 레스토랑 · 스파 · 마사지 등 선내 유료 시설",
+   "1인 1실 사용 시 싱글차지",
+   "비자 발급 비용 (필요 시)"
+  ],
+  "excEn": [
+   "Travel insurance",
+   "Personal expenses, drinks and alcohol",
+   "Speciality restaurants, spa and other paid onboard facilities",
+   "Single supplement for sole cabin use",
+   "Visa fees where required"
+  ],
+  "tags": [
+   "#크루즈",
+   "#서부지중해",
+   "#로얄캐리비안레전드"
+  ],
+  "dep": {
+   "ko": "2027.5.21 · 5.28 · 6.4 · 6.11 · 6.18 · 6.25 · 9.3",
+   "en": "2027.5.21 · 2027.5.28 · 2027.6.4 · 2027.6.11 · 2027.6.18 · 2027.6.25 · 2027.9.3"
+  },
+  "city": {
+   "ko": "바르셀로나",
+   "en": "Barcelona"
+  },
+  "rooms": [],
+  "roomJoin": false,
+  "care": [],
+  "guide": false
+ },
+ {
+  "code": "MTA-CR-WEUROPA",
+  "ko": "[서부지중해 8박11일] MSC 월드유로파 — 로마 · 메시나 · 발레타 · 바르셀로나 · 마르세유 · 제노아",
+  "en": "[Western Mediterranean 8N11D] MSC World Europa — Rome · Messina · Valletta · Barcelona · Marseille · Genoa",
+  "region": "cruise",
+  "subregion": "med",
+  "style": [
+   "senior",
+   "family"
+  ],
+  "days": 11,
+  "nights": 8,
+  "dur": "",
+  "price": null,
+  "photo": "images/outbound-europe.webp",
+  "badge": "지중해 8박11일",
+  "min": 2,
+  "priv": false,
+  "three": false,
+  "sum": "서부지중해 크루즈 8박 11일 — MSC 월드유로파(21만톤)의 내측 · 발코니 객실로 로마 · 메시나 · 발레타 · 바르셀로나 · 마르세유 · 제노아 코스를 도는 항해입니다. 카타르항공(QR) 왕복 항공이 포함되고, 선박 Tax는 포함, 선내 팁은 포함, 기항지 관광은 포함. 출항일 2027.12.4 · 2028.1.15 · 2028.2.5.",
+  "sumEn": "Western Mediterranean cruise, 8 nights / 11 days aboard MSC World Europa (210,000 GT) in Inside · Balcony cabins, calling at Rome · Messina · Valletta · Barcelona · Marseille · Genoa. Return flights with Qatar Airways (QR) included; port taxes included, onboard gratuities included, shore excursions included. Departures: 2027.12.4 · 2028.1.15 · 2028.2.5.",
+  "it": [
+   "1일차 인천 → 로마 · MSC 월드유로파 탑승 — 인천국제공항 출발 · 카타르항공(QR) 편 · 로마 도착 · MSC 월드유로파 탑승 수속 · 출항",
+   "2일차 메시나 기항 — 메시나 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "3일차 발레타 기항 — 발레타 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "4일차 바르셀로나 기항 — 바르셀로나 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "5일차 바르셀로나 (선상 체류) — 바르셀로나 기항 · 선상 체류 · 자유 관광",
+   "6일차 해상 — 종일 항해 — 선내 시설·공연·식사 등 자유 일정",
+   "7일차 마르세유 기항 — 마르세유 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "8일차 제노아 기항 — 제노아 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "9일차 해상 — 종일 항해 — 선내 시설·공연·식사 등 자유 일정",
+   "10일차 로마 하선 · 인천 출발 — MSC 월드유로파 하선 · 공항으로 이동 · 카타르항공(QR) 편 출발 (기내 1박)",
+   "11일차 인천 도착 — 인천국제공항 도착 · 입국 수속 후 해산"
+  ],
+  "itEn": [
+   "Day 1 Incheon → Rome · board MSC World Europa — Depart Incheon International Airport on Qatar Airways (QR) · Arrive Rome · check in for MSC World Europa · sets sail",
+   "Day 2 Call at Messina — Call at Messina · shore excursion included",
+   "Day 3 Call at Valletta — Call at Valletta · shore excursion included",
+   "Day 4 Call at Barcelona — Call at Barcelona · shore excursion included",
+   "Day 5 Barcelona (overnight in port) — At Barcelona · overnight aboard · free time ashore",
+   "Day 6 At sea — Free time aboard — dining, pools, shows",
+   "Day 7 Call at Marseille — Call at Marseille · shore excursion included",
+   "Day 8 Call at Genoa — Call at Genoa · shore excursion included",
+   "Day 9 At sea — Free time aboard — dining, pools, shows",
+   "Day 10 Disembark Rome · fly home — Disembark MSC World Europa · transfer to the airport · Depart on Qatar Airways (QR) (overnight flight)",
+   "Day 11 Arrive Incheon — Arrive Incheon International Airport · immigration · tour ends"
+  ],
+  "inc": [
+   "왕복 항공료 — 카타르항공(QR) 인천 ↔ 로마",
+   "크루즈 선실 8박 — MSC 월드유로파 내측 · 발코니 (2인 1실)",
+   "선상 식사 — 조식·중식·석식 (기본 레스토랑)",
+   "전 일정 기항지 관광",
+   "선박 Tax(항만세)",
+   "선내 팁"
+  ],
+  "incEn": [
+   "Return air fare — Qatar Airways (QR) Incheon ↔ Rome",
+   "Cruise cabin, 8 nights — MSC World Europa, Inside · Balcony (twin sharing)",
+   "Meals aboard — breakfast, lunch and dinner (main dining)",
+   "Shore excursions throughout",
+   "Port taxes",
+   "Onboard gratuities"
+  ],
+  "exc": [
+   "여행자보험",
+   "개인 경비 · 음료 · 주류",
+   "유료 레스토랑 · 스파 · 마사지 등 선내 유료 시설",
+   "1인 1실 사용 시 싱글차지",
+   "비자 발급 비용 (필요 시)"
+  ],
+  "excEn": [
+   "Travel insurance",
+   "Personal expenses, drinks and alcohol",
+   "Speciality restaurants, spa and other paid onboard facilities",
+   "Single supplement for sole cabin use",
+   "Visa fees where required"
+  ],
+  "tags": [
+   "#크루즈",
+   "#서부지중해",
+   "#MSC월드유로파"
+  ],
+  "dep": {
+   "ko": "2027.12.4 · 2028.1.15 · 2028.2.5",
+   "en": "2027.12.4 · 2028.1.15 · 2028.2.5"
+  },
+  "city": {
+   "ko": "로마",
+   "en": "Rome"
+  },
+  "rooms": [],
+  "roomJoin": false,
+  "care": [],
+  "guide": false
+ },
+ {
+  "code": "MTA-CR-ALASKA0",
+  "ko": "[알래스카 8박10일] 알래스카 크루즈(선사 미정) — 시애틀 · 주노 · 스캐그웨이 · 캐치칸 · 빅토리아",
+  "en": "[Alaska 8N10D] Alaska cruise (line TBA) — Seattle · Juneau · Skagway · Ketchikan · Victoria",
+  "region": "cruise",
+  "subregion": "alaska",
+  "style": [
+   "senior",
+   "family"
+  ],
+  "days": 10,
+  "nights": 8,
+  "dur": "",
+  "price": null,
+  "photo": "images/overseas/na02-a.webp",
+  "badge": "알래스카 8박10일",
+  "min": 2,
+  "priv": false,
+  "three": false,
+  "sum": "알래스카 크루즈 8박 10일 — 알래스카 크루즈(선사 미정)의 내측 · 발코니 객실로 시애틀 · 주노 · 스캐그웨이 · 캐치칸 · 빅토리아 코스를 도는 항해입니다. 델타항공(DL, 예정) 왕복 항공이 포함되고, 선박 Tax는 불포함, 선내 팁은 불포함, 기항지 관광은 포함. 출항일 2027.4.24.",
+  "sumEn": "Alaska cruise, 8 nights / 10 days aboard Alaska cruise (line TBA) in Inside · Balcony cabins, calling at Seattle · Juneau · Skagway · Ketchikan · Victoria. Return flights with Delta Air Lines (DL, planned) included; port taxes not included, onboard gratuities not included, shore excursions included. Departures: 2027.4.24.",
+  "it": [
+   "1일차 인천 → 시애틀 · 알래스카 크루즈(선사 미정) 탑승 — 인천국제공항 출발 · 델타항공(DL, 예정) 편 · 시애틀 도착 · 알래스카 크루즈(선사 미정) 탑승 수속 · 출항",
+   "2일차 주노 기항 — 주노 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "3일차 스캐그웨이 기항 — 스캐그웨이 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "4일차 스캐그웨이 (선상 체류) — 스캐그웨이 기항 · 선상 체류 · 자유 관광",
+   "5일차 해상 — 종일 항해 — 선내 시설·공연·식사 등 자유 일정",
+   "6일차 캐치칸 기항 — 캐치칸 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "7일차 빅토리아 기항 — 빅토리아 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "8일차 해상 — 종일 항해 — 선내 시설·공연·식사 등 자유 일정",
+   "9일차 시애틀 하선 · 인천 출발 — 알래스카 크루즈(선사 미정) 하선 · 공항으로 이동 · 델타항공(DL, 예정) 편 출발 (기내 1박)",
+   "10일차 인천 도착 — 인천국제공항 도착 · 입국 수속 후 해산"
+  ],
+  "itEn": [
+   "Day 1 Incheon → Seattle · board Alaska cruise (line TBA) — Depart Incheon International Airport on Delta Air Lines (DL, planned) · Arrive Seattle · check in for Alaska cruise (line TBA) · sets sail",
+   "Day 2 Call at Juneau — Call at Juneau · shore excursion included",
+   "Day 3 Call at Skagway — Call at Skagway · shore excursion included",
+   "Day 4 Skagway (overnight in port) — At Skagway · overnight aboard · free time ashore",
+   "Day 5 At sea — Free time aboard — dining, pools, shows",
+   "Day 6 Call at Ketchikan — Call at Ketchikan · shore excursion included",
+   "Day 7 Call at Victoria — Call at Victoria · shore excursion included",
+   "Day 8 At sea — Free time aboard — dining, pools, shows",
+   "Day 9 Disembark Seattle · fly home — Disembark Alaska cruise (line TBA) · transfer to the airport · Depart on Delta Air Lines (DL, planned) (overnight flight)",
+   "Day 10 Arrive Incheon — Arrive Incheon International Airport · immigration · tour ends"
+  ],
+  "inc": [
+   "왕복 항공료 — 델타항공(DL, 예정) 인천 ↔ 시애틀",
+   "크루즈 선실 8박 — 알래스카 크루즈(선사 미정) 내측 · 발코니 (2인 1실)",
+   "선상 식사 — 조식·중식·석식 (기본 레스토랑)",
+   "전 일정 기항지 관광"
+  ],
+  "incEn": [
+   "Return air fare — Delta Air Lines (DL, planned) Incheon ↔ Seattle",
+   "Cruise cabin, 8 nights — Alaska cruise (line TBA), Inside · Balcony (twin sharing)",
+   "Meals aboard — breakfast, lunch and dinner (main dining)",
+   "Shore excursions throughout"
+  ],
+  "exc": [
+   "여행자보험",
+   "개인 경비 · 음료 · 주류",
+   "유료 레스토랑 · 스파 · 마사지 등 선내 유료 시설",
+   "선박 Tax(항만세)",
+   "선내 팁",
+   "1인 1실 사용 시 싱글차지",
+   "비자 발급 비용 (필요 시)"
+  ],
+  "excEn": [
+   "Travel insurance",
+   "Personal expenses, drinks and alcohol",
+   "Speciality restaurants, spa and other paid onboard facilities",
+   "Port taxes",
+   "Onboard gratuities",
+   "Single supplement for sole cabin use",
+   "Visa fees where required"
+  ],
+  "tags": [
+   "#크루즈",
+   "#알래스카",
+   "#알래스카크루즈(선사미정)"
+  ],
+  "dep": {
+   "ko": "2027.4.24",
+   "en": "2027.4.24"
+  },
+  "city": {
+   "ko": "시애틀",
+   "en": "Seattle"
+  },
+  "rooms": [],
+  "roomJoin": false,
+  "care": [],
+  "guide": false
+ },
+ {
+  "code": "MTA-CR-ALASKA1",
+  "ko": "[알래스카 8박10일] 로얄캐리비안 퀀텀 — 시애틀 · 싯카 · 스캐그웨이 · 주노 · 빅토리아",
+  "en": "[Alaska 8N10D] Royal Caribbean Quantum of the Seas — Seattle · Sitka · Skagway · Juneau · Victoria",
+  "region": "cruise",
+  "subregion": "alaska",
+  "style": [
+   "senior",
+   "family"
+  ],
+  "days": 10,
+  "nights": 8,
+  "dur": "",
+  "price": null,
+  "photo": "images/overseas/na02-a.webp",
+  "badge": "알래스카 8박10일",
+  "min": 2,
+  "priv": false,
+  "three": false,
+  "sum": "알래스카 크루즈 8박 10일 — 로얄캐리비안 퀀텀(17만톤)의 내측 객실로 시애틀 · 싯카 · 스캐그웨이 · 주노 · 빅토리아 코스를 도는 항해입니다. 델타항공(DL) 왕복 항공이 포함되고, 선박 Tax는 포함, 선내 팁은 포함, 기항지 관광은 포함. 출항일 2027.5.2.",
+  "sumEn": "Alaska cruise, 8 nights / 10 days aboard Royal Caribbean Quantum of the Seas (170,000 GT) in Inside cabins, calling at Seattle · Sitka · Skagway · Juneau · Victoria. Return flights with Delta Air Lines (DL) included; port taxes included, onboard gratuities included, shore excursions included. Departures: 2027.5.2.",
+  "it": [
+   "1일차 인천 → 시애틀 · 로얄캐리비안 퀀텀 탑승 — 인천국제공항 출발 · 델타항공(DL) 편 · 시애틀 도착 · 로얄캐리비안 퀀텀 탑승 수속 · 출항",
+   "2일차 싯카 기항 — 싯카 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "3일차 스캐그웨이 기항 — 스캐그웨이 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "4일차 스캐그웨이 (선상 체류) — 스캐그웨이 기항 · 선상 체류 · 자유 관광",
+   "5일차 해상 — 종일 항해 — 선내 시설·공연·식사 등 자유 일정",
+   "6일차 주노 기항 — 주노 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "7일차 빅토리아 기항 — 빅토리아 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "8일차 해상 — 종일 항해 — 선내 시설·공연·식사 등 자유 일정",
+   "9일차 시애틀 하선 · 인천 출발 — 로얄캐리비안 퀀텀 하선 · 공항으로 이동 · 델타항공(DL) 편 출발 (기내 1박)",
+   "10일차 인천 도착 — 인천국제공항 도착 · 입국 수속 후 해산"
+  ],
+  "itEn": [
+   "Day 1 Incheon → Seattle · board Royal Caribbean Quantum of the Seas — Depart Incheon International Airport on Delta Air Lines (DL) · Arrive Seattle · check in for Royal Caribbean Quantum of the Seas · sets sail",
+   "Day 2 Call at Sitka — Call at Sitka · shore excursion included",
+   "Day 3 Call at Skagway — Call at Skagway · shore excursion included",
+   "Day 4 Skagway (overnight in port) — At Skagway · overnight aboard · free time ashore",
+   "Day 5 At sea — Free time aboard — dining, pools, shows",
+   "Day 6 Call at Juneau — Call at Juneau · shore excursion included",
+   "Day 7 Call at Victoria — Call at Victoria · shore excursion included",
+   "Day 8 At sea — Free time aboard — dining, pools, shows",
+   "Day 9 Disembark Seattle · fly home — Disembark Royal Caribbean Quantum of the Seas · transfer to the airport · Depart on Delta Air Lines (DL) (overnight flight)",
+   "Day 10 Arrive Incheon — Arrive Incheon International Airport · immigration · tour ends"
+  ],
+  "inc": [
+   "왕복 항공료 — 델타항공(DL) 인천 ↔ 시애틀",
+   "크루즈 선실 8박 — 로얄캐리비안 퀀텀 내측 (2인 1실)",
+   "선상 식사 — 조식·중식·석식 (기본 레스토랑)",
+   "전 일정 기항지 관광",
+   "선박 Tax(항만세)",
+   "선내 팁"
+  ],
+  "incEn": [
+   "Return air fare — Delta Air Lines (DL) Incheon ↔ Seattle",
+   "Cruise cabin, 8 nights — Royal Caribbean Quantum of the Seas, Inside (twin sharing)",
+   "Meals aboard — breakfast, lunch and dinner (main dining)",
+   "Shore excursions throughout",
+   "Port taxes",
+   "Onboard gratuities"
+  ],
+  "exc": [
+   "여행자보험",
+   "개인 경비 · 음료 · 주류",
+   "유료 레스토랑 · 스파 · 마사지 등 선내 유료 시설",
+   "1인 1실 사용 시 싱글차지",
+   "비자 발급 비용 (필요 시)"
+  ],
+  "excEn": [
+   "Travel insurance",
+   "Personal expenses, drinks and alcohol",
+   "Speciality restaurants, spa and other paid onboard facilities",
+   "Single supplement for sole cabin use",
+   "Visa fees where required"
+  ],
+  "tags": [
+   "#크루즈",
+   "#알래스카",
+   "#로얄캐리비안퀀텀"
+  ],
+  "dep": {
+   "ko": "2027.5.2",
+   "en": "2027.5.2"
+  },
+  "city": {
+   "ko": "시애틀",
+   "en": "Seattle"
+  },
+  "rooms": [],
+  "roomJoin": false,
+  "care": [],
+  "guide": false
+ },
+ {
+  "code": "MTA-CR-ALASKA2",
+  "ko": "[알래스카 8박10일] 로얄캐리비안 보이저 — 시애틀 · 주노 · 스캐그웨이 · 엔디콧 암 · 빅토리아",
+  "en": "[Alaska 8N10D] Royal Caribbean Voyager of the Seas — Seattle · Juneau · Skagway · Endicott Arm · Victoria",
+  "region": "cruise",
+  "subregion": "alaska",
+  "style": [
+   "senior",
+   "family"
+  ],
+  "days": 10,
+  "nights": 8,
+  "dur": "",
+  "price": null,
+  "photo": "images/overseas/na02-a.webp",
+  "badge": "알래스카 8박10일",
+  "min": 2,
+  "priv": false,
+  "three": false,
+  "sum": "알래스카 크루즈 8박 10일 — 로얄캐리비안 보이저(14만톤)의 내측 객실로 시애틀 · 주노 · 스캐그웨이 · 엔디콧 암 · 빅토리아 코스를 도는 항해입니다. 델타항공(DL) 왕복 항공이 포함되고, 선박 Tax는 포함, 선내 팁은 포함, 기항지 관광은 포함. 출항일 2027.6.10.",
+  "sumEn": "Alaska cruise, 8 nights / 10 days aboard Royal Caribbean Voyager of the Seas (140,000 GT) in Inside cabins, calling at Seattle · Juneau · Skagway · Endicott Arm · Victoria. Return flights with Delta Air Lines (DL) included; port taxes included, onboard gratuities included, shore excursions included. Departures: 2027.6.10.",
+  "it": [
+   "1일차 인천 → 시애틀 · 로얄캐리비안 보이저 탑승 — 인천국제공항 출발 · 델타항공(DL) 편 · 시애틀 도착 · 로얄캐리비안 보이저 탑승 수속 · 출항",
+   "2일차 주노 기항 — 주노 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "3일차 스캐그웨이 기항 — 스캐그웨이 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "4일차 스캐그웨이 (선상 체류) — 스캐그웨이 기항 · 선상 체류 · 자유 관광",
+   "5일차 해상 — 종일 항해 — 선내 시설·공연·식사 등 자유 일정",
+   "6일차 엔디콧 암 기항 — 엔디콧함 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "7일차 빅토리아 기항 — 빅토리아 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "8일차 해상 — 종일 항해 — 선내 시설·공연·식사 등 자유 일정",
+   "9일차 시애틀 하선 · 인천 출발 — 로얄캐리비안 보이저 하선 · 공항으로 이동 · 델타항공(DL) 편 출발 (기내 1박)",
+   "10일차 인천 도착 — 인천국제공항 도착 · 입국 수속 후 해산"
+  ],
+  "itEn": [
+   "Day 1 Incheon → Seattle · board Royal Caribbean Voyager of the Seas — Depart Incheon International Airport on Delta Air Lines (DL) · Arrive Seattle · check in for Royal Caribbean Voyager of the Seas · sets sail",
+   "Day 2 Call at Juneau — Call at Juneau · shore excursion included",
+   "Day 3 Call at Skagway — Call at Skagway · shore excursion included",
+   "Day 4 Skagway (overnight in port) — At Skagway · overnight aboard · free time ashore",
+   "Day 5 At sea — Free time aboard — dining, pools, shows",
+   "Day 6 Call at Endicott Arm — Call at Endicott Arm · shore excursion included",
+   "Day 7 Call at Victoria — Call at Victoria · shore excursion included",
+   "Day 8 At sea — Free time aboard — dining, pools, shows",
+   "Day 9 Disembark Seattle · fly home — Disembark Royal Caribbean Voyager of the Seas · transfer to the airport · Depart on Delta Air Lines (DL) (overnight flight)",
+   "Day 10 Arrive Incheon — Arrive Incheon International Airport · immigration · tour ends"
+  ],
+  "inc": [
+   "왕복 항공료 — 델타항공(DL) 인천 ↔ 시애틀",
+   "크루즈 선실 8박 — 로얄캐리비안 보이저 내측 (2인 1실)",
+   "선상 식사 — 조식·중식·석식 (기본 레스토랑)",
+   "전 일정 기항지 관광",
+   "선박 Tax(항만세)",
+   "선내 팁"
+  ],
+  "incEn": [
+   "Return air fare — Delta Air Lines (DL) Incheon ↔ Seattle",
+   "Cruise cabin, 8 nights — Royal Caribbean Voyager of the Seas, Inside (twin sharing)",
+   "Meals aboard — breakfast, lunch and dinner (main dining)",
+   "Shore excursions throughout",
+   "Port taxes",
+   "Onboard gratuities"
+  ],
+  "exc": [
+   "여행자보험",
+   "개인 경비 · 음료 · 주류",
+   "유료 레스토랑 · 스파 · 마사지 등 선내 유료 시설",
+   "1인 1실 사용 시 싱글차지",
+   "비자 발급 비용 (필요 시)"
+  ],
+  "excEn": [
+   "Travel insurance",
+   "Personal expenses, drinks and alcohol",
+   "Speciality restaurants, spa and other paid onboard facilities",
+   "Single supplement for sole cabin use",
+   "Visa fees where required"
+  ],
+  "tags": [
+   "#크루즈",
+   "#알래스카",
+   "#로얄캐리비안보이저"
+  ],
+  "dep": {
+   "ko": "2027.6.10",
+   "en": "2027.6.10"
+  },
+  "city": {
+   "ko": "시애틀",
+   "en": "Seattle"
+  },
+  "rooms": [],
+  "roomJoin": false,
+  "care": [],
+  "guide": false
+ },
+ {
+  "code": "MTA-CR-ALASKA3",
+  "ko": "[알래스카 8박10일] MSC 월드유로파 — 시애틀 · 주노 · 스캐그웨이 · 엔디콧 암 · 빅토리아",
+  "en": "[Alaska 8N10D] MSC World Europa — Seattle · Juneau · Skagway · Endicott Arm · Victoria",
+  "region": "cruise",
+  "subregion": "alaska",
+  "style": [
+   "senior",
+   "family"
+  ],
+  "days": 10,
+  "nights": 8,
+  "dur": "",
+  "price": null,
+  "photo": "images/overseas/na02-a.webp",
+  "badge": "알래스카 8박10일",
+  "min": 2,
+  "priv": false,
+  "three": false,
+  "sum": "알래스카 크루즈 8박 10일 — MSC 월드유로파(21만톤)의 내측 객실로 시애틀 · 주노 · 스캐그웨이 · 엔디콧 암 · 빅토리아 코스를 도는 항해입니다. 델타항공(DL) 왕복 항공이 포함되고, 선박 Tax는 포함, 선내 팁은 포함, 기항지 관광은 포함. 출항일 2027.7.15.",
+  "sumEn": "Alaska cruise, 8 nights / 10 days aboard MSC World Europa (210,000 GT) in Inside cabins, calling at Seattle · Juneau · Skagway · Endicott Arm · Victoria. Return flights with Delta Air Lines (DL) included; port taxes included, onboard gratuities included, shore excursions included. Departures: 2027.7.15.",
+  "it": [
+   "1일차 인천 → 시애틀 · MSC 월드유로파 탑승 — 인천국제공항 출발 · 델타항공(DL) 편 · 시애틀 도착 · MSC 월드유로파 탑승 수속 · 출항",
+   "2일차 주노 기항 — 주노 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "3일차 스캐그웨이 기항 — 스캐그웨이 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "4일차 스캐그웨이 (선상 체류) — 스캐그웨이 기항 · 선상 체류 · 자유 관광",
+   "5일차 해상 — 종일 항해 — 선내 시설·공연·식사 등 자유 일정",
+   "6일차 엔디콧 암 기항 — 엔디콧함 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "7일차 빅토리아 기항 — 빅토리아 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "8일차 해상 — 종일 항해 — 선내 시설·공연·식사 등 자유 일정",
+   "9일차 시애틀 하선 · 인천 출발 — MSC 월드유로파 하선 · 공항으로 이동 · 델타항공(DL) 편 출발 (기내 1박)",
+   "10일차 인천 도착 — 인천국제공항 도착 · 입국 수속 후 해산"
+  ],
+  "itEn": [
+   "Day 1 Incheon → Seattle · board MSC World Europa — Depart Incheon International Airport on Delta Air Lines (DL) · Arrive Seattle · check in for MSC World Europa · sets sail",
+   "Day 2 Call at Juneau — Call at Juneau · shore excursion included",
+   "Day 3 Call at Skagway — Call at Skagway · shore excursion included",
+   "Day 4 Skagway (overnight in port) — At Skagway · overnight aboard · free time ashore",
+   "Day 5 At sea — Free time aboard — dining, pools, shows",
+   "Day 6 Call at Endicott Arm — Call at Endicott Arm · shore excursion included",
+   "Day 7 Call at Victoria — Call at Victoria · shore excursion included",
+   "Day 8 At sea — Free time aboard — dining, pools, shows",
+   "Day 9 Disembark Seattle · fly home — Disembark MSC World Europa · transfer to the airport · Depart on Delta Air Lines (DL) (overnight flight)",
+   "Day 10 Arrive Incheon — Arrive Incheon International Airport · immigration · tour ends"
+  ],
+  "inc": [
+   "왕복 항공료 — 델타항공(DL) 인천 ↔ 시애틀",
+   "크루즈 선실 8박 — MSC 월드유로파 내측 (2인 1실)",
+   "선상 식사 — 조식·중식·석식 (기본 레스토랑)",
+   "전 일정 기항지 관광",
+   "선박 Tax(항만세)",
+   "선내 팁"
+  ],
+  "incEn": [
+   "Return air fare — Delta Air Lines (DL) Incheon ↔ Seattle",
+   "Cruise cabin, 8 nights — MSC World Europa, Inside (twin sharing)",
+   "Meals aboard — breakfast, lunch and dinner (main dining)",
+   "Shore excursions throughout",
+   "Port taxes",
+   "Onboard gratuities"
+  ],
+  "exc": [
+   "여행자보험",
+   "개인 경비 · 음료 · 주류",
+   "유료 레스토랑 · 스파 · 마사지 등 선내 유료 시설",
+   "1인 1실 사용 시 싱글차지",
+   "비자 발급 비용 (필요 시)"
+  ],
+  "excEn": [
+   "Travel insurance",
+   "Personal expenses, drinks and alcohol",
+   "Speciality restaurants, spa and other paid onboard facilities",
+   "Single supplement for sole cabin use",
+   "Visa fees where required"
+  ],
+  "tags": [
+   "#크루즈",
+   "#알래스카",
+   "#MSC월드유로파"
+  ],
+  "dep": {
+   "ko": "2027.7.15",
+   "en": "2027.7.15"
+  },
+  "city": {
+   "ko": "시애틀",
+   "en": "Seattle"
+  },
+  "rooms": [],
+  "roomJoin": false,
+  "care": [],
+  "guide": false
+ },
+ {
+  "code": "MTA-CR-NORWAY",
+  "ko": "[노르웨이 피오르드 8박11일] MSC 유리비아 — 함부르크 · 킬 · 코펜하겐 · 해레쉴트 · 게이랑에르 · 알레순드 · 플롬 · 킬 · 함부르크",
+  "en": "[Norwegian Fjords 8N11D] MSC Euribia — Hamburg · Kiel · Copenhagen · Hellesylt · Geiranger · Ålesund · Flåm · Kiel · Hamburg",
+  "region": "cruise",
+  "subregion": "nordic",
+  "style": [
+   "senior",
+   "family"
+  ],
+  "days": 11,
+  "nights": 8,
+  "dur": "",
+  "price": null,
+  "photo": "images/overseas/no01-a.webp",
+  "badge": "노르웨이 8박11일",
+  "min": 2,
+  "priv": false,
+  "three": false,
+  "sum": "노르웨이 피오르드 크루즈 8박 11일 — MSC 유리비아(18만톤)의 내측 객실로 함부르크 · 킬 · 코펜하겐 · 해레쉴트 · 게이랑에르 · 알레순드 · 플롬 · 킬 · 함부르크 코스를 도는 항해입니다. 에미레이트항공(EK) 왕복 항공이 포함되고, 선박 Tax는 포함, 선내 팁은 포함, 기항지 관광은 포함. 출항일 2027.7.1.",
+  "sumEn": "Norwegian Fjords cruise, 8 nights / 11 days aboard MSC Euribia (180,000 GT) in Inside cabins, calling at Hamburg · Kiel · Copenhagen · Hellesylt · Geiranger · Ålesund · Flåm · Kiel · Hamburg. Return flights with Emirates (EK) included; port taxes included, onboard gratuities included, shore excursions included. Departures: 2027.7.1.",
+  "it": [
+   "1일차 인천 → 함부르크 · MSC 유리비아 탑승 — 인천국제공항 출발 · 에미레이트항공(EK) 편 · 함부르크 도착 · MSC 유리비아 탑승 수속 · 출항",
+   "2일차 킬 기항 — 킬 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "3일차 코펜하겐 기항 — 코펜하겐 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "4일차 해레쉴트 기항 — 해레쉴트 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "5일차 해레쉴트 (선상 체류) — 해레쉴트 기항 · 선상 체류 · 자유 관광",
+   "6일차 게이랑에르 기항 — 게이랑에르 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "7일차 알레순드 기항 — 알레순드 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "8일차 플롬 기항 — 플롬 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "9일차 킬 기항 — 킬 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "10일차 함부르크 하선 · 인천 출발 — MSC 유리비아 하선 · 공항으로 이동 · 에미레이트항공(EK) 편 출발 (기내 1박)",
+   "11일차 인천 도착 — 인천국제공항 도착 · 입국 수속 후 해산"
+  ],
+  "itEn": [
+   "Day 1 Incheon → Hamburg · board MSC Euribia — Depart Incheon International Airport on Emirates (EK) · Arrive Hamburg · check in for MSC Euribia · sets sail",
+   "Day 2 Call at Kiel — Call at Kiel · shore excursion included",
+   "Day 3 Call at Copenhagen — Call at Copenhagen · shore excursion included",
+   "Day 4 Call at Hellesylt — Call at Hellesylt · shore excursion included",
+   "Day 5 Hellesylt (overnight in port) — At Hellesylt · overnight aboard · free time ashore",
+   "Day 6 Call at Geiranger — Call at Geiranger · shore excursion included",
+   "Day 7 Call at Ålesund — Call at Ålesund · shore excursion included",
+   "Day 8 Call at Flåm — Call at Flåm · shore excursion included",
+   "Day 9 Call at Kiel — Call at Kiel · shore excursion included",
+   "Day 10 Disembark Hamburg · fly home — Disembark MSC Euribia · transfer to the airport · Depart on Emirates (EK) (overnight flight)",
+   "Day 11 Arrive Incheon — Arrive Incheon International Airport · immigration · tour ends"
+  ],
+  "inc": [
+   "왕복 항공료 — 에미레이트항공(EK) 인천 ↔ 함부르크",
+   "크루즈 선실 8박 — MSC 유리비아 내측 (2인 1실)",
+   "선상 식사 — 조식·중식·석식 (기본 레스토랑)",
+   "전 일정 기항지 관광",
+   "선박 Tax(항만세)",
+   "선내 팁"
+  ],
+  "incEn": [
+   "Return air fare — Emirates (EK) Incheon ↔ Hamburg",
+   "Cruise cabin, 8 nights — MSC Euribia, Inside (twin sharing)",
+   "Meals aboard — breakfast, lunch and dinner (main dining)",
+   "Shore excursions throughout",
+   "Port taxes",
+   "Onboard gratuities"
+  ],
+  "exc": [
+   "여행자보험",
+   "개인 경비 · 음료 · 주류",
+   "유료 레스토랑 · 스파 · 마사지 등 선내 유료 시설",
+   "1인 1실 사용 시 싱글차지",
+   "비자 발급 비용 (필요 시)"
+  ],
+  "excEn": [
+   "Travel insurance",
+   "Personal expenses, drinks and alcohol",
+   "Speciality restaurants, spa and other paid onboard facilities",
+   "Single supplement for sole cabin use",
+   "Visa fees where required"
+  ],
+  "tags": [
+   "#크루즈",
+   "#노르웨이피오르드",
+   "#MSC유리비아"
+  ],
+  "dep": {
+   "ko": "2027.7.1",
+   "en": "2027.7.1"
+  },
+  "city": {
+   "ko": "함부르크",
+   "en": "Hamburg"
+  },
+  "rooms": [],
+  "roomJoin": false,
+  "care": [],
+  "guide": false
+ },
+ {
+  "code": "MTA-CR-USWEST",
+  "ko": "[미서부 8박11일] 로얄캐리비안 오베이션 — LA · 라스 · 페이지 · 카탈리나 · 엔세나다",
+  "en": "[US West 8N11D] Royal Caribbean Ovation of the Seas — Los Angeles · Las Vegas · Page · Catalina Island · Ensenada",
+  "region": "cruise",
+  "subregion": "uswest",
+  "style": [
+   "senior",
+   "family"
+  ],
+  "days": 11,
+  "nights": 8,
+  "dur": "",
+  "price": null,
+  "photo": "images/overseas/na04-a.webp",
+  "badge": "미서부 8박11일",
+  "min": 2,
+  "priv": false,
+  "three": false,
+  "sum": "미서부 크루즈 8박 11일 — 로얄캐리비안 오베이션(17만톤)의 발코니 객실로 LA · 라스 · 페이지 · 카탈리나 · 엔세나다 코스를 도는 항해입니다. 에어프레미아(YP) 왕복 항공이 포함되고, 선박 Tax는 포함, 선내 팁은 포함, 기항지 관광은 포함. 출항일 2027.4.8 · 4.15 · 5.6 · 5.13.",
+  "sumEn": "US West cruise, 8 nights / 11 days aboard Royal Caribbean Ovation of the Seas (170,000 GT) in Balcony cabins, calling at Los Angeles · Las Vegas · Page · Catalina Island · Ensenada. Return flights with Air Premia (YP) included; port taxes included, onboard gratuities included, shore excursions included. Departures: 2027.4.8 · 2027.4.15 · 2027.5.6 · 2027.5.13.",
+  "it": [
+   "1일차 인천 → LA — 인천국제공항 출발 · 에어프레미아(YP) 편 · LA 도착 · 호텔 체크인 · 자유 시간",
+   "2일차 LA 시내 관광 — 할리우드 · 그리피스 천문대 · 산타모니카 해변",
+   "3일차 LA → 라스베이거스 — 전용차량으로 라스베이거스 이동 (약 4시간) · 라스베이거스 스트립 · 벨라지오 분수 야경",
+   "4일차 그랜드캐년(페이지) → LA — 그랜드캐년 사우스림 · 앤텔로프 캐니언(선택) · 페이지 호수 · 후스벤드 · LA로 복귀",
+   "5일차 LA · 크루즈 탑승 — 롱비치(또는 샌페드로) 항구로 이동 · 승선 수속 · 로얄캐리비안 오베이션 출항",
+   "6일차 카탈리나섬 기항 — 카탈리나 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "7일차 엔세나다 기항 — 엔세나다 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "8일차 해상 — 종일 항해 — 선내 시설·공연·식사 등 자유 일정",
+   "9일차 LA 하선 · 시내 관광 — 로얄캐리비안 오베이션 하선 · 공항/호텔로 이동 · LA 시내 자유 관광",
+   "10일차 LA 출발 — 에어프레미아(YP) 편 LA 출발 (기내 1박)",
+   "11일차 인천 도착 — 인천국제공항 도착 · 입국 수속 후 해산"
+  ],
+  "itEn": [
+   "Day 1 Incheon → Los Angeles — Depart Incheon International Airport on Air Premia (YP) · Arrive Los Angeles · hotel check-in · free time",
+   "Day 2 Los Angeles sightseeing — Hollywood · Griffith Observatory · Santa Monica beach",
+   "Day 3 Los Angeles → Las Vegas — Private transfer to Las Vegas (about 4 hours) · Las Vegas Strip · Bellagio fountains",
+   "Day 4 Grand Canyon from Page → Los Angeles — Grand Canyon South Rim · Antelope Canyon (optional) · Lake Powell · Horseshoe Bend · drive back to Los Angeles",
+   "Day 5 Los Angeles · board cruise — Transfer to the Long Beach (or San Pedro) cruise terminal · check-in · Royal Caribbean Ovation of the Seas sets sail",
+   "Day 6 Catalina Island — Call at Catalina Island · shore excursion included",
+   "Day 7 Ensenada — Call at Ensenada · shore excursion included",
+   "Day 8 At sea — Free time aboard — dining, pools, shows",
+   "Day 9 Disembark Los Angeles · sightseeing — Disembark Royal Caribbean Ovation of the Seas · transfer to airport or hotel · Free time in Los Angeles",
+   "Day 10 Depart Los Angeles — Depart Los Angeles on Air Premia (YP) (overnight flight)",
+   "Day 11 Arrive Incheon — Arrive Incheon International Airport · immigration · tour ends"
+  ],
+  "inc": [
+   "왕복 항공료 — 에어프레미아(YP) 인천 ↔ LA",
+   "크루즈 선실 8박 — 로얄캐리비안 오베이션 발코니 (2인 1실)",
+   "선상 식사 — 조식·중식·석식 (기본 레스토랑)",
+   "전 일정 기항지 관광",
+   "선박 Tax(항만세)",
+   "선내 팁"
+  ],
+  "incEn": [
+   "Return air fare — Air Premia (YP) Incheon ↔ Los Angeles",
+   "Cruise cabin, 8 nights — Royal Caribbean Ovation of the Seas, Balcony (twin sharing)",
+   "Meals aboard — breakfast, lunch and dinner (main dining)",
+   "Shore excursions throughout",
+   "Port taxes",
+   "Onboard gratuities"
+  ],
+  "exc": [
+   "여행자보험",
+   "개인 경비 · 음료 · 주류",
+   "유료 레스토랑 · 스파 · 마사지 등 선내 유료 시설",
+   "1인 1실 사용 시 싱글차지",
+   "비자 발급 비용 (필요 시)"
+  ],
+  "excEn": [
+   "Travel insurance",
+   "Personal expenses, drinks and alcohol",
+   "Speciality restaurants, spa and other paid onboard facilities",
+   "Single supplement for sole cabin use",
+   "Visa fees where required"
+  ],
+  "tags": [
+   "#크루즈",
+   "#미서부",
+   "#로얄캐리비안오베이션"
+  ],
+  "dep": {
+   "ko": "2027.4.8 · 4.15 · 5.6 · 5.13",
+   "en": "2027.4.8 · 2027.4.15 · 2027.5.6 · 2027.5.13"
+  },
+  "city": {
+   "ko": "LA",
+   "en": "Los Angeles"
+  },
+  "rooms": [],
+  "roomJoin": false,
+  "care": [],
+  "guide": false
+ },
+ {
+  "code": "MTA-CR-SG7A",
+  "ko": "[동남아 5박7일] 로얄캐리비안 네비게이터 — 싱가포르 · 말레이시아 · 인도네시아",
+  "en": "[Southeast Asia 5N7D] Royal Caribbean Navigator of the Seas — Singapore · Malaysia · Indonesia",
+  "region": "cruise",
+  "subregion": "sea",
+  "style": [
+   "senior",
+   "family"
+  ],
+  "days": 7,
+  "nights": 5,
+  "dur": "",
+  "price": null,
+  "photo": "images/overseas/my01-a.webp",
+  "badge": "동남아 5박7일",
+  "min": 2,
+  "priv": false,
+  "three": false,
+  "sum": "동남아 크루즈 5박 7일 — 로얄캐리비안 네비게이터(14만톤)의 발코니 객실로 싱가포르 · 말레이시아 · 인도네시아 코스를 도는 항해입니다. 싱가포르항공(SQ, 예정) 왕복 항공이 포함되고, 선박 Tax는 포함, 선내 팁은 포함, 기항지 관광은 포함. 출항일 2026.12.6 · 2027.1.14 · 2027.3.8 · 2027.3.16.",
+  "sumEn": "Southeast Asia cruise, 5 nights / 7 days aboard Royal Caribbean Navigator of the Seas (140,000 GT) in Balcony cabins, calling at Singapore · Malaysia · Indonesia. Return flights with Singapore Airlines (SQ, planned) included; port taxes included, onboard gratuities included, shore excursions included. Departures: 2026.12.6 · 2027.1.14 · 2027.3.8 · 2027.3.16.",
+  "it": [
+   "1일차 인천 → 싱가포르 · 로얄캐리비안 네비게이터 탑승 — 인천국제공항 출발 · 싱가포르항공(SQ, 예정) 편 · 싱가포르 도착 · 로얄캐리비안 네비게이터 탑승 수속 · 출항",
+   "2일차 말레이시아 기항 — 말레이지아 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "3일차 말레이시아 (선상 체류) — 말레이시아 기항 · 선상 체류 · 자유 관광",
+   "4일차 인도네시아 기항 — 인도네시아 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "5일차 해상 — 종일 항해 — 선내 시설·공연·식사 등 자유 일정",
+   "6일차 싱가포르 하선 · 인천 출발 — 로얄캐리비안 네비게이터 하선 · 공항으로 이동 · 싱가포르항공(SQ, 예정) 편 출발 (기내 1박)",
+   "7일차 인천 도착 — 인천국제공항 도착 · 입국 수속 후 해산"
+  ],
+  "itEn": [
+   "Day 1 Incheon → Singapore · board Royal Caribbean Navigator of the Seas — Depart Incheon International Airport on Singapore Airlines (SQ, planned) · Arrive Singapore · check in for Royal Caribbean Navigator of the Seas · sets sail",
+   "Day 2 Call at Malaysia — Call at Malaysia · shore excursion included",
+   "Day 3 Malaysia (overnight in port) — At Malaysia · overnight aboard · free time ashore",
+   "Day 4 Call at Indonesia — Call at Indonesia · shore excursion included",
+   "Day 5 At sea — Free time aboard — dining, pools, shows",
+   "Day 6 Disembark Singapore · fly home — Disembark Royal Caribbean Navigator of the Seas · transfer to the airport · Depart on Singapore Airlines (SQ, planned) (overnight flight)",
+   "Day 7 Arrive Incheon — Arrive Incheon International Airport · immigration · tour ends"
+  ],
+  "inc": [
+   "왕복 항공료 — 싱가포르항공(SQ, 예정) 인천 ↔ 싱가포르",
+   "크루즈 선실 5박 — 로얄캐리비안 네비게이터 발코니 (2인 1실)",
+   "선상 식사 — 조식·중식·석식 (기본 레스토랑)",
+   "전 일정 기항지 관광",
+   "선박 Tax(항만세)",
+   "선내 팁"
+  ],
+  "incEn": [
+   "Return air fare — Singapore Airlines (SQ, planned) Incheon ↔ Singapore",
+   "Cruise cabin, 5 nights — Royal Caribbean Navigator of the Seas, Balcony (twin sharing)",
+   "Meals aboard — breakfast, lunch and dinner (main dining)",
+   "Shore excursions throughout",
+   "Port taxes",
+   "Onboard gratuities"
+  ],
+  "exc": [
+   "여행자보험",
+   "개인 경비 · 음료 · 주류",
+   "유료 레스토랑 · 스파 · 마사지 등 선내 유료 시설",
+   "1인 1실 사용 시 싱글차지",
+   "비자 발급 비용 (필요 시)"
+  ],
+  "excEn": [
+   "Travel insurance",
+   "Personal expenses, drinks and alcohol",
+   "Speciality restaurants, spa and other paid onboard facilities",
+   "Single supplement for sole cabin use",
+   "Visa fees where required"
+  ],
+  "tags": [
+   "#크루즈",
+   "#동남아",
+   "#로얄캐리비안네비게이터"
+  ],
+  "dep": {
+   "ko": "2026.12.6 · 2027.1.14 · 2027.3.8 · 2027.3.16",
+   "en": "2026.12.6 · 2027.1.14 · 2027.3.8 · 2027.3.16"
+  },
+  "city": {
+   "ko": "싱가포르",
+   "en": "Singapore"
+  },
+  "rooms": [],
+  "roomJoin": false,
+  "care": [],
+  "guide": false
+ },
+ {
+  "code": "MTA-CR-SG7B",
+  "ko": "[동남아 5박7일] 로얄캐리비안 네비게이터 — 싱가포르 · 말레이시아 · 태국",
+  "en": "[Southeast Asia 5N7D] Royal Caribbean Navigator of the Seas — Singapore · Malaysia · Thailand",
+  "region": "cruise",
+  "subregion": "sea",
+  "style": [
+   "senior",
+   "family"
+  ],
+  "days": 7,
+  "nights": 5,
+  "dur": "",
+  "price": null,
+  "photo": "images/overseas/my01-a.webp",
+  "badge": "동남아 5박7일",
+  "min": 2,
+  "priv": false,
+  "three": false,
+  "sum": "동남아 크루즈 5박 7일 — 로얄캐리비안 네비게이터(14만톤)의 발코니 객실로 싱가포르 · 말레이시아 · 태국 코스를 도는 항해입니다. 싱가포르항공(SQ, 예정) 왕복 항공이 포함되고, 선박 Tax는 포함, 선내 팁은 포함, 기항지 관광은 포함. 출항일 2027.1.18 · 1.27 · 1.31 · 3.27.",
+  "sumEn": "Southeast Asia cruise, 5 nights / 7 days aboard Royal Caribbean Navigator of the Seas (140,000 GT) in Balcony cabins, calling at Singapore · Malaysia · Thailand. Return flights with Singapore Airlines (SQ, planned) included; port taxes included, onboard gratuities included, shore excursions included. Departures: 2027.1.18 · 2027.1.27 · 2027.1.31 · 2027.3.27.",
+  "it": [
+   "1일차 인천 → 싱가포르 · 로얄캐리비안 네비게이터 탑승 — 인천국제공항 출발 · 싱가포르항공(SQ, 예정) 편 · 싱가포르 도착 · 로얄캐리비안 네비게이터 탑승 수속 · 출항",
+   "2일차 말레이시아 기항 — 말레이지아 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "3일차 말레이시아 (선상 체류) — 말레이시아 기항 · 선상 체류 · 자유 관광",
+   "4일차 태국 기항 — 태국 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "5일차 해상 — 종일 항해 — 선내 시설·공연·식사 등 자유 일정",
+   "6일차 싱가포르 하선 · 인천 출발 — 로얄캐리비안 네비게이터 하선 · 공항으로 이동 · 싱가포르항공(SQ, 예정) 편 출발 (기내 1박)",
+   "7일차 인천 도착 — 인천국제공항 도착 · 입국 수속 후 해산"
+  ],
+  "itEn": [
+   "Day 1 Incheon → Singapore · board Royal Caribbean Navigator of the Seas — Depart Incheon International Airport on Singapore Airlines (SQ, planned) · Arrive Singapore · check in for Royal Caribbean Navigator of the Seas · sets sail",
+   "Day 2 Call at Malaysia — Call at Malaysia · shore excursion included",
+   "Day 3 Malaysia (overnight in port) — At Malaysia · overnight aboard · free time ashore",
+   "Day 4 Call at Thailand — Call at Thailand · shore excursion included",
+   "Day 5 At sea — Free time aboard — dining, pools, shows",
+   "Day 6 Disembark Singapore · fly home — Disembark Royal Caribbean Navigator of the Seas · transfer to the airport · Depart on Singapore Airlines (SQ, planned) (overnight flight)",
+   "Day 7 Arrive Incheon — Arrive Incheon International Airport · immigration · tour ends"
+  ],
+  "inc": [
+   "왕복 항공료 — 싱가포르항공(SQ, 예정) 인천 ↔ 싱가포르",
+   "크루즈 선실 5박 — 로얄캐리비안 네비게이터 발코니 (2인 1실)",
+   "선상 식사 — 조식·중식·석식 (기본 레스토랑)",
+   "전 일정 기항지 관광",
+   "선박 Tax(항만세)",
+   "선내 팁"
+  ],
+  "incEn": [
+   "Return air fare — Singapore Airlines (SQ, planned) Incheon ↔ Singapore",
+   "Cruise cabin, 5 nights — Royal Caribbean Navigator of the Seas, Balcony (twin sharing)",
+   "Meals aboard — breakfast, lunch and dinner (main dining)",
+   "Shore excursions throughout",
+   "Port taxes",
+   "Onboard gratuities"
+  ],
+  "exc": [
+   "여행자보험",
+   "개인 경비 · 음료 · 주류",
+   "유료 레스토랑 · 스파 · 마사지 등 선내 유료 시설",
+   "1인 1실 사용 시 싱글차지",
+   "비자 발급 비용 (필요 시)"
+  ],
+  "excEn": [
+   "Travel insurance",
+   "Personal expenses, drinks and alcohol",
+   "Speciality restaurants, spa and other paid onboard facilities",
+   "Single supplement for sole cabin use",
+   "Visa fees where required"
+  ],
+  "tags": [
+   "#크루즈",
+   "#동남아",
+   "#로얄캐리비안네비게이터"
+  ],
+  "dep": {
+   "ko": "2027.1.18 · 1.27 · 1.31 · 3.27",
+   "en": "2027.1.18 · 2027.1.27 · 2027.1.31 · 2027.3.27"
+  },
+  "city": {
+   "ko": "싱가포르",
+   "en": "Singapore"
+  },
+  "rooms": [],
+  "roomJoin": false,
+  "care": [],
+  "guide": false
+ },
+ {
+  "code": "MTA-CR-SG7C",
+  "ko": "[동남아 5박7일] 로얄캐리비안 네비게이터 — 싱가포르 · 페낭 · 푸켓 · 싱가포르",
+  "en": "[Southeast Asia 5N7D] Royal Caribbean Navigator of the Seas — Singapore · Penang · Phuket · Singapore",
+  "region": "cruise",
+  "subregion": "sea",
+  "style": [
+   "senior",
+   "family"
+  ],
+  "days": 7,
+  "nights": 5,
+  "dur": "",
+  "price": null,
+  "photo": "images/overseas/id01-a.webp",
+  "badge": "동남아 5박7일",
+  "min": 2,
+  "priv": false,
+  "three": false,
+  "sum": "동남아 크루즈 5박 7일 — 로얄캐리비안 네비게이터(14만톤)의 내측 · 오션뷰 · 발코니 객실로 싱가포르 · 페낭 · 푸켓 · 싱가포르 코스를 도는 항해입니다. 싱가포르항공(SQ, 예정) 왕복 항공이 포함되고, 선박 Tax는 출항일별 상이, 선내 팁은 포함, 기항지 관광은 포함. 출항일 2027.6.16 · 7.28 · 8.1 · 8.9 · 8.22 · 8.30 · 9.3 · 9.7 · 9.11 · 9.15 · 9.22.",
+  "sumEn": "Southeast Asia cruise, 5 nights / 7 days aboard Royal Caribbean Navigator of the Seas (140,000 GT) in Inside · Ocean View · Balcony cabins, calling at Singapore · Penang · Phuket · Singapore. Return flights with Singapore Airlines (SQ, planned) included; port taxes varies by departure, onboard gratuities included, shore excursions included. Departures: 2027.6.16 · 2027.7.28 · 2027.8.1 · 2027.8.9 · 2027.8.22 · 2027.8.30 · 2027.9.3 · 2027.9.7 · 2027.9.11 · 2027.9.15 · 2027.9.22.",
+  "it": [
+   "1일차 인천 → 싱가포르 · 로얄캐리비안 네비게이터 탑승 — 인천국제공항 출발 · 싱가포르항공(SQ, 예정) 편 · 싱가포르 도착 · 로얄캐리비안 네비게이터 탑승 수속 · 출항",
+   "2일차 페낭 기항 — 페낭 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "3일차 푸켓 기항 — 푸켓 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "4일차 푸켓 (선상 체류) — 푸켓 기항 · 선상 체류 · 자유 관광",
+   "5일차 해상 — 종일 항해 — 선내 시설·공연·식사 등 자유 일정",
+   "6일차 싱가포르 하선 · 인천 출발 — 로얄캐리비안 네비게이터 하선 · 공항으로 이동 · 싱가포르항공(SQ, 예정) 편 출발 (기내 1박)",
+   "7일차 인천 도착 — 인천국제공항 도착 · 입국 수속 후 해산"
+  ],
+  "itEn": [
+   "Day 1 Incheon → Singapore · board Royal Caribbean Navigator of the Seas — Depart Incheon International Airport on Singapore Airlines (SQ, planned) · Arrive Singapore · check in for Royal Caribbean Navigator of the Seas · sets sail",
+   "Day 2 Call at Penang — Call at Penang · shore excursion included",
+   "Day 3 Call at Phuket — Call at Phuket · shore excursion included",
+   "Day 4 Phuket (overnight in port) — At Phuket · overnight aboard · free time ashore",
+   "Day 5 At sea — Free time aboard — dining, pools, shows",
+   "Day 6 Disembark Singapore · fly home — Disembark Royal Caribbean Navigator of the Seas · transfer to the airport · Depart on Singapore Airlines (SQ, planned) (overnight flight)",
+   "Day 7 Arrive Incheon — Arrive Incheon International Airport · immigration · tour ends"
+  ],
+  "inc": [
+   "왕복 항공료 — 싱가포르항공(SQ, 예정) 인천 ↔ 싱가포르",
+   "크루즈 선실 5박 — 로얄캐리비안 네비게이터 내측 · 오션뷰 · 발코니 (2인 1실)",
+   "선상 식사 — 조식·중식·석식 (기본 레스토랑)",
+   "전 일정 기항지 관광",
+   "선내 팁"
+  ],
+  "incEn": [
+   "Return air fare — Singapore Airlines (SQ, planned) Incheon ↔ Singapore",
+   "Cruise cabin, 5 nights — Royal Caribbean Navigator of the Seas, Inside · Ocean View · Balcony (twin sharing)",
+   "Meals aboard — breakfast, lunch and dinner (main dining)",
+   "Shore excursions throughout",
+   "Onboard gratuities"
+  ],
+  "exc": [
+   "여행자보험",
+   "개인 경비 · 음료 · 주류",
+   "유료 레스토랑 · 스파 · 마사지 등 선내 유료 시설",
+   "선박 Tax — 출항일별 포함/불포함 상이",
+   "1인 1실 사용 시 싱글차지",
+   "비자 발급 비용 (필요 시)"
+  ],
+  "excEn": [
+   "Travel insurance",
+   "Personal expenses, drinks and alcohol",
+   "Speciality restaurants, spa and other paid onboard facilities",
+   "Port taxes — varies by departure (included or not)",
+   "Single supplement for sole cabin use",
+   "Visa fees where required"
+  ],
+  "tags": [
+   "#크루즈",
+   "#동남아",
+   "#로얄캐리비안네비게이터"
+  ],
+  "dep": {
+   "ko": "2027.6.16 · 7.28 · 8.1 · 8.9 · 8.22 · 8.30 · 9.3 · 9.7 · 9.11 · 9.15 · 9.22",
+   "en": "2027.6.16 · 2027.7.28 · 2027.8.1 · 2027.8.9 · 2027.8.22 · 2027.8.30 · 2027.9.3 · 2027.9.7 · 2027.9.11 · 2027.9.15 · 2027.9.22"
+  },
+  "city": {
+   "ko": "싱가포르",
+   "en": "Singapore"
+  },
+  "rooms": [],
+  "roomJoin": false,
+  "care": [],
+  "guide": false
+ },
+ {
+  "code": "MTA-CR-SG7D",
+  "ko": "[동남아 5박7일] 로얄캐리비안 네비게이터 — 싱가포르 · 쿠알라룸푸르 · 페낭 · 싱가포르",
+  "en": "[Southeast Asia 5N7D] Royal Caribbean Navigator of the Seas — Singapore · Kuala Lumpur · Penang · Singapore",
+  "region": "cruise",
+  "subregion": "sea",
+  "style": [
+   "senior",
+   "family"
+  ],
+  "days": 7,
+  "nights": 5,
+  "dur": "",
+  "price": null,
+  "photo": "images/overseas/my01-a.webp",
+  "badge": "동남아 5박7일",
+  "min": 2,
+  "priv": false,
+  "three": false,
+  "sum": "동남아 크루즈 5박 7일 — 로얄캐리비안 네비게이터(14만톤)의 내측 · 발코니 객실로 싱가포르 · 쿠알라룸푸르 · 페낭 · 싱가포르 코스를 도는 항해입니다. 싱가포르항공(SQ, 예정) 왕복 항공이 포함되고, 선박 Tax는 불포함, 선내 팁은 예약 시 안내, 기항지 관광은 포함. 출항일 2027.8.5.",
+  "sumEn": "Southeast Asia cruise, 5 nights / 7 days aboard Royal Caribbean Navigator of the Seas (140,000 GT) in Inside · Balcony cabins, calling at Singapore · Kuala Lumpur · Penang · Singapore. Return flights with Singapore Airlines (SQ, planned) included; port taxes not included, onboard gratuities advised at booking, shore excursions included. Departures: 2027.8.5.",
+  "it": [
+   "1일차 인천 → 싱가포르 · 로얄캐리비안 네비게이터 탑승 — 인천국제공항 출발 · 싱가포르항공(SQ, 예정) 편 · 싱가포르 도착 · 로얄캐리비안 네비게이터 탑승 수속 · 출항",
+   "2일차 쿠알라룸푸르 기항 — 쿠알라룸푸르 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "3일차 쿠알라룸푸르 (선상 체류) — 쿠알라룸푸르 기항 · 선상 체류 · 자유 관광",
+   "4일차 페낭 기항 — 페낭 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "5일차 해상 — 종일 항해 — 선내 시설·공연·식사 등 자유 일정",
+   "6일차 싱가포르 하선 · 인천 출발 — 로얄캐리비안 네비게이터 하선 · 공항으로 이동 · 싱가포르항공(SQ, 예정) 편 출발 (기내 1박)",
+   "7일차 인천 도착 — 인천국제공항 도착 · 입국 수속 후 해산"
+  ],
+  "itEn": [
+   "Day 1 Incheon → Singapore · board Royal Caribbean Navigator of the Seas — Depart Incheon International Airport on Singapore Airlines (SQ, planned) · Arrive Singapore · check in for Royal Caribbean Navigator of the Seas · sets sail",
+   "Day 2 Call at Kuala Lumpur — Call at Kuala Lumpur · shore excursion included",
+   "Day 3 Kuala Lumpur (overnight in port) — At Kuala Lumpur · overnight aboard · free time ashore",
+   "Day 4 Call at Penang — Call at Penang · shore excursion included",
+   "Day 5 At sea — Free time aboard — dining, pools, shows",
+   "Day 6 Disembark Singapore · fly home — Disembark Royal Caribbean Navigator of the Seas · transfer to the airport · Depart on Singapore Airlines (SQ, planned) (overnight flight)",
+   "Day 7 Arrive Incheon — Arrive Incheon International Airport · immigration · tour ends"
+  ],
+  "inc": [
+   "왕복 항공료 — 싱가포르항공(SQ, 예정) 인천 ↔ 싱가포르",
+   "크루즈 선실 5박 — 로얄캐리비안 네비게이터 내측 · 발코니 (2인 1실)",
+   "선상 식사 — 조식·중식·석식 (기본 레스토랑)",
+   "전 일정 기항지 관광"
+  ],
+  "incEn": [
+   "Return air fare — Singapore Airlines (SQ, planned) Incheon ↔ Singapore",
+   "Cruise cabin, 5 nights — Royal Caribbean Navigator of the Seas, Inside · Balcony (twin sharing)",
+   "Meals aboard — breakfast, lunch and dinner (main dining)",
+   "Shore excursions throughout"
+  ],
+  "exc": [
+   "여행자보험",
+   "개인 경비 · 음료 · 주류",
+   "유료 레스토랑 · 스파 · 마사지 등 선내 유료 시설",
+   "선박 Tax(항만세)",
+   "선내 팁 — 예약 시 안내",
+   "1인 1실 사용 시 싱글차지",
+   "비자 발급 비용 (필요 시)"
+  ],
+  "excEn": [
+   "Travel insurance",
+   "Personal expenses, drinks and alcohol",
+   "Speciality restaurants, spa and other paid onboard facilities",
+   "Port taxes",
+   "Onboard gratuities — advised at booking",
+   "Single supplement for sole cabin use",
+   "Visa fees where required"
+  ],
+  "tags": [
+   "#크루즈",
+   "#동남아",
+   "#로얄캐리비안네비게이터"
+  ],
+  "dep": {
+   "ko": "2027.8.5",
+   "en": "2027.8.5"
+  },
+  "city": {
+   "ko": "싱가포르",
+   "en": "Singapore"
+  },
+  "rooms": [],
+  "roomJoin": false,
+  "care": [],
+  "guide": false
+ },
+ {
+  "code": "MTA-CR-SG7E",
+  "ko": "[동남아 5박7일] 로얄캐리비안 네비게이터 — 싱가포르 · 호치민 · 싱가포르",
+  "en": "[Southeast Asia 5N7D] Royal Caribbean Navigator of the Seas — Singapore · Ho Chi Minh City · Singapore",
+  "region": "cruise",
+  "subregion": "sea",
+  "style": [
+   "senior",
+   "family"
+  ],
+  "days": 7,
+  "nights": 5,
+  "dur": "",
+  "price": null,
+  "photo": "images/outbound-hongkong.webp",
+  "badge": "동남아 5박7일",
+  "min": 2,
+  "priv": false,
+  "three": false,
+  "sum": "동남아 크루즈 5박 7일 — 로얄캐리비안 네비게이터(14만톤)의 내측 · 발코니 객실로 싱가포르 · 호치민 · 싱가포르 코스를 도는 항해입니다. 싱가포르항공(SQ, 예정) 왕복 항공이 포함되고, 선박 Tax는 출항일별 상이, 선내 팁은 포함, 기항지 관광은 포함. 출항일 2027.8.26.",
+  "sumEn": "Southeast Asia cruise, 5 nights / 7 days aboard Royal Caribbean Navigator of the Seas (140,000 GT) in Inside · Balcony cabins, calling at Singapore · Ho Chi Minh City · Singapore. Return flights with Singapore Airlines (SQ, planned) included; port taxes varies by departure, onboard gratuities included, shore excursions included. Departures: 2027.8.26.",
+  "it": [
+   "1일차 인천 → 싱가포르 · 로얄캐리비안 네비게이터 탑승 — 인천국제공항 출발 · 싱가포르항공(SQ, 예정) 편 · 싱가포르 도착 · 로얄캐리비안 네비게이터 탑승 수속 · 출항",
+   "2일차 해상 — 종일 항해 — 선내 시설·공연·식사 등 자유 일정",
+   "3일차 호치민 기항 — 호치민 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "4일차 호치민 (선상 체류) — 호치민 기항 · 선상 체류 · 자유 관광",
+   "5일차 해상 — 종일 항해 — 선내 시설·공연·식사 등 자유 일정",
+   "6일차 싱가포르 하선 · 인천 출발 — 로얄캐리비안 네비게이터 하선 · 공항으로 이동 · 싱가포르항공(SQ, 예정) 편 출발 (기내 1박)",
+   "7일차 인천 도착 — 인천국제공항 도착 · 입국 수속 후 해산"
+  ],
+  "itEn": [
+   "Day 1 Incheon → Singapore · board Royal Caribbean Navigator of the Seas — Depart Incheon International Airport on Singapore Airlines (SQ, planned) · Arrive Singapore · check in for Royal Caribbean Navigator of the Seas · sets sail",
+   "Day 2 At sea — Free time aboard — dining, pools, shows",
+   "Day 3 Call at Ho Chi Minh City — Call at Ho Chi Minh City · shore excursion included",
+   "Day 4 Ho Chi Minh City (overnight in port) — At Ho Chi Minh City · overnight aboard · free time ashore",
+   "Day 5 At sea — Free time aboard — dining, pools, shows",
+   "Day 6 Disembark Singapore · fly home — Disembark Royal Caribbean Navigator of the Seas · transfer to the airport · Depart on Singapore Airlines (SQ, planned) (overnight flight)",
+   "Day 7 Arrive Incheon — Arrive Incheon International Airport · immigration · tour ends"
+  ],
+  "inc": [
+   "왕복 항공료 — 싱가포르항공(SQ, 예정) 인천 ↔ 싱가포르",
+   "크루즈 선실 5박 — 로얄캐리비안 네비게이터 내측 · 발코니 (2인 1실)",
+   "선상 식사 — 조식·중식·석식 (기본 레스토랑)",
+   "전 일정 기항지 관광",
+   "선내 팁"
+  ],
+  "incEn": [
+   "Return air fare — Singapore Airlines (SQ, planned) Incheon ↔ Singapore",
+   "Cruise cabin, 5 nights — Royal Caribbean Navigator of the Seas, Inside · Balcony (twin sharing)",
+   "Meals aboard — breakfast, lunch and dinner (main dining)",
+   "Shore excursions throughout",
+   "Onboard gratuities"
+  ],
+  "exc": [
+   "여행자보험",
+   "개인 경비 · 음료 · 주류",
+   "유료 레스토랑 · 스파 · 마사지 등 선내 유료 시설",
+   "선박 Tax — 출항일별 포함/불포함 상이",
+   "1인 1실 사용 시 싱글차지",
+   "비자 발급 비용 (필요 시)"
+  ],
+  "excEn": [
+   "Travel insurance",
+   "Personal expenses, drinks and alcohol",
+   "Speciality restaurants, spa and other paid onboard facilities",
+   "Port taxes — varies by departure (included or not)",
+   "Single supplement for sole cabin use",
+   "Visa fees where required"
+  ],
+  "tags": [
+   "#크루즈",
+   "#동남아",
+   "#로얄캐리비안네비게이터"
+  ],
+  "dep": {
+   "ko": "2027.8.26",
+   "en": "2027.8.26"
+  },
+  "city": {
+   "ko": "싱가포르",
+   "en": "Singapore"
+  },
+  "rooms": [],
+  "roomJoin": false,
+  "care": [],
+  "guide": false
+ },
+ {
+  "code": "MTA-CR-SG8",
+  "ko": "[동남아 6박8일] 로얄캐리비안 네비게이터 — 싱가포르 · 페낭 · 푸켓 · 싱가포르",
+  "en": "[Southeast Asia 6N8D] Royal Caribbean Navigator of the Seas — Singapore · Penang · Phuket · Singapore",
+  "region": "cruise",
+  "subregion": "sea",
+  "style": [
+   "senior",
+   "family"
+  ],
+  "days": 8,
+  "nights": 6,
+  "dur": "",
+  "price": null,
+  "photo": "images/overseas/my01-a.webp",
+  "badge": "동남아 6박8일",
+  "min": 2,
+  "priv": false,
+  "three": false,
+  "sum": "동남아 크루즈 6박 8일 — 로얄캐리비안 네비게이터(14만톤)의 내측 · 발코니 객실로 싱가포르 · 페낭 · 푸켓 · 싱가포르 코스를 도는 항해입니다. 싱가포르항공(SQ, 예정) 왕복 항공이 포함되고, 선박 Tax는 포함, 선내 팁은 포함, 기항지 관광은 포함. 출항일 2027.5.23.",
+  "sumEn": "Southeast Asia cruise, 6 nights / 8 days aboard Royal Caribbean Navigator of the Seas (140,000 GT) in Inside · Balcony cabins, calling at Singapore · Penang · Phuket · Singapore. Return flights with Singapore Airlines (SQ, planned) included; port taxes included, onboard gratuities included, shore excursions included. Departures: 2027.5.23.",
+  "it": [
+   "1일차 인천 → 싱가포르 · 로얄캐리비안 네비게이터 탑승 — 인천국제공항 출발 · 싱가포르항공(SQ, 예정) 편 · 싱가포르 도착 · 로얄캐리비안 네비게이터 탑승 수속 · 출항",
+   "2일차 페낭 기항 — 페낭 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "3일차 푸켓 기항 — 푸켓 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "4일차 푸켓 (선상 체류) — 푸켓 기항 · 선상 체류 · 자유 관광",
+   "5일차 해상 — 종일 항해 — 선내 시설·공연·식사 등 자유 일정",
+   "6일차 해상 — 종일 항해 — 선내 시설·공연·식사 등 자유 일정",
+   "7일차 싱가포르 하선 · 인천 출발 — 로얄캐리비안 네비게이터 하선 · 공항으로 이동 · 싱가포르항공(SQ, 예정) 편 출발 (기내 1박)",
+   "8일차 인천 도착 — 인천국제공항 도착 · 입국 수속 후 해산"
+  ],
+  "itEn": [
+   "Day 1 Incheon → Singapore · board Royal Caribbean Navigator of the Seas — Depart Incheon International Airport on Singapore Airlines (SQ, planned) · Arrive Singapore · check in for Royal Caribbean Navigator of the Seas · sets sail",
+   "Day 2 Call at Penang — Call at Penang · shore excursion included",
+   "Day 3 Call at Phuket — Call at Phuket · shore excursion included",
+   "Day 4 Phuket (overnight in port) — At Phuket · overnight aboard · free time ashore",
+   "Day 5 At sea — Free time aboard — dining, pools, shows",
+   "Day 6 At sea — Free time aboard — dining, pools, shows",
+   "Day 7 Disembark Singapore · fly home — Disembark Royal Caribbean Navigator of the Seas · transfer to the airport · Depart on Singapore Airlines (SQ, planned) (overnight flight)",
+   "Day 8 Arrive Incheon — Arrive Incheon International Airport · immigration · tour ends"
+  ],
+  "inc": [
+   "왕복 항공료 — 싱가포르항공(SQ, 예정) 인천 ↔ 싱가포르",
+   "크루즈 선실 6박 — 로얄캐리비안 네비게이터 내측 · 발코니 (2인 1실)",
+   "선상 식사 — 조식·중식·석식 (기본 레스토랑)",
+   "전 일정 기항지 관광",
+   "선박 Tax(항만세)",
+   "선내 팁"
+  ],
+  "incEn": [
+   "Return air fare — Singapore Airlines (SQ, planned) Incheon ↔ Singapore",
+   "Cruise cabin, 6 nights — Royal Caribbean Navigator of the Seas, Inside · Balcony (twin sharing)",
+   "Meals aboard — breakfast, lunch and dinner (main dining)",
+   "Shore excursions throughout",
+   "Port taxes",
+   "Onboard gratuities"
+  ],
+  "exc": [
+   "여행자보험",
+   "개인 경비 · 음료 · 주류",
+   "유료 레스토랑 · 스파 · 마사지 등 선내 유료 시설",
+   "1인 1실 사용 시 싱글차지",
+   "비자 발급 비용 (필요 시)"
+  ],
+  "excEn": [
+   "Travel insurance",
+   "Personal expenses, drinks and alcohol",
+   "Speciality restaurants, spa and other paid onboard facilities",
+   "Single supplement for sole cabin use",
+   "Visa fees where required"
+  ],
+  "tags": [
+   "#크루즈",
+   "#동남아",
+   "#로얄캐리비안네비게이터"
+  ],
+  "dep": {
+   "ko": "2027.5.23",
+   "en": "2027.5.23"
+  },
+  "city": {
+   "ko": "싱가포르",
+   "en": "Singapore"
+  },
+  "rooms": [],
+  "roomJoin": false,
+  "care": [],
+  "guide": false
+ },
+ {
+  "code": "MTA-CR-GENTING",
+  "ko": "[동남아 4박6일] 겐팅 드림 — 싱가포르 · 태국 · 싱가포르",
+  "en": "[Southeast Asia 4N6D] Genting Dream — Singapore · Thailand · Singapore",
+  "region": "cruise",
+  "subregion": "sea",
+  "style": [
+   "senior",
+   "family"
+  ],
+  "days": 6,
+  "nights": 4,
+  "dur": "",
+  "price": null,
+  "photo": "images/outbound-bangkok.webp",
+  "badge": "동남아 4박6일",
+  "min": 2,
+  "priv": false,
+  "three": false,
+  "sum": "동남아 크루즈 4박 6일 — 겐팅 드림(15만톤)의 발코니 객실로 싱가포르 · 태국 · 싱가포르 코스를 도는 항해입니다. 제주항공(7C) 왕복 항공이 포함되고, 선박 Tax는 포함, 선내 팁은 불포함, 기항지 관광은 포함. 출항일 2026.12.7.",
+  "sumEn": "Southeast Asia cruise, 4 nights / 6 days aboard Genting Dream (150,000 GT) in Balcony cabins, calling at Singapore · Thailand · Singapore. Return flights with Jeju Air (7C) included; port taxes included, onboard gratuities not included, shore excursions included. Departures: 2026.12.7.",
+  "it": [
+   "1일차 인천 → 싱가포르 · 겐팅 드림 탑승 — 인천국제공항 출발 · 제주항공(7C) 편 · 싱가포르 도착 · 겐팅 드림 탑승 수속 · 출항",
+   "2일차 태국 기항 — 태국 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "3일차 해상 — 종일 항해 — 선내 시설·공연·식사 등 자유 일정",
+   "4일차 해상 — 종일 항해 — 선내 시설·공연·식사 등 자유 일정",
+   "5일차 싱가포르 하선 · 인천 출발 — 겐팅 드림 하선 · 공항으로 이동 · 제주항공(7C) 편 출발 (기내 1박)",
+   "6일차 인천 도착 — 인천국제공항 도착 · 입국 수속 후 해산"
+  ],
+  "itEn": [
+   "Day 1 Incheon → Singapore · board Genting Dream — Depart Incheon International Airport on Jeju Air (7C) · Arrive Singapore · check in for Genting Dream · sets sail",
+   "Day 2 Call at Thailand — Call at Thailand · shore excursion included",
+   "Day 3 At sea — Free time aboard — dining, pools, shows",
+   "Day 4 At sea — Free time aboard — dining, pools, shows",
+   "Day 5 Disembark Singapore · fly home — Disembark Genting Dream · transfer to the airport · Depart on Jeju Air (7C) (overnight flight)",
+   "Day 6 Arrive Incheon — Arrive Incheon International Airport · immigration · tour ends"
+  ],
+  "inc": [
+   "왕복 항공료 — 제주항공(7C) 인천 ↔ 싱가포르",
+   "크루즈 선실 4박 — 겐팅 드림 발코니 (2인 1실)",
+   "선상 식사 — 조식·중식·석식 (기본 레스토랑)",
+   "전 일정 기항지 관광",
+   "선박 Tax(항만세)"
+  ],
+  "incEn": [
+   "Return air fare — Jeju Air (7C) Incheon ↔ Singapore",
+   "Cruise cabin, 4 nights — Genting Dream, Balcony (twin sharing)",
+   "Meals aboard — breakfast, lunch and dinner (main dining)",
+   "Shore excursions throughout",
+   "Port taxes"
+  ],
+  "exc": [
+   "여행자보험",
+   "개인 경비 · 음료 · 주류",
+   "유료 레스토랑 · 스파 · 마사지 등 선내 유료 시설",
+   "선내 팁",
+   "1인 1실 사용 시 싱글차지",
+   "비자 발급 비용 (필요 시)"
+  ],
+  "excEn": [
+   "Travel insurance",
+   "Personal expenses, drinks and alcohol",
+   "Speciality restaurants, spa and other paid onboard facilities",
+   "Onboard gratuities",
+   "Single supplement for sole cabin use",
+   "Visa fees where required"
+  ],
+  "tags": [
+   "#크루즈",
+   "#동남아",
+   "#겐팅드림"
+  ],
+  "dep": {
+   "ko": "2026.12.7",
+   "en": "2026.12.7"
+  },
+  "city": {
+   "ko": "싱가포르",
+   "en": "Singapore"
+  },
+  "rooms": [],
+  "roomJoin": false,
+  "care": [],
+  "guide": false
+ },
+ {
+  "code": "MTA-CR-DISNEY",
+  "ko": "[동남아 4박6일] 디즈니 어드벤처 — 싱가포르 출항",
+  "en": "[Southeast Asia 4N6D] Disney Adventure — From Singapore",
+  "region": "cruise",
+  "subregion": "sea",
+  "style": [
+   "senior",
+   "family"
+  ],
+  "days": 6,
+  "nights": 4,
+  "dur": "",
+  "price": null,
+  "photo": "images/outbound-hongkong.webp",
+  "badge": "동남아 4박6일",
+  "min": 2,
+  "priv": false,
+  "three": false,
+  "sum": "동남아 크루즈 4박 6일 — 디즈니 어드벤처(21만톤)의 내측 객실로 싱가포르에서 출항하는 항해입니다. 싱가포르항공(SQ, 예정) 왕복 항공이 포함되고, 선박 Tax는 불포함, 선내 팁은 불포함, 기항지 관광은 포함. 기항지는 선사 일정 확정 시 안내합니다. 출항일 2027.5.2.",
+  "sumEn": "Southeast Asia cruise, 4 nights / 6 days aboard Disney Adventure (210,000 GT) in Inside cabins, departing Singapore. Return flights with Singapore Airlines (SQ, planned) included; port taxes not included, onboard gratuities not included, shore excursions included. Ports of call are advised once the cruise line publishes the schedule. Departures: 2027.5.2.",
+  "it": [
+   "1일차 인천 → 싱가포르 · 디즈니 어드벤처 탑승 — 인천국제공항 출발 · 싱가포르항공(SQ, 예정) 편 · 싱가포르 도착 · 크루즈 탑승 수속 · 출항",
+   "2일차 해상 — 종일 항해 — 선내 시설·공연·식사 등 자유 일정",
+   "3일차 해상 — 종일 항해 — 선내 시설·공연·식사 등 자유 일정",
+   "4일차 해상 — 종일 항해 — 선내 시설·공연·식사 등 자유 일정",
+   "5일차 싱가포르 하선 · 인천 출발 — 디즈니 어드벤처 하선 · 공항으로 이동 · 싱가포르항공(SQ, 예정) 편 출발 (기내 1박)",
+   "6일차 인천 도착 — 인천국제공항 도착 · 입국 수속 후 해산"
+  ],
+  "itEn": [
+   "Day 1 Incheon → Singapore · board Disney Adventure — Depart Incheon International Airport on Singapore Airlines (SQ, planned) · Arrive Singapore · check in for the cruise · sets sail",
+   "Day 2 At sea — Free time aboard — dining, pools, shows",
+   "Day 3 At sea — Free time aboard — dining, pools, shows",
+   "Day 4 At sea — Free time aboard — dining, pools, shows",
+   "Day 5 Disembark Singapore · fly home — Disembark Disney Adventure · transfer to the airport · Depart on Singapore Airlines (SQ, planned) (overnight flight)",
+   "Day 6 Arrive Incheon — Arrive Incheon International Airport · immigration · tour ends"
+  ],
+  "inc": [
+   "왕복 항공료 — 싱가포르항공(SQ, 예정) 인천 ↔ 싱가포르",
+   "크루즈 선실 4박 — 디즈니 어드벤처 내측 (2인 1실)",
+   "선상 식사 — 조식·중식·석식 (기본 레스토랑)",
+   "전 일정 기항지 관광"
+  ],
+  "incEn": [
+   "Return air fare — Singapore Airlines (SQ, planned) Incheon ↔ Singapore",
+   "Cruise cabin, 4 nights — Disney Adventure, Inside (twin sharing)",
+   "Meals aboard — breakfast, lunch and dinner (main dining)",
+   "Shore excursions throughout"
+  ],
+  "exc": [
+   "여행자보험",
+   "개인 경비 · 음료 · 주류",
+   "유료 레스토랑 · 스파 · 마사지 등 선내 유료 시설",
+   "선박 Tax(항만세)",
+   "선내 팁",
+   "1인 1실 사용 시 싱글차지",
+   "비자 발급 비용 (필요 시)"
+  ],
+  "excEn": [
+   "Travel insurance",
+   "Personal expenses, drinks and alcohol",
+   "Speciality restaurants, spa and other paid onboard facilities",
+   "Port taxes",
+   "Onboard gratuities",
+   "Single supplement for sole cabin use",
+   "Visa fees where required"
+  ],
+  "tags": [
+   "#크루즈",
+   "#동남아",
+   "#디즈니어드벤처"
+  ],
+  "dep": {
+   "ko": "2027.5.2",
+   "en": "2027.5.2"
+  },
+  "city": {
+   "ko": "싱가포르",
+   "en": "Singapore"
+  },
+  "rooms": [],
+  "roomJoin": false,
+  "care": [],
+  "guide": false
+ },
+ {
+  "code": "MTA-CR-BELL5",
+  "ko": "[일본 4박5일] MSC 벨리시마 — 도쿄 · 가고시마 · 인천",
+  "en": "[Japan 4N5D] MSC Bellissima — Tokyo · Kagoshima · Incheon",
+  "region": "cruise",
+  "subregion": "japan",
+  "style": [
+   "senior",
+   "family"
+  ],
+  "days": 5,
+  "nights": 4,
+  "dur": "",
+  "price": null,
+  "photo": "images/overseas/jp01-a.webp",
+  "badge": "일본 4박5일",
+  "min": 2,
+  "priv": false,
+  "three": false,
+  "sum": "일본 크루즈 4박 5일 — MSC 벨리시마(17만톤)의 내측 · 발코니 객실로 도쿄 · 가고시마 · 인천 코스를 도는 항해입니다. 아시아나항공(OZ) 편도 항공(인천→도쿄)이 포함되고, 선박 Tax는 포함, 선내 팁은 불포함, 기항지 관광은 포함. 출항일 2027.6.10.",
+  "sumEn": "Japan cruise, 4 nights / 5 days aboard MSC Bellissima (170,000 GT) in Inside · Balcony cabins, calling at Tokyo · Kagoshima · Incheon. One-way flight with Asiana Airlines (OZ) (Incheon → Tokyo) included; port taxes included, onboard gratuities not included, shore excursions included. Departures: 2027.6.10.",
+  "it": [
+   "1일차 인천 → 도쿄 · MSC 벨리시마 탑승 — 인천국제공항 출발 · 아시아나항공(OZ) 편 · 도쿄 도착 · MSC 벨리시마 탑승 수속 · 출항",
+   "2일차 해상 — 종일 항해 — 선내 시설·공연·식사 등 자유 일정",
+   "3일차 가고시마 기항 — 가고시마 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "4일차 해상 — 종일 항해 — 선내 시설·공연·식사 등 자유 일정",
+   "5일차 인천 도착 · 하선 — 인천항 도착 · 하선 · 입국 수속 후 해산"
+  ],
+  "itEn": [
+   "Day 1 Incheon → Tokyo · board MSC Bellissima — Depart Incheon International Airport on Asiana Airlines (OZ) · Arrive Tokyo · check in for MSC Bellissima · sets sail",
+   "Day 2 At sea — Free time aboard — dining, pools, shows",
+   "Day 3 Call at Kagoshima — Call at Kagoshima · shore excursion included",
+   "Day 4 At sea — Free time aboard — dining, pools, shows",
+   "Day 5 Arrive Incheon · disembark — Arrive Incheon port · disembark · immigration · tour ends"
+  ],
+  "inc": [
+   "편도 항공 — 아시아나항공(OZ) 인천 → 도쿄",
+   "크루즈 선실 4박 — MSC 벨리시마 내측 · 발코니 (2인 1실)",
+   "선상 식사 — 조식·중식·석식 (기본 레스토랑)",
+   "전 일정 기항지 관광",
+   "선박 Tax(항만세)"
+  ],
+  "incEn": [
+   "One-way flight Incheon → Tokyo with Asiana Airlines (OZ)",
+   "Cruise cabin, 4 nights — MSC Bellissima, Inside · Balcony (twin sharing)",
+   "Meals aboard — breakfast, lunch and dinner (main dining)",
+   "Shore excursions throughout",
+   "Port taxes"
+  ],
+  "exc": [
+   "여행자보험",
+   "개인 경비 · 음료 · 주류",
+   "유료 레스토랑 · 스파 · 마사지 등 선내 유료 시설",
+   "선내 팁",
+   "1인 1실 사용 시 싱글차지",
+   "비자 발급 비용 (필요 시)"
+  ],
+  "excEn": [
+   "Travel insurance",
+   "Personal expenses, drinks and alcohol",
+   "Speciality restaurants, spa and other paid onboard facilities",
+   "Onboard gratuities",
+   "Single supplement for sole cabin use",
+   "Visa fees where required"
+  ],
+  "tags": [
+   "#크루즈",
+   "#일본",
+   "#MSC벨리시마"
+  ],
+  "dep": {
+   "ko": "2027.6.10",
+   "en": "2027.6.10"
+  },
+  "city": {
+   "ko": "도쿄",
+   "en": "Tokyo"
+  },
+  "rooms": [],
+  "roomJoin": false,
+  "care": [],
+  "guide": false
+ },
+ {
+  "code": "MTA-CR-KR-BELL5",
+  "ko": "[한국출발 4박5일] MSC 벨리시마 — 부산 · 상해 · 제주 · 부산",
+  "en": "[Departing Korea 4N5D] MSC Bellissima — Busan · Shanghai · Jeju · Busan",
+  "region": "cruise",
+  "subregion": "korea",
+  "style": [
+   "senior",
+   "family"
+  ],
+  "days": 5,
+  "nights": 4,
+  "dur": "",
+  "price": null,
+  "photo": "images/dom-busan.webp",
+  "badge": "한국출발 4박5일",
+  "min": 2,
+  "priv": false,
+  "three": false,
+  "sum": "한국출발 크루즈 4박 5일 — 부산에서 출발해 부산 · 상해 · 제주 · 부산 코스를 도는 MSC 벨리시마(17만톤) 항해입니다. 객실은 발코니, 선박 Tax는 포함, 선내 팁은 불포함, 기항지 관광은 포함. 출항일 2027.8.18 · 8.22.",
+  "sumEn": "Cruise from Korea, 4 nights / 5 days — depart Busan aboard MSC Bellissima (170,000 GT) and call at Busan · Shanghai · Jeju · Busan. Cabins: Balcony; port taxes included, onboard gratuities not included, shore excursions included. Departures: 2027.8.18 · 2027.8.22.",
+  "it": [
+   "1일차 부산 출항 · MSC 벨리시마 탑승 — 부산 국제여객터미널 집합 · 승선 수속 · 크루즈 출항 · 선상 석식",
+   "2일차 해상 — 종일 항해 — 선내 시설·공연·식사 등 자유 일정",
+   "3일차 상해 기항 — 상해 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "4일차 제주 기항 — 제주 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "5일차 부산 도착 · 하선 — 부산 도착 · 하선 · 해산"
+  ],
+  "itEn": [
+   "Day 1 Depart Busan · board MSC Bellissima — Meet at Busan international passenger terminal · boarding · Cruise sets sail · dinner aboard",
+   "Day 2 At sea — Free time aboard — dining, pools, shows",
+   "Day 3 Call at Shanghai — Call at Shanghai · shore excursion included",
+   "Day 4 Call at Jeju — Call at Jeju · shore excursion included",
+   "Day 5 Arrive Busan · disembark — Arrive Busan, disembark, tour ends"
+  ],
+  "inc": [
+   "크루즈 선실 4박 — MSC 벨리시마 발코니 (2인 1실)",
+   "선상 식사 — 조식·중식·석식 (기본 레스토랑)",
+   "전 일정 기항지 관광",
+   "선박 Tax(항만세)"
+  ],
+  "incEn": [
+   "Cruise cabin, 4 nights — MSC Bellissima, Balcony (twin sharing)",
+   "Meals aboard — breakfast, lunch and dinner (main dining)",
+   "Shore excursions throughout",
+   "Port taxes"
+  ],
+  "exc": [
+   "여행자보험",
+   "개인 경비 · 음료 · 주류",
+   "유료 레스토랑 · 스파 · 마사지 등 선내 유료 시설",
+   "선내 팁",
+   "1인 1실 사용 시 싱글차지",
+   "비자 발급 비용 (필요 시)"
+  ],
+  "excEn": [
+   "Travel insurance",
+   "Personal expenses, drinks and alcohol",
+   "Speciality restaurants, spa and other paid onboard facilities",
+   "Onboard gratuities",
+   "Single supplement for sole cabin use",
+   "Visa fees where required"
+  ],
+  "tags": [
+   "#크루즈",
+   "#한국출발",
+   "#MSC벨리시마",
+   "#한국출발"
+  ],
+  "dep": {
+   "ko": "2027.8.18 · 8.22",
+   "en": "2027.8.18 · 2027.8.22"
+  },
+  "city": {
+   "ko": "부산",
+   "en": "Busan"
+  },
+  "rooms": [],
+  "roomJoin": false,
+  "care": [],
+  "guide": false
+ },
+ {
+  "code": "MTA-CR-KR-BELL7",
+  "ko": "[한국출발 6박7일] MSC 벨리시마 — 부산 · 사세보 · 상해 · 가고시마 · 부산",
+  "en": "[Departing Korea 6N7D] MSC Bellissima — Busan · Sasebo · Shanghai · Kagoshima · Busan",
+  "region": "cruise",
+  "subregion": "korea",
+  "style": [
+   "senior",
+   "family"
+  ],
+  "days": 7,
+  "nights": 6,
+  "dur": "",
+  "price": null,
+  "photo": "images/dom-busan.webp",
+  "badge": "한국출발 6박7일",
+  "min": 2,
+  "priv": false,
+  "three": false,
+  "sum": "한국출발 크루즈 6박 7일 — 부산에서 출발해 부산 · 사세보 · 상해 · 가고시마 · 부산 코스를 도는 MSC 벨리시마(17만톤) 항해입니다. 객실은 발코니, 선박 Tax는 출항일별 상이, 선내 팁은 불포함, 기항지 관광은 포함. 출항일 2027.8.26.",
+  "sumEn": "Cruise from Korea, 6 nights / 7 days — depart Busan aboard MSC Bellissima (170,000 GT) and call at Busan · Sasebo · Shanghai · Kagoshima · Busan. Cabins: Balcony; port taxes varies by departure, onboard gratuities not included, shore excursions included. Departures: 2027.8.26.",
+  "it": [
+   "1일차 부산 출항 · MSC 벨리시마 탑승 — 부산 국제여객터미널 집합 · 승선 수속 · 크루즈 출항 · 선상 석식",
+   "2일차 사세보 기항 — 사세보 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "3일차 해상 — 종일 항해 — 선내 시설·공연·식사 등 자유 일정",
+   "4일차 상해 기항 — 상해 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "5일차 해상 — 종일 항해 — 선내 시설·공연·식사 등 자유 일정",
+   "6일차 가고시마 기항 — 가고시마 기항 · 기항지 관광 포함 (전 일정 기항지 관광 포함)",
+   "7일차 부산 도착 · 하선 — 부산 도착 · 하선 · 해산"
+  ],
+  "itEn": [
+   "Day 1 Depart Busan · board MSC Bellissima — Meet at Busan international passenger terminal · boarding · Cruise sets sail · dinner aboard",
+   "Day 2 Call at Sasebo — Call at Sasebo · shore excursion included",
+   "Day 3 At sea — Free time aboard — dining, pools, shows",
+   "Day 4 Call at Shanghai — Call at Shanghai · shore excursion included",
+   "Day 5 At sea — Free time aboard — dining, pools, shows",
+   "Day 6 Call at Kagoshima — Call at Kagoshima · shore excursion included",
+   "Day 7 Arrive Busan · disembark — Arrive Busan, disembark, tour ends"
+  ],
+  "inc": [
+   "크루즈 선실 6박 — MSC 벨리시마 발코니 (2인 1실)",
+   "선상 식사 — 조식·중식·석식 (기본 레스토랑)",
+   "전 일정 기항지 관광"
+  ],
+  "incEn": [
+   "Cruise cabin, 6 nights — MSC Bellissima, Balcony (twin sharing)",
+   "Meals aboard — breakfast, lunch and dinner (main dining)",
+   "Shore excursions throughout"
+  ],
+  "exc": [
+   "여행자보험",
+   "개인 경비 · 음료 · 주류",
+   "유료 레스토랑 · 스파 · 마사지 등 선내 유료 시설",
+   "선박 Tax — 출항일별 포함/불포함 상이",
+   "선내 팁",
+   "1인 1실 사용 시 싱글차지",
+   "비자 발급 비용 (필요 시)"
+  ],
+  "excEn": [
+   "Travel insurance",
+   "Personal expenses, drinks and alcohol",
+   "Speciality restaurants, spa and other paid onboard facilities",
+   "Port taxes — varies by departure (included or not)",
+   "Onboard gratuities",
+   "Single supplement for sole cabin use",
+   "Visa fees where required"
+  ],
+  "tags": [
+   "#크루즈",
+   "#한국출발",
+   "#MSC벨리시마",
+   "#한국출발"
+  ],
+  "dep": {
+   "ko": "2027.8.26",
+   "en": "2027.8.26"
+  },
+  "city": {
+   "ko": "부산",
+   "en": "Busan"
+  },
+  "rooms": [],
+  "roomJoin": false,
+  "care": [],
+  "guide": false
+ },
+ {
+  "code": "MTA-CR-KR-ADORA",
+  "ko": "[한국출발 5박6일] 아도라 크루즈 — 부산 · 사세보 · 상해 · 부산",
+  "en": "[Departing Korea 5N6D] Adora Cruises — Busan · Sasebo · Shanghai · Busan",
+  "region": "cruise",
+  "subregion": "korea",
+  "style": [
+   "senior",
+   "family"
+  ],
+  "days": 6,
+  "nights": 5,
+  "dur": "",
+  "price": null,
+  "photo": "images/dom-busan.webp",
+  "badge": "한국출발 5박6일",
+  "min": 2,
+  "priv": false,
+  "three": false,
+  "sum": "한국출발 크루즈 5박 6일 — 부산에서 출발해 부산 · 사세보 · 상해 · 부산 코스를 도는 아도라 크루즈 항해입니다. 객실은 내측(클래식·프리미엄) · 오션뷰(클래식·프리미엄) · 발코니(클래식·프리미엄) · 스위트(베란다·그랜드), 선박 Tax는 불포함, 선내 팁은 불포함, 기항지 관광은 불포함. 출항일 2027.5.7 · 5.17.",
+  "sumEn": "Cruise from Korea, 5 nights / 6 days — depart Busan aboard Adora Cruises and call at Busan · Sasebo · Shanghai · Busan. Cabins: Inside · Ocean View · Balcony · Suite (Classic / Premium / Veranda / Grand); port taxes not included, onboard gratuities not included, shore excursions not included. Departures: 2027.5.7 · 2027.5.17.",
+  "it": [
+   "1일차 부산 출항 · 아도라 크루즈 탑승 — 부산 국제여객터미널 집합 · 승선 수속 · 크루즈 출항 · 선상 석식",
+   "2일차 사세보 기항 — 사세보 기항 · 기항지 관광은 불포함 (현지에서 선택)",
+   "3일차 해상 — 종일 항해 — 선내 시설·공연·식사 등 자유 일정",
+   "4일차 상해 기항 — 상해 기항 · 기항지 관광은 불포함 (현지에서 선택)",
+   "5일차 해상 — 종일 항해 — 선내 시설·공연·식사 등 자유 일정",
+   "6일차 부산 도착 · 하선 — 부산 도착 · 하선 · 해산"
+  ],
+  "itEn": [
+   "Day 1 Depart Busan · board Adora Cruises — Meet at Busan international passenger terminal · boarding · Cruise sets sail · dinner aboard",
+   "Day 2 Call at Sasebo — Call at Sasebo · shore excursions not included (optional locally)",
+   "Day 3 At sea — Free time aboard — dining, pools, shows",
+   "Day 4 Call at Shanghai — Call at Shanghai · shore excursions not included (optional locally)",
+   "Day 5 At sea — Free time aboard — dining, pools, shows",
+   "Day 6 Arrive Busan · disembark — Arrive Busan, disembark, tour ends"
+  ],
+  "inc": [
+   "크루즈 선실 5박 — 아도라 크루즈 내측(클래식·프리미엄) · 오션뷰(클래식·프리미엄) · 발코니(클래식·프리미엄) · 스위트(베란다·그랜드) (2인 1실)",
+   "선상 식사 — 조식·중식·석식 (기본 레스토랑)"
+  ],
+  "incEn": [
+   "Cruise cabin, 5 nights — Adora Cruises, Inside · Ocean View · Balcony · Suite (Classic / Premium / Veranda / Grand) (twin sharing)",
+   "Meals aboard — breakfast, lunch and dinner (main dining)"
+  ],
+  "exc": [
+   "여행자보험",
+   "개인 경비 · 음료 · 주류",
+   "유료 레스토랑 · 스파 · 마사지 등 선내 유료 시설",
+   "선박 Tax(항만세)",
+   "선내 팁",
+   "기항지 관광",
+   "일본 여객세 (1인 3,000엔)",
+   "1인 1실 사용 시 싱글차지",
+   "비자 발급 비용 (필요 시)"
+  ],
+  "excEn": [
+   "Travel insurance",
+   "Personal expenses, drinks and alcohol",
+   "Speciality restaurants, spa and other paid onboard facilities",
+   "Port taxes",
+   "Onboard gratuities",
+   "Shore excursions",
+   "Japan passenger tax (JPY 3,000 per person)",
+   "Single supplement for sole cabin use",
+   "Visa fees where required"
+  ],
+  "tags": [
+   "#크루즈",
+   "#한국출발",
+   "#아도라크루즈",
+   "#한국출발"
+  ],
+  "dep": {
+   "ko": "2027.5.7 · 5.17",
+   "en": "2027.5.7 · 2027.5.17"
+  },
+  "city": {
+   "ko": "부산",
+   "en": "Busan"
+  },
+  "rooms": [],
+  "roomJoin": false,
+  "care": [],
+  "guide": false
+ },
+ {
+  "code": "MTA-CR-KR-SEODO5A",
+  "ko": "[한국출발 4박5일] 석도페리 — 군산 · 위해 · 연태 · 봉래 · 군산",
+  "en": "[Departing Korea 4N5D] Shidao Ferry — Gunsan · Weihai · Yantai · Penglai · Gunsan",
+  "region": "cruise",
+  "subregion": "korea",
+  "style": [
+   "senior",
+   "family"
+  ],
+  "days": 5,
+  "nights": 4,
+  "dur": "",
+  "price": null,
+  "photo": "images/outbound-europe.webp",
+  "badge": "한국출발 4박5일",
+  "min": 2,
+  "priv": false,
+  "three": false,
+  "sum": "한국출발 크루즈 4박 5일 — 군산에서 출발해 군산 · 위해 · 연태 · 봉래 · 군산 코스를 도는 석도페리 항해입니다. 객실은 객실 등급 별도 안내, 선박 Tax는 불포함, 선내 팁은 예약 시 안내, 기항지 관광은 예약 시 안내. 출항일 2026-10~12 매주 일요일 출항.",
+  "sumEn": "Cruise from Korea, 4 nights / 5 days — depart Gunsan aboard Shidao Ferry and call at Gunsan · Weihai · Yantai · Penglai · Gunsan. Cabins: Cabin grade on request; port taxes not included, onboard gratuities advised at booking, shore excursions advised at booking. Departures: 2026-10~12 매주 일요일 출항.",
+  "it": [
+   "1일차 군산 출항 · 석도페리 탑승 — 군산 국제여객터미널 집합 · 승선 수속 · 크루즈 출항 · 선상 석식",
+   "2일차 위해 기항 — 위해 기항 · 기항지 관광 포함 여부는 예약 시 안내",
+   "3일차 연태 기항 — 연태 기항 · 기항지 관광 포함 여부는 예약 시 안내",
+   "4일차 봉래 기항 — 봉래 기항 · 기항지 관광 포함 여부는 예약 시 안내",
+   "5일차 군산 도착 · 하선 — 군산 도착 · 하선 · 해산"
+  ],
+  "itEn": [
+   "Day 1 Depart Gunsan · board Shidao Ferry — Meet at Gunsan international passenger terminal · boarding · Cruise sets sail · dinner aboard",
+   "Day 2 Call at Weihai — Call at Weihai · shore excursion details advised at booking",
+   "Day 3 Call at Yantai — Call at Yantai · shore excursion details advised at booking",
+   "Day 4 Call at Penglai — Call at Penglai · shore excursion details advised at booking",
+   "Day 5 Arrive Gunsan · disembark — Arrive Gunsan, disembark, tour ends"
+  ],
+  "inc": [
+   "크루즈 선실 4박 — 석도페리 객실 등급 별도 안내 (2인 1실)",
+   "선상 식사 — 조식·중식·석식 (기본 레스토랑)"
+  ],
+  "incEn": [
+   "Cruise cabin, 4 nights — Shidao Ferry, Cabin grade on request (twin sharing)",
+   "Meals aboard — breakfast, lunch and dinner (main dining)"
+  ],
+  "exc": [
+   "여행자보험",
+   "개인 경비 · 음료 · 주류",
+   "유료 레스토랑 · 스파 · 마사지 등 선내 유료 시설",
+   "선박 Tax(항만세)",
+   "선내 팁 — 예약 시 안내",
+   "기항지 관광 — 예약 시 안내",
+   "1인 1실 사용 시 싱글차지",
+   "비자 발급 비용 (필요 시)"
+  ],
+  "excEn": [
+   "Travel insurance",
+   "Personal expenses, drinks and alcohol",
+   "Speciality restaurants, spa and other paid onboard facilities",
+   "Port taxes",
+   "Onboard gratuities — advised at booking",
+   "Shore excursions — advised at booking",
+   "Single supplement for sole cabin use",
+   "Visa fees where required"
+  ],
+  "tags": [
+   "#크루즈",
+   "#한국출발",
+   "#석도페리",
+   "#한국출발"
+  ],
+  "dep": {
+   "ko": "2026-10~12 매주 일요일 출항",
+   "en": "2026-10~12 매주 일요일 출항"
+  },
+  "city": {
+   "ko": "군산",
+   "en": "Gunsan"
+  },
+  "rooms": [],
+  "roomJoin": false,
+  "care": [],
+  "guide": false
+ },
+ {
+  "code": "MTA-CR-KR-SEODO5B",
+  "ko": "[한국출발 4박5일] 석도페리 — 군산 · 청도 · 서커스·온천 · 군산",
+  "en": "[Departing Korea 4N5D] Shidao Ferry — Gunsan · Qingdao · Circus & hot springs · Gunsan",
+  "region": "cruise",
+  "subregion": "korea",
+  "style": [
+   "senior",
+   "family"
+  ],
+  "days": 5,
+  "nights": 4,
+  "dur": "",
+  "price": null,
+  "photo": "images/outbound-europe.webp",
+  "badge": "한국출발 4박5일",
+  "min": 2,
+  "priv": false,
+  "three": false,
+  "sum": "한국출발 크루즈 4박 5일 — 군산에서 출발해 군산 · 청도 · 서커스·온천 · 군산 코스를 도는 석도페리 항해입니다. 객실은 객실 등급 별도 안내, 선박 Tax는 불포함, 선내 팁은 예약 시 안내, 기항지 관광은 예약 시 안내. 출항일 2026.11.8.",
+  "sumEn": "Cruise from Korea, 4 nights / 5 days — depart Gunsan aboard Shidao Ferry and call at Gunsan · Qingdao · Circus & hot springs · Gunsan. Cabins: Cabin grade on request; port taxes not included, onboard gratuities advised at booking, shore excursions advised at booking. Departures: 2026.11.8.",
+  "it": [
+   "1일차 군산 출항 · 석도페리 탑승 — 군산 국제여객터미널 집합 · 승선 수속 · 크루즈 출항 · 선상 석식",
+   "2일차 청도 기항 — 청도 기항 · 기항지 관광 포함 여부는 예약 시 안내",
+   "3일차 서커스·온천 기항 — 서커스.온천 기항 · 기항지 관광 포함 여부는 예약 시 안내",
+   "4일차 해상 — 종일 항해 — 선내 시설·공연·식사 등 자유 일정",
+   "5일차 군산 도착 · 하선 — 군산 도착 · 하선 · 해산"
+  ],
+  "itEn": [
+   "Day 1 Depart Gunsan · board Shidao Ferry — Meet at Gunsan international passenger terminal · boarding · Cruise sets sail · dinner aboard",
+   "Day 2 Call at Qingdao — Call at Qingdao · shore excursion details advised at booking",
+   "Day 3 Call at Circus & hot springs — Call at Circus & hot springs · shore excursion details advised at booking",
+   "Day 4 At sea — Free time aboard — dining, pools, shows",
+   "Day 5 Arrive Gunsan · disembark — Arrive Gunsan, disembark, tour ends"
+  ],
+  "inc": [
+   "크루즈 선실 4박 — 석도페리 객실 등급 별도 안내 (2인 1실)",
+   "선상 식사 — 조식·중식·석식 (기본 레스토랑)"
+  ],
+  "incEn": [
+   "Cruise cabin, 4 nights — Shidao Ferry, Cabin grade on request (twin sharing)",
+   "Meals aboard — breakfast, lunch and dinner (main dining)"
+  ],
+  "exc": [
+   "여행자보험",
+   "개인 경비 · 음료 · 주류",
+   "유료 레스토랑 · 스파 · 마사지 등 선내 유료 시설",
+   "선박 Tax(항만세)",
+   "선내 팁 — 예약 시 안내",
+   "기항지 관광 — 예약 시 안내",
+   "1인 1실 사용 시 싱글차지",
+   "비자 발급 비용 (필요 시)"
+  ],
+  "excEn": [
+   "Travel insurance",
+   "Personal expenses, drinks and alcohol",
+   "Speciality restaurants, spa and other paid onboard facilities",
+   "Port taxes",
+   "Onboard gratuities — advised at booking",
+   "Shore excursions — advised at booking",
+   "Single supplement for sole cabin use",
+   "Visa fees where required"
+  ],
+  "tags": [
+   "#크루즈",
+   "#한국출발",
+   "#석도페리",
+   "#한국출발"
+  ],
+  "dep": {
+   "ko": "2026.11.8",
+   "en": "2026.11.8"
+  },
+  "city": {
+   "ko": "군산",
+   "en": "Gunsan"
+  },
+  "rooms": [],
+  "roomJoin": false,
+  "care": [],
+  "guide": false
+ },
+ {
+  "code": "MTA-CR-KR-SEODO5C",
+  "ko": "[한국출발 4박5일] 석도페리 — 군산 · 천목온천 · 위해 · 석도 · 군산",
+  "en": "[Departing Korea 4N5D] Shidao Ferry — Gunsan · Tianmu Hot Springs · Weihai · Shidao · Gunsan",
+  "region": "cruise",
+  "subregion": "korea",
+  "style": [
+   "senior",
+   "family"
+  ],
+  "days": 5,
+  "nights": 4,
+  "dur": "",
+  "price": null,
+  "photo": "images/outbound-europe.webp",
+  "badge": "한국출발 4박5일",
+  "min": 2,
+  "priv": false,
+  "three": false,
+  "sum": "한국출발 크루즈 4박 5일 — 군산에서 출발해 군산 · 천목온천 · 위해 · 석도 · 군산 코스를 도는 석도페리 항해입니다. 객실은 객실 등급 별도 안내, 선박 Tax는 불포함, 선내 팁은 예약 시 안내, 기항지 관광은 예약 시 안내. 출항일 2026-12~2027-03 매주 일요일 출항.",
+  "sumEn": "Cruise from Korea, 4 nights / 5 days — depart Gunsan aboard Shidao Ferry and call at Gunsan · Tianmu Hot Springs · Weihai · Shidao · Gunsan. Cabins: Cabin grade on request; port taxes not included, onboard gratuities advised at booking, shore excursions advised at booking. Departures: 2026-12~2027-03 매주 일요일 출항.",
+  "it": [
+   "1일차 군산 출항 · 석도페리 탑승 — 군산 국제여객터미널 집합 · 승선 수속 · 크루즈 출항 · 선상 석식",
+   "2일차 천목온천 기항 — 천목온천 기항 · 기항지 관광 포함 여부는 예약 시 안내",
+   "3일차 위해 기항 — 위해 기항 · 기항지 관광 포함 여부는 예약 시 안내",
+   "4일차 석도 기항 — 석도 기항 · 기항지 관광 포함 여부는 예약 시 안내",
+   "5일차 군산 도착 · 하선 — 군산 도착 · 하선 · 해산"
+  ],
+  "itEn": [
+   "Day 1 Depart Gunsan · board Shidao Ferry — Meet at Gunsan international passenger terminal · boarding · Cruise sets sail · dinner aboard",
+   "Day 2 Call at Tianmu Hot Springs — Call at Tianmu Hot Springs · shore excursion details advised at booking",
+   "Day 3 Call at Weihai — Call at Weihai · shore excursion details advised at booking",
+   "Day 4 Call at Shidao — Call at Shidao · shore excursion details advised at booking",
+   "Day 5 Arrive Gunsan · disembark — Arrive Gunsan, disembark, tour ends"
+  ],
+  "inc": [
+   "크루즈 선실 4박 — 석도페리 객실 등급 별도 안내 (2인 1실)",
+   "선상 식사 — 조식·중식·석식 (기본 레스토랑)"
+  ],
+  "incEn": [
+   "Cruise cabin, 4 nights — Shidao Ferry, Cabin grade on request (twin sharing)",
+   "Meals aboard — breakfast, lunch and dinner (main dining)"
+  ],
+  "exc": [
+   "여행자보험",
+   "개인 경비 · 음료 · 주류",
+   "유료 레스토랑 · 스파 · 마사지 등 선내 유료 시설",
+   "선박 Tax(항만세)",
+   "선내 팁 — 예약 시 안내",
+   "기항지 관광 — 예약 시 안내",
+   "1인 1실 사용 시 싱글차지",
+   "비자 발급 비용 (필요 시)"
+  ],
+  "excEn": [
+   "Travel insurance",
+   "Personal expenses, drinks and alcohol",
+   "Speciality restaurants, spa and other paid onboard facilities",
+   "Port taxes",
+   "Onboard gratuities — advised at booking",
+   "Shore excursions — advised at booking",
+   "Single supplement for sole cabin use",
+   "Visa fees where required"
+  ],
+  "tags": [
+   "#크루즈",
+   "#한국출발",
+   "#석도페리",
+   "#한국출발"
+  ],
+  "dep": {
+   "ko": "2026-12~2027-03 매주 일요일 출항",
+   "en": "2026-12~2027-03 매주 일요일 출항"
+  },
+  "city": {
+   "ko": "군산",
+   "en": "Gunsan"
+  },
+  "rooms": [],
+  "roomJoin": false,
+  "care": [],
+  "guide": false
+ },
+ {
+  "code": "MTA-CR-KR-SEODO4A",
+  "ko": "[한국출발 3박4일] 석도페리 — 군산 · 신호산·화하성 · 선고정 · 군산",
+  "en": "[Departing Korea 3N4D] Shidao Ferry — Gunsan · 신호산·화하성 · Xiangu Ding · Gunsan",
+  "region": "cruise",
+  "subregion": "korea",
+  "style": [
+   "senior",
+   "family"
+  ],
+  "days": 4,
+  "nights": 3,
+  "dur": "",
+  "price": null,
+  "photo": "images/outbound-europe.webp",
+  "badge": "한국출발 3박4일",
+  "min": 2,
+  "priv": false,
+  "three": false,
+  "sum": "한국출발 크루즈 3박 4일 — 군산에서 출발해 군산 · 신호산·화하성 · 선고정 · 군산 코스를 도는 석도페리 항해입니다. 객실은 객실 등급 별도 안내, 선박 Tax는 불포함, 선내 팁은 예약 시 안내, 기항지 관광은 예약 시 안내. 출항일 2026.12.3.",
+  "sumEn": "Cruise from Korea, 3 nights / 4 days — depart Gunsan aboard Shidao Ferry and call at Gunsan · 신호산·화하성 · Xiangu Ding · Gunsan. Cabins: Cabin grade on request; port taxes not included, onboard gratuities advised at booking, shore excursions advised at booking. Departures: 2026.12.3.",
+  "it": [
+   "1일차 군산 출항 · 석도페리 탑승 — 군산 국제여객터미널 집합 · 승선 수속 · 크루즈 출항 · 선상 석식",
+   "2일차 신호산·화하성 기항 — 신호산·화하성 기항 · 기항지 관광 포함 여부는 예약 시 안내",
+   "3일차 선고정 기항 — 선고정 기항 · 기항지 관광 포함 여부는 예약 시 안내",
+   "4일차 군산 도착 · 하선 — 군산 도착 · 하선 · 해산"
+  ],
+  "itEn": [
+   "Day 1 Depart Gunsan · board Shidao Ferry — Meet at Gunsan international passenger terminal · boarding · Cruise sets sail · dinner aboard",
+   "Day 2 Call at 신호산·화하성 — Call at 신호산·화하성 · shore excursion details advised at booking",
+   "Day 3 Call at Xiangu Ding — Call at Xiangu Ding · shore excursion details advised at booking",
+   "Day 4 Arrive Gunsan · disembark — Arrive Gunsan, disembark, tour ends"
+  ],
+  "inc": [
+   "크루즈 선실 3박 — 석도페리 객실 등급 별도 안내 (2인 1실)",
+   "선상 식사 — 조식·중식·석식 (기본 레스토랑)"
+  ],
+  "incEn": [
+   "Cruise cabin, 3 nights — Shidao Ferry, Cabin grade on request (twin sharing)",
+   "Meals aboard — breakfast, lunch and dinner (main dining)"
+  ],
+  "exc": [
+   "여행자보험",
+   "개인 경비 · 음료 · 주류",
+   "유료 레스토랑 · 스파 · 마사지 등 선내 유료 시설",
+   "선박 Tax(항만세)",
+   "선내 팁 — 예약 시 안내",
+   "기항지 관광 — 예약 시 안내",
+   "1인 1실 사용 시 싱글차지",
+   "비자 발급 비용 (필요 시)"
+  ],
+  "excEn": [
+   "Travel insurance",
+   "Personal expenses, drinks and alcohol",
+   "Speciality restaurants, spa and other paid onboard facilities",
+   "Port taxes",
+   "Onboard gratuities — advised at booking",
+   "Shore excursions — advised at booking",
+   "Single supplement for sole cabin use",
+   "Visa fees where required"
+  ],
+  "tags": [
+   "#크루즈",
+   "#한국출발",
+   "#석도페리",
+   "#한국출발"
+  ],
+  "dep": {
+   "ko": "2026.12.3",
+   "en": "2026.12.3"
+  },
+  "city": {
+   "ko": "군산",
+   "en": "Gunsan"
+  },
+  "rooms": [],
+  "roomJoin": false,
+  "care": [],
+  "guide": false
+ },
+ {
+  "code": "MTA-CR-KR-SEODO4B",
+  "ko": "[한국출발 3박4일] 석도페리 — 군산 · 천목온천 · 위해 · 군산",
+  "en": "[Departing Korea 3N4D] Shidao Ferry — Gunsan · Tianmu Hot Springs · Weihai · Gunsan",
+  "region": "cruise",
+  "subregion": "korea",
+  "style": [
+   "senior",
+   "family"
+  ],
+  "days": 4,
+  "nights": 3,
+  "dur": "",
+  "price": null,
+  "photo": "images/outbound-europe.webp",
+  "badge": "한국출발 3박4일",
+  "min": 2,
+  "priv": false,
+  "three": false,
+  "sum": "한국출발 크루즈 3박 4일 — 군산에서 출발해 군산 · 천목온천 · 위해 · 군산 코스를 도는 석도페리 항해입니다. 객실은 객실 등급 별도 안내, 선박 Tax는 불포함, 선내 팁은 예약 시 안내, 기항지 관광은 예약 시 안내. 출항일 2026.12.24.",
+  "sumEn": "Cruise from Korea, 3 nights / 4 days — depart Gunsan aboard Shidao Ferry and call at Gunsan · Tianmu Hot Springs · Weihai · Gunsan. Cabins: Cabin grade on request; port taxes not included, onboard gratuities advised at booking, shore excursions advised at booking. Departures: 2026.12.24.",
+  "it": [
+   "1일차 군산 출항 · 석도페리 탑승 — 군산 국제여객터미널 집합 · 승선 수속 · 크루즈 출항 · 선상 석식",
+   "2일차 천목온천 기항 — 천목온천 기항 · 기항지 관광 포함 여부는 예약 시 안내",
+   "3일차 위해 기항 — 위해 기항 · 기항지 관광 포함 여부는 예약 시 안내",
+   "4일차 군산 도착 · 하선 — 군산 도착 · 하선 · 해산"
+  ],
+  "itEn": [
+   "Day 1 Depart Gunsan · board Shidao Ferry — Meet at Gunsan international passenger terminal · boarding · Cruise sets sail · dinner aboard",
+   "Day 2 Call at Tianmu Hot Springs — Call at Tianmu Hot Springs · shore excursion details advised at booking",
+   "Day 3 Call at Weihai — Call at Weihai · shore excursion details advised at booking",
+   "Day 4 Arrive Gunsan · disembark — Arrive Gunsan, disembark, tour ends"
+  ],
+  "inc": [
+   "크루즈 선실 3박 — 석도페리 객실 등급 별도 안내 (2인 1실)",
+   "선상 식사 — 조식·중식·석식 (기본 레스토랑)"
+  ],
+  "incEn": [
+   "Cruise cabin, 3 nights — Shidao Ferry, Cabin grade on request (twin sharing)",
+   "Meals aboard — breakfast, lunch and dinner (main dining)"
+  ],
+  "exc": [
+   "여행자보험",
+   "개인 경비 · 음료 · 주류",
+   "유료 레스토랑 · 스파 · 마사지 등 선내 유료 시설",
+   "선박 Tax(항만세)",
+   "선내 팁 — 예약 시 안내",
+   "기항지 관광 — 예약 시 안내",
+   "1인 1실 사용 시 싱글차지",
+   "비자 발급 비용 (필요 시)"
+  ],
+  "excEn": [
+   "Travel insurance",
+   "Personal expenses, drinks and alcohol",
+   "Speciality restaurants, spa and other paid onboard facilities",
+   "Port taxes",
+   "Onboard gratuities — advised at booking",
+   "Shore excursions — advised at booking",
+   "Single supplement for sole cabin use",
+   "Visa fees where required"
+  ],
+  "tags": [
+   "#크루즈",
+   "#한국출발",
+   "#석도페리",
+   "#한국출발"
+  ],
+  "dep": {
+   "ko": "2026.12.24",
+   "en": "2026.12.24"
+  },
+  "city": {
+   "ko": "군산",
+   "en": "Gunsan"
+  },
+  "rooms": [],
+  "roomJoin": false,
+  "care": [],
+  "guide": false
+ },
+ {
+  "code": "MTA-CR-KR-SEODO4C",
+  "ko": "[한국출발 3박4일] 석도페리 — 군산 · 산동 · 선고정 · 군산",
+  "en": "[Departing Korea 3N4D] Shidao Ferry — Gunsan · Shandong · Xiangu Ding · Gunsan",
+  "region": "cruise",
+  "subregion": "korea",
+  "style": [
+   "senior",
+   "family"
+  ],
+  "days": 4,
+  "nights": 3,
+  "dur": "",
+  "price": null,
+  "photo": "images/outbound-europe.webp",
+  "badge": "한국출발 3박4일",
+  "min": 2,
+  "priv": false,
+  "three": false,
+  "sum": "한국출발 크루즈 3박 4일 — 군산에서 출발해 군산 · 산동 · 선고정 · 군산 코스를 도는 석도페리 항해입니다. 객실은 객실 등급 별도 안내, 선박 Tax는 불포함, 선내 팁은 예약 시 안내, 기항지 관광은 예약 시 안내. 출항일 2026.12.31.",
+  "sumEn": "Cruise from Korea, 3 nights / 4 days — depart Gunsan aboard Shidao Ferry and call at Gunsan · Shandong · Xiangu Ding · Gunsan. Cabins: Cabin grade on request; port taxes not included, onboard gratuities advised at booking, shore excursions advised at booking. Departures: 2026.12.31.",
+  "it": [
+   "1일차 군산 출항 · 석도페리 탑승 — 군산 국제여객터미널 집합 · 승선 수속 · 크루즈 출항 · 선상 석식",
+   "2일차 산동 기항 — 산동 기항 · 기항지 관광 포함 여부는 예약 시 안내",
+   "3일차 선고정 기항 — 선고정 기항 · 기항지 관광 포함 여부는 예약 시 안내",
+   "4일차 군산 도착 · 하선 — 군산 도착 · 하선 · 해산"
+  ],
+  "itEn": [
+   "Day 1 Depart Gunsan · board Shidao Ferry — Meet at Gunsan international passenger terminal · boarding · Cruise sets sail · dinner aboard",
+   "Day 2 Call at Shandong — Call at Shandong · shore excursion details advised at booking",
+   "Day 3 Call at Xiangu Ding — Call at Xiangu Ding · shore excursion details advised at booking",
+   "Day 4 Arrive Gunsan · disembark — Arrive Gunsan, disembark, tour ends"
+  ],
+  "inc": [
+   "크루즈 선실 3박 — 석도페리 객실 등급 별도 안내 (2인 1실)",
+   "선상 식사 — 조식·중식·석식 (기본 레스토랑)"
+  ],
+  "incEn": [
+   "Cruise cabin, 3 nights — Shidao Ferry, Cabin grade on request (twin sharing)",
+   "Meals aboard — breakfast, lunch and dinner (main dining)"
+  ],
+  "exc": [
+   "여행자보험",
+   "개인 경비 · 음료 · 주류",
+   "유료 레스토랑 · 스파 · 마사지 등 선내 유료 시설",
+   "선박 Tax(항만세)",
+   "선내 팁 — 예약 시 안내",
+   "기항지 관광 — 예약 시 안내",
+   "1인 1실 사용 시 싱글차지",
+   "비자 발급 비용 (필요 시)"
+  ],
+  "excEn": [
+   "Travel insurance",
+   "Personal expenses, drinks and alcohol",
+   "Speciality restaurants, spa and other paid onboard facilities",
+   "Port taxes",
+   "Onboard gratuities — advised at booking",
+   "Shore excursions — advised at booking",
+   "Single supplement for sole cabin use",
+   "Visa fees where required"
+  ],
+  "tags": [
+   "#크루즈",
+   "#한국출발",
+   "#석도페리",
+   "#한국출발"
+  ],
+  "dep": {
+   "ko": "2026.12.31",
+   "en": "2026.12.31"
+  },
+  "city": {
+   "ko": "군산",
+   "en": "Gunsan"
+  },
+  "rooms": [],
+  "roomJoin": false,
+  "care": [],
+  "guide": false
+ }
+];

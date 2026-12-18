@@ -17,7 +17,7 @@
    ========================================================================== */
 (function () {
   'use strict';
-  if (window.MMDetail && window.MMDetail.v === '20261218b') return;
+  if (window.MMDetail && window.MMDetail.v === '20261218e') return;
 
   /* ---- 13개 국어 라벨 ---------------------------------------------------- */
   var KO = 'ko', EN = 'en';
@@ -682,7 +682,7 @@
     }
     rows.push('<div class="mdt-srow"><span class="mdt-k">🗓 ' + L('period', lang) + '</span><span class="mdt-v"><b>' + esc(durText(p, lang)) + '</b>' +
       (p && p.min ? ' <i class="mdt-dw">' + L('minPax', lang) + ' ' + p.min + L('paxUnit', lang) + '</i>' : '') + '</span></div>');
-    if (m.grade) rows.push('<div class="mdt-srow"><span class="mdt-k">🏨 ' + L('hotelG', lang) + '</span><span class="mdt-v"><b>' + esc(m.grade) + '</b>' +
+    if (m.grade) rows.push('<div class="mdt-srow"><span class="mdt-k">' + (p && p.region === 'cruise' ? '🚢 ' + (lang === 'ko' ? '선박' : 'Ship') : '🏨 ' + L('hotelG', lang)) + '</span><span class="mdt-v"><b>' + esc(m.grade) + '</b>' +
       (stars(m.grade) ? ' <span class="mdt-st">' + stars(m.grade) + '</span>' : '') + '</span></div>');
     var mealBits = [];
     if (m.cnt.b) mealBits.push(L('brk', lang) + ' ' + m.cnt.b);
@@ -722,7 +722,7 @@
       bits.push('<span class="mdt-sc">🏨 ' + esc(d.stay.name) + (d.stay.grade ? ' <i>' + esc(d.stay.grade) + '</i>' : '') + '</span>');
     }
     if (d.move) bits.push('<span class="mdt-mv">✈ ' + esc(d.move) + '</span>');
-    if (!d.stay && d.n < (p && p.days ? p.days : 99) && d.n <= ((p && p.nights) || 0)) {
+    if (!d.stay && !(p && p.region === 'cruise') && d.n < (p && p.days ? p.days : 99) && d.n <= ((p && p.nights) || 0)) {
       bits.push('<span class="mdt-sc">🏨 ' + (lang === 'ko' ? '동급 호텔' : L('sameGrade', lang)) + ' <i>' + L('hotelConf', lang) + '</i></span>');
     }
     if (bits.length) h += '<div class="mdt-bar">' + bits.join('') + '</div>';
@@ -817,8 +817,9 @@
     lang = lang || 'ko';
     var m = build(p, lang);
     var tb = function (key, ico, id, on) {
+      var lab = (id === 'hotel' && p.region === 'cruise') ? (lang === 'ko' ? '선박·선실' : 'Ship & cabin') : L(key, lang);
       return '<button type="button" role="tab" class="mdt-tab' + (on ? ' on' : '') + '" data-mdt="' + id + '" aria-selected="' + (on ? 'true' : 'false') + '">' +
-        '<span class="mdt-ico">' + ico + '</span><span class="mdt-tl">' + L(key, lang) + '</span></button>';
+        '<span class="mdt-ico">' + ico + '</span><span class="mdt-tl">' + lab + '</span></button>';
     };
     return '<div class="mdt" data-code="' + esc(p.code) + '">' +
       summaryBar(m, p, lang) +
@@ -920,7 +921,7 @@
       '<style>' + css + '</style></head><body>' +
       '<h1>' + esc(name) + '</h1>' +
       '<p class="sub">' + esc(p.code) + ' · ' + esc(durText(p, lang)) + (m.grade ? ' · ' + esc(m.grade) : '') + '</p>' +
-      sec(L('tabsDay', lang), dayHtml) + sec(L('tabsHotel', lang), hotelHtml) +
+      sec(L('tabsDay', lang), dayHtml) + sec(p.region === 'cruise' ? (lang === 'ko' ? '선박·선실' : 'Ship & cabin') : L('tabsHotel', lang), hotelHtml) +
       sec(L('tabsMeal', lang), mealHtml) + sec(L('tabsInfo', lang), infoHtml) +
       '<div class="price">' + esc(price) + '</div>' +
       '<p class="note">' + L('printHint', lang) + '</p>' +
@@ -929,6 +930,6 @@
   }
 
   window.MMDetail = {
-    v: '20261218a', build: build, html: html, printDoc: printDoc, L: L, esc: esc
+    v: '20261218e', build: build, html: html, printDoc: printDoc, L: L, esc: esc
   };
 })();

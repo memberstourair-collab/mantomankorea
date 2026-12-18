@@ -2328,16 +2328,17 @@ html[dir="rtl"] .tf-pax span,html[dir="rtl"] .cx-g b,html[dir="rtl"] .cx-g span{
 @keyframes mmskel{0%{background-position:100% 0}100%{background-position:0 0}}
 @media (prefers-reduced-motion:reduce){.mm-skel-card{animation:none}}
 </style>
-<script src="mta-taxonomy.js?v=20261220a"></script>
+<script src="mta-taxonomy.js?v=20261220c"></script>
 <script src="mm-markets.js?v=20261210c"></script>
 <script src="mm-africa.js?v=20261210a"></script>
 <script src="mm-china.js?v=20261218c"></script>
 <script src="mm-inbound.js?v=20261215d"></script>
 <script src="mm-world.js?v=20261215d"></script>
 <script src="grand-tours.js?v=20261218d"></script>
+<script src="mm-cruise.js?v=20261218a"></script>
 <script src="mm-guizhou.js?v=20261215d"></script>
-<script src="mm-detail-data.js?v=20261218g"></script>
-<script src="mm-detail.js?v=20261218d"></script>
+<script src="mm-detail-data.js?v=20261218i"></script>
+<script src="mm-detail.js?v=20261218e"></script>
 <!-- ✨ Korea Pass · World Pass — 상단 대시보드 (2026-12-16) -->
 <script>window.PP_SITE = 'mm';</script>
 <script src="mm-pass-data.js?v=20261216a"></script>
@@ -2704,7 +2705,7 @@ var SEED = [
    meet:[{t:'12:00',ko:'샤를 드골 공항 T2E 도착층',en:'Charles de Gaulle T2E arrivals'}, {t:'15:00',ko:'오페라 지구 호텔 로비',en:'Opéra district hotel lobby'}]}
 ];
 
-var PRODUCTS = SEED.slice().concat(window.MM_MKT || []).concat(window.MM_AF || []).concat(window.MM_CN || []).concat(window.MM_IB || []).concat(window.MM_WD || []).concat(window.MM_GZ || []).concat(window.MM_GRT || []);   /* 전통시장 8종 · 아프리카 15종(2026-12-10) · 장시성 2종(2026-12-12) */
+var PRODUCTS = SEED.slice().concat(window.MM_MKT || []).concat(window.MM_AF || []).concat(window.MM_CN || []).concat(window.MM_IB || []).concat(window.MM_WD || []).concat(window.MM_GZ || []).concat(window.MM_GRT || []).concat(window.MM_CR || []);   /* 전통시장 8종 · 아프리카 15종(2026-12-10) · 장시성 2종(2026-12-12) */
 /* 2026-12-16 — 국가 × 세부지역 2단계 분류 (mta-taxonomy.js 와 같은 체계)
    1차: 전체 · 국내 · 중국 · 일본 · 동남아 · 유럽 · 미주 · 대양주 · 러시아·중앙아 · 대만·홍콩 · 아프리카 · 골프 · 스키 · 전통시장
    2차: 1차를 고르면 아래 #subChips 에 세부지역 칩이 뜹니다. */
@@ -2715,7 +2716,7 @@ var REGIONS = [
 ];
 /* 상품 카드·상세에 찍히는 기존 지역 이름(region 값) — 2단계 분류 이전 값 그대로 표시 */
 var LEGACY_REGIONS = {
-  inbound:['인바운드','Inbound'], jeju:['제주','Jeju'], vietnam:['베트남','Vietnam'], thailand:['태국','Thailand'],
+  inbound:['인바운드','Inbound'], cruise:['크루즈','Cruise'], jeju:['제주','Jeju'], vietnam:['베트남','Vietnam'], thailand:['태국','Thailand'],
   malaysia:['말레이시아','Malaysia'], philippines:['필리핀','Philippines'], caucasus:['코카서스','Caucasus'],
   centralasia:['중앙아시아','Central Asia'], indonesia:['인도네시아','Indonesia'], russia:['러시아','Russia'],
   kenya:['케냐','Kenya'], other:['기타','Other']
@@ -2880,7 +2881,7 @@ function loadProducts() {
       if (!Array.isArray(rows) || !rows.length) { sbState = 'empty'; return; }
       var byCode = {};
       /* 전통시장 8종은 SEED 가 아니라 window.MM_MKT 에, 아프리카 15종은 window.MM_AF 에, 장시성 2종은 window.MM_CN 에 있으므로 함께 색인한다 */
-      SEED.concat(window.MM_MKT || []).concat(window.MM_AF || []).concat(window.MM_CN || []).concat(window.MM_IB || []).concat(window.MM_WD || []).concat(window.MM_GZ || []).concat(window.MM_GRT || []).forEach(function (p) { byCode[p.code] = p; });
+      SEED.concat(window.MM_MKT || []).concat(window.MM_AF || []).concat(window.MM_CN || []).concat(window.MM_IB || []).concat(window.MM_WD || []).concat(window.MM_GZ || []).concat(window.MM_GRT || []).concat(window.MM_CR || []).forEach(function (p) { byCode[p.code] = p; });
       var out = [], seen = {};
       rows.forEach(function (r) {
         var base = byCode[r.code] || { code: r.code, it: [], inc: [], exc: [] };
@@ -2900,7 +2901,7 @@ function loadProducts() {
         }));
       });
       /* Supabase 에 없는 내장 상품은 뒤에 붙입니다 */
-      SEED.concat(window.MM_MKT || []).concat(window.MM_AF || []).concat(window.MM_CN || []).concat(window.MM_IB || []).concat(window.MM_WD || []).concat(window.MM_GZ || []).concat(window.MM_GRT || []).forEach(function (p) { if (!seen[p.code]) out.push(p); });
+      SEED.concat(window.MM_MKT || []).concat(window.MM_AF || []).concat(window.MM_CN || []).concat(window.MM_IB || []).concat(window.MM_WD || []).concat(window.MM_GZ || []).concat(window.MM_GRT || []).concat(window.MM_CR || []).forEach(function (p) { if (!seen[p.code]) out.push(p); });
       /* 표시 순서는 내장 상품(SEED) 순서를 기준으로 — DB 전용 상품은 뒤로 */
       var ord = {};
       SEED.forEach(function (p, i) { ord[p.code] = i; });
@@ -3102,6 +3103,9 @@ function mmFolderSheet(kind) {
       }).join('') +
       '<button type="button" class="frow" data-fr="golf"><span class="fi">⛳</span>' +
       '<span class="ft"><b>' + (lang === 'en' ? 'Golf' : '골프') + '</b><small>' + (lang === 'en' ? 'Golf packages' : '골프 패키지') + '</small></span>' +
+      '<span class="fg">' + t('f.open') + ' →</span></button>' +
+      '<button type="button" class="frow" data-fr="cruise"><span class="fi">🚢</span>' +
+      '<span class="ft"><b>' + (lang === 'en' ? 'Cruise' : '크루즈') + '</b><small>' + (lang === 'en' ? 'Mediterranean · Alaska · Southeast Asia · From Korea' : '지중해 · 알래스카 · 동남아 · 한국출발') + '</small></span>' +
       '<span class="fg">' + t('f.open') + ' →</span></button>';
   } else if (kind === 'domestic') {
     h = '<h3 class="fsheet-h">' + (lang === 'en' ? 'Korea, close by' : '국내 여행') + '</h3>' +
@@ -3143,7 +3147,7 @@ function mmFolderSheet(kind) {
   showSheet('<button class="close" data-act="close-sheet" aria-label="닫기">✕</button>' +
     '<div class="body" style="padding-top:22px">' + h + '</div>');
 }
-var REGION_EMOJI = { world: '🌍', korea: '🇰🇷', inbound: '🌏', caucasus: '⛪', centralasia: '⛰️', jeju: '🍊', japan: '🗾', vietnam: '🇻🇳', china: '🇨🇳', thailand: '🇹🇭',
+var REGION_EMOJI = { world: '🌍', cruise: '🚢', korea: '🇰🇷', inbound: '🌏', caucasus: '⛪', centralasia: '⛰️', jeju: '🍊', japan: '🗾', vietnam: '🇻🇳', china: '🇨🇳', thailand: '🇹🇭',
   taiwan: '🇹🇼', europe: '🇪🇺', oceania: '🏝️', america: '🗽', africa: '🌍', sea: '🏝️', russia_ca: '⛰️', golf: '⛳' };
 
 /* ---- 2단계 국가×세부지역 라벨 (mta-taxonomy.js) ------------------------- */
@@ -3176,7 +3180,7 @@ function subCountOf(g, sub) {
 }
 /* 2026-12-17 (2차) — 해외(아웃바운드) 국가 칩: 중국·일본·동남아·유럽·미주·대양주·러시아·중앙아·대만·홍콩·아프리카
    '전체' 칩 없음 · 국내 없음 · 골프/스키/전통시장 같은 중복 칩 없음 */
-var OUT_CHIPS = ['world', 'china', 'japan', 'sea', 'europe', 'america', 'oceania', 'russia_ca', 'taiwan', 'africa'];
+var OUT_CHIPS = ['world', 'cruise', 'china', 'japan', 'sea', 'europe', 'america', 'oceania', 'russia_ca', 'taiwan', 'africa'];
 function renderChips() {
   var host = $('#chips');
   if (!host) return;
@@ -3729,7 +3733,7 @@ function openProduct(code) {
     '<h3>' + esc(name) + '</h3>' +
     (p.sum ? '<p style="margin:6px 0 2px;font-size:12.8px;color:var(--ink2);line-height:1.6">' + esc(pSum(p)) + '</p>' : '') +
     '<div class="pill-row"><span class="pill">' + durLabel(p) + '</span>' +
-    '<span class="pill">' + (lang === 'en' ? 'Min ' + (p.min || 4) + ' pax' : '최소 ' + (p.min || 4) + '명 출발') + '</span><span class="pill">' + (p.res ? (lang === 'en' ? 'Local guide' : '현지 가이드') : (p.region === 'africa' ? (lang === 'en' ? 'English-speaking local guide' : '현지 영어 가이드') : '한국어 가이드')) + '</span>' + (p.badge ? '<span class="pill">' + esc(p.badge) + '</span>' : '') + '</div>' +
+    '<span class="pill">' + (lang === 'en' ? 'Min ' + (p.min || 4) + ' pax' : '최소 ' + (p.min || 4) + '명 출발') + '</span><span class="pill">' + (p.region === 'cruise' ? (lang === 'en' ? 'Cruise package' : '크루즈 상품') : (p.res ? (lang === 'en' ? 'Local guide' : '현지 가이드') : (p.region === 'africa' ? (lang === 'en' ? 'English-speaking local guide' : '현지 영어 가이드') : '한국어 가이드'))) + '</span>' + (p.badge ? '<span class="pill">' + esc(p.badge) + '</span>' : '') + '</div>' +
     ovTzHTML(p) + ovCareMini(p) +
     '<div class="price-box"><div>' + (Number(p.price) > 0
       ? '<b>' + money(p.price) + '</b> <small style="display:inline">원</small><small>' + t('from') + '</small>'
@@ -4450,7 +4454,7 @@ function startRealtime() {
 }
 
 function refreshProducts() {
-  PRODUCTS = SEED.slice().concat(window.MM_MKT || []).concat(window.MM_AF || []).concat(window.MM_CN || []).concat(window.MM_IB || []).concat(window.MM_WD || []).concat(window.MM_GZ || []).concat(window.MM_GRT || []);
+  PRODUCTS = SEED.slice().concat(window.MM_MKT || []).concat(window.MM_AF || []).concat(window.MM_CN || []).concat(window.MM_IB || []).concat(window.MM_WD || []).concat(window.MM_GZ || []).concat(window.MM_GRT || []).concat(window.MM_CR || []);
   loadProducts().then(function () { renderAll(); });
 }
 

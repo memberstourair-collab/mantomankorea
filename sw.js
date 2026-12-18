@@ -6,7 +6,7 @@
   https://mantomankorea.com/rights.html
 */
 /* 맨투맨코리아 PWA 서비스워커 — 셸은 캐시, HTML은 네트워크 우선 */
-var CACHE = 'mantoman-v81';   /* 2026-12-19 v81 — 📋 국내·해외 목록 하단 단체·맞춤 문의 카드(지역 미리 채우기) · 이전 v80 — 📎 단체·맞춤 문의 일정표·견적 파일 올리기 + 브라우저 본문 추출 → ✨ AI 자동 채우기 */
+var CACHE = 'mantoman-v82';   /* 2026-12-19 v82 — 📈 환율 · 주식 채널 (mm-finance.js — 고시 환율·여행자 계산기·트레이딩뷰 시세 · 캐시 추가) · 이전 v81 — 국내·해외 목록 하단 단체·맞춤 문의 카드(지역 미리 채우기) · 이전 v80 — 📎 단체·맞춤 문의 파일 올리기 */
 var SHELL = [
   './', './index.html', './zh.html', './lock-gate.js', './manifest.json',
   './images/logo-mark.png', './images/mantoman-logo.png', './images/logo-mark-96.png',
@@ -14,7 +14,7 @@ var SHELL = [
   './images/hero-seoul.webp', './images/outbound-kyushu.webp', './images/outbound-danang.webp', './images/dom-jeju-signature.webp',
   './pass.css', './pass.js', './mm-pass-data.js', './mm-pass-i18n.js',
   './pp-tools.css', './pp-tools.js', './pp-tools-data.js',
-  './mta-taxonomy.js', './grand-tours.js', './mm-cruise.js', './mm-detail-data.js', './mta-auth.js', './mta-reviews.js', './mta-seller.js', './mm-whitelabel.js', './mm-live.js', './mm-spot-finder.js',
+  './mta-taxonomy.js', './grand-tours.js', './mm-cruise.js', './mm-detail-data.js', './mta-auth.js', './mta-reviews.js', './mta-seller.js', './mm-whitelabel.js', './mm-live.js', './mm-spot-finder.js', './mm-finance.js',
   './map.html', './map.css', './map.js', './map-data.js', './map-i18n.js', './map-parse.js'
 ];
 

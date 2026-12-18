@@ -621,6 +621,16 @@
       m.notes.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul></div>';
   }
 
+  /* 🗺️ 여행 지도 · 동선 (/map.html) — 상품 상세에서 지도·동선 화면으로 (2026-12-18) */
+  function mapCta(lang) {
+    var ko = lang === 'ko';
+    return '<a class="mdt-mapcta" href="/map.html" target="_blank" rel="noopener">' +
+      '<span class="mdt-mci" aria-hidden="true">🗺️</span>' +
+      '<span class="mdt-mct"><b>' + (ko ? '지도에서 동선 보기' : 'View route on map') + '</b>' +
+      '<small>' + (ko ? '관광지·숙소·공항 핀 · 구간 거리 · 길찾기' : 'Pins, distances and directions') + '</small></span>' +
+      '<span class="mdt-mcg" aria-hidden="true">→</span></a>';
+  }
+
   function html(p, lang) {
     if (!p) return '';
     lang = lang || 'ko';
@@ -639,6 +649,7 @@
       '<div class="mdt-pane" data-mdt-pane="hotel" role="tabpanel">' + paneHotel(m, lang) + '</div>' +
       '<div class="mdt-pane" data-mdt-pane="meal" role="tabpanel">' + paneMeal(m, lang) + '</div>' +
       '<div class="mdt-pane" data-mdt-pane="info" role="tabpanel">' + paneInfo(m, p, lang) + '</div>' +
+      mapCta(lang) +
       '</div>';
   }
 

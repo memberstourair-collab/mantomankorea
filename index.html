@@ -2460,6 +2460,32 @@ html[dir="rtl"] .tf-pax span,html[dir="rtl"] .cx-g b,html[dir="rtl"] .cx-g span{
 .gai-file-hint{margin:6px 0 0;font-size:11px;line-height:1.5;color:var(--muted);font-weight:600}
 </style>
 
+<style id="gq-cta-20261219">
+/* 📋 국내·해외 상품 목록 하단 — 「찾는 일정이 없으신가요? 단체 · 맞춤 문의」 (2026-12-19) */
+.gq-cta{margin:20px 0 8px;padding:15px 14px 16px;border:1px solid rgba(12,150,145,.28);border-radius:18px;
+  background:linear-gradient(160deg,#F1FBFA 0%,#FFFFFF 68%);box-shadow:0 12px 28px -22px rgba(10,120,115,.65)}
+.gq-cta-hd{display:flex;gap:11px;align-items:flex-start}
+.gq-cta-ic{flex:none;width:40px;height:40px;border-radius:13px;display:grid;place-items:center;font-size:19px;
+  background:linear-gradient(135deg,#12B0AA,#0A8F8B);color:#fff;box-shadow:0 8px 16px -8px rgba(10,143,139,.8)}
+.gq-cta-tx{min-width:0;flex:1}
+.gq-cta-tx b{display:block;font-size:14px;font-weight:800;color:var(--ink);letter-spacing:-.02em;line-height:1.35;word-break:keep-all}
+.gq-cta-tx p{margin:4px 0 0;font-size:12px;line-height:1.55;color:var(--ink2);font-weight:600;word-break:keep-all}
+.gq-cta-now{display:inline-flex;align-items:center;gap:5px;margin-top:9px;background:#fff;border:1px solid var(--teal-line);
+  border-radius:999px;padding:4px 10px;font-size:11px;font-weight:800;color:var(--teal-deep);max-width:100%}
+.gq-cta-now span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.gq-cta-btn{margin-top:12px;display:flex;align-items:center;justify-content:center;gap:6px;width:100%;min-height:46px;padding:0 16px;
+  border:0;border-radius:13px;background:linear-gradient(180deg,#12B0AA,#0A8F8B);color:#fff;font:inherit;font-size:13.5px;
+  font-weight:800;cursor:pointer;box-shadow:0 12px 22px -12px rgba(10,143,139,.85)}
+.gq-cta-btn:active{transform:scale(.985)}
+.gq-cta-sub{display:block;margin-top:8px;font-size:11px;line-height:1.5;color:var(--muted);font-weight:600;text-align:center}
+@media (min-width:720px){
+  .gq-cta{display:flex;align-items:center;gap:16px;margin-top:24px;padding:18px 20px}
+  .gq-cta-hd{flex:1;min-width:0}
+  .gq-cta-act{flex:none;width:260px;margin-top:0}
+  .gq-cta-btn{margin-top:0}
+}
+</style>
+
 <script src="mta-taxonomy.js?v=20261220c"></script>
 <script src="mm-markets.js?v=20261210c"></script>
 <script src="mm-africa.js?v=20261210a"></script>
@@ -3794,6 +3820,78 @@ function renderSvcRow() {
     }).join('') + '</div>');
 }
 
+/* ============================================================================
+   📋 국내·해외 상품 목록 하단 — 「찾는 일정이 없으신가요? 단체 · 맞춤 문의」 (2026-12-19)
+   · 지금 보고 있는 범위(국내/해외)와 고른 국가·세부지역을 openGroupInquiry 로 넘겨
+     단체·맞춤 문의 시트의 「지역·세부 지역」을 먼저 채워 둡니다.
+   · 시트는 그대로 재사용 — 파일 올리기(📎)·AI 자동 채우기 모두 그 안에서 동작합니다.
+   ========================================================================== */
+function gqContext() {
+  var out = { region: '', sub: '', label: '' };
+  var sc = state.scope;
+  var bits = [];
+  if (sc === 'in') {
+    out.region = 'korea';
+    bits.push(lang === 'en' ? 'Domestic' : '국내');
+    var mk = state.market && state.market !== 'all' ? state.market : '';
+    if (mk) {
+      var m = null;
+      try { (INB_MARKETS || []).forEach(function (x) { if (x[0] === mk) m = x; }); } catch (e) { }
+      if (m) bits.push(lang === 'en' ? m[2] : mmDict(m[1]));
+      var ms = state.mktSub && state.mktSub !== 'all' ? state.mktSub : '';
+      if (ms) {
+        var msl = '';
+        try { if (taxOn() && MTA_TAX.marketSubLabel) msl = MTA_TAX.marketSubLabel(mk, ms, taxLang()) || ''; } catch (e) { }
+        if (msl) bits.push(msl);
+      }
+    }
+  } else if (sc === 'out') {
+    if (state.region && state.region !== 'all') {
+      var rl = chipLabel(state.region);
+      if (rl) bits.push(rl);
+      out.region = gaiRegionKeyForGroup(state.region) || '';
+      var sb = state.sub && state.sub !== 'all' ? state.sub : '';
+      if (sb) {
+        var sl = '';
+        try { if (taxOn() && MTA_TAX.subLabel) sl = MTA_TAX.subLabel(state.region, sb, taxLang()) || ''; } catch (e) { }
+        if (!sl) sl = sb;
+        bits.push(sl);
+        var hit = gaiResolve(sl + ' ' + sb);
+        if (hit) { out.region = hit.region; out.sub = hit.sub || ''; }
+      }
+    }
+  }
+  if (!out.region && sc !== 'out') out.region = '';
+  /* 세부지역이 이 지역에 속하는지 마지막 확인 — 아니면 지역만 */
+  var reg = gaiRegionByKey(out.region);
+  if (out.sub && reg) {
+    var subs = gaiSubs(reg).map(function (s) { return s.k; });
+    if (subs.length && subs.indexOf(out.sub) < 0) out.sub = '';
+    if (!subs.length) out.sub = '';
+  }
+  out.label = bits.filter(Boolean).join(' · ');
+  if (!out.label) out.label = sc === 'in' ? (lang === 'en' ? 'Domestic' : '국내') : (lang === 'en' ? 'All overseas trips' : '해외 전체');
+  return out;
+}
+function gqCtaHTML() {
+  if (state.scope !== 'in' && state.scope !== 'out') return '';
+  var c = gqContext();
+  return '<div class="gq-cta" id="gqCta" data-gq-region="' + esc(c.region) + '" data-gq-sub="' + esc(c.sub) + '">' +
+    '<div class="gq-cta-hd">' +
+      '<span class="gq-cta-ic" aria-hidden="true">📋</span>' +
+      '<div class="gq-cta-tx">' +
+        '<b>' + esc(gaiT('gq.t')) + '</b>' +
+        '<p>' + esc(gaiT('gq.s')) + '</p>' +
+        '<span class="gq-cta-now">' + esc(gaiT('gq.now')) + ' <span>' + esc(c.label) + '</span></span>' +
+      '</div>' +
+    '</div>' +
+    '<div class="gq-cta-act">' +
+      '<button type="button" class="gq-cta-btn" data-act="group-inquiry" data-gq-region="' + esc(c.region) + '" data-gq-sub="' + esc(c.sub) + '">📝 ' + esc(gaiT('gq.btn')) + '</button>' +
+      '<span class="gq-cta-sub">' + esc(gaiT('gq.sub')) + '</span>' +
+    '</div>' +
+  '</div>';
+}
+
 function renderGrid() {
   var list = filtered();
   var note = $('#gridNote');
@@ -3805,9 +3903,9 @@ function renderGrid() {
       var subLab = taxOn() ? MTA_TAX.subLabel(state.region, state.sub, taxLang()) : state.sub;
       host.innerHTML = '<div class="mm-skel"><b>' + esc(subLab) + '</b><p>' + t('noRes') + '</p>' +
         '<div class="mm-skel-row"><div class="mm-skel-card"></div><div class="mm-skel-card"></div></div>' +
-        '<button type="button" class="mm-skel-btn" data-act="inquiry">' + (lang === 'en' ? 'Ask for a custom quote' : '맞춤 견적 문의') + '</button></div>';
+        '<button type="button" class="mm-skel-btn" data-act="inquiry">' + (lang === 'en' ? 'Ask for a custom quote' : '맞춤 견적 문의') + '</button></div>' + gqCtaHTML();
     } else {
-      host.innerHTML = '<div class="empty">' + t('noRes') + '</div>';
+      host.innerHTML = '<div class="empty">' + t('noRes') + '</div>' + gqCtaHTML();
     }
     if (note) note.textContent = '';
     return;
@@ -3836,7 +3934,7 @@ function renderGrid() {
   } else {
     html = '<div class="grid">' + list.map(cardHTML).join('') + '</div>';
   }
-  host.innerHTML = html;
+  host.innerHTML = html + gqCtaHTML();
   if (note) note.textContent = t('note', { n: list.length });
 }
 
@@ -4603,7 +4701,10 @@ var GAI_L = {
     'file.img.fail': '이미지에서 글자를 읽지 못했어요 — 내용을 위 메모에 직접 적어 주세요.',
     'file.unsupported': '이 파일 형식은 자동으로 읽을 수 없어요 — PDF · Excel(.xlsx/.xls) · Word(.docx) · 텍스트(.txt/.csv) · 이미지를 올려 주세요.',
     'file.libfail': '파일 읽기 도구를 불러오지 못했어요 — 인터넷 연결을 확인한 뒤 다시 시도해 주세요.',
-    'file.rm': '삭제', 'file.att': '첨부 파일', 'file.attSum': '첨부 요약', 'file.noText': '본문 미추출' 
+    'file.rm': '삭제', 'file.att': '첨부 파일', 'file.attSum': '첨부 요약', 'file.noText': '본문 미추출' ,
+    'gq.t': '찾는 일정이 없으신가요?', 'gq.s': '원하는 날짜·인원·예산만 알려 주시면 일정표와 견적을 만들어 드립니다.',
+    'gq.now': '지금 보시는 조건', 'gq.btn': '단체 · 맞춤 문의하기', 'gq.sub': '기업 · 골프 · 성지순례 · 학생단체 · 가족모임',
+    'preset.hint': '목록에서 보던 지역을 먼저 채워 두었어요 — 조건만 확인해 주세요.'
   },
   en: {
     'close': 'Close',
@@ -4673,7 +4774,10 @@ var GAI_L = {
     'file.img.fail': 'Could not read text from the image — please type the details in the memo above.',
     'file.unsupported': 'This file type cannot be read automatically — upload PDF · Excel(.xlsx/.xls) · Word(.docx) · text(.txt/.csv) · image.',
     'file.libfail': 'Could not load the file reader — check your connection and try again.',
-    'file.rm': 'Remove', 'file.att': 'Attachment', 'file.attSum': 'Attachment summary', 'file.noText': 'no text'
+    'file.rm': 'Remove', 'file.att': 'Attachment', 'file.attSum': 'Attachment summary', 'file.noText': 'no text',
+    'gq.t': 'Can’t find the trip you want?', 'gq.s': 'Tell us the dates, group size and budget — we build the itinerary and quote.',
+    'gq.now': 'Your current filter', 'gq.btn': 'Group · tailor-made inquiry', 'gq.sub': 'Corporate · golf · pilgrimage · student groups · family',
+    'preset.hint': 'We pre-filled the region you were browsing — just check the details.'
   },
   ja: {
     'close': '閉じる',
@@ -4743,7 +4847,10 @@ var GAI_L = {
     'file.img.fail': '画像から文字を読み取れませんでした — 上のメモに内容を入力してください。',
     'file.unsupported': 'この形式は自動で読み込めません — PDF · Excel(.xlsx/.xls) · Word(.docx) · テキスト(.txt/.csv) · 画像をアップロードしてください。',
     'file.libfail': 'ファイル読み込みツールを読み込めませんでした — 通信状況を確認して再度お試しください。',
-    'file.rm': '削除', 'file.att': '添付ファイル', 'file.attSum': '添付要約', 'file.noText': '文字抽出不可'
+    'file.rm': '削除', 'file.att': '添付ファイル', 'file.attSum': '添付要約', 'file.noText': '文字抽出不可',
+    'gq.t': 'ご希望の日程が見つかりませんか？', 'gq.s': '日程・人数・ご予算をお知らせいただければ、旅程とお見積りをお作りします。',
+    'gq.now': '現在の絞り込み', 'gq.btn': '団体・オーダーメイド相談', 'gq.sub': '企業 · ゴルフ · 巡礼 · 学生団体 · 家族旅行',
+    'preset.hint': '一覧で見ていた地域を先に入れておきました — 条件をご確認ください。'
   },
   zh: {
     'close': '关闭',
@@ -4813,7 +4920,10 @@ var GAI_L = {
     'file.img.fail': '未能识别图片中的文字 — 请在上方备注中直接填写。',
     'file.unsupported': '此文件格式无法自动读取 — 请上传 PDF · Excel(.xlsx/.xls) · Word(.docx) · 文本(.txt/.csv) · 图片。',
     'file.libfail': '无法加载文件读取工具 — 请检查网络后重试。',
-    'file.rm': '删除', 'file.att': '附件', 'file.attSum': '附件摘要', 'file.noText': '未提取到文字'
+    'file.rm': '删除', 'file.att': '附件', 'file.attSum': '附件摘要', 'file.noText': '未提取到文字',
+    'gq.t': '没有找到合适的行程吗？', 'gq.s': '告诉我们日期、人数和预算，我们为您定制行程和报价。',
+    'gq.now': '当前筛选条件', 'gq.btn': '团体 · 定制咨询', 'gq.sub': '企业 · 高尔夫 · 朝圣 · 学生团体 · 家庭',
+    'preset.hint': '已先填入您正在浏览的地区 — 请确认一下条件。'
   }
 };
 /* 지역 선택 — 국가/권역(대분류) → 세부지역. g 는 MTA_TAX 분류(상품 추천 매칭에 사용) */
@@ -6120,7 +6230,7 @@ function gaiBind() {
   });
   form.addEventListener('submit', gaiSubmit);
 }
-function openGroupInquiry() {
+function openGroupInquiry(preset) {
   var ex = gaiExampleList().map(function (s) {
     return '<button type="button" data-gai-ex="' + esc(s) + '">' + esc(s) + '</button>';
   }).join('');
@@ -6169,6 +6279,16 @@ function openGroupInquiry() {
     '</form></div>';
   showSheet(html);
   gaiBind();
+  /* 📋 목록 하단 카드로 열면 지금 보던 지역·세부지역을 먼저 채운다 (2026-12-19) */
+  if (preset && preset.region && gaiRegionByKey(preset.region)) {
+    var prEl = $('#gaiRegion');
+    if (prEl) prEl.value = preset.region;
+    gaiFillSubs(preset.sub || '');
+    gaiRefreshRecs();
+    var pBox = $('#gaiBox');
+    if (pBox && pBox.scrollIntoView) { try { pBox.scrollIntoView({ block: 'start' }); } catch (e) { } }
+    gaiStatus(gaiT('preset.hint'), 'on');
+  }
 }
 
 /* ---- travel talk -------------------------------------------------------- */
@@ -8025,6 +8145,13 @@ document.addEventListener('click', function (e) {
   else if (act === 'guide-print') { e.preventDefault(); mmGuidePrint(el.dataset.code); }
   else if (act === 'mybookings') { e.preventDefault(); openMyBookings(); }
   else if (act === 'inquiry') { e.preventDefault(); openInquiry('general'); }
+  else if (act === 'group-inquiry') {
+    e.preventDefault();
+    var gqR = el.getAttribute('data-gq-region') || '';
+    var gqS = el.getAttribute('data-gq-sub') || '';
+    if (!gqR) { var gc = gqContext(); gqR = gc.region; gqS = gc.sub; }
+    openGroupInquiry({ region: gqR, sub: gqS });
+  }
   else if (act === 'partner-inquiry') { openInquiry('partner'); }
   else if (act === 'bohun-inquiry') { e.preventDefault(); openInquiry('bohun'); }
   else if (act === 'pickup-inquiry') { e.preventDefault(); openInquiry('pickup'); }

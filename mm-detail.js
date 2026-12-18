@@ -164,14 +164,19 @@
     out.push(buf);
     return out.map(function (x) { return x.trim(); }).filter(Boolean);
   }
-  /* 「조식 호텔식 · 중식 현지식 …」 — 조각 단위로 보고 식사 조각을 그대로 가져옵니다 */
+  /* 「조식 호텔식 · 중식 현지식 …」 — 조각 단위로 보고 식사 조각을 그대로 가져옵니다
+     2026-12-18 — 일정 문장 안의 「가이드 미팅 후 중식」·「호텔 조식」 같은 항목을 식사 칸으로
+     잘못 올리지 않도록, 조각이 식사 말로 시작할 때만 읽습니다. */
   function mealsOf(text) {
     var out = { b: '', l: '', d: '' };
     splitItems(text).forEach(function (seg) {
-      var v = String(seg).replace(/^\d{1,2}\s*:\s*\d{2}\s*/, '').trim();
-      if (!out.b && /(조식|아침|breakfast)/i.test(v)) { out.b = v; return; }
-      if (!out.l && /(중식|점심|런치|lunch)/i.test(v)) { out.l = v; return; }
-      if (!out.d && /(석식|저녁|만찬|dinner)/i.test(v)) { out.d = v; }
+      var v = String(seg).replace(/^\d{1,2}\s*[:：]\s*\d{2}\s*/, '').trim();
+      if (v.length > 26) return;
+      if (!out.b && /^호텔\s*조식/.test(v)) { out.b = '조식 호텔식'; return; }
+      if (/(이동|출발|도착|체크인)/.test(v)) return;
+      if (!out.b && /^(조식|아침|breakfast)/i.test(v)) { out.b = v; return; }
+      if (!out.l && /^(중식|점심|런치|lunch)/i.test(v)) { out.l = v; return; }
+      if (!out.d && /^(석식|저녁|만찬|dinner)/i.test(v)) { out.d = v; }
     });
     return out;
   }
@@ -211,6 +216,15 @@
   function flightOf(text) {
     var m = RE_FLIGHT.exec(String(text));
     return m ? m[1].replace(/\s+/g, '') : '';
+  }
+  /* 「호텔 투숙」·「계림 라마다호텔 또는 동급(준5성)」— 숙박 줄과 같은 호텔을 가리키는 항목인지 */
+  function isHotelBlock(txt, name) {
+    var t = String(txt || '').trim();
+    if (t === '호텔 투숙' || t === '호텔' || t === '숙소') return true;
+    if (!/(호텔|리조트|콘도|숙소)/.test(t)) return false;
+    var a = t.replace(/[\s()\[\]]/g, ''), b = String(name || '').replace(/[\s()\[\]]/g, '');
+    if (!a || !b) return false;
+    return a.indexOf(b) === 0 || b.indexOf(a) === 0;
   }
   /* ---- 2026-12-18 · 표 원문(「11/20 / 인천/광주 / OZ 369 / …」) 자동 정리 ----------
      PDF·엑셀 일정표를 그대로 올리면 칸과 칸이 「/」로 이어 붙은 한 줄이 됩니다.
@@ -389,16 +403,20 @@
       }
       var blocks = [];
       var pendingTime = '';
+      var stayD = hotelOf(raw, lang);
       items.forEach(function (it) {
         var tm = RE_TIME.exec(it);
         var t = '';
         if (tm) { t = tm[1].replace(/\s+/g, ''); it = it.slice(tm[0].length); }
         blocks.push({ t: t, text: it });
       });
+      /* 숙소는 아래 🏨 줄에 나오니, 같은 호텔을 가리키는 일정 항목은 빼서 두 번 나오지 않게 합니다 */
+      if (stayD && stayD.name) {
+        blocks = blocks.filter(function (b) { return !isHotelBlock(b.text, stayD.name); });
+      }
       /* 시간이 없으면 오전/오후/저녁 순서로 */
       blocks.forEach(function (b, k) { if (!b.t) b.t = ''; });
-      out.push({ n: n, title: title, blocks: blocks, meals: mealsOf(raw), stay: hotelOf(raw, lang), move: flightOf(raw) });
-    });
+      out.push({ n: n, title: title, blocks: blocks, meals: mealsOf(rest || s), stay: stayD, move: flightOf(raw) });    });
     return out;
   }
 

@@ -3886,7 +3886,7 @@ function gqCtaHTML() {
       '</div>' +
     '</div>' +
     '<div class="gq-cta-act">' +
-      '<button type="button" class="gq-cta-btn" data-act="group-inquiry" data-gq-region="' + esc(c.region) + '" data-gq-sub="' + esc(c.sub) + '">📝 ' + esc(gaiT('gq.btn')) + '</button>' +
+      '<button type="button" class="gq-cta-btn" data-act="group-inquiry" data-gq-region="' + esc(c.region) + '" data-gq-sub="' + esc(c.sub) + '" data-gq-label="' + esc(c.label) + '">📝 ' + esc(gaiT('gq.btn')) + '</button>' +
       '<span class="gq-cta-sub">' + esc(gaiT('gq.sub')) + '</span>' +
     '</div>' +
   '</div>';
@@ -6287,7 +6287,7 @@ function openGroupInquiry(preset) {
     gaiRefreshRecs();
     var pBox = $('#gaiBox');
     if (pBox && pBox.scrollIntoView) { try { pBox.scrollIntoView({ block: 'start' }); } catch (e) { } }
-    gaiStatus(gaiT('preset.hint'), 'on');
+    gaiStatus(gaiT('preset.hint') + (preset.label ? ' · ' + preset.label : ''), 'on');
   }
 }
 
@@ -8150,7 +8150,7 @@ document.addEventListener('click', function (e) {
     var gqR = el.getAttribute('data-gq-region') || '';
     var gqS = el.getAttribute('data-gq-sub') || '';
     if (!gqR) { var gc = gqContext(); gqR = gc.region; gqS = gc.sub; }
-    openGroupInquiry({ region: gqR, sub: gqS });
+    openGroupInquiry({ region: gqR, sub: gqS, label: (el.getAttribute('data-gq-label') || '') });
   }
   else if (act === 'partner-inquiry') { openInquiry('partner'); }
   else if (act === 'bohun-inquiry') { e.preventDefault(); openInquiry('bohun'); }

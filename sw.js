@@ -6,7 +6,7 @@
   https://mantomankorea.com/rights.html
 */
 /* 맨투맨코리아 PWA 서비스워커 — 셸은 캐시, HTML은 네트워크 우선 */
-var CACHE = 'mantoman-v73';   /* 2026-12-18 v73 — 앱·창을 껐다 켤 때마다 입장 코드 재확인: lock-gate.js 저장소를 localStorage → sessionStorage 로 전환(같은 탭·새로고침에서만 유지), 기존 localStorage 통과 토큰 1회 정리, 입장 코드 MTA2027 → mta0330 교체(대소문자 무관) · 이전 v72 — 화이트라벨: 시트·안내문의 이메일까지 여행사 메일로 치환 · v71 — 🏢 화이트라벨(/amen/ 에이맨컴퍼니) · 이전 v70 — 여행 지도 800km 넘는 구간 항공 기준 계산 */
+var CACHE = 'mantoman-v74';   /* 2026-12-18 v74 — 앱 심사 기준으로 입장 잠금 원복: lock-gate.js 저장소 sessionStorage → localStorage, 입장 코드 mta0330 → MTA2027 복구, 캐시 버스터 상향(index v38·app/zh v37) · 이전 v72 — 화이트라벨: 시트·안내문의 이메일까지 여행사 메일로 치환 · v71 — 🏢 화이트라벨(/amen/ 에이맨컴퍼니) · 이전 v70 — 여행 지도 800km 넘는 구간 항공 기준 계산 */
 var SHELL = [
   './', './index.html', './zh.html', './lock-gate.js', './manifest.json',
   './images/logo-mark.png', './images/mantoman-logo.png', './images/logo-mark-96.png',

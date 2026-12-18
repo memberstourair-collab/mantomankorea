@@ -5,37 +5,27 @@
   Unauthorized reproduction, distribution or automated collection is prohibited.
   https://mantomankorea.com/rights.html
 
-  정식 오픈 전 관계자 전용 입장 잠금 (2026-12-15 · 2026-12-18 갱신)
+  정식 오픈 전 관계자 전용 입장 잠금 (2026-12-15)
   - 입장 코드의 SHA-256 해시값만 이 파일에 둡니다(평문 없음).
-  - 입장 코드는 mta0330 (대소문자 무관, 공백 무시) — 2026-12-18 MTA2027에서 교체.
-  - 한 번 풀면 sessionStorage 토큰으로 같은 탭/실행 세션의 새로고침·이동에서만 유지됩니다.
-    (탭·브라우저 창·앱을 완전히 껐다 켜면 sessionStorage가 비워져 매번 다시 묻습니다.)
-  - 예전 기기에 localStorage에 남아 있던 통과 토큰(mmGateToken)은 첫 실행에서 지우고,
-    다시는 localStorage에 저장하지 않습니다.
+  - 한 번 풀면 localStorage 토큰으로 새로고침·이동에서도 유지됩니다.
   - 풋터의 「🔒 화면 다시 잠그기」로 언제든 다시 잠글 수 있습니다.
   - 잠금 중에는 뒤쪽 본문이 스크롤·클릭·포커스되지 않습니다.
 */
 (function () {
   'use strict';
 
-  /* SHA-256('MTA0330') — 입력은 공백 제거·대문자 정규화 후 대조하므로 mta0330 / MTA0330 모두 통과.
-     (기존 MTA2027 해시 d4533b74…는 2026-12-18 교체로 더 이상 통과하지 않습니다.) */
-  var CODE_SHA256 = 'ac07abf99c805b79d34bab8200d6c3e09b6d1df9596c75bdd502dbd8cfbac8ef';
+  var CODE_SHA256 = 'd4533b7422f79e230f1d30d1b6a16f3c8de7a8bcb43b8e0e35903278072b0d50';
   var STORE_KEY = 'mmGateToken';
-  var STORE_VAL = 'mm-open-v2-' + CODE_SHA256.slice(0, 16);
-
-  /* 2026-12-18 — 앱·창을 껐다 켤 때마다 다시 묻도록 sessionStorage만 사용합니다.
-     예전 기기/앱의 localStorage에 남아 있던 통과 토큰은 이 스크립트가 처음 실행될 때 지웁니다. */
-  try { window.localStorage.removeItem(STORE_KEY); } catch (e) { }
+  var STORE_VAL = 'mm-open-v1-' + CODE_SHA256.slice(0, 16);
 
   function readToken() {
-    try { return window.sessionStorage.getItem(STORE_KEY); } catch (e) { return null; }
+    try { return window.localStorage.getItem(STORE_KEY); } catch (e) { return null; }
   }
   function writeToken() {
-    try { window.sessionStorage.setItem(STORE_KEY, STORE_VAL); } catch (e) { }
+    try { window.localStorage.setItem(STORE_KEY, STORE_VAL); } catch (e) { }
   }
   function clearToken() {
-    try { window.sessionStorage.removeItem(STORE_KEY); } catch (e) { }
+    try { window.localStorage.removeItem(STORE_KEY); } catch (e) { }
   }
   function isOpen() { return readToken() === STORE_VAL; }
 

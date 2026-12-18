@@ -627,6 +627,11 @@ var MP_PLACES = DATA.mapPlaces || {};
       var pinFill = p.kc || p.col;
       var pinIdx = MP_PINS.indexOf(p);
       var pinAttr = ' data-i="' + pinIdx + '"' + (p.pid ? ' data-p="' + esc(p.pid) + '"' : '');
+      /* 도시 자리에만 찍힌 '근사 핀'은 점선 테두리로 구분합니다(숙소·공항 포함) */
+      if (p.approx) {
+        out.push('<circle cx="' + x + '" cy="' + y + '" r="17.5" fill="none" stroke="' + pinFill +
+          '" stroke-width="1.6" stroke-dasharray="3 4" opacity=".85"/>');
+      }
       if (p.flag) {
         out.push('<g class="mp-pin"' + pinAttr + '><circle cx="' + x + '" cy="' + y + '" r="16" fill="' + p.col +
           '" opacity=".18"/><circle cx="' + x + '" cy="' + y + '" r="10" fill="' + p.col +
@@ -646,15 +651,13 @@ var MP_PLACES = DATA.mapPlaces || {};
             '" stroke="#fff" stroke-width="2"/></g>');
         }
       } else if (p.kd === 'hotel') {
-        out.push('<g class="mp-pin"' + pinAttr + '><rect x="' + (x - 12) + '" y="' + (y - 12) + '" width="24" height="24" rx="7" fill="' + pinFill +
-          '" stroke="#fff" stroke-width="2.6"/><text x="' + x + '" y="' + (y + 4.5) + '" text-anchor="middle">H</text></g>');
+        out.push('<g class="mp-pin' + (p.approx ? ' mp-pin--approx' : '') + '"' + pinAttr + '><rect x="' + (x - 12) + '" y="' + (y - 12) + '" width="24" height="24" rx="7" fill="' + pinFill +
+          '" stroke="#fff" stroke-width="2.6"' + (p.approx ? ' fill-opacity=".55"' : '') + '/><text x="' + x + '" y="' + (y + 4.5) + '" text-anchor="middle">H</text></g>');
       } else if (p.kd === 'airport') {
         out.push('<g class="mp-pin"' + pinAttr + '><circle cx="' + x + '" cy="' + y + '" r="12.5" fill="' + pinFill +
           '" stroke="#fff" stroke-width="2.6"/><text x="' + x + '" y="' + (y + 4) + '" text-anchor="middle">\u2708</text></g>');
       } else {
         out.push('<g class="mp-pin' + (p.approx ? ' mp-pin--approx' : '') + '"' + pinAttr + '>' +
-          (p.approx ? '<circle cx="' + x + '" cy="' + y + '" r="17.5" fill="none" stroke="' + pinFill +
-            '" stroke-width="1.6" stroke-dasharray="3 4" opacity=".85"/>' : '') +
           '<circle cx="' + x + '" cy="' + y + '" r="13" fill="' + pinFill +
           '" stroke="#fff" stroke-width="2.6"' + (p.approx ? ' fill-opacity=".55"' : '') + '/>' +
           '<text x="' + x + '" y="' + (y + 4) + '" text-anchor="middle">' + ((p.kd === 'food' || p.food) ? '\u25CE' : p.n) + '</text></g>');

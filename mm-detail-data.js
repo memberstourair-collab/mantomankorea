@@ -23559,8 +23559,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "도쿄 4성 호텔 (확정 예정)",
-            "en": "Tokyo 4-star hotel (to be confirmed)"
+            "ko": "도쿄 4성 호텔",
+            "en": "Tokyo 4-star hotel"
           },
           "grade": "4성",
           "area": {
@@ -23725,8 +23725,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "하코네 온천 료칸 (확정 예정)",
-            "en": "Hakone onsen ryokan (to be confirmed)"
+            "ko": "하코네 온천 료칸",
+            "en": "Hakone onsen ryokan"
           },
           "grade": "4성 료칸",
           "area": {
@@ -23801,8 +23801,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "교토 4성 호텔 (확정 예정)",
-            "en": "Kyoto 4-star hotel (to be confirmed)"
+            "ko": "교토 4성 호텔",
+            "en": "Kyoto 4-star hotel"
           },
           "grade": "4성",
           "area": {
@@ -23960,8 +23960,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "오사카 4성 호텔 (확정 예정)",
-            "en": "Osaka 4-star hotel (to be confirmed)"
+            "ko": "오사카 4성 호텔",
+            "en": "Osaka 4-star hotel"
           },
           "grade": "4성",
           "area": {
@@ -24043,8 +24043,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "히로시마 4성 호텔 (확정 예정)",
-            "en": "Hiroshima 4-star hotel (to be confirmed)"
+            "ko": "히로시마 4성 호텔",
+            "en": "Hiroshima 4-star hotel"
           },
           "grade": "4성",
           "area": {
@@ -24119,8 +24119,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "후쿠오카 4성 호텔 (확정 예정)",
-            "en": "Fukuoka 4-star hotel (to be confirmed)"
+            "ko": "후쿠오카 4성 호텔",
+            "en": "Fukuoka 4-star hotel"
           },
           "grade": "4성",
           "area": {
@@ -24195,8 +24195,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "벳푸 온천호텔 (확정 예정)",
-            "en": "Beppu onsen hotel (to be confirmed)"
+            "ko": "벳푸 온천호텔",
+            "en": "Beppu onsen hotel"
           },
           "grade": "4성",
           "area": {
@@ -24440,8 +24440,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "타이베이 4성 호텔 (확정 예정)",
-            "en": "Taipei 4-star hotel (to be confirmed)"
+            "ko": "타이베이 4성 호텔",
+            "en": "Taipei 4-star hotel"
           },
           "grade": "4성",
           "area": {
@@ -24523,8 +24523,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "화롄 4성 호텔 (확정 예정)",
-            "en": "Hualien 4-star hotel (to be confirmed)"
+            "ko": "화롄 4성 호텔",
+            "en": "Hualien 4-star hotel"
           },
           "grade": "4성",
           "area": {
@@ -24682,8 +24682,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "가오슝 4성 호텔 (확정 예정)",
-            "en": "Kaohsiung 4-star hotel (to be confirmed)"
+            "ko": "가오슝 4성 호텔",
+            "en": "Kaohsiung 4-star hotel"
           },
           "grade": "4성",
           "area": {
@@ -25086,8 +25086,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "방콕 5성 호텔 (확정 예정)",
-            "en": "Bangkok 5-star hotel (to be confirmed)"
+            "ko": "방콕 5성 호텔",
+            "en": "Bangkok 5-star hotel"
           },
           "grade": "5성",
           "area": {
@@ -25238,8 +25238,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "치앙마이 4성 호텔 (확정 예정)",
-            "en": "Chiang Mai 4-star hotel (to be confirmed)"
+            "ko": "치앙마이 4성 호텔",
+            "en": "Chiang Mai 4-star hotel"
           },
           "grade": "4성",
           "area": {
@@ -25314,8 +25314,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "치앙라이 4성 호텔 (확정 예정)",
-            "en": "Chiang Rai 4-star hotel (to be confirmed)"
+            "ko": "치앙라이 4성 호텔",
+            "en": "Chiang Rai 4-star hotel"
           },
           "grade": "4성",
           "area": {
@@ -25459,8 +25459,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "푸켓 4성 리조트 (확정 예정)",
-            "en": "Phuket 4-star resort (to be confirmed)"
+            "ko": "푸켓 4성 리조트",
+            "en": "Phuket 4-star resort"
           },
           "grade": "4성 리조트",
           "area": {
@@ -25773,8 +25773,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "마닐라 4성 호텔 (확정 예정)",
-            "en": "Manila 4-star hotel (to be confirmed)"
+            "ko": "마닐라 4성 호텔",
+            "en": "Manila 4-star hotel"
           },
           "grade": "4성",
           "area": {
@@ -25849,8 +25849,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "보홀 4성 리조트 (확정 예정)",
-            "en": "Bohol 4-star resort (to be confirmed)"
+            "ko": "보홀 4성 리조트",
+            "en": "Bohol 4-star resort"
           },
           "grade": "4성 리조트",
           "area": {
@@ -26001,8 +26001,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "세부 4성 호텔 (확정 예정)",
-            "en": "Cebu 4-star hotel (to be confirmed)"
+            "ko": "세부 4성 호텔",
+            "en": "Cebu 4-star hotel"
           },
           "grade": "4성",
           "area": {
@@ -26139,8 +26139,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "엘니도 4성 리조트 (확정 예정)",
-            "en": "El Nido 4-star resort (to be confirmed)"
+            "ko": "엘니도 4성 리조트",
+            "en": "El Nido 4-star resort"
           },
           "grade": "4성 리조트",
           "area": {
@@ -26450,8 +26450,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "자카르타 5성 호텔 (확정 예정)",
-            "en": "Jakarta 5-star hotel (to be confirmed)"
+            "ko": "자카르타 5성 호텔",
+            "en": "Jakarta 5-star hotel"
           },
           "grade": "5성",
           "area": {
@@ -26526,8 +26526,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "족자 4성 호텔 (확정 예정)",
-            "en": "Yogyakarta 4-star hotel (to be confirmed)"
+            "ko": "족자 4성 호텔",
+            "en": "Yogyakarta 4-star hotel"
           },
           "grade": "4성",
           "area": {
@@ -26678,8 +26678,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "발리 4성 리조트 (확정 예정)",
-            "en": "Bali 4-star resort (to be confirmed)"
+            "ko": "발리 4성 리조트",
+            "en": "Bali 4-star resort"
           },
           "grade": "4성 리조트",
           "area": {
@@ -26906,8 +26906,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "롬복 4성 리조트 (확정 예정)",
-            "en": "Lombok 4-star resort (to be confirmed)"
+            "ko": "롬복 4성 리조트",
+            "en": "Lombok 4-star resort"
           },
           "grade": "4성 리조트",
           "area": {
@@ -27220,8 +27220,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "KL 5성 호텔 (확정 예정)",
-            "en": "Kuala Lumpur 5-star hotel (to be confirmed)"
+            "ko": "KL 5성 호텔",
+            "en": "Kuala Lumpur 5-star hotel"
           },
           "grade": "5성",
           "area": {
@@ -27303,8 +27303,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "말라카 4성 호텔 (확정 예정)",
-            "en": "Malacca 4-star hotel (to be confirmed)"
+            "ko": "말라카 4성 호텔",
+            "en": "Malacca 4-star hotel"
           },
           "grade": "4성",
           "area": {
@@ -27379,8 +27379,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "페낭 4성 호텔 (확정 예정)",
-            "en": "Penang 4-star hotel (to be confirmed)"
+            "ko": "페낭 4성 호텔",
+            "en": "Penang 4-star hotel"
           },
           "grade": "4성",
           "area": {
@@ -27524,8 +27524,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "싱가포르 4성 호텔 (확정 예정)",
-            "en": "Singapore 4-star hotel (to be confirmed)"
+            "ko": "싱가포르 4성 호텔",
+            "en": "Singapore 4-star hotel"
           },
           "grade": "4성",
           "area": {
@@ -27841,8 +27841,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "파리 4성 호텔 (확정 예정)",
-            "en": "Paris 4-star hotel (to be confirmed)"
+            "ko": "파리 4성 호텔",
+            "en": "Paris 4-star hotel"
           },
           "grade": "4성",
           "area": {
@@ -28062,8 +28062,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "니스 4성 호텔 (확정 예정)",
-            "en": "Nice 4-star hotel (to be confirmed)"
+            "ko": "니스 4성 호텔",
+            "en": "Nice 4-star hotel"
           },
           "grade": "4성",
           "area": {
@@ -28214,8 +28214,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "루체른 4성 호텔 (확정 예정)",
-            "en": "Lucerne 4-star hotel (to be confirmed)"
+            "ko": "루체른 4성 호텔",
+            "en": "Lucerne 4-star hotel"
           },
           "grade": "4성",
           "area": {
@@ -28290,8 +28290,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "인터라켄 4성 호텔 (확정 예정)",
-            "en": "Interlaken 4-star hotel (to be confirmed)"
+            "ko": "인터라켄 4성 호텔",
+            "en": "Interlaken 4-star hotel"
           },
           "grade": "4성",
           "area": {
@@ -28435,8 +28435,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "베네치아 4성 호텔 (확정 예정)",
-            "en": "Venice 4-star hotel (to be confirmed)"
+            "ko": "베네치아 4성 호텔",
+            "en": "Venice 4-star hotel"
           },
           "grade": "4성",
           "area": {
@@ -28511,8 +28511,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "피렌체 4성 호텔 (확정 예정)",
-            "en": "Florence 4-star hotel (to be confirmed)"
+            "ko": "피렌체 4성 호텔",
+            "en": "Florence 4-star hotel"
           },
           "grade": "4성",
           "area": {
@@ -28587,8 +28587,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "로마 4성 호텔 (확정 예정)",
-            "en": "Rome 4-star hotel (to be confirmed)"
+            "ko": "로마 4성 호텔",
+            "en": "Rome 4-star hotel"
           },
           "grade": "4성",
           "area": {
@@ -28835,8 +28835,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "리스본 4성 호텔 (확정 예정)",
-            "en": "Lisbon 4-star hotel (to be confirmed)"
+            "ko": "리스본 4성 호텔",
+            "en": "Lisbon 4-star hotel"
           },
           "grade": "4성",
           "area": {
@@ -28994,8 +28994,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "포르투 4성 호텔 (확정 예정)",
-            "en": "Porto 4-star hotel (to be confirmed)"
+            "ko": "포르투 4성 호텔",
+            "en": "Porto 4-star hotel"
           },
           "grade": "4성",
           "area": {
@@ -29146,8 +29146,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "세비야 4성 호텔 (확정 예정)",
-            "en": "Seville 4-star hotel (to be confirmed)"
+            "ko": "세비야 4성 호텔",
+            "en": "Seville 4-star hotel"
           },
           "grade": "4성",
           "area": {
@@ -29222,8 +29222,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "그라나다 4성 호텔 (확정 예정)",
-            "en": "Granada 4-star hotel (to be confirmed)"
+            "ko": "그라나다 4성 호텔",
+            "en": "Granada 4-star hotel"
           },
           "grade": "4성",
           "area": {
@@ -29374,8 +29374,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "마드리드 4성 호텔 (확정 예정)",
-            "en": "Madrid 4-star hotel (to be confirmed)"
+            "ko": "마드리드 4성 호텔",
+            "en": "Madrid 4-star hotel"
           },
           "grade": "4성",
           "area": {
@@ -29450,8 +29450,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "바르셀로나 4성 호텔 (확정 예정)",
-            "en": "Barcelona 4-star hotel (to be confirmed)"
+            "ko": "바르셀로나 4성 호텔",
+            "en": "Barcelona 4-star hotel"
           },
           "grade": "4성",
           "area": {
@@ -29691,8 +29691,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "프라하 4성 호텔 (확정 예정)",
-            "en": "Prague 4-star hotel (to be confirmed)"
+            "ko": "프라하 4성 호텔",
+            "en": "Prague 4-star hotel"
           },
           "grade": "4성",
           "area": {
@@ -29843,8 +29843,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "빈 4성 호텔 (확정 예정)",
-            "en": "Vienna 4-star hotel (to be confirmed)"
+            "ko": "빈 4성 호텔",
+            "en": "Vienna 4-star hotel"
           },
           "grade": "4성",
           "area": {
@@ -29995,8 +29995,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "부다페스트 4성 호텔 (확정 예정)",
-            "en": "Budapest 4-star hotel (to be confirmed)"
+            "ko": "부다페스트 4성 호텔",
+            "en": "Budapest 4-star hotel"
           },
           "grade": "4성",
           "area": {
@@ -30140,8 +30140,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "자그레브 4성 호텔 (확정 예정)",
-            "en": "Zagreb 4-star hotel (to be confirmed)"
+            "ko": "자그레브 4성 호텔",
+            "en": "Zagreb 4-star hotel"
           },
           "grade": "4성",
           "area": {
@@ -30216,8 +30216,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "플리트비체 호텔 (확정 예정)",
-            "en": "Plitvice hotel (to be confirmed)"
+            "ko": "플리트비체 호텔",
+            "en": "Plitvice hotel"
           },
           "grade": "3~4성",
           "area": {
@@ -30285,8 +30285,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "두브로브니크 4성 호텔 (확정 예정)",
-            "en": "Dubrovnik 4-star hotel (to be confirmed)"
+            "ko": "두브로브니크 4성 호텔",
+            "en": "Dubrovnik 4-star hotel"
           },
           "grade": "4성",
           "area": {
@@ -30592,8 +30592,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "코펜하겐 4성 호텔 (확정 예정)",
-            "en": "Copenhagen 4-star hotel (to be confirmed)"
+            "ko": "코펜하겐 4성 호텔",
+            "en": "Copenhagen 4-star hotel"
           },
           "grade": "4성",
           "area": {
@@ -30751,8 +30751,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "DFDS 외항선 (확정 예정)",
-            "en": "DFDS ferry (to be confirmed)"
+            "ko": "DFDS 외항선",
+            "en": "DFDS ferry"
           },
           "grade": "2인 1실 외항선",
           "area": {
@@ -30827,8 +30827,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "오슬로 4성 호텔 (확정 예정)",
-            "en": "Oslo 4-star hotel (to be confirmed)"
+            "ko": "오슬로 4성 호텔",
+            "en": "Oslo 4-star hotel"
           },
           "grade": "4성",
           "area": {
@@ -30903,8 +30903,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "베르겐 4성 호텔 (확정 예정)",
-            "en": "Bergen 4-star hotel (to be confirmed)"
+            "ko": "베르겐 4성 호텔",
+            "en": "Bergen 4-star hotel"
           },
           "grade": "4성",
           "area": {
@@ -31048,8 +31048,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "스톡홀름 4성 호텔 (확정 예정)",
-            "en": "Stockholm 4-star hotel (to be confirmed)"
+            "ko": "스톡홀름 4성 호텔",
+            "en": "Stockholm 4-star hotel"
           },
           "grade": "4성",
           "area": {
@@ -31193,8 +31193,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "헬싱키 4성 호텔 (확정 예정)",
-            "en": "Helsinki 4-star hotel (to be confirmed)"
+            "ko": "헬싱키 4성 호텔",
+            "en": "Helsinki 4-star hotel"
           },
           "grade": "4성",
           "area": {
@@ -31441,8 +31441,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "이스탄불 4성 호텔 (확정 예정)",
-            "en": "Istanbul 4-star hotel (to be confirmed)"
+            "ko": "이스탄불 4성 호텔",
+            "en": "Istanbul 4-star hotel"
           },
           "grade": "4성",
           "area": {
@@ -31676,8 +31676,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "카파도키아 동굴호텔 (확정 예정)",
-            "en": "Cappadocia cave hotel (to be confirmed)"
+            "ko": "카파도키아 동굴호텔",
+            "en": "Cappadocia cave hotel"
           },
           "grade": "4성 동굴호텔",
           "area": {
@@ -31828,8 +31828,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "파묵칼레 4성 호텔 (확정 예정)",
-            "en": "Pamukkale 4-star hotel (to be confirmed)"
+            "ko": "파묵칼레 4성 호텔",
+            "en": "Pamukkale 4-star hotel"
           },
           "grade": "4성",
           "area": {
@@ -31904,8 +31904,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "쿠샤다스 4성 호텔 (확정 예정)",
-            "en": "Kuşadası 4-star hotel (to be confirmed)"
+            "ko": "쿠샤다스 4성 호텔",
+            "en": "Kuşadası 4-star hotel"
           },
           "grade": "4성",
           "area": {
@@ -31980,8 +31980,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "안탈리아 4성 호텔 (확정 예정)",
-            "en": "Antalya 4-star hotel (to be confirmed)"
+            "ko": "안탈리아 4성 호텔",
+            "en": "Antalya 4-star hotel"
           },
           "grade": "4성",
           "area": {
@@ -32287,8 +32287,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "뉴욕 4성 호텔 (확정 예정)",
-            "en": "New York 4-star hotel (to be confirmed)"
+            "ko": "뉴욕 4성 호텔",
+            "en": "New York 4-star hotel"
           },
           "grade": "4성",
           "area": {
@@ -32591,8 +32591,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "워싱턴 4성 호텔 (확정 예정)",
-            "en": "Washington 4-star hotel (to be confirmed)"
+            "ko": "워싱턴 4성 호텔",
+            "en": "Washington 4-star hotel"
           },
           "grade": "4성",
           "area": {
@@ -32743,8 +32743,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "라스베이거스 4성 호텔 (확정 예정)",
-            "en": "Las Vegas 4-star hotel (to be confirmed)"
+            "ko": "라스베이거스 4성 호텔",
+            "en": "Las Vegas 4-star hotel"
           },
           "grade": "4성",
           "area": {
@@ -32902,8 +32902,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "LA 4성 호텔 (확정 예정)",
-            "en": "Los Angeles 4-star hotel (to be confirmed)"
+            "ko": "LA 4성 호텔",
+            "en": "Los Angeles 4-star hotel"
           },
           "grade": "4성",
           "area": {
@@ -33061,8 +33061,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "샌프란시스코 4성 호텔 (확정 예정)",
-            "en": "San Francisco 4-star hotel (to be confirmed)"
+            "ko": "샌프란시스코 4성 호텔",
+            "en": "San Francisco 4-star hotel"
           },
           "grade": "4성",
           "area": {
@@ -33451,8 +33451,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "밴쿠버 4성 호텔 (확정 예정)",
-            "en": "Vancouver 4-star hotel (to be confirmed)"
+            "ko": "밴쿠버 4성 호텔",
+            "en": "Vancouver 4-star hotel"
           },
           "grade": "4성",
           "area": {
@@ -33596,8 +33596,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "밴프 4성 호텔 (확정 예정)",
-            "en": "Banff 4-star hotel (to be confirmed)"
+            "ko": "밴프 4성 호텔",
+            "en": "Banff 4-star hotel"
           },
           "grade": "4성",
           "area": {
@@ -33748,8 +33748,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "토론토 4성 호텔 (확정 예정)",
-            "en": "Toronto 4-star hotel (to be confirmed)"
+            "ko": "토론토 4성 호텔",
+            "en": "Toronto 4-star hotel"
           },
           "grade": "4성",
           "area": {
@@ -33983,8 +33983,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "몬트리올 4성 호텔 (확정 예정)",
-            "en": "Montréal 4-star hotel (to be confirmed)"
+            "ko": "몬트리올 4성 호텔",
+            "en": "Montréal 4-star hotel"
           },
           "grade": "4성",
           "area": {
@@ -34059,8 +34059,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "퀘벡 4성 호텔 (확정 예정)",
-            "en": "Québec City 4-star hotel (to be confirmed)"
+            "ko": "퀘벡 4성 호텔",
+            "en": "Québec City 4-star hotel"
           },
           "grade": "4성",
           "area": {
@@ -34373,8 +34373,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "시드니 4성 호텔 (확정 예정)",
-            "en": "Sydney 4-star hotel (to be confirmed)"
+            "ko": "시드니 4성 호텔",
+            "en": "Sydney 4-star hotel"
           },
           "grade": "4성",
           "area": {
@@ -34601,8 +34601,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "케언즈 4성 호텔 (확정 예정)",
-            "en": "Cairns 4-star hotel (to be confirmed)"
+            "ko": "케언즈 4성 호텔",
+            "en": "Cairns 4-star hotel"
           },
           "grade": "4성",
           "area": {
@@ -34746,8 +34746,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "울루루 리조트 (확정 예정)",
-            "en": "Uluru resort (to be confirmed)"
+            "ko": "울루루 리조트",
+            "en": "Uluru resort"
           },
           "grade": "4성 리조트",
           "area": {
@@ -34884,8 +34884,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "멜버른 4성 호텔 (확정 예정)",
-            "en": "Melbourne 4-star hotel (to be confirmed)"
+            "ko": "멜버른 4성 호텔",
+            "en": "Melbourne 4-star hotel"
           },
           "grade": "4성",
           "area": {
@@ -35281,8 +35281,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "오클랜드 4성 호텔 (확정 예정)",
-            "en": "Auckland 4-star hotel (to be confirmed)"
+            "ko": "오클랜드 4성 호텔",
+            "en": "Auckland 4-star hotel"
           },
           "grade": "4성",
           "area": {
@@ -35357,8 +35357,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "로토루아 4성 호텔 (확정 예정)",
-            "en": "Rotorua 4-star hotel (to be confirmed)"
+            "ko": "로토루아 4성 호텔",
+            "en": "Rotorua 4-star hotel"
           },
           "grade": "4성",
           "area": {
@@ -35426,8 +35426,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "퀸스타운 4성 호텔 (확정 예정)",
-            "en": "Queenstown 4-star hotel (to be confirmed)"
+            "ko": "퀸스타운 4성 호텔",
+            "en": "Queenstown 4-star hotel"
           },
           "grade": "4성",
           "area": {
@@ -35640,8 +35640,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "크라이스트처치 4성 호텔 (확정 예정)",
-            "en": "Christchurch 4-star hotel (to be confirmed)"
+            "ko": "크라이스트처치 4성 호텔",
+            "en": "Christchurch 4-star hotel"
           },
           "grade": "4성",
           "area": {
@@ -36037,8 +36037,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "블라디보스토크 4성 호텔 (확정 예정)",
-            "en": "Vladivostok 4-star hotel (to be confirmed)"
+            "ko": "블라디보스토크 4성 호텔",
+            "en": "Vladivostok 4-star hotel"
           },
           "grade": "4성",
           "area": {
@@ -36106,8 +36106,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "모스크바 4성 호텔 (확정 예정)",
-            "en": "Moscow 4-star hotel (to be confirmed)"
+            "ko": "모스크바 4성 호텔",
+            "en": "Moscow 4-star hotel"
           },
           "grade": "4성",
           "area": {
@@ -36327,8 +36327,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "야간열차 쿠페 (확정 예정)",
-            "en": "Overnight train coupe (to be confirmed)"
+            "ko": "야간열차 쿠페",
+            "en": "Overnight train coupe"
           },
           "grade": "2인 1실 쿠페",
           "area": {
@@ -36403,8 +36403,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "상트 4성 호텔 (확정 예정)",
-            "en": "St Petersburg 4-star hotel (to be confirmed)"
+            "ko": "상트 4성 호텔",
+            "en": "St Petersburg 4-star hotel"
           },
           "grade": "4성",
           "area": {
@@ -36548,8 +36548,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "모스크바 4성 호텔 (확정 예정)",
-            "en": "Moscow 4-star hotel (to be confirmed)"
+            "ko": "모스크바 4성 호텔",
+            "en": "Moscow 4-star hotel"
           },
           "grade": "4성",
           "area": {
@@ -36786,8 +36786,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "타슈켄트 4성 호텔 (확정 예정)",
-            "en": "Tashkent 4-star hotel (to be confirmed)"
+            "ko": "타슈켄트 4성 호텔",
+            "en": "Tashkent 4-star hotel"
           },
           "grade": "4성",
           "area": {
@@ -36862,8 +36862,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "사마르칸트 4성 호텔 (확정 예정)",
-            "en": "Samarkand 4-star hotel (to be confirmed)"
+            "ko": "사마르칸트 4성 호텔",
+            "en": "Samarkand 4-star hotel"
           },
           "grade": "4성",
           "area": {
@@ -37014,8 +37014,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "부하라 4성 호텔 (확정 예정)",
-            "en": "Bukhara 4-star hotel (to be confirmed)"
+            "ko": "부하라 4성 호텔",
+            "en": "Bukhara 4-star hotel"
           },
           "grade": "4성",
           "area": {
@@ -37159,8 +37159,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "알마티 4성 호텔 (확정 예정)",
-            "en": "Almaty 4-star hotel (to be confirmed)"
+            "ko": "알마티 4성 호텔",
+            "en": "Almaty 4-star hotel"
           },
           "grade": "4성",
           "area": {
@@ -37539,8 +37539,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "카이로 5성 호텔 (확정 예정)",
-            "en": "Cairo 5-star hotel (to be confirmed)"
+            "ko": "카이로 5성 호텔",
+            "en": "Cairo 5-star hotel"
           },
           "grade": "5성",
           "area": {
@@ -37691,8 +37691,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "알렉산드리아 5성 호텔 (확정 예정)",
-            "en": "Alexandria 5-star hotel (to be confirmed)"
+            "ko": "알렉산드리아 5성 호텔",
+            "en": "Alexandria 5-star hotel"
           },
           "grade": "5성",
           "area": {
@@ -37767,8 +37767,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "야간열차 슬리퍼 (확정 예정)",
-            "en": "Sleeper train cabin (to be confirmed)"
+            "ko": "야간열차 슬리퍼",
+            "en": "Sleeper train cabin"
           },
           "grade": "2인 1실 슬리퍼",
           "area": {
@@ -37843,8 +37843,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "룩소르 5성 호텔 (확정 예정)",
-            "en": "Luxor 5-star hotel (to be confirmed)"
+            "ko": "룩소르 5성 호텔",
+            "en": "Luxor 5-star hotel"
           },
           "grade": "5성",
           "area": {
@@ -37919,8 +37919,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "아스완 5성 호텔 (확정 예정)",
-            "en": "Aswan 5-star hotel (to be confirmed)"
+            "ko": "아스완 5성 호텔",
+            "en": "Aswan 5-star hotel"
           },
           "grade": "5성",
           "area": {
@@ -38064,8 +38064,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "후르가다 5성 리조트 (확정 예정)",
-            "en": "Hurghada 5-star resort (to be confirmed)"
+            "ko": "후르가다 5성 리조트",
+            "en": "Hurghada 5-star resort"
           },
           "grade": "5성 리조트",
           "area": {
@@ -38299,8 +38299,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "카사블랑카 5성 호텔 (확정 예정)",
-            "en": "Casablanca 5-star hotel (to be confirmed)"
+            "ko": "카사블랑카 5성 호텔",
+            "en": "Casablanca 5-star hotel"
           },
           "grade": "5성",
           "area": {
@@ -38375,8 +38375,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "라바트 4성 리야드 (확정 예정)",
-            "en": "Rabat 4-star riad (to be confirmed)"
+            "ko": "라바트 4성 리야드",
+            "en": "Rabat 4-star riad"
           },
           "grade": "4성 리야드",
           "area": {
@@ -38451,8 +38451,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "페스 4성 리야드 (확정 예정)",
-            "en": "Fes 4-star riad (to be confirmed)"
+            "ko": "페스 4성 리야드",
+            "en": "Fes 4-star riad"
           },
           "grade": "4성 리야드",
           "area": {
@@ -38603,8 +38603,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "사하라 텐트 캠프 (확정 예정)",
-            "en": "Sahara tent camp (to be confirmed)"
+            "ko": "사하라 텐트 캠프",
+            "en": "Sahara tent camp"
           },
           "grade": "사막 캠프",
           "area": {
@@ -38679,8 +38679,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "우아르자자트 4성 호텔 (확정 예정)",
-            "en": "Ouarzazate 4-star hotel (to be confirmed)"
+            "ko": "우아르자자트 4성 호텔",
+            "en": "Ouarzazate 4-star hotel"
           },
           "grade": "4성",
           "area": {
@@ -38755,8 +38755,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "마라케시 4성 리야드 (확정 예정)",
-            "en": "Marrakech 4-star riad (to be confirmed)"
+            "ko": "마라케시 4성 리야드",
+            "en": "Marrakech 4-star riad"
           },
           "grade": "4성 리야드",
           "area": {
@@ -39066,8 +39066,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "나이로비 4성 호텔 (확정 예정)",
-            "en": "Nairobi 4-star hotel (to be confirmed)"
+            "ko": "나이로비 4성 호텔",
+            "en": "Nairobi 4-star hotel"
           },
           "grade": "4성",
           "area": {
@@ -39135,8 +39135,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "마사이마라 롯지 (확정 예정)",
-            "en": "Masai Mara lodge (to be confirmed)"
+            "ko": "마사이마라 롯지",
+            "en": "Masai Mara lodge"
           },
           "grade": "4성 롯지",
           "area": {
@@ -39280,8 +39280,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "세렝게티 텐트 롯지 (확정 예정)",
-            "en": "Serengeti tented lodge (to be confirmed)"
+            "ko": "세렝게티 텐트 롯지",
+            "en": "Serengeti tented lodge"
           },
           "grade": "4성 텐트 롯지",
           "area": {
@@ -39425,8 +39425,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "응고롱고로 림 롯지 (확정 예정)",
-            "en": "Ngorongoro rim lodge (to be confirmed)"
+            "ko": "응고롱고로 림 롯지",
+            "en": "Ngorongoro rim lodge"
           },
           "grade": "4성 롯지",
           "area": {
@@ -39494,8 +39494,8 @@ window.MM_DT = {
         },
         "stay": {
           "name": {
-            "ko": "잔지바르 리조트 (확정 예정)",
-            "en": "Zanzibar resort (to be confirmed)"
+            "ko": "잔지바르 리조트",
+            "en": "Zanzibar resort"
           },
           "grade": "4성 리조트",
           "area": {

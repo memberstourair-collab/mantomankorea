@@ -228,6 +228,17 @@
         if (href.indexOf('mailto:memberstour@kakao.com') === 0) a.setAttribute('href', href.replace('mailto:memberstour@kakao.com', 'mailto:' + ag.email));
         if (a.textContent.indexOf('memberstour@kakao.com') >= 0) a.textContent = a.textContent.replace(/memberstour@kakao\.com/g, ag.email);
       }
+      /* 예약 완료 안내·문의 시트 안의 맨글자 이메일도 여행사 메일로 */
+      var hosts = document.querySelectorAll('footer, .sheet, .panel, .modal, #mmMenuDrawer');
+      for (var hI = 0; hI < hosts.length; hI++) {
+        if (!hosts[hI].textContent || hosts[hI].textContent.indexOf('memberstour@kakao.com') < 0) continue;
+        try {
+          var tw = document.createTreeWalker(hosts[hI], 4 /* SHOW_TEXT */, null, false), tn;
+          while ((tn = tw.nextNode())) {
+            if (tn.nodeValue && tn.nodeValue.indexOf('memberstour@kakao.com') >= 0) tn.nodeValue = tn.nodeValue.replace(/memberstour@kakao\.com/g, ag.email);
+          }
+        } catch (e) { }
+      }
     }
   }
 

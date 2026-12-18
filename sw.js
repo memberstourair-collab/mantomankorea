@@ -6,7 +6,7 @@
   https://mantomankorea.com/rights.html
 */
 /* 맨투맨코리아 PWA 서비스워커 — 셸은 캐시, HTML은 네트워크 우선 */
-var CACHE = 'mantoman-v71';   /* 2026-12-18 v71 — 🏢 화이트라벨(/amen/ 에이맨컴퍼니) · agencies.json 한 줄로 여행사 홈페이지 + 판매사 코드 AGT-XXX 예약·문의 자동 태깅 (mm-whitelabel.js) · 이전 v70 — 여행 지도 800km 넘는 구간 항공 기준 계산 */
+var CACHE = 'mantoman-v72';   /* 2026-12-18 v72 — 화이트라벨: 시트·안내문의 이메일까지 여행사 메일로 치환 · 이전 v71 — 🏢 화이트라벨(/amen/ 에이맨컴퍼니) · agencies.json 한 줄로 여행사 홈페이지 + 판매사 코드 AGT-XXX 예약·문의 자동 태깅 (mm-whitelabel.js) · 이전 v70 — 여행 지도 800km 넘는 구간 항공 기준 계산 */
 var SHELL = [
   './', './index.html', './zh.html', './lock-gate.js', './manifest.json',
   './images/logo-mark.png', './images/mantoman-logo.png', './images/logo-mark-96.png',

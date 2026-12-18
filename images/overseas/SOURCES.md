@@ -46,3 +46,28 @@ CC0 / Public Domain / CC BY / CC BY-SA 만 사용했고, CC BY·CC BY-SA 사진�
 | `overseas/vn04-b.webp` | Lanterns in Hoi An (40542858941).jpg | Mig Gilbert from Brighton | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Lanterns_in_Hoi_An_(40542858941).jpg |
 | `overseas/vn04-c.webp` | Hanoi - Turtle Tower (Tháp Rùa), Hoàn Kiếm Lake.jpg | P. Hughes | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Hanoi_-_Turtle_Tower_(Th%C3%A1p_R%C3%B9a),_Ho%C3%A0n_Ki%E1%BA%BFm_Lake.jpg |
 | `overseas/vn04-d.webp` | Ho Chi Minh City - Saigon1324.jpg | lumoplank | CC0 | https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_-_Saigon1324.jpg |
+
+## 나라별 전국일주 20종 대표 사진 (2026-12-18 추가)
+
+`jp01 · ph01 · id01 · my01 · no01 · tr01 · ca01 · nz01 · ru01 · eg01 · ma01` 11장은 나라별 전국일주 상품의 대표 사진입니다.
+Wikimedia Commons에서 1400px WebP로 변환했고 `/credits.html` 에도 표기했습니다.
+
+| 파일 | 원본 제목 | 저작자 | 라이선스 | 원본 |
+|---|---|---|---|---|
+| `overseas/ph01-a.webp` | Island lagoon in Bacuit Bay, El Nido, Palawan, Philippines.jpg | Vyacheslav Argenberg | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Island_lagoon_in_Bacuit_Bay,_El_Nido,_Palawan,_Philippines.jpg |
+| `overseas/id01-a.webp` | Borobudur Sunrise and Volcano View.jpg | Christopher Michel | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Borobudur_Sunrise_and_Volcano_View.jpg |
+| `overseas/my01-a.webp` | Kuala Lumpur Malaysia Skyline-03.jpg | CEphoto, Uwe Aranas | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Kuala_Lumpur_Malaysia_Skyline-03.jpg |
+| `overseas/no01-a.webp` | Lofoten, Norway (Unsplash).jpg | Johannes Groll followhansi | CC0 | https://commons.wikimedia.org/wiki/File:Lofoten,_Norway_(Unsplash).jpg |
+| `overseas/tr01-a.webp` | Hot air balloons over valleys near Göreme, Cappadocia at dawn.JPG | MusikAnimal | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Hot_air_balloons_over_valleys_near_Göreme,_Cappadocia_at_dawn.JPG |
+| `overseas/ca01-a.webp` | 1 moraine lake pano 2019.jpg | Chensiyuan | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:1_moraine_lake_pano_2019.jpg |
+| `overseas/nz01-a.webp` | Milford Sound in Fiordland National Park 01.jpg | Krzysztof Golik | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Milford_Sound_in_Fiordland_National_Park_01.jpg |
+| `overseas/ru01-a.webp` | Moscow Kremlin and Saint Basil’s Cathedral at night from the Ritz-Carlton.jpg | Quintin Soloviev | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Moscow_Kremlin_and_Saint_Basil’s_Cathedral_at_night_from_the_Ritz-Carlton.jpg |
+| `overseas/eg01-a.webp` | All Gizah Pyramids.jpg | Ricardo Liberato | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:All_Gizah_Pyramids.jpg |
+| `overseas/ma01-a.webp` | Chefchaouen - blue city in Morocco.jpg | Ekaterina Kvelidze | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Chefchaouen_-_blue_city_in_Morocco.jpg |
+| `overseas/jp01-a.webp` | Chureito Pagoda and Mount Fuji 20241022.jpg | This Photo was taken by Supanut Arunoprayote.
+
+Feel free to use any of my images, but please mention me as the author and may send me a message.  (สามารถใช้ภาพได้อิสระ แต่กรุณาใส่เครดิตผู้ถ่ายและอาจส่งข้อความบอกกล่าวด้วย) 
+
+
+
+Please do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract. | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Chureito_Pagoda_and_Mount_Fuji_20241022.jpg |

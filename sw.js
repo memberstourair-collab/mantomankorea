@@ -6,7 +6,7 @@
   https://mantomankorea.com/rights.html
 */
 /* 맨투맨코리아 PWA 서비스워커 — 셸은 캐시, HTML은 네트워크 우선 */
-var CACHE = 'mantoman-v60';   /* 2026-12-18 v60 — 상품 상세 mm-detail.js: 표로 올린 상품(칸이 「/」로 붙은 원문)도 4탭 일정(시간·관광·식사·숙소)으로 자동 정리 · 이전 v59 — 멤버스 골드 ☰ 메뉴 추가 + 여행 지도·동선(/map.html) 복구(구 멤버스투어 #map 이전) + 브랜드·생활관 파트너 링크 수정 + 지상 서비스(픽업·여행자보험) 상담 연결 · 이전 v58 — 나라별 전국일주 카드 지역 라벨 보완 */
+var CACHE = 'mantoman-v61';   /* 2026-12-18 v61 — 상세일정 식사 칸·숙소 줄 정리 보완 · 이전 v60 — 상품 상세 mm-detail.js: 표로 올린 상품(칸이 「/」로 붙은 원문)도 4탭 일정(시간·관광·식사·숙소)으로 자동 정리 · 이전 v59 — 멤버스 골드 ☰ 메뉴 추가 + 여행 지도·동선(/map.html) 복구(구 멤버스투어 #map 이전) + 브랜드·생활관 파트너 링크 수정 + 지상 서비스(픽업·여행자보험) 상담 연결 · 이전 v58 — 나라별 전국일주 카드 지역 라벨 보완 */
 var SHELL = [
   './', './index.html', './zh.html', './lock-gate.js', './manifest.json',
   './images/logo-mark.png', './images/mantoman-logo.png', './images/logo-mark-96.png',

@@ -2435,6 +2435,31 @@ html[dir="rtl"] .tf-pax span,html[dir="rtl"] .cx-g b,html[dir="rtl"] .cx-g span{
 @media (max-width:370px){.gai-form .three{gap:5px}.gai-form .three input{padding:0 8px;font-size:13px}}
 </style>
 
+<style id="gai-file-20261219">
+/* 📎 단체·맞춤 문의 — 일정표·견적 파일 올리기 + 자동 추출 (2026-12-19) */
+.gai-file{margin-top:10px;padding-top:10px;border-top:1px dashed var(--teal-line)}
+.gai-file-btn{display:flex;align-items:center;gap:8px;max-width:100%;min-height:40px;padding:8px 13px;
+  border:1px dashed rgba(12,150,145,.5);border-radius:12px;background:#fff;color:var(--teal-deep);
+  font:inherit;font-size:12.5px;font-weight:800;cursor:pointer;line-height:1.35;text-align:left;box-sizing:border-box}
+.gai-file-btn:active{transform:scale(.98)}
+.gai-file-btn .gai-fic{flex:none;font-size:16px;line-height:1}
+.gai-file-tx{min-width:0;display:block;word-break:keep-all;text-align:left}
+.gai-file-tx b{display:block;font-weight:800;font-size:12.5px}
+.gai-file-tx small{display:block;font-weight:600;color:var(--muted);font-size:11px}
+.gai-files{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.gai-files[hidden]{display:none}
+.gai-fchip{display:flex;align-items:center;gap:6px;max-width:100%;min-width:0;background:#fff;border:1px solid var(--teal-line);
+  border-radius:10px;padding:5px 6px 5px 9px;font-size:11.5px;font-weight:700;color:var(--ink2)}
+.gai-fchip .gai-fn{min-width:0;display:block}
+.gai-fchip .gai-fn b{display:block;font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.gai-fchip .gai-fn i{display:block;font-style:normal;font-weight:600;color:var(--muted);font-size:10.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.gai-fchip.err{border-color:rgba(180,35,31,.35)}
+.gai-fchip.err .gai-fn i{color:#b4231f}
+.gai-fx{flex:none;width:26px;height:26px;border:0;border-radius:8px;background:#F1F5F5;color:var(--ink2);font:inherit;font-size:12px;font-weight:800;cursor:pointer;line-height:1;padding:0}
+.gai-fx:active{transform:scale(.94)}
+.gai-file-hint{margin:6px 0 0;font-size:11px;line-height:1.5;color:var(--muted);font-weight:600}
+</style>
+
 <script src="mta-taxonomy.js?v=20261220c"></script>
 <script src="mm-markets.js?v=20261210c"></script>
 <script src="mm-africa.js?v=20261210a"></script>
@@ -4565,7 +4590,20 @@ var GAI_L = {
     'body.region': '여행지', 'body.type': '행사 유형', 'body.date': '출발일', 'body.dur': '기간',
     'body.pax': '인원', 'body.hotel': '숙소', 'body.budget': '예산', 'body.extra': '요청',
     'body.bye': '가능한 일정과 견적을 부탁드립니다.',
-    'body.paxUnit': '총 {n}명', 'body.durFmt': '{n}박 {d}일', 'body.durN': '{n}박', 'body.durD': '{d}일'
+    'body.paxUnit': '총 {n}명', 'body.durFmt': '{n}박 {d}일', 'body.durN': '{n}박', 'body.durD': '{d}일',
+    'file.btn': '일정표·견적 파일 올리기', 'file.sub': '(PDF · 엑셀 · 워드 · 이미지 · TXT)',
+    'file.hint': '파일을 올리면 내용을 읽어 위 메모를 채우고 ✨ AI 자동 채우기를 바로 실행해요. 문의에는 파일 이름과 요약만 기록돼요.',
+    'file.reading': '파일을 읽는 중…', 'file.img.reading': '이미지에서 글자를 읽는 중…',
+    'file.done': '{n}자 추출 완료 — AI 자동 채우기를 시작합니다…', 'file.img.done': '이미지 글자 추출 완료 — AI 자동 채우기를 시작합니다…',
+    'file.big': '파일이 너무 커요({n}MB) — 20MB 이하 파일로 올려 주세요.',
+    'file.empty': '파일에서 글자를 찾지 못했어요 — 내용을 위 메모에 직접 적어 주세요.',
+    'file.pdfscan': 'PDF에서 글자를 찾지 못했어요 — 사진으로 스캔된 PDF일 수 있어요. 내용을 위 메모에 직접 적어 주세요.',
+    'file.doc': '구형 Word(.doc)는 바로 읽을 수 없어요 — .docx로 저장해 다시 올려 주세요.',
+    'file.hwp': '한글(HWP) 파일은 바로 읽을 수 없어요 — PDF나 .docx로 저장해 올려 주세요.',
+    'file.img.fail': '이미지에서 글자를 읽지 못했어요 — 내용을 위 메모에 직접 적어 주세요.',
+    'file.unsupported': '이 파일 형식은 자동으로 읽을 수 없어요 — PDF · Excel(.xlsx/.xls) · Word(.docx) · 텍스트(.txt/.csv) · 이미지를 올려 주세요.',
+    'file.libfail': '파일 읽기 도구를 불러오지 못했어요 — 인터넷 연결을 확인한 뒤 다시 시도해 주세요.',
+    'file.rm': '삭제', 'file.att': '첨부 파일', 'file.attSum': '첨부 요약', 'file.noText': '본문 미추출' 
   },
   en: {
     'close': 'Close',
@@ -4622,7 +4660,20 @@ var GAI_L = {
     'body.region': 'Destination', 'body.type': 'Event type', 'body.date': 'Departure', 'body.dur': 'Duration',
     'body.pax': 'People', 'body.hotel': 'Hotel', 'body.budget': 'Budget', 'body.extra': 'Requests',
     'body.bye': 'Please send a possible itinerary and quote.',
-    'body.paxUnit': '{n} people', 'body.durFmt': '{n} nights {d} days', 'body.durN': '{n} nights', 'body.durD': '{d} days'
+    'body.paxUnit': '{n} people', 'body.durFmt': '{n} nights {d} days', 'body.durN': '{n} nights', 'body.durD': '{d} days',
+    'file.btn': 'Upload itinerary / quote file', 'file.sub': '(PDF · Excel · Word · image · TXT)',
+    'file.hint': 'Upload a file and we read it to fill the memo above and run ✨ Fill with AI right away. The inquiry records only the file name and summary.',
+    'file.reading': 'Reading file…', 'file.img.reading': 'Reading text from the image…',
+    'file.done': 'Extracted {n} characters — starting ✨ Fill with AI…', 'file.img.done': 'Image text extracted — starting ✨ Fill with AI…',
+    'file.big': 'File is too large ({n}MB) — please upload a file up to 20MB.',
+    'file.empty': 'No text found in the file — please type the details in the memo above.',
+    'file.pdfscan': 'No text found in this PDF — it may be a scanned image. Please type the details in the memo above.',
+    'file.doc': 'Legacy Word (.doc) cannot be read directly — save it as .docx and upload again.',
+    'file.hwp': 'Hangul (HWP) files cannot be read directly — save as PDF or .docx and upload.',
+    'file.img.fail': 'Could not read text from the image — please type the details in the memo above.',
+    'file.unsupported': 'This file type cannot be read automatically — upload PDF · Excel(.xlsx/.xls) · Word(.docx) · text(.txt/.csv) · image.',
+    'file.libfail': 'Could not load the file reader — check your connection and try again.',
+    'file.rm': 'Remove', 'file.att': 'Attachment', 'file.attSum': 'Attachment summary', 'file.noText': 'no text'
   },
   ja: {
     'close': '閉じる',
@@ -4679,7 +4730,20 @@ var GAI_L = {
     'body.region': '行き先', 'body.type': '行事タイプ', 'body.date': '出発日', 'body.dur': '期間',
     'body.pax': '人数', 'body.hotel': '宿泊', 'body.budget': '予算', 'body.extra': 'ご要望',
     'body.bye': '可能な日程とお見積りをお願いします。',
-    'body.paxUnit': '計{n}名', 'body.durFmt': '{n}泊{d}日', 'body.durN': '{n}泊', 'body.durD': '{d}日'
+    'body.paxUnit': '計{n}名', 'body.durFmt': '{n}泊{d}日', 'body.durN': '{n}泊', 'body.durD': '{d}日',
+    'file.btn': '日程表・見積ファイルをアップロード', 'file.sub': '(PDF · Excel · Word · 画像 · TXT)',
+    'file.hint': 'ファイルをアップロードすると内容を読み取り、上のメモに入れて ✨ AI自動入力をすぐ実行します。お問い合わせにはファイル名と要約のみ記録されます。',
+    'file.reading': 'ファイルを読み込み中…', 'file.img.reading': '画像から文字を読み取り中…',
+    'file.done': '{n}文字を抽出 — AI自動入力を開始します…', 'file.img.done': '画像の文字を抽出 — AI自動入力を開始します…',
+    'file.big': 'ファイルが大きすぎます({n}MB) — 20MB以下のファイルをアップロードしてください。',
+    'file.empty': 'ファイルから文字が見つかりません — 上のメモに内容を入力してください。',
+    'file.pdfscan': 'PDFから文字が見つかりません — スキャン画像の可能性があります。上のメモに内容を入力してください。',
+    'file.doc': '旧形式のWord(.doc)は直接読み込めません — .docxで保存し直してアップロードしてください。',
+    'file.hwp': 'ハングル(HWP)ファイルは直接読み込めません — PDFまたは.docxで保存してアップロードしてください。',
+    'file.img.fail': '画像から文字を読み取れませんでした — 上のメモに内容を入力してください。',
+    'file.unsupported': 'この形式は自動で読み込めません — PDF · Excel(.xlsx/.xls) · Word(.docx) · テキスト(.txt/.csv) · 画像をアップロードしてください。',
+    'file.libfail': 'ファイル読み込みツールを読み込めませんでした — 通信状況を確認して再度お試しください。',
+    'file.rm': '削除', 'file.att': '添付ファイル', 'file.attSum': '添付要約', 'file.noText': '文字抽出不可'
   },
   zh: {
     'close': '关闭',
@@ -4736,7 +4800,20 @@ var GAI_L = {
     'body.region': '目的地', 'body.type': '活动类型', 'body.date': '出发日', 'body.dur': '期间',
     'body.pax': '人数', 'body.hotel': '住宿', 'body.budget': '预算', 'body.extra': '需求',
     'body.bye': '请告知可行的行程与报价。',
-    'body.paxUnit': '共{n}人', 'body.durFmt': '{n}晚{d}天', 'body.durN': '{n}晚', 'body.durD': '{d}天'
+    'body.paxUnit': '共{n}人', 'body.durFmt': '{n}晚{d}天', 'body.durN': '{n}晚', 'body.durD': '{d}天',
+    'file.btn': '上传行程表·报价文件', 'file.sub': '(PDF · Excel · Word · 图片 · TXT)',
+    'file.hint': '上传文件后会读取内容填入上方备注，并立即运行 ✨ AI 自动填写。咨询中只记录文件名和摘要。',
+    'file.reading': '正在读取文件…', 'file.img.reading': '正在识别图片中的文字…',
+    'file.done': '已提取 {n} 字 — 正在运行 AI 自动填写…', 'file.img.done': '图片文字提取完成 — 正在运行 AI 自动填写…',
+    'file.big': '文件太大({n}MB) — 请上传 20MB 以下的文件。',
+    'file.empty': '文件中没有找到文字 — 请在上方备注中直接填写。',
+    'file.pdfscan': 'PDF 中没有找到文字 — 可能是扫描图片。请在上方备注中直接填写。',
+    'file.doc': '旧版 Word(.doc) 无法直接读取 — 请另存为 .docx 后重新上传。',
+    'file.hwp': '韩文(HWP)文件无法直接读取 — 请另存为 PDF 或 .docx 后上传。',
+    'file.img.fail': '未能识别图片中的文字 — 请在上方备注中直接填写。',
+    'file.unsupported': '此文件格式无法自动读取 — 请上传 PDF · Excel(.xlsx/.xls) · Word(.docx) · 文本(.txt/.csv) · 图片。',
+    'file.libfail': '无法加载文件读取工具 — 请检查网络后重试。',
+    'file.rm': '删除', 'file.att': '附件', 'file.attSum': '附件摘要', 'file.noText': '未提取到文字'
   }
 };
 /* 지역 선택 — 국가/권역(대분류) → 세부지역. g 는 MTA_TAX 분류(상품 추천 매칭에 사용) */
@@ -4856,7 +4933,7 @@ var GAI_ALIAS = [
   ['여수', 'korea', 'yeosu'], ['강릉', 'korea', 'gangwon'], ['속초', 'korea', 'gangwon'], ['강원', 'korea', 'gangwon'], ['남해', 'korea', 'namhae'],
   ['인천', 'korea', 'incheon'], ['한옥마을', 'korea', 'other'], ['경복궁', 'korea', 'seoul'], ['국내', 'korea', '']
 ];
-var GAI_STATE = { busy: false, pick: '', dateFlex: false, dateText: '' };
+var GAI_STATE = { busy: false, pick: '', dateFlex: false, dateText: '', attach: [], autoMemo: '' };
 
 function gaiLang() {
   var l = '';
@@ -5037,7 +5114,8 @@ function gaiExtrasFromText(s) {
 }
 function gaiBudgetFromText(s) {
   s = String(s || '');
-  var m = s.match(/(?:1\s*인|인당|per\s*person)[^\d]{0,6}([\d,]+)\s*(만\s*원|만|원)?/i);
+  /* 「1인 1박 20,000엔」 같은 인원/박수 표현을 예산으로 잘못 읽지 않게, 숫자 뒤에 박·일·명·인·실·엔이 오면 제외 */
+  var m = s.match(/(?:1\s*인|인당|per\s*person)[^\d]{0,6}([\d,]+)\s*(만\s*원|만|원)?(?!\s*(?:박|일|명|인|실|개|회|식|엔))/i);
   if (!m) m = s.match(/예산[^\d]{0,8}([\d,]+)\s*(만\s*원|만|원)?/);
   if (!m) m = s.match(/([\d,]+)\s*만\s*원\s*(?:이내|내|정도|선|대|~|-)/);
   if (!m) return '';
@@ -5086,8 +5164,18 @@ function gaiExtractJson(txt) {
     try { return JSON.parse(body.replace(/,\s*([}\]])/g, '$1')); } catch (e2) { return null; }
   }
 }
-function gaiPrompt(memo) {
-  var m = String(memo || '').replace(/\s+/g, ' ').trim().slice(0, 300);
+function gaiPrompt(memo, fileMode) {
+  var m = String(memo || '').replace(/\s+/g, ' ').trim();
+  /* 파일에서 뽑은 글 — 워커가 메시지를 1,200자로 자르므로(MAX_CHARS) 안내문을 줄여 본문에 600자까지 싣는다 */
+  if (fileMode) {
+    m = m.slice(0, 600);
+    return '첨부 파일 글이다. JSON 하나로만 답해라.\n' +
+      '오늘 ' + todayISO() + ' (내년 ' + (Number(todayISO().slice(0, 4)) + 1) + ').\n' +
+      '내용: "' + m + '"\n' +
+      '형식: {"dest":"목적지 한국어(다낭)","country":"국가·권역 한국어(베트남, 제주)","group":"korea|japan|china|sea|taiwan|europe|america|oceania|russia_ca|africa|cruise|other","type":"workshop|incentive|golf|family|student|pilgrimage|corporate|other","pax":0,"date":"YYYY-MM-DD|null","dateText":"","nights":0,"days":0,"hotel":"3|4|5|resort|","budget":"","extras":["golf","bus","meeting","meal","noshop","guide","pickup","spa","show","ski","insurance"],"summary":"한 줄 요약"}\n' +
+      '규칙: 40명→pax=40, 3박4일→nights=3,days=4. 없으면 ""·0·null. 연도 없으면 가장 가까운 미래 날짜.';
+  }
+  m = m.slice(0, 400);
   return '단체 여행 문의 메모를 아래 JSON 하나로만 정리해라. 설명·마크다운·코드펜스 없이 JSON 객체만 출력.\n' +
     '오늘 날짜: ' + todayISO() + ' (' + todayISO().slice(0, 4) + '년 — 내년은 ' + (Number(todayISO().slice(0, 4)) + 1) + '년)\n' +
     '메모: "' + m + '"\n' +
@@ -5150,8 +5238,8 @@ function gaiNormalize(o, memo) {
   out.summary = String(o.summary || '').trim().slice(0, 120);
   return out;
 }
-function gaiAskAI(memo) {
-  var prompt = gaiPrompt(memo);
+function gaiAskAI(memo, fileMode) {
+  var prompt = gaiPrompt(memo, fileMode);
   return new Promise(function (resolve, reject) {
     var done = false;
     var t = setTimeout(function () { if (!done) { done = true; reject(new Error('timeout')); } }, 27000);
@@ -5301,6 +5389,7 @@ function gaiBuildMessage() {
   if (v.budget) L.push('1인 예산: ' + v.budget);
   if (v.extras.length) L.push('특별 요청: ' + v.extras.map(function (x) { return gaiK('x.' + x); }).join(', '));
   if (GAI_STATE.pick) { var p = findProduct(GAI_STATE.pick); if (p) L.push('관심 상품: ' + (p.ko || p.en || p.code) + ' (' + p.code + ')'); }
+  var attL = gaiAttachLines(); for (var al = 0; al < attL.length; al++) L.push(attL[al]);
   if (v.msg) { L.push('요청 내용:'); L.push(v.msg); }
   if (L.length <= 1 && !v.msg) return '';
   return L.join('\n');
@@ -5446,15 +5535,22 @@ function gaiRunAI() {
   var memo = ta ? String(ta.value || '').trim() : '';
   if (!memo) { gaiStatus(gaiT('ai.empty'), 'err'); if (ta) ta.focus(); return; }
   if (GAI_STATE.busy) return;
+  var fileMode = !!(GAI_STATE.autoMemo && memo === GAI_STATE.autoMemo);
   GAI_STATE.busy = true;
   var btn = $('#gaiGo');
   if (btn) { btn.disabled = true; btn.textContent = gaiT('ai.busy'); }
   gaiStatus(gaiT('ai.busy'), 'on');
-  gaiAskAI(memo).then(function (o) {
+  gaiAskAI(memo, fileMode).then(function (o) {
     gaiApply(o, 'ai');
     gaiStatus(gaiT('ai.done'), 'on');
   }).catch(function () {
-    var o = gaiLocalParse(memo);
+    /* AI가 실패하면 파일에서 뽑은 전체 글(앞 20,000자)로 내장 분석기를 돌린다 */
+    var fb = memo;
+    if (fileMode) {
+      var full = (GAI_STATE.attach || []).map(function (a) { return a.text || ''; }).join('\n').trim();
+      if (full) fb = full.slice(0, 20000);
+    }
+    var o = gaiLocalParse(fb);
     gaiApply(o, 'local');
     gaiStatus(gaiT('ai.fail'), 'err');
   }).then(function () {
@@ -5482,9 +5578,473 @@ function gaiSubmit(e) {
     '<div class="ok-box"><b>' + esc(gaiT('sent.t')) + '</b><p class="note" style="color:var(--ink2);margin-top:6px">' + esc(gaiT('sent.s')) + '</p></div>' +
     '<a class="btn btn-line btn-full" href="mailto:memberstour@kakao.com">' + esc(gaiT('sent.mail')) + '</a></div>');
 }
+/* ============================================================================
+   📎 단체·맞춤 문의 — 일정표·견적 파일 올리기 + 본문 추출 (2026-12-19)
+   · PDF(pdf.js) · Excel .xlsx/.xls(SheetJS) · Word .docx(mammoth) · 텍스트(.txt/.csv)
+     는 브라우저 안에서만 읽고 서버로 보내지 않습니다. 라이브러리는 파일을 올릴 때
+     vendor/ 에서 그때 불러옵니다.
+   · 이미지(JPG·PNG 등)는 1,280px JPEG로 줄여 genie-api /api/ocr 로 글자를 읽습니다.
+   · 뽑은 글은 핵심 줄 위주로 추려(digest) 위 메모(#gaiText)에 넣고 ✨ AI 자동 채우기를
+     바로 실행합니다. 문의(inquiries)에는 파일 이름·크기·추출 글자 수·요약만 기록됩니다.
+   ========================================================================== */
+var GAIF_LIB = {
+  pdf: 'vendor/pdf.min.js?v=20261219a',
+  pdfWorker: 'vendor/pdf.worker.min.js?v=20261219a',
+  xlsx: 'vendor/xlsx.full.min.js?v=20261219a',
+  mammoth: 'vendor/mammoth.browser.min.js?v=20261219a'
+};
+var GAIF_LIB_P = {};
+var GAIF_MAX = 20 * 1024 * 1024;   /* 20MB */
+var GAIF_BUDGET = 600;             /* AI 프롬프트에 싣는 파일 글자 수 (워커 1,200자 상한) */
+function gaifGuide(key) { var e = new Error(key); e.key = key; e.guide = true; return e; }
+function gaifLib(key) {
+  if (GAIF_LIB_P[key]) return GAIF_LIB_P[key];
+  GAIF_LIB_P[key] = new Promise(function (resolve, reject) {
+    var s = document.createElement('script');
+    s.src = GAIF_LIB[key]; s.async = true;
+    s.onload = function () { resolve(); };
+    s.onerror = function () { delete GAIF_LIB_P[key]; reject(gaifGuide('file.libfail')); };
+    document.head.appendChild(s);
+  });
+  return GAIF_LIB_P[key];
+}
+function gaifBuf(file) {
+  if (file && file.arrayBuffer) return file.arrayBuffer();
+  return new Promise(function (resolve, reject) {
+    var r = new FileReader();
+    r.onload = function () { resolve(r.result); };
+    r.onerror = function () { reject(r.error || new Error('read error')); };
+    r.readAsArrayBuffer(file);
+  });
+}
+function gaifDecode(buf) {
+  var u8 = buf instanceof Uint8Array ? buf : new Uint8Array(buf);
+  try {
+    if (u8.length >= 2 && u8[0] === 0xFF && u8[1] === 0xFE) return new TextDecoder('utf-16le').decode(u8);
+    if (u8.length >= 2 && u8[0] === 0xFE && u8[1] === 0xFF) return new TextDecoder('utf-16be').decode(u8);
+  } catch (e) { }
+  try { return new TextDecoder('utf-8', { fatal: true }).decode(u8).replace(/^\uFEFF/, ''); }
+  catch (e) {
+    try { return new TextDecoder('euc-kr').decode(u8); }
+    catch (e2) { return new TextDecoder('utf-8').decode(u8); }
+  }
+}
+
+/* ----- PDF: pdf.js 텍스트 항목을 y좌표로 줄 맞춤, 칸 사이가 넓으면 탭으로 ----- */
+function gaifPdfDayIncomplete(s) {
+  s = String(s || '').replace(/\s+/g, '');
+  if (!s) return false;
+  if (/^제$/.test(s)) return true;
+  if (/^제\d{1,2}$/.test(s)) return true;
+  if (/^\d{1,2}$/.test(s)) return true;
+  if (/^DAY$/i.test(s)) return true;
+  if (/^D[-_]?\d?$/i.test(s)) return true;
+  return false;
+}
+function gaifJoinFrag(a, b) {
+  a = String(a || ''); b = String(b || '');
+  if (!a) return b; if (!b) return a;
+  var cjk = /[가-힣\u3000-\u9fff]/;
+  if (cjk.test(a.slice(-1)) || cjk.test(b.charAt(0))) return a + b;
+  return a + ' ' + b;
+}
+function gaifPdfItemsToText(items) {
+  var rows = [];
+  (items || []).forEach(function (it) {
+    var str = it && it.str != null ? String(it.str) : '';
+    if (!str) return;
+    var tr = it.transform || [1, 0, 0, 1, 0, 0];
+    var x = Number(tr[4]) || 0, y = Number(tr[5]) || 0;
+    var h = Math.abs(Number(tr[3]) || Number(it.height) || 10) || 10;
+    var w = typeof it.width === 'number' ? it.width : (str.length * h * 0.55);
+    rows.push({ x: x, y: y, w: w, h: h, s: str });
+  });
+  if (!rows.length) return '';
+  rows.sort(function (a, b) { return (b.y - a.y) || (a.x - b.x); });
+  var lines = [], cur = null;
+  rows.forEach(function (r) {
+    var tol = Math.max(2.5, r.h * 0.45);
+    if (!cur || Math.abs(cur.y - r.y) > tol) { cur = { y: r.y, items: [r] }; lines.push(cur); }
+    else cur.items.push(r);
+  });
+  var table = lines.map(function (ln) {
+    ln.items.sort(function (a, b) { return a.x - b.x; });
+    var lineFs = 10;
+    ln.items.forEach(function (it) { if (it.s.replace(/\s/g, '') && it.h > lineFs) lineFs = it.h; });
+    var cells = [], cell = null, endX = null;
+    ln.items.forEach(function (it) {
+      if (!it.s.replace(/\s/g, '')) {
+        if (it.w >= lineFs * 1.2) { cell = null; endX = null; return; }
+        if (cell && it.w > 0) { cell.text += ' '; endX = it.x + it.w; }
+        return;
+      }
+      var gap = endX === null ? 0 : it.x - endX;
+      if (!cell || gap > lineFs * 0.8) { cell = { x: it.x, text: it.s }; cells.push(cell); }
+      else {
+        if (gap > lineFs * 0.12 && cell.text && !/\s$/.test(cell.text) && !/^\s/.test(it.s)) cell.text += ' ';
+        cell.text += it.s;
+      }
+      endX = it.x + (it.w || 0);
+    });
+    cells.forEach(function (c) { c.text = c.text.replace(/\s+/g, ' ').trim(); });
+    return { y: ln.y, cells: cells };
+  }).filter(function (r) { return r.cells.length; });
+  var out = [];
+  table.forEach(function (r) {
+    var cells = r.cells;
+    if (out.length && cells.length) {
+      var prev = out[out.length - 1];
+      var first = cells[0], pfirst = prev.cells[0];
+      var allAligned = true, idx = [];
+      for (var ci = 0; ci < cells.length; ci++) {
+        var ix = -1;
+        for (var k = 0; k < prev.cells.length; k++) if (Math.abs(prev.cells[k].x - cells[ci].x) < 16) { ix = k; break; }
+        idx.push(ix); if (ix < 0) allAligned = false;
+      }
+      var startsFirst = Math.abs(first.x - pfirst.x) < 16;
+      var cont = false;
+      if (prev.cells.length >= 2 && allAligned) {
+        if (!startsFirst) cont = true;
+        else if (gaifPdfDayIncomplete(pfirst.text) && first.text.replace(/\s/g, '').length <= 3) cont = true;
+      }
+      if (cont) {
+        cells.forEach(function (c, k) {
+          var t = prev.cells[idx[k]];
+          if (c.text && c.text !== t.text) t.text = gaifJoinFrag(t.text, c.text);
+        });
+        return;
+      }
+    }
+    out.push(r);
+  });
+  return out.map(function (r) { return r.cells.map(function (c) { return c.text; }).join('\t'); })
+    .filter(function (x) { return x.replace(/\s/g, '') !== ''; }).join('\n');
+}
+function gaifExtractPdf(buf, onProg) {
+  return gaifLib('pdf').then(function () {
+    var lib = window.pdfjsLib;
+    if (!lib || !lib.getDocument) throw gaifGuide('file.libfail');
+    if (!lib.__mmWorker) { try { lib.GlobalWorkerOptions.workerSrc = GAIF_LIB.pdfWorker; lib.__mmWorker = 1; } catch (e) { } }
+    return lib.getDocument({ data: new Uint8Array(buf), isEvalSupported: false, disableFontFace: true, useSystemFonts: true }).promise;
+  }).then(function (doc) {
+    var total = doc.numPages || 0, pages = Math.min(total, 50), out = [], chain = Promise.resolve();
+    for (var i = 1; i <= pages; i++) {
+      (function (pn) {
+        chain = chain.then(function () {
+          if (onProg) onProg(pn, pages);
+          return doc.getPage(pn);
+        }).then(function (page) {
+          return page.getTextContent({ normalizeWhitespace: false, disableCombineTextItems: false });
+        }).then(function (tc) { out.push(gaifPdfItemsToText(tc.items || [])); });
+      })(i);
+    }
+    return chain.then(function () { return { kind: 'PDF', text: out.join('\n'), pages: total, readPages: pages }; });
+  });
+}
+
+/* ----- Excel: 시트마다 행을 탭으로 이은 글줄로 ----- */
+function gaifSheetToText(wb) {
+  var X = window.XLSX, outs = [];
+  (wb.SheetNames || []).forEach(function (sn) {
+    var ws = wb.Sheets[sn]; if (!ws) return;
+    var rows = [];
+    try { rows = X.utils.sheet_to_json(ws, { header: 1, raw: false, defval: '', blankrows: false }); } catch (e) { rows = []; }
+    var lines = [];
+    (rows || []).forEach(function (row) {
+      var cells = (row || []).map(function (c) {
+        return String(c == null ? '' : c).replace(/\r?\n/g, ' / ').replace(/\t/g, ' ').replace(/\s+/g, ' ').trim();
+      });
+      while (cells.length && !cells[cells.length - 1]) cells.pop();
+      if (cells.some(function (c) { return !!c; })) lines.push(cells.join('\t'));
+    });
+    var t = lines.join('\n').trim();
+    if (t) outs.push(t);
+  });
+  return outs.join('\n\n');
+}
+function gaifExtractSheet(buf) {
+  return gaifLib('xlsx').then(function () {
+    var X = window.XLSX;
+    if (!X || !X.read) throw gaifGuide('file.libfail');
+    var wb = X.read(new Uint8Array(buf), { type: 'array' });
+    return { kind: 'Excel', text: gaifSheetToText(wb), sheets: wb.SheetNames || [] };
+  });
+}
+
+/* ----- Word .docx: mammoth HTML → 표는 탭 줄, 문단은 줄바꿈 ----- */
+function gaifHtmlToText(html) {
+  var doc = new DOMParser().parseFromString('<div id="__mm_docx">' + String(html || '') + '</div>', 'text/html');
+  var root = doc.getElementById('__mm_docx'), out = [];
+  function txt(el) { return String(el && el.textContent || '').replace(/\s+/g, ' ').trim(); }
+  function walk(el) {
+    if (!el) return;
+    var kids = el.children;
+    if (!kids || !kids.length) { var t = txt(el); if (t) out.push(t); return; }
+    for (var i = 0; i < kids.length; i++) {
+      var k = kids[i], tag = (k.tagName || '').toLowerCase();
+      if (tag === 'table') {
+        var trs = k.querySelectorAll('tr');
+        for (var r = 0; r < trs.length; r++) {
+          var tds = trs[r].querySelectorAll('th,td'), arr = [];
+          for (var c = 0; c < tds.length; c++) arr.push(txt(tds[c]));
+          if (arr.join('').replace(/\s/g, '')) out.push(arr.join('\t'));
+        }
+      } else if (tag === 'ul' || tag === 'ol') {
+        var lic = k.children;
+        for (var l = 0; l < lic.length; l++) {
+          var li = lic[l];
+          if ((li.tagName || '').toLowerCase() === 'li') { var lt = txt(li); if (lt) out.push('• ' + lt); }
+          else walk(li);
+        }
+      } else if (tag === 'p' || tag === 'h1' || tag === 'h2' || tag === 'h3' || tag === 'h4' || tag === 'h5' || tag === 'blockquote') {
+        var pt = txt(k); if (pt) out.push(pt);
+      } else if (tag === 'br') {
+        out.push('');
+      } else {
+        walk(k);
+      }
+    }
+  }
+  walk(root);
+  return out.join('\n');
+}
+function gaifExtractDocx(buf) {
+  return gaifLib('mammoth').then(function () {
+    if (!window.mammoth || !window.mammoth.convertToHtml) throw gaifGuide('file.libfail');
+    return window.mammoth.convertToHtml({ arrayBuffer: buf }).then(function (res) {
+      return { kind: 'Word', text: gaifHtmlToText(res.value || '') };
+    });
+  });
+}
+function gaifIsImage(file) {
+  var name = String(file && file.name || '');
+  var ext = (name.match(/\.([A-Za-z0-9]+)\s*$/) || [])[1]; ext = ext ? ext.toLowerCase() : '';
+  var mime = String(file && file.type || '').toLowerCase();
+  return mime.indexOf('image/') === 0 || /^(jpg|jpeg|png|gif|webp|bmp|heic|heif|tif|tiff)$/.test(ext);
+}
+function gaifExtractFile(file, onProg) {
+  var name = String(file && file.name || '');
+  var ext = (name.match(/\.([A-Za-z0-9]+)\s*$/) || [])[1]; ext = ext ? ext.toLowerCase() : '';
+  var mime = String(file && file.type || '').toLowerCase();
+  if (ext === 'txt' || ext === 'md' || ext === 'csv' || ext === 'tsv' || ext === 'json' || mime === 'text/plain' || mime === 'text/csv') {
+    return gaifBuf(file).then(function (buf) { return { kind: '텍스트', text: gaifDecode(buf) }; });
+  }
+  if (ext === 'pdf' || mime === 'application/pdf') {
+    return gaifBuf(file).then(function (buf) { return gaifExtractPdf(buf, onProg); });
+  }
+  if (ext === 'xlsx' || ext === 'xls' || ext === 'xlsm' || ext === 'xlsb' || ext === 'ods') return gaifBuf(file).then(gaifExtractSheet);
+  if (ext === 'docx') return gaifBuf(file).then(gaifExtractDocx);
+  if (ext === 'doc') return Promise.reject(gaifGuide('file.doc'));
+  if (ext === 'hwp' || ext === 'hwpx' || ext === 'owpml') return Promise.reject(gaifGuide('file.hwp'));
+  return Promise.reject(gaifGuide('file.unsupported'));
+}
+
+/* ----- 이미지: 1,280px JPEG로 줄여 genie-api /api/ocr(비전)로 글자 읽기 ----- */
+function gaifOcrLang() {
+  var l = String(gaiLang() || '').toLowerCase();
+  if (l.indexOf('zh') === 0) return 'zh';
+  var base = l.split('-')[0];
+  return ['ko', 'en', 'ja', 'zh', 'ru', 'es', 'vi'].indexOf(base) >= 0 ? base : 'en';
+}
+function gaifImageData(file) {
+  return new Promise(function (resolve, reject) {
+    var url = URL.createObjectURL(file);
+    var img = new Image();
+    var done = false;
+    var timer = setTimeout(function () { if (done) return; done = true; try { URL.revokeObjectURL(url); } catch (e) { } reject(new Error('timeout')); }, 15000);
+    img.onload = function () {
+      if (done) return; done = true; clearTimeout(timer);
+      try {
+        var W = img.naturalWidth || img.width, H = img.naturalHeight || img.height;
+        if (!W || !H) throw new Error('empty');
+        var maxW = 1280, sc = W > maxW ? maxW / W : 1;
+        var c = document.createElement('canvas');
+        c.width = Math.max(1, Math.round(W * sc)); c.height = Math.max(1, Math.round(H * sc));
+        var ctx = c.getContext('2d');
+        ctx.fillStyle = '#fff'; ctx.fillRect(0, 0, c.width, c.height);
+        ctx.drawImage(img, 0, 0, c.width, c.height);
+        var out = c.toDataURL('image/jpeg', 0.82);
+        if (out.length > 6.5 * 1024 * 1024) out = c.toDataURL('image/jpeg', 0.68);
+        resolve(out);
+      } catch (e) { reject(e); }
+      finally { try { URL.revokeObjectURL(url); } catch (e2) { } }
+    };
+    img.onerror = function () { if (done) return; done = true; clearTimeout(timer); try { URL.revokeObjectURL(url); } catch (e) { } reject(new Error('image error')); };
+    img.src = url;
+  });
+}
+function gaifExtractImage(file) {
+  return gaifImageData(file).then(function (dataUrl) {
+    return GW.req('/api/ocr', {
+      method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ image: dataUrl, mode: 'auto', lang: gaifOcrLang() })
+    }, 45000).then(function (d) {
+      var text = String((d && d.translation) || '').trim();
+      if (!text) throw gaifGuide('file.img.fail');
+      return { kind: '이미지', text: text };
+    });
+  }).catch(function (err) {
+    if (err && err.key) throw err;
+    throw gaifGuide('file.img.fail');
+  });
+}
+
+/* ----- 뽑은 글 → 핵심 줄 위주 digest (AI 프롬프트 600자 안에 조건이 들어가게) ----- */
+function gaifSize(n) {
+  n = Number(n) || 0;
+  if (n >= 1024 * 1024) return (Math.round(n / 1024 / 1024 * 10) / 10) + 'MB';
+  return Math.max(1, Math.round(n / 1024)) + 'KB';
+}
+function gaifCleanText(t) {
+  return String(t || '').replace(/\r/g, '').replace(/\u00a0/g, ' ').replace(/[ \t]+\n/g, '\n').replace(/\n{3,}/g, '\n\n').trim();
+}
+var GAIF_KW = [
+  [/(\d{1,3}(,\d{3})+|\d{4,})\s*(원|만원|KRW|USD)|예산|견적|가격|비용|금액|요금/i, 5],
+  [/(\d+)\s*(명|인\b|인원|분\b)/, 5],
+  [/출발|도착|일정|날짜|일시|기간|출국|귀국|\d{1,4}\s*년|\d{1,2}\s*월\s*\d{1,2}\s*일|\d{4}[.\-\/]\d{1,2}[.\-\/]\d{1,2}/, 4],
+  [/\d+\s*박|\d+\s*일/, 4],
+  [/호텔|숙소|숙박|성급|리조트|풀빌라|객실/, 3],
+  [/골프|차량|버스|가이드|회의|연회|스파|마사지|노쇼핑|쇼핑|보험|스키|공연|체험|식사|픽업|항공|포함|불포함/, 3],
+  [/워크숍|연수|인센티브|포상|가족|학생|수학여행|성지|순례|법인|단체|행사|모임|여행|투어/, 3],
+  [/요청|부탁|조건|문의|희망|필요|특이/, 2]
+];
+function gaifDigest(text, name, budget) {
+  var raw = String(text || '').replace(/\r/g, '').replace(/\u00a0/g, ' ');
+  var lines = raw.split('\n').map(function (l) { return l.replace(/\t+/g, ' · ').replace(/\s+/g, ' ').trim(); })
+    .filter(function (l) { return l.length >= 2; });
+  var seen = {}, uniq = [];
+  lines.forEach(function (l) { var k = l.slice(0, 60); if (seen[k]) return; seen[k] = 1; uniq.push(l); });
+  lines = uniq;
+  var head = ('📎 ' + String(name || '')).slice(0, 60);
+  var B = Math.max(120, budget || GAIF_BUDGET);
+  var remain = B - head.length - 1;
+  if (!lines.length) return head;
+  var alias = [];
+  try { (GAI_ALIAS || []).forEach(function (a) { if (a[0] && a[0].length >= 2) alias.push(a[0]); }); } catch (e) { }
+  var scored = lines.map(function (l, i) {
+    var s = 0;
+    for (var k = 0; k < GAIF_KW.length; k++) if (GAIF_KW[k][0].test(l)) s += GAIF_KW[k][1];
+    if (i < 3) s += 4;
+    if (s > 0) { for (var j = 0; j < alias.length; j++) { if (l.indexOf(alias[j]) >= 0) { s += 5; break; } } }
+    return { i: i, s: s, l: l };
+  });
+  var pick = [], used = 0;
+  scored.slice().sort(function (a, b) { return (b.s - a.s) || (a.i - b.i); }).forEach(function (x) {
+    if (x.s <= 0) return;
+    var t = x.l.length > 140 ? x.l.slice(0, 139) + '…' : x.l;
+    if (used + t.length + 1 > remain) return;
+    pick.push({ i: x.i, t: t }); used += t.length + 1;
+  });
+  if (!pick.length) {
+    for (var i = 0; i < lines.length && used < remain; i++) {
+      var t2 = lines[i].slice(0, 140);
+      if (used + t2.length + 1 > remain) break;
+      pick.push({ i: i, t: t2 }); used += t2.length + 1;
+    }
+  }
+  pick.sort(function (a, b) { return a.i - b.i; });
+  return head + '\n' + pick.map(function (x) { return x.t; }).join('\n');
+}
+function gaifSyncMemo() {
+  var ta = $('#gaiText'); if (!ta) return;
+  var list = (GAI_STATE.attach || []).filter(function (a) { return a.status === 'ok' && a.text; });
+  var per = list.length ? Math.max(180, Math.floor(GAIF_BUDGET / list.length)) : 0;
+  var parts = list.map(function (a) { return gaifDigest(a.text, a.name, per); });
+  list.forEach(function (a, i) {
+    a.digest = parts[i];
+    a.summary = parts[i].replace(/^📎[^\n]*\n?/, '').replace(/\s+/g, ' ').trim().slice(0, 160);
+  });
+  var fm = parts.join('\n');
+  var prev = GAI_STATE.autoMemo || '';
+  var cur = String(ta.value || '').trim();
+  var manual = '';
+  if (cur && cur !== prev) manual = prev && cur.indexOf(prev) >= 0 ? cur.replace(prev, '').trim() : cur;
+  var out = [fm, manual].filter(Boolean).join('\n').trim();
+  ta.value = out.slice(0, 1500);
+  try { ta.style.height = 'auto'; ta.style.height = Math.max(64, Math.min(240, ta.scrollHeight + 4)) + 'px'; } catch (e) { }
+  GAI_STATE.autoMemo = fm ? ta.value : '';
+}
+function gaifChipHTML(a) {
+  var bits = [gaifSize(a.size)];
+  if (a.status === 'reading') bits.push(a.image ? gaiT('file.img.reading') : gaiT('file.reading'));
+  else if (a.status === 'err') { if (a.kind) bits.push(a.kind); bits.push(gaiT('file.noText')); }
+  else {
+    if (a.kind) bits.push(a.kind);
+    if (a.chars) bits.push(a.chars.toLocaleString('ko-KR') + '자');
+  }
+  return '<span class="gai-fchip' + (a.status === 'err' ? ' err' : '') + '" data-gai-fid="' + esc(a.id) + '">' +
+    '<span class="gai-fn"><b>📄 ' + esc(a.name) + '</b><i>(' + esc(bits.join(' · ')) + ')</i></span>' +
+    '<button type="button" class="gai-fx" data-gai-frm="' + esc(a.id) + '" aria-label="' + esc(gaiT('file.rm')) + '" title="' + esc(gaiT('file.rm')) + '">✕</button></span>';
+}
+function gaifRender() {
+  var box = $('#gaiFiles'); if (!box) return;
+  var a = GAI_STATE.attach || [];
+  box.hidden = !a.length;
+  box.innerHTML = a.map(gaifChipHTML).join('');
+}
+function gaifAdd(file) {
+  if (!file) return;
+  var name = String(file.name || 'file');
+  var size = Number(file.size) || 0;
+  if (size > GAIF_MAX) {
+    var big = gaiT('file.big').replace('{n}', Math.round(size / 1024 / 1024 * 10) / 10);
+    gaiStatus(big, 'err'); toast(big); return;
+  }
+  var item = { id: 'f' + Date.now() + Math.floor(Math.random() * 1000), name: name, size: size, kind: '', chars: 0, text: '', digest: '', summary: '', status: 'reading', image: gaifIsImage(file), sig: name + '|' + size };
+  /* 같은 파일을 다시 올리면 기존 칩을 대체 */
+  GAI_STATE.attach = (GAI_STATE.attach || []).filter(function (x) { return x.sig !== item.sig; });
+  GAI_STATE.attach.push(item);
+  GAI_STATE.autoMemo = '';
+  gaifRender();
+  gaiStatus(gaiT(item.image ? 'file.img.reading' : 'file.reading'), 'on');
+  var job = item.image ? gaifExtractImage(file) : gaifExtractFile(file, function (pn, total) {
+    gaiStatus(gaiT('file.reading') + ' (' + pn + '/' + total + ')', 'on');
+  });
+  job.then(function (r) {
+    var text = gaifCleanText(r && r.text);
+    var compact = text.replace(/\s/g, '');
+    if (!text || compact.length < 10) {
+      if (r && r.kind === 'PDF' && r.pages) throw gaifGuide('file.pdfscan');
+      throw gaifGuide(r && r.kind === '이미지' ? 'file.img.fail' : 'file.empty');
+    }
+    item.kind = r.kind || '';
+    item.chars = compact.length;
+    item.text = text.slice(0, 20000);
+    item.status = 'ok';
+    gaifSyncMemo();
+    gaifRender();
+    var st = item.kind === '이미지' ? gaiT('file.img.done') : gaiT('file.done').replace('{n}', compact.length.toLocaleString('ko-KR'));
+    gaiStatus(st, 'on');
+    setTimeout(function () { try { gaiRunAI(); } catch (e) { } }, 60);
+  }).catch(function (err) {
+    item.status = 'err';
+    if (err && err.key === 'file.doc') item.kind = 'Word(.doc)';
+    else if (err && err.key === 'file.hwp') item.kind = 'HWP';
+    gaifRender();
+    var msg = (err && err.key) ? gaiT(err.key) : ((err && err.message) || String(err));
+    gaiStatus(msg, 'err'); toast(msg);
+  });
+}
+/* 문의 저장용 — 파일 이름·크기·추출 글자 수와 요약 한 줄 (항목: 값 줄) */
+function gaiAttachLines() {
+  var a = GAI_STATE.attach || [];
+  if (!a.length) return [];
+  var fl = a.map(function (x) {
+    var bits = [gaifSize(x.size)];
+    if (x.kind) bits.push(x.kind);
+    if (x.status === 'ok' && x.chars) bits.push('본문 ' + x.chars.toLocaleString('ko-KR') + '자 추출');
+    else bits.push(gaiK('file.noText'));
+    return x.name + ' (' + bits.join(' · ') + ')';
+  });
+  var out = [gaiK('file.att') + ': ' + fl.join(', ')];
+  var sum = a.filter(function (x) { return x.status === 'ok' && x.summary; }).map(function (x) { return x.summary; }).join(' / ');
+  if (sum) out.push(gaiK('file.attSum') + ': ' + sum.slice(0, 300));
+  return out;
+}
+
 function gaiBind() {
   var form = $('#inqForm'); if (!form) return;
-  GAI_STATE = { busy: false, pick: '', dateFlex: false, dateText: '' };
+  GAI_STATE = { busy: false, pick: '', dateFlex: false, dateText: '', attach: [], autoMemo: '' };
   var rSel = $('#gaiRegion');
   if (rSel) rSel.addEventListener('change', function () { gaiFillSubs(''); gaiRefreshRecs(); });
   var sSel = $('#gaiSub');
@@ -5519,7 +6079,25 @@ function gaiBind() {
     if (!b) return;
     var ta = $('#gaiText');
     if (ta) { ta.value = b.getAttribute('data-gai-ex') || ''; ta.focus(); }
+    GAI_STATE.autoMemo = '';
     gaiStatus('', '');
+  });
+  /* 📎 일정표·견적 파일 올리기 (2026-12-19) */
+  var taBox = $('#gaiText');
+  if (taBox) taBox.addEventListener('input', function () { GAI_STATE.autoMemo = ''; });
+  var fIn = $('#gaiFile');
+  if (fIn) fIn.addEventListener('change', function (e) {
+    var f = e.target.files && e.target.files[0];
+    e.target.value = '';
+    if (f) gaifAdd(f);
+  });
+  var fChips = $('#gaiFiles');
+  if (fChips) fChips.addEventListener('click', function (e) {
+    var b = e.target && e.target.closest ? e.target.closest('[data-gai-frm]') : null;
+    if (!b) return;
+    var id = b.getAttribute('data-gai-frm');
+    GAI_STATE.attach = (GAI_STATE.attach || []).filter(function (x) { return x.id !== id; });
+    gaifSyncMemo(); gaifRender();
   });
   var go = $('#gaiGo');
   if (go) go.addEventListener('click', gaiRunAI);
@@ -5541,8 +6119,14 @@ function openGroupInquiry() {
     '<p class="note" style="margin-top:2px">' + esc(gaiT('notice')) + '</p>' +
     '<div class="gai" id="gaiBox">' +
       '<div class="gai-hd"><span class="gai-ic" aria-hidden="true">✨</span><span class="gai-ht"><b>' + esc(gaiT('ai.title')) + '</b><small>' + esc(gaiT('ai.sub')) + '</small></span></div>' +
-      '<textarea class="gai-ta" id="gaiText" rows="2" maxlength="500" placeholder="' + esc(gaiT('ai.ph')) + '" aria-label="' + esc(gaiT('ai.title')) + '"></textarea>' +
+      '<textarea class="gai-ta" id="gaiText" rows="2" maxlength="1500" placeholder="' + esc(gaiT('ai.ph')) + '" aria-label="' + esc(gaiT('ai.title')) + '"></textarea>' +
       '<div class="gai-ex" id="gaiEx">' + ex + '</div>' +
+      '<div class="gai-file">' +
+        '<label class="gai-file-btn" for="gaiFile"><span class="gai-fic" aria-hidden="true">📎</span><span class="gai-file-tx"><b>' + esc(gaiT('file.btn')) + '</b><small>' + esc(gaiT('file.sub')) + '</small></span></label>' +
+        '<input id="gaiFile" type="file" accept=".pdf,.xlsx,.xls,.docx,.txt,.csv,image/*" hidden>' +
+        '<div class="gai-files" id="gaiFiles" hidden></div>' +
+        '<p class="gai-file-hint">' + esc(gaiT('file.hint')) + '</p>' +
+      '</div>' +
       '<div class="gai-row"><button type="button" class="gai-go" id="gaiGo">' + esc(gaiT('ai.go')) + '</button><span class="gai-st" id="gaiStatus" role="status" aria-live="polite"></span></div>' +
       '<div class="gai-out" id="gaiOut" hidden></div>' +
       '<div class="gai-recs" id="gaiRecs" hidden></div>' +

@@ -42,6 +42,12 @@
    · 북유럽 NEALL · 튀르키예 TRALL · 미국 USALL · 캐나다 CAALL · 호주 AUALL
    · 뉴질랜드 NZALL · 러시아 RUALL · 중앙아시아 CENALL · 이집트 EGALL
    · 모로코 MAALL · 케냐·탄자니아 KEALL
+   ---- 나라별 전국일주 20종 (2026-12-18 두 번째 묶음) ----------------------------
+   · 일본 JPALL · 대만 TWALL · 태국 THALL · 필리핀 PHALL · 인도네시아 IDALL
+   · 말레이시아·싱가포르 MYALL · 서유럽 EUALL · 이베리아 ESALL · 동유럽·발칸 EEALL
+   · 북유럽 NEALL · 튀르키예 TRALL · 미국 USALL · 캐나다 CAALL · 호주 AUALL
+   · 뉴질랜드 NZALL · 러시아 RUALL · 중앙아시아 CENALL · 이집트 EGALL
+   · 모로코 MAALL · 케냐·탄자니아 KEALL
    · 상품가 null(파트너 입력 예정) · 4~5성급 호텔 2인 1실 · 1인 룸조인 가능 · 전담 인솔자 동행
    · 상세일정·호텔·식사·포함 4탭 자료는 mm-detail-data.js (상품 코드로 연결)
    · 세부지역 — silkroad(실크로드·서북) · china_all(중국 전국일주) · vietnam_all(베트남 종단)
@@ -743,7 +749,7 @@ window.MM_GRT = [
    "호텔 8박 + 온천 료칸 1박 (2인 1실 트윈 · 조식 포함) — 도쿄 2박 · 하코네 1박 · 교토 2박 · 오사카 1박 · 히로시마 1박 · 벳푸 1박 · 후쿠오카 1박",
    "1인 룸조인 가능 — 같은 성별 여행자와 2인실을 함께 사용, 룸조인이 어려우면 1인실(싱글차지)로 안내",
    "전담 인솔자 전 일정 동행 + 현지 가이드 · 전용차량(공항·역·관광지 송영 포함)",
-   "일정표 기재 식사 (조식 8 · 중식 7 · 석식 9) — 스시·덴푸라 · 하코네 소바 · 교토 가이세키 · 오사카 오코노미야키 · 히로시마 카키 · 벳푸 료칸 가이세키 · 하카타 라멘",
+   "일정표 기재 식사 (조식 9 · 중식 10 · 석식 9) — 스시·덴푸라 · 하코네 소바 · 교토 가이세키 · 오사카 오코노미야키 · 히로시마 카키 · 벳푸 료칸 가이세키 · 하카타 라멘",
    "관광지 입장료 — 스카이트리 전망대 · 아사쿠사 센소지 · 하코네 로프웨이·유람선 · 후시미 이나리 · 기요미즈데라 · 금각사 · 나라 도다이지 · 오사카성 · 히메지성 · 히로시마 평화기념관 · 미야지마 페리·이쓰쿠시마 신사 · 유후인 · 벳푸 지옥온천",
    "노쇼핑 · 노옵션 — 쇼핑센터·강제 옵션 없음, 현지 가이드·기사 팁 포함",
    "여행자보험 (국내 원 보험 기준) · 24시간 긴급 연락"
@@ -754,7 +760,7 @@ window.MM_GRT = [
    "Eight hotel nights plus one onsen ryokan night in twin rooms with breakfast — Tokyo 2, Hakone 1, Kyoto 2, Osaka 1, Hiroshima 1, Beppu 1, Fukuoka 1",
    "Single room share available — solo guests share a twin with a same-gender traveller, otherwise a single room with supplement",
    "A dedicated Korean-speaking tour leader throughout with a local guide and private vehicles for airport, station and sight transfers",
-   "Meals as listed (8 breakfasts, 7 lunches, 9 dinners) — sushi and tempura, Hakone soba, Kyoto kaiseki, Osaka okonomiyaki, Hiroshima oysters, Beppu ryokan kaiseki, Hakata ramen",
+   "Meals as listed (9 breakfasts, 10 lunches, 9 dinners) — sushi and tempura, Hakone soba, Kyoto kaiseki, Osaka okonomiyaki, Hiroshima oysters, Beppu ryokan kaiseki, Hakata ramen",
    "Admissions — Skytree deck, Senso-ji, Hakone ropeway and lake boat, Fushimi Inari, Kiyomizu-dera, Kinkaku-ji, Todai-ji, Osaka Castle, Himeji Castle, Hiroshima Peace Museum, Miyajima ferry and Itsukushima shrine, Yufuin, Beppu jigoku",
    "No shopping stops and no optional-extras pressure; local guide and driver tips included",
    "Travel insurance (Korean policy basis) and a 24-hour emergency line"
@@ -852,7 +858,7 @@ window.MM_GRT = [
    "호텔 6박 (2인 1실 트윈 · 조식 포함) — 타이베이 2박 · 화롄 1박 · 가오슝 2박 · 선일월담 0박(당일) · 타이베이 1박",
    "1인 룸조인 가능 — 같은 성별 여행자와 2인실을 함께 사용, 룸조인이 어려우면 1인실(싱글차지)로 안내",
    "전담 인솔자 전 일정 동행 + 현지 가이드 · 전용차량(공항·호텔·관광지 송영 포함)",
-   "일정표 기재 식사 (조식 6 · 중식 6 · 석식 6) — 타이베이 우육면 · 지우펀 위안환 · 화롄 해산물 · 가오슝 탄자이면 · 타이난 관차이반 · 선일월담 샤오루",
+   "일정표 기재 식사 (조식 6 · 중식 7 · 석식 6) — 타이베이 우육면 · 지우펀 위안환 · 화롄 해산물 · 가오슝 탄자이면 · 타이난 관차이반 · 선일월담 샤오루",
    "관광지 입장료 — 타이베이101 전망대 · 국립고궁박물원 · 예류 지질공원 · 타로코 협곡(셔틀) · 치진 페리 · 안핑 고보 · 선일월담 유람선",
    "노쇼핑 · 노옵션 — 쇼핑센터·강제 옵션 없음, 가이드·기사 팁 포함",
    "여행자보험 (국내 원 보험 기준) · 24시간 긴급 연락"
@@ -863,7 +869,7 @@ window.MM_GRT = [
    "Six hotel nights in twin rooms with breakfast — Taipei 2, Hualien 1, Kaohsiung 2, Taipei 1",
    "Single room share available — solo guests share a twin with a same-gender traveller, otherwise a single room with supplement",
    "A dedicated Korean-speaking tour leader throughout with a local guide and private vehicles",
-   "Meals as listed (6 breakfasts, 6 lunches, 6 dinners) — Taipei beef noodles, Jiufen taro balls, Hualien seafood, Kaohsiung danzai noodles, Tainan guancai ban, Sun Moon Lake tea eggs",
+   "Meals as listed (6 breakfasts, 7 lunches, 6 dinners) — Taipei beef noodles, Jiufen taro balls, Hualien seafood, Kaohsiung danzai noodles, Tainan guancai ban, Sun Moon Lake tea eggs",
    "Admissions — Taipei 101 deck, National Palace Museum, Yehliu geopark, Taroko shuttle, Cijin ferry, Anping Fort, Sun Moon Lake boat",
    "No shopping stops and no optional-extras pressure; guide and driver tips included",
    "Travel insurance (Korean policy basis) and a 24-hour emergency line"
@@ -963,7 +969,7 @@ window.MM_GRT = [
    "호텔 7박 (2인 1실 트윈 · 조식 포함) — 방콕 2박 · 치앙마이 2박 · 치앙라이 1박 · 푸켓 2박",
    "1인 룸조인 가능 — 같은 성별 여행자와 2인실을 함께 사용, 룸조인이 어려우면 1인실(싱글차지)로 안내",
    "전담 인솔자 전 일정 동행 + 현지 가이드 · 전용차량(공항·호텔·관광지 송영 포함)",
-   "일정표 기재 식사 (조식 7 · 중식 7 · 석식 7) — 방콕 팟타이 · 아유타야 똠얌꿍 · 치앙마이 카오소이 · 치앙라이 북부식 · 푸켓 해산물",
+   "일정표 기재 식사 (조식 7 · 중식 8 · 석식 7) — 방콕 팟타이 · 아유타야 똠얌꿍 · 치앙마이 카오소이 · 치앙라이 북부식 · 푸켓 해산물",
    "관광지 입장료 — 방콕 왕궁·왓포·왓아룬 · 짜오프라야 유람선 · 아유타야 유적 · 도이수텝 · 백색사원 · 청색사원 · 골든트라이앵글 · 피피섬 스피드보트·국립공원 입장료",
    "노쇼핑 · 노옵션 — 쇼핑센터·강제 옵션 없음, 가이드·기사 팁 포함",
    "여행자보험 (국내 원 보험 기준) · 24시간 긴급 연락"
@@ -974,7 +980,7 @@ window.MM_GRT = [
    "Seven hotel nights in twin rooms with breakfast — Bangkok 2, Chiang Mai 2, Chiang Rai 1, Phuket 2",
    "Single room share available — solo guests share a twin with a same-gender traveller, otherwise a single room with supplement",
    "A dedicated Korean-speaking tour leader throughout with a local guide and private vehicles",
-   "Meals as listed (7 breakfasts, 7 lunches, 7 dinners) — Bangkok pad thai, Ayutthaya tom yum, Chiang Mai khao soi, northern dishes in Chiang Rai, Phuket seafood",
+   "Meals as listed (7 breakfasts, 8 lunches, 7 dinners) — Bangkok pad thai, Ayutthaya tom yum, Chiang Mai khao soi, northern dishes in Chiang Rai, Phuket seafood",
    "Admissions — Grand Palace, Wat Pho, Wat Arun, Chao Phraya cruise, Ayutthaya ruins, Doi Suthep, White Temple, Blue Temple, Golden Triangle, Phi Phi speedboat and national park fees",
    "No shopping stops and no optional-extras pressure; guide and driver tips included",
    "Travel insurance (Korean policy basis) and a 24-hour emergency line"
@@ -1075,7 +1081,7 @@ window.MM_GRT = [
    "리조트 7박 (2인 1실 트윈 · 조식 포함) — 마닐라 1박 · 보홀 2박 · 세부 2박 · 엘니도 2박",
    "1인 룸조인 가능 — 같은 성별 여행자와 2인실을 함께 사용, 룸조인이 어려우면 1인실(싱글차지)로 안내",
    "전담 인솔자 전 일정 동행 + 현지 가이드 · 전용차량·보트(공항·항구·관광지 송영 포함)",
-   "일정표 기재 식사 (조식 7 · 중식 7 · 석식 7) — 마닐라 시니강 · 보홀 로복강 뷔페 · 세부 레쏘(돼지구이) · 엘니도 해산물",
+   "일정표 기재 식사 (조식 7 · 중식 8 · 석식 7) — 마닐라 시니강 · 보홀 로복강 뷔페 · 세부 레쏘(돼지구이) · 엘니도 해산물",
    "관광지 입장료 및 투어 — 인트라무로스·산티아고 요새 · 초콜릿힐 · 안경원숭이 보호구역 · 로복강 유람선 · 발리카삭 호핑 · 엘니도 A/C 코스 호핑(라군·시크릿비치) · 환경보전료",
    "노쇼핑 · 노옵션 — 쇼핑센터·강제 옵션 없음, 가이드·보트 승무원 팁 포함",
    "여행자보험 (국내 원 보험 기준) · 24시간 긴급 연락"
@@ -1087,7 +1093,7 @@ window.MM_GRT = [
    "Seven resort nights in twin rooms with breakfast — Manila 1, Bohol 2, Cebu 2, El Nido 2",
    "Single room share available — solo guests share a twin with a same-gender traveller, otherwise a single room with supplement",
    "A dedicated Korean-speaking tour leader throughout with local guides, private vans and boats",
-   "Meals as listed (7 breakfasts, 7 lunches, 7 dinners) — Manila sinigang, Loboc river buffet, Cebu lechon, El Nido seafood",
+   "Meals as listed (7 breakfasts, 8 lunches, 7 dinners) — Manila sinigang, Loboc river buffet, Cebu lechon, El Nido seafood",
    "Admissions and tours — Intramuros and Fort Santiago, Chocolate Hills, tarsier sanctuary, Loboc cruise, Balicasag hopping, El Nido tour A/C (lagoons, Secret Beach), environmental fees",
    "No shopping stops and no optional-extras pressure; guide and boat crew tips included",
    "Travel insurance (Korean policy basis) and a 24-hour emergency line"
@@ -1190,7 +1196,7 @@ window.MM_GRT = [
    "호텔·리조트 8박 (2인 1실 트윈 · 조식 포함) — 자카르타 1박 · 족자 2박 · 발리 4박 · 롬복 1박(당일 왕복 시 발리 5박)",
    "1인 룸조인 가능 — 같은 성별 여행자와 2인실을 함께 사용, 룸조인이 어려우면 1인실(싱글차지)로 안내",
    "전담 인솔자 전 일정 동행 + 현지 가이드 · 전용차량(공항·호텔·관광지 송영 포함)",
-   "일정표 기재 식사 (조식 8 · 중식 7 · 석식 8) — 자카르타 나시고렝 · 족자 구데 · 발리 베벡 베투투 · 롬복 아얌 타리왕",
+   "일정표 기재 식사 (조식 8 · 중식 9 · 석식 8) — 자카르타 나시고렝 · 족자 구데 · 발리 베벡 베투투 · 롬복 아얌 타리왕",
    "관광지 입장료 — 모나스 · 코타투아 · 보로부두르(일출) · 프람바난 · 므라피 지프 · 우붓 원숭이숲·따나롯 · 울루와투 · 길리 섬 보트·스노클링",
    "노쇼핑 · 노옵션 — 쇼핑센터·강제 옵션 없음, 가이드·기사 팁 포함",
    "여행자보험 (국내 원 보험 기준) · 24시간 긴급 연락"
@@ -1202,7 +1208,7 @@ window.MM_GRT = [
    "Eight hotel and resort nights in twin rooms with breakfast — Jakarta 1, Yogyakarta 2, Bali 4, Lombok 1 (Bali 5 if Lombok is a day trip)",
    "Single room share available — solo guests share a twin with a same-gender traveller, otherwise a single room with supplement",
    "A dedicated Korean-speaking tour leader throughout with local guides and private vehicles",
-   "Meals as listed (8 breakfasts, 7 lunches, 8 dinners) — Jakarta nasi goreng, Yogyakarta gudeg, Bali bebek betutu, Lombok ayam taliwang",
+   "Meals as listed (8 breakfasts, 9 lunches, 8 dinners) — Jakarta nasi goreng, Yogyakarta gudeg, Bali bebek betutu, Lombok ayam taliwang",
    "Admissions — Monas, Kota Tua, Borobudur sunrise, Prambanan, Merapi jeep, Ubud monkey forest and Tanah Lot, Uluwatu, Gili boat and snorkelling",
    "No shopping stops and no optional-extras pressure; guide and driver tips included",
    "Travel insurance (Korean policy basis) and a 24-hour emergency line"
@@ -1300,7 +1306,7 @@ window.MM_GRT = [
    "호텔 6박 (2인 1실 트윈 · 조식 포함) — 쿠알라룸푸르 2박 · 페낭 2박 · 싱가포르 2박",
    "1인 룸조인 가능 — 같은 성별 여행자와 2인실을 함께 사용, 룸조인이 어려우면 1인실(싱글차지)로 안내",
    "전담 인솔자 전 일정 동행 + 현지 가이드 · 전용차량(공항·역·관광지 송영 포함)",
-   "일정표 기재 식사 (조식 6 · 중식 6 · 석식 6) — KL 나시르막 · 말라카 치킨라이스볼 · 페낭 아싹아싹·차퀘티오 · 싱가포르 칠리크랩",
+   "일정표 기재 식사 (조식 6 · 중식 7 · 석식 7) — KL 나시르막 · 말라카 치킨라이스볼 · 페낭 아싹아싹·차퀘티오 · 싱가포르 칠리크랩",
    "관광지 입장료 — 페트로나스 전망대 · 바투 동굴 · 말라카 유적 · 페낭 힐 케이블카 · 극락사 · 마리나베이 샌즈 스카이파크 · 가든스 바이 더 베이 · 센토사",
    "노쇼핑 · 노옵션 — 쇼핑센터·강제 옵션 없음, 가이드·기사 팁 포함",
    "여행자보험 (국내 원 보험 기준) · 24시간 긴급 연락"
@@ -1311,7 +1317,7 @@ window.MM_GRT = [
    "Six hotel nights in twin rooms with breakfast — Kuala Lumpur 2, Penang 2, Singapore 2",
    "Single room share available — solo guests share a twin with a same-gender traveller, otherwise a single room with supplement",
    "A dedicated Korean-speaking tour leader throughout with local guides and private vehicles",
-   "Meals as listed (6 breakfasts, 6 lunches, 6 dinners) — KL nasi lemak, Malacca chicken rice balls, Penang assam laksa and char kway teow, Singapore chilli crab",
+   "Meals as listed (6 breakfasts, 7 lunches, 7 dinners) — KL nasi lemak, Malacca chicken rice balls, Penang assam laksa and char kway teow, Singapore chilli crab",
    "Admissions — Petronas skybridge, Batu Caves, Malacca heritage sites, Penang Hill funicular, Kek Lok Si, Marina Bay Sands SkyPark, Gardens by the Bay, Sentosa",
    "No shopping stops and no optional-extras pressure; guide and driver tips included",
    "Travel insurance (Korean policy basis) and a 24-hour emergency line"
@@ -1419,7 +1425,7 @@ window.MM_GRT = [
    "호텔 11박 (2인 1실 트윈 · 조식 포함) — 파리 3박 · 니스 2박 · 루체른 1박 · 인터라켄 2박 · 베네치아 1박 · 피렌체 1박 · 로마 2박",
    "1인 룸조인 가능 — 같은 성별 여행자와 2인실을 함께 사용, 룸조인이 어려우면 1인실(싱글차지)로 안내",
    "전담 인솔자 전 일정 동행 + 도시별 현지 가이드 · 전용차량(공항·역·호텔 송영 포함)",
-   "일정표 기재 식사 (조식 11 · 중식 9 · 석식 10) — 파리 프렌치 코스 · 니스 부야베스 · 스위스 퐁뒤 · 베네치아 해산물 · 피렌체 비스테카 · 로마 카르보나라",
+   "일정표 기재 식사 (조식 11 · 중식 12 · 석식 12) — 파리 프렌치 코스 · 니스 부야베스 · 스위스 퐁뒤 · 베네치아 해산물 · 피렌체 비스테카 · 로마 카르보나라",
    "관광지 입장료 — 루브르 · 베르사유 · 센강 유람선 · 에펠탑 전망대 · 모나코 왕궁 · 융프라우요흐(산악열차) · 베네치아 곤돌라 · 산마르코 대성당 · 피렌체 두오모·아카데미아(다비드) · 콜로세움 · 바티칸 박물관·시스티나",
    "노쇼핑 · 노옵션 — 쇼핑센터·강제 옵션 없음, 가이드·기사 팁 포함",
    "여행자보험 (해외여행자보험 · 최대 3억 원 보장) · 24시간 긴급 연락"
@@ -1430,7 +1436,7 @@ window.MM_GRT = [
    "Eleven hotel nights in twin rooms with breakfast — Paris 3, Nice 2, Lucerne 1, Interlaken 2, Venice 1, Florence 1, Rome 2",
    "Single room share available — solo guests share a twin with a same-gender traveller, otherwise a single room with supplement",
    "A dedicated Korean-speaking tour leader throughout with city guides and private vehicles for transfers",
-   "Meals as listed (11 breakfasts, 9 lunches, 10 dinners) — Parisian course, Niçoise bouillabaisse, Swiss fondue, Venetian seafood, Florentine bistecca, Roman carbonara",
+   "Meals as listed (11 breakfasts, 12 lunches, 12 dinners) — Parisian course, Niçoise bouillabaisse, Swiss fondue, Venetian seafood, Florentine bistecca, Roman carbonara",
    "Admissions — Louvre, Versailles, Seine cruise, Eiffel deck, Monaco palace, Jungfraujoch mountain railway, Venice gondola, St Mark’s, Florence Duomo and Accademia, Colosseum, Vatican Museums and Sistine Chapel",
    "No shopping stops and no optional-extras pressure; guide and driver tips included",
    "Travel insurance (up to KRW 300 million cover) and a 24-hour emergency line"
@@ -1534,7 +1540,7 @@ window.MM_GRT = [
    "호텔 9박 (2인 1실 트윈 · 조식 포함) — 리스본 2박 · 포르투 2박 · 세비야 1박 · 그라나다 2박 · 마드리드 1박 · 바르셀로나 1박",
    "1인 룸조인 가능 — 같은 성별 여행자와 2인실을 함께 사용, 룸조인이 어려우면 1인실(싱글차지)로 안내",
    "전담 인솔자 전 일정 동행 + 도시별 현지 가이드 · 전용차량(공항·역·호텔 송영 포함)",
-   "일정표 기재 식사 (조식 9 · 중식 8 · 석식 9) — 리스본 바칼라우 · 포르투 프란세지냐 · 세비야 타파스 · 그라나다 가스파초 · 마드리드 코시도 · 바르셀로나 파에야",
+   "일정표 기재 식사 (조식 9 · 중식 10 · 석식 10) — 리스본 바칼라우 · 포르투 프란세지냐 · 세비야 타파스 · 그라나다 가스파초 · 마드리드 코시도 · 바르셀로나 파에야",
    "관광지 입장료 — 벨렝탑·제로니무스 수도원 · 페나 궁전 · 포르투 와이너리 · 세비야 알카사르 · 알함브라(나스리 궁전) · 프라도 미술관 · 사그라다 파밀리아 · 구엘 공원",
    "노쇼핑 · 노옵션 — 쇼핑센터·강제 옵션 없음, 가이드·기사 팁 포함",
    "여행자보험 (해외여행자보험 · 최대 3억 원 보장) · 24시간 긴급 연락"
@@ -1545,7 +1551,7 @@ window.MM_GRT = [
    "Nine hotel nights in twin rooms with breakfast — Lisbon 2, Porto 2, Seville 1, Granada 2, Madrid 1, Barcelona 1",
    "Single room share available — solo guests share a twin with a same-gender traveller, otherwise a single room with supplement",
    "A dedicated Korean-speaking tour leader throughout with city guides and private vehicles",
-   "Meals as listed (9 breakfasts, 8 lunches, 9 dinners) — Lisbon bacalhau, Porto francesinha, Seville tapas, Granada gazpacho, Madrid cocido, Barcelona paella",
+   "Meals as listed (9 breakfasts, 10 lunches, 10 dinners) — Lisbon bacalhau, Porto francesinha, Seville tapas, Granada gazpacho, Madrid cocido, Barcelona paella",
    "Admissions — Belém Tower and Jerónimos, Pena Palace, a Porto wine cellar, Seville Alcázar, the Alhambra’s Nasrid palaces, the Prado, Sagrada Família, Park Güell",
    "No shopping stops and no optional-extras pressure; guide and driver tips included",
    "Travel insurance (up to KRW 300 million cover) and a 24-hour emergency line"
@@ -1651,7 +1657,7 @@ window.MM_GRT = [
    "호텔 10박 (2인 1실 트윈 · 조식 포함) — 프라하 2박 · 빈 2박 · 부다페스트 2박 · 자그레브 1박 · 플리트비체 1박 · 두브로브니크 2박",
    "1인 룸조인 가능 — 같은 성별 여행자와 2인실을 함께 사용, 룸조인이 어려우면 1인실(싱글차지)로 안내",
    "전담 인솔자 전 일정 동행 + 현지 가이드 · 전용차량(공항·역·호텔 송영 포함)",
-   "일정표 기재 식사 (조식 10 · 중식 8 · 석식 9) — 프라하 굴라시 · 빈 슈니첼 · 할슈타트 호수 생선 · 부다페스트 구야시 · 자그레브 체바피 · 두브로브니크 해산물",
+   "일정표 기재 식사 (조식 10 · 중식 11 · 석식 10) — 프라하 굴라시 · 빈 슈니첼 · 할슈타트 호수 생선 · 부다페스트 구야시 · 자그레브 체바피 · 두브로브니크 해산물",
    "관광지 입장료 — 프라하 성·성 비투스 대성당 · 체스키크룸로프 성 · 쇤브룬 궁전 · 벨베데레 · 할슈타트 전망 · 부다페스트 국회의사당 · 어부의 요새 · 플리트비체 국립공원 · 두브로브니크 성벽",
    "노쇼핑 · 노옵션 — 쇼핑센터·강제 옵션 없음, 가이드·기사 팁 포함",
    "여행자보험 (해외여행자보험 · 최대 3억 원 보장) · 24시간 긴급 연락"
@@ -1662,7 +1668,7 @@ window.MM_GRT = [
    "Ten hotel nights in twin rooms with breakfast — Prague 2, Vienna 2, Budapest 2, Zagreb 1, Plitvice 1, Dubrovnik 2",
    "Single room share available — solo guests share a twin with a same-gender traveller, otherwise a single room with supplement",
    "A dedicated Korean-speaking tour leader throughout with local guides and private vehicles",
-   "Meals as listed (10 breakfasts, 8 lunches, 9 dinners) — Prague goulash, Vienna schnitzel, Hallstatt lake fish, Budapest gulyás, Zagreb ćevapi, Dubrovnik seafood",
+   "Meals as listed (10 breakfasts, 11 lunches, 10 dinners) — Prague goulash, Vienna schnitzel, Hallstatt lake fish, Budapest gulyás, Zagreb ćevapi, Dubrovnik seafood",
    "Admissions — Prague Castle and St Vitus, Český Krumlov castle, Schönbrunn, Belvedere, Hallstatt viewpoint, Hungarian parliament, Fisherman’s Bastion, Plitvice national park, Dubrovnik walls",
    "No shopping stops and no optional-extras pressure; guide and driver tips included",
    "Travel insurance (up to KRW 300 million cover) and a 24-hour emergency line"
@@ -1766,7 +1772,7 @@ window.MM_GRT = [
    "호텔 9박 (2인 1실 트윈 · 조식 포함) — 코펜하겐 2박 · 오슬로 2박 · 베르겐 2박 · 스톡홀름 2박 · 헬싱키 1박 (페리·크루즈 1박 별도)",
    "1인 룸조인 가능 — 같은 성별 여행자와 2인실을 함께 사용, 룸조인이 어려우면 1인실(싱글차지)로 안내",
    "전담 인솔자 전 일정 동행 + 현지 가이드 · 전용차량(공항·항구·역·호텔 송영 포함)",
-   "일정표 기재 식사 (조식 8 · 중식 8 · 석식 8) — 덴마크 스뫼르레브뢰드 · 노르웨이 연어 · 베르겐 해산물 · 스웨덴 미트볼 · 핀란드 로히케itto",
+   "일정표 기재 식사 (조식 9 · 중식 10 · 석식 10) — 덴마크 스뫼르레브뢰드 · 노르웨이 연어 · 베르겐 해산물 · 스웨덴 미트볼 · 핀란드 로히케itto",
    "관광지 입장료 — 티볼리(선택) · 비겔란 공원 · 오슬로 오페라하우스 · 베르겐철도 · 나에뢰이 피오르 크루즈 · 플롬 철도 · 바사 박물관 · 시청사 · 수오멘린나 페리",
    "노쇼핑 · 노옵션 — 쇼핑센터·강제 옵션 없음, 가이드·기사 팁 포함",
    "여행자보험 (해외여행자보험 · 최대 3억 원 보장) · 24시간 긴급 연락"
@@ -1777,7 +1783,7 @@ window.MM_GRT = [
    "Nine hotel nights in twin rooms with breakfast — Copenhagen 2, Oslo 2, Bergen 2, Stockholm 2, Helsinki 1, plus a ferry and cruise night",
    "Single room share available — solo guests share a twin with a same-gender traveller, otherwise a single room with supplement",
    "A dedicated Korean-speaking tour leader throughout with local guides and private vehicles",
-   "Meals as listed (8 breakfasts, 8 lunches, 8 dinners) — Danish smørrebrød, Norwegian salmon, Bergen seafood, Swedish meatballs, Finnish lohikeitto",
+   "Meals as listed (9 breakfasts, 10 lunches, 10 dinners) — Danish smørrebrød, Norwegian salmon, Bergen seafood, Swedish meatballs, Finnish lohikeitto",
    "Admissions — Vigeland park, Oslo opera house, Bergen railway, Nærøyfjord cruise, Flåm railway, Vasa museum, Stockholm city hall, Suomenlinna ferry",
    "No shopping stops and no optional-extras pressure; guide and driver tips included",
    "Travel insurance (up to KRW 300 million cover) and a 24-hour emergency line"
@@ -1881,7 +1887,7 @@ window.MM_GRT = [
    "호텔 9박 (2인 1실 트윈 · 조식 포함) — 이스탄불 3박 · 카파도키아 2박 · 콘야 1박 · 파묵칼레 1박 · 쿠샤다스 1박 · 안탈리아 1박",
    "1인 룸조인 가능 — 같은 성별 여행자와 2인실을 함께 사용, 룸조인이 어려우면 1인실(싱글차지)로 안내",
    "전담 인솔자 전 일정 동행 + 현지 가이드 · 전용차량(공항·호텔·관광지 송영 포함)",
-   "일정표 기재 식사 (조식 9 · 중식 8 · 석식 9) — 이스탄불 케밥 · 카파도키아 테스트 케밥 · 콘야 에트리 에크메크 · 안탈리아 해산물",
+   "일정표 기재 식사 (조식 9 · 중식 10 · 석식 9) — 이스탄불 케밥 · 카파도키아 테스트 케밥 · 콘야 에트리 에크메크 · 안탈리아 해산물",
    "관광지 입장료 — 아야소피아 · 블루모스크 · 톱카프 궁전 · 보스포루스 유람선 · 카파도키아 열기구(1회) · 지하도시 · 메블라나 사원 · 파묵칼레·히에라폴리스 · 에페소 고대도시 · 안탈리아 폭포",
    "노쇼핑 · 노옵션 — 쇼핑센터·강제 옵션 없음(가죽·도자기 공방 방문 없음), 가이드·기사 팁 포함",
    "여행자보험 (해외여행자보험 · 최대 3억 원 보장) · 24시간 긴급 연락"
@@ -1892,7 +1898,7 @@ window.MM_GRT = [
    "Nine hotel nights in twin rooms with breakfast — Istanbul 3, Cappadocia 2, Konya 1, Pamukkale 1, Kuşadası 1, Antalya 1",
    "Single room share available — solo guests share a twin with a same-gender traveller, otherwise a single room with supplement",
    "A dedicated Korean-speaking tour leader throughout with local guides and private vehicles",
-   "Meals as listed (9 breakfasts, 8 lunches, 9 dinners) — Istanbul kebab, Cappadocian testi kebab, Konya etli ekmek, Antalya seafood",
+   "Meals as listed (9 breakfasts, 10 lunches, 9 dinners) — Istanbul kebab, Cappadocian testi kebab, Konya etli ekmek, Antalya seafood",
    "Admissions — Hagia Sophia, Blue Mosque, Topkapı palace, Bosphorus cruise, one balloon flight, underground city, Mevlana shrine, Pamukkale and Hierapolis, Ephesus, Antalya waterfalls",
    "No shopping stops and no optional-extras pressure (no leather or ceramics workshop calls); guide and driver tips included",
    "Travel insurance (up to KRW 300 million cover) and a 24-hour emergency line"
@@ -2004,7 +2010,7 @@ window.MM_GRT = [
    "호텔 13박 (2인 1실 트윈 · 조식 포함) — 뉴욕 4박 · 워싱턴 2박 · 라스베이거스 2박 · LA 2박 · 샌프란시스코 3박",
    "1인 룸조인 가능 — 같은 성별 여행자와 2인실을 함께 사용, 룸조인이 어려우면 1인실(싱글차지)로 안내",
    "전담 인솔자 전 일정 동행 + 현지 가이드 · 전용차량(공항·호텔·관광지 송영 포함)",
-   "일정표 기재 식사 (조식 13 · 중식 11 · 석식 12) — 뉴욕 스테이크 · 워싱턴 크랩케이크 · 라스베이거스 뷔페 · LA 타코 · 샌프란시스코 차우더",
+   "일정표 기재 식사 (조식 13 · 중식 14 · 석식 13) — 뉴욕 스테이크 · 워싱턴 크랩케이크 · 라스베이거스 뷔페 · LA 타코 · 샌프란시스코 차우더",
    "관광지 입장료 — 자유의 여신상 페리·엘리스섬 · 메트로폴리탄 미술관 · 엠파이어스테이트 전망대 · 스미스소니언(항공우주박물관) · 그랜드캐년 국립공원 · 게티센터 · 알카트라즈 크루즈",
    "노쇼핑 · 노옵션 — 쇼핑센터·강제 옵션 없음, 가이드·기사 팁 포함",
    "미국 ESTA 신청 대행 (발급 수수료 포함) · 여행자보험 (최대 3억 원 보장) · 24시간 긴급 연락"
@@ -2015,7 +2021,7 @@ window.MM_GRT = [
    "Thirteen hotel nights in twin rooms with breakfast — New York 4, Washington 2, Las Vegas 2, LA 2, San Francisco 3",
    "Single room share available — solo guests share a twin with a same-gender traveller, otherwise a single room with supplement",
    "A dedicated Korean-speaking tour leader throughout with local guides and private vehicles",
-   "Meals as listed (13 breakfasts, 11 lunches, 12 dinners) — New York steak, Washington crab cakes, Las Vegas buffet, LA tacos, San Francisco chowder",
+   "Meals as listed (13 breakfasts, 14 lunches, 13 dinners) — New York steak, Washington crab cakes, Las Vegas buffet, LA tacos, San Francisco chowder",
    "Admissions — Statue of Liberty ferry and Ellis Island, the Met, Empire State deck, Smithsonian Air and Space, Grand Canyon national park, the Getty, Alcatraz cruise",
    "No shopping stops and no optional-extras pressure; guide and driver tips included",
    "ESTA application handled for you (fee included), travel insurance (up to KRW 300 million) and a 24-hour emergency line"
@@ -2121,7 +2127,7 @@ window.MM_GRT = [
    "호텔 10박 (2인 1실 트윈 · 조식 포함) — 밴쿠버 2박 · 밴프 2박 · 토론토 2박 · 몬트리올 2박 · 퀘벡 2박",
    "1인 룸조인 가능 — 같은 성별 여행자와 2인실을 함께 사용, 룸조인이 어려우면 1인실(싱글차지)로 안내",
    "전담 인솔자 전 일정 동행 + 현지 가이드 · 전용차량(공항·호텔·관광지 송영 포함)",
-   "일정표 기재 식사 (조식 10 · 중식 8 · 석식 9) — 밴쿠버 연어 · 앨버타 비프 · 푸틴(퀘벡 감자튀김) · 나이아가라 아이스와인",
+   "일정표 기재 식사 (조식 10 · 중식 11 · 석식 11) — 밴쿠버 연어 · 앨버타 비프 · 푸틴(퀘벡 감자튀김) · 나이아가라 아이스와인",
    "관광지 입장료 — 그라우스산 케이블카 · 밴프 국립공원 · 루이스호수 · 컬럼비아 아이스필드 스노코치 · CN타워 전망대 · 나이아가라 크루즈 · 퀘벡 성채",
    "노쇼핑 · 노옵션 — 쇼핑센터·강제 옵션 없음, 가이드·기사 팁 포함",
    "eTA(전자여행허가) 신청 대행 · 여행자보험 (최대 3억 원 보장) · 24시간 긴급 연락"
@@ -2132,7 +2138,7 @@ window.MM_GRT = [
    "Ten hotel nights in twin rooms with breakfast — Vancouver 2, Banff 2, Toronto 2, Montréal 2, Québec 2",
    "Single room share available — solo guests share a twin with a same-gender traveller, otherwise a single room with supplement",
    "A dedicated Korean-speaking tour leader throughout with local guides and private vehicles",
-   "Meals as listed (10 breakfasts, 8 lunches, 9 dinners) — Vancouver salmon, Alberta beef, poutine, Niagara icewine",
+   "Meals as listed (10 breakfasts, 11 lunches, 11 dinners) — Vancouver salmon, Alberta beef, poutine, Niagara icewine",
    "Admissions — Grouse Mountain cable car, Banff national park, Lake Louise, Columbia Icefield snowcoach, CN Tower deck, Niagara cruise, Québec citadel",
    "No shopping stops and no optional-extras pressure; guide and driver tips included",
    "eTA application handled for you, travel insurance (up to KRW 300 million) and a 24-hour emergency line"
@@ -2238,7 +2244,7 @@ window.MM_GRT = [
    "호텔 10박 (2인 1실 트윈 · 조식 포함) — 시드니 3박 · 케언즈 2박 · 울루루 2박 · 멜버른 3박",
    "1인 룸조인 가능 — 같은 성별 여행자와 2인실을 함께 사용, 룸조인이 어려우면 1인실(싱글차지)로 안내",
    "전담 인솔자 전 일정 동행 + 현지 가이드 · 전용차량(공항·호텔·관광지 송영 포함)",
-   "일정표 기재 식사 (조식 10 · 중식 8 · 석식 9) — 시드니 배런가루 · 케언즈 해산물 · 울루루 바비큐 · 멜버른 커피와 피시앤칩스",
+   "일정표 기재 식사 (조식 10 · 중식 11 · 석식 9) — 시드니 배런가루 · 케언즈 해산물 · 울루루 바비큐 · 멜버른 커피와 피시앤칩스",
    "관광지 입장료 — 시드니 오페라하우스 투어 · 블루마운틴 케이블카 · 그레이트배리어리프 외곽 산호초 투어 · 쿠란다 열대우림 · 울루루 국립공원(일출·일몰) · 그레이트오션로드 · 필립섬 펭귄 퍼레이드",
    "노쇼핑 · 노옵션 — 쇼핑센터·강제 옵션 없음, 가이드·기사 팁 포함",
    "호주 ETA(전자여행허가) 신청 대행 · 여행자보험 (최대 3억 원 보장) · 24시간 긴급 연락"
@@ -2249,7 +2255,7 @@ window.MM_GRT = [
    "Ten hotel nights in twin rooms with breakfast — Sydney 3, Cairns 2, Uluru 2, Melbourne 3",
    "Single room share available — solo guests share a twin with a same-gender traveller, otherwise a single room with supplement",
    "A dedicated Korean-speaking tour leader throughout with local guides and private vehicles",
-   "Meals as listed (10 breakfasts, 8 lunches, 9 dinners) — Sydney barramundi, Cairns seafood, Uluru barbecue, Melbourne coffee and fish and chips",
+   "Meals as listed (10 breakfasts, 11 lunches, 9 dinners) — Sydney barramundi, Cairns seafood, Uluru barbecue, Melbourne coffee and fish and chips",
    "Admissions — Sydney Opera House tour, Blue Mountains cable car, outer reef tour, Kuranda rainforest, Uluru national park sunrise and sunset, Great Ocean Road, Phillip Island penguin parade",
    "No shopping stops and no optional-extras pressure; guide and driver tips included",
    "Australian ETA application handled for you, travel insurance (up to KRW 300 million) and a 24-hour emergency line"
@@ -2351,7 +2357,7 @@ window.MM_GRT = [
    "호텔 8박 (2인 1실 트윈 · 조식 포함) — 오클랜드 2박 · 로토루아 1박 · 퀸스타운 3박 · 크라이스트처치 2박",
    "1인 룸조인 가능 — 같은 성별 여행자와 2인실을 함께 사용, 룸조인이 어려우면 1인실(싱글차지)로 안내",
    "전담 인솔자 전 일정 동행 + 현지 가이드 · 전용차량(공항·호텔·관광지 송영 포함)",
-   "일정표 기재 식사 (조식 8 · 중식 7 · 석식 8) — 오클랜드 램 · 로토루아 항이(지열 조리) · 퀸스타운 양고기 · 크라이스트처치 해산물",
+   "일정표 기재 식사 (조식 8 · 중식 9 · 석식 8) — 오클랜드 램 · 로토루아 항이(지열 조리) · 퀸스타운 양고기 · 크라이스트처치 해산물",
    "관광지 입장료 — 스카이타워 전망대 · 와이오타푸 지열지대 · 마오리 문화마을 · 스카이라인 곤돌라 · 밀포드사운드 크루즈 · 태리어 협곡 열차",
    "노쇼핑 · 노옵션 — 쇼핑센터·강제 옵션 없음, 가이드·기사 팁 포함",
    "NZeTA(전자여행허가) 신청 대행 · 여행자보험 (최대 3억 원 보장) · 24시간 긴급 연락"
@@ -2362,7 +2368,7 @@ window.MM_GRT = [
    "Eight hotel nights in twin rooms with breakfast — Auckland 2, Rotorua 1, Queenstown 3, Christchurch 2",
    "Single room share available — solo guests share a twin with a same-gender traveller, otherwise a single room with supplement",
    "A dedicated Korean-speaking tour leader throughout with local guides and private vehicles",
-   "Meals as listed (8 breakfasts, 7 lunches, 8 dinners) — Auckland lamb, Rotorua hāngī, Queenstown lamb, Christchurch seafood",
+   "Meals as listed (8 breakfasts, 9 lunches, 8 dinners) — Auckland lamb, Rotorua hāngī, Queenstown lamb, Christchurch seafood",
    "Admissions — Sky Tower deck, Wai-O-Tapu geothermal area, Māori village, Skyline gondola, Milford Sound cruise, Taieri Gorge railway",
    "No shopping stops and no optional-extras pressure; guide and driver tips included",
    "NZeTA application handled for you, travel insurance (up to KRW 300 million) and a 24-hour emergency line"
@@ -2464,7 +2470,7 @@ window.MM_GRT = [
    "호텔 7박 (2인 1실 트윈 · 조식 포함) — 블라디보스토크 1박 · 모스크바 3박 · 상트페테르부르크 2박 · 모스크바 1박 (야간열차 1박 별도)",
    "1인 룸조인 가능 — 같은 성별 여행자와 2인실을 함께 사용, 룸조인이 어려우면 1인실(싱글차지)로 안내",
    "전담 인솔자 전 일정 동행 + 현지 가이드 · 전용차량(공항·역·호텔 송영 포함)",
-   "일정표 기재 식사 (조식 7 · 중식 7 · 석식 8) — 블라디보스토크 게·해산물 · 모스크바 보르시 · 상트 펠메니 · 블리니",
+   "일정표 기재 식사 (조식 8 · 중식 9 · 석식 8) — 블라디보스토크 게·해산물 · 모스크바 보르시 · 상트 펠메니 · 블리니",
    "관광지 입장료 — 블라디보스토크 케이블카 · 크렘린 궁전·무기고 · 성 바실리 대성당 · 트레차코프 미술관 · 에르미타주 미술관 · 표트르고프 궁전 · 네바 강 유람선",
    "노쇼핑 · 노옵션 — 쇼핑센터·강제 옵션 없음, 가이드·기사 팁 포함",
    "여행자보험 (해외여행자보험 · 최대 3억 원 보장) · 24시간 긴급 연락"
@@ -2475,7 +2481,7 @@ window.MM_GRT = [
    "Seven hotel nights in twin rooms with breakfast — Vladivostok 1, Moscow 3, St Petersburg 2, Moscow 1, plus the train night",
    "Single room share available — solo guests share a twin with a same-gender traveller, otherwise a single room with supplement",
    "A dedicated Korean-speaking tour leader throughout with local guides and private vehicles",
-   "Meals as listed (7 breakfasts, 7 lunches, 8 dinners) — Vladivostok crab, Moscow borscht, St Petersburg pelmeni and blini",
+   "Meals as listed (8 breakfasts, 9 lunches, 8 dinners) — Vladivostok crab, Moscow borscht, St Petersburg pelmeni and blini",
    "Admissions — Vladivostok funicular, Kremlin and Armoury, St Basil’s, Tretyakov gallery, Hermitage, Peterhof palace, Neva cruise",
    "No shopping stops and no optional-extras pressure; guide and driver tips included",
    "Travel insurance (up to KRW 300 million cover) and a 24-hour emergency line"
@@ -2577,7 +2583,7 @@ window.MM_GRT = [
    "호텔 8박 (2인 1실 트윈 · 조식 포함) — 타슈켄트 2박 · 사마르칸트 2박 · 부하라 2박 · 알마티 2박",
    "1인 룸조인 가능 — 같은 성별 여행자와 2인실을 함께 사용, 룸조인이 어려우면 1인실(싱글차지)로 안내",
    "전담 인솔자 전 일정 동행 + 현지 가이드 · 전용차량(공항·역·호텔 송영 포함)",
-   "일정표 기재 식사 (조식 8 · 중식 8 · 석식 8) — 타슈켄트 플로프 · 사마르칸트 사브지 · 부하라 샤슐릭 · 알마티 베시바르막",
+   "일정표 기재 식사 (조식 8 · 중식 9 · 석식 8) — 타슈켄트 플로프 · 사마르칸트 사브지 · 부하라 샤슐릭 · 알마티 베시바르막",
    "관광지 입장료 — 하스티이맘 · 초르수 시장 · 레기스탄 · 구르에미르 · 샤히진다 · 아르크 성채 · 포이칼론 · 판필로프 공원 · 차른 캐년 국립공원 · 콜사이 호수",
    "노쇼핑 · 노옵션 — 쇼핑센터·강제 옵션 없음, 가이드·기사 팁 포함",
    "여행자보험 (해외여행자보험 · 최대 3억 원 보장) · 24시간 긴급 연락"
@@ -2588,7 +2594,7 @@ window.MM_GRT = [
    "Eight hotel nights in twin rooms with breakfast — Tashkent 2, Samarkand 2, Bukhara 2, Almaty 2",
    "Single room share available — solo guests share a twin with a same-gender traveller, otherwise a single room with supplement",
    "A dedicated Korean-speaking tour leader throughout with local guides and private vehicles",
-   "Meals as listed (8 breakfasts, 8 lunches, 8 dinners) — Tashkent plov, Samarkand sabzi, Bukhara shashlik, Almaty beshbarmak",
+   "Meals as listed (8 breakfasts, 9 lunches, 8 dinners) — Tashkent plov, Samarkand sabzi, Bukhara shashlik, Almaty beshbarmak",
    "Admissions — Hast-Imam, Chorsu bazaar, Registan, Gur-e-Amir, Shah-i-Zinda, the Ark, Po-i-Kalyan, Panfilov park, Charyn Canyon national park, Kolsai lakes",
    "No shopping stops and no optional-extras pressure; guide and driver tips included",
    "Travel insurance (up to KRW 300 million cover) and a 24-hour emergency line"
@@ -2690,7 +2696,7 @@ window.MM_GRT = [
    "호텔·리조트 8박 (2인 1실 트윈 · 조식 포함) — 카이로 2박 · 알렉산드리아 1박 · 룩소르 2박 · 아스완 1박 · 후르가다 2박",
    "1인 룸조인 가능 — 같은 성별 여행자와 2인실을 함께 사용, 룸조인이 어려우면 1인실(싱글차지)로 안내",
    "전담 인솔자 전 일정 동행 + 이집트학 전공 한국어 가이드 · 전용차량(공항·역·호텔 송영 포함)",
-   "일정표 기재 식사 (조식 8 · 중식 8 · 석식 8) — 코샤리 · 타진 · 룩소르 구운 비둘기 · 후르가다 해산물",
+   "일정표 기재 식사 (조식 8 · 중식 9 · 석식 7) — 코샤리 · 타진 · 룩소르 구운 비둘기 · 후르가다 해산물",
    "관광지 입장료 — 기자 피라미드·스핑크스 · 이집트 박물관 · 칸 엘 칼릴리 · 카이트베이 성채 · 카르나크 · 룩소르 신전 · 왕가의 계곡 · 하트셉수트 신전 · 필레 신전 · 나일강 펠루카 · 홍해 스노클링",
    "노쇼핑 · 노옵션 — 파피루스·향수 상점 강매 없음, 가이드·기사 팁 포함",
    "여행자보험 (해외여행자보험 · 최대 3억 원 보장) · 24시간 긴급 연락"
@@ -2701,7 +2707,7 @@ window.MM_GRT = [
    "Eight hotel and resort nights in twin rooms with breakfast — Cairo 2, Alexandria 1, Luxor 2, Aswan 1, Hurghada 2",
    "Single room share available — solo guests share a twin with a same-gender traveller, otherwise a single room with supplement",
    "A dedicated Korean-speaking tour leader throughout with an Egyptologist guide and private vehicles",
-   "Meals as listed (8 breakfasts, 8 lunches, 8 dinners) — koshari, tagine, Luxor roast pigeon, Hurghada seafood",
+   "Meals as listed (8 breakfasts, 9 lunches, 7 dinners) — koshari, tagine, Luxor roast pigeon, Hurghada seafood",
    "Admissions — Giza pyramids and Sphinx, Egyptian Museum, Khan el-Khalili, Qaitbay citadel, Karnak, Luxor temple, Valley of the Kings, Hatshepsut temple, Philae, felucca sail, Red Sea snorkelling",
    "No shopping stops and no papyrus or perfume shop pressure; guide and driver tips included",
    "Travel insurance (up to KRW 300 million cover) and a 24-hour emergency line"
@@ -2804,7 +2810,7 @@ window.MM_GRT = [
    "숙박 8박 (2인 1실 트윈 · 조식 포함) — 카사블랑카 1박 · 라바트 1박 · 페스 2박 · 사하라 캠프 1박 · 토드라 1박 · 마라케시 2박",
    "1인 룸조인 가능 — 같은 성별 여행자와 2인실을 함께 사용, 룸조인이 어려우면 1인실(싱글차지)로 안내",
    "전담 인솔자 전 일정 동행 + 현지 가이드 · 사하라 낙타 트레킹과 4WD",
-   "일정표 기재 식사 (조식 8 · 중식 7 · 석식 8) — 카사블랑카 타진 · 페스 쿠스쿠스 · 사하라 타진 · 마라케시 탄지아",
+   "일정표 기재 식사 (조식 8 · 중식 9 · 석식 7) — 카사블랑카 타진 · 페스 쿠스쿠스 · 사하라 타진 · 마라케시 탄지아",
    "관광지 입장료 — 하산 2세 모스크 · 하산탑 · 우다야 성곽 · 페스 메디나·가죽 염색장 · 알 카라우인 · 토드라 협곡 · 아이트 벤 하두 · 마조렐 정원 · 바히아 궁전",
    "노쇼핑 · 노옵션 — 가죽·카펫 상점 강매 없음, 가이드·기사 팁 포함",
    "여행자보험 (해외여행자보험 · 최대 3억 원 보장) · 24시간 긴급 연락"
@@ -2815,7 +2821,7 @@ window.MM_GRT = [
    "Eight nights in twin rooms with breakfast — Casablanca 1, Rabat 1, Fes 2, Sahara camp 1, Todra 1, Marrakech 2",
    "Single room share available — solo guests share a twin with a same-gender traveller, otherwise a single room with supplement",
    "A dedicated Korean-speaking tour leader throughout with a local guide, camel trek and 4WD in the Sahara",
-   "Meals as listed (8 breakfasts, 7 lunches, 8 dinners) — Casablanca tagine, Fes couscous, Sahara tagine, Marrakech tanjia",
+   "Meals as listed (8 breakfasts, 9 lunches, 7 dinners) — Casablanca tagine, Fes couscous, Sahara tagine, Marrakech tanjia",
    "Admissions — Hassan II mosque, Hassan Tower, Oudayas kasbah, Fes medina and tanneries, al-Qarawiyyin, Todra gorge, Aït Benhaddou, Majorelle garden, Bahia palace",
    "No shopping stops and no leather or carpet pressure; guide and driver tips included",
    "Travel insurance (up to KRW 300 million cover) and a 24-hour emergency line"
@@ -2920,7 +2926,7 @@ window.MM_GRT = [
    "숙박 9박 (2인 1실 · 조식 포함) — 나이로비 1박 · 마사이마라 2박 · 세렝게티 2박 · 응고롱고로 1박 · 아루샤 1박 · 잔지바르 2박",
    "1인 룸조인 가능 — 같은 성별 여행자와 2인실을 함께 사용, 룸조인이 어려우면 1인실(싱글차지)로 안내",
    "전담 인솔자 전 일정 동행 + 케냐·탄자니아 현지 사파리 가이드(영어/스와힐리) · 통역",
-   "일정표 기재 식사 (조식 9 · 중식 8 · 석식 9) — 나이로비 니야마 초마 · 사파리 피크닉 런치 · 응고롱고로 뷔페 · 잔지바르 해산물",
+   "일정표 기재 식사 (조식 9 · 중식 10 · 석식 8) — 나이로비 니야마 초마 · 사파리 피크닉 런치 · 응고롱고로 뷔페 · 잔지바르 해산물",
    "사파리 — 마사이마라 게임드라이브 4회 · 세렝게티 2회 · 응고롱고로 크레이터 1회 · 공원 입장료·보존료 · 마사이 마을 방문 · 잔지바르 스파이스 투어",
    "노쇼핑 · 노옵션 — 쇼핑센터·강제 옵션 없음, 가이드·기사 팁 포함",
    "황열·말라리아 예방 안내 · 여행자보험 (최대 3억 원 보장) · 24시간 긴급 연락"
@@ -2931,7 +2937,7 @@ window.MM_GRT = [
    "Nine nights in twin rooms with breakfast — Nairobi 1, Masai Mara 2, Serengeti 2, Ngorongoro 1, Arusha 1, Zanzibar 2",
    "Single room share available — solo guests share a twin with a same-gender traveller, otherwise a single room with supplement",
    "A dedicated Korean-speaking tour leader throughout with Kenyan and Tanzanian safari guides (English and Swahili) and interpretation",
-   "Meals as listed (9 breakfasts, 8 lunches, 9 dinners) — Nairobi nyama choma, safari picnic lunches, Ngorongoro buffet, Zanzibar seafood",
+   "Meals as listed (9 breakfasts, 10 lunches, 8 dinners) — Nairobi nyama choma, safari picnic lunches, Ngorongoro buffet, Zanzibar seafood",
    "Safari — four game drives in the Mara, two in the Serengeti, one in Ngorongoro crater, park and conservation fees, a Maasai village visit and a Zanzibar spice tour",
    "No shopping stops and no optional-extras pressure; guide and driver tips included",
    "Yellow fever and malaria guidance, travel insurance (up to KRW 300 million) and a 24-hour emergency line"

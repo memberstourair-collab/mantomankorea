@@ -4987,14 +4987,14 @@ function gaiExtrasFromText(s) {
 }
 function gaiBudgetFromText(s) {
   s = String(s || '');
-  var m = s.match(/(?:1\s*인\s*)?예산[^\d]{0,8}([\d,]+)\s*(만\s*원|만|원)?/);
-  if (!m) m = s.match(/(?:1\s*인|인당|per\s*person)[^\d]{0,6}([\d,]+)\s*(만\s*원|만|원)/i);
-  if (!m) m = s.match(/([\d,]+)\s*만\s*원\s*(?:이내|내|정도|선|~|-)/);
+  var m = s.match(/(?:1\s*인|인당|per\s*person)[^\d]{0,6}([\d,]+)\s*(만\s*원|만|원)?/i);
+  if (!m) m = s.match(/예산[^\d]{0,8}([\d,]+)\s*(만\s*원|만|원)?/);
+  if (!m) m = s.match(/([\d,]+)\s*만\s*원\s*(?:이내|내|정도|선|대|~|-)/);
   if (!m) return '';
   var num = m[1].replace(/,/g, '');
   var unit = (m[2] || '').replace(/\s+/g, '');
-  if (unit === '만원') return num + '만원';
-  if (unit === '만') return num + '만원';
+  if (!unit && num.length <= 4) unit = '만원';
+  if (unit === '만원' || unit === '만') return num + '만원';
   if (unit === '원') return Number(num).toLocaleString('ko-KR') + '원';
   return num + '만원';
 }
@@ -5039,7 +5039,7 @@ function gaiExtractJson(txt) {
 function gaiPrompt(memo) {
   var m = String(memo || '').replace(/\s+/g, ' ').trim().slice(0, 300);
   return '단체 여행 문의 메모를 아래 JSON 하나로만 정리해라. 설명·마크다운·코드펜스 없이 JSON 객체만 출력.\n' +
-    '오늘 날짜: ' + todayISO() + '\n' +
+    '오늘 날짜: ' + todayISO() + ' (' + todayISO().slice(0, 4) + '년 — 내년은 ' + (Number(todayISO().slice(0, 4)) + 1) + '년)\n' +
     '메모: "' + m + '"\n' +
     '형식: {"dest":"목적지 한국어 지명(예: 다낭)","country":"국가·권역 한국어(예: 베트남, 제주)","group":"korea|japan|china|sea|taiwan|europe|america|oceania|russia_ca|africa|cruise|other 중 하나","type":"workshop|incentive|golf|family|student|pilgrimage|corporate|other 중 하나","pax":숫자,"date":"YYYY-MM-DD 또는 null","dateText":"원문 시기 표현(예: 내년 3월)","nights":숫자,"days":숫자,"hotel":"3|4|5|resort 또는 빈문자열","budget":"문자열 또는 빈문자열","extras":["golf","bus","meeting","meal","noshop","guide","pickup","spa","show","ski","insurance"] 중 해당 항목만,"summary":"한국어 한 줄 요약"}\n' +
     '규칙: "40명"이면 pax=40, "3박4일"이면 nights=3,days=4. 모르는 값은 빈 문자열·0·null. 연도가 없으면 오늘 이후 가장 가까운 날짜. 월만 알면 그 달 1일로 하고 dateText에 원문을 적어라.';
@@ -5076,6 +5076,12 @@ function gaiNormalize(o, memo) {
   if (!out.date) {
     var d2 = gaiDateFromText((out.dateText || '') + ' ' + memo);
     if (d2) { out.date = d2.date; out.dateFlex = !!d2.flex; if (!out.dateText) out.dateText = d2.dateText; }
+  }
+  /* AI가 연도를 잘못 계산해 지난 날짜를 주면(예: 오늘 2026-12-18인데 '내년 3월'을 2026-03-01로) 메모에서 다시 계산 */
+  if (out.date && out.date < todayISO()) {
+    var d3 = gaiDateFromText(memo);
+    if (d3 && d3.date >= todayISO()) { out.date = d3.date; out.dateText = d3.dateText; out.dateFlex = !!d3.flex; }
+    else { out.date = ''; out.dateText = ''; out.dateFlex = false; }
   }
   if (out.date) out.dateFlex = /-01$/.test(out.date) && !/\d{1,2}\s*일/.test(out.dateText || '');
   var h = String(o.hotel == null ? '' : o.hotel).trim().toLowerCase();

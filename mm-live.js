@@ -13,13 +13,15 @@
     - 인스타그램: instagram.com/{reel|p|tv}/{CODE}/embed/ (9:16 세로) + 카드 안에 「인스타에서 보기」 새 탭 링크
     - 틱톡: tiktok.com/embed/v2/{영상ID} (9:16 세로) + 카드 안에 「틱톡에서 보기」 새 탭 링크
       단축 주소(vt.tiktok.com · vm.tiktok.com)는 숫자 ID 가 없어 상품 사진 + 재생 배지 + 「틱톡에서 영상 보기」 버튼으로 폴백
+    - 일반 영상 파일(.mp4 · .mov · .webm) · Supabase Storage 공개 버킷(mlive-videos):
+      HTML5 <video controls playsinline preload="metadata" poster="{상품사진}"> 로 사이트 안에서 바로 재생 (가로 16:9 / 세로 9:16 자동)
   · 영상 바로 아래에 상품명 · 판매가(특가 배지) · 「바로 예약」(bookingForm) · 「장바구니 담기」(mta-book.js) 버튼.
   · 13개 국어: 이 파일이 MM_I18N_DATA 에 문구를 보태고, mm-i18n.js 가 화면 언어에 맞춰 번역합니다.
   · 무한 재렌더 금지: mmHTML(같은 HTML 이면 쓰지 않음)로만 그리고, MutationObserver 로 다시 그리지 않습니다.
 */
 (function () {
   'use strict';
-  var V = '20261219b';
+  var V = '20261219c';
   if (window.MM_LIVE && window.MM_LIVE.v === V) return;
 
   var SEC_ID = 'mlive';
@@ -141,6 +143,11 @@
     + '.mlv-video.mlv-vert{aspect-ratio:auto;background:radial-gradient(120% 80% at 50% 0%,#12454E 0%,#0A2422 72%);display:flex;align-items:center;justify-content:center}'
     + '.mlv-vert .mlv-vbox{position:relative;width:100%;max-width:340px;aspect-ratio:9/16;background:#000;overflow:hidden}'
     + '.mlv-vert .mlv-vbox iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}'
+    + '.mlv-video.mlv-file{background:#000}'
+    + '.mlv-video.mlv-file .mlv-vbox{position:absolute;inset:0;width:100%;height:100%;background:#000;overflow:hidden}'
+    + '.mlv-video.mlv-file video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#000;display:block}'
+    + '.mlv-video.mlv-file.mlv-vert{aspect-ratio:auto;background:radial-gradient(120% 80% at 50% 0%,#12454E 0%,#0A2422 72%);display:flex;align-items:center;justify-content:center}'
+    + '.mlv-video.mlv-file.mlv-vert .mlv-vbox{position:relative;inset:auto;width:100%;max-width:340px;height:auto;aspect-ratio:9/16;background:#000}'
     + '.mlv-shortbtn{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);z-index:3;display:inline-flex;align-items:center;gap:6px;max-width:calc(100% - 28px);padding:11px 16px;border-radius:999px;background:#fff;color:#0B4F62;font-size:12.5px;font-weight:800;text-decoration:none;white-space:nowrap;box-shadow:0 10px 24px -10px rgba(0,0,0,.65);letter-spacing:-.01em}'
     + '.mlv-shortbtn::before{content:\'▶\';font-size:10px;line-height:1}'
     + '.mlv-open{margin-inline-start:auto;display:inline-flex;align-items:center;gap:4px;padding:4px 9px;border-radius:999px;font-size:11px;font-weight:800;line-height:1.2;text-decoration:none;white-space:nowrap;color:#0B5B78;background:#EDF7FB;border:1px solid #C6E3EF}'
@@ -204,11 +211,34 @@
   function embedUrl(id) {
     return EMBED + encodeURIComponent(id) + '?rel=0&modestbranding=1&playsinline=1';
   }
+  /* ------------------------------------- 직접 올린 영상 파일(.mp4/.mov/.webm) — HTML5 <video> 재생
+     멤버스투어 상품 올리기에서 Supabase Storage 공개 버킷 mlive-videos 로 올린 영상(또는 .mp4/.mov/.webm 주소)은
+     iframe 대신 <video controls playsinline preload="metadata" poster="{상품사진}"> 로 사이트 안에서 바로 재생합니다.
+     · 세로 영상(9:16)은 메타데이터를 읽은 뒤 9:16 틀(max 340px)로, 가로 영상은 16:9 틀로 보여 줍니다 (아래 loadedmetadata 리스너). */
+  var FILE_EXT = /\.(mp4|mov|webm)$/i;
+  var FILE_MIME = { mp4: 'video/mp4', mov: 'video/quicktime', webm: 'video/webm' };
+  function fileInfo(url) {
+    var s = String(url || '').trim();
+    if (!s) return null;
+    if (/^[a-z][a-z0-9+.-]*:/i.test(s) && !/^https?:/i.test(s)) return null; /* ftp: · javascript: 등 다른 스킴은 막음 */
+    var u;
+    try { u = new URL(/^https?:\/\//i.test(s) ? s : ('https://' + s)); } catch (e) { return null; }
+    if (!/^https?:$/.test(u.protocol)) return null;
+    var m = u.pathname.match(FILE_EXT);
+    var bucket = /\/storage\/v1\/object\/public\/mlive-videos\//.test(u.pathname);
+    if (!m && !bucket) return null;
+    var ext = m ? m[1].toLowerCase() : '';
+    return { kind: 'file', src: u.origin + u.pathname + u.search, ext: ext, mime: (ext && FILE_MIME[ext]) || '', embed: '', link: '', linkText: '' };
+  }
+  /* 한 번 읽은 세로·가로 비율 기억 — 같은 비율이면 다시 그리지 않습니다 */
+  var fileAspect = {};
   /* 영상 주소 → 플랫폼 정보. 지원하지 않는 주소면 null.
      { kind:'youtube'|'instagram'|'tiktok', embed: iframe 주소, link: 새 탭 보조 링크, linkText: 보조 링크 문구, short: 단축 링크 } */
   function videoInfo(url) {
     var s = String(url || '').trim();
     if (!s) return null;
+    var fv = fileInfo(s);
+    if (fv) return fv;
     var id = ytId(s);
     if (id) return {
       kind: 'youtube', id: id, embed: embedUrl(id),
@@ -298,6 +328,18 @@
     var vi = videoInfo(it.videoUrl);
     var nm = nmOf(it);
     var photo = it.photo || 'images/hero-seoul.webp';
+    /* 직접 올린 영상 파일 — HTML5 <video> (가로 16:9 기본 · 세로는 메타데이터를 읽은 뒤 9:16) */
+    if (vi && vi.kind === 'file') {
+      if (!isOpen()) {
+        return '<div class="mlv-video mlv-file"><div class="mlv-vbox"><div class="mlv-poster"><img src="' + esc2(photo) + '" alt="" loading="lazy">'
+          + '<span class="mlv-play" aria-hidden="true">▶</span></div></div></div>';
+      }
+      var fcls = 'mlv-video mlv-file' + (fileAspect[vi.src] === 'v' ? ' mlv-vert' : '');
+      return '<div class="' + fcls + '"><div class="mlv-vbox">'
+        + '<video class="mlv-player" controls="" playsinline="" preload="metadata" poster="' + esc2(photo) + '" aria-label="' + esc2(nm) + '" data-mlv-file="1">'
+        + '<source src="' + esc2(vi.src) + '"' + (vi.mime ? ' type="' + vi.mime + '"' : '') + '>'
+        + '</video></div></div>';
+    }
     var vert = !!(vi && vi.kind !== 'youtube');
     var cls = 'mlv-video' + (vert ? ' mlv-vert' : '');
     if (vi && vi.embed && isOpen()) {
@@ -406,6 +448,20 @@
     ensureSamples();
     render();
 
+    /* 직접 올린 영상: 메타데이터를 읽으면 세로(9:16)·가로(16:9) 틀에 맞춰 한 번만 다시 그립니다 */
+    document.addEventListener('loadedmetadata', function (e) {
+      var v = e.target;
+      if (!v || v.tagName !== 'VIDEO' || !v.getAttribute || v.getAttribute('data-mlv-file') !== '1') return;
+      var sEl = v.querySelector('source');
+      var key = sEl ? sEl.getAttribute('src') : v.currentSrc;
+      if (!key) return;
+      var a = (v.videoHeight > v.videoWidth) ? 'v' : 'h';
+      if (fileAspect[key] === a) return;
+      fileAspect[key] = a;
+      if (a === 'v' && v.closest) { var bx = v.closest('.mlv-video.mlv-file'); if (bx) bx.classList.add('mlv-vert'); }
+      try { render(); } catch (e2) { }
+    }, true);
+
     /* 홈 배너 · 어디서든 [data-mlive-open] */
     document.addEventListener('click', function (e) {
       var t = e.target && e.target.closest ? e.target.closest('[data-mlive-open]') : null;
@@ -455,6 +511,7 @@
     ytId: ytId,
     embedUrl: embedUrl,
     videoInfo: videoInfo,
+    fileInfo: fileInfo,
     samples: SAMPLES
   };
 

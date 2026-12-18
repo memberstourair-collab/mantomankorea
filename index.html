@@ -1885,7 +1885,7 @@ body:has(#mmGate) #mbkFab{opacity:0!important;pointer-events:none!important}
   <!-- ===== 📺 엠라이브 (M-Live) · 엠튜브 — 라이브쇼핑 영상 + 바로 예약 / 장바구니 (2026-12-19) =====
        멤버스투어에서 사업부 「엠라이브(M-Live)」로 올려 최고관리자가 승인한 상품(products.region='live')이
        실데이터로 이 자리에 뜨고, 아직 없으면 샘플 1~2종이 백업으로 보입니다.
-       내용은 mm-live.js 가 그리고, 영상은 youtube.com/embed/{id} 로만 재생합니다. -->
+       내용은 mm-live.js 가 그리고, 영상은 유튜브·인스타 릴스·틱톡은 embed 로, 직접 올린 영상 파일(.mp4/.mov/.webm)은 HTML5 <video> 로 재생합니다. -->
   <section class="sec mm-extra" id="mlive" aria-labelledby="mliveTitle">
     <div class="wrap" id="mliveWrap"></div>
   </section>
@@ -8726,7 +8726,7 @@ faInit();
 <script src="mta-book.js?v=20261216a" defer></script>
 <script src="mm-book-hooks.js?v=20261216a" defer></script>
 <!-- 📺 엠라이브 (M-Live) · 엠튜브 쇼핑관 — 라이브쇼핑 영상 + 바로 예약 / 장바구니 (2026-12-19) -->
-<script src="mm-live.js?v=20261219b" defer></script>
+<script src="mm-live.js?v=20261219c" defer></script>
 <script id="ui-tidy-js-20261216">
 /* 2026-12-16 · 첫 화면 정돈 — 떠 있는 「내 예약」 알약(mbkFab)이 히어로·본문을 가리지 않도록
    맨 위(스크롤 전)에서는 숨기고, 조금 내리면 다시 보입니다. 기능·장바구니는 그대로입니다. */

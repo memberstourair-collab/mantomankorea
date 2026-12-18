@@ -515,7 +515,7 @@ var MP_PLACES = DATA.mapPlaces || {};
       }
       ss.forEach(function (s, i) {
         MP_PINS.push({ lat: s.p.lat, lng: s.p.lon, n: i + 1, name: mpNm(s.p), sub: s.t, col: col, day: day.d,
-                       kc: mpKCol(s.p.k), kd: s.p.k, pid: s.p.id });
+                       kc: mpKCol(s.p.k), kd: s.p.k, pid: s.p.id, approx: !!s.p.approx });
       });
     });
   }
@@ -652,8 +652,11 @@ var MP_PLACES = DATA.mapPlaces || {};
         out.push('<g class="mp-pin"' + pinAttr + '><circle cx="' + x + '" cy="' + y + '" r="12.5" fill="' + pinFill +
           '" stroke="#fff" stroke-width="2.6"/><text x="' + x + '" y="' + (y + 4) + '" text-anchor="middle">\u2708</text></g>');
       } else {
-        out.push('<g class="mp-pin"' + pinAttr + '><circle cx="' + x + '" cy="' + y + '" r="13" fill="' + pinFill +
-          '" stroke="#fff" stroke-width="2.6"/>' +
+        out.push('<g class="mp-pin' + (p.approx ? ' mp-pin--approx' : '') + '"' + pinAttr + '>' +
+          (p.approx ? '<circle cx="' + x + '" cy="' + y + '" r="17.5" fill="none" stroke="' + pinFill +
+            '" stroke-width="1.6" stroke-dasharray="3 4" opacity=".85"/>' : '') +
+          '<circle cx="' + x + '" cy="' + y + '" r="13" fill="' + pinFill +
+          '" stroke="#fff" stroke-width="2.6"' + (p.approx ? ' fill-opacity=".55"' : '') + '/>' +
           '<text x="' + x + '" y="' + (y + 4) + '" text-anchor="middle">' + ((p.kd === 'food' || p.food) ? '\u25CE' : p.n) + '</text></g>');
       }
       if (labels && p.name) {
@@ -1711,10 +1714,32 @@ var MP_PLACES = DATA.mapPlaces || {};
       vi: 'Excel · PDF · Word · PPT · CSV · TXT — điểm đến, khách sạn, sân bay theo ngày'
     },
     'up.drop': {
-      ko: '파일을 끌어 놓거나 눌러서 선택', en: 'Drop a file here or tap to choose',
-      zh: '拖放文件或点击选择', ja: 'ファイルをドロップ／タップして選択',
-      ru: 'Перетащите файл или нажмите, чтобы выбрать', es: 'Arrastra el archivo o toca para elegir',
-      vi: 'Kéo tệp vào đây hoặc chạm để chọn'
+      ko: '일정표 파일을 여기에 끌어다 놓기', en: 'Drop an itinerary file here',
+      zh: '将行程表文件拖到此处', ja: '旅程表ファイルをここにドロップ',
+      ru: 'Перетащите файл программы сюда', es: 'Suelta aquí el archivo del itinerario',
+      vi: 'Kéo tệp lịch trình vào đây'
+    },
+    'up.pick': {
+      ko: '첨부파일 선택하기', en: 'Choose a file', zh: '选择附件文件', ja: 'ファイルを選択',
+      ru: 'Выбрать файл', es: 'Seleccionar archivo', vi: 'Chọn tệp đính kèm'
+    },
+    'up.types': {
+      ko: 'xlsx · xls · docx · doc · pptx · ppt · pdf · csv · txt',
+      en: 'xlsx · xls · docx · doc · pptx · ppt · pdf · csv · txt',
+      zh: 'xlsx · xls · docx · doc · pptx · ppt · pdf · csv · txt',
+      ja: 'xlsx · xls · docx · doc · pptx · ppt · pdf · csv · txt',
+      ru: 'xlsx · xls · docx · doc · pptx · ppt · pdf · csv · txt',
+      es: 'xlsx · xls · docx · doc · pptx · ppt · pdf · csv · txt',
+      vi: 'xlsx · xls · docx · doc · pptx · ppt · pdf · csv · txt'
+    },
+    'up.legacy': {
+      ko: '구형 .xls·.doc·.ppt 파일은 .xlsx·.docx·.pptx로 저장한 뒤 올려 주세요',
+      en: 'Save old .xls/.doc/.ppt files as .xlsx/.docx/.pptx and try again',
+      zh: '请先将旧版 .xls/.doc/.ppt 另存为 .xlsx/.docx/.pptx',
+      ja: '旧形式の .xls/.doc/.ppt は .xlsx/.docx/.pptx で保存し直してください',
+      ru: 'Сохраните .xls/.doc/.ppt как .xlsx/.docx/.pptx',
+      es: 'Guarda los .xls/.doc/.ppt como .xlsx/.docx/.pptx',
+      vi: 'Hãy lưu .xls/.doc/.ppt thành .xlsx/.docx/.pptx'
     },
     'up.limit': {
       ko: '최대 10MB · 파일은 브라우저 안에서만 읽습니다', en: 'Up to 10MB · read inside your browser only',
@@ -1797,6 +1822,15 @@ var MP_PLACES = DATA.mapPlaces || {};
       ru: 'Нажмите на название, чтобы найти в карте — в программе оно остаётся',
       es: 'Toca un nombre para buscarlo en el mapa; sigue en el itinerario',
       vi: 'Chạm tên để tìm trên bản đồ — vẫn giữ trong lịch trình'
+    },
+    'up.approx': {
+      ko: '이름만으로 정확한 위치를 찾지 못한 {n}곳은 그 날 도시 자리에 옅은 점선 핀으로 표시했습니다',
+      en: '{n} stops are shown as faint dashed pins at that day’s city until an exact spot is found',
+      zh: '有 {n} 处只标在该日城市位置的淡色虚线圈上',
+      ja: '{n} か所はその日の都市位置に淡い点線ピンで表示しています',
+      ru: '{n} точек показаны бледными пунктирными метками в городе этого дня',
+      es: '{n} paradas se muestran con pin punteado tenue en la ciudad del día',
+      vi: '{n} điểm được đánh dấu mờ tại thành phố của ngày đó'
     },
     'up.noPlace': {
       ko: '일정은 읽었지만 지도에 그릴 장소가 없습니다', en: 'The file was read, but no place could be mapped',
@@ -1949,19 +1983,32 @@ var MP_PLACES = DATA.mapPlaces || {};
   var MP_KCOL = { airport: '#5B6B7C', station: '#5B6B7C', port: '#4E6E8E', hotel: '#4B3E9E', food: '#E07B4F' };
   function mpKCol(k) { return MP_KCOL[k] || '#2A8C82'; }
   var MPN = { from: '', to: '', ftxt: '', ttxt: '', fromP: null, toP: null, res: null, path: null, busy: false };
-  var MP_UP_ST = { msg: '', kind: '', busy: false, i: 0, n: 0 };
+  var MP_UP_ST = { msg: '', kind: '', file: '', busy: false, i: 0, n: 0 };
 
+  /* 선택한 파일명과 진행 상태를 한 칸에 — 파일을 고르면 이름이 먼저 보입니다 */
+  function mpUpStInner() {
+    var fn = MP_UP_ST.file ? '<b class="mp-up-fn"><span aria-hidden="true">📎</span> ' + esc(MP_UP_ST.file) + '</b>' : '';
+    var msg = MP_UP_ST.msg ? '<span class="mp-up-msg">' + esc(MP_UP_ST.msg) + '</span>' : '';
+    return fn + msg;
+  }
   function mpUpToastSt() {
     var el = $('#mpUpSt');
     if (!el) return;
-    if (!MP_UP_ST.msg) { el.className = 'mp-up-st'; el.innerHTML = ''; return; }
+    if (!MP_UP_ST.msg && !MP_UP_ST.file) { el.className = 'mp-up-st'; el.innerHTML = ''; return; }
     el.className = 'mp-up-st show ' + (MP_UP_ST.kind || 'run');
-    el.innerHTML = esc(MP_UP_ST.msg);
+    el.innerHTML = mpUpStInner();
   }
   function mpUpSetSt(msg, kind) {
     MP_UP_ST.msg = msg || '';
     MP_UP_ST.kind = kind || '';
     mpUpToastSt();
+  }
+  /* 파일 선택창 열기 — 버튼(클릭·터치)과 드롭존 라벨 양쪽에서 같은 입력을 씁니다 */
+  function mpUpPick() {
+    var f = $('#mpUpFile');
+    if (!f) return;
+    try { f.value = ''; } catch (err) { /* 구형 브라우저는 무시 */ }
+    if (f.click) f.click();
   }
 
   /* ---- 저장소 ---- */
@@ -2036,15 +2083,36 @@ var MP_PLACES = DATA.mapPlaces || {};
     var s = String(raw || '').replace(/\u00a0/g, ' ').replace(/\s+/g, ' ').trim();
     s = s.replace(/^[▶►▷•·○●◆◇■□▲△※＊*\-–—\s]+/, '');
     s = s.replace(/^(\d{1,2}\s*[:시]\s*\d{0,2}\s*분?)\s*/, '');
+    /* 「KE867 인천」·「CZ 3284 게림」처럼 편명이 앞에 붙은 줄은 편명을 떼고 도시만 남깁니다 */
+    s = s.replace(/^(?:[A-Z]{2}|[A-Z][A-Z0-9])\s?-?\s?\d{2,4}\s+/, '');
     s = s.replace(/(\([^()]*\)|（[^（）]*）)\s*$/, '');
+    s = s.replace(/[（(][^（()）]*$/, '').trim();       /* 짝이 안 맞는 열린 괄호 뒤는 버림 */
     s = s.split(/\s+[—–]\s+|\s+-\s+/)[0];
     if (s.indexOf('·') >= 0) s = mpUpBestPart(s.split(/\s*·\s*/).filter(Boolean));
     if (/[,，]/.test(s)) s = s.split(/\s*[,，]\s*/).pop();
     s = s.split(/\s*\+\s*/)[0];
+    /* 비고 칸이 뒤에 붙은 줄 — 「약 4시간 10분」 같은 메모는 장소 이름이 아닙니다 */
+    s = s.split(/\s+약\s*\d/)[0].trim();
     var toks = s.split(' ').filter(Boolean);
     var DESC = /(의|에서|부터|까지|속|전|후|위|아래|옆|근처|인근|안)$/;
     while (toks.length > 1 && (DESC.test(toks[0]) ||
       /^(?:랜드마크|대표|명소|최고|유명한|아름다운|거대한|독특한|작은|큰|옛|전통|현지|호텔식)$/.test(toks[0]))) toks.shift();
+    /* 표에서 섞인 비고 열 — 「도시 야경」「배 위에서」·편명·메모를 싹댑니다 */
+    for (var bi = toks.length - 1; bi >= 1; bi--) {
+      var tk = toks[bi];
+      if (/^(?:약|소요|이동|주의|참고|메모|비고)$/.test(tk) || /^(?:KE|OZ|CZ|MU|CA|7C|TW|LJ|BX|RS|BX)\d{2,4}$/i.test(tk)) { toks = toks.slice(0, bi); continue; }
+      if (/^\d{1,3}(?:\s*[mMkmKM]|\s*(?:분|시간|명|인|원|시|미터))$/.test(tk) || /^[·•]$/.test(tk)) { toks = toks.slice(0, bi); continue; }
+      if (/(야경|전망|뷰|소요|메모|참고|위에서|옆에서)$/.test(tk) && bi >= 2) { toks = toks.slice(0, bi); continue; }
+    }
+    if (!toks.length) return '';
+    /* 이름이 길게 늘어지면 처음 나오는 장소 접미사(공원·타워·사…)까지를 이름으로 */
+    if (toks.length > 4) {
+      var cut = -1;
+      for (var ci = 1; ci < toks.length && ci <= 3; ci++) {
+        if (MP_UP_SUF.test(toks[ci]) && !MP_UP_VERB.test(toks[ci])) { cut = ci + 1; break; }
+      }
+      if (cut > 0 && cut < toks.length) toks = toks.slice(0, cut);
+    }
     var lastMod = -1;
     for (var i = 0; i < toks.length - 1; i++) {
       if (/(던|한|하는|있는|없는|되는|시키는|어진|이어진|담은|품은|만든|세운|이어지는|어우러진|비치는|이어져|내려다보는)$/.test(toks[i])) lastMod = i;
@@ -2076,6 +2144,12 @@ var MP_PLACES = DATA.mapPlaces || {};
     if (s.indexOf('\u2192') >= 0 || s.indexOf('->') >= 0) return null;
     if (/^\s*(\u203b|\u25a0)/.test(s)) return null;
     if (/^(이동|상세|일정|여행|포함|불포함|준비|숙소 소개|관광지 소개|취소|예약|문의|식사|일자별|총 |집결 안내|안내)/.test(s)) return null;
+    /* 수속·집결처럼 장소가 아닌 진행 줄 */
+    var sNT = s.replace(/^\d{1,2}:\d{2}\s+/, '');
+    if (/^(?:입국|출입국|탑승|수속|수하물|면세|환전|세관|보안|검색|체크인|체크아웃|휴식|자유시간|집결|해산|호텔 체크인|호텔 체크아웃)(?:\s|$)/.test(sNT) && !(MP_UP_SUF.test(sNT.split(' ').pop()) && sNT.split(' ').length > 1)) return null;
+    /* 항공사·단체 수속·차량처럼 장소가 아닌 줄 */
+    if (/^(?:대한항공|아시아나|티웨이|제주항공|진에어|에어부산|에어서울|에어프레미아|중국동방|중국남방|남방항공|춘추항공|하이난항공|산동항공|유나이티드|peach|tigerair)/i.test(sNT)) return null;
+    if (/^(?:전용차량|전용\s*버스|고속철도|고속\s*철도|기차|샌들버스|셔틀버스|전세버스|렌터카)(?:\s|$)/.test(sNT)) return null;
     if (/\d+\s*(?:km|KM|킬로)/.test(s)) return null;
     if (/(전용버스|셔틀버스|인승|휴게소|기사\s*식대|가이드\s*동행|점호|배부)/.test(s)) return null;
     if (/^\d{1,2}\s*[\/\.]\s*\d{1,2}/.test(s)) return null;
@@ -2087,6 +2161,13 @@ var MP_PLACES = DATA.mapPlaces || {};
     if (lead) { tags.push(lead[1]); s = s.slice(lead[0].length); }
     var lead2 = /^(숙소|호텔|객실|식당|맛집)\s+/.exec(s);
     if (lead2) { tags.push(lead2[1]); s = s.slice(lead2[0].length); }
+    /* 「호텔 체크인 — 화이트스완호텔」: 앞은 동작, 뒤가 숙소 이름인 줄 */
+    var dparts = s.split(/\s+[—–]\s+|\s+-\s+/);
+    if (dparts.length >= 2 && /(호텔|숙소|숙박|체크인|리조트)/.test(dparts[0]) &&
+      /(호텔|리조트|빈관|호탤|스테이|스완|하얀)/.test(dparts[1])) {
+      tags.push('hotel');
+      s = dparts[1];
+    }
     var name = mpUpClean(s);
     if (!name) return null;
     if (name.replace(/[^0-9A-Za-z가-힣]/g, '').length < 2) return null;
@@ -2118,6 +2199,93 @@ var MP_PLACES = DATA.mapPlaces || {};
     return { name: name, t: tm2, k: k };
   }
 
+  /* 한 줄에 여러 곳이 묶여 있을 때(「월수공원 · 오양석상 · 진해루」,
+     「상비산, 복파산」) 첫 곳 외의 이름은 시각이 없어 느슨하게
+     장소로 인정합니다. 다만 짧은 이름·장소 접미사·사전에 있는 이름만 —
+     「조계지 건축」 같은 설명은 버립니다. */
+  function mpUpLoosePart(raw, cc) {
+    var it = mpUpItem(raw);
+    if (it) return it;
+    var s2 = mpUpClean(String(raw || '').replace(/\([^()]*\)|（[^（）]*）/g, ' ').trim());
+    if (!s2) return null;
+    if (s2.replace(/[^0-9A-Za-z가-힣]/g, '').length < 2) return null;
+    if (s2.length > 20 || s2.split(' ').length > 4) return null;
+    if (MP_UP_VERB.test(s2) || MP_UP_SKIP.test(s2)) return null;
+    if (/^(?:전용\s*차량|전용\s*버스|고속\s*철도|셔틀버스|전세버스|기차|버스|차량|가이드|미팅|안내|집결|해산|수속|탑승|호텔|식당|관광|쇼핑|자유|휴식|숙박|식사)(?:\s|$)/.test(s2)) return null;
+    if (/^[0-9]+\s*(?:박|일|회|인|성급|원|명)?$/.test(s2)) return null;   /* 「3박」·「2인」 같은 숫자만 */
+    if (/^(산책|관람|조망|체험|이동|출발|도착|관광|쇼핑|자유시간|중식|석식|조식|식사|휴식|시내|이동)/.test(s2)) return null;
+    var look = (s2.indexOf(' ') < 0 && s2.length <= 9) || MP_UP_SUF.test(s2) || !!mpKnowFind(s2, cc);
+    if (!look) return null;
+    return { name: s2, t: '', k: mpUpKind(s2, []) };
+  }
+  /* 한 줄 → 여러 장소. 괄호 안 설명(「사면도(沙面島)」)은 나누기 전에 벌입니다. */
+  function mpUpItems(raw, cc) {
+    var sNoParen = String(raw || '').replace(/\([^()]*\)|（[^（）]*）/g, ' ').replace(/\s+/g, ' ').trim();
+    var one = mpUpItem(sNoParen) || mpUpItem(raw);
+    var s = sNoParen || String(raw || '');
+    var hasSep = /[·•、]/.test(s) || /,\s*\S/.test(s) || /\s\+\s/.test(s);
+    if (!hasSep) return one ? [one] : [];
+    var tm = /^(\d{1,2}:\d{2})\s+/.exec(s);
+    var time = tm ? tm[1] : '';
+    var parts = s.split(/\s*[·•、]\s*|\s*,\s*|\s*\/\s*|\s+\+\s+/).map(function (x) { return x.trim(); }).filter(Boolean);
+    if (parts.length < 2) return one ? [one] : [];
+    var out = [], seen = {};
+    parts.slice(0, 5).forEach(function (p, i) {
+      var it = i === 0 ? (mpUpItem((time ? time + ' ' : '') + p) || mpUpLoosePart(p, cc)) : mpUpLoosePart(p, cc);
+      if (!it) return;
+      var key = mpUpNorm(it.name);
+      if (key.length < 2 || seen[key]) return;
+      seen[key] = 1;
+      if (i > 0) it.t = '';             /* 시각은 줄의 첫 장소에만 */
+      out.push(it);
+    });
+    if (out.length) return out;
+    return one ? [one] : [];
+  }
+
+  /* ---- 도시 좌표(일차 도시) — 세부 장소를 못 찾을 때의 기준점 ---- */
+  var MP_UP_CITY = [
+    ['광저우', 23.1288, 113.2590, 'cn', ['광주', 'guangzhou', '广州']],
+    ['계림', 25.2780, 110.2910, 'cn', ['구이린', 'guilin', '桂林']],
+    ['양삭', 24.7780, 110.4920, 'cn', ['양숴', '양사', '양삭현', 'yangshuo', '阳朔']],
+    ['상해', 31.2304, 121.4737, 'cn', ['상하이', 'shanghai', '上海']],
+    ['북경', 39.9042, 116.4074, 'cn', ['베이징', 'beijing', '北京']],
+    ['항주', 30.2741, 120.1551, 'cn', ['항저우', 'hangzhou', '杭州']],
+    ['삼아', 18.2528, 109.5119, 'cn', ['싼야', 'sanya', '三亚']],
+    ['하이커우', 20.0440, 110.1999, 'cn', ['haikou', '海口']],
+    ['청도', 36.0671, 120.3826, 'cn', ['칭다오', 'qingdao', '青岛']],
+    ['성도', 30.5728, 104.0668, 'cn', ['청두', 'chengdu', '成都']],
+    ['중경', 29.5630, 106.5516, 'cn', ['충칭', 'chongqing', '重庆']],
+    ['장가계', 29.1171, 110.4790, 'cn', ['장자제', 'zhangjiajie', '张家界']],
+    ['서안', 34.3416, 108.9398, 'cn', ['시안', "xi'an", '西安']],
+    ['타이베이', 25.0330, 121.5654, 'tw', ['대만', '타이페이', 'taipei', '台北']],
+    ['도쿄', 35.6812, 139.7671, 'jp', ['동경', 'tokyo', '东京']],
+    ['오사카', 34.6937, 135.5023, 'jp', ['osaka', '大阪']],
+    ['후쿠오카', 33.5904, 130.4017, 'jp', ['fukuoka', '福冈']],
+    ['하노이', 21.0278, 105.8342, 'vn', ['hanoi', '河内']],
+    ['다낭', 16.0544, 108.2022, 'vn', ['danang', '岘港']]
+  ];
+  function mpUpCityOf(txt, cc) {
+    var low = String(txt || '').toLowerCase();
+    if (!low.trim()) return null;
+    var best = null, bs = 0;
+    for (var i = 0; i < MP_UP_CITY.length; i++) {
+      var row = MP_UP_CITY[i];
+      if (cc && row[3] && cc !== row[3]) continue;
+      var sc = 0;
+      var toks = [row[0]].concat(row[4] || []);
+      for (var j = 0; j < toks.length; j++) {
+        var tk = String(toks[j] || '').toLowerCase();
+        if (tk.length < 2) continue;
+        var at = low.indexOf(tk), hits = 0;
+        while (at >= 0 && hits < 5) { hits += 1; at = low.indexOf(tk, at + tk.length); }
+        if (hits) sc += hits * (j === 0 ? 2 : 1);
+      }
+      if (sc > bs) { bs = sc; best = { n: row[0], lat: row[1], lon: row[2], c: row[3] }; }
+    }
+    return best;
+  }
+
   /* ---- 내장 장소 사전에서 찾기 ----
      DATA.mapPlaces(108곳) + 아래 확인된 좌표(2026-12-06 OpenStreetMap/Nominatim
      조회값) + 항공 데이터의 공항 좌표를 차례로 봅니다. 여기 있는 값만 '확인된
@@ -2144,6 +2312,15 @@ var MP_PLACES = DATA.mapPlaces || {};
   function mpUpNorm(s) {
     return String(s || '').toLowerCase()
       .replace(/\([^)]*\)/g, ' ').replace(/[^0-9a-z가-힣]/g, '');
+  }
+  /* 중국어·일본어처럼 한자 이름도 사전에서 찾을 수 있게 — 한자는 남깁니다 */
+  function mpUpNormCJK(s) {
+    return String(s || '').toLowerCase()
+      .replace(/\([^)]*\)/g, ' ').replace(/[^0-9a-z가-힣\u3040-\u30ff\u4e00-\u9fff]/g, '');
+  }
+  /* 이름의 군살(국제·공항·호텔 같은 일반어)을 빼고 몸통만 남깁니다 */
+  function mpUpCore(s) {
+    return mpUpNorm(s).replace(/(국제|공항|여객터미널|터미널|호텔|리조트|빈관|대주점|기념관|박물관|전망대|국제공항)/g, '');
   }
   function mpAirportFind(name, cc) {
     var key = mpUpNorm(name);
@@ -2190,21 +2367,43 @@ var MP_PLACES = DATA.mapPlaces || {};
     }
     var ap = mpAirportFind(name, cc);
     if (ap) return ap;
-    var ids = Object.keys(MP_PLACES), best = null, bestLen = 0;
+    /* 장소 사전 — 별칭(a)과 중국어·영문 이름까지 보고, 일정 국가(cc)와
+       같은 나라의 곳을 고릅니다. 「광주」가 광저우인지 광주인지는 cc가 가립니다. */
+    var ids = Object.keys(MP_PLACES), best = null, bestSc = 0;
+    var q2 = mpUpNormCJK(name);
     for (var i = 0; i < ids.length; i++) {
       var p = MP_PLACES[ids[i]];
-      if (!p || !p.n || p.custom) continue;
-      for (var lg in p.n) {
-        if (!Object.prototype.hasOwnProperty.call(p.n, lg)) continue;
-        var kn = mpUpNorm(p.n[lg]);
-        if (kn.length < 2) continue;
-        if (kn === key && kn.length >= 2) return p;
-        if (kn.length >= 4 && (key.indexOf(kn) >= 0 || kn.indexOf(key) >= 0) && kn.length > bestLen) {
-          best = p; bestLen = kn.length;
+      if (!p || !p.n || p.custom || !p.lat) continue;
+      var names = [], lg;
+      for (lg in p.n) {
+        if (Object.prototype.hasOwnProperty.call(p.n, lg) && p.n[lg]) names.push(p.n[lg]);
+      }
+      if (p.a && p.a.length) names = names.concat(p.a);
+      for (var ni = 0; ni < names.length; ni++) {
+        var kn = mpUpNorm(names[ni]);
+        var kc = mpUpNormCJK(names[ni]);
+        var sc = 0;
+        if (kn.length >= 2) {
+          if (key === kn) sc = 120 + kn.length;
+          else if (kn.length >= 4 && (key.indexOf(kn) >= 0 || kn.indexOf(key) >= 0)) sc = 60 + kn.length;
         }
+        if (!sc) {
+          /* 「광저우 바이윈 국제공항」 ↔ 「광저우 바이윈공항」 — 국제·공항 같은 군살을 뺀 몸통으로 비교 */
+          var core = mpUpCore(names[ni]), qcore = mpUpCore(name);
+          if (core.length >= 3 && qcore.length >= 3 &&
+            (qcore.indexOf(core) >= 0 || core.indexOf(qcore) >= 0)) sc = 45 + Math.min(core.length, qcore.length);
+        }
+        if (!sc && kc.length >= 2 && kc !== kn) {
+          if (q2 === kc) sc = 100 + kc.length;
+          else if (kc.length >= 3 && q2.length >= 2 && (q2.indexOf(kc) >= 0 || kc.indexOf(q2) >= 0)) sc = 50 + kc.length;
+        }
+        if (!sc) continue;
+        if (cc && p.c) sc += (p.c === cc) ? 40 : -45;     /* 다른 나라의 동명 장소는 뒤로 */
+        if (sc > bestSc) { bestSc = sc; best = p; }
       }
     }
-    return best;
+    if (best && bestSc > 0) return best;
+    return null;
   }
 
   /* ---- 지오코딩 (초당 1건·캐시 mta_geo_v1) --------------------------------
@@ -2364,16 +2563,35 @@ var MP_PLACES = DATA.mapPlaces || {};
       if (m) {
         var n = parseInt(m[1] || m[2] || m[3] || m[4], 10);
         if (n >= 1 && n <= 25) {
-          cur = { n: n, items: [], date: '' };
+          /* 표 모양 일정표는 줄마다 「1일차」 열이 붙습니다 — 같은 날이 잇떠르면
+             같은 블록에 이어 붙이고, 다른 날부터 새 블록 */
+          if (!cur || cur.n !== n) {
+            cur = { n: n, items: [], date: '' };
+            blocks.push(cur);
+          }
           var dm = /(\d{1,2})\s*[\/\.]\s*(\d{1,2})/.exec(l);
-          if (dm) cur.date = ('0' + dm[1]).slice(-2) + '/' + ('0' + dm[2]).slice(-2);
-          blocks.push(cur);
+          if (dm && !cur.date) cur.date = ('0' + dm[1]).slice(-2) + '/' + ('0' + dm[2]).slice(-2);
           pend = '';
-          continue;
+          /* 날짜 뒤에 붙은 나머지(시간·장소)는 그날 일정으로 씁니다.
+             「3일차 계림 · 양사」처럼 도시 이름만 있는 머리말은 장소가 아니라 건너뜁니다 */
+          var rest = l.slice(m[0].length).replace(/^[\s:：\-–|·]+/, '').replace(/\s+/g, ' ').trim();
+          if (!rest) continue;
+          if (!/\d{1,2}:\d{2}/.test(rest)) {
+            var rNoParen = rest.replace(/\([^()]*\)|（[^（）]*）/g, ' ').replace(/\s+/g, ' ').trim();
+            var rToks = rNoParen.split(/\s*[·,\/]\s*|\s+/).filter(Boolean);
+            var allCity = rToks.length > 0 && rToks.every(function (tk) {
+              return MP_UP_CITY.some(function (r) { return r[0] === tk || (r[4] || []).indexOf(tk) >= 0; });
+            });
+            if (allCity) continue;
+            if (rNoParen) rest = rNoParen;
+          }
+          l = rest;
         }
       }
       if (!cur) continue;
       if (cur.items.length >= 60) continue;
+      /* 포함·불포함·유의사항 같은 안내 문단이 시작되면 일정 수집을 멈춥니다 */
+      if (/^(?:포함\s*사항|불포함|포함|유의\s*사항|준비물|문의|취소\s*규정|여행\s*요금|상품\s*가|판매가)/.test(l)) { cur = null; continue; }
       if (/^\d{1,2}:\d{2}$/.test(l)) { pend = l; continue; }
       var l2 = l;
       var tmx = /^(\d{1,2}:\d{2})\s+/.exec(l);
@@ -2420,25 +2638,37 @@ var MP_PLACES = DATA.mapPlaces || {};
     var nameMap = {};      /* 다듬은 이름 → 장소 id */
     var pi = 0;
     var dayList = mpUpDays(res && res.text, ex);
+    var itinCity = mpUpCityOf(((ex && ex.title) || '') + ' ' + ((res && res.text) || '').slice(0, 400),
+      (rec.cc && rec.cc !== 'kr') ? rec.cc : '');
+    if (itinCity && itinCity.c && rec.cc === 'kr' && ex.scope === 'outbound') rec.cc = itinCity.c;
     dayList.forEach(function (d, di) {
       var day = { d: d.n || (di + 1), date: d.date || '', stops: [] };
       var items = d.items || [];
+      /* 이 날의 도시 — 제목과 그 날 줄에서 가장 많이 나오는 도시 */
+      var dayCity = mpUpCityOf(((d.title || '') + ' ' + items.join(' ')),
+        (rec.cc && rec.cc !== 'kr') ? rec.cc : '') || itinCity;
+      if (dayCity) day.city = { n: dayCity.n, lat: dayCity.lat, lon: dayCity.lon };
       for (var i = 0; i < items.length; i++) {
-        var it = mpUpItem(items[i]);
+        var its = mpUpItems(items[i], rec.cc);
+        for (var ii = 0; ii < its.length; ii++) {
+        var it = its[ii];
         if (!it) continue;
         var key = mpUpNorm(it.name) + '|' + it.k;
         var prev = day.stops.length ? day.stops[day.stops.length - 1] : null;
         if (prev && prev.name === it.name) { if (!prev.t && it.t) prev.t = it.t; continue; }
         if (prev && mpUpNorm(prev.name) === mpUpNorm(it.name)) { if (!prev.t && it.t) prev.t = it.t; continue; }
-        var pid = nameMap[mpUpNorm(it.name)];
+        var known = mpKnowFind(it.name, rec.cc);
+        var dkey = (known && known.id) ? '@dict|' + known.id : '';
+        var pid = nameMap[mpUpNorm(it.name)] || (dkey ? nameMap[dkey] : '');
         if (!pid) {
           pid = rec.id + '-' + (++pi);
           nameMap[mpUpNorm(it.name)] = pid;
-          var known = mpKnowFind(it.name, rec.cc);
+          if (dkey) nameMap[dkey] = pid;    /* 사전에서 같은 곳으로 풀린 다른 이름은 한 핀 */
           var pl = {
             id: pid, q: it.name, k: it.k, c: rec.cc || 'kr', lat: 0, lon: 0, custom: true,
             n: { ko: it.name, en: it.name, zh: it.name, ja: it.name, ru: it.name, es: it.name, vi: it.name }
           };
+          if (dayCity) pl.anc = [dayCity.lat, dayCity.lon];       /* 못 찾으면 이 도시 위치로(근사) */
           if (known) {
             pl.lat = known.lat; pl.lon = known.lon; pl.k = it.k === 'attraction' ? (known.k || it.k) : it.k;
             pl.src = 'dict';
@@ -2455,11 +2685,45 @@ var MP_PLACES = DATA.mapPlaces || {};
         }
         if (!rec.places[pid].lat) {
           rec.places[pid].src = rec.places[pid].src || 'pend';
+          if (dayCity && !rec.places[pid].anc) rec.places[pid].anc = [dayCity.lat, dayCity.lon];
         }
+        if (prev && prev.p === pid) { if (!prev.t && it.t) prev.t = it.t; continue; }
         day.stops.push({ p: pid, t: it.t, name: it.name });
+        }
       }
       day.stops = mpUpDedupe(day.stops);
+      /* 같은 자리(0.4km 이내)에 연달아 붙은 정류장은 하나로 — 공항 T1/T2나
+         한 건물을 다르게 부른 두 이름이 두 핀이 되지 않게 */
+      (function () {
+        var kept = [];
+        day.stops.forEach(function (st) {
+          var pl = rec.places[st.p], pv = kept.length ? rec.places[kept[kept.length - 1].p] : null;
+          if (pl && pv && pl.lat && pv.lat && pl.k === pv.k && mpHav(pl, pv) < 0.4) {
+            if (!kept[kept.length - 1].t && st.t) kept[kept.length - 1].t = st.t;
+            return;
+          }
+          kept.push(st);
+        });
+        day.stops = kept;
+      })();
       if (day.stops.length) rec.days.push(day);
+    });
+    /* 다른 도시 좌표가 붙은 곳은 걷어냅니다 — 「광저우 일정」에 계림 좌표가 붙어
+       구간 거리가 수천 km로 부풀던 문제(2026-12-18) */
+    rec.days.forEach(function (day) {
+      if (!day.city) return;
+      var anchor = { lat: day.city.lat, lon: day.city.lon };
+      day.stops.forEach(function (st) {
+        var pl = rec.places[st.p];
+        if (!pl || !pl.lat) return;
+        if (pl.src === 'dict') return;    /* 사전에서 온 좌표는 믿습니다 */
+        if (mpHav(anchor, pl) <= 500) return;
+        pl.lat = 0; pl.lon = 0; pl.src = 'pend'; pl.far = 1;
+        pl.anc = pl.anc || [day.city.lat, day.city.lon];
+        if (!rec.miss.some(function (m) { return m.id === pl.id; })) {
+          rec.miss.push({ id: pl.id, name: pl.q, k: pl.k, d: day.d, tries: [pl.q] });
+        }
+      });
     });
     /* 숙소가 다음 날 출발점이 되도록: 앞 날의 마지막 숙소를 다음 날 첫 정류장으로 */
     for (var dj = 1; dj < rec.days.length; dj++) {
@@ -2509,6 +2773,7 @@ var MP_PLACES = DATA.mapPlaces || {};
     /* 마무리: 네트워크로 실패한 곳이 많으면 '지도 서버 연결 실패' 안내를 남깁니다 */
     function upFinish() {
       if (netFail >= 2 || MP_GEO_DOWN) rec.geoDown = true;
+      mpUpCityAnchor(rec);          /* 끝까지 못 찾은 곳은 그 날 도시 자리(근사)로 */
       rec.done = true;
       mpUpPersist(rec);
       mpUpStOk(rec);
@@ -2562,6 +2827,20 @@ var MP_PLACES = DATA.mapPlaces || {};
     if (!n) mpUpSetSt(t('up.noPlace'), 'err');
     mpUpRepaint(rec);
   }
+  /* 지오코딩까지 실패한 곳 — 그 날 도시 위치에 옅은 '근사 핀'으로만 표시합니다.
+     좌표를 지어내지 않으려고 한 곳에 몰지 않고 조금씩 엇갈려 놓습니다. */
+  function mpUpCityAnchor(rec) {
+    var n = 0;
+    Object.keys(rec.places || {}).forEach(function (id) {
+      var pl = rec.places[id];
+      if (!pl || pl.lat || !pl.anc) return;
+      pl.lat = pl.anc[0] + ((n % 5) - 2) * 0.0022;
+      pl.lon = pl.anc[1] + ((n % 3) - 1) * 0.0022;
+      pl.src = 'city'; pl.approx = true;
+      n += 1;
+    });
+    return n;
+  }
   function mpUpPersist(rec) {
     var list = mpUpList(), found = false;
     /* 같은 파일을 다시 올리면 예전 기록을 지우고 새로 남깁니다 */
@@ -2593,9 +2872,10 @@ var MP_PLACES = DATA.mapPlaces || {};
   function mpUpFile(file) {
     if (!file) return;
     var nm = file.name || 'itinerary';
+    MP_UP_ST.file = nm;                       /* 고른 파일명을 먼저 보여 줍니다 */
     if (!window.MTA_PARSE) { mpUpSetSt(t('up.fail'), 'err'); return; }
     var ext = (nm.split('.').pop() || '').toLowerCase();
-    if (ext === 'xls') { mpUpSetSt(t('up.xls'), 'err'); return; }
+    if (ext === 'xls' || ext === 'doc' || ext === 'ppt') { mpUpSetSt(t('up.legacy'), 'err'); return; }
     if (file.size > 10 * 1024 * 1024) { mpUpSetSt(t('up.big'), 'err'); return; }
     MP_UP_ST.busy = true;
     mpUpSetSt(t('up.reading', { name: nm }), 'run');
@@ -2685,11 +2965,18 @@ var MP_PLACES = DATA.mapPlaces || {};
     return '<div class="mp-up" id="mpUpCard">' +
       '<div class="mp-up-h"><span class="mp-up-ico">📄</span><div>' +
       '<b>' + esc(t('up.title')) + '</b><small>' + esc(t('up.sub')) + '</small></div></div>' +
+      /* 끌어 놓기 — 드롭존(라벨)은 눌러도 파일 선택창이 열립니다 */
       '<label class="mp-up-drop" id="mpUpDrop" for="mpUpFile">' + ic.upload +
-      '<span>' + esc(t('up.drop')) + '</span>' +
-      '<input type="file" id="mpUpFile" accept=".xlsx,.csv,.docx,.pptx,.pdf,.txt" data-act="mp-up-file" hidden></label>' +
-      '<div class="mp-up-st' + (MP_UP_ST.msg ? ' show ' + (MP_UP_ST.kind || 'run') : '') + '" id="mpUpSt">' +
-      (MP_UP_ST.msg ? esc(MP_UP_ST.msg) : '') + '</div>' +
+      '<span>' + esc(t('up.drop')) + '</span></label>' +
+      /* 클릭·터치용 — 누구나 한눈에 보는 첨부파일 선택 버튼 */
+      '<div class="mp-up-pickrow">' +
+      '<button type="button" class="mp-up-pick" id="mpUpPick" data-act="mp-up-pick">' +
+      '<span class="mp-up-pickico" aria-hidden="true">📎</span>' +
+      '<span>' + esc(t('up.pick')) + '</span></button>' +
+      '<span class="mp-up-types">' + esc(t('up.types')) + '</span></div>' +
+      '<input type="file" id="mpUpFile" class="mp-up-input" accept=".xlsx,.xls,.docx,.doc,.pptx,.ppt,.pdf,.csv,.txt" data-act="mp-up-file">' +
+      '<div class="mp-up-st' + (MP_UP_ST.msg || MP_UP_ST.file ? ' show ' + (MP_UP_ST.kind || 'run') : '') + '" id="mpUpSt">' +
+      mpUpStInner() + '</div>' +
       '<div class="mp-up-f"><button type="button" class="mp-chip" data-act="mp-up-sample">' + ic.file +
       '<span>' + esc(t('up.sample')) + '</span></button>' +
       '<span class="mp-up-note">' + esc(t('up.limit')) + '</span></div>' +
@@ -2708,9 +2995,11 @@ var MP_PLACES = DATA.mapPlaces || {};
     if (!rec) return '';
     var miss = (rec.miss || []).filter(function (m) { return rec.places[m.id] && !rec.places[m.id].lat; });
     var nPlace = mpUpCount(rec);
+    var approx = Object.keys(rec.places || {}).filter(function (id) { return rec.places[id] && rec.places[id].approx; }).length;
+    var approxNote = approx ? '<p class="mp-note mp-note--approx">' + esc(t('up.approx', { n: approx })) + '</p>' : '';
     var html = '';
     if (!nPlace) html += '<p class="mp-note" style="margin:0 0 6px;color:#A2452A;font-weight:800">' + esc(t('up.noPlace')) + '</p>';
-    if (!miss.length) return html;
+    if (!miss.length) return html + approxNote;
     html += '<div class="mp-miss"><h5>' + esc(t('up.missing', { n: miss.length })) + '</h5>' +
       miss.map(function (m) {
         return '<a href="https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(m.name) +
@@ -2719,7 +3008,7 @@ var MP_PLACES = DATA.mapPlaces || {};
       '<p class="mp-note" style="margin:6px 0 0">' + esc(t('up.missingHint')) + '</p>' +
       (rec.geoDown ? '<p class="mp-note" style="margin:6px 0 0;color:#A2452A;font-weight:800">' + esc(t('up.geoDown')) + '</p>' : '') +
       '</div>';
-    return html;
+    return html + approxNote;
   }
 
   /* ---- 관광지 정보 카드 (위키백과) ---- */
@@ -3035,8 +3324,10 @@ var MP_PLACES = DATA.mapPlaces || {};
     if (act === 'mp-up-file') {
       var f = el.files && el.files[0];
       if (f) mpUpFile(f);
+      try { el.value = ''; } catch (err) { /* 같은 파일을 다시 골라도 다시 읽도록 */ }
       return;
     }
+    if (act === 'mp-up-pick') { mpUpPick(); return; }
     if (act === 'mp-up-sample') { mpUpSample(); return; }
     if (act === 'mp-up-del') { mpUpDelete(el.getAttribute('data-id')); return; }
     if (act === 'mp-up-retry') { mpUpRetry(el.getAttribute('data-id')); return; }
@@ -3072,21 +3363,26 @@ var MP_PLACES = DATA.mapPlaces || {};
     }
   }
   function mpUpBindDnD() {
-    var drop = $('#mpUpDrop');
-    if (!drop || drop._bound) return;
-    drop._bound = true;
+    var card = $('#mpUpCard');
+    if (!card || card._bound) return;
+    card._bound = true;
+    var zone = $('#mpUpDrop') || card;
     ['dragenter', 'dragover'].forEach(function (ev) {
-      drop.addEventListener(ev, function (e) {
+      card.addEventListener(ev, function (e) {
+        if (!e.dataTransfer || (e.dataTransfer.types || []).indexOf('Files') < 0) return;
         e.preventDefault();
-        drop.classList.add('on');
+        zone.classList.add('on');
       });
     });
     ['dragleave', 'dragend'].forEach(function (ev) {
-      drop.addEventListener(ev, function () { drop.classList.remove('on'); });
+      card.addEventListener(ev, function (e) {
+        if (e.target !== card && card.contains(e.target)) return;   /* 카드 안에서 움직일 때는 유지 */
+        zone.classList.remove('on');
+      });
     });
-    drop.addEventListener('drop', function (e) {
+    card.addEventListener('drop', function (e) {
       e.preventDefault();
-      drop.classList.remove('on');
+      zone.classList.remove('on');
       var f = e.dataTransfer && e.dataTransfer.files && e.dataTransfer.files[0];
       if (f) mpUpFile(f);
     });
@@ -3096,7 +3392,8 @@ var MP_PLACES = DATA.mapPlaces || {};
 
   /* smoke-test hook (same idea as window.__MK): no data leaves the page */
   window.__MKMAP = {
-    know: mpKnowFind, airport: mpAirportFind, item: mpUpItem, days: function (t) { return mpUpDays(t, null); },
+    know: mpKnowFind, airport: mpAirportFind, item: mpUpItem, items: mpUpItems,
+    days: function (t) { return mpUpDays(t, null); },
     places: function () { return MP_PLACES; }, itins: function () { return MP_ITINS; },
     samples: function () { return (DATA.samples || []).map(function (x) { return { id: x.id, text: x.text }; }); },
     state: function () { return { tab: MP.tab, itin: MP.itin, day: MP.day, mode: MP.mode, from: MPN.from, to: MPN.to }; },
@@ -3108,6 +3405,7 @@ var MP_PLACES = DATA.mapPlaces || {};
     var el = e.target.closest ? e.target.closest('[data-act]') : null;
     if (!el || !el.closest('#view-map')) return;
     var act = el.getAttribute('data-act');
+    if (act === 'mp-up-file') return;   /* 파일 입력은 브라우저 기본 동작(선택창)을 그대로 둡니다 */
     if (act.indexOf('mp-') === 0 || act.indexOf('mpn-') === 0 || act === 'map-go') {
       e.preventDefault();
       mapAct(act, el);

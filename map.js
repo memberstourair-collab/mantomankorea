@@ -2265,8 +2265,7 @@ var MP_PLACES = DATA.mapPlaces || {};
     ['하노이', 21.0278, 105.8342, 'vn', ['hanoi', '河内']],
     ['다낭', 16.0544, 108.2022, 'vn', ['danang', '岘港']]
   ];
-  function mpUpCityOf(txt, cc) {
-    var low = String(txt || '').toLowerCase();
+  function mpUpCityOf(txt, cc) {    var low = String(txt || '').toLowerCase();
     if (!low.trim()) return null;
     var best = null, bs = 0;
     for (var i = 0; i < MP_UP_CITY.length; i++) {
@@ -2282,6 +2281,23 @@ var MP_PLACES = DATA.mapPlaces || {};
         if (hits) sc += hits * (j === 0 ? 2 : 1);
       }
       if (sc > bs) { bs = sc; best = { n: row[0], lat: row[1], lon: row[2], c: row[3] }; }
+    }
+    return best;
+  }
+  /* 장소 이름 안에 들어 있는 도시 — 「게림 라마다호텔」은 게림 근처여야 합니다 */
+  function mpUpCityIn(name, cc) {
+    var low = String(name || '').toLowerCase();
+    if (!low.trim()) return null;
+    var best = null, bl = 0;
+    for (var i = 0; i < MP_UP_CITY.length; i++) {
+      var row = MP_UP_CITY[i];
+      if (cc && row[3] && cc !== row[3]) continue;
+      var toks = [row[0]].concat(row[4] || []);
+      for (var j = 0; j < toks.length; j++) {
+        var tk = String(toks[j] || '').toLowerCase();
+        if (tk.length < 2 || low.indexOf(tk) < 0) continue;
+        if (tk.length > bl) { bl = tk.length; best = { n: row[0], lat: row[1], lon: row[2], c: row[3] }; }
+      }
     }
     return best;
   }
@@ -2717,9 +2733,13 @@ var MP_PLACES = DATA.mapPlaces || {};
         var pl = rec.places[st.p];
         if (!pl || !pl.lat) return;
         if (pl.src === 'dict') return;    /* 사전에서 온 좌표는 믿습니다 */
-        if (mpHav(anchor, pl) <= 500) return;
+        /* 이름에 도시가 있으면 그 도시를 기준으로(「게림 라마다호텔」), 없으면 그날 도시 */
+        var own = mpUpCityIn(pl.q, rec.cc);
+        var ref = own ? { lat: own.lat, lon: own.lon } : anchor;
+        var lim = own ? 220 : 500;
+        if (mpHav(ref, pl) <= lim) return;
         pl.lat = 0; pl.lon = 0; pl.src = 'pend'; pl.far = 1;
-        pl.anc = pl.anc || [day.city.lat, day.city.lon];
+        pl.anc = [ref.lat, ref.lon];
         if (!rec.miss.some(function (m) { return m.id === pl.id; })) {
           rec.miss.push({ id: pl.id, name: pl.q, k: pl.k, d: day.d, tries: [pl.q] });
         }
@@ -2760,6 +2780,10 @@ var MP_PLACES = DATA.mapPlaces || {};
   function mpUpResolve(rec, miss, place) {
     var p = rec.places[miss.id];
     if (!p || !place) return false;
+    /* 네트워크에서 온 좌표도 이름 속 도시·그날 도시에서 너무 멀면 버립니다 */
+    var own = mpUpCityIn(p.q, rec.cc);
+    var ref = own ? { lat: own.lat, lon: own.lon } : (p.anc ? { lat: p.anc[0], lon: p.anc[1] } : null);
+    if (ref && mpHav(ref, { lat: place.lat, lon: place.lon }) > (own ? 220 : 500)) return false;
     p.lat = place.lat; p.lon = place.lon; p.src = 'osm';
     mpUpRegister(rec);
     return true;
@@ -2806,12 +2830,12 @@ var MP_PLACES = DATA.mapPlaces || {};
             }
             var q = tries[idx++];
             return mpGeoSearch(q, rec.cc).then(function (hit) {
-              if (hit) {
-                mpUpResolve(rec, m, hit);
+              if (hit && mpUpResolve(rec, m, hit)) {
                 left--; mpUpPersist(rec); mpUpRepaint(rec);
                 if (!left) upFinish();
                 return null;
               }
+              if (hit) return att();      /* 엉뚱한 곳이면 다른 이름으로 한 번 더 */
               if (MP_GEO_FAIL > 0) netFail += 1;
               return att();
             });

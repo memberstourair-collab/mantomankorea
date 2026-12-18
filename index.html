@@ -1800,6 +1800,17 @@ body:has(#mmGate) #mbkFab{opacity:0!important;pointer-events:none!important}
           <span class="lvh-promo-go">생활관 열기</span>
         </a>
       </div>
+      <!-- 📺 엠라이브 (M-Live) · 엠튜브 — 라이브쇼핑 영상 보고 바로 예약·장바구니 (2026-12-19) -->
+      <div class="mlv-bar-wrap" id="mliveBarWrap">
+        <a class="mlv-bar" href="#mlive" data-mlive-open aria-label="📺 엠라이브 (M-Live) · 엠튜브 쇼핑관 열기">
+          <span class="mlv-bar-ic" aria-hidden="true">📺</span>
+          <span class="mlv-bar-tx">
+            <b>📺 엠라이브 (M-Live) · 엠튜브</b>
+            <small>라이브쇼핑 영상 보고 그 자리에서 바로 예약 · 장바구니 담기</small>
+          </span>
+          <span class="mlv-bar-go">쇼핑관 열기</span>
+        </a>
+      </div>
     </div>
   </section>
 
@@ -1869,6 +1880,14 @@ body:has(#mmGate) #mbkFab{opacity:0!important;pointer-events:none!important}
       <!-- 2026-12-17 · 범위별 지상·부가 서비스 — 맨 마지막은 여행자보험 (renderSvcRow) -->
       <div class="svc-sec" id="svcRow"></div>
     </div>
+  </section>
+
+  <!-- ===== 📺 엠라이브 (M-Live) · 엠튜브 — 라이브쇼핑 영상 + 바로 예약 / 장바구니 (2026-12-19) =====
+       멤버스투어에서 사업부 「엠라이브(M-Live)」로 올려 최고관리자가 승인한 상품(products.region='live')이
+       실데이터로 이 자리에 뜨고, 아직 없으면 샘플 1~2종이 백업으로 보입니다.
+       내용은 mm-live.js 가 그리고, 영상은 youtube.com/embed/{id} 로만 재생합니다. -->
+  <section class="sec mm-extra" id="mlive" aria-labelledby="mliveTitle">
+    <div class="wrap" id="mliveWrap"></div>
   </section>
 
   <section class="sec mm-extra" id="talk">
@@ -2144,6 +2163,7 @@ html[dir="rtl"] .tf-pax span,html[dir="rtl"] .cx-g b,html[dir="rtl"] .cx-g span{
     </div>
     <div class="mmmn-g">
       <h4>미디어 · 채널</h4>
+      <a class="mmmn-i" href="#mlive" data-mmmn-go="#mlive"><span class="ic">📺</span><span class="tx"><b>엠라이브 (M-Live) · 엠튜브</b><small>라이브쇼핑 영상 · 바로 예약 · 장바구니</small></span><span class="go">›</span></a>
       <a class="mmmn-i" href="/news/" data-mmmn-go="/news/"><span class="ic">📰</span><span class="tx"><b>로컬 트래블 매거진</b><small>히든로컬타임즈 · 로컬·여행 뉴스</small></span><span class="go">›</span></a>
     </div>
     <div class="mmmn-g">
@@ -2940,6 +2960,12 @@ function sbFetch(path, opt) {
   });
 }
 
+/* 2026-12-19 — 📺 엠라이브(M-Live) 상품 영상: products 테이블에 video_url 컬럼이 없어
+   멤버스투어 상품 올리기(live 사업부)가 summary_ko 끝에 [[mlive:URL]] 표식으로 저장합니다.
+   맨투맨에서는 읽을 때 표식을 떼어 내고 영상 주소만 videoUrl 에 담습니다. */
+function mlvVideoOf(s) { var m = String(s || '').match(/\[\[mlive:([^\]\s]+)\]\]/); return m ? m[1] : ''; }
+function mlvClean(s) { return String(s || '').replace(/\s*\[\[mlive:[^\]\s]+\]\]\s*/g, ' ').replace(/[ \t]+\n/g, '\n').trim(); }
+
 /* 상품 — 테이블이 있으면 Supabase 행이 내장 상품을 덮어씁니다 */
 function loadProducts() {
   if (!sbOn()) return Promise.resolve();
@@ -2961,7 +2987,8 @@ function loadProducts() {
           region: normRegion(r.region || base.region), days: r.days || base.days, nights: r.nights != null ? r.nights : base.nights,
           price: Number(r.price_b2c || base.price || 0), photo: r.photo || base.photo,
           badge: r.badge || base.badge, it: it.length ? it : base.it, inc: inc.length ? inc : base.inc, exc: exc.length ? exc : base.exc,
-          sum: r.summary_ko || base.sum || '', sumEn: r.summary_en || base.sumEn || r.summary_ko || '',
+          sum: mlvClean(r.summary_ko) || base.sum || '', sumEn: mlvClean(r.summary_en) || base.sumEn || mlvClean(r.summary_ko) || '',
+          videoUrl: mlvVideoOf(r.summary_ko) || mlvVideoOf(r.summary_en) || '',
           min: r.min_pax || base.min || 2,
           three: normRegion(r.region) === 'africa' ? false : base.three,
           _db: true
@@ -2979,6 +3006,8 @@ function loadProducts() {
       });
       PRODUCTS = out;
       sbState = 'on';
+      /* 📺 엠라이브(M-Live) 쇼핑관 — 실데이터 live 상품이 들어오면 샘플 대신 바로 반영 */
+      try { if (window.MM_LIVE && window.MM_LIVE.render) window.MM_LIVE.render(); } catch (e) { }
     })
     .catch(function (e) { sbState = 'fallback'; console.warn('[mm] products fallback:', e.message); });
 }
@@ -3363,6 +3392,7 @@ function renderStyleChips() {
 
 function filtered() {
   var list = PRODUCTS.filter(function (p) {
+    if (p.region === 'live') return false;   /* 📺 엠라이브(M-Live) 상품은 엠라이브 쇼핑관에서만 보입니다 */
     if (state.scope === 'in') {
       if (!isDomestic(p)) return false;
       if (state.market && state.market !== 'all') {
@@ -8695,6 +8725,8 @@ faInit();
 <script src="mta-seller.js?v=20261216a" defer></script>
 <script src="mta-book.js?v=20261216a" defer></script>
 <script src="mm-book-hooks.js?v=20261216a" defer></script>
+<!-- 📺 엠라이브 (M-Live) · 엠튜브 쇼핑관 — 라이브쇼핑 영상 + 바로 예약 / 장바구니 (2026-12-19) -->
+<script src="mm-live.js?v=20261219a" defer></script>
 <script id="ui-tidy-js-20261216">
 /* 2026-12-16 · 첫 화면 정돈 — 떠 있는 「내 예약」 알약(mbkFab)이 히어로·본문을 가리지 않도록
    맨 위(스크롤 전)에서는 숨기고, 조금 내리면 다시 보입니다. 기능·장바구니는 그대로입니다. */

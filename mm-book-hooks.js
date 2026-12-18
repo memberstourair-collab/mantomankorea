@@ -17,7 +17,8 @@
 
   /* ---------------------------------------------------------- 카탈로그 */
   window.MTA_BOOK_CATALOG = function () {
-    var list = (window.PRODUCTS || []).map(function (p) {
+    /* 📺 엠라이브(M-Live) 상품(region='live')은 여행 투어 카탈로그에서 뺍니다 — 엠라이브 쇼핑관에서 따로 담습니다 (2026-12-19) */
+    var list = (window.PRODUCTS || []).filter(function (p) { return p && p.region !== 'live'; }).map(function (p) {
       var days = p.days ? p.days + '일' + (p.nights ? p.nights + '박' : '') : '';
       return {
         id: p.code, code: p.code, cat: 'tour',

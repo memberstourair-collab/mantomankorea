@@ -8,15 +8,18 @@
   · 멤버스투어(memberstourkorea.com) 상품 올리기에서 사업부 「엠라이브(M-Live)」로 올려
     최고관리자 승인을 받은 상품(products.region = 'live')을 Supabase 실데이터로 보여 줍니다.
     실제 live 상품이 아직 없으면 샘플 1~2종을 백업으로 보여 줍니다.
-  · 유튜브 주소를 youtube.com/embed/{영상ID} 로만 바꿔 재생합니다(iframe).
-    지원: youtube.com/watch?v= · youtu.be/ · youtube.com/shorts/ · youtube.com/live/ · youtube.com/embed/
+  · 영상 주소를 플랫폼별 embed 로 바꿔 재생합니다(iframe) — 유튜브 · 인스타그램 · 틱톡 (2026-12-19).
+    - 유튜브: youtube.com/embed/{영상ID} (16:9) · watch?v= · youtu.be/ · shorts/ · live/ · embed/
+    - 인스타그램: instagram.com/{reel|p|tv}/{CODE}/embed/ (9:16 세로) + 카드 안에 「인스타에서 보기」 새 탭 링크
+    - 틱톡: tiktok.com/embed/v2/{영상ID} (9:16 세로) + 카드 안에 「틱톡에서 보기」 새 탭 링크
+      단축 주소(vt.tiktok.com · vm.tiktok.com)는 숫자 ID 가 없어 상품 사진 + 재생 배지 + 「틱톡에서 영상 보기」 버튼으로 폴백
   · 영상 바로 아래에 상품명 · 판매가(특가 배지) · 「바로 예약」(bookingForm) · 「장바구니 담기」(mta-book.js) 버튼.
   · 13개 국어: 이 파일이 MM_I18N_DATA 에 문구를 보태고, mm-i18n.js 가 화면 언어에 맞춰 번역합니다.
   · 무한 재렌더 금지: mmHTML(같은 HTML 이면 쓰지 않음)로만 그리고, MutationObserver 로 다시 그리지 않습니다.
 */
 (function () {
   'use strict';
-  var V = '20261219a';
+  var V = '20261219b';
   if (window.MM_LIVE && window.MM_LIVE.v === V) return;
 
   var SEC_ID = 'mlive';
@@ -91,6 +94,21 @@
     ar: 'منتجات فيديو M-Live · M-Tube',
     hi: 'M-Live · M-Tube वीडियो उत्पाद'
   });
+  addI18n('인스타에서 보기', {
+    en: 'View on Instagram', zh: '在 Instagram 查看', 'zh-TW': '在 Instagram 檢視', ja: 'Instagram で見る',
+    ru: 'Смотреть в Instagram', es: 'Ver en Instagram', vi: 'Xem trên Instagram', th: 'ดูบน Instagram',
+    id: 'Lihat di Instagram', fr: 'Voir sur Instagram', ar: 'عرض على إنستغرام', hi: 'Instagram पर देखें'
+  });
+  addI18n('틱톡에서 보기', {
+    en: 'View on TikTok', zh: '在 TikTok 查看', 'zh-TW': '在 TikTok 檢視', ja: 'TikTok で見る',
+    ru: 'Смотреть в TikTok', es: 'Ver en TikTok', vi: 'Xem trên TikTok', th: 'ดูบน TikTok',
+    id: 'Lihat di TikTok', fr: 'Voir sur TikTok', ar: 'عرض على تيك توك', hi: 'TikTok पर देखें'
+  });
+  addI18n('틱톡에서 영상 보기', {
+    en: 'Watch on TikTok', zh: '在 TikTok 观看视频', 'zh-TW': '在 TikTok 觀看影片', ja: 'TikTok で動画を見る',
+    ru: 'Смотреть видео в TikTok', es: 'Ver vídeo en TikTok', vi: 'Xem video trên TikTok', th: 'ดูวิดีโอบน TikTok',
+    id: 'Tonton video di TikTok', fr: 'Voir la vidéo sur TikTok', ar: 'شاهد الفيديو على تيك توك', hi: 'TikTok पर वीडियो देखें'
+  });
 
   /* --------------------------------------------------------------- CSS */
   var CSS = ''
@@ -120,6 +138,16 @@
     + '.mlv-card{background:#fff;border:1px solid #D9EEEA;border-radius:22px;overflow:hidden;box-shadow:0 18px 40px -30px rgba(8,54,52,.55);display:flex;flex-direction:column;min-width:0}'
     + '.mlv-video{position:relative;width:100%;aspect-ratio:16/9;background:#0A2422;overflow:hidden}'
     + '.mlv-video iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}'
+    + '.mlv-video.mlv-vert{aspect-ratio:auto;background:radial-gradient(120% 80% at 50% 0%,#12454E 0%,#0A2422 72%);display:flex;align-items:center;justify-content:center}'
+    + '.mlv-vert .mlv-vbox{position:relative;width:100%;max-width:340px;aspect-ratio:9/16;background:#000;overflow:hidden}'
+    + '.mlv-vert .mlv-vbox iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}'
+    + '.mlv-shortbtn{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);z-index:3;display:inline-flex;align-items:center;gap:6px;max-width:calc(100% - 28px);padding:11px 16px;border-radius:999px;background:#fff;color:#0B4F62;font-size:12.5px;font-weight:800;text-decoration:none;white-space:nowrap;box-shadow:0 10px 24px -10px rgba(0,0,0,.65);letter-spacing:-.01em}'
+    + '.mlv-shortbtn::before{content:\'▶\';font-size:10px;line-height:1}'
+    + '.mlv-open{margin-inline-start:auto;display:inline-flex;align-items:center;gap:4px;padding:4px 9px;border-radius:999px;font-size:11px;font-weight:800;line-height:1.2;text-decoration:none;white-space:nowrap;color:#0B5B78;background:#EDF7FB;border:1px solid #C6E3EF}'
+    + '.mlv-open::after{content:\'↗\';font-size:11px;line-height:1}'
+    + '.mlv-open:hover{background:#E2F2F9}'
+    + '.mlv-open.ig{color:#8A2B6B;background:#FCEFF7;border-color:#F1C7E2}'
+    + '.mlv-open.tt{color:#0D2B33;background:#EEF4F5;border-color:#C6DBDF}'
     + '.mlv-poster{position:absolute;inset:0}'
     + '.mlv-poster img{width:100%;height:100%;object-fit:cover;display:block;opacity:.92}'
     + '.mlv-play{position:absolute;inset:0;margin:auto;width:58px;height:58px;border-radius:50%;background:rgba(10,36,34,.72);color:#fff;display:grid;place-items:center;font-size:22px;padding-left:4px;box-sizing:border-box;border:2px solid rgba(255,255,255,.7)}'
@@ -165,7 +193,7 @@
     }
   ];
 
-  /* ---------------------------------------------------------- YouTube 도우미 */
+  /* ------------------------------------- 영상 주소 도우미 — 유튜브 · 인스타그램 · 틱톡 */
   function ytId(url) {
     var s = String(url || '').trim();
     if (!s) return '';
@@ -175,6 +203,45 @@
   }
   function embedUrl(id) {
     return EMBED + encodeURIComponent(id) + '?rel=0&modestbranding=1&playsinline=1';
+  }
+  /* 영상 주소 → 플랫폼 정보. 지원하지 않는 주소면 null.
+     { kind:'youtube'|'instagram'|'tiktok', embed: iframe 주소, link: 새 탭 보조 링크, linkText: 보조 링크 문구, short: 단축 링크 } */
+  function videoInfo(url) {
+    var s = String(url || '').trim();
+    if (!s) return null;
+    var id = ytId(s);
+    if (id) return {
+      kind: 'youtube', id: id, embed: embedUrl(id),
+      link: 'https://www.youtube.com/watch?v=' + id, linkText: ''
+    };
+    var ig = s.match(/instagram\.com\/(?:[A-Za-z0-9_.]+\/)?(reel|reels|p|tv)\/([A-Za-z0-9_-]{5,})/i);
+    if (ig) {
+      var k = ig[1].toLowerCase(); if (k === 'reels') k = 'reel';
+      var code = ig[2];
+      return {
+        kind: 'instagram', code: code, sub: k,
+        embed: 'https://www.instagram.com/' + k + '/' + code + '/embed/',
+        link: 'https://www.instagram.com/' + k + '/' + code + '/',
+        linkText: '인스타에서 보기'
+      };
+    }
+    var tt = s.match(/tiktok\.com\/@([A-Za-z0-9_.]+)\/video\/(\d{8,})/i);
+    if (tt) return {
+      kind: 'tiktok', id: tt[2], user: tt[1],
+      embed: 'https://www.tiktok.com/embed/v2/' + tt[2],
+      link: 'https://www.tiktok.com/@' + tt[1] + '/video/' + tt[2], linkText: '틱톡에서 보기'
+    };
+    var tt2 = s.match(/tiktok\.com\/(?:video|v)\/(\d{8,})/i);
+    if (tt2) return {
+      kind: 'tiktok', id: tt2[1], embed: 'https://www.tiktok.com/embed/v2/' + tt2[1],
+      link: 'https://www.tiktok.com/video/' + tt2[1], linkText: '틱톡에서 보기'
+    };
+    var ts = s.match(/(?:https?:\/\/)?(?:www\.)?(vt|vm)\.tiktok\.com\/([A-Za-z0-9]+)/i);
+    if (ts) return {
+      kind: 'tiktok', short: true, embed: '',
+      link: 'https://' + ts[1].toLowerCase() + '.tiktok.com/' + ts[2] + '/', linkText: '틱톡에서 영상 보기'
+    };
+    return null;
   }
 
   /* ---------------------------------------------------------------- 데이터 */
@@ -226,16 +293,35 @@
     return !!(s && s.classList.contains('mm-force-show'));
   }
 
-  function videoHTML(it) {
-    var id = ytId(it.videoUrl);
+  /* 영상 영역 — 유튜브 16:9 / 인스타·틱톡 9:16 세로 · 단축 링크는 사진+재생 배지+버튼 폴백 */
+  function videoBox(it) {
+    var vi = videoInfo(it.videoUrl);
     var nm = nmOf(it);
-    if (id && isOpen()) {
-      return '<iframe src="' + embedUrl(id) + '" title="' + esc2(nm) + '" loading="eager"'
+    var photo = it.photo || 'images/hero-seoul.webp';
+    var vert = !!(vi && vi.kind !== 'youtube');
+    var cls = 'mlv-video' + (vert ? ' mlv-vert' : '');
+    if (vi && vi.embed && isOpen()) {
+      var frame = '<iframe src="' + esc2(vi.embed) + '" title="' + esc2(nm) + '" loading="eager"'
         + ' allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"'
         + ' referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>';
+      return '<div class="' + cls + '">' + (vert ? '<div class="mlv-vbox">' + frame + '</div>' : frame) + '</div>';
     }
-    var photo = it.photo || 'images/hero-seoul.webp';
-    return '<div class="mlv-poster"><img src="' + esc2(photo) + '" alt="" loading="lazy">' + (id ? '<span class="mlv-play" aria-hidden="true">▶</span>' : '') + '</div>';
+    if (vi && vi.short) {
+      /* 단축 링크(vt/vm.tiktok.com) — 숫자 영상 ID 가 없어 iframe 대신 깔끔한 폴백 */
+      return '<div class="' + cls + '"><div class="mlv-vbox">'
+        + '<div class="mlv-poster"><img src="' + esc2(photo) + '" alt="" loading="lazy">'
+        + '<span class="mlv-play" aria-hidden="true">▶</span></div>'
+        + '<a class="mlv-shortbtn" href="' + esc2(vi.link) + '" target="_blank" rel="noopener noreferrer">' + esc2(vi.linkText) + '</a>'
+        + '</div></div>';
+    }
+    var poster = '<div class="mlv-poster"><img src="' + esc2(photo) + '" alt="" loading="lazy">'
+      + (vi ? '<span class="mlv-play" aria-hidden="true">▶</span>' : '') + '</div>';
+    return '<div class="' + cls + '">' + (vert ? '<div class="mlv-vbox">' + poster + '</div>' : poster) + '</div>';
+  }
+  /* 인스타 · 틱톡 — 임베드가 로그인·차단으로 안 보일 때를 위한 새 탭 보조 링크 (카드 안) */
+  function openLinkHTML(vi) {
+    if (!vi || !vi.link || vi.short || vi.kind === 'youtube' || !vi.linkText) return '';
+    return '<a class="mlv-open ' + (vi.kind === 'instagram' ? 'ig' : 'tt') + '" href="' + esc2(vi.link) + '" target="_blank" rel="noopener noreferrer">' + esc2(vi.linkText) + '</a>';
   }
 
   function cartBtn(it, nm) {
@@ -251,14 +337,16 @@
     var nm = nmOf(it);
     var sm = sumOf(it);
     var price = Number(it.price) || 0;
+    var vi = videoInfo(it.videoUrl);
     var tags = '<span class="mlv-live">LIVE</span>';
     if (it.badge) tags += '<span class="mlv-badge">' + esc2(it.badge) + '</span>';
     if (it._liveSample) tags += '<span class="mlv-badge sample">샘플</span>';
+    tags += openLinkHTML(vi);
     var priceHtml = price > 0
       ? '<small>1인 기준</small><b>' + moneyOf(price) + '</b><span>원~</span>'
       : '<b class="mlv-tbd">' + esc2(typeof window.priceTbdText === 'function' ? window.priceTbdText() : '가격 미정 · 상담 안내') + '</b>';
     return '<article class="mlv-card" data-code="' + esc2(it.code) + '">'
-      + '<div class="mlv-video">' + videoHTML(it) + '</div>'
+      + videoBox(it)
       + '<div class="mlv-body">'
       + '<div class="mlv-tags">' + tags + '</div>'
       + '<h3 class="mlv-name">' + esc2(nm) + '</h3>'
@@ -366,6 +454,7 @@
     items: items,
     ytId: ytId,
     embedUrl: embedUrl,
+    videoInfo: videoInfo,
     samples: SAMPLES
   };
 

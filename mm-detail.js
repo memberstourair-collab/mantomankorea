@@ -17,7 +17,7 @@
    ========================================================================== */
 (function () {
   'use strict';
-  if (window.MMDetail && window.MMDetail.v === '20261218a') return;
+  if (window.MMDetail && window.MMDetail.v === '20261218b') return;
 
   /* ---- 13개 국어 라벨 ---------------------------------------------------- */
   var KO = 'ko', EN = 'en';
@@ -177,7 +177,7 @@
   }
   /* 표시할 때는 「점심 」 같은 머리말을 떼고 내용만 */
   function mealVal(v) {
-    return String(v || '').replace(/^(조식|아침|호텔식|중식|점심|런치|석식|저녁|만찬|breakfast|lunch|dinner)\s*(of\s*)?/i, '').trim();
+    return String(v || '').replace(/[\s:：]+$/, '').replace(/^(조식|아침|중식|점심|런치|석식|저녁|만찬|breakfast|lunch|dinner)\s*(of\s*)?[:：]?\s*/i, '').trim();
   }
   function hotelOf(text, lang) {
     var t = String(text), m = null;
@@ -212,11 +212,162 @@
     var m = RE_FLIGHT.exec(String(text));
     return m ? m[1].replace(/\s+/g, '') : '';
   }
+  /* ---- 2026-12-18 · 표 원문(「11/20 / 인천/광주 / OZ 369 / …」) 자동 정리 ----------
+     PDF·엑셀 일정표를 그대로 올리면 칸과 칸이 「/」로 이어 붙은 한 줄이 됩니다.
+     그런 줄은 칸 단위로 다시 나눠 날짜·항공편·시간·지역·관광·식사·숙소로 갈라 담습니다. */
+  var RE_SEP_SLASH = /\s+\/\s+/;
+  var RE_DATE_CELL = /^\d{1,2}\s*\/\s*\d{1,2}$/;
+  var RE_TIME_PAIR = /^(\d{1,2}:\d{2})\s*\/\s*(\d{1,2}:\d{2})$/;
+  var RE_FLIGHT_CELL = /^([A-Z]{1,3})\s?(\d{1,4})$/;
+  var RE_CITY_NOT = /(공원|광장|시장|거리|동굴|박물관|타워|마을|기지|유람|쇼|사찰|성당|전망|해변|계곡|폭포|호수|출발|도착)$/;
+  var RE_LABEL_HOTEL = /^(?:호텔|숙소|숙박|호텔명|숙박시설)$/;
+  var RE_LABEL_MEAL = /^(?:식사|식당|식사내역)$/;
+  var RE_NOISE_CELL = /^(?:전용차량|전일정|전일|차량|버스|가이드|현지가이드|일정|비고|기타|포함|불포함)$/;
+  var RE_ROUTE_CELL = /^[가-힣A-Za-z]{2,8}(?:\s*\/\s*[가-힣A-Za-z]{2,8})+$/;
+  var RE_CITY_CELL = /^(?:[가-힣]{2,5}|[가-힣]{2,5}\s?\([^)]*\))$/;
+  var RE_BOILER = /(상기\s*일정|변경될\s*수\s*있|감사드리|최선을\s*다하|저희\s*회사)/;
+
+  /* 「계 림」·「호 텔」처럼 한 글자씩 떨어진 칸 글자를 붙입니다 (한글 한 글자 연속만) */
+  function deSpaceHangul(s) {
+    var toks = String(s || '').split(/\s+/), out = [], run = [];
+    function isOne(t) { return /^[가-힣]$/.test(t); }
+    function flush() { if (run.length) { out.push(run.join('')); run = []; } }
+    for (var i = 0; i < toks.length; i++) {
+      if (isOne(toks[i])) { run.push(toks[i]); continue; }
+      flush(); out.push(toks[i]);
+    }
+    flush();
+    return out.join(' ').replace(/\s+/g, ' ').trim();
+  }
+  function splitCells(s) {
+    var out = [], buf = '', depth = 0, t = String(s || '');
+    for (var i = 0; i < t.length; i++) {
+      var c = t.charAt(i);
+      if (c === '[' || c === '(' || c === '（' || c === '【' || c === '<') depth++;
+      else if (c === ']' || c === ')' || c === '）' || c === '】' || c === '>') depth = Math.max(0, depth - 1);
+      if (depth === 0 && c === '/') {
+        /* 「11/20」·「08:40/11:15」처럼 숫자 사이의 「/」는 칸 구분이 아닙니다 */
+        var pv = t.charAt(i - 1), nx = t.charAt(i + 1);
+        if (/\d/.test(pv) && /\d/.test(nx)) { buf += c; continue; }
+        out.push(buf); buf = ''; continue;
+      }
+      buf += c;
+    }
+    out.push(buf);
+    return out.map(function (x) { return x.trim(); }).filter(Boolean);
+  }
+
+  function tidyTxt(v) {
+    return String(v || '').replace(/(미팅|조식|석식|중식|체크인|체크아웃|투숙)후/g, '$1 후')
+      .replace(/([가-힣])출발/g, '$1 출발').replace(/([가-힣])도착/g, '$1 도착');
+  }
+  /* 「호텔 계림 라마다호텔 또는 동급[준5성]」 처럼 앞에 붙은 라벨을 떼고 호텔명만 */
+  function aiTidyLabel(v) {
+    return String(v || '').replace(/^(?:호텔|숙소|숙박)\s+/, '').trim();
+  }
+  function aiTidy2(v) { return aiTidyLabel(tidyTxt(v)); }
+
+  /* 표 원문 한 줄 → 일차 카드 구조 */
+  function parseTableDay(raw, lang) {
+    var cells = splitCells(deSpaceHangul(raw));
+    var items = [], cities = [], meals = { b: '', l: '', d: '' }, stay = null, notes = [];
+    var mode = '', dep = '', arr = '', no = '', lastMove = null, arrUsed = false, routeItem = null;
+    function pushItem(txt, tm) {
+      var v = String(txt || '').replace(/^[▶▷►\-–—·•:]\s*/, '').trim();
+      v = tidyTxt(v);
+      if (!v || v.length > 120) return null;
+      for (var k = 0; k < items.length; k++) if (items[k].text === v) return items[k];
+      var it = { t: tm || '', text: v };
+      items.push(it);
+      return it;
+    }
+    /* 편명·열차·시간·출발/도착 문구를 하나의 이동 줄로 묶습니다
+       — 「08:40 OZ369 인천 국제공항 출발 → 11:15 광주 도착」 */
+    function newMove(text) {
+      if (routeItem && items[items.length - 1] === routeItem) {          /* 바로 앞 지역 이동 줄은 이 줄로 합칩니다 */
+        items.pop(); routeItem = null;
+      }
+      var it = pushItem(((dep ? dep + ' ' : '') + (no ? no + ' ' : '') + text).trim(), dep);
+      lastMove = it; arrUsed = false;
+      dep = ''; no = ''; return it;
+    }
+    var t = '';
+    cells.forEach(function (c0) {
+      var c = c0.replace(/^[▶▷►\-–—·•]+\s*/, '').trim();
+      if (!c) return;
+      if (RE_DATE_CELL.test(c)) return;                       /* 날짜 칸은 버립니다 */
+      var tp = RE_TIME_PAIR.exec(c);
+      if (tp) { dep = dep || tp[1]; arr = tp[2]; return; }
+      var fm = RE_FLIGHT_CELL.exec(c);
+      if (fm) { no = fm[1] + fm[2]; return; }
+      if (RE_LABEL_HOTEL.test(c)) { mode = 'hotel'; return; }
+      if (RE_LABEL_MEAL.test(c)) { mode = 'meal'; return; }
+      if (RE_NOISE_CELL.test(c)) return;
+      if (RE_BOILER.test(c)) { notes.push(c); return; }
+      if (mode === 'meal') {
+        var m = /^(조식|아침|breakfast|중식|점심|런치|lunch|석식|저녁|만찬|dinner)\s*[:：]?\s*(.*)$/i.exec(c);
+        if (m) {
+          var v = m[0].replace(/\s+/, ' ').trim();
+          if (/^(조식|아침|breakfast)/i.test(m[1])) meals.b = meals.b || v;
+          else if (/^(중식|점심|런치|lunch)/i.test(m[1])) meals.l = meals.l || v;
+          else meals.d = meals.d || v;
+          return;
+        }
+        pushItem(c, ''); mode = ''; return;
+      }
+      if (mode === 'hotel') {
+        var hs = hotelOf(aiTidy2(c), lang) || (/(호텔|리조트|콘도|숙소)/.test(c) ? { name: aiTidyLabel(c), grade: (RE_GRADE.exec(c) || [''])[0] } : null);
+        if (hs && hs.name) stay = stay || hs;
+        mode = '';
+        return;
+      }
+      /* 지역 이동 칸 — 「인천/광주」·「광주/계림」 */
+      if (RE_ROUTE_CELL.test(c)) {
+        var cs = c.split(/\s*\/\s*/);
+        cs.forEach(function (x) { if (cities.indexOf(x) < 0) cities.push(x); });
+        if (no || dep) { newMove(cs[0] + ' 출발' + (arr ? ' → ' + arr + ' ' + cs[cs.length - 1] + ' 도착' : '')); arrUsed = !!arr; arr = ''; }
+        else routeItem = pushItem(cs.join(' → '), '');
+        return;
+      }
+      if (RE_CITY_CELL.test(c) && !RE_CITY_NOT.test(c)) {
+        if (cities.indexOf(c) < 0) cities.push(c);
+        return;
+      }
+      if (/(호텔|리조트|콘도)/.test(c)) {
+        var h2 = hotelOf(aiTidy2(c), lang);
+        if (h2 && h2.name) { stay = stay || { name: h2.name, grade: h2.grade || (RE_GRADE.exec(c) || [''])[0] }; return; }
+      }
+      if (/출발/.test(c) && (no || dep)) { newMove(c); return; }
+      if (/도착/.test(c) && lastMove && arr && !arrUsed) {
+        lastMove.text += ' → ' + arr + ' ' + tidyTxt(c);
+        arrUsed = true; arr = '';
+        return;
+      }
+      pushItem(c, dep || t);
+      if (/출발|이동|도착|투숙|체크인/.test(c)) { dep = ''; arr = ''; }
+    });
+    if (no) newMove('');
+    if (!meals.b && !meals.l && !meals.d) meals = mealsOf(deSpaceHangul(raw));
+    if (!stay) {
+      var hs2 = hotelOf(deSpaceHangul(raw), lang);
+      if (hs2 && hs2.name && hs2.name !== '호텔') stay = hs2;
+    }
+    var title = cities.filter(function (x, i, a) { return a.indexOf(x) === i; }).join(' → ');
+    return { title: title, blocks: items, meals: meals, stay: stay, move: '', notes: notes };
+  }
+
   function parseDayStrings(list, lang) {
     var out = [];
     arr(list).forEach(function (raw, i) {
       var s = String(raw || '').trim();
       if (!s) return;
+      if (RE_SEP_SLASH.test(s) && !/\s[—–]\s/.test(s)) {          /* 표 원문 한 줄 */
+        var tp = parseTableDay(s, lang);
+        if (tp.blocks.length || tp.stay || tp.title) {
+          out.push({ n: i + 1, title: tp.title, blocks: tp.blocks, meals: tp.meals, stay: tp.stay, move: tp.move, notes: tp.notes });
+          return;
+        }
+      }
       var n = i + 1, m = RE_DAY_KO.exec(s) || RE_DAY_EN.exec(s);
       if (m) { n = Number(m[1]); s = s.slice(m[0].length); }
       var title = s, rest = '';
@@ -267,7 +418,13 @@
   /* ---- model ------------------------------------------------------------- */
   function build(p, lang) {
     var dt = (window.MM_DT || {})[p && p.code] || {};
-    var itinList = (lang !== 'ko' && p && p.itEn && p.itEn.length) ? p.itEn : ((p && p.it) || []);
+    var itinAll = (lang !== 'ko' && p && p.itEn && p.itEn.length) ? p.itEn : ((p && p.it) || []);
+    /* 「숙소: …」「식사: …」는 일정이 아니라 폼이 덧붙인 요약줄이라 일차에서 뺍니다 */
+    var itinList = arr(itinAll).filter(function (x) {
+      var s = String(x || '').trim();
+      if (/^숙소\s*[:：]/.test(s) || /^식사\s*[:：]/.test(s)) return false;
+      return !!s;
+    });
     var days;
 
     if (dt.days && dt.days.length) {

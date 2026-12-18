@@ -1811,6 +1811,17 @@ body:has(#mmGate) #mbkFab{opacity:0!important;pointer-events:none!important}
           <span class="mlv-bar-go">쇼핑관 열기</span>
         </a>
       </div>
+      <!-- 📍 여긴 어디지? — 영상·사진 속 여행지 찾기 (2026-12-19) · mm-spot-finder.js -->
+      <div class="mlv-bar-wrap" id="spotBarWrap">
+        <button type="button" class="mlv-bar spf-bar" data-spot-open aria-label="여긴 어디지? — 영상·사진 올리면 여행지 바로 찾기">
+          <span class="mlv-bar-ic" aria-hidden="true">📍</span>
+          <span class="mlv-bar-tx">
+            <b>여긴 어디지?</b>
+            <small>영상·사진 올리면 여행지 바로 찾기</small>
+          </span>
+          <span class="mlv-bar-go">찾아보기</span>
+        </button>
+      </div>
     </div>
   </section>
 
@@ -1887,6 +1898,13 @@ body:has(#mmGate) #mbkFab{opacity:0!important;pointer-events:none!important}
        실데이터로 이 자리에 뜨고, 아직 없으면 샘플 1~2종이 백업으로 보입니다.
        내용은 mm-live.js 가 그리고, 영상은 유튜브·인스타 릴스·틱톡은 embed 로, 직접 올린 영상 파일(.mp4/.mov/.webm)은 HTML5 <video> 로 재생합니다. -->
   <section class="sec mm-extra" id="mlive" aria-labelledby="mliveTitle">
+    <div class="wrap">
+      <button type="button" class="spf-entry" data-spot-open aria-label="여긴 어디지? — 영상·사진 올리면 여행지 바로 찾기">
+        <span class="spf-entry-ic" aria-hidden="true">📍</span>
+        <span class="spf-entry-tx"><b>여긴 어디지?</b><small>영상·사진 올리면 여행지 바로 찾기</small></span>
+        <span class="spf-entry-go">찾아보기</span>
+      </button>
+    </div>
     <div class="wrap" id="mliveWrap"></div>
   </section>
 
@@ -2164,6 +2182,7 @@ html[dir="rtl"] .tf-pax span,html[dir="rtl"] .cx-g b,html[dir="rtl"] .cx-g span{
     <div class="mmmn-g">
       <h4>미디어 · 채널</h4>
       <a class="mmmn-i" href="#mlive" data-mmmn-go="#mlive"><span class="ic">📺</span><span class="tx"><b>엠라이브 (M-Live) · 엠튜브</b><small>라이브쇼핑 영상 · 바로 예약 · 장바구니</small></span><span class="go">›</span></a>
+      <button type="button" class="mmmn-i" data-spot-open><span class="ic">📍</span><span class="tx"><b>여긴 어디지?</b><small>영상·사진 올리면 여행지 바로 찾기</small></span><span class="go">›</span></button>
       <a class="mmmn-i" href="/news/" data-mmmn-go="/news/"><span class="ic">📰</span><span class="tx"><b>로컬 트래블 매거진</b><small>히든로컬타임즈 · 로컬·여행 뉴스</small></span><span class="go">›</span></a>
     </div>
     <div class="mmmn-g">
@@ -2311,6 +2330,7 @@ html[dir="rtl"] .tf-pax span,html[dir="rtl"] .cx-g b,html[dir="rtl"] .cx-g span{
     <div class="gk-view" id="gkChat">
     <div class="genie-msgs" id="genieMsgs" aria-live="polite"></div>
     <div class="genie-quick" id="genieQuick">
+      <button type="button" data-spot-open>📍 여긴 어디지?</button>
       <button type="button" data-gq="일본 3박4일 추천해줘">일본 3박4일</button>
       <button type="button" data-gq="베트남 다낭 가족여행 견적">다낭 가족</button>
       <button type="button" data-gq="골프 3박4일 상품 있어?">골프</button>
@@ -8727,6 +8747,8 @@ faInit();
 <script src="mm-book-hooks.js?v=20261216a" defer></script>
 <!-- 📺 엠라이브 (M-Live) · 엠튜브 쇼핑관 — 라이브쇼핑 영상 + 바로 예약 / 장바구니 (2026-12-19) -->
 <script src="mm-live.js?v=20261219c" defer></script>
+<!-- 📍 여긴 어디지? — 영상·사진 속 여행지 찾기 (2026-12-19) -->
+<script src="mm-spot-finder.js?v=20261219a" defer></script>
 <script id="ui-tidy-js-20261216">
 /* 2026-12-16 · 첫 화면 정돈 — 떠 있는 「내 예약」 알약(mbkFab)이 히어로·본문을 가리지 않도록
    맨 위(스크롤 전)에서는 숨기고, 조금 내리면 다시 보입니다. 기능·장바구니는 그대로입니다. */

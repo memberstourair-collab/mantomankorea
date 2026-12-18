@@ -5168,12 +5168,12 @@ function gaiPrompt(memo, fileMode) {
   var m = String(memo || '').replace(/\s+/g, ' ').trim();
   /* 파일에서 뽑은 글 — 워커가 메시지를 1,200자로 자르므로(MAX_CHARS) 안내문을 줄여 본문에 600자까지 싣는다 */
   if (fileMode) {
-    m = m.slice(0, 600);
+    m = m.slice(0, 560);
     return '첨부 파일 글이다. JSON 하나로만 답해라.\n' +
       '오늘 ' + todayISO() + ' (내년 ' + (Number(todayISO().slice(0, 4)) + 1) + ').\n' +
       '내용: "' + m + '"\n' +
       '형식: {"dest":"목적지 한국어(다낭)","country":"국가·권역 한국어(베트남, 제주)","group":"korea|japan|china|sea|taiwan|europe|america|oceania|russia_ca|africa|cruise|other","type":"workshop|incentive|golf|family|student|pilgrimage|corporate|other","pax":0,"date":"YYYY-MM-DD|null","dateText":"","nights":0,"days":0,"hotel":"3|4|5|resort|","budget":"","extras":["golf","bus","meeting","meal","noshop","guide","pickup","spa","show","ski","insurance"],"summary":"한 줄 요약"}\n' +
-      '규칙: 40명→pax=40, 3박4일→nights=3,days=4. 없으면 ""·0·null. 연도 없으면 가장 가까운 미래 날짜.';
+      '규칙: 40명→pax=40, 3박4일→nights=3,days=4. 없으면 ""·0·null. 연도 없으면 가장 가까운 미래 날짜. budget은 파일에 적힌 1인 예산 그대로(계산 금지). 인원은 「총 N명」 우선.';
   }
   m = m.slice(0, 400);
   return '단체 여행 문의 메모를 아래 JSON 하나로만 정리해라. 설명·마크다운·코드펜스 없이 JSON 객체만 출력.\n' +
@@ -5928,12 +5928,21 @@ function gaifDigest(text, name, budget) {
     if (s > 0) { for (var j = 0; j < alias.length; j++) { if (l.indexOf(alias[j]) >= 0) { s += 5; break; } } }
     return { i: i, s: s, l: l };
   });
+  /* 문서 맨 윗부분(제목·기간·인원이 보통 모이는 자리)은 점수와 상관없이 먼저 싣는다
+     — 2026-12-19 실제 xlsx 검증에서 「… 3박 4일 · 총 16명」 줄이 빠져 AI가 인원을 놓쳤음 */
   var pick = [], used = 0;
+  scored.slice(0, 3).forEach(function (x) {
+    var t = x.l.length > 120 ? x.l.slice(0, 119) + '…' : x.l;
+    if (used + t.length + 1 > remain * 0.55) return;
+    pick.push({ i: x.i, t: t }); used += t.length + 1;
+  });
+  var picked = {};
+  pick.forEach(function (x) { picked[x.i] = 1; });
   scored.slice().sort(function (a, b) { return (b.s - a.s) || (a.i - b.i); }).forEach(function (x) {
-    if (x.s <= 0) return;
+    if (x.s <= 0 || picked[x.i]) return;
     var t = x.l.length > 140 ? x.l.slice(0, 139) + '…' : x.l;
     if (used + t.length + 1 > remain) return;
-    pick.push({ i: x.i, t: t }); used += t.length + 1;
+    pick.push({ i: x.i, t: t }); used += t.length + 1; picked[x.i] = 1;
   });
   if (!pick.length) {
     for (var i = 0; i < lines.length && used < remain; i++) {
@@ -5948,6 +5957,8 @@ function gaifDigest(text, name, budget) {
 function gaifSyncMemo() {
   var ta = $('#gaiText'); if (!ta) return;
   var list = (GAI_STATE.attach || []).filter(function (a) { return a.status === 'ok' && a.text; });
+  /* 마지막에 올린 파일을 앞에 둔다 — AI가 가장 새 조건을 먼저 읽게 */
+  list = list.slice().reverse();
   var per = list.length ? Math.max(180, Math.floor(GAIF_BUDGET / list.length)) : 0;
   var parts = list.map(function (a) { return gaifDigest(a.text, a.name, per); });
   list.forEach(function (a, i) {

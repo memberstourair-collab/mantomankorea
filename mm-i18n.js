@@ -16,7 +16,7 @@
    ========================================================================== */
 (function () {
   'use strict';
-  if (window.MM_I18N && window.MM_I18N.v === '20261215a') return;
+  if (window.MM_I18N && window.MM_I18N.v === '20261218a') return;
 
   var LANGS = [
     { code: 'ko', label: '한국어', short: 'KO', locale: 'ko-KR' },
@@ -203,10 +203,15 @@
       if (saved != null && node.nodeValue !== saved) node.nodeValue = saved;
       return;
     }
-    /* 언어를 바꿔도 원문(한국어)을 기준으로 다시 번역한다 */
+    /* 언어를 바꿔도 원문(한국어)을 기준으로 다시 번역한다.
+       2026-12-18 — 예전에는 「한국어로 되돌린 뒤 다시 번역」해서 지나갈 때마다
+       글자가 두 번 바뀌었고, 그 변경이 MutationObserver 에 잡혀 번역이 무한 반복됐습니다.
+       이제는 원문에서 번역문을 만들어 「지금 글자와 다를 때만」 씁니다. */
     var base = (saved != null) ? saved : raw;
-    if (saved != null && node.nodeValue !== saved) node.nodeValue = saved;
-    if (!HANGUL.test(base)) return;
+    if (!HANGUL.test(base)) {
+      if (saved != null && node.nodeValue !== saved && !HANGUL.test(node.nodeValue)) node.nodeValue = saved;
+      return;
+    }
     var out = translate(base);
     if (out == null) return;
     if (saved == null) ORIG_TEXT.set(node, raw);
@@ -224,12 +229,15 @@
         if (saved && saved[a] != null && v !== base) el.setAttribute(a, base);
         continue;
       }
-      if (saved && saved[a] != null && v !== base) el.setAttribute(a, base);
       var out = translate(base);
-      if (out == null) continue;
+      if (out == null) {
+        if (saved && saved[a] != null && v !== base) el.setAttribute(a, base);
+        continue;
+      }
       if (!saved) { saved = {}; ORIG_ATTR.set(el, saved); }
       if (saved[a] == null) saved[a] = base;
-      el.setAttribute(a, out);
+      /* 같은 값으로 다시 쓰면 DOM 변경 기록만 쌓여 재번역 루프가 됩니다 */
+      if (v !== out) el.setAttribute(a, out);
     }
   }
 
@@ -269,19 +277,27 @@
       }
       walk(document.body);
       paintMenu();
+      quiet(200);          /* 이 패스가 쓴 글자는 스스로를 다시 부르지 않습니다 */
     } finally {
       applying = false;
     }
   }
   var titleOrig = null;
 
+  /* 2026-12-18 — 무한 재렌더 차단.
+     예전에는 DOM 이 바뀔 때마다(80ms) 번역을 다시 하고, 그 끝에 사이트의
+     MM_I18N_RERENDER()(여행 폴더·히어로·칩 innerHTML 재작성)까지 불렀습니다.
+     그 재작성이 다시 MutationObserver 에 걸려 → 재번역 → 또 재작성 … 초당 12회씩
+     첫 화면이 파괴/재생성되었습니다(화면 떨림 + 클릭이 사라짐).
+     이제 자동 패스는 「번역 입히기」만 하고, 다시 그리기는 언어를 바꿀 때만 합니다. */
+  var quietUntil = 0;
+  function quiet(ms) { var t = Date.now() + (ms == null ? 180 : ms); if (t > quietUntil) quietUntil = t; }
+
   function schedule(ms) {
     if (timer) clearTimeout(timer);
     timer = setTimeout(function () {
       timer = null;
       applyAll();
-      /* 사이트가 JS로 그리는 칩·목록도 같은 언어로 다시 (순서 경합 방지) */
-      try { if (window.MM_I18N_RERENDER) window.MM_I18N_RERENDER(); } catch (e) { }
     }, ms == null ? 60 : ms);
   }
 
@@ -290,7 +306,7 @@
     var menu = document.getElementById('mmLangMenu');
     var label = document.getElementById('mmLangLabel');
     var cur = langOf(lang);
-    if (label) label.textContent = cur.short;
+    if (label && label.textContent !== cur.short) label.textContent = cur.short;
     if (!menu) return;
     if (!menu.children.length) {
       menu.innerHTML = LANGS.map(function (l) {
@@ -299,17 +315,23 @@
       }).join('');
     }
     Array.prototype.forEach.call(menu.querySelectorAll('button'), function (b) {
-      b.classList.toggle('on', b.getAttribute('data-lang') === lang);
-      b.setAttribute('aria-checked', b.getAttribute('data-lang') === lang ? 'true' : 'false');
+      var on = b.getAttribute('data-lang') === lang;
+      if (b.classList.contains('on') !== on) b.classList.toggle('on', on);
+      var ac = on ? 'true' : 'false';
+      if (b.getAttribute('aria-checked') !== ac) b.setAttribute('aria-checked', ac);
     });
   }
 
   function setLang(code, opts) {
     code = canonical(code) || 'ko';
+    var changed = (code !== lang);
     lang = code;
     try { localStorage.setItem('mm_lang', code); } catch (e) { /* private mode */ }
-    /* 동적으로 그리는 부분(바로가기 칩·지상 서비스·범위 탭)은 언어가 바뀐 뒤 다시 그립니다 */
-    try { if (window.MM_I18N_RERENDER) window.MM_I18N_RERENDER(); } catch (e) { }
+    /* 동적으로 그리는 부분(바로가기 칩·지상 서비스·범위 탭)은 언어가 바뀔 때만 다시 그립니다 */
+    if (changed) {
+      quiet(500);
+      try { if (window.MM_I18N_RERENDER) window.MM_I18N_RERENDER(); } catch (e) { }
+    }
     applyAll();
     if (!opts || !opts.silent) {
       // 사이트 자체 setLang이 다시 그리는 화면까지 따라가기 위해 한 번 더
@@ -385,6 +407,7 @@
     lang = saved;
     if (lang !== 'ko') {
       /* ?lang=el 처럼 처음부터 다른 언어면, JS로 그린 칩도 그 언어로 다시 그립니다 */
+      quiet(800);
       try { if (window.MM_I18N_RERENDER) window.MM_I18N_RERENDER(); } catch (e) { }
       applyAll();
       schedule(400);
@@ -394,8 +417,13 @@
       paintMenu();
     }
     try {
-      new MutationObserver(function () { if (!applying) schedule(80); })
-        .observe(document.body, { childList: true, subtree: true });
+      new MutationObserver(function () {
+        if (applying) return;
+        /* 방금 우리가 쓴 변경이면 바로는 다시 부르지 않고, 조용해진 뒤 한 번만 확인합니다.
+           (확인 패스는 이미 번역된 글자를 건드리지 않으므로 거기서 멈춥니다) */
+        if (Date.now() < quietUntil) { if (!timer) schedule(quietUntil - Date.now() + 120); return; }
+        schedule(120);
+      }).observe(document.body, { childList: true, subtree: true });
     } catch (e) { }
   }
 
@@ -403,7 +431,7 @@
   else boot();
 
   window.MM_I18N = {
-    v: '20261217b',
+    v: '20261218a',
     langs: LANGS,
     lang: function () { return lang; },
     set: setLang,

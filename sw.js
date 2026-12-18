@@ -6,7 +6,7 @@
   https://mantomankorea.com/rights.html
 */
 /* 맨투맨코리아 PWA 서비스워커 — 셸은 캐시, HTML은 네트워크 우선 */
-var CACHE = 'mantoman-v55';   /* 2026-12-18 v55 — /news/ 12/18 여행뉴스 2건(부산 김해공항·부산항 인바운드 관문, 외국인 QR 결제 11만 개) · 이전 v54 — 5대 그랜드 투어(실크로드·중국 전국일주·베트남 종단·한국 전국일주 인바운드·세계일주 21일) + 세계일주 세부지역 + /news/ 발행·운영 멤버스투어 · 이전 v53 — 하이커우 4종 요약 다국어 */
+var CACHE = 'mantoman-v56';   /* 2026-12-18 v56 — [긴급] PC 화면 떨림·클릭 불가 수정: 번역 MutationObserver 가 여행 폴더·히어로·칩을 초당 12회 다시 그리던 무한 재렌더 루프 차단(mm-i18n.js 멱등화·재렌더는 언어 변경 시에만, index.html mmHTML 동일 HTML 스킵), 입장 코드 입력 뒤 마우스 휠·터치 스크롤이 막혀 있던 lock-gate.js 리스너 누수 수정 · 이전 v55 — /news/ 12/18 여행뉴스 2건 */
 var SHELL = [
   './', './index.html', './zh.html', './lock-gate.js', './manifest.json',
   './images/logo-mark.png', './images/mantoman-logo.png', './images/logo-mark-96.png',

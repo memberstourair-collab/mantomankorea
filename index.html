@@ -1717,7 +1717,7 @@ body:has(#mmGate) #mbkFab{opacity:0!important;pointer-events:none!important}
 </head>
 <body>
 <!-- 정식 오픈 전 관계자 전용 입장 잠금 (2026-12-15) · lock-gate.js -->
-<script src="lock-gate.js?v=35"></script>
+<script src="lock-gate.js?v=36"></script>
 
 <header class="topbar">
   <div class="wrap">
@@ -2753,6 +2753,17 @@ function t(k, v) { var s = (L[lang] && L[lang][k]) || (L.ko[k] || k); return Str
 /* ---- helpers ------------------------------------------------------------ */
 function $(s, r) { return (r || document).querySelector(s); }
 function $$(s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); }
+/* 2026-12-18 — 같은 HTML이면 다시 쓰지 않습니다.
+   index.html 의 여행 폴더·히어로·칩은 언어가 바뀌거나 상태가 바뀔 때 다시 그리는데,
+   같은 내용을 그대로 innerHTML 에 넣으면 DOM 이 통째로 새로 만들어집니다.
+   그러면 (1) 화면이 깜빡이고(떨림) (2) 누르던 버튼이 교체되어 클릭이 사라지고
+   (3) mm-i18n.js 의 MutationObserver 가 다시 번역을 걸어 무한 재렌더가 됩니다. */
+function mmHTML(el, html) {
+  if (!el) return false;
+  if (el.innerHTML === html) return false;
+  el.innerHTML = html;
+  return true;
+}
 function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]; }); }
 function money(n) { return Number(n || 0).toLocaleString('ko-KR'); }
 function won(n) { return money(n) + '원'; }
@@ -2925,7 +2936,7 @@ function renderChannels() {
   ];
   /* 첫 화면 바로가기 — 같은 순서(항공·호텔·국내(인바운드)·해외(아웃바운드))를 히어로 맨 위에도 둔다 (2026-12-12 · 12-16 순서 변경) */
   var qc = document.getElementById('quickCats');
-  if (qc) qc.innerHTML = ch.slice(0, 4).map(function (c) {
+  if (qc) mmHTML(qc, ch.slice(0, 4).map(function (c) {
     var qlabel = mmDict(c.title);   /* 15개 국어 전체 이름 — 국내(인바운드) · 해외(아웃바운드) */
     /* 「국내(인바운드)」처럼 괄호가 붙은 이름은 두 줄로 — 폰 4칸에서도 잘리지 않게 */
     var mm = qlabel.match(/^(.+?)\s*[（(](.+?)[）)]$/);
@@ -2934,8 +2945,8 @@ function renderChannels() {
       : '<b>' + qlabel + '</b>';
     return '<button type="button" class="qc-b" data-act="' + c.acts + '" aria-label="' + qlabel + '">' +
       '<span class="ic">' + c.ico + '</span>' + inner + '</button>';
-  }).join('');
-  $('#channelsGrid').innerHTML = ch.map(function (c) {
+  }).join(''));
+  mmHTML($('#channelsGrid'), ch.map(function (c) {
     var label = lang === 'en' ? c.en : c.title;
     var inner = (c.photo ? '<img class="ch-photo" src="' + c.photo + '" alt="" width="640" height="640" loading="eager" decoding="async" fetchpriority="high">' : '') +
       '<div class="ico">' + c.ico + '</div>' + (c.tag ? '<span class="tag">' + c.tag + '</span>' : '') +
@@ -2943,7 +2954,7 @@ function renderChannels() {
       '<span class="go">' + t('f.open') + ' →</span>';
     if (c.href) return '<a class="ch" href="' + c.href + '" target="_blank" rel="noopener">' + inner + '</a>';
     return '<button class="ch' + (c.cls ? ' ' + c.cls : '') + '" data-act="' + c.acts + '" style="text-align:left">' + inner + '</button>';
-  }).join('');
+  }).join(''));
 }
 
 /* ---- 2026-12-17 · 오늘의 여행지 쇼케이스 — 일차(day of year)로 시드 회전 -------
@@ -2998,7 +3009,7 @@ function renderDailyHero() {
   var dots = HERO_SLIDES.map(function (_, j) {
     return '<button type="button" class="dst-dot' + (j === i ? ' on' : '') + '" data-dst-dot="' + j + '" aria-label="' + (j + 1) + '" aria-pressed="' + (j === i ? 'true' : 'false') + '"></button>';
   }).join('');
-  host.innerHTML = '<img class="dst-img" src="' + esc(s.img) + '" alt="' + esc(title) + '" loading="eager" decoding="async" onerror="this.onerror=null;this.src=\'images/hero-seoul.webp\'">' +
+  mmHTML(host, '<img class="dst-img" src="' + esc(s.img) + '" alt="' + esc(title) + '" loading="eager" decoding="async" onerror="this.onerror=null;this.src=\'images/hero-seoul.webp\'">' +
     '<div class="dst-shade"></div>' +
     '<span class="dst-count">' + esc(dayTxt) + ' · ' + (i + 1) + ' / ' + n + '</span>' +
     '<div class="dst-dots" role="group" aria-label="' + esc(kick) + '">' + dots + '</div>' +
@@ -3009,7 +3020,7 @@ function renderDailyHero() {
       '<b class="dst-title">' + esc(title) + '</b>' +
       '<span class="dst-sub">' + esc(line) + '</span>' +
       '<div class="dst-row"><button type="button" class="dst-cta" data-scope="' + s.scope + '">' + esc(goTxt) + ' →</button></div>' +
-    '</div>';
+    '</div>');
 }
 function heroStep(d) { heroOff += d; renderDailyHero(); }
 function heroGoDot(i) { var n = HERO_SLIDES.length; var cur = heroTodayIndex(); heroOff += (i - cur); renderDailyHero(); }
@@ -3161,10 +3172,10 @@ function renderChips() {
   if (state.scope !== 'out') { host.hidden = true; host.innerHTML = ''; if (state.scope !== 'in') state.region = 'all'; state.sub = 'all'; return; }
   if (state.region && state.region !== 'all' && OUT_CHIPS.indexOf(state.region) < 0) state.region = 'all';
   host.hidden = false;
-  host.innerHTML = OUT_CHIPS.map(function (k) {
+  mmHTML(host, OUT_CHIPS.map(function (k) {
     var on = state.region === k;
     return '<button type="button" data-r="' + k + '"' + (on ? ' class="on"' : '') + ' aria-pressed="' + (on ? 'true' : 'false') + '">' + esc(chipLabel(k)) + '</button>';
-  }).join('');
+  }).join(''));
 }
 function renderSubChips() {
   var host = $('#subChips');
@@ -3176,12 +3187,12 @@ function renderSubChips() {
   host.hidden = false;
   var g = state.region;
   /* 2단계 세부지역 — '전체' 칩 없음. 고른 세부지역을 다시 누르면 국가 전체로 복귀 */
-  host.innerHTML = subs.map(function (s) {
+  mmHTML(host, subs.map(function (s) {
     var n = subCountOf(g, s.key);
     var lab = taxOn() ? MTA_TAX.subLabel(g, s.key, taxLang()) : s.key;
     var on = state.sub === s.key;
     return '<button type="button" data-sub="' + s.key + '"' + (on ? ' class="on"' : '') + (n ? '' : ' style="opacity:.62"') + ' aria-pressed="' + (on ? 'true' : 'false') + '">' + esc(lab) + '<em>' + n + '</em></button>';
-  }).join('');
+  }).join(''));
 }
 
 var OB_STYLES = [['all', '전체'], ['senior', '효도 · 여유일정'], ['family', '가족'], ['golf', '골프'], ['group', '모임 · 단체']];
@@ -3572,10 +3583,10 @@ function renderScopeTabs() {
   var cur = state.scope === 'in' ? 'in' : (state.scope === 'out' ? 'out' : '');
   /* 범위 탭은 국내(인바운드) · 해외(아웃바운드) 두 개만 — 전체 탭 없음 */
   var items = [['in', '🇰🇷 ' + scopeLabel('in')], ['out', '✈️ ' + scopeLabel('out')]];
-  host.innerHTML = items.map(function (it) {
+  mmHTML(host, items.map(function (it) {
     return '<button type="button" role="tab" data-scope="' + it[0] + '" aria-selected="' + (cur === it[0] ? 'true' : 'false') +
       '" class="' + (cur === it[0] ? 'on' : '') + '">' + esc(it[1]) + '</button>';
-  }).join('');
+  }).join(''));
 }
 function renderChipHead() {
   var el = document.getElementById('chipHead');
@@ -3583,7 +3594,7 @@ function renderChipHead() {
   var s = '';
   if (state.scope === 'in') s = lang === 'en' ? 'Choose an inbound market — tap the same chip again to clear' : '방한 시장 권역을 고르면 상품이 좁혀집니다 · 같은 칩을 다시 누르면 해제';
   else if (state.scope === 'out') s = lang === 'en' ? 'Choose a country — the sub-regions appear below; tap again to clear' : '국가를 고르면 세부지역 칩이 열립니다 · 같은 칩을 다시 누르면 해제';
-  el.textContent = s;
+  if (el.textContent !== s) el.textContent = s;
   el.hidden = !s;
 }
 
@@ -3615,15 +3626,15 @@ function renderSvcRow() {
       { ic: '🆘', t: '24시간 긴급 SOS', s: '영사콜센터 · 주요국 긴급번호', act: 'sos-out' },
       { ic: '🛡️', t: '여행자보험', s: '해외여행자보험 · 1일 2,900원부터', href: 'https://memberstourkorea.com/#insurance', ext: 1, cls: 'ins' }
     ];
-  } else { host.innerHTML = ''; return; }
-  host.innerHTML = '<div class="svc-h"><b>' + esc(mmDict('지상 · 부가 서비스')) + '</b><span>' +
+  } else { mmHTML(host, ''); return; }
+  mmHTML(host, '<div class="svc-h"><b>' + esc(mmDict('지상 · 부가 서비스')) + '</b><span>' +
     esc(mmDict('여행 준비에 필요한 것들을 한곳에')) + '</span></div><div class="svc-grid">' +
     rows.map(function (r) {
       var inner = '<span class="ic" aria-hidden="true">' + r.ic + '</span><span class="tx"><b>' + esc(mmDict(r.t)) +
         '</b><small>' + esc(mmDict(r.s)) + '</small></span>';
       if (r.href) return '<a class="svc-c' + (r.cls ? ' ' + r.cls : '') + '" href="' + r.href + '" target="_blank" rel="noopener">' + inner + '</a>';
       return '<button type="button" class="svc-c' + (r.cls ? ' ' + r.cls : '') + '" data-act="' + r.act + '">' + inner + '</button>';
-    }).join('') + '</div>';
+    }).join('') + '</div>');
 }
 
 function renderGrid() {
@@ -6839,7 +6850,7 @@ faInit();
 <script src="mm-i18n-data.js?v=20261218a"></script>
 <script src="mm-pass-i18n.js?v=20261216a"></script>
 <script src="brand-i18n.js?v=20261209"></script>
-<script src="mm-i18n.js?v=20261218a" defer></script>
+<script src="mm-i18n.js?v=20261218b" defer></script>
 <!-- 🏨 LiteAPI 실시간 호텔 검색 (#hotels 섹션) — 워커 없으면 실측 샘플 -->
 <script src="hotels-live.js?v=20261216a" defer></script>
 <div data-mtm-origin="MTM-ORIGIN-20261209-CAB98972" hidden aria-hidden="true"></div>

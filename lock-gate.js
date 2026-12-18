@@ -149,24 +149,39 @@
       observerRefs.push(mo);
     } catch (e) { }
 
+    /* 2026-12-18 — 잠금 중에만 막고, 풀면 반드시 떼어 냅니다.
+       (예전에는 이 리스너들을 그대로 둔 채 잠금만 풀어서, 코드를 입력한 PC 세션에서는
+        마우스 휠·터치 스크롤이 영영 막혀 있었습니다 — 「화면이 안 넘어감」) */
     var stop = function (e) { if (!gate.contains(e.target)) { e.preventDefault(); } };
-    window.addEventListener('wheel', stop, { passive: false });
-    window.addEventListener('touchmove', stop, { passive: false });
-    window.addEventListener('focusin', function (e) {
+    var keepFocus = function (e) {
       if (!gate.contains(e.target)) {
         try { var inp = gate.querySelector('#mmGateCode'); if (inp) inp.focus(); } catch (err) { }
       }
-    });
-    window.addEventListener('keydown', function (e) {
+    };
+    var blockEsc = function (e) {
       if (e.key === 'Escape') { e.preventDefault(); }
-    });
+    };
+    window.addEventListener('wheel', stop, { passive: false });
+    window.addEventListener('touchmove', stop, { passive: false });
+    window.addEventListener('focusin', keepFocus);
+    window.addEventListener('keydown', blockEsc);
+    lockHandlers.push([['wheel', stop, { passive: false }], ['touchmove', stop, { passive: false }],
+      ['focusin', keepFocus, false], ['keydown', blockEsc, false]]);
   }
 
   var observerRefs = [];
+  var lockHandlers = [];
 
   function unlockBehind() {
     for (var j = 0; j < observerRefs.length; j++) { try { observerRefs[j].disconnect(); } catch (e) { } }
     observerRefs.length = 0;
+    for (var k = 0; k < lockHandlers.length; k++) {
+      var hs = lockHandlers[k];
+      for (var m = 0; m < hs.length; m++) {
+        try { window.removeEventListener(hs[m][0], hs[m][1], hs[m][2]); } catch (e) { }
+      }
+    }
+    lockHandlers.length = 0;
     for (var i = 0; i < touched.length; i++) {
       var el = touched[i];
       try { el.removeAttribute('inert'); } catch (e) { }

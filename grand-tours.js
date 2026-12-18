@@ -18,6 +18,30 @@
    · 북유럽 NEALL · 튀르키예 TRALL · 미국 USALL · 캐나다 CAALL · 호주 AUALL
    · 뉴질랜드 NZALL · 러시아 RUALL · 중앙아시아 CENALL · 이집트 EGALL
    · 모로코 MAALL · 케냐·탄자니아 KEALL
+   ---- 나라별 전국일주 20종 (2026-12-18 두 번째 묶음) ----------------------------
+   · 일본 JPALL · 대만 TWALL · 태국 THALL · 필리핀 PHALL · 인도네시아 IDALL
+   · 말레이시아·싱가포르 MYALL · 서유럽 EUALL · 이베리아 ESALL · 동유럽·발칸 EEALL
+   · 북유럽 NEALL · 튀르키예 TRALL · 미국 USALL · 캐나다 CAALL · 호주 AUALL
+   · 뉴질랜드 NZALL · 러시아 RUALL · 중앙아시아 CENALL · 이집트 EGALL
+   · 모로코 MAALL · 케냐·탄자니아 KEALL
+   ---- 나라별 전국일주 20종 (2026-12-18 두 번째 묶음) ----------------------------
+   · 일본 JPALL · 대만 TWALL · 태국 THALL · 필리핀 PHALL · 인도네시아 IDALL
+   · 말레이시아·싱가포르 MYALL · 서유럽 EUALL · 이베리아 ESALL · 동유럽·발칸 EEALL
+   · 북유럽 NEALL · 튀르키예 TRALL · 미국 USALL · 캐나다 CAALL · 호주 AUALL
+   · 뉴질랜드 NZALL · 러시아 RUALL · 중앙아시아 CENALL · 이집트 EGALL
+   · 모로코 MAALL · 케냐·탄자니아 KEALL
+   ---- 나라별 전국일주 20종 (2026-12-18 두 번째 묶음) ----------------------------
+   · 일본 JPALL · 대만 TWALL · 태국 THALL · 필리핀 PHALL · 인도네시아 IDALL
+   · 말레이시아·싱가포르 MYALL · 서유럽 EUALL · 이베리아 ESALL · 동유럽·발칸 EEALL
+   · 북유럽 NEALL · 튀르키예 TRALL · 미국 USALL · 캐나다 CAALL · 호주 AUALL
+   · 뉴질랜드 NZALL · 러시아 RUALL · 중앙아시아 CENALL · 이집트 EGALL
+   · 모로코 MAALL · 케냐·탄자니아 KEALL
+   ---- 나라별 전국일주 20종 (2026-12-18 두 번째 묶음) ----------------------------
+   · 일본 JPALL · 대만 TWALL · 태국 THALL · 필리핀 PHALL · 인도네시아 IDALL
+   · 말레이시아·싱가포르 MYALL · 서유럽 EUALL · 이베리아 ESALL · 동유럽·발칸 EEALL
+   · 북유럽 NEALL · 튀르키예 TRALL · 미국 USALL · 캐나다 CAALL · 호주 AUALL
+   · 뉴질랜드 NZALL · 러시아 RUALL · 중앙아시아 CENALL · 이집트 EGALL
+   · 모로코 MAALL · 케냐·탄자니아 KEALL
    · 상품가 null(파트너 입력 예정) · 4~5성급 호텔 2인 1실 · 1인 룸조인 가능 · 전담 인솔자 동행
    · 상세일정·호텔·식사·포함 4탭 자료는 mm-detail-data.js (상품 코드로 연결)
    · 세부지역 — silkroad(실크로드·서북) · china_all(중국 전국일주) · vietnam_all(베트남 종단)
@@ -2723,7 +2747,8 @@ window.MM_GRT = [
    "leader",
    "roomshare"
   ],
-  "guide": true
+  "guide": true,
+  "air": true
  },
  {
   "code": "MTA-OB-MAALL",
@@ -2836,7 +2861,8 @@ window.MM_GRT = [
    "leader",
    "roomshare"
   ],
-  "guide": true
+  "guide": true,
+  "air": true
  },
  {
   "code": "MTA-OB-KEALL",
@@ -2951,6 +2977,7 @@ window.MM_GRT = [
    "leader",
    "roomshare"
   ],
-  "guide": true
+  "guide": true,
+  "air": true
  }
 ];

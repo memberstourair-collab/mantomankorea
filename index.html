@@ -2331,9 +2331,9 @@ html[dir="rtl"] .tf-pax span,html[dir="rtl"] .cx-g b,html[dir="rtl"] .cx-g span{
 <script src="mm-china.js?v=20261218c"></script>
 <script src="mm-inbound.js?v=20261215d"></script>
 <script src="mm-world.js?v=20261215d"></script>
-<script src="grand-tours.js?v=20261218b"></script>
+<script src="grand-tours.js?v=20261218c"></script>
 <script src="mm-guizhou.js?v=20261215d"></script>
-<script src="mm-detail-data.js?v=20261218d"></script>
+<script src="mm-detail-data.js?v=20261218e"></script>
 <script src="mm-detail.js?v=20261218a"></script>
 <!-- ✨ Korea Pass · World Pass — 상단 대시보드 (2026-12-16) -->
 <script>window.PP_SITE = 'mm';</script>
@@ -2707,7 +2707,8 @@ var REGIONS = [
 var LEGACY_REGIONS = {
   inbound:['인바운드','Inbound'], jeju:['제주','Jeju'], vietnam:['베트남','Vietnam'], thailand:['태국','Thailand'],
   malaysia:['말레이시아','Malaysia'], philippines:['필리핀','Philippines'], caucasus:['코카서스','Caucasus'],
-  centralasia:['중앙아시아','Central Asia'], other:['기타','Other']
+  centralasia:['중앙아시아','Central Asia'], indonesia:['인도네시아','Indonesia'], russia:['러시아','Russia'],
+  kenya:['케냐','Kenya'], other:['기타','Other']
 };
 /* 상품 마스터(products)는 멤버스투어와 같은 테이블입니다. 멤버스투어 쪽 #partner 에서
    등록한 국내 상품은 region 이 seoul·gangwon 처럼 시·도 단위로 들어오므로, 맨투맨의
@@ -3304,7 +3305,7 @@ function specHTML(p) {
   /* 신규 해외 10종 — 공급사 미정이라 「노쇼핑·노팁」을 약속하지 않고 케어 배지만 */
   if (p.res) return '';
   /* 아프리카 라인업 — 랜드 온리 · 현지 랜드 상품 (2026-12-10) */
-  if (p.region === 'africa') {
+  if (p.region === 'africa' && !p.air) {
     return '<div class="ob-badges"><span class="obb three">' +
       (lang === 'en' ? 'International airfare not included' : '국제선 항공료 불포함') +
       '</span><span class="obb priv">' + (lang === 'en' ? 'Local land package' : '현지 랜드 상품') + '</span></div>';

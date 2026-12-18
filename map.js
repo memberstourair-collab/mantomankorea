@@ -235,6 +235,10 @@ var MP_PLACES = DATA.mapPlaces || {};
     if (a.k === 'airport' && b.k === 'airport') {
       return { m: Math.round(d * 1000), s: Math.round((d / 720 + 0.7) * 3600) };
     }
+    /* 800km가 넘는 구간은 도로가 아닙입니다 — 항공 기준으로 계산(합계가 90시간처럼 부풀지 않게) */
+    if (d > 800) {
+      return { m: Math.round(d * 1000), s: Math.round((d / 700 + 1) * 3600) };
+    }
     var road = d < 2 ? d * 1.38 : d * 1.27;
     var sp = MP.mode === 'walk' ? 4.6 : MP.mode === 'transit' ? 26 : (d < 12 ? 42 : 58);
     return { m: Math.round(road * 1000), s: Math.round(road / sp * 3600) };
@@ -279,6 +283,13 @@ var MP_PLACES = DATA.mapPlaces || {};
     return own == null ? MP_TDEF : own;
   }
   function mpStayM() { return Math.max(0, Math.round(Number(MP_TM.stay) || 0)); }
+  /* 한 구간에 쓸 값 — 800km가 넘는 구간은 지도 서버가 낸 도로 값이 아니라
+     항공 기준으로 계산합니다(바다를 가로지르는 구간을 도로로 돌려 주는 문제) */
+  function mpLegVal(a, b) {
+    if (a && b && mpHav(a, b) > 800) return mpEstimate(a, b);
+    var r = MP_CACHE[mpPairKey(a, b)];
+    return (r && r !== 'busy' && r !== 'fail') ? r : mpEstimate(a, b);
+  }
   function mpLegTimes(day) {
     var ss = mpStops(day), rows = [];
     if (!ss.length) return { rows: rows, from: null, to: null };
@@ -286,7 +297,7 @@ var MP_PLACES = DATA.mapPlaces || {};
     var from = dep;
     for (var i = 1; i < ss.length; i++) {
       var a = ss[i - 1], b = ss[i];
-      var r = MP_CACHE[mpPairKey(a.p, b.p)];
+      var r = mpHav(a.p, b.p) > 800 ? null : MP_CACHE[mpPairKey(a.p, b.p)];
       var real = !!(r && r !== 'busy' && r !== 'fail');
       var e = real ? r : mpEstimate(a.p, b.p);
       var dur = Math.max(1, Math.round((Number(e.s) || 0) / 60));
@@ -347,8 +358,7 @@ var MP_PLACES = DATA.mapPlaces || {};
     days.forEach(function (day) {
       var stops = mpStops(day).map(function (s) { return s.p; });
       for (var i = 1; i < stops.length; i++) {
-        var r = MP_CACHE[mpPairKey(stops[i - 1], stops[i])];
-        var e = (r && r !== 'busy' && r !== 'fail') ? r : mpEstimate(stops[i - 1], stops[i]);
+        var e = mpLegVal(stops[i - 1], stops[i]);
         MP.total.m += e.m; MP.total.s += e.s;
       }
       if (MP.mode !== 'transit' && !MP_PATHS[itin.id + '|' + MP.mode + '|' + day.d]) pending.push(day);
@@ -902,7 +912,7 @@ var MP_PLACES = DATA.mapPlaces || {};
     days.forEach(function (day) {
       var ss = mpStops(day).map(function (x) { return x.p; });
       for (var i = 1; i < ss.length; i++) {
-        var r = MP_CACHE[mpPairKey(ss[i - 1], ss[i])];
+        var r = mpHav(ss[i - 1], ss[i]) > 800 ? null : MP_CACHE[mpPairKey(ss[i - 1], ss[i])];
         n += 1; total += 1;
         if (r && r !== 'busy' && r !== 'fail') real += 1;
       }
@@ -916,8 +926,7 @@ var MP_PLACES = DATA.mapPlaces || {};
     mpDays(itin).forEach(function (day) {
       var ss = mpStops(day).map(function (x) { return x.p; });
       for (var i = 1; i < ss.length; i++) {
-        var r = MP_CACHE[mpPairKey(ss[i - 1], ss[i])];
-        var e = (r && r !== 'busy' && r !== 'fail') ? r : mpEstimate(ss[i - 1], ss[i]);
+        var e = mpLegVal(ss[i - 1], ss[i]);
         m += e.m; s += e.s;
       }
     });

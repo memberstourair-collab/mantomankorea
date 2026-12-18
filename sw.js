@@ -6,7 +6,7 @@
   https://mantomankorea.com/rights.html
 */
 /* 맨투맨코리아 PWA 서비스워커 — 셸은 캐시, HTML은 네트워크 우선 */
-var CACHE = 'mantoman-v69';   /* 2026-12-18 v69 — 여행 지도 근사 핀(도시 자리)에 점선 테두리 표시 · 이전 v68 — 여행 지도 업로드 좌표 검증(이름 속 도시 반경 밖 좌표 버림) · v67 — 📎 첨부파일 선택 버튼과 파일 선택창 수정 + 일차별 세부 방문지 추출 + 광저우·계림·양삭 좌표 38곳 */
+var CACHE = 'mantoman-v70';   /* 2026-12-18 v70 — 여행 지도: 800km 넘는 구간(항공)을 도로 값 대신 항공 기준으로 계산해 총 이동/소요가 부풀지 않게 · 이전 v69 — 근사 핀 점선 표시 · v68 — 업로드 좌표 검증 · v67 — 📎 첨부파일 선택 버튼 + 일차별 세부 방문지 추출 + 광저우·계림·양삭 좌표 38곳 */
 var SHELL = [
   './', './index.html', './zh.html', './lock-gate.js', './manifest.json',
   './images/logo-mark.png', './images/mantoman-logo.png', './images/logo-mark-96.png',

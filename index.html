@@ -5237,6 +5237,15 @@ function gaiBudgetFromText(s) {
   return num + '만원';
 }
 
+/* AI가 예산을 숫자로 돌려줘도(800000) 화면·문의에는 80만원 처럼 읽기 쉽게 */
+function gaiBudgetFmt(b) {
+  b = String(b == null ? '' : b).trim();
+  if (!/^[\d,]+$/.test(b)) return b;
+  var n = Number(b.replace(/,/g, '')) || 0;
+  if (n >= 10000 && n % 10000 === 0) return (n / 10000).toLocaleString('ko-KR') + '만원';
+  if (n >= 1000) return n.toLocaleString('ko-KR') + '원';
+  return b;
+}
 /* ---- 내장 간편 분석기 (AI 실패 시 폴백) --------------------------------- */
 function gaiLocalParse(memo) {
   var s = String(memo || '');
@@ -5343,7 +5352,7 @@ function gaiNormalize(o, memo) {
   var ex = Array.isArray(o.extras) ? o.extras : [];
   ex.forEach(function (x) { x = String(x || '').toLowerCase(); if (GAI_EXTRA_KEYS.indexOf(x) >= 0 && out.extras.indexOf(x) < 0) out.extras.push(x); });
   gaiExtrasFromText(memo).forEach(function (x) { if (out.extras.indexOf(x) < 0) out.extras.push(x); });
-  out.budget = String(o.budget == null ? '' : o.budget).trim().slice(0, 40);
+  out.budget = gaiBudgetFmt(String(o.budget == null ? '' : o.budget).trim().slice(0, 40));
   if (!out.budget) out.budget = gaiBudgetFromText(memo);
   out.summary = String(o.summary || '').trim().slice(0, 120);
   return out;

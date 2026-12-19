@@ -2432,7 +2432,7 @@ html[dir="rtl"] .tf-pax span,html[dir="rtl"] .cx-g b,html[dir="rtl"] .cx-g span{
 .gai-hint{margin:5px 0 0;font-size:11px;line-height:1.45;color:var(--teal-deep);font-weight:700}
 .gai-hint[hidden]{display:none}
 /* 좁은 화면(390px 이하)에서도 3칸 숫자 입력이 넘치지 않게 */
-@media (max-width:370px){.gai-form .three{gap:5px}.gai-form .three input{padding:0 8px;font-size:13px}}
+@media (max-width:370px){.gai-form .three{gap:5px}.gai-form .three input{padding:0 6px}}
 </style>
 
 <style id="gai-file-20261219">
@@ -2483,6 +2483,24 @@ html[dir="rtl"] .tf-pax span,html[dir="rtl"] .cx-g b,html[dir="rtl"] .cx-g span{
   .gq-cta-hd{flex:1;min-width:0}
   .gq-cta-act{flex:none;width:260px;margin-top:0}
   .gq-cta-btn{margin-top:0}
+}
+</style>
+
+<style id="sheet-ios-20261220">
+/* 2026-12-20 — 시트 터치 리셋(당겨서 새로고침·자동 확대·스크롤 튐) 방지
+   · 시트 패널의 스크롤이 바깥 문서로 이어지지 않게(overscroll-behavior: contain)
+   · 시트가 열린 동안(html.mm-sheet-open) 문서는 position:fixed 로 잠근다(스크롤 위치는 JS 의 body.style.top)
+   · 시트 위를 덮던 플로팅 버튼(🧺 내 예약 z-index 87 등)은 시트가 열린 동안 숨긴다 */
+.sheet .panel{overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+.sheet .dim{touch-action:none}
+html.mm-sheet-open,html.mm-sheet-open body{overflow:hidden!important;overscroll-behavior:none!important}
+html.mm-sheet-open body{position:fixed;left:0;right:0;width:100%;touch-action:pan-y}
+html.mm-sheet-open #mbkFab,html.mm-sheet-open .genie-fab,html.mm-sheet-open .pt-dock{opacity:0!important;pointer-events:none!important}
+/* iOS Safari 는 16px 미만 입력칸을 누르면 화면을 확대한다 — 시트 안 입력칸은 16px 이상으로 */
+@media (max-width:759px){
+  #sheet .form input,#sheet .form select,#sheet .form textarea,
+  #sheet .gai-ta,#sheet .gai-form input,#sheet .gai-form select,#sheet .gai-form textarea{font-size:16px}
+  #sheet .gai-form .three input{padding:0 8px}
 }
 </style>
 
@@ -6237,9 +6255,23 @@ function gaiBind() {
     if (!b) return;
     gaiPickProduct(b.getAttribute('data-gai-pick'));
   });
+  /* 모바일 키보드의 완료·이동(Enter)을 눌러도 곧바로 제출·리셋되지 않게 — 입력칸만 닫는다 (2026-12-20) */
+  form.addEventListener('keydown', function (e) {
+    if (e.key !== 'Enter' && e.keyCode !== 13) return;
+    var t = e.target;
+    if (!t || t.tagName !== 'INPUT') return;
+    if (t.type === 'checkbox' || t.type === 'radio' || t.type === 'submit') return;
+    if (!(window.matchMedia && window.matchMedia('(pointer: coarse)').matches)) return;
+    e.preventDefault();
+    try { t.blur(); } catch (err) { }
+  });
   form.addEventListener('submit', gaiSubmit);
 }
 function openGroupInquiry(preset) {
+  /* 2026-12-20 — 시트가 이미 단체·맞춤 문의로 열려 있으면 다시 그리지 않는다.
+     같은 탭이 두 번 들어오거나 다른 경로가 다시 불러도 쓰던 입력값·스크롤을 지우지 않습니다. */
+  var curForm = document.getElementById('inqForm');
+  if (SHEET_LOCK && SHEET_LOCK.on && document.getElementById('gaiBox') && curForm && curForm.getAttribute('data-kind') === 'general') return;
   var ex = gaiExampleList().map(function (s) {
     return '<button type="button" data-gai-ex="' + esc(s) + '">' + esc(s) + '</button>';
   }).join('');
@@ -8028,15 +8060,93 @@ function lvhBoot() {
 }
 
 /* ---- sheet plumbing ----------------------------------------------------- */
+/* 2026-12-20 — iOS 터치 리셋(당겨서 새로고침·확대·스크롤 튐) 방지
+   · 시트가 열린 동안 body 를 position:fixed + top:-스크롤위치 로 잠가 문서가 스크롤되지 않게 하고,
+     닫을 때 원래 위치로 되돌립니다. (iOS Safari 는 body overflow:hidden 만으로는 문서가 스크롤됨)
+   · 시트 밖(어두운 배경)으로 스크롤이 새거나 시트 끝에서 당겨서 새로고침(페이지 리로드)이
+     걸리지 않도록 터치 이동을 막습니다. 시트 안쪽 스크롤은 그대로 동작합니다. */
+var SHEET_LOCK = { on: false, y: 0 };
+var SHEET_TOUCH = { y: 0, userAt: 0 };
+var SHEET_FOCUS = { top: 0 };
+function mmSheetTouchStart(e) {
+  if (!SHEET_LOCK.on || !e.touches || !e.touches[0]) return;
+  SHEET_TOUCH.y = e.touches[0].clientY;
+  var p = $('#panel');
+  if (p && e.target && p.contains(e.target)) SHEET_TOUCH.userAt = Date.now();
+}
+function mmSheetTouchMove(e) {
+  if (!SHEET_LOCK.on || !e.touches || e.touches.length !== 1) return;   /* 핀치 확대는 허용 */
+  var panel = $('#panel');
+  if (!panel) return;
+  var t = e.target;
+  if (!t || !panel.contains(t)) { if (e.cancelable) e.preventDefault(); return; }
+  /* 시트 안: 지금 스크롤할 수 있는 가장 안쪽 스크롤러를 찾아, 끝에 닿은 방향의 과도 스크롤만 막는다 */
+  var sc = null, el = t;
+  while (el && el !== panel) {
+    var cs = null;
+    try { cs = getComputedStyle(el); } catch (err) { }
+    if (cs && (cs.overflowY === 'auto' || cs.overflowY === 'scroll') && el.scrollHeight > el.clientHeight + 1) { sc = el; break; }
+    el = el.parentElement;
+  }
+  if (!sc && panel.scrollHeight > panel.clientHeight + 1) sc = panel;
+  if (!sc) { if (e.cancelable) e.preventDefault(); return; }
+  var dy = e.touches[0].clientY - SHEET_TOUCH.y;
+  SHEET_TOUCH.y = e.touches[0].clientY;
+  var atTop = sc.scrollTop <= 0, atBot = sc.scrollTop + sc.clientHeight >= sc.scrollHeight - 1;
+  if ((dy > 0 && atTop) || (dy < 0 && atBot)) { if (e.cancelable) e.preventDefault(); }
+}
+function mmSheetLock() {
+  if (SHEET_LOCK.on) return;
+  var de = document.documentElement;
+  SHEET_LOCK.y = window.pageYOffset || de.scrollTop || (document.body && document.body.scrollTop) || 0;
+  SHEET_LOCK.on = true;
+  de.classList.add('mm-sheet-open');
+  document.body.style.top = (-SHEET_LOCK.y) + 'px';
+  document.body.style.overflow = 'hidden';
+  document.addEventListener('touchstart', mmSheetTouchStart, { passive: true });
+  document.addEventListener('touchmove', mmSheetTouchMove, { passive: false });
+}
+function mmSheetUnlock() {
+  if (!SHEET_LOCK.on) return;
+  var y = SHEET_LOCK.y;
+  SHEET_LOCK.on = false;
+  document.removeEventListener('touchstart', mmSheetTouchStart, { passive: true });
+  document.removeEventListener('touchmove', mmSheetTouchMove, { passive: false });
+  document.documentElement.classList.remove('mm-sheet-open');
+  document.body.style.top = '';
+  document.body.style.overflow = '';
+  try { window.scrollTo(0, y); } catch (e) { }
+}
+/* 키보드가 열릴 때 패널 스크롤이 맨 위(0)로 튀면, 입력칸을 누른 순간의 위치로 되돌린다.
+   (사용자가 직접 스크롤한 직후이거나, 포커스된 칸이 아직 시트 안에 있으면 건드리지 않는다) */
+document.addEventListener('focusin', function (e) {
+  if (!SHEET_LOCK.on || !e.target) return;
+  var panel = $('#panel');
+  if (!panel || !panel.contains(e.target)) return;
+  SHEET_FOCUS.top = panel.scrollTop;
+});
+document.addEventListener('focusout', function (e) {
+  if (!SHEET_LOCK.on || !e.target || !e.target.closest || !e.target.closest('#sheet')) return;
+  var saved = SHEET_FOCUS.top;
+  if (saved < 120) return;
+  setTimeout(function () {
+    if (!SHEET_LOCK.on) return;
+    var p = $('#panel'); if (!p) return;
+    if (document.activeElement && p.contains(document.activeElement)) return;
+    if (Date.now() - SHEET_TOUCH.userAt < 900) return;
+    if (p.scrollTop <= 2) { try { p.scrollTop = saved; } catch (err) { } }
+  }, 320);
+});
 function showSheet(html) {
+  var wasOpen = SHEET_LOCK.on;
   $('#panel').innerHTML = html;
   $('#sheet').classList.add('open');
-  document.body.style.overflow = 'hidden';
+  if (!wasOpen) mmSheetLock();
 }
 function closeSheet() {
   $('#sheet').classList.remove('open');
   $('#panel').innerHTML = '';
-  document.body.style.overflow = '';
+  mmSheetUnlock();
 }
 
 /* ---- 로고 → 메인 홈 : 해시를 지우고 맨 위로 (2026-12-06) ---- */

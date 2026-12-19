@@ -6,7 +6,7 @@
   https://mantomankorea.com/rights.html
 */
 /* 맨투맨코리아 PWA 서비스워커 — 셸은 캐시, HTML은 네트워크 우선 */
-var CACHE = 'mantoman-v82';   /* 2026-12-19 v82 — 📈 환율 · 주식 채널 (mm-finance.js — 고시 환율·여행자 계산기·트레이딩뷰 시세 · 캐시 추가) · 이전 v81 — 국내·해외 목록 하단 단체·맞춤 문의 카드(지역 미리 채우기) · 이전 v80 — 📎 단체·맞춤 문의 파일 올리기 */
+var CACHE = 'mantoman-v83';   /* 2026-12-20 v83 — 단체·맞춤 문의 등 시트 터치 리셋 수정(iOS 당겨서 새로고침·자동 확대·스크롤 튐 방지 · 시트 위 플로팅 버튼 숨김 · openGroupInquiry 재렌더 차단) · 이전 v82 — 📈 환율 · 주식 채널 · v81 — 단체·맞춤 문의 카드 · v80 — 📎 파일 올리기 */
 var SHELL = [
   './', './index.html', './zh.html', './lock-gate.js', './manifest.json',
   './images/logo-mark.png', './images/mantoman-logo.png', './images/logo-mark-96.png',

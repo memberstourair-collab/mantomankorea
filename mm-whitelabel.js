@@ -4,12 +4,13 @@
   © 2026 MAN TO MAN Korea · MEMBERS Tour. All rights reserved.
   https://mantomankorea.com/rights.html
 
-  화이트라벨 (2026-12-18) — 여행사 1곳 = agencies.json 한 줄 + /<슬러그>/index.html
-  · /amen/ 처럼 화이트라벨 주소로 들어오면 (또는 ?agency=AGT-AMEN)
-      ① 로고·회사명·연락처·저작권 표시를 그 여행사 브랜드로 바꾸고
-      ② 판매사 코드(AGT-XXX)를 이 기기에 저장하고 (mta_agent_v1)
+  화이트라벨 (2026-12-18) · 기업 전용 B2E (2026-12-20) — 여행사/기업 1곳 = agencies.json 한 줄 + /<슬러그>/index.html
+  · /amen/ 처럼 화이트라벨 주소로 들어오면 (또는 ?agency=AGT-AMEN · ?agency=CORP-DEMO)
+      ① 로고·회사명·연락처·저작권 표시를 그 여행사(기업) 브랜드로 바꾸고
+      ② 판매사 코드(AGT-XXX) 또는 기업 코드(CORP-XXX)를 이 기기에 저장하고 (mta_agent_v1)
       ③ 예약(bookings)·문의(inquiries) 저장 요청에
-         agent_code = AGT-XXX 와 「[판매사: AGT-XXX · 회사명]」 태그를 자동으로 붙입니다.
+         agent_code = AGT-XXX / CORP-XXX 와 「[판매사: AGT-XXX · 회사명]」 또는
+         「[기업: CORP-XXX · 회사명]」 태그를 자동으로 붙입니다.
   · 일반 맨투맨 주소(/)에서는 아무 일도 하지 않습니다.
 */
 (function () {
@@ -78,8 +79,9 @@
   }
 
   /* ------------------------------------------------ ③ 예약·문의 저장 요청에 태그 */
-  var TAG_RE = /\[판매사\s*[:：]\s*AGT-[A-Z0-9]{4,10}/;
-  function tagText(ag) { return '[판매사: ' + ag.code + ' · ' + ag.name + ']'; }
+  var TAG_RE = /\[(?:판매사|기업)\s*[:：]\s*(?:AGT|CORP)-[A-Z0-9]{4,10}/;
+  function isCorp(ag) { return !!(ag && (ag.kind === 'corp' || /^CORP-/.test(String(ag.code || '')))); }
+  function tagText(ag) { return '[' + (isCorp(ag) ? '기업' : '판매사') + ': ' + ag.code + ' · ' + ag.name + ']'; }
   function tagRecord(rec, table, ag) {
     if (!rec || typeof rec !== 'object') return rec;
     var tag = tagText(ag);
@@ -204,7 +206,7 @@
         var cred = document.createElement('div');
         cred.className = 'wl-credit';
         cred.style.cssText = 'margin:10px 0 0;font-size:11px;line-height:1.6;color:#6b7f7d';
-        cred.innerHTML = '화이트라벨 예약 사이트 · 판매사 코드 <b style="color:#0D6E6B">' + esc(ag.code) + '</b> · 예약·발권 운영: MAN TO MAN Korea(맨투맨코리아) · MEMBERS Tour';
+        cred.innerHTML = (isCorp(ag) ? '기업 전용 예약 사이트 · 기업 코드 ' : '화이트라벨 예약 사이트 · 판매사 코드 ') + '<b style="color:#0D6E6B">' + esc(ag.code) + '</b> · 예약·발권 운영: MAN TO MAN Korea(맨투맨코리아) · MEMBERS Tour';
         fc.parentNode.insertBefore(cred, fc.nextSibling);
       }
     }

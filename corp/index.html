@@ -1,0 +1,143 @@
+<!doctype html>
+<!--
+  MAN TO MAN Korea / MEMBERS Tour — 화이트라벨 부트스트랩 (proprietary)
+  Origin: MTM-ORIGIN-20261209-CAB98972 — https://mantomankorea.com/rights.html
+
+  ■ 기업 전용(B2E) 부트스트랩 — 공용 화이트라벨 부트스트랩(2026-12-18)을 복사해 기업 샘플 링크 /corp/ 로 사용합니다 (2026-12-20 · CORP-DEMO)
+    1) /agencies.json 에서 이 주소(/<슬러그>/)에 맞는 여행사 설정 한 줄을 읽고
+    2) 맨투맨 본체(/index.html — 상품·항공·호텔·예약·판매사 시스템)를 그대로 불러와
+       브랜드(로고·회사명·연락처·판매사 코드)만 그 여행사 것으로 바꿔 그립니다.
+    3) 새 여행사 추가: agencies.json 에 한 줄 + 이 파일을 /<슬러그>/index.html 로 복사 + logo.png 교체
+       (도우미: python3 tools/new-agency.py <슬러그> <로고파일> --code AGT-XXX --name 회사명)
+
+  ■ 동작 방식 (GitHub Pages 는 정적 호스팅이라 디렉터리 인덱스가 꼭 필요)
+    - 주소는 /amen/ 그대로 유지하고, 본체 HTML 을 document.write 로 받아옵니다.
+    - 본체의 상대경로(images/…, mta-book.js 등)는 <base href="/"> 로 루트에서 찾게 하고,
+      해시 링크(#products)·?쿼리 링크·history.replaceState 는 /amen/ 경로를 지키도록 보정합니다.
+-->
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>에이맨테크 임직원 전용 | 출장·복지 여행 서비스</title>
+<meta name="theme-color" content="#0F5B5A">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="icon-192.png" sizes="192x192">
+<style>
+  html,body{margin:0;height:100%}
+  body{background:#FFFCF5;color:#123230;font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+  #wlBoot{min-height:100vh;display:grid;place-items:center;text-align:center;padding:24px;box-sizing:border-box}
+  #wlBoot .in{max-width:320px}
+  #wlBoot img{width:96px;height:96px;object-fit:contain;margin:0 auto 10px;display:block}
+  #wlBoot b{display:block;font-size:20px;letter-spacing:-.02em;color:#0F3F3E}
+  #wlBoot span{display:block;font-size:11px;font-weight:800;letter-spacing:.28em;color:#0D8B84;margin-top:3px}
+  #wlBoot p{font-size:12.5px;color:#6b7f7d;margin:16px 0 0;line-height:1.6}
+  #wlBoot .err{color:#b4231f;font-weight:700;margin-top:12px;white-space:pre-line}
+  #wlBoot .spin{width:22px;height:22px;border:3px solid #CFE9E6;border-top-color:#0D9488;border-radius:50%;margin:18px auto 0;animation:wls .8s linear infinite}
+  @keyframes wls{to{transform:rotate(360deg)}}
+</style>
+</head>
+<body>
+<div id="wlBoot" role="status" aria-live="polite">
+  <div class="in">
+    <img src="logo.png" alt="AMEN TECH">
+    <b>에이맨테크</b>
+    <span>AMEN TECH</span>
+    <p id="wlBootMsg">공식 예약 사이트를 여는 중입니다…</p>
+    <div class="spin" id="wlSpin" aria-hidden="true"></div>
+  </div>
+</div>
+<script>
+(function () {
+  'use strict';
+  /* 화이트라벨 슬러그: /corp/ · /corp/index.html → 'corp' (기업 전용 샘플 CORP-DEMO · 2026-12-20) */
+  var segs = String(location.pathname || '/').split('/').filter(Boolean);
+  var slug = (segs.length && !/\.html?$/i.test(segs[0])) ? segs[0].toLowerCase() : '';
+  var bootMsg = document.getElementById('wlBootMsg');
+  var spin = document.getElementById('wlSpin');
+  function fail(msg) {
+    if (spin) spin.style.display = 'none';
+    if (bootMsg) { bootMsg.className = 'err'; bootMsg.textContent = '화면을 불러오지 못했습니다.\n' + (msg || '') + '\n잠시 후 새로고침해 주세요.'; }
+  }
+  if (!slug) { location.replace('/'); return; }
+
+  /* 본체를 쓰기 전에 window 쪽 규칙을 세팅 — document.open() 뒤에도 window 는 그대로라 살아 있습니다 */
+  window.__MM_WL_SLUG__ = slug;
+
+  /* 1) 해시 링크(#products)·쿼리 링크(?keyring=demo) 가 <base href="/"> 때문에 루트('/')로 나가지 않게 */
+  window.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a) return;
+    var h = a.getAttribute('href') || '';
+    if (h.charAt(0) === '#') {
+      e.preventDefault();
+      if (h.length > 1) { try { location.hash = h; } catch (err) { } }
+    } else if (h.charAt(0) === '?') {
+      e.preventDefault();
+      try { location.href = location.pathname + h; } catch (err) { }
+    }
+  }, true);
+
+  /* 2) history.replaceState('#products') 가 <base> 에 걸려 '/'로 바뀌지 않게 경로를 고정 */
+  ['pushState', 'replaceState'].forEach(function (k) {
+    if (!window.history || typeof window.history[k] !== 'function') return;
+    var orig = window.history[k].bind(window.history);
+    window.history[k] = function (st, ti, url) {
+      if (typeof url === 'string' && url && (url.charAt(0) === '#' || url.charAt(0) === '?')) {
+        url = location.pathname + location.search + url;
+      }
+      return orig(st, ti, url);
+    };
+  });
+
+  function getText(url) {
+    return fetch(url, { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status + ' · ' + url); return r.text(); });
+  }
+  function getJSON(url) {
+    return fetch(url, { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status + ' · ' + url); return r.json(); });
+  }
+  function escAttr(s) { return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
+
+  Promise.all([getJSON('/agencies.json'), getText('/index.html')]).then(function (res) {
+    var reg = res[0] || {}, list = reg.agencies || [], ag = null;
+    for (var i = 0; i < list.length; i++) {
+      if (String(list[i].slug || '').toLowerCase() === slug) { ag = list[i]; break; }
+    }
+    if (!ag || ag.active === false) { location.replace('/'); return; }
+    window.__MM_AGENCY__ = ag;
+
+    var html = res[1];
+    var title = ag.title || ((ag.name || '') + ' ' + (ag.nameEn || '') + ' | 여행·항공·호텔 예약');
+    var home = ag.home || ('/' + slug + '/');
+    var an = escAttr(ag.name || ''), aen = escAttr(ag.nameEn || ''), alogo = escAttr(ag.logo || ('/' + slug + '/logo.png'));
+    /* 첫 페인트 전에 정적인 브랜드 자리(상단 헤더·푸터)부터 바꿔 둡니다 — 나머지는 mm-whitelabel.js 가 마무리 */
+    html = html.replace('aria-label="홈으로 · 맨투맨코리아 홈"', 'aria-label="홈으로 · ' + an + ' 홈"');
+    html = html.replace('id="mmBrandHome"', 'id="mmBrandHome" data-wl-home="' + escAttr(home) + '"');
+    html = html.replace('<img src="images/logo-mark.png" alt="맨투맨코리아 로고">', '<img src="' + alogo + '" alt="' + an + ' 로고">');
+    html = html.replace('<div><b>맨투맨코리아</b><span>MAN TO MAN · TRAVEL</span></div>', '<div><b>' + an + '</b><span>' + aen + ' · TRAVEL</span></div>');
+    html = html.replace('<img src="images/mantoman-logo.png" alt="MAN TO MAN">', '<img src="' + alogo + '" alt="' + aen + '">');
+    html = html.replace('<div><b>맨투맨코리아 · MAN TO MAN</b><span>여행은 여기 다 있다 · 사람과 사람을 잇는 여행</span></div>', '<div><b>' + an + (aen ? ' · ' + aen : '') + '</b><span>여행은 여기 다 있다 · 사람과 사람을 잇는 여행</span></div>');
+    /* <head> 바로 뒤에 <base href="/"> — 본체의 상대경로 자산은 모두 루트(mantomankorea.com)에서 찾습니다 */
+    html = html.replace(/<head([^>]*)>/i, function (m, a) { return '<head' + a + '>\n<base href="/">'; });
+    html = html.replace(/<title>[\s\S]*?<\/title>/i, function () { return '<title>' + escAttr(title) + '</title>'; });
+    /* 이 여행사 전용 manifest·아이콘 */
+    html = html.replace(/<link[^>]+rel="manifest"[^>]*>/i, '<link rel="manifest" href="/' + slug + '/manifest.json">');
+    html = html.replace(/<link[^>]+rel="apple-touch-icon"[^>]*>/i, '<link rel="apple-touch-icon" href="/' + slug + '/apple-touch-icon.png">');
+    html = html.replace(/<link[^>]+rel="icon"[^>]*>/i, '<link rel="icon" href="/' + slug + '/icon-192.png" sizes="192x192">');
+    html = html.replace(/<meta[^>]+property="og:title"[^>]*>/i, '<meta property="og:title" content="' + escAttr(ag.name + ' — ' + (ag.nameEn || '')) + '">');
+    html = html.replace(/<meta[^>]+property="og:site_name"[^>]*>/i, '<meta property="og:site_name" content="' + escAttr(ag.nameEn || ag.name) + '">');
+    html = html.replace(/<meta[^>]+property="og:url"[^>]*>/i, '<meta property="og:url" content="https://mantomankorea.com/' + slug + '/">');
+    html = html.replace(/<meta[^>]+name="description"[^>]*>/i, '<meta name="description" content="' + escAttr((ag.name || '') + '(' + (ag.nameEn || '') + ') 공식 여행 예약 — 항공·호텔·투어·단체 맞춤.') + '">');
+    /* 본체가 하나님의 브랜드로 잠깐 보이는 일 없게 — 첫 페인트 전에 html 표시 */
+    html = html.replace(/<html([^>]*)>/i, function (m, a) { return '<html' + a + ' data-agency="' + escAttr(slug) + '">'; });
+
+    document.open();
+    document.write(html);
+    document.close();
+  }).catch(function (e) { fail(e && e.message ? e.message : String(e)); });
+})();
+</script>
+</body>
+</html>

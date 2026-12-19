@@ -3,6 +3,7 @@
 화이트라벨 여행사 홈페이지 1곳 추가 도우미 (2026-12-18)
 
   python3 tools/new-agency.py <슬러그> <로고파일> --code AGT-XXXX --name "회사명" [--name-en "EN NAME"]
+  (기업 전용 B2E 2026-12-20 — 코드를 CORP-XXXX 로 주면 기업 임직원 전용관으로 등록: kind=corp · 예약·문의에 「[기업: CORP-XXXX · 회사명]」 태그)
         [--email a@b.com] [--tel 070-0000-0000] [--legal "주식회사 ..."] [--ceo 대표]
         [--biz-no 000-00-00000] [--license "..."] [--address "..."]
 
@@ -60,8 +61,9 @@ def main():
     code = a.code.strip().upper()
     if not slug.isalnum() or slug != a.slug.lower():
         print('슬러그는 영문 소문자·숫자만 (예: amen)'); sys.exit(1)
-    if not (code.startswith('AGT-') and 4 <= len(code) <= 14):
-        print('판매사 코드는 AGT-XXXX 형식'); sys.exit(1)
+    is_corp = code.startswith('CORP-')
+    if not ((code.startswith('AGT-') or is_corp) and 4 <= len(code) <= 14):
+        print('코드는 AGT-XXXX(판매사) 또는 CORP-XXXX(기업 전용) 형식'); sys.exit(1)
     if not REG.exists():
         print('agencies.json 이 없습니다:', REG); sys.exit(1)
     reg = json.loads(REG.read_text(encoding='utf-8'))
@@ -88,8 +90,11 @@ def main():
         'legal': a.legal or a.name, 'ceo': a.ceo, 'bizNo': a.biz_no, 'license': a.license,
         'address': a.address, 'tel': a.tel, 'telHref': a.tel_href or ('+' + ''.join(ch for ch in a.tel if ch.isdigit())),
         'email': a.email, 'logo': f'/{slug}/logo.png', 'home': f'/{slug}/', 'title': title,
-        'kicker': '사람과 사람을 이어주는 매칭 여행', 'active': True,
+        'kicker': ('임직원 출장·복지 여행을 한 곳에서' if is_corp else '사람과 사람을 이어주는 매칭 여행'), 'active': True,
     }
+    if is_corp:
+        obj['kind'] = 'corp'
+        obj['corp'] = {'demo': True, 'adminUrl': 'https://memberstourkorea.com/#settle', 'sos': '010-6321-5945'}
     list_.append(obj)
     reg['agencies'] = list_
 

@@ -557,7 +557,7 @@
       var shown = lsGet('mta_agent_toast_v1', '') || '';
       if (shown !== S.agent + '|' + new Date().toDateString()) {
         lsSet('mta_agent_toast_v1', S.agent + '|' + new Date().toDateString());
-        setTimeout(function () { toast(T('agentIn', { c: S.agent })); }, 900);
+        setTimeout(function () { toast(/^CORP-/.test(S.agent) ? ('기업 코드 ' + S.agent + ' 로 접속했습니다') : T('agentIn', { c: S.agent })); }, 900);
       }
       window.dispatchEvent(new CustomEvent('mta:agent', { detail: { code: S.agent } }));
     }

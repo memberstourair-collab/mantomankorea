@@ -4462,7 +4462,11 @@ function submitBooking(form) {
 
   if (sbOn()) {
     sbFetch('bookings', { method: 'POST', body: payload, headers: { 'Prefer': 'return=minimal' } })
-      .then(function () { sbState = 'on'; })
+      .then(function () {
+        sbState = 'on';
+        /* 🔔 실예약 알림 — 고객(이메일·문자) · 지역 파트너 · 판매사(AGT-)·기업(CORP-) · 본사 (2026-12-20) */
+        try { if (window.MTA_NOTIFY) MTA_NOTIFY.send('booking', payload, { code: payload.code, ref: payload.code, region: normRegion(p.region || ''), site: 'mantoman' }); } catch (e2) { /* 알림 실패가 예약을 막지 않음 */ }
+      })
       .catch(function (e) { console.warn('[mm] booking not synced:', e.message); });
   }
 }
@@ -4633,7 +4637,9 @@ function openInquiry(kind) {
     };
     if (!payload.name) { toast('이름을 적어 주세요.'); return; }
     var local = load('inquiries', []); local.unshift(payload); save('inquiries', local.slice(0, 30));
-    if (sbOn()) sbFetch('inquiries', { method: 'POST', body: payload, headers: { 'Prefer': 'return=minimal' } }).catch(function () {});
+    if (sbOn()) sbFetch('inquiries', { method: 'POST', body: payload, headers: { 'Prefer': 'return=minimal' } })
+      .then(function () { try { if (window.MTA_NOTIFY) MTA_NOTIFY.send('inquiry', payload, { site: 'mantoman' }); } catch (e2) {} })
+      .catch(function () {});
     showSheet('<button class="close" data-act="close-sheet" aria-label="닫기">✕</button><div class="body" style="padding-top:22px">' +
       '<div class="ok-box"><b>문의가 접수되었습니다</b><p class="note" style="color:var(--ink2);margin-top:6px">담당자가 영업시간 30분 안에 연락드립니다.</p></div>' +
       '<a class="btn btn-line btn-full" href="mailto:memberstour@kakao.com">메일로도 보내기</a></div>');
@@ -5710,7 +5716,9 @@ function gaiSubmit(e) {
     message: msg, lang: lang, status: 'new', site: 'mantoman'
   };
   var local = load('inquiries', []); local.unshift(payload); save('inquiries', local.slice(0, 30));
-  if (sbOn()) sbFetch('inquiries', { method: 'POST', body: payload, headers: { 'Prefer': 'return=minimal' } }).catch(function () { });
+  if (sbOn()) sbFetch('inquiries', { method: 'POST', body: payload, headers: { 'Prefer': 'return=minimal' } })
+    .then(function () { try { if (window.MTA_NOTIFY) MTA_NOTIFY.send('inquiry', payload, { site: 'mantoman' }); } catch (e2) {} })
+    .catch(function () { });
   showSheet('<button class="close" data-act="close-sheet" aria-label="' + esc(gaiT('close')) + '">✕</button><div class="body" style="padding-top:22px">' +
     '<div class="ok-box"><b>' + esc(gaiT('sent.t')) + '</b><p class="note" style="color:var(--ink2);margin-top:6px">' + esc(gaiT('sent.s')) + '</p></div>' +
     '<a class="btn btn-line btn-full" href="mailto:memberstour@kakao.com">' + esc(gaiT('sent.mail')) + '</a></div>');
@@ -9584,8 +9592,9 @@ faInit();
 <!-- 👤 회원가입·소셜 로그인 · ⭐ 상품 후기/별점 · 🤝 판매사 코드 추적 (2026-12-16) -->
 <script src="mta-auth.js?v=20261216a" defer></script>
 <script src="mta-reviews.js?v=20261217a" defer></script>
+<script src="mta-notify.js?v=20261220a" defer></script>
 <script src="mta-seller.js?v=20261220a" defer></script>
-<script src="mta-book.js?v=20261216a" defer></script>
+<script src="mta-book.js?v=20261220a" defer></script>
 <script src="mm-book-hooks.js?v=20261216a" defer></script>
 <!-- 📺 엠라이브 (M-Live) · 엠튜브 쇼핑관 — 라이브쇼핑 영상 + 바로 예약 / 장바구니 (2026-12-19) -->
 <script src="mm-live.js?v=20261219c" defer></script>

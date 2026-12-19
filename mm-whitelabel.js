@@ -52,6 +52,15 @@
         if (hit && hit.active !== false) start(hit);
       }).catch(function () { });
     }
+    /* 2026-12-20 — /amen/ · /corp/ 같은 화이트라벨 주소에서 저장된 판매사·기업 코드(mta_agent_v1)가
+       일반 주소(/)에 남아 예약이 그 코드로 태깅되지 않게 정리합니다. (화이트라벨 주소 안에서는 유지) */
+    try {
+      var sv = JSON.parse(localStorage.getItem(LS_AGENT) || 'null');
+      if (sv && sv.agency) {
+        var hereAg = (/^\/([A-Za-z0-9_-]+)\//.exec(String(location.pathname || '')) || [])[1] || '';
+        if (String(sv.agency).toLowerCase() !== hereAg.toLowerCase()) localStorage.removeItem(LS_AGENT);
+      }
+    } catch (e3) { }
     return;
   }
   start(AG);

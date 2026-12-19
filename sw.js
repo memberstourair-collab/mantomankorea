@@ -6,7 +6,7 @@
   https://mantomankorea.com/rights.html
 */
 /* 맨투맨코리아 PWA 서비스워커 — 셸은 캐시, HTML은 네트워크 우선 */
-var CACHE = 'mantoman-v85';   /* 2026-12-20 v85 — /corp/ 해시 링크(#hotels)가 루트로 나가던 문제 수정 · 이전 v84 — 🏢 기업 전용(B2E) 샘플 링크 /corp/ (CORP-DEMO · (주)에이맨테크) · mm-corp.js 임직원 빠른 메뉴 · mm-whitelabel 기업 코드(CORP-) 태깅 · 이전 v83 — 단체·맞춤 문의 등 시트 터치 리셋 수정 · v82 — 📈 환율 · 주식 채널 · v81 — 단체·맞춤 문의 카드 */
+var CACHE = 'mantoman-v86';   /* 2026-12-20 v86 — 🔔 실예약 알림(mta-notify.js · genie-api /api/notify-booking) · 내 예약 이메일 칸 · 화이트라벨 판매사 코드 일반 주소 정리 · 이전 v85 — /corp/ 해시 링크(#hotels)가 루트로 나가던 문제 수정 · 이전 v84 — 🏢 기업 전용(B2E) 샘플 링크 /corp/ (CORP-DEMO · (주)에이맨테크) · mm-corp.js 임직원 빠른 메뉴 · mm-whitelabel 기업 코드(CORP-) 태깅 · 이전 v83 — 단체·맞춤 문의 등 시트 터치 리셋 수정 · v82 — 📈 환율 · 주식 채널 · v81 — 단체·맞춤 문의 카드 */
 var SHELL = [
   './', './index.html', './zh.html', './lock-gate.js', './manifest.json',
   './images/logo-mark.png', './images/mantoman-logo.png', './images/logo-mark-96.png',
@@ -14,7 +14,7 @@ var SHELL = [
   './images/hero-seoul.webp', './images/outbound-kyushu.webp', './images/outbound-danang.webp', './images/dom-jeju-signature.webp',
   './pass.css', './pass.js', './mm-pass-data.js', './mm-pass-i18n.js',
   './pp-tools.css', './pp-tools.js', './pp-tools-data.js',
-  './mta-taxonomy.js', './grand-tours.js', './mm-cruise.js', './mm-detail-data.js', './mta-auth.js', './mta-reviews.js', './mta-seller.js', './mm-whitelabel.js', './mm-corp.js', './mm-live.js', './mm-spot-finder.js', './mm-finance.js',
+  './mta-taxonomy.js', './grand-tours.js', './mm-cruise.js', './mm-detail-data.js', './mta-auth.js', './mta-reviews.js', './mta-notify.js', './mta-seller.js', './mm-whitelabel.js', './mm-corp.js', './mm-live.js', './mm-spot-finder.js', './mm-finance.js',
   './map.html', './map.css', './map.js', './map-data.js', './map-i18n.js', './map-parse.js'
 ];
 

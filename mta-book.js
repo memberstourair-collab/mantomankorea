@@ -14,7 +14,7 @@
 */
 (function () {
   'use strict';
-  var V = '20261216b';
+  var V = '20261220a';
   if (window.MTA_BOOK && window.MTA_BOOK.v === V) return;
 
   var DS = document.documentElement.getAttribute('data-site') ||
@@ -56,6 +56,9 @@
     bulk: ['한꺼번에 예약·상담 확정하기', 'Book everything in one go', '一次提交全部预订', 'まとめて予約・相談する', 'Оформить всё сразу', 'Reservar todo de una vez', 'Đặt tất cả một lần', 'จองทั้งหมดในครั้งเดียว', 'Pesan semua sekaligus', '一次提交全部預訂', 'Tout réserver en une fois', 'احجز الكل دفعة واحدة', 'सब एक साथ बुक करें'],
     name: ['이름', 'Name', '姓名', 'お名前', 'Имя', 'Nombre', 'Họ tên', 'ชื่อ', 'Nama', '姓名', 'Nom', 'الاسم', 'नाम'],
     phone: ['연락처', 'Phone', '联系电话', '連絡先', 'Телефон', 'Teléfono', 'Điện thoại', 'โทรศัพท์', 'Telepon', '聯絡電話', 'Téléphone', 'الهاتف', 'फ़ोन'],
+    email: ['이메일', 'Email', '电子邮箱', 'メール', 'Эл. почта', 'Correo electrónico', 'Email', 'อีเมล', 'Email', '電子郵件', 'E-mail', 'البريد الإلكتروني', 'ईमेल'],
+    emailHint: ['예약 확인 메일을 받을 이메일', 'We will send your confirmation to this email', '用于接收预订确认的电子邮箱', '予約確認メールを受け取るメールアドレス', 'На этот адрес придёт подтверждение', 'Aquí recibirás la confirmación', 'Email nhận xác nhận đặt chỗ', 'อีเมลสำหรับรับการยืนยันการจอง', 'Email untuk menerima konfirmasi', '用於接收預訂確認的電子郵件', 'E-mail pour recevoir la confirmation', 'البريد الذي تصلك عليه رسالة التأكيد', 'पुष्टि पाने का ईमेल'],
+    needEmail: ['이메일 주소를 확인해 주세요.', 'Please check your email address.', '请检查电子邮箱地址。', 'メールアドレスをご確認ください。', 'Проверьте адрес эл. почты.', 'Revisa tu correo electrónico.', 'Vui lòng kiểm tra email.', 'กรุณาตรวจสอบอีเมล', 'Periksa alamat email Anda.', '請檢查電子郵件地址。', 'Vérifiez votre adresse e-mail.', 'يرجى التحقق من البريد الإلكتروني.', 'कृपया ईमेल जाँचें।'],
     date: ['희망일', 'Preferred date', '希望日期', '希望日', 'Желаемая дата', 'Fecha deseada', 'Ngày mong muốn', 'วันที่ต้องการ', 'Tanggal', '希望日期', 'Date souhaitée', 'التاريخ المطلوب', 'पसंदीदा तारीख़'],
     memo: ['메모 (선택)', 'Note (optional)', '备注（可选）', 'メモ（任意）', 'Заметка', 'Nota (opcional)', 'Ghi chú', 'หมายเหตุ', 'Catatan', '備註（選填）', 'Note (facultatif)', 'ملاحظة', 'नोट (वैकल्पिक)'],
     submit: ['접수하기', 'Send request', '提交', '送信する', 'Отправить', 'Enviar', 'Gửi', 'ส่ง', 'Kirim', '送出', 'Envoyer', 'إرسال', 'भेजें'],
@@ -231,18 +234,20 @@
         if (!S.who.phone && ap.phone) S.who.phone = ap.phone;
       }
       saveWho();
-      var n = document.getElementById('mbkName'), p = document.getElementById('mbkPhone');
+      var n = document.getElementById('mbkName'), p = document.getElementById('mbkPhone'), em = document.getElementById('mbkEmail');
       if (n && !n.value && S.who.name) n.value = S.who.name;
       if (p && !p.value && S.who.phone) p.value = S.who.phone;
+      if (em && !em.value && S.who.email) em.value = S.who.email;
     } catch (e) { /* ignore */ }
   }
   /* 회원 탈퇴 — 계정이 지워지면 예약서에 남은 이름·연락처도 같이 지웁니다 (2026-12-16, Apple 5.1.1(v)) */
   function clearWho() {
     S.who = {};
     try { localStorage.removeItem(K.who); } catch (e) { /* ignore */ }
-    var n = document.getElementById('mbkName'), p = document.getElementById('mbkPhone');
+    var n = document.getElementById('mbkName'), p = document.getElementById('mbkPhone'), em = document.getElementById('mbkEmail');
     if (n) n.value = '';
     if (p) p.value = '';
+    if (em) em.value = '';
   }
   document.addEventListener('mta:account', function (e) {
     var d = e && e.detail;
@@ -308,17 +313,28 @@
     if (it.date) parts.push(it.date);
     return parts.join(' · ');
   }
-  /* ?agent=AGT-XXXXXX 로 들어온 손님 — 이 기기에 저장된 판매사 코드 (2026-12-16) */
+  /* ?agent=AGT-XXXXXX 로 들어온 손님 — 이 기기에 저장된 판매사·기업 코드 (2026-12-16 · 2026-12-20 CORP- 추가)
+     화이트라벨(/amen/ · /corp/)에서 저장된 agency 코드는 그 주소 안에서만 유효 — 일반 주소(/)로 돌아오면 지우고 무시합니다. */
   function agentCode() {
+    if (window.MTA_NOTIFY && typeof window.MTA_NOTIFY.agent === 'function') return window.MTA_NOTIFY.agent();
     try {
       var v = JSON.parse(localStorage.getItem('mta_agent_v1') || 'null');
-      return (v && /^AGT-[A-Z0-9]{4,10}$/.test(String(v.code || ''))) ? String(v.code) : '';
+      if (!v || !/^(?:AGT|CORP)-[A-Z0-9]{4,10}$/.test(String(v.code || '').toUpperCase())) return '';
+      if (v.agency) {
+        var here = (/^\/([A-Za-z0-9_-]+)\//.exec(String(location.pathname || '')) || [])[1] || '';
+        if (String(v.agency).toLowerCase() !== here.toLowerCase()) {
+          try { localStorage.removeItem('mta_agent_v1'); } catch (e2) { /* ignore */ }
+          return '';
+        }
+      }
+      return String(v.code).toUpperCase();
     } catch (e) { return ''; }
   }
   function summaryText(code, who) {
     var lines = [];
     lines.push('[' + (IS_MM ? '맨투맨코리아' : '멤버스투어') + ' · ' + T('myBook') + '] ' + code);
     if (who.name || who.phone) lines.push(who.name + (who.phone ? ' · ' + who.phone : ''));
+    if (who.email) lines.push(T('email') + ': ' + who.email);
     if (who.date) lines.push(T('date') + ': ' + who.date);
     lines.push('');
     S.cart.forEach(function (it, i) {
@@ -333,7 +349,7 @@
     if (sum > 0) lines.push('', T('total') + ': ' + money(sum) + '원');
     if (who.memo) lines.push('', T('memo') + ': ' + who.memo);
     var ag = agentCode();
-    if (ag) lines.push('', '판매사 코드: ' + ag + ' https://mantomankorea.com/?agent=' + ag);
+    if (ag) lines.push('', (/^CORP-/.test(ag) ? '기업 코드: ' : '판매사 코드: ') + ag + ' https://mantomankorea.com/?agent=' + ag);
     lines.push('', TEL + ' · ' + MAIL + ' · SOS ' + SOS);
     return lines.join('\n');
   }
@@ -385,17 +401,20 @@
     if (S.busy) return;
     var nameEl = document.getElementById('mbkName');
     var phoneEl = document.getElementById('mbkPhone');
+    var emailEl = document.getElementById('mbkEmail');
     var dateEl = document.getElementById('mbkDate');
     var memoEl = document.getElementById('mbkMemo');
     var who = {
       name: String((nameEl && nameEl.value) || '').trim(),
       phone: String((phoneEl && phoneEl.value) || '').trim(),
+      email: String((emailEl && emailEl.value) || '').trim(),
       date: String((dateEl && dateEl.value) || '').trim(),
       memo: String((memoEl && memoEl.value) || '').trim()
     };
     if (!who.name || !who.phone) { toast(T('needWho')); if (nameEl && !who.name) nameEl.focus(); else if (phoneEl) phoneEl.focus(); return; }
+    if (who.email && !/^[^@\s]+@[^@\s]+\.[^@\s]{2,}$/.test(who.email)) { toast(T('needEmail')); if (emailEl) emailEl.focus(); return; }
     if (!S.cart.length) return;
-    S.who = { name: who.name, phone: who.phone };
+    S.who = { name: who.name, phone: who.phone, email: who.email };
     saveWho();
     var code = 'MTA-' + dayCode() + '-' + rand4();
     var text = summaryText(code, who);
@@ -405,7 +424,7 @@
     if (btn) { btn.disabled = true; btn.textContent = '…'; }
 
     var payload = {
-      kind: 'cart_booking', name: who.name, phone: who.phone, email: '',
+      kind: 'cart_booking', name: who.name, phone: who.phone, email: who.email || '',
       message: text, lang: LANG, status: 'new', site: IS_MM ? 'mantoman' : 'memberstour'
     };
     var ag = agentCode();
@@ -421,6 +440,10 @@
           .catch(function () { return false; });
       })
       .then(function (saved) {
+        /* 🔔 실예약 알림 — 고객 이메일·문자, 지역 파트너, 판매사·기업, 본사 (실패해도 예약 화면에는 영향 없음) */
+        if (saved && window.MTA_NOTIFY) {
+          try { window.MTA_NOTIFY.send('inquiry', payload, { code: code, ref: code, site: SITE, agent_code: ag || '' }); } catch (e) { /* ignore */ }
+        }
         return deliverToTalk(code, who, text).then(function () { return saved; })
           .catch(function () { return saved; });
       })
@@ -447,7 +470,7 @@
     var ag = agentCode();
     if (!ag) return '';
     return '<div class="mbk-agent" style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;background:#F5FAF9;border:1px solid #DDF0EC;border-radius:11px;padding:8px 10px;margin:0 0 8px;font-size:11.5px;font-weight:800;color:#0D6E6B">🔗 ' +
-      (LANG === 'ko' ? '판매사 코드' : 'Seller code') + ' <b style="color:#0B8F8C">' + esc(ag) + '</b></div>';
+      (LANG === 'ko' ? (/^CORP-/.test(ag) ? '기업 코드' : '판매사 코드') : (/^CORP-/.test(ag) ? 'Corporate code' : 'Seller code')) + ' <b style="color:#0B8F8C">' + esc(ag) + '</b></div>';
   }
   function panelHTML() {
     if (S.view === 'done') return doneHTML();
@@ -475,6 +498,7 @@
       h += '<form class="mbk-form" id="mbkForm" autocomplete="on">' +
         '<div class="mbk-two"><label><span>' + esc(T('name')) + '</span><input id="mbkName" name="name" maxlength="40" required value="' + esc(S.who.name || '') + '"></label>' +
         '<label><span>' + esc(T('phone')) + '</span><input id="mbkPhone" name="phone" inputmode="tel" maxlength="30" required value="' + esc(S.who.phone || '') + '"></label></div>' +
+        '<label><span>' + esc(T('email')) + '</span><input id="mbkEmail" name="email" type="email" inputmode="email" autocomplete="email" maxlength="80" placeholder="' + esc(T('emailHint')) + '" value="' + esc(S.who.email || '') + '"></label>' +
         '<div class="mbk-two"><label><span>' + esc(T('date')) + '</span><input id="mbkDate" name="date" type="date"></label>' +
         '<label><span>' + esc(T('memo')) + '</span><input id="mbkMemo" name="memo" maxlength="120" placeholder=""></label></div>' +
         '<button type="submit" class="mbk-go" id="mbkSubmit">' + esc(T('bulk')) + '</button>' +

@@ -1120,6 +1120,13 @@
         local.unshift(payload);
         localStorage.setItem('hl_inq', JSON.stringify(local.slice(0, 20)));
       } catch (e) { }
+      /* 🔔 실예약 알림 — 고객(이메일·문자) · 지역 파트너 · 판매사·기업 · 본사 (2026-12-20) */
+      try {
+        if (window.MTA_NOTIFY) {
+          var reg = window.MTA_NOTIFY.regionFromCountry(apiCountry());
+          window.MTA_NOTIFY.send('inquiry', Object.assign({}, payload, { title: (item && item.name) || '', region: reg }), { site: SITE_NAME, region: reg });
+        }
+      } catch (e2) { /* 알림 실패가 문의를 막지 않음 */ }
     }).catch(function () {
       if (note) { note.className = 'hl-inq-note err'; note.textContent = T('sendFail', { p: PHONE }); }
     });

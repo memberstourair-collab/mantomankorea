@@ -140,8 +140,18 @@
     return found;
   }
   function savedAgent() {
+    /* 화이트라벨(/amen/ · /corp/) 코드는 그 주소 안에서만 유효 — 일반 주소(/)로 돌아오면 지우고 무시 (2026-12-20) */
+    if (window.MTA_NOTIFY && typeof window.MTA_NOTIFY.agent === 'function') return window.MTA_NOTIFY.agent();
     var v = lsGet(K.agent, null);
-    return (v && v.code) ? String(v.code) : '';
+    if (!v || !v.code) return '';
+    if (v.agency) {
+      var here = (/^\/([A-Za-z0-9_-]+)\//.exec(String(location.pathname || '')) || [])[1] || '';
+      if (String(v.agency).toLowerCase() !== here.toLowerCase()) {
+        try { localStorage.removeItem(K.agent); } catch (e) { /* ignore */ }
+        return '';
+      }
+    }
+    return String(v.code);
   }
 
   function toast(msg) {

@@ -105,12 +105,12 @@
     catResult: { ko: '{c} 기사 {n}건', en: '{c}: {n} stories', ja: '{c}の記事 {n}件', zh: '{c}：{n}条' },
     deskRead: { ko: '제보', en: 'Tip', ja: '投稿', zh: '来稿' },
     tickerTag: { ko: '현장', en: 'FIELD', ja: '現場', zh: '现场' },
-    tickerNew: { ko: '창간', en: 'LAUNCH', ja: '創刊', zh: '创刊' },
+    tickerNew: { ko: '오늘', en: 'TODAY', ja: '今日', zh: '今日' },
     tickerText: {
-      ko: '히든로컬타임즈가 창간 준비호를 올렸습니다 — 한국과 세계의 숨은 골목을 찾아다닙니다',
-      en: 'Hidden Local Times opens its launch edition — looking for the hidden alleys of Korea and the world',
-      ja: 'ヒドゥンローカルタイムズが創刊準備号を公開——韓国と世界の隠れた路地を訪ねます',
-      zh: '隐藏本地时报上线创刊准备号——寻访韩国与世界的小巷'
+      ko: '부산 외국인 관광객 400만 돌파·서부산 관광 비전 … 김해–하네다 등 겨울 하늘길도 열렸습니다',
+      en: 'Busan passes four million foreign visitors and turns west … new winter routes open from Gimhae and Incheon',
+      ja: '釜山の外国人観光客が400万人突破・西部観光ビジョン … 金海–羽田など冬の空路も開通',
+      zh: '釜山外国游客突破400万、西釜山观光愿景……金海—羽田等冬季航线开通'
     }
   };
 

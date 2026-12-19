@@ -1,6 +1,200 @@
 /* Hidden Local Times — sample articles (창간 준비호 샘플 콘텐츠) */
 window.HLT_ARTICLES = [
  {
+  "id": "busan-4m-west-vision",
+  "cat": "korea",
+  "featured": "hero",
+  "date": "2026-12-20T08:10:00+09:00",
+  "read": 8,
+  "byline": {
+   "ko": "취재·글 히든로컬타임즈 부산 취재팀 / 사진 자료사진",
+   "en": "Reporting by the Hidden Local Times Busan desk / Photos: file",
+   "ja": "取材・文 ヒドゥンローカルタイムズ釜山取材班／写真＝資料",
+   "zh": "采访·文 隐藏本地时报釜山采访组／照片＝资料"
+  },
+  "place": {
+   "ko": "부산 사하·서부산",
+   "en": "Saha & West Busan",
+   "ja": "釜山・沙下・西部",
+   "zh": "釜山·沙下·西釜山"
+  },
+  "title": {
+   "ko": "낙조는 좋은데 묵을 곳이 없다 — 부산 외국인 400만, 이번엔 서부산이다",
+   "en": "A fine sunset, nowhere to sleep: Busan passes four million foreign visitors and turns to the west",
+   "ja": "夕焼けはいいのに泊まるところがない——釜山の外国人400万人、今度は西部へ",
+   "zh": "晚霞很美，却没处过夜——釜山外国游客破400万，这次转向西釜山"
+  },
+  "dek": {
+   "ko": "올해 부산을 찾은 외국인 관광객이 사상 처음 400만 명을 넘어섰다. 부산시는 지난 14일 ‘2030 부산 관광 비전’을 선포하고, 해운대·광안리에 쏠린 관광을 원도심과 서부산, 남부권까지 넓히겠다고 밝혔다. 첫 단추는 잠자리다.",
+   "en": "Foreign visitors to Busan passed four million for the first time this year. On 14 December the city proclaimed its 2030 Busan Tourism Vision, promising to spread a map long tilted toward Haeundae and Gwangalli into the old centre, the west and the southern coast. The first button is a bed.",
+   "ja": "今年、釜山を訪れた外国人観光客が史上初めて400万人を超えた。釜山市は14日「2030釜山観光ビジョン」を宣言し、海雲台・広安里に偏った観光を旧都心や西部、南部圏へ広げると明らかにした。最初の一歩は宿泊だ。",
+   "zh": "今年到访釜山的外国游客首次突破400万。釜山市14日发布《2030釜山观光愿景》，表示要把集中在海云台、广安里的观光版图扩展到旧城区、西釜山乃至南部圈。第一步是住宿。"
+  },
+  "img": {
+   "src": "assets/img/haeundae.jpg",
+   "cap": {
+    "ko": "해운대해수욕장. 부산 관광은 해운대·광안리 등 동부산에 몰려 있고, 시는 그 축을 서부산으로 넓히겠다고 밝혔다. (자료사진)",
+    "en": "Haeundae beach. Busan's tourism has clustered around Haeundae and Gwangalli on the east side; the city says it will widen that axis to the west. (File photo)",
+    "ja": "海雲台海水浴場。釜山の観光は海雲台・広安里など東部に偏っており、市はその軸を西部へ広げるとしている。（資料写真）",
+    "zh": "海云台海水浴场。釜山观光长期集中在海云台、广安里等东部，市里表示要把这条轴线扩展到西釜山。（资料照片）"
+   }
+  },
+  "inline": {
+   "src": "assets/img/busan.jpg",
+   "cap": {
+    "ko": "감천문화마을. 부산시는 해변과 항만, 낙동강, 산과 도심을 잇는 4대 관광축도 구축한다. (자료사진)",
+    "en": "Gamcheon Culture Village. The city will also build four tourism axes linking beaches and ports, the Nakdong river, and the mountains and centre. (File photo)",
+    "ja": "甘川文化村。釜山市は海辺と港湾、洛東江、山と都心を結ぶ四つの観光軸も構築する。（資料写真）",
+    "zh": "甘川文化村。釜山市还将打造连接海滩、港湾、洛东江、山川与市中心的四大观光轴。（资料照片）"
+   }
+  },
+  "body": {
+   "ko": [
+    "부산 사하구 다대포해수욕장의 해는 붉게 진다. 서부산에서 가장 이름난 낙조 명소지만, 해가 지고 나면 하룻밤 묵어갈 곳은 마땅치 않다. 관광 인프라가 해운대와 광안리 쪽 동부산에 몰려 있는 동안, 서부산은 ‘잠시 들렀다가 가는 곳’에 머물러 있었다.",
+    "연합뉴스TV가 19일 전한 대로, 올해 부산을 찾은 외국인 관광객은 사상 처음 400만 명을 넘어섰다. 부산시는 이 흐름을 받아 지난 14일 ‘2030 부산 관광 비전’을 선포하고, 2030년 외국인 관광객 1천만 명 시대를 열겠다고 밝혔다. 동부산에 쏠린 관광 지도를 원도심과 서부산, 나아가 남부권까지 넓혀 ‘머무는 도시’로 탈바꿈하겠다는 구상이다.",
+    "전재수 부산시장은 “부산의 동서 격차를 줄이는 것이 대단히 중요한 문제가 됐다”며 “동부산은 국제 경쟁력으로 세계를 향해 나아가고, 서부산은 숙박시설 현대화 사업을 통해 외국인 관광객들이 더 많이 머물 수 있도록 최선을 다하겠다”고 말했다.",
+    "첫 단추는 잠자리다. 민간 숙박개발업체 3곳이 2030년까지 모두 2천억 원 규모의 서부산 숙박시설 현대화를 목표로 투자에 나서고, 부산은행은 정책대출로 힘을 보탠다. 시는 해변과 항만, 낙동강, 산과 도심을 잇는 4대 관광축도 구축한다.",
+    "성과를 재는 잣대도 방문객 수에서 체류시간과 소비액, 재방문율로 옮겨간다. 미식, 의료, 크루즈 등 관광업계 관계자와 소상공인, 대학생들도 개선점을 내놨다. 부산 영산대학교 학생은 스페인의 바스크 요리 센터처럼 해외에 나가지 않고도 수준 높은 미식 실무 교육을 받을 수 있는 지역 기관을 세워 달라고 건의했다. ‘보고 가는 도시’에서 ‘묵고 즐기는 도시’로 넘어가려면, 낙조가 진 뒤의 밤이 있어야 한다.",
+    "실용 정보: 다대포해수욕장은 부산 도시철도 1호선 다대포해수욕장역에서 걸어갈 수 있고, 낙조는 해가 지기 30분 전쯤 자리를 잡는 것이 좋다. 서부산에 머물 계획이라면 부산역·서면 일대 원도심과 함께 묶으면 이동 시간을 아낄 수 있다. 부산의 세부 일정과 지역 상품은 Korea Pass에서 확인할 수 있다."
+   ],
+   "en": [
+    "The sun goes down red over Dadaepo beach in Saha, on Busan's west side. It is the west's best-known sunset spot, but once the sun is gone there is nowhere obvious to stay the night. While tourism infrastructure clustered around Haeundae and Gwangalli in the east, the west remained a place to drop by.",
+    "As Yonhap News TV reported on 19 December, foreign visitors to Busan passed four million for the first time this year. Taking up that current, the city proclaimed its 2030 Busan Tourism Vision on 14 December and set out to reach ten million foreign visitors by 2030. The plan is to spread a map concentrated on the east into the old centre, the west and on to the southern coast — turning the city into one where people stay.",
+    "Mayor Jeon Jae-soo said the gap between the east and west of the city had become a critical problem: the east should press ahead toward the world on international competitiveness, while the west, through lodging modernisation, should do its best to keep foreign visitors longer.",
+    "The first button is a bed. Three private lodging developers will invest a combined 200 billion won by 2030 to modernise accommodation in west Busan, with policy loans from Busan Bank alongside. The city will also build four tourism axes linking beaches and ports, the Nakdong river, and the mountains and the centre.",
+    "The yardstick is changing too, from visitor numbers to length of stay, spending and return rates. People from the tourism trade, small businesses and universities put their own points on the table. A student at Youngsan University in Busan suggested a local training centre for food service — like Spain's Basque Culinary Center — so students need not go abroad for high-level practical training. To move from a city people come to see to one they come to enjoy, there has to be a night after the sunset.",
+    "Practical notes: Dadaepo beach is within walking distance of Dadaepo Beach station on Busan Metro Line 1; claim your spot about thirty minutes before sunset. If you plan to stay on the west side, pair it with the old centre around Busan station and Seomyeon to save transfer time. Detailed itineraries and local products for Busan are on Korea Pass."
+   ],
+   "ja": [
+    "釜山サハ区・多大浦（タデポ）海水浴場の夕日は赤く沈む。西部で最も名の知れた夕焼けの名所だが、日が暮れると一泊できる場所は多くない。観光インフラが海雲台（ヘウンデ）や広安里（クァンアンリ）など東部に集まる間、西部は「ちょっと立ち寄る場所」にとどまっていた。",
+    "연합뉴스TVが19日に伝えたとおり、今年釜山を訪れた外国人観光客は史上初めて400万人を超えた。釜山市はその流れを受け、14日に「2030釜山観光ビジョン」を宣言し、2030年に外国人観光客1000万人時代を開くと掲げた。東部に偏った観光地図を旧都心と西部、さらに南部圏へ広げ、「泊まる都市」へ変える構想だ。",
+    "チョン・ジェス釜山市長は「釜山の東西格差を縮めることが非常に重要な問題になった」と述べ、「東部は国際競争力で世界へ進み、西部は宿泊施設の現代化事業を通じて外国人観光客がより多く泊まれるよう最善を尽くす」と話した。",
+    "最初の一歩は宿だ。民間の宿泊開発会社3社が2030年までに総額2000億ウォン規模で西部の宿泊施設現代化に投資し、釜山銀行が政策融資で支える。市は海辺と港湾、洛東江、山と都心を結ぶ4大観光軸も構築する。",
+    "成果を測る物差しも、訪問者数から滞在時間・消費額・再訪問率へ移る。グルメ、医療、クルーズなど観光業界の関係者や小商工人、大学生も改善点を出した。釜山・ヨンサン大学の学生は、スペインのバスク料理センターのように海外へ出なくても高い水準のグルメ実務教育を受けられる地域の機関をつくってほしいと提案した。「見て帰る都市」から「泊まって楽しむ都市」へ進むには、夕日が沈んだあとの夜が要る。",
+    "実用情報：多大浦海水浴場は釜山都市鉄道1号線・多大浦海水浴場駅から歩いて行ける。夕焼けは日の入り30分ほど前に場所を取るのがよい。西部に泊まるなら、釜山駅・西面（ソミョン）一帯の旧都心と組み合わせると移動時間を節約できる。釜山の詳しい日程と地域商品はKorea Passで確認できる。"
+   ],
+   "zh": [
+    "釜山沙下区多大浦海水浴场的夕阳红着落下。这里是西釜山最有名的晚霞胜地，但太阳一落，却没有多少能住一晚的地方。当观光设施集中在海云台、广安里一带的东釜山时，西釜山一直只是“顺路看看的地方”。",
+    "据韩联社TV 19日报道，今年到访釜山的外国游客首次突破400万。釜山市顺势于14日宣布《2030釜山观光愿景》，提出到2030年迎来1000万外国游客时代。构想是把偏向东部的观光地图扩展到旧城区、西釜山乃至南部圈，把釜山变为“让人停留的城市”。",
+    "釜山市长全在秀表示：“缩小釜山东西差距已成为非常重要的问题。东部凭国际竞争力走向世界，西部则通过住宿设施现代化事业，尽最大努力让外国游客多留下来。”",
+    "第一步是住宿。三家民营住宿开发企业将到2030年投资合计2000亿韩元，用于西釜山住宿设施现代化，釜山银行以政策贷款支持。市里还将打造连接海滩与港湾、洛东江、山川与市中心的四大观光轴。",
+    "衡量成果的尺子也从游客人数转向停留时间、消费额与重游率。美食、医疗、邮轮等旅游业界人士、小商户和大学生也提出了改进意见。釜山灵山大学的学生建议，像西班牙巴斯克烹饪中心那样，建立让学生不必出国也能接受高水平餐饮实务教育的本地机构。要从“来看看的城市”变成“住下来享受的城市”，晚霞之后还得有夜晚。",
+    "实用信息：多大浦海水浴场可从釜山都市铁道1号线多大浦海水浴场站步行前往，看晚霞最好在日落前30分钟左右占好位置。若计划住在西釜山，可与釜山站、西面一带的旧城区串成一线，节省路上时间。釜山的详细行程与地方商品可在Korea Pass查看。"
+   ]
+  },
+  "pass": {
+   "city": {
+    "ko": "부산 사하·서부산",
+    "en": "Saha & West Busan",
+    "ja": "釜山・沙下・西部",
+    "zh": "釜山·沙下·西釜山"
+   },
+   "note": {
+    "ko": "다대포 낙조 코스와 서부산·원도심 일정을 Korea Pass에서 확인하세요.",
+    "en": "Find the Dadaepo sunset route and west Busan itineraries on Korea Pass.",
+    "ja": "多大浦の夕焼けコースと西部・旧都心の日程はKorea Passで。",
+    "zh": "在Korea Pass查看多大浦晚霞路线与西釜山、旧城区行程。"
+   }
+  }
+ },
+ {
+  "id": "winter-skies-busan-haneda",
+  "cat": "industry",
+  "featured": "top",
+  "date": "2026-12-20T07:35:00+09:00",
+  "read": 7,
+  "byline": {
+   "ko": "취재·글 히든로컬타임즈 산업팀 / 사진 자료사진",
+   "en": "Reporting by the Hidden Local Times industry desk / Photos: file",
+   "ja": "取材・文 ヒドゥンローカルタイムズ産業班／写真＝資料",
+   "zh": "采访·文 隐藏本地时报产业组／照片＝资料"
+  },
+  "place": {
+   "ko": "김해·인천공항",
+   "en": "Gimhae & Incheon airports",
+   "ja": "金海・仁川空港",
+   "zh": "金海·仁川机场"
+  },
+  "title": {
+   "ko": "밤 10시 10분 김해발 하네다행 — 트리니티항공과 대한항공이 연 겨울 하늘길",
+   "en": "22:10 from Gimhae to Haneda: Trinity Airlines and Korean Air open new winter skies",
+   "ja": "午後10時10分、金海発羽田行き——トリニティ航空と大韓航空が開いた冬の空路",
+   "zh": "晚上10点10分金海飞羽田——Trinity航空与大韩航空开通冬季航线"
+  },
+  "dek": {
+   "ko": "트리니티항공이 18일부터 부산–하네다를 매일 왕복 1회 운항한다. 인천–나고야·고베 노선도 같은 날 문을 열었고, 대한항공은 인천–클라크 직항을 매일 편성했다. 지방 공항을 밤에 떠나 아침에 돌아오는 새 시간표가 생겼다.",
+   "en": "From 18 December Trinity Airlines flies Busan–Haneda once a day each way. Its Incheon–Nagoya and Incheon–Kobe routes opened the same day, and Korean Air has added daily nonstop Incheon–Clark. New timetables that leave regional airports at night and return in the morning.",
+   "ja": "トリニティ航空は18日から釜山–羽田を毎日1往復運航する。仁川–名古屋・神戸線も同じ日に開かれ、大韓航空は仁川–クラーク直行便を毎日運航し始めた。地方空港を夜に出て朝に戻る新しい時間割が生まれた。",
+   "zh": "Trinity航空从18日起每天往返釜山—羽田一班。仁川—名古屋、仁川—神户航线同日开通，大韩航空也新增每天一班的仁川—克拉克直飞。从地方机场夜里出发、早晨返回的新时刻表由此出现。"
+  },
+  "img": {
+   "src": "assets/img/gimhae.jpg",
+   "cap": {
+    "ko": "김해국제공항 출발층. 트리니티항공이 18일부터 부산–하네다 노선을 매일 왕복 1회 운항한다. (자료사진)",
+    "en": "The departures hall at Gimhae International Airport. Trinity Airlines now flies Busan–Haneda once a day each way. (File photo)",
+    "ja": "金海国際空港の出発ロビー。トリニティ航空が18日から釜山–羽田を毎日1往復運航する。（資料写真）",
+    "zh": "金海国际机场出发大厅。Trinity航空从18日起每天往返釜山—羽田一班。（资料照片）"
+   }
+  },
+  "inline": {
+   "src": "assets/img/incheon.jpg",
+   "cap": {
+    "ko": "인천국제공항. 트리니티항공의 인천–나고야·고베 노선과 대한항공의 인천–클라크 노선도 지난 18일 문을 열었다. (자료사진)",
+    "en": "Incheon International Airport. Trinity's Incheon–Nagoya and Incheon–Kobe routes and Korean Air's Incheon–Clark service opened on 18 December. (File photo)",
+    "ja": "仁川国際空港。トリニティ航空の仁川–名古屋・神戸線と大韓航空の仁川–クラーク線も18日に開かれた。（資料写真）",
+    "zh": "仁川国际机场。Trinity航空的仁川—名古屋、仁川—神户航线与大韩航空的仁川—克拉克航线也于18日开通。（资料照片）"
+   }
+  },
+  "body": {
+   "ko": [
+    "부산에서 떠나는 밤 비행기의 목적지가 하나 늘었다. 트리니티항공이 18일부터 김해국제공항과 도쿄 하네다공항을 오가는 노선을 매일 왕복 1회 운항한다고 TV조선이 19일 전했다. 하네다행은 김해공항을 밤 10시 10분에 출발해 다음 날 0시 30분 하네다공항에 닿는다. 부산행은 하네다공항을 새벽 5시에 출발해 오전 7시 30분 김해공항에 내린다.",
+    "도쿄 도심까지 가장 가까운 하네다로 영남권에서 곧장 이어지는 하늘길이다. 트리니티항공은 지금 부산을 오가는 오사카(간사이), 후쿠오카, 삿포로, 홍콩 노선을 운영한다. 회사 측은 “도쿄 도심과 가장 가까운 하네다 하늘길을 열며 영남권 지역민의 일본 여행 및 비즈니스 편의가 한층 향상될 것”이라고 밝혔다.",
+    "같은 날 인천에서도 새 노선 두 개가 문을 열었다. 뉴스투데이 보도에 따르면 트리니티항공은 18일부터 인천–나고야와 인천–고베를 매일 운항한다. 인천발 나고야행은 오전 8시에 떠나 9시 55분 주부 센트레아공항에 도착하고, 돌아오는 비행기는 10시 55분에 출발해 오후 1시 5분 인천에 닿는다. 인천발 고베행은 오후 2시 10분에 출발해 3시 55분 고베공항에 도착하고, 4시 55분 고베를 떠나 오후 6시 55분 인천으로 돌아온다. 첫 고베행은 만석으로 출발했다.",
+    "나고야와 고베는 그 자체로 목적지이면서 주변으로 열린 관문이다. 나고야에서는 기후와 다카야마, 시라카와고로, 고베에서는 오사카와 교토, 고베 하버랜드와 아리마온천으로 움직일 수 있다. 트리니티항공은 계열 호텔과 묶은 항공·숙박 패키지도 내놓는다고 밝혔다.",
+    "필리핀 쪽 하늘길도 넓어졌다. 대한항공은 18일부터 인천–클라크 직항을 매일 운항한다. A321neo 기종으로, 인천을 밤 10시 5분에 출발해 클라크에 다음 날 오전 1시에 닿는 KE605편과 클라크를 오전 2시 5분에 떠나 인천에 오전 7시 5분 내리는 KE606편이다. 클라크국제공항은 마닐라 수도권과 중부·북부 루손을 함께 받는 관문으로, 보라카이와 엘니도, 코론, 시아르가오 등 섬으로 가는 연결편이 이어진다. 대한항공은 이달 17일 아시아나항공과의 통합을 마치고 하나의 항공사로 운항을 시작했다.",
+    "실용 정보: 부산–하네다 노선은 밤 10시 10분 김해 출발·이튿날 오전 7시 30분 김해 도착이라 부산과 도쿄를 반나절씩 나눠 묶기 좋다. 인천–나고야는 오전 8시, 인천–고베는 오후 2시 10분, 인천–클라크는 밤 10시 5분 출발한다. 국제선은 출발 2시간 전에 공항에 닿는 것이 안전하고, 심야 출발 편은 공항철도와 공항버스 막차 시간을 먼저 확인해 두어야 한다. 새 노선 운임과 부산·일본·필리핀 현지 일정은 World Pass와 Korea Pass에서 확인할 수 있다."
+   ],
+   "en": [
+    "One more destination has joined the late-night departures from Busan. Trinity Airlines said it began flying once daily each way between Gimhae International Airport and Tokyo's Haneda on 18 December, TV Chosun reported on 19 December. The Haneda flight leaves Gimhae at 22:10 and lands at Haneda at 00:30 the next day local time; the return leaves Haneda at 05:00 and arrives at Gimhae at 07:30.",
+    "It is a direct link from the Yeongnam region to Haneda, the airport closest to central Tokyo. Trinity currently flies from Busan to Osaka (Kansai), Fukuoka, Sapporo and Hong Kong. The airline said the new Haneda service would considerably improve the convenience of travel to Japan and business trips for people in the region.",
+    "Two more routes opened at Incheon the same day. According to News Today, Trinity has flown Incheon–Nagoya and Incheon–Kobe daily since 18 December. The Nagoya flight leaves Incheon at 08:00 and arrives at Chubu Centrair at 09:55; the return leaves at 10:55 and lands in Incheon at 13:05. The Kobe flight leaves Incheon at 14:10 and reaches Kobe Airport at 15:55; the return leaves Kobe at 16:55 and arrives in Incheon at 18:55. The first Kobe flight went out full.",
+    "Nagoya and Kobe are destinations in their own right and gates to what lies around them: from Nagoya, Gifu, Takayama and Shirakawa-go; from Kobe, Osaka and Kyoto, Kobe Harborland and Arima Onsen. Trinity said it would also offer flight-and-hotel packages with hotels in its group.",
+    "The skies to the Philippines have widened as well. Korean Air began daily nonstop Incheon–Clark flights on 18 December. With the A321neo, KE605 leaves Incheon at 22:05 and reaches Clark at 01:00 the next day; KE606 leaves Clark at 02:05 and lands in Incheon at 07:05. Clark International Airport serves the Greater Manila area and central and northern Luzon, with onward connections to islands such as Boracay, El Nido, Coron and Siargao. Korean Air completed its integration with Asiana Airlines on 17 December and began flying as one carrier.",
+    "Practical notes: the Busan–Haneda service leaves Gimhae at 22:10 and returns at 07:30 the next morning, which makes it easy to split a trip between Busan and Tokyo in half-days. Incheon–Nagoya leaves at 08:00, Incheon–Kobe at 14:10 and Incheon–Clark at 22:05. For international flights, reach the airport two hours before departure, and for late-night departures check the last airport railway and limousine bus times first. Fares for the new routes and local itineraries in Busan, Japan and the Philippines are on World Pass and Korea Pass."
+   ],
+   "ja": [
+    "釜山を夜に発つ飛行機の行き先が一つ増えた。トリニティ航空が18日から金海（キムヘ）国際空港と東京・羽田空港を結ぶ路線を毎日1往復運航すると、TV朝鮮が19日に伝えた。羽田行きは金海空港を午後10時10分に出発し、翌日午前0時30分に羽田空港に着く。釜山行きは羽田空港を午前5時に出発し、午前7時30分に金海空港に降りる。",
+    "東京の都心に最も近い羽田へ、嶺南圏から直結する空路だ。トリニティ航空は現在、釜山発着の大阪（関西）、福岡、札幌、香港線を運航している。同社は「東京の都心に最も近い羽田の空路を開き、嶺南圏の地域住民の日本旅行やビジネスの利便性が一段と高まる」と述べた。",
+    "同じ日、仁川でも新しい路線が二つ開かれた。ニューストゥデイの報道によれば、トリニティ航空は18日から仁川–名古屋と仁川–神戸を毎日運航する。仁川発名古屋行きは午前8時に出発し、午前9時55分に中部国際空港（セントレア）に到着。帰りは午前10時55分に出発し、午後1時5分に仁川に着く。仁川発神戸行きは午後2時10分に出発して午後3時55分に神戸空港に着き、午後4時55分に神戸を出て午後6時55分に仁川へ戻る。初便の神戸行きは満席で出発した。",
+    "名古屋と神戸はそれ自体が目的地であり、周辺へ開いた玄関口でもある。名古屋からは岐阜や高山、白川郷へ、神戸からは大阪や京都、神戸ハーバーランドや有馬温泉へ動ける。トリニティ航空は系列ホテルと組み合わせた航空・宿泊パッケージも出すとしている。",
+    "フィリピン方面の空路も広がった。大韓航空は18日から仁川–クラークの直行便を毎日運航する。A321neoで、仁川を午後10時5分に出て翌日午前1時にクラークへ着くKE605便と、クラークを午前2時5分に出て午前7時5分に仁川へ着くKE606便だ。クラーク国際空港はマニラ首都圏と中部・北部ルソンを合わせて担う玄関口で、ボラカイやエルニド、コロン、シアルガオなどの島へつながる。大韓航空は今月17日、アシアナ航空との統合を終え、一つの航空会社として運航を始めた。",
+    "実用情報：釜山–羽田線は午後10時10分金海発・翌日午前7時30分金海着なので、釜山と東京を半日ずつに分けて組むのに向く。仁川–名古屋は午前8時、仁川–神戸は午後2時10分、仁川–クラークは午後10時5分発。国際線は出発2時間前に空港へ着くのが安心で、深夜便は空港鉄道やリムジンバスの最終便の時刻を先に確認しておきたい。新路線の運賃と釜山・日本・フィリピンの現地日程はWorld PassとKorea Passで確認できる。"
+   ],
+   "zh": [
+    "从釜山夜里出发的航班多了一个目的地。据TV朝鲜19日报道，Trinity航空从18日起每天往返一班往返金海国际机场与东京羽田机场。飞羽田的航班晚上10点10分从金海机场出发，次日凌晨0点30分抵达羽田机场；飞釜山的航班凌晨5点从羽田出发，上午7点30分抵达金海机场。",
+    "这是从岭南圈直通离东京市中心最近的羽田的空中走廊。Trinity航空目前运营釜山往返大阪（关西）、福冈、札幌、香港的航线。公司表示：“开通离东京市中心最近的羽田航线，将大幅提升岭南地区居民赴日旅行和商务出行的便利。”",
+    "同一天，仁川也开通了两条新航线。据News Today报道，Trinity航空从18日起每天运营仁川—名古屋和仁川—神户。仁川飞名古屋的航班上午8点出发，9点55分抵达中部国际机场（Centrair），回程航班10点55分出发，下午1点5分抵达仁川。仁川飞神户的航班下午2点10分出发，3点55分抵达神户机场，4点55分离开神户，下午6点55分回到仁川。首班神户航班满座起飞。",
+    "名古屋与神户本身就是目的地，也是通往周边的门户。从名古屋可前往岐阜、高山、白川乡；从神户可前往大阪、京都、神户港乐园和有马温泉。Trinity航空还表示将推出与集团酒店搭配的机票加住宿套餐。",
+    "飞往菲律宾的航线也在拓宽。大韩航空从18日起每天运营仁川—克拉克直飞。使用A321neo机型：KE605航班晚上10点5分离开仁川，次日凌晨1点抵达克拉克；KE606航班凌晨2点5分离开克拉克，上午7点5分抵达仁川。克拉克国际机场同时服务大马尼拉地区和吕宋中部、北部，并可衔接长滩岛、爱妮岛、科隆、锡亚高岛等岛屿。大韩航空本月17日完成与韩亚航空的合并，开始以一家航空公司运营。",
+    "实用信息：釜山—羽田航线晚上10点10分从金海出发、次日早晨7点30分回到金海，适合把釜山与东京各排半天行程。仁川—名古屋上午8点出发，仁川—神户下午2点10分出发，仁川—克拉克晚上10点5分出发。国际航班最好提前2小时到达机场，深夜航班需先查好机场铁路和机场大巴的末班时间。新航线票价与釜山、日本、菲律宾的当地行程可在World Pass和Korea Pass查看。"
+   ]
+  },
+  "pass": {
+   "city": {
+    "ko": "김해·인천공항",
+    "en": "Gimhae & Incheon airports",
+    "ja": "金海・仁川空港",
+    "zh": "金海·仁川机场"
+   },
+   "note": {
+    "ko": "부산발 일본·동남아 노선과 현지 일정은 World Pass·Korea Pass에서 확인하세요.",
+    "en": "Routes from Busan to Japan and South-East Asia, and local itineraries, are on World Pass and Korea Pass.",
+    "ja": "釜山発の日本・東南アジア路線と現地日程はWorld Pass・Korea Passで。",
+    "zh": "从釜山出发的日本、东南亚航线与当地行程，可在World Pass、Korea Pass查看。"
+   }
+  }
+ },
+ {
   "id": "busan-gimhae-gateway",
   "cat": "korea",
   "featured": "hero",

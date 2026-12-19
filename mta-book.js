@@ -442,7 +442,7 @@
       .then(function (saved) {
         /* 🔔 실예약 알림 — 고객 이메일·문자, 지역 파트너, 판매사·기업, 본사 (실패해도 예약 화면에는 영향 없음) */
         if (saved && window.MTA_NOTIFY) {
-          try { window.MTA_NOTIFY.send('inquiry', payload, { code: code, ref: code, site: SITE, agent_code: ag || '' }); } catch (e) { /* ignore */ }
+          try { window.MTA_NOTIFY.send('inquiry', payload, { code: code, ref: code, agent_code: ag || '' }); } catch (e) { /* ignore */ }
         }
         return deliverToTalk(code, who, text).then(function () { return saved; })
           .catch(function () { return saved; });

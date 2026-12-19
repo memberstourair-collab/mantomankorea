@@ -99,6 +99,29 @@
 
     main.insertBefore(sec, main.firstChild);
 
+    /* 해시 링크(#hotels 등)는 <base href="/"> 때문에 루트(/)로 나가 버립니다 —
+       기업 전용관(/corp/) 안에서 머물며 해당 섹션으로 스크롤되게 잡아 줍니다 */
+    if (!window.__MM_CORP_HASH__) {
+      window.__MM_CORP_HASH__ = true;
+      document.addEventListener('click', function (e) {
+        var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+        if (!a) return;
+        var h = a.getAttribute('href') || '';
+        if (h.charAt(0) !== '#') return;
+        e.preventDefault();
+        if (h.length < 2) return;
+        try { history.replaceState(null, '', location.pathname + location.search + h); } catch (err) { }
+        var el = null;
+        try { el = document.querySelector(h); } catch (err) { }
+        if (!el) return;
+        if (window.MM_REVEAL) { try { window.MM_REVEAL(h); } catch (err) { } }
+        if (el.classList.contains('mm-extra')) { try { el.classList.add('mm-force-show'); } catch (err) { } }
+        setTimeout(function () {
+          try { el.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (err) { try { el.scrollIntoView(); } catch (e2) { } }
+        }, 30);
+      }, true);
+    }
+
     /* 단체·출장 문의 — 시트를 대표(법인·단체 행사) 유형으로 미리 골라 엽니다 */
     var gb = sec.querySelector('[data-corp-act="group"]');
     if (gb) {

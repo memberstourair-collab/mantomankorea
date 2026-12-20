@@ -6,7 +6,7 @@
   https://mantomankorea.com/rights.html
 */
 /* 맨투맨코리아 PWA 서비스워커 — 셸은 캐시, HTML은 네트워크 우선 */
-var CACHE = 'mantoman-v88';   /* 2026-12-20 v88 — 🆘 24시간 SOS 실시간 GPS 위치(watchPosition) · 무료 역지오코딩(국가·도시·도로명) · 현재 국가 자동 매칭 경찰·구급/응급실·영사콜센터 원탭 연결 · 위치기반서비스 이용동의(1회) · 내 위치 포함 본사 긴급 요청(genie-api /api/notify-booking)·문자·위치 복사 · 이전 v87 — 📰 히든로컬타임즈 12/20 여행뉴스 2편(부산 외국인 400만·서부산, 김해–하네다·인천–클라크 노선) · 속보 티커 · 이전 v86 — 🔔 실예약 알림(mta-notify.js · genie-api /api/notify-booking) · 내 예약 이메일 칸 · 화이트라벨 판매사 코드 일반 주소 정리 · 이전 v85 — /corp/ 해시 링크(#hotels)가 루트로 나가던 문제 수정 · 이전 v84 — 🏢 기업 전용(B2E) 샘플 링크 /corp/ (CORP-DEMO · (주)에이맨테크) · mm-corp.js 임직원 빠른 메뉴 · mm-whitelabel 기업 코드(CORP-) 태깅 · 이전 v83 — 단체·맞춤 문의 등 시트 터치 리셋 수정 · v82 — 📈 환율 · 주식 채널 · v81 — 단체·맞춤 문의 카드 */
+var CACHE = 'mantoman-v89';   /* 2026-12-21 v89 — 🏢 기업 전용관(B2E) 동적 연동 — ?c=CORP-… 링크·기업 로그인(기업코드+인증코드·사내 이메일)으로 회사명·브랜드 컬러·부서·출장 규정 적용 · 상품 카드·예약 폼 ✓ 자동 승인 / ⚠️ 팀장 승인 필요 실시간 배지 · 부서·사번·결제수단(법인후불·복지포인트·법인카드)·항공 캐빈 입력 · 예약에 [CORP_META] 저장 · 이전 2026-12-20 v88 — 🆘 24시간 SOS 실시간 GPS 위치(watchPosition) · 무료 역지오코딩(국가·도시·도로명) · 현재 국가 자동 매칭 경찰·구급/응급실·영사콜센터 원탭 연결 · 위치기반서비스 이용동의(1회) · 내 위치 포함 본사 긴급 요청(genie-api /api/notify-booking)·문자·위치 복사 · 이전 v87 — 📰 히든로컬타임즈 12/20 여행뉴스 2편(부산 외국인 400만·서부산, 김해–하네다·인천–클라크 노선) · 속보 티커 · 이전 v86 — 🔔 실예약 알림(mta-notify.js · genie-api /api/notify-booking) · 내 예약 이메일 칸 · 화이트라벨 판매사 코드 일반 주소 정리 · 이전 v85 — /corp/ 해시 링크(#hotels)가 루트로 나가던 문제 수정 · 이전 v84 — 🏢 기업 전용(B2E) 샘플 링크 /corp/ (CORP-DEMO · (주)에이맨테크) · mm-corp.js 임직원 빠른 메뉴 · mm-whitelabel 기업 코드(CORP-) 태깅 · 이전 v83 — 단체·맞춤 문의 등 시트 터치 리셋 수정 · v82 — 📈 환율 · 주식 채널 · v81 — 단체·맞춤 문의 카드 */
 var SHELL = [
   './', './index.html', './zh.html', './lock-gate.js', './manifest.json',
   './images/logo-mark.png', './images/mantoman-logo.png', './images/logo-mark-96.png',

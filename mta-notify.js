@@ -21,7 +21,7 @@
 
   var WORKER = 'https://genie-api.memberstourair.workers.dev';
   var LANGS = ['ko', 'en', 'zh', 'ja', 'ru', 'es', 'vi', 'th', 'id', 'zh-TW', 'fr', 'ar', 'hi'];
-  var AGENT_RE = /^(?:AGT|CORP)-[A-Z0-9]{4,10}$/;
+  var AGENT_RE = /^(?:AGT-[A-Z0-9]{4,10}|CORP-[A-Z0-9][A-Z0-9-]{1,14})$/;
 
   function normLang(v) {
     var l = String(v || '').replace('_', '-');

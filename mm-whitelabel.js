@@ -88,7 +88,7 @@
   }
 
   /* ------------------------------------------------ ③ 예약·문의 저장 요청에 태그 */
-  var TAG_RE = /\[(?:판매사|기업)\s*[:：]\s*(?:AGT|CORP)-[A-Z0-9]{4,10}/;
+  var TAG_RE = /\[(?:판매사|기업)\s*[:：]\s*(?:AGT|CORP)-[A-Z0-9][A-Z0-9-]{2,14}/;
   function isCorp(ag) { return !!(ag && (ag.kind === 'corp' || /^CORP-/.test(String(ag.code || '')))); }
   function tagText(ag) { return '[' + (isCorp(ag) ? '기업' : '판매사') + ': ' + ag.code + ' · ' + ag.name + ']'; }
   function tagRecord(rec, table, ag) {

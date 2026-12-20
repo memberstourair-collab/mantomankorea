@@ -788,7 +788,8 @@ var MP_PLACES = DATA.mapPlaces || {};
   function mpItinOptions() {
     return MP_ITINS.map(function (it) {
       var label = t('mp.it.' + it.id);
-      if (it.up) label = '\uD83D\uDCC4 ' + t('up.mine') + ' \u00b7 ' + (it.name || '');
+      if (it.prod) label = '\uD83D\uDCCD ' + (it.loading ? '상품 동선 불러오는 중…' : (it.name || it.code || it.id));
+      else if (it.up) label = '\uD83D\uDCC4 ' + t('up.mine') + ' \u00b7 ' + (it.name || '');
       return '<option value="' + it.id + '"' + (it.id === MP.itin ? ' selected' : '') + '>' +
         esc(label) + '</option>';
     }).join('');
@@ -804,12 +805,14 @@ var MP_PLACES = DATA.mapPlaces || {};
   }
   function mpItinHTML() {
     var itin = mpItinOf(MP.itin);
-    return mpUpCard() +
-      '<div class="mp-panel mp-panel--pick">' +
-      '<select id="mpItin" class="mp-select" data-act="mp-itin" aria-label="' + t('mp.pick') + '">' +
-      mpItinOptions() + '</select>' +
-      mpItinSub(itin) +
-      mpDayChips(itin) + '</div>' +
+    var pick = (MP_PROD.mode === 'tour')
+      ? '<div class="mp-panel mp-panel--pick">' + mpItinSub(itin) + mpDayChips(itin) + '</div>'
+      : '<div class="mp-panel mp-panel--pick">' +
+        '<select id="mpItin" class="mp-select" data-act="mp-itin" aria-label="' + t('mp.pick') + '">' +
+        mpItinOptions() + '</select>' +
+        mpItinSub(itin) +
+        mpDayChips(itin) + '</div>';
+    return mpProdPanelHTML(itin) + mpUpCard() + pick +
       '<div class="mp-panel mp-panel--pick mp-clock" id="mpTBox">' + mpClockInner() + '</div>' +
       '<div class="mp-sums" id="mpSums">' + mpSumsHTML() + '</div>' +
       '<p class="mp-caption" id="mpCap">' + mpCapText() + '</p>' +
@@ -1304,6 +1307,7 @@ var MP_PLACES = DATA.mapPlaces || {};
       var act = el.getAttribute('data-act');
       if (act.indexOf('mpn-') === 0 || act.indexOf('mp-up-') === 0 || act.indexOf('mpinfo') === 0) { mpUpAct(act, el); return; }
       if (act === 'mp-itin') { MP.itin = el.value; MP.day = 0; MP_VIEW = null; mpRepaintAll(); return; }
+      if (act === 'mp-prod-sel') { if (el.value) mpTourSelect(el.value, { channel: true }); return; }
       if (act === 'mp-start') { mpSetStart(el.value); return; }
       if (act === 'mp-stay-in') { mpSetStay(el.value); return; }
       if (act === 'mp-set-from') { MP.from = el.value; MP_SEG = null; MP_VIEW = null; mpRepaintAll(); return; }
@@ -1415,6 +1419,23 @@ var MP_PLACES = DATA.mapPlaces || {};
         return;
       }
     }
+    if (q.tour || q.product) {
+      /* ① 상품 하단 「지도에서 동선 보기」 — 그 상품 1개의 동선만 연다.
+         채널 저장소(mta_map_channel_v1)는 건드리지 않는다. */
+      var tcode = String(q.tour || q.product).trim();
+      MP.tab = 'itin';
+      MP.day = q.day ? parseInt(q.day, 10) || 0 : 0;
+      MP_VIEW = null;
+      MP_PROD.mode = 'tour';
+      MP_PROD.code = tcode;
+      MP_PROD.cur = null;
+      var ph = 'tour-' + tcode, pex = null;
+      for (var pi2 = 0; pi2 < MP_ITINS.length; pi2++) if (MP_ITINS[pi2].id === ph) pex = MP_ITINS[pi2];
+      if (!pex) MP_ITINS.unshift({ id: ph, prod: true, code: tcode, name: tcode, region: '', days: [], loading: true });
+      else pex.loading = true;
+      MP.itin = ph;
+      return;
+    }
     if (q.itin) {
       MP.tab = 'itin';
       MP.itin = mpItinOf(q.itin).id;
@@ -1461,6 +1482,7 @@ var MP_PLACES = DATA.mapPlaces || {};
   function mapAct(act, el) {
     var v = el.getAttribute('data-v');
     if (act.indexOf('mp-up-') === 0 || act.indexOf('mp-info') === 0 || act.indexOf('mpn-') === 0) { mpUpAct(act, el); return; }
+    if (act === 'mp-prod-channel') { mpProdOpenChannel(); return; }
     if (act === 'mp-tab') {
       MP.tab = el.getAttribute('data-t');
       MP.steps = false;
@@ -2362,6 +2384,8 @@ var MP_PLACES = DATA.mapPlaces || {};
       if (!lat || !lon) continue;
       var acc = String(a.cc || a[4] || '').toLowerCase();
       var kws = String(a.kw || a[8] || '').split(' ').filter(function (x) { return x.length >= 2; });
+      if (a[2]) kws.push(String(a[2]));
+      if (a[3]) kws.push(String(a[3]));
       kws.push(a.code || a[0]);
       if (a.ap) kws.push(a.ap);
       for (var j = 0; j < kws.length; j++) {
@@ -2982,8 +3006,1073 @@ var MP_PLACES = DATA.mapPlaces || {};
     mpUpGeoRun(rec);
   }
 
+  /* =====================================================================
+     🗂 올린 상품 지도 (2026-12-21)
+     ---------------------------------------------------------------------
+     ① 상품 상세 하단 「지도에서 동선 보기」 → /map.html?tour=CODE
+        방금 보던 그 상품 1개의 동선만 연다. (기본 상품으로 바뀌지 않음)
+     ② 메뉴·푸터 「여행 지도 · 동선」 → /map.html (쿼리 없음)
+        「올린 상품 지도 채널」 — Supabase products 에 올린 상품을 모아
+        지도 위에서 고르고 본다.
+     두 경로의 상태는 분리한다. 채널에서 고른 상품은 mta_map_channel_v1
+     에만 저장하고, ?tour= 딥링크는 그 저장소를 읽지도 쓰지도 않는다.
+     ===================================================================== */
+  var MP_SB = {
+    url: 'https://bbrdnbmhdpkxvzoqtbjs.supabase.co',
+    key: 'sb_publishable_KRQt77DpmURpjOVdbA8Qpg_plVaDsHT'
+  };
+  var MP_CH_KEY = 'mta_map_channel_v1';
+  var MP_TOUR_PAY = 'mta_map_tour_payload_v1:';
+  var MP_PROD = { mode: 'channel', code: '', list: null, busy: false, cbs: [], err: '', cur: null, recs: {} };
+  var MP_REGION_KO = {
+    china: '중국', japan: '일본', vietnam: '베트남', thailand: '태국', taiwan: '대만', philippines: '필리핀',
+    indonesia: '인도네시아', malaysia: '말레이시아·싱가포르', europe: '유럽', america: '미주', oceania: '대양주',
+    africa: '아프리카', kenya: '케냐·탄자니아', cruise: '크루즈', world: '세계일주', russia: '러시아',
+    centralasia: '중앙아시아', inbound: '인바운드', korea: '국내', jeju: '제주', seoul: '서울',
+    busan: '부산', jeonju: '전주', gangwon: '강원', golf: '골프'
+  };
+  var MP_REGION_CC = {
+    china: 'cn', japan: 'jp', vietnam: 'vn', thailand: 'th', taiwan: 'tw', philippines: 'ph',
+    indonesia: 'id', malaysia: 'my', russia: 'ru', korea: 'kr', jeju: 'kr', seoul: 'kr',
+    busan: 'kr', jeonju: 'kr', gangwon: 'kr', inbound: 'kr', golf: 'kr'
+  };
+  var MP_KR_REGIONS = { korea: 1, jeju: 1, seoul: 1, busan: 1, jeonju: 1, gangwon: 1, inbound: 1, golf: 1 };
+
+  /* 도시 좌표 사전 — 일차 도시를 찾고, 세부 장소 좌표를 못 찾을 때 기준점으로 씁니다 */
+  var MP_TOUR_CITY = [
+    /* 한국 */
+    ['서울', 37.5665, 126.9780, 'kr', ['서울특별시', 'seoul']],
+    ['인천', 37.4563, 126.7052, 'kr', ['인천광역시', 'incheon']],
+    ['김포', 37.6153, 126.7159, 'kr', ['김포시']],
+    ['제주', 33.4996, 126.5312, 'kr', ['제주도', 'jeju']],
+    ['서귀포', 33.2541, 126.5601, 'kr', ['서귀포시']],
+    ['부산', 35.1796, 129.0756, 'kr', ['부산광역시', 'busan']],
+    ['경주', 35.8562, 129.2247, 'kr', ['gyeongju']],
+    ['포항', 36.0190, 129.3435, 'kr', ['pohang']],
+    ['안동', 36.5684, 128.7294, 'kr', ['andong']],
+    ['강릉', 37.7519, 128.8761, 'kr', ['gangneung']],
+    ['속초', 38.2070, 128.5918, 'kr', ['sokcho']],
+    ['설악', 38.1197, 128.4655, 'kr', ['설악산', 'seorak']],
+    ['양양', 38.0754, 128.6190, 'kr', ['yangyang']],
+    ['여수', 34.7604, 127.6622, 'kr', ['yeosu']],
+    ['순천', 34.9506, 127.4872, 'kr', ['순천만']],
+    ['전주', 35.8242, 127.1480, 'kr', ['jeonju']],
+    ['담양', 35.3214, 126.9882, 'kr', ['damyang']],
+    ['남원', 35.4138, 127.3855, 'kr', ['namwon']],
+    ['울릉도', 37.4844, 130.9057, 'kr', ['울릉']],
+    ['독도', 37.2427, 131.8689, 'kr', []],
+    ['묵호', 37.5580, 129.1160, 'kr', ['묵호항']],
+    ['평창', 37.3705, 128.3904, 'kr', ['용평']],
+    ['원주', 37.3422, 127.9202, 'kr', ['wonju']],
+    ['정선', 37.3806, 128.6608, 'kr', ['하이원']],
+    ['태안', 36.7456, 126.2980, 'kr', ['taean']],
+    ['통영', 34.8544, 128.4331, 'kr', ['tongyeong']],
+    ['남해', 34.8376, 127.8924, 'kr', ['namhae']],
+    ['군산', 35.9676, 126.7369, 'kr', ['gunsan']],
+    ['광주', 35.1595, 126.8526, 'kr', ['광주광역시']],
+    ['대구', 35.8714, 128.6014, 'kr', ['daegu']],
+    ['대전', 36.3504, 127.3845, 'kr', ['daejeon']],
+    /* 일본 */
+    ['도쿄', 35.6762, 139.6503, 'jp', ['동경', 'tokyo']],
+    ['하코네', 35.2324, 139.1069, 'jp', ['hakone']],
+    ['교토', 35.0116, 135.7681, 'jp', ['kyoto']],
+    ['오사카', 34.6937, 135.5023, 'jp', ['osaka']],
+    ['나라', 34.6851, 135.8048, 'jp', ['nara']],
+    ['히로시마', 34.3853, 132.4553, 'jp', ['hiroshima']],
+    ['미야지마', 34.2960, 132.3197, 'jp', ['miyajima']],
+    ['벳푸', 33.2846, 131.4910, 'jp', ['beppu']],
+    ['후쿠오카', 33.5902, 130.4017, 'jp', ['fukuoka']],
+    ['유후인', 33.2635, 131.3500, 'jp', ['yufuin']],
+    ['구마모토', 32.8031, 130.7079, 'jp', ['kumamoto']],
+    ['가고시마', 31.5966, 130.5571, 'jp', ['kagoshima']],
+    ['삿포로', 43.0618, 141.3545, 'jp', ['sapporo']],
+    ['홋카이도', 43.2203, 142.8635, 'jp', ['hokkaido']],
+    ['오키나와', 26.3344, 127.8056, 'jp', ['okinawa', '나하']],
+    ['나가사키', 32.7503, 129.8777, 'jp', ['nagasaki']],
+    ['사세보', 33.1586, 129.7221, 'jp', ['sasebo']],
+    ['마쓰야마', 33.8391, 132.7657, 'jp', ['matsuyama']],
+    /* 중국 */
+    ['귀양', 26.6470, 106.6302, 'cn', ['구이양', 'guiyang', '贵阳']],
+    ['리보', 25.4118, 107.8745, 'cn', ['리보현', 'libo', '荔波']],
+    ['천호묘채', 26.6800, 107.1500, 'cn', ['서강천호묘채', '천호묘', '西江千户苗寨']],
+    ['칭옌고진', 26.5020, 106.7370, 'cn', ['칭옌', '青岩']],
+    ['우루무치', 43.8256, 87.6168, 'cn', ['위구르', 'urumqi', '乌鲁木齐']],
+    ['투루판', 42.9513, 89.1895, 'cn', ['turpan', '吐鲁番']],
+    ['돈황', 40.1421, 94.6619, 'cn', ['둔황', 'dunhuang', '敦煌']],
+    ['류위안', 40.5260, 95.8000, 'cn', ['유원', 'liuyuan']],
+    ['청두', 30.5728, 104.0668, 'cn', ['성도', 'chengdu', '成都']],
+    ['충칭', 29.5630, 106.5516, 'cn', ['중경', 'chongqing', '重庆']],
+    ['베이징', 39.9042, 116.4074, 'cn', ['북경', 'beijing', '北京']],
+    ['상하이', 31.2304, 121.4737, 'cn', ['상해', 'shanghai', '上海']],
+    ['장가계', 29.1171, 110.4790, 'cn', ['장자제', 'zhangjiajie', '张家界']],
+    ['서안', 34.3416, 108.9398, 'cn', ['시안', "xi'an", '西安']],
+    ['광저우', 23.1288, 113.2590, 'cn', ['광주', 'guangzhou', '广州']],
+    ['계림', 25.2780, 110.2910, 'cn', ['구이린', 'guilin', '桂林']],
+    ['양삭', 24.7780, 110.4920, 'cn', ['양숴', 'yangshuo', '阳朔']],
+    ['하이커우', 20.0440, 110.1999, 'cn', ['haikou', '海口']],
+    ['삼아', 18.2528, 109.5119, 'cn', ['싼야', 'sanya', '三亚']],
+    ['항주', 30.2741, 120.1551, 'cn', ['항저우', 'hangzhou', '杭州']],
+    ['소주', 31.2989, 120.5853, 'cn', ['쑤저우', 'suzhou', '苏州']],
+    ['남경', 32.0603, 118.7969, 'cn', ['난징', 'nanjing', '南京']],
+    ['청도', 36.0671, 120.3826, 'cn', ['칭다오', 'qingdao', '青岛']],
+    ['위해', 37.5131, 122.1204, 'cn', ['웨이하이', 'weihai', '威海']],
+    ['연태', 37.4638, 121.4479, 'cn', ['옌타이', 'yantai', '烟台']],
+    ['봉래', 37.8114, 120.7590, 'cn', ['펑라이', 'penglai', '蓬莱']],
+    ['대련', 38.9140, 121.6147, 'cn', ['다롄', 'dalian', '大连']],
+    ['석도', 36.8700, 122.4300, 'cn', ['스다오', 'shidao']],
+    ['산동', 36.3000, 120.0000, 'cn', ['산둥', 'shandong', '山东']],
+    ['천목온천', 37.3200, 122.0900, 'cn', ['톈무', '산동 온천']],
+    ['신호산', 37.4200, 122.1000, 'cn', ['신호산 관광지']],
+    ['화하성', 37.4000, 122.0500, 'cn', ['화하성 풍경구']],
+    ['선고정', 37.3600, 122.0000, 'cn', ['선고정 마을']],
+    /* 대만 */
+    ['타이베이', 25.0330, 121.5654, 'tw', ['타이페이', '대만', 'taipei', '台北']],
+    ['지우펀', 25.1096, 121.8450, 'tw', ['주펀', 'jiufen']],
+    ['화롄', 23.9910, 121.6110, 'tw', ['화련', 'hualien']],
+    ['가오슝', 22.6273, 120.3014, 'tw', ['까오슝', 'kaohsiung']],
+    ['타이난', 22.9999, 120.2270, 'tw', ['tainan']],
+    ['일월담', 23.8580, 120.9160, 'tw', ['선일월담', '썬문']],
+    /* 동남아 */
+    ['방콕', 13.7563, 100.5018, 'th', ['bangkok', '방꼭']],
+    ['아유타야', 14.3532, 100.5689, 'th', ['ayutthaya']],
+    ['치앙마이', 18.7883, 98.9853, 'th', ['chiang mai']],
+    ['치앙라이', 19.9105, 99.8406, 'th', ['chiang rai']],
+    ['푸켓', 7.8804, 98.3923, 'th', ['phuket']],
+    ['피피섬', 7.7407, 98.7784, 'th', ['피피']],
+    ['마닐라', 14.5995, 120.9842, 'ph', ['manila']],
+    ['보홀', 9.8500, 124.1435, 'ph', ['bohol']],
+    ['세부', 10.3157, 123.8854, 'ph', ['cebu']],
+    ['팔라완', 9.8349, 118.7384, 'ph', ['palawan']],
+    ['엘니도', 11.2027, 119.3957, 'ph', ['elnido']],
+    ['자카르타', -6.2088, 106.8456, 'id', ['jakarta']],
+    ['족자카르타', -7.7956, 110.3695, 'id', ['족자', 'jogja', 'yogyakarta']],
+    ['보로부두르', -7.6079, 110.2038, 'id', ['borobudur']],
+    ['프람바난', -7.7520, 110.4914, 'id', ['prambanan']],
+    ['발리', -8.3405, 115.0920, 'id', ['bali']],
+    ['롬복', -8.6500, 116.3249, 'id', ['lombok']],
+    ['쿠알라룸푸르', 3.1390, 101.6869, 'my', ['KL', 'kuala lumpur']],
+    ['말라카', 2.1896, 102.2501, 'my', ['melaka', 'malacca']],
+    ['페낭', 5.4141, 100.3288, 'my', ['penang']],
+    ['싱가포르', 1.3521, 103.8198, 'sg', ['singapore', '창이']],
+    ['하노이', 21.0278, 105.8342, 'vn', ['hanoi']],
+    ['하롱베이', 20.9101, 107.1839, 'vn', ['하롱', 'halong']],
+    ['다낭', 16.0544, 108.2022, 'vn', ['danang']],
+    ['호이안', 15.8801, 108.3380, 'vn', ['hoian']],
+    ['달랏', 11.9404, 108.4583, 'vn', ['달랏', 'dalat']],
+    ['호치민', 10.8231, 106.6297, 'vn', ['사이공', 'ho chi minh', '호찌민']],
+    ['나트랑', 12.2388, 109.1967, 'vn', ['냐짱', 'nhatrang']],
+    ['사파', 22.3364, 103.8438, 'vn', ['sapa']],
+    ['푸꾸옥', 10.2899, 103.9840, 'vn', ['phuquoc']],
+    /* 유럽 */
+    ['파리', 48.8566, 2.3522, 'fr', ['paris', '샤를드골']],
+    ['니스', 43.7102, 7.2620, 'fr', ['nice']],
+    ['프로방스', 43.5000, 5.4000, 'fr', ['provence']],
+    ['마르세유', 43.2965, 5.3698, 'fr', ['marseille']],
+    ['루체른', 47.0502, 8.3093, 'ch', ['luzern', 'lucerne']],
+    ['인터라켄', 46.6863, 7.8632, 'ch', ['interlaken']],
+    ['베네치아', 45.4408, 12.3155, 'it', ['베니스', 'venice']],
+    ['피렌체', 43.7696, 11.2558, 'it', ['피렌쩨', 'florence']],
+    ['로마', 41.9028, 12.4964, 'it', ['rome']],
+    ['밀라노', 45.4642, 9.1900, 'it', ['milan']],
+    ['사보나', 44.3075, 8.4810, 'it', ['savona']],
+    ['제노아', 44.4056, 8.9463, 'it', ['제노바', 'genoa']],
+    ['나폴리', 40.8518, 14.2681, 'it', ['napoli', 'naples']],
+    ['소렌토', 40.6263, 14.3758, 'it', ['sorrento']],
+    ['타오르미나', 37.8516, 15.2853, 'it', ['taormina']],
+    ['팔레르모', 38.1157, 13.3615, 'it', ['palermo']],
+    ['메시나', 38.1938, 15.5540, 'it', ['messina']],
+    ['라스페치아', 44.1025, 9.8241, 'it', ['la spezia']],
+    ['리보르노', 43.5485, 10.3106, 'it', ['livorno']],
+    ['라클레트', 42.9760, 10.5520, 'it', ['라굴레티', '라굴레티']],
+    ['리스본', 38.7223, -9.1393, 'pt', ['lisbon', '리스보아']],
+    ['신트라', 38.8029, -9.3942, 'pt', ['sintra']],
+    ['포르투', 41.1579, -8.6291, 'pt', ['porto']],
+    ['세비야', 37.3891, -5.9845, 'es', ['seville']],
+    ['그라나다', 37.1773, -3.5986, 'es', ['granada']],
+    ['마드리드', 40.4168, -3.7038, 'es', ['madrid']],
+    ['바르셀로나', 41.3874, 2.1686, 'es', ['barcelona']],
+    ['마요르카', 39.5696, 2.6502, 'es', ['팔마', 'mallorca']],
+    ['이비자', 38.9067, 1.4206, 'es', ['ibiza']],
+    ['프라하', 50.0755, 14.4378, 'cz', ['prague']],
+    ['빈', 48.2082, 16.3738, 'at', ['비엔나', '비엔', 'vienna']],
+    ['할슈타트', 47.5622, 13.6493, 'at', ['hallstatt']],
+    ['부다페스트', 47.4979, 19.0402, 'hu', ['budapest']],
+    ['자그레브', 45.8150, 15.9819, 'hr', ['zagreb']],
+    ['플리트비체', 44.8654, 15.5820, 'hr', ['plitvice']],
+    ['두브로브니크', 42.6507, 18.0944, 'hr', ['dubrovnik']],
+    ['코펜하겐', 55.6761, 12.5683, 'dk', ['copenhagen']],
+    ['오슬로', 59.9139, 10.7522, 'no', ['oslo']],
+    ['베르겐', 60.3913, 5.3221, 'no', ['bergen']],
+    ['스톡홀름', 59.3293, 18.0686, 'se', ['stockholm']],
+    ['헬싱키', 60.1699, 24.9384, 'fi', ['helsinki']],
+    ['이스탄불', 41.0082, 28.9784, 'tr', ['istanbul']],
+    ['카파도키아', 38.6431, 34.8289, 'tr', ['카파도키아', 'cappadocia']],
+    ['콘야', 37.8747, 32.4932, 'tr', ['konya']],
+    ['파묵칼레', 37.9204, 29.1206, 'tr', ['pamukkale']],
+    ['에페소', 37.9395, 27.3410, 'tr', ['ephesus']],
+    ['안탈리아', 36.8969, 30.7133, 'tr', ['antalya']],
+    ['함부르크', 53.5511, 9.9937, 'de', ['hamburg']],
+    ['킬', 54.3233, 10.1228, 'de', ['kiel']],
+    ['해레쉴트', 62.1000, 6.8000, 'no', ['hellesylt']],
+    ['게이랑에르', 62.1000, 7.2060, 'no', ['geiranger']],
+    ['알레순드', 62.4722, 6.1495, 'no', ['alesund']],
+    ['플롬', 61.3000, 7.0900, 'no', ['flam']],
+    ['미코노스', 37.4467, 25.3289, 'gr', ['mykonos']],
+    ['산토리니', 36.3932, 25.4615, 'gr', ['santorini']],
+    ['마르마리스', 36.8550, 28.2740, 'tr', ['marmaris']],
+    ['발레타', 35.8989, 14.5146, 'mt', ['valletta']],
+    /* 미주·중동 */
+    ['뉴욕', 40.7128, -74.0060, 'us', ['new york', 'JFK']],
+    ['워싱턴', 38.9072, -77.0369, 'us', ['washington']],
+    ['라스베이거스', 36.1699, -115.1398, 'us', ['라스', 'las vegas']],
+    ['그랜드캐년', 36.1069, -112.1129, 'us', ['그랜드캐니언']],
+    ['로스앤젤레스', 34.0522, -118.2437, 'us', ['LA', 'los angeles']],
+    ['샌프란시스코', 37.7749, -122.4194, 'us', ['san francisco']],
+    ['시애틀', 47.6062, -122.3321, 'us', ['seattle']],
+    ['주노', 58.3019, -134.4197, 'us', ['juneau']],
+    ['스캐그웨이', 59.4583, -135.3139, 'us', ['skagway']],
+    ['캐치칸', 55.3422, -131.6461, 'us', ['ketchikan']],
+    ['빅토리아', 48.4284, -123.3656, 'ca', ['victoria']],
+    ['싯카', 57.0531, -135.3300, 'us', ['sitka']],
+    ['엔디콧 암', 57.0500, -135.3300, 'us', ['endicott']],
+    ['페이지', 36.9147, -111.4558, 'us', ['page']],
+    ['카탈리나', 33.3879, -118.4158, 'us', ['catalina']],
+    ['엔세나다', 31.8667, -116.6000, 'mx', ['ensenada']],
+    ['마이애미', 25.7617, -80.1918, 'us', ['miami']],
+    ['밴쿠버', 49.2827, -123.1207, 'ca', ['vancouver']],
+    ['밴프', 51.1784, -115.5708, 'ca', ['banff']],
+    ['토론토', 43.6532, -79.3832, 'ca', ['toronto']],
+    ['나이아가라', 43.0896, -79.0849, 'ca', ['niagara']],
+    ['몬트리올', 45.5017, -73.5673, 'ca', ['montreal']],
+    ['퀘벡시티', 46.8139, -71.2080, 'ca', ['퀘벡', 'quebec']],
+    ['두바이', 25.2048, 55.2708, 'ae', ['dubai']],
+    /* 오세아니아 */
+    ['시드니', -33.8688, 151.2093, 'au', ['sydney']],
+    ['블루마운틴', -33.7120, 150.3120, 'au', ['blue mountains']],
+    ['케언즈', -16.9186, 145.7781, 'au', ['cairns']],
+    ['그레이트배리어리프', -18.2871, 147.6992, 'au', ['대보초']],
+    ['울루루', -25.3444, 131.0369, 'au', ['uluru']],
+    ['멜버른', -37.8136, 144.9631, 'au', ['melbourne']],
+    ['그레이트오션로드', -38.6800, 143.4000, 'au', ['great ocean road']],
+    ['오클랜드', -36.8485, 174.7633, 'nz', ['auckland']],
+    ['로토루아', -38.1368, 176.2497, 'nz', ['rotorua']],
+    ['퀸스타운', -45.0312, 168.6626, 'nz', ['queenstown']],
+    ['밀포드사운드', -44.6414, 167.8974, 'nz', ['milford sound']],
+    ['크라이스트처치', -43.5321, 172.6362, 'nz', ['christchurch']],
+    ['웰링턴', -41.2865, 174.7762, 'nz', ['wellington']],
+    /* 러시아·중앙아시아 */
+    ['블라디보스토크', 43.1155, 131.8855, 'ru', ['vladivostok']],
+    ['모스크바', 55.7558, 37.6173, 'ru', ['moscow']],
+    ['상트페테르부르크', 59.9343, 30.3351, 'ru', ['상트페테르부르그', 'st petersburg']],
+    ['타슈켄트', 41.2995, 69.2401, 'uz', ['tashkent']],
+    ['사마르칸트', 39.6270, 66.9750, 'uz', ['samarkand']],
+    ['부하라', 39.7747, 64.4286, 'uz', ['bukhara']],
+    ['알마티', 43.2389, 76.8897, 'kz', ['almaty']],
+    ['차른 캐년', 43.3500, 79.0700, 'kz', ['차른협곡']],
+    /* 아프리카 */
+    ['카이로', 30.0444, 31.2357, 'eg', ['cairo']],
+    ['기자', 30.0131, 31.2089, 'eg', ['giza', '피라미드']],
+    ['알렉산드리아', 31.2001, 29.9187, 'eg', ['알렉산드리아', 'alexandria']],
+    ['룩소르', 25.6872, 32.6396, 'eg', ['luxor']],
+    ['아스완', 24.0889, 32.8998, 'eg', ['aswan']],
+    ['후르가다', 27.2579, 33.8116, 'eg', ['hurghada', '홍해']],
+    ['카사블랑카', 33.5731, -7.5898, 'ma', ['casablanca']],
+    ['라바트', 34.0209, -6.8416, 'ma', ['rabat']],
+    ['페스', 34.0331, -5.0003, 'ma', ['fez']],
+    ['메르주가', 31.1000, -4.0100, 'ma', ['merzouga', '사하라']],
+    ['토드라', 31.4500, -5.8000, 'ma', ['토드라 협곡']],
+    ['마라케시', 31.6295, -7.9811, 'ma', ['marrakech']],
+    ['나이로비', -1.2921, 36.8219, 'ke', ['nairobi']],
+    ['마사이마라', -1.5000, 35.1500, 'ke', ['masai mara']],
+    ['세렝게티', -2.3333, 34.8333, 'tz', ['serengeti']],
+    ['응고롱고로', -3.2000, 35.5000, 'tz', ['ngorongoro']],
+    ['잔지바르', -6.1659, 39.2026, 'tz', ['zanzibar']],
+    ['킬리만자로', -3.0674, 37.3556, 'tz', ['kilimanjaro']],
+    ['마랑구', -3.0667, 37.3500, 'tz', ['marangu']],
+    ['케이프타운', -33.9249, 18.4241, 'za', ['cape town']],
+    ['희망봉', -34.3568, 18.4740, 'za', ['케이프포인트']],
+    ['케이프 반도', -34.2500, 18.4500, 'za', ['케이프반도']],
+    ['빅토리아 폭포', -17.9243, 25.8572, 'zw', ['빅토리아폴스', 'victoria falls']],
+    ['초베', -17.8320, 25.1660, 'bw', ['chobe']],
+    ['빈트후크', -22.5609, 17.0658, 'na', ['windhoek']],
+    ['세스리엠', -24.5200, 15.9400, 'na', ['sesriem', '소수스블레이']],
+    ['요하네스버그', -26.2041, 28.0473, 'za', ['johannesburg']],
+    ['하바로네', -24.6282, 25.9231, 'bw', ['gaborone']],
+    ['크루거', -23.9884, 31.5547, 'za', ['kruger']],
+    ['안타나나리보', -18.8792, 47.5079, 'mg', ['마다가스카르', 'antananarivo']],
+    ['트롬베', -23.3500, 43.6700, 'mg', ['tulear']],
+    ['모론다바', -20.2847, 44.3176, 'mg', ['morondava']]
+  ];
+  /* 세부 관광지 좌표 — 도시 기준점보다 정확한 곳은 먼저 이 사전에서 찾습니다 */
+  var MP_TOUR_SPOT = [
+    ['인천공항', 37.4602, 126.4407, 'airport', 'kr', ['인천국제공항', '인천공항 제1여객터미널', '인천공항 제2여객터미널', '인천']],
+    ['김포공항', 37.5583, 126.7906, 'airport', 'kr', ['김포국제공항', '김포']],
+    ['제주공항', 33.5104, 126.4914, 'airport', 'kr', ['제주국제공항']],
+    ['광장시장', 37.5700, 126.9999, 'market', 'kr', ['광장시장 먹거리']],
+    ['남대문시장', 37.5591, 126.9774, 'market', 'kr', ['남대문 시장']],
+    ['동대문시장', 37.5714, 127.0098, 'market', 'kr', ['동대문', '동대문 시장']],
+    ['평화시장', 37.5700, 127.0100, 'market', 'kr', []],
+    ['DDP', 37.5665, 127.0092, 'attraction', 'kr', ['동대문디자인플라자']],
+    ['통인시장', 37.5794, 126.9707, 'market', 'kr', []],
+    ['서촌', 37.5788, 126.9715, 'attraction', 'kr', ['서촌 한옥']],
+    ['망원시장', 37.5561, 126.9037, 'market', 'kr', []],
+    ['한강', 37.5285, 126.9320, 'attraction', 'kr', ['한강공원']],
+    ['자갈치시장', 35.0967, 129.0304, 'market', 'kr', ['자갈치']],
+    ['국제시장', 35.1010, 129.0286, 'market', 'kr', []],
+    ['부평깡통야시장', 35.1015, 129.0265, 'market', 'kr', ['부평야시장']],
+    ['전주 남부시장', 35.8136, 127.1452, 'market', 'kr', ['남부시장', '전주 남부시장 야시장']],
+    ['전주한옥마을', 35.8154, 127.1530, 'attraction', 'kr', ['한옥마을']],
+    ['경기전', 35.8150, 127.1500, 'attraction', 'kr', []],
+    ['속초 중앙시장', 38.2046, 128.5900, 'market', 'kr', ['속초관광수산시장', '속초 중앙시장']],
+    ['아바이마을', 38.1930, 128.5960, 'attraction', 'kr', []],
+    ['협재 해변', 33.3940, 126.2390, 'beach', 'kr', ['협재해변', '협재']],
+    ['오설록 티뮤지엄', 33.3059, 126.2890, 'attraction', 'kr', ['오설록']],
+    ['한라산', 33.3617, 126.5292, 'mountain', 'kr', []],
+    ['우도', 33.5020, 126.9530, 'attraction', 'kr', ['우도 자전거']],
+    ['감천문화마을', 35.0975, 129.0106, 'attraction', 'kr', ['감천마을']],
+    ['송도 해상케이블카', 35.0780, 129.0230, 'attraction', 'kr', ['송도해상케이블카']],
+    ['광안리', 35.1532, 129.1186, 'beach', 'kr', ['광안대교']],
+    ['석굴암', 35.7950, 129.3490, 'attraction', 'kr', []],
+    ['첨성대', 35.8340, 129.2170, 'attraction', 'kr', []],
+    ['동궁과 월지', 35.8345, 129.2265, 'attraction', 'kr', ['동궁과월지']],
+    ['부용대', 36.5350, 128.5130, 'attraction', 'kr', []],
+    ['도산서원', 36.7270, 128.8420, 'attraction', 'kr', []],
+    ['안목해변', 37.7710, 128.9480, 'beach', 'kr', ['안목 커피거리', '안목해변 커피거리']],
+    ['경포대', 37.8020, 128.9080, 'attraction', 'kr', []],
+    ['국립고궁박물관', 37.5765, 126.9750, 'attraction', 'kr', []],
+    ['남산N서울타워', 37.5512, 126.9882, 'attraction', 'kr', ['남산 서울타워', 'N서울타워']],
+    ['한강 유람선', 37.5330, 126.9300, 'attraction', 'kr', ['한강유람선']],
+    ['여수 해상케이블카', 34.7330, 127.7480, 'attraction', 'kr', []],
+    ['밤바다 낭만포차', 34.7370, 127.7510, 'attraction', 'kr', ['낭만포차']],
+    ['울릉도', 37.4844, 130.9057, 'port', 'kr', []],
+    ['저동 촛대바위', 37.5150, 130.9140, 'attraction', 'kr', ['촛대바위']],
+    /* 중국 */
+    ['쌍룡 삼림공원', 26.7100, 106.7800, 'park', 'cn', ['쌍룡']],
+    ['소칠공', 25.2590, 107.7370, 'attraction', 'cn', ['소칠공(와룡담·68급 낙차폭포)', '소치쿵']],
+    ['천산천지', 43.8880, 88.1300, 'attraction', 'cn', ['천산천지 국립공원']],
+    ['화염산', 42.9500, 89.1800, 'mountain', 'cn', []],
+    ['가오창고성', 42.8500, 89.5300, 'attraction', 'cn', []],
+    ['포도골', 42.9500, 89.2400, 'attraction', 'cn', []],
+    ['명사산', 40.0900, 94.6800, 'mountain', 'cn', ['명사산 낙타']],
+    ['월아천', 40.0870, 94.6700, 'attraction', 'cn', []],
+    ['막고굴', 40.0420, 94.8040, 'attraction', 'cn', []],
+    ['병마용', 34.3853, 109.2785, 'attraction', 'cn', []],
+    ['대안탑', 34.2186, 108.9640, 'attraction', 'cn', []],
+    ['자금성', 39.9163, 116.3972, 'attraction', 'cn', ['고궁']],
+    ['천안문', 39.9087, 116.3975, 'attraction', 'cn', []],
+    ['만리장성', 40.4319, 116.5704, 'attraction', 'cn', []],
+    ['이화원', 39.9999, 116.2755, 'attraction', 'cn', []],
+    ['왕푸징', 39.9145, 116.4104, 'attraction', 'cn', []],
+    ['둥화먼', 39.9130, 116.4160, 'attraction', 'cn', []],
+    ['외탄', 31.2397, 121.4900, 'attraction', 'cn', []],
+    ['예원', 31.2270, 121.4920, 'attraction', 'cn', []],
+    ['동방명주', 31.2397, 121.4998, 'attraction', 'cn', []],
+    ['난징루', 31.2350, 121.4750, 'attraction', 'cn', []],
+    ['진리거리', 30.6440, 104.0480, 'attraction', 'cn', []],
+    ['콴자이샹쯔', 30.6690, 104.0570, 'attraction', 'cn', []],
+    ['우허사', 30.6650, 104.0500, 'attraction', 'cn', []],
+    ['두장옌', 31.0020, 103.6170, 'attraction', 'cn', []],
+    ['칭청산', 30.9000, 103.5600, 'mountain', 'cn', []],
+    ['자이언트판다 번식연구기지', 30.7350, 104.1450, 'attraction', 'cn', ['판다기지', '자이언트판다']],
+    ['홍야동', 29.5630, 106.5780, 'attraction', 'cn', []],
+    ['츠치커우', 29.5860, 106.4500, 'attraction', 'cn', []],
+    ['어링공원', 29.5450, 106.5200, 'park', 'cn', []],
+    ['장가계국립공원', 29.3450, 110.4340, 'park', 'cn', ['장가계']],
+    ['천문산', 29.0500, 110.4750, 'mountain', 'cn', []],
+    ['원가계', 29.3890, 110.6970, 'attraction', 'cn', []],
+    ['기루노가', 20.0443, 110.3406, 'attraction', 'cn', ['치러우 옛거리', '치러우 샤오츠지에']],
+    ['펑샤오강 영화공사', 20.0210, 110.3420, 'attraction', 'cn', ['펑샤오강']],
+    ['만록원', 20.0060, 110.3490, 'park', 'cn', []],
+    ['오공사', 20.0100, 110.3600, 'attraction', 'cn', ['우공사']],
+    ['하이뎬 해변', 20.0500, 110.3650, 'beach', 'cn', ['하이뎬 해변 홀리데이비치', '홀리데이비치']],
+    /* 일본 */
+    ['아사쿠사', 35.7148, 139.7967, 'attraction', 'jp', []],
+    ['도쿄타워', 35.6586, 139.7454, 'attraction', 'jp', []],
+    ['시부야', 35.6580, 139.7016, 'attraction', 'jp', []],
+    ['신주쿠', 35.6896, 139.7006, 'attraction', 'jp', []],
+    ['후시미이나리', 34.9671, 135.7727, 'attraction', 'jp', ['후시미 이나리']],
+    ['기요미즈데라', 34.9949, 135.7850, 'attraction', 'jp', ['청수사']],
+    ['아라시야마', 35.0094, 135.6668, 'attraction', 'jp', []],
+    ['도톤보리', 34.6687, 135.5013, 'attraction', 'jp', []],
+    ['오사카성', 34.6873, 135.5259, 'attraction', 'jp', []],
+    ['나라공원', 34.6851, 135.8430, 'park', 'jp', []],
+    ['이쓰쿠시마 신사', 34.2960, 132.3197, 'attraction', 'jp', ['이쓰쿠시마']],
+    ['히로시마 평화기념공원', 34.3955, 132.4536, 'park', 'jp', []],
+    ['구마노 혼구타이샤', 33.8404, 135.7736, 'attraction', 'jp', ['구마노']],
+    ['긴린코 호수', 33.2667, 131.3690, 'attraction', 'jp', ['긴린코']],
+    ['가마도지옥', 33.3164, 131.4725, 'attraction', 'jp', []],
+    ['스기노이 호텔', 33.2837, 131.4900, 'hotel', 'jp', ['스기노이']],
+    /* 대만·동남아 */
+    ['타이베이 101', 25.0339, 121.5645, 'attraction', 'tw', ['101']],
+    ['지우펀', 25.1096, 121.8450, 'attraction', 'tw', ['주펀']],
+    ['타로코 협곡', 24.1730, 121.6100, 'attraction', 'tw', ['타로코']],
+    ['스톤 스카이 스케일', 25.0530, 121.5250, 'attraction', 'tw', []],
+    ['보로부두르', -7.6079, 110.2038, 'attraction', 'id', []],
+    ['프람바난', -7.7520, 110.4914, 'attraction', 'id', []],
+    ['마사이마라', -1.5000, 35.1500, 'park', 'ke', []]
+  ];
+  var MP_TSPOT_IDX = null;
+  (function () {
+    var all = MP_UP_CITY.concat(MP_TOUR_CITY);
+    MP_UP_CITY = all;
+  })();
+
+  function mpTourMiName(s) {
+    return mpUpNormCJK(s);
+  }
+  function mpTourSpotFind(name, cc) {
+    if (!MP_TSPOT_IDX) {
+      MP_TSPOT_IDX = [];
+      MP_TOUR_SPOT.forEach(function (row) {
+        var names = [row[0]].concat(row[5] || []);
+        names.forEach(function (nm) {
+          MP_TSPOT_IDX.push({ k: mpTourMiName(nm), k2: mpUpNorm(nm), n: nm, lat: row[1], lon: row[2], kind: row[3], c: row[4], label: row[0] });
+        });
+      });
+    }
+    var q = mpTourMiName(name), q2 = mpUpNorm(name);
+    if (!q) return null;
+    var best = null, bs = 0;
+    for (var i = 0; i < MP_TSPOT_IDX.length; i++) {
+      var it = MP_TSPOT_IDX[i];
+      var sc = 0;
+      if (q === it.k || q2 === it.k2) sc = 120 + it.k.length;
+      else if (it.k.length >= 3 && (q.indexOf(it.k) >= 0 || it.k.indexOf(q) >= 0)) sc = 60 + Math.min(it.k.length, q.length);
+      if (!sc) continue;
+      if (cc && it.c) sc += (it.c === cc) ? 30 : -40;
+      if (sc > bs) { bs = sc; best = it; }
+    }
+    if (!best || bs <= 0) return null;
+    return { lat: best.lat, lon: best.lon, k: best.kind, c: best.c, n: best.label };
+  }
+  function mpTourCityIn(name, cc) {
+    var hit = mpUpCityIn(name, cc);
+    if (hit) return hit;
+    if (cc && cc !== 'kr') return mpUpCityIn(name, 'kr');
+    return null;
+  }
+  function mpTourCitiesIn(text, cc) {
+    var low = String(text || '').toLowerCase(), out = [], seen = {};
+    if (!low.trim()) return out;
+    for (var i = 0; i < MP_UP_CITY.length; i++) {
+      var row = MP_UP_CITY[i];
+      if (cc && row[3] && row[3] !== cc && row[3] !== 'kr') continue;
+      if (seen[row[0]]) continue;
+      var toks = [row[0]].concat(row[4] || []);
+      var at = -1;
+      for (var j = 0; j < toks.length; j++) {
+        var tk = String(toks[j] || '').toLowerCase();
+        if (tk.length < 2) continue;
+        var p = low.indexOf(tk);
+        if (p >= 0 && (at < 0 || p < at)) at = p;
+      }
+      if (at >= 0) { seen[row[0]] = 1; out.push({ n: row[0], lat: row[1], lon: row[2], c: row[3], pos: at }); }
+    }
+    out.sort(function (a, b) { return a.pos - b.pos; });
+    return out;
+  }
+  function mpTourCC(p) {
+    return MP_REGION_CC[String((p && p.region) || '').toLowerCase()] || '';
+  }
+  function mpTourRegion(p) {
+    var r = String((p && p.region) || '').toLowerCase();
+    return MP_REGION_KO[r] || (p && p.region) || '';
+  }
+  function mpTourTitleOf(p) {
+    if (!p) return '';
+    return p.title_ko || p.ko || p.title || p.title_en || p.en || p.code || '';
+  }
+  function mpTourHasRows(p) {
+    var it = p && (p.itinerary != null ? p.itinerary : p.it);
+    if (typeof it === 'string') { try { it = JSON.parse(it); } catch (e) { return it.trim().length > 0; } }
+    return Array.isArray(it) && it.length > 0;
+  }
+  function mpTourDaysCount(p) {
+    if (!p) return 0;
+    var n = Number(p.days) || 0;
+    if (n) return n;
+    return mpTourRows(p).length;
+  }
+  /* 상품의 itinerary(문자열 배열·JSON 문자열·객체 배열) → 일차 문장 배열 */
+  function mpTourRows(p) {
+    var it = p && p.itinerary;
+    if (it == null && p) it = p.it;
+    if (typeof it === 'string') {
+      var s0 = it.trim();
+      if (!s0) return [];
+      try { it = JSON.parse(s0); } catch (e) { it = s0.split(/\n+/); }
+    }
+    if (!it) return [];
+    if (!Array.isArray(it)) it = [it];
+    var out = [];
+    it.forEach(function (row) {
+      if (row == null) return;
+      if (typeof row === 'string') {
+        var s = row.replace(/\s+/g, ' ').trim();
+        if (s) out.push(s);
+        return;
+      }
+      if (typeof row === 'object') {
+        var txt = row.text || row.desc || row.itinerary || row.summary || '';
+        if (!txt && Array.isArray(row.items)) txt = row.items.join(' · ');
+        if (!txt) {
+          var bits = [];
+          if (row.title) bits.push(row.title);
+          if (row.sub) bits.push(row.sub);
+          if (row.stops && Array.isArray(row.stops)) bits.push(row.stops.join(' · '));
+          txt = bits.join(' — ');
+        }
+        if (txt) out.push(('' + txt).replace(/\s+/g, ' ').trim());
+      }
+    });
+    if (!out.length) {
+      var ttl = mpTourTitleOf(p);
+      if (ttl) out.push('1일차 ' + ttl);
+    }
+    return out;
+  }
+  var MP_TDAYRE = /^\s*(?:(?:DAY|Day|day)\s*[-–:.]?\s*(\d{1,2})\b|(?:제\s*)?(\d{1,2})\s*일차|(\d{1,2})\s*일\b|D\s?-?(\d{1,2})\b)[\s.:：\-–—]*/;
+  function mpTourParseRow(row, fallbackN) {
+    var s = String(row || '').replace(/\s+/g, ' ').trim();
+    var m = MP_TDAYRE.exec(s);
+    var n = fallbackN || 1, rest = s;
+    if (m) {
+      n = parseInt(m[1] || m[2] || m[3] || m[4], 10) || n;
+      rest = s.slice(m[0].length).trim();
+    }
+    return { n: n, text: rest || s };
+  }
+  function mpTourSplit(text) {
+    return String(text || '')
+      .replace(/\([^()]*\)/g, ' ').replace(/（[^（）]*）/g, ' ')
+      .replace(/\s*[·•、]\s*/g, '|')
+      .replace(/\s*(?:→|->|⇒|➡)\s*/g, '|')
+      .replace(/\s+[—–]\s+|\s+-\s+/g, '|')
+      .replace(/\s*[,，]\s*/g, '|')
+      .replace(/\s+\+\s+/g, '|')
+      .replace(/\s*\/\s*/g, '|')
+      .replace(/~|\s+또는\s+|\s+혹은\s+/g, '|')
+      .split('|')
+      .map(function (x) { return x.trim(); })
+      .filter(Boolean);
+  }
+  var MP_TSTOP_PREFIX = /^(?:전용\s*차량|전용차량|전용\s*버스|전용버스|셔틀버스|고속철도?|고속\s*열차|고속\s*철도|기차|열차|버스|차량|가이드|기사|인솔|시내|공항|조식|중식|석식|기내식|호텔식|현지식|특식|아침|점심|저녁|오전|오후|출발|도착|이동|복귀|귀국|해산|집결|미팅|샌딩|픽업|수속|탑승|승선|하선|체크인|체크아웃|일정|관광|쇼핑|휴식|선택|투어|유람선|케이블카|트레킹|산책|관람|체험|전망|야경|일몰|일출|석양|선셋|노을|전일|단체|국내선|국제선|기항지|자유)(?:으로|로|에서|에|의|와|과|의)?(?:\s|$)/;
+  var MP_TSTOP_EXACT = /^(?:호텔|리조트|숙소|객실|식당|레스토랑|카페|뷔페|공항|시내|시내투어|전일|온천|해변|단체|안내|마무리|기항|출항|입항|종일|항해|선내|기항지|자유|자유시간|선박\s*\d+박|호텔\s*\d+박|심야편|카약|태극권|선상|크루즈|공항\s*이동|당일|헬기|선셋|일몰|노을)$/;
+  var MP_TSTOP_SKIP2 = /(이야기|역사\s*이야기|소요\s*\d|약\s*\d|호텔\s*1박|\d+성급|성급|선택\s*관람|자유\s*일정|전일\s*자유|자유시간|미제공|해당\s*없음|무료\s*시간|레크|워크숍|친목|시상|점호|배부|휴게소|고속도로|승무원|면세점|면세|수속|탑승권|게이트|기내|입국\s*수속|출입국|세관|수하물|보안\s*검색|환전)/;
+  var MP_TSUF = /(?:역|공항|터미널|정류장|항구|여객터미널|부두|마을|정원|비치|해수욕장|해변|산|성|사|암|궁|시장|야시장|호텔|리조트|롯지|빌라|콘도|펜션|스테이|캠프|공원|수목원|박물관|미술관|기념관|전시관|전망대|거리|폭포|계곡|섬|대교|다리|유원지|랜드|월드|타워|몰|아울렛|식당|뷔페|카페|광장|항|교|기지|유적|유적지|고성|고진|고택|사원|신사|성당|대성당|쾌|성벽|문|루|각|정|대|채|관|원|호수|강|천|언덕|봉|능|릉|묘|동굴|해수욕장|유람선|케이블카|스키장|온천|리조트|비치|리버|크루즈|선착장|전망|휴양림)$/;
+  function mpTourClean(raw) {
+    var s = String(raw || '').replace(/\u00a0/g, ' ').replace(/\s+/g, ' ').trim();
+    s = s.replace(/^\(?\s*\d{1,2}:\d{2}(?:\s*[~\-]\s*\d{1,2}:\d{2})?\s*\)?\s*/, '');
+    s = s.replace(/^[▶►▷•·○●◆◇■□▲△※＊*\-–—\s]+/, '');
+    s = s.replace(/\(\s*[+＋]?\d+(?:\s*일)?\s*\)/g, ' ');
+    s = s.replace(/\([^()]*\)/g, ' ').replace(/（[^（）]*）/g, ' ');
+    s = s.replace(/\s+/g, ' ').trim();
+    s = s.replace(/^(?:호텔\s*)?(?:조식|중식|석식|기내식|호텔식|현지식|특식|아침|점심|저녁|오전|오후|밤|새벽|낮|늦게|이른)\s+/, '');
+    s = s.replace(/^(?:조식|중식|석식|기내식|호텔식|현지식|특식|밤|새벽|늦게|이른)\s*/, '');
+    for (var i = 0; i < 3; i++) {
+      var before = s;
+      s = s.replace(/\s+(?:집결|도착|출발|이동|복귀|관광|관람|산책|트레킹|체험|탑승|수속|해산|미팅|샌딩|픽업|체크인|체크아웃|전망|야경|일몰|일출|석양|선셋|노을|투어|선택|왕복|승선|하선|구경|촬영|조망|휴식|식사|입장|개장|방문|투숙|승차|하차|환승|인근|근처|호텔|리조트|자유|자유시간|배정|준비|낙타|유람|영접|환영|미식|공예|어드벤처|전망대|야시장|관광지|풍경구|등반|탐방|산책로|일주|종단|횡단|점심|저녁|아침|조식|중식|석식|시내|예약|출항|입항|기항|집합|자전거|유적지?|외관|마무리|계단|하산|등산|산행|물놀이|쇼핑|상륙|환대)\s*$/, '');
+      s = s.replace(/\s+(?:KTX|SRT|고속철|고속철도|고속열차|버스|셔틀버스|전용차량|전용\s*차량|기차|열차|비행기)$/i, '');
+      s = s.replace(/\s*\d+번\s*출구$/, '');
+      s = s.replace(/\s*\d+층$/, '');
+      if (s === before) break;
+    }
+    s = s.split(/\s+[—–]\s+|\s+-\s+/)[0].trim();
+    return s.replace(/[.。]\s*$/, '').trim();
+  }
+  function mpTourKindOf(name) {
+    if (/(호텔|리조트|롯지|빌라|콘도|펜션|스테이|캠프|게스트하우스)/i.test(name)) return 'hotel';
+    if (/(공항|airport)/i.test(name)) return 'airport';
+    if (/(부두|항구|여객터미널|크루즈터미널|선착장|항$)/.test(name)) return 'port';
+    if (/(기차역|역$|KTX|SRT)/.test(name)) return 'station';
+    if (/(식당|맛집|레스토랑|뷔페|카페|시장|야시장)/.test(name)) return 'food';
+    if (/(해변|해수욕장|비치)/.test(name)) return 'beach';
+    if (/(산$|봉$|설악|한라산)/.test(name)) return 'mountain';
+    if (/(공원|정원|수목원|국립공원)/.test(name)) return 'park';
+    return 'attraction';
+  }
+  function mpTourStop(raw, cc) {
+    if (!raw) return null;
+    var tm = /^\(?\s*(\d{1,2}:\d{2})(?:\s*[~\-]\s*\d{1,2}:\d{2})?\s*\)?\s*/.exec(raw);
+    var time = tm ? tm[1] : '';
+    var s = mpTourClean(raw);
+    if (!s) return null;
+    /* 「G8501 청두동」·「G6151 장자제서」 — 차량·열차 편번을 떼고 역 이름만 */
+    s = s.replace(/^(?:[A-Z]{1,2}\s?\d{2,4}|\d{2,4}\s?[A-Z])\s+/, '').trim();
+    if (!s) return null;
+    if (s.length < 2) return null;
+    if (/^[\d\s.\-~()]+$/.test(s)) return null;
+    if (MP_TSTOP_EXACT.test(s)) return null;
+    if (MP_TSTOP_PREFIX.test(s)) return null;
+    if (MP_TSTOP_SKIP2.test(s)) return null;
+    if (TSTOP_drop(s, cc)) return null;
+    if (/\b[A-Z]{2}\s?\d{2,4}\b/.test(s) || /(?:항공|에어라인|Airlines|Airways)/i.test(s)) return null;
+    if (/^\d{1,2}:\d{2}/.test(s)) return null;
+    if (s.replace(/[^0-9A-Za-z가-힣\u4e00-\u9fff]/g, '').length < 2) return null;
+    if (s.length > 30) {
+      var tail = mpUpTail(s);
+      if (tail && tail.length >= 2) s = tail;
+      else return null;
+    }
+    var known = mpTourSpotFind(s, cc) || mpKnowFind(s, cc) || (function () { var c = mpTourCityIn(s, cc); return c ? { lat: c.lat, lon: c.lon, c: c.c, n: c.n } : null; })();
+    if (!known) {
+      if (!(MP_TSUF.test(s.split(' ').pop()) || /^[\u4e00-\u9fff]{2,8}$/.test(s) || (s.indexOf(' ') < 0 && s.length <= 9) || (s.indexOf(' ') > 0 && s.split(' ').length <= 3 && s.length <= 16))) return null;
+    }
+    return { name: s, t: time, k: mpTourKindOf(s) };
+  }
+  function TSTOP_drop(s, cc) {
+    /* 음식·연회 이름은 장소가 아닙니다 */
+    if (/(요리|만찬|뷔페|정식|특식|향토식|현지식|호텔식|기내식|훠궈|샤오몐|국수|비빔밥|칼국수|갈치조림|족발|치킨|삼겹살|흑돼지|딤섬|마라탕|양꼬치|라그만|꼬치구이|꽃게|게장|해산물|대게|점심|저녁|아침|석식|중식|조식|얌차|우육면|비앙비앙면|로스트구스|반점|국밥|설렁탕|만두|교자|덮밥|카레|스테이크|뷔페식|양고기|삼계탕|불고기|김치찌개|된장찌개)$/.test(s)) {
+      var fspot = false;
+      for (var fi = 0; fi < MP_TOUR_SPOT.length; fi++) {
+        if (MP_TOUR_SPOT[fi][0] === s) { fspot = true; break; }
+        var fal = MP_TOUR_SPOT[fi][5] || [];
+        for (var fj = 0; fj < fal.length; fj++) if (fal[fj] === s) { fspot = true; break; }
+        if (fspot) break;
+      }
+      if (!fspot) return true;
+    }
+    if (/(?:연|식)$/.test(s) && s.length <= 5 && !MP_TSUF.test(s)) {
+      /* 「천호묘연·요왕연」 같은 연회 이름 — 정확히 같은 관광지 이름일 때만 남깁니다 */
+      var exact = false;
+      for (var xi = 0; xi < MP_TOUR_SPOT.length; xi++) {
+        if (MP_TOUR_SPOT[xi][0] === s) { exact = true; break; }
+      }
+      if (!exact) {
+        for (var ci = 0; ci < MP_UP_CITY.length; ci++) {
+          var crow = MP_UP_CITY[ci];
+          if (crow[0] === s) { exact = true; break; }
+          var cal = crow[4] || [];
+          for (var ai = 0; ai < cal.length; ai++) if (cal[ai] === s) { exact = true; break; }
+          if (exact) break;
+        }
+      }
+      if (!exact) return true;
+    }
+    return false;
+  }
+  /* 도시 이름과 정확히 같은지(별칭 포함) — 「광저우타워」 같은 관광지 이름과 구분 */
+  function mpTourCityExact(name, cc) {
+    var q = String(name || '').trim().toLowerCase();
+    if (!q) return null;
+    for (var i = 0; i < MP_UP_CITY.length; i++) {
+      var row = MP_UP_CITY[i];
+      if (row[0].toLowerCase() === q) return { n: row[0], lat: row[1], lon: row[2], c: row[3] };
+      var al = row[4] || [];
+      for (var k = 0; k < al.length; k++) if (String(al[k]).toLowerCase() === q) return { n: row[0], lat: row[1], lon: row[2], c: row[3] };
+    }
+    return null;
+  }
+  function mpTourIsHub(n) {
+    return /^(?:인천|김포|서울|부산|제주|대구|청주|무안|양양)$/.test(String(n || ''));
+  }
+  /* 상품 → 지도 일정 레코드 (일차·정류장·장소 좌표) */
+  function mpTourBuild(p) {
+    var code = String(p.code || '');
+    var title = mpTourTitleOf(p);
+    var cc = mpTourCC(p);
+    var rec = { id: 'tour-' + code, prod: true, code: code, name: title, region: p.region || '', cc: cc, days: [], places: {}, miss: [], pend: [], approx: 0, done: false };
+    var rows = mpTourRows(p);
+    var nameMap = {}, pi = 0;
+    var titleCities = mpTourCitiesIn(title, cc);
+    var prevDayCity = titleCities.length ? titleCities[0] : null;
+
+    function placeForCity(city, dayNum) {
+      var key = '#city|' + city.n;
+      if (nameMap[key]) return nameMap[key];
+      var pid = rec.id + '-c' + (++pi);
+      nameMap[key] = pid;
+      rec.places[pid] = {
+        id: pid, q: city.n, k: 'city', c: city.c || cc || 'kr', lat: city.lat, lon: city.lon, src: 'dict', custom: true,
+        n: { ko: city.n, en: city.n, zh: city.n, ja: city.n, ru: city.n, es: city.n, vi: city.n }
+      };
+      return pid;
+    }
+
+    rows.forEach(function (row, idx) {
+      var pr = mpTourParseRow(row, idx + 1);
+      var text = pr.text;
+      var headText = text.split(/\s+[—–]\s+|\s+-\s+/)[0] || text;
+      var headCities = mpTourCitiesIn(headText, cc);
+      var allCities = mpTourCitiesIn(text, cc);
+      var initCity = null;
+      if (headCities.length) {
+        initCity = headCities.length > 1 ? headCities[headCities.length - 1] : headCities[0];
+      } else if (allCities.length) initCity = allCities[allCities.length - 1];
+      else initCity = prevDayCity || (titleCities[0] || null);
+      if (initCity) prevDayCity = initCity;
+
+      var toks = mpTourSplit(text);
+      var day = { d: pr.n, date: '', title: '', stops: [] };
+      if (initCity) day.city = { n: initCity.n, lat: initCity.lat, lon: initCity.lon };
+      var seen = {};
+      var prevAnchor = initCity ? { n: initCity.n, lat: initCity.lat, lon: initCity.lon, c: initCity.c } : null;
+      var routeDone = false;     /* 「A → B」 머리말의 도시를 다 지나갔는지 */
+      var cityNames = allCities.map(function (c) { return { n: c.n, lat: c.lat, lon: c.lon }; });
+
+      for (var i = 0; i < toks.length && day.stops.length < 9; i++) {
+        var st = mpTourStop(toks[i], cc);
+        if (!st) continue;
+        var key = mpUpNorm(st.name);
+        if (key.length < 2 || seen[key]) continue;
+        var cityExact = mpTourCityExact(st.name, cc);
+        var cityHit = cityExact || mpTourCityIn(st.name, cc);
+        var isCity = !!cityExact;
+        var known = isCity ? cityExact : (mpTourSpotFind(st.name, cc) || mpKnowFind(st.name, cc) || cityExact);
+        /* 같은 자리(0.6km 안)에 이미 핀이 있으면 새로 만들지 않고 넘어갑니다 */
+        if (known && known.lat) {
+          var dup = false;
+          for (var ds = 0; ds < day.stops.length; ds++) {
+            var dp = rec.places[day.stops[ds].p];
+            if (dp && dp.lat && dp.src === 'dict' && mpHav(dp, known) < 0.6) { dup = true; break; }
+          }
+          if (dup) { seen[key] = 1; continue; }
+        }
+        seen[key] = 1;
+        var pid = nameMap[key];
+        if (!pid) {
+          var anchorCity = cityHit || prevAnchor || initCity;
+          if (!known && !anchorCity) continue;   /* 기준 도시를 전혀 알 수 없으면 좌표를 지어내지 않습니다 */
+          pid = rec.id + '-' + (++pi);
+          nameMap[key] = pid;
+          var pl = {
+            id: pid, q: st.name, k: isCity ? 'city' : st.k, c: (known && known.c) || (anchorCity && anchorCity.c) || cc || 'kr',
+            lat: 0, lon: 0, custom: true,
+            n: { ko: st.name, en: st.name, zh: st.name, ja: st.name, ru: st.name, es: st.name, vi: st.name }
+          };
+          if (known && known.lat) {
+            pl.lat = known.lat; pl.lon = known.lon;
+            if (known.k) pl.k = (st.k === 'attraction') ? known.k : st.k;
+            pl.src = 'dict';
+            if (known.n && typeof known.n === 'object') pl.n = known.n;
+          } else {
+            var j = rec.approx++;
+            pl.lat = anchorCity.lat + ((j % 5) - 2) * 0.0045;
+            pl.lon = anchorCity.lon + ((j % 3) - 1) * 0.0045;
+            pl.anc = [anchorCity.lat, anchorCity.lon];
+            pl.src = 'city'; pl.approx = true; pl.pend = true;
+            rec.pend.push({
+              id: pid, q: st.name, city: anchorCity.n, anc: [anchorCity.lat, anchorCity.lon],
+              cc: pl.c || cc, k: st.k, alts: cityNames
+            });
+          }
+          rec.places[pid] = pl;
+        }
+        if (day.stops.length && day.stops[day.stops.length - 1].p === pid) continue;
+        day.stops.push({ p: pid, t: st.t || '', name: st.name });
+        /* 다음에 나올 이름 모르는 장소의 기준점 — 방금 나온 장소 쪽으로 옮깁니다 */
+        if (!isCity) {
+          routeDone = true;
+          var pcur = rec.places[pid] || pl || {};
+          if (known && known.lat) prevAnchor = { n: st.name, lat: known.lat, lon: known.lon, c: pcur.c || (anchorCity && anchorCity.c) };
+          else if (cityHit) prevAnchor = cityHit;
+        } else if (routeDone && cityHit) {
+          prevAnchor = cityHit;
+        }
+      }
+      /* 자유 일정처럼 장소가 하나도 없는 날 — 그 날 도시 이름으로 핀 하나 */
+      if (!day.stops.length && initCity) {
+        var cpid = placeForCity(initCity, pr.n);
+        day.stops.push({ p: cpid, t: '', name: initCity.n });
+      }
+      if (day.stops.length) rec.days.push(day);
+    });
+    if (rec.pend.length > 80) rec.pend = rec.pend.slice(0, 80);
+    return rec;
+  }
+  function mpTourRegister(rec) {
+    Object.keys(rec.places || {}).forEach(function (id) {
+      var pl = rec.places[id];
+      if (pl && pl.lat) MP_PLACES[id] = pl;
+    });
+    var it = null;
+    for (var i = 0; i < MP_ITINS.length; i++) if (MP_ITINS[i].id === rec.id) { it = MP_ITINS[i]; break; }
+    if (!it) { it = { id: rec.id, prod: true, code: rec.code, name: rec.name, region: rec.region, days: rec.days }; MP_ITINS.push(it); }
+    else { it.days = rec.days; it.name = rec.name; it.code = rec.code; it.region = rec.region; it.loading = false; }
+    it.rec = rec;
+    MP_PROD.recs[rec.id] = rec;
+    return it;
+  }
+  function mpTourGeoNote(rec) {
+    if (!rec) return '';
+    var pend = 0, approx = 0;
+    (rec.pend || []).forEach(function (j) {
+      var pl = rec.places[j.id];
+      if (!pl) return;
+      if (pl.pend) pend += 1;
+      if (pl.approx) approx += 1;
+    });
+    if (pend) return '📍 장소 위치 확인 중… 남은 ' + pend + '곳 (일단 도시 위치에 옅은 점선 핀)';
+    if (approx) return '📍 이름만으로 위치를 찾지 못한 ' + approx + '곳은 도시 위치에 옅은 점선 핀으로 표시했습니다';
+    return '📍 지도에 ' + Object.keys(rec.places || {}).length + '곳을 표시했습니다';
+  }
+  function mpTourGeoAccept(job, hit) {
+    if (!hit || !isFinite(hit.lat) || !isFinite(hit.lon)) return false;
+    var cands = (job.alts && job.alts.length) ? job.alts : (job.anc ? [{ lat: job.anc[0], lon: job.anc[1] }] : []);
+    if (!cands.length) return true;
+    var best = 1e9;
+    for (var i = 0; i < cands.length; i++) {
+      var d = mpHav(cands[i], hit);
+      if (d < best) best = d;
+    }
+    if (job.anc) {
+      var d0 = mpHav({ lat: job.anc[0], lon: job.anc[1] }, hit);
+      if (d0 < best) best = d0;
+    }
+    return best <= 260;
+  }
+  function mpTourGeoRun(rec) {
+    if (!rec || rec.geoStarted) return;
+    rec.geoStarted = true;
+    var jobs = (rec.pend || []).slice(0, 30);
+    if (!jobs.length) { rec.done = true; return; }
+    jobs.forEach(function (job) { var pl = rec.places[job.id]; if (pl) pl.pend = true; });
+    var left = jobs.length, t0 = Date.now(), netFail = 0;
+    function doneOne() { left -= 1; if (left <= 0) { rec.done = true; mpTourRepaint(rec); } }
+    jobs.forEach(function (job) {
+      mpUpQueue({
+        run: function () {
+          var pl = rec.places[job.id];
+          if (!pl || pl.src === 'osm' || !pl.pend) { doneOne(); return Promise.resolve(); }
+          if (MP_GEO_DOWN || Date.now() - t0 > 38000) { pl.pend = false; doneOne(); return Promise.resolve(); }
+          var tries = [];
+          var cityList = [];
+          if (job.city) cityList.push(job.city);
+          (job.alts || []).forEach(function (c) { if (c.n && cityList.indexOf(c.n) < 0) cityList.push(c.n); });
+          cityList.forEach(function (cn) {
+            if (job.q.toLowerCase().indexOf(String(cn).toLowerCase()) < 0 && tries.length < 3) tries.push(job.q + ' ' + cn);
+          });
+          tries.push(job.q);
+          var idx = 0;
+          function att() {
+            if (idx >= tries.length) { pl.pend = false; doneOne(); return Promise.resolve(); }
+            var q = tries[idx++];
+            return mpGeoSearch(q, job.cc).then(function (hit) {
+              if (hit && mpTourGeoAccept(job, hit)) {
+                pl.lat = hit.lat; pl.lon = hit.lon; pl.src = 'osm'; pl.approx = false; pl.pend = false;
+                delete pl.anc;
+                MP_ITINS_SYNC_PLACES(rec);
+                mpTourRepaint(rec);
+                doneOne();
+                return null;
+              }
+              if (hit) return att();
+              if (MP_GEO_FAIL > 0) netFail += 1;
+              return att();
+            });
+          }
+          return att();
+        }
+      });
+    });
+  }
+  function MP_ITINS_SYNC_PLACES(rec) {
+    Object.keys(rec.places || {}).forEach(function (id) {
+      var pl = rec.places[id];
+      if (pl && pl.lat && MP_PLACES[id]) { MP_PLACES[id].lat = pl.lat; MP_PLACES[id].lon = pl.lon; MP_PLACES[id].src = pl.src; MP_PLACES[id].approx = pl.approx; MP_PLACES[id].pend = pl.pend; }
+    });
+  }
+  function mpTourRepaint(rec) {
+    if (MP.itin !== rec.id) return;
+    var legs = $('#mpLegs'), sums = $('#mpSums'), cap = $('#mpCap');
+    if (legs) legs.innerHTML = mpLegsHTML();
+    if (sums) sums.innerHTML = mpSumsHTML();
+    if (cap) cap.innerHTML = mpCapText();
+    var geo = $('#mpProdGeo');
+    if (geo) geo.textContent = mpTourGeoNote(rec);
+    mpGeo(); mpPaint();
+  }
+
+  /* ---- Supabase 상품 읽기 ---- */
+  function mpSbGet(path) {
+    return fetch(MP_SB.url + '/rest/v1/' + path, {
+      headers: { apikey: MP_SB.key, Authorization: 'Bearer ' + MP_SB.key, Accept: 'application/json' }
+    }).then(function (r) {
+      if (!r.ok) return r.text().then(function (x) { throw new Error('supabase ' + r.status); });
+      return r.json();
+    });
+  }
+  function mpTourSelectFields() {
+    return 'code,title_ko,title_en,region,days,nights,itinerary,summary_ko,sort';
+  }
+  function mpTourFind(code) {
+    if (!code || !MP_PROD.list) return null;
+    for (var i = 0; i < MP_PROD.list.length; i++) if (MP_PROD.list[i].code === code) return MP_PROD.list[i];
+    return null;
+  }
+  function mpTourPayload(code) {
+    try {
+      var raw = localStorage.getItem(MP_TOUR_PAY + code);
+      if (!raw) return null;
+      var p = JSON.parse(raw);
+      if (p && p.code === code && Array.isArray(p.itinerary) && p.itinerary.length) return p;
+    } catch (e) { }
+    return null;
+  }
+  function mpTourLoadAll(then) {
+    if (MP_PROD.list) { then(MP_PROD.list); return; }
+    MP_PROD.cbs.push(then);
+    if (MP_PROD.busy) return;
+    MP_PROD.busy = true;
+    mpSbGet('products?select=' + mpTourSelectFields() + '&is_active=eq.true&is_hidden=eq.false&site=in.(both,mantoman)&order=sort.asc')
+      .then(function (rows) {
+        MP_PROD.list = (Array.isArray(rows) ? rows : []).filter(function (r) { return r && r.code; });
+        MP_PROD.busy = false; MP_PROD.err = '';
+        var cbs = MP_PROD.cbs; MP_PROD.cbs = [];
+        cbs.forEach(function (f) { try { f(MP_PROD.list); } catch (e) { } });
+      })
+      .catch(function (e) {
+        MP_PROD.busy = false; MP_PROD.err = (e && e.message) || 'fetch';
+        MP_PROD.list = [];
+        var cbs = MP_PROD.cbs; MP_PROD.cbs = [];
+        cbs.forEach(function (f) { try { f(MP_PROD.list); } catch (e2) { } });
+      });
+  }
+  function mpTourLoadOne(code, then) {
+    var pay = mpTourPayload(code);
+    if (pay) {
+      var it0 = pay.itinerary;
+      then({
+        code: pay.code, title_ko: pay.title || pay.code, title_en: pay.titleEn || '',
+        region: pay.region || '', days: pay.days || 0, nights: pay.nights || 0,
+        itinerary: typeof it0 === 'string' ? it0 : (Array.isArray(it0) ? it0 : []), _payload: true
+      });
+      return;
+    }
+    var hit = mpTourFind(code);
+    if (hit) { then(hit); return; }
+    mpSbGet('products?select=' + mpTourSelectFields() + '&code=eq.' + encodeURIComponent(code) + '&limit=1')
+      .then(function (rows) {
+        var r = (rows && rows[0]) || null;
+        then(r);
+      })
+      .catch(function (e) {
+        MP_PROD.err = (e && e.message) || 'fetch';
+        then(null);
+      });
+  }
+  function mpTourSelect(code, opt) {
+    opt = opt || {};
+    var p = mpTourFind(code);
+    if (!p) return;
+    MP_PROD.code = code; MP_PROD.cur = p;
+    var rec = mpTourBuild(p);
+    mpTourRegister(rec);
+    MP.itin = rec.id; MP.day = 0; MP_VIEW = null;
+    if (opt.channel && !opt.keepStore) writeStore(MP_CH_KEY, { code: code });
+    mpRepaintAll();
+    mpHeadSync();
+    mpTourGeoRun(rec);
+  }
+  function mpTourBootOne(code) {
+    mpTourLoadOne(code, function (p) {
+      if (MP_PROD.mode !== 'tour' || MP_PROD.code !== code) return;
+      if (!p) {
+        for (var i = 0; i < MP_ITINS.length; i++) if (MP_ITINS[i].id === 'tour-' + code) MP_ITINS[i].loading = false;
+        mpRepaintAll(); mpHeadSync();
+        return;
+      }
+      MP_PROD.cur = p;
+      var rec = mpTourBuild(p);
+      mpTourRegister(rec);
+      MP.itin = rec.id;
+      MP_VIEW = null;          /* 상품 핀 전체가 보이도록 지도 시야를 다시 맞춥니다 */
+      mpRepaintAll();
+      mpHeadSync();
+      mpTourGeoRun(rec);
+    });
+  }
+  function mpTourChannelBoot() {
+    mpTourLoadAll(function (list) {
+      if (MP_PROD.mode !== 'channel') return;
+      var st = readStore(MP_CH_KEY, null);
+      var code = (st && st.code && mpTourFind(st.code)) ? st.code : '';
+      if (!code && list.length) {
+        for (var i = 0; i < list.length; i++) { if (mpTourHasRows(list[i])) { code = list[i].code; break; } }
+        if (!code) code = list[0].code;
+      }
+      if (code) mpTourSelect(code, { channel: true, keepStore: true });
+      else mpRepaintAll();
+    });
+  }
+  function mpProdOpenChannel() {
+    MP_PROD.mode = 'channel'; MP_PROD.code = ''; MP_PROD.cur = null;
+    MP.day = 0; MP_VIEW = null;
+    try { history.pushState(null, '', location.pathname); } catch (e) { }
+    mpHeadSync();
+    mpRepaintAll();
+    mpTourChannelBoot();
+  }
+  function mpHeadSync() {
+    var ttl = document.querySelector('.mm-map-title b'), sub = document.querySelector('.mm-map-title small');
+    if (MP_PROD.mode === 'tour') {
+      var p = MP_PROD.cur;
+      var name = p ? mpTourTitleOf(p) : MP_PROD.code;
+      if (ttl) ttl.textContent = name || '여행 지도 · 동선';
+      if (sub) sub.textContent = MP_PROD.code + (p ? ' · ' + mpTourRegion(p) : '') + ' · 상품 전용 동선';
+      document.title = (name ? name + ' · ' : '') + '여행 지도 · 동선 | 맨투맨코리아';
+    } else {
+      if (ttl) ttl.textContent = '여행 지도 · 동선';
+      if (sub) sub.textContent = '올린 상품 지도 채널 · 맨투맨코리아';
+      document.title = '여행 지도 · 동선 | 맨투맨코리아';
+    }
+  }
+  /* ---- 화면: ① 상품 1개 동선 카드 / ② 올린 상품 지도 채널 카드 ---- */
+  function mpProdPanelHTML(itin) {
+    if (MP_PROD.mode === 'tour') {
+      var p = MP_PROD.cur;
+      var loading = !p && !!(itin && itin.loading);
+      var title = p ? mpTourTitleOf(p) : (loading ? '상품 동선을 불러오는 중…' : '상품을 찾지 못했습니다');
+      var sub = '';
+      if (p) sub = [mpTourDaysCount(p) ? mpTourDaysCount(p) + '일' : '', (p.days ? '' : ''), mpTourRegion(p), '상품 하단 「지도에서 동선 보기」에서 연결'].filter(Boolean).join(' · ');
+      return '<div class="mp-prod mp-prod--one" id="mpProdPanel" data-mode="tour" data-code="' + esc(MP_PROD.code) + '">' +
+        '<div class="mp-prod-h"><span class="mp-prod-ico">📍</span><div><b>지금 보는 상품 · 1개 동선</b>' +
+        '<small>' + esc(MP_PROD.code) + (p ? ' · ' + esc(mpTourRegion(p)) : '') + '</small></div></div>' +
+        '<h3 class="mp-prod-t" id="mpProdTitle">' + esc(title) + '</h3>' +
+        (p ? '<p class="mp-prod-s">' + esc(sub) + '</p>' : '') +
+        (p && itin && itin.rec ? '<p class="mp-prod-geo" id="mpProdGeo">' + esc(mpTourGeoNote(itin.rec)) + '</p>' : '') +
+        (!p && !loading ? '<p class="mp-prod-s">상품 정보를 불러오지 못했습니다. 잠시 뒤 다시 열어 주세요.</p>' : '') +
+        (!MP_PROD.cur && loading ? '<p class="mp-prod-geo">상품 일정을 불러와 동선을 그리는 중…</p>' : '') +
+        '<button type="button" class="mp-prod-all" data-act="mp-prod-channel">🗂 올린 상품 지도 채널에서 전체 보기 →</button>' +
+        '</div>';
+    }
+    var list = MP_PROD.list || [];
+    var sel = MP_PROD.code;
+    var dom = [], out = [];
+    list.forEach(function (x) {
+      var rg = String(x.region || '').toLowerCase();
+      (MP_KR_REGIONS[rg] ? dom : out).push(x);
+    });
+    function optGroup(arr, label) {
+      if (!arr.length) return '';
+      return '<optgroup label="' + esc(label) + '">' + arr.map(function (x) {
+        var nm = mpTourTitleOf(x);
+        return '<option value="' + esc(x.code) + '"' + (x.code === sel ? ' selected' : '') + '>' + esc(nm) + '</option>';
+      }).join('') + '</optgroup>';
+    }
+    var opts = optGroup(dom, '🇰🇷 국내 올린 상품') + optGroup(out, '✈️ 해외 올린 상품');
+    if (!opts) opts = '<option value="">' + (MP_PROD.busy ? '올린 상품을 불러오는 중…' : '올린 상품이 없습니다') + '</option>';
+    var cur = sel ? mpTourFind(sel) : null;
+    var meta = '';
+    if (cur) {
+      meta = [cur.code, mpTourRegion(cur), mpTourDaysCount(cur) ? mpTourDaysCount(cur) + '일' : ''].filter(Boolean).join(' · ');
+      if (itin && itin.rec) meta += ' · ' + mpTourGeoNote(itin.rec);
+    } else if (MP_PROD.err) meta = '올린 상품 목록을 불러오지 못했습니다 (' + MP_PROD.err + ')';
+    else meta = '내가 올린 상품 ' + list.length + '개 — 고르면 그 상품의 동선을 지도에 그립니다';
+    return '<div class="mp-prod mp-prod--ch" id="mpProdPanel" data-mode="channel">' +
+      '<div class="mp-prod-h"><span class="mp-prod-ico">🗂</span><div><b>올린 상품 지도 채널</b>' +
+      '<small>' + (MP_PROD.busy ? '올린 상품 목록을 불러오는 중…' : ('Supabase에 올린 상품 ' + list.length + '개 · 상품 하단 버튼과 별도 채널')) + '</small></div></div>' +
+      '<select id="mpProdSel" class="mp-select" data-act="mp-prod-sel" aria-label="올린 상품 선택">' + opts + '</select>' +
+      '<p class="mp-prod-s" id="mpProdChSub">' + esc(meta) + '</p>' +
+      '</div>';
+  }
+
   /* ---- 이 일정 한 줄 소개(파일명·일수·장소 수) ---- */
   function mpItinSub(itin) {
+    if (itin && itin.prod) {
+      var bits0 = [itin.code, mpTourRegion(itin), (itin.days || []).length ? t('up.days', { n: itin.days.length }) : ''].filter(Boolean);
+      return '<p class="mp-sub1">' + esc(bits0.join(' · ')) + '</p>';
+    }
     if (!itin || !itin.up) return '<p class="mp-sub1">' + esc(t('mp.is.' + itin.id)) + '</p>';
     var rec = mpUpGet(itin.id);
     var bits = [];
@@ -3432,7 +4521,9 @@ var MP_PLACES = DATA.mapPlaces || {};
     days: function (t) { return mpUpDays(t, null); },
     places: function () { return MP_PLACES; }, itins: function () { return MP_ITINS; },
     samples: function () { return (DATA.samples || []).map(function (x) { return { id: x.id, text: x.text }; }); },
-    state: function () { return { tab: MP.tab, itin: MP.itin, day: MP.day, mode: MP.mode, from: MPN.from, to: MPN.to }; },
+    state: function () { return { tab: MP.tab, itin: MP.itin, day: MP.day, mode: MP.mode, from: MPN.from, to: MPN.to, prodMode: MP_PROD.mode, prodCode: MP_PROD.code }; },
+    prod: function () { return MP_PROD; }, tour: function (code) { return MP_PROD.recs['tour-' + code] || null; },
+    stop: mpTourStop, split: mpTourSplit, spot: mpTourSpotFind,
     flags: function () { return { geoFail: MP_GEO_FAIL, geoDown: MP_GEO_DOWN, queue: MP_UP_Q.length }; }
   };
 
@@ -3460,19 +4551,34 @@ var MP_PLACES = DATA.mapPlaces || {};
   function render() {
     var view = document.getElementById('view-map');
     if (!view) return;
+    mpHeadSync();
     view.innerHTML = viewMap();
     setTimeout(function () { try { mpMount(); } catch (err) { console.error('[map] mount', err); } }, 0);
   }
+  function mpBootMode() {
+    /* ?tour=CODE → 그 상품 1개 동선 / 없음 → 올린 상품 지도 채널 */
+    if (MP_PROD.mode === 'tour' && MP_PROD.code) mpTourBootOne(MP_PROD.code);
+    else mpTourChannelBoot();
+  }
   function boot() {
+    MP_PROD.mode = 'channel';
     try {
       var qs = queryOf();
       if (qs) mpApplyQuery(qs);
     } catch (err) { console.error('[map] query', err); }
     render();
+    mpBootMode();
     window.addEventListener('hashchange', function () {
       var qs = queryOf();
       if (qs) { try { mpApplyQuery(qs); } catch (err) { } }
       render();
+      mpBootMode();
+    });
+    window.addEventListener('popstate', function () {
+      MP_PROD.mode = 'channel'; MP_PROD.code = ''; MP_PROD.cur = null;
+      try { var q2 = queryOf(); if (q2) mpApplyQuery(q2); } catch (err2) { }
+      render();
+      mpBootMode();
     });
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);

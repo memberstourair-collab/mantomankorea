@@ -802,15 +802,37 @@
       m.notes.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul></div>';
   }
 
-  /* 🗺️ 여행 지도 · 동선 (/map.html) — 상품 상세에서 지도·동선 화면으로 (2026-12-18) */
-  function mapCta(lang) {
+  /* 🗺️ 여행 지도 · 동선 (/map.html?tour=CODE) — 2026-12-21
+     상품 하단 버튼은 그 상품 1개의 동선만 연다(채널 목록과 분리).
+     같은 출처의 localStorage에 상품 일정을 잠깐 넣어 두어, Supabase에 없는
+     내장 상품도 지도가 그 상품 일정 그대로 그릴 수 있게 합니다. */
+  var TOURPS = {};
+  function mapCta(p, lang) {
     var ko = lang === 'ko';
-    return '<a class="mdt-mapcta" href="/map.html" target="_blank" rel="noopener">' +
+    var code = p && p.code ? String(p.code) : '';
+    if (code) TOURPS[code] = p;
+    var href = '/map.html' + (code ? '?tour=' + encodeURIComponent(code) + (lang && lang !== 'ko' ? '&lang=' + encodeURIComponent(lang) : '') : '');
+    return '<a class="mdt-mapcta" href="' + href + '" data-code="' + esc(code) + '" target="_blank" rel="noopener">' +
       '<span class="mdt-mci" aria-hidden="true">🗺️</span>' +
       '<span class="mdt-mct"><b>' + (ko ? '지도에서 동선 보기' : 'View route on map') + '</b>' +
-      '<small>' + (ko ? '관광지·숙소·공항 핀 · 구간 거리 · 길찾기' : 'Pins, distances and directions') + '</small></span>' +
+      '<small>' + (ko ? '이 상품의 일정 동선만 바로 · 관광지·숙소·공항 핀 · 구간 거리' : 'This product’s route only · pins, distances') + '</small></span>' +
       '<span class="mdt-mcg" aria-hidden="true">→</span></a>';
   }
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('.mdt-mapcta') : null;
+    if (!a) return;
+    var code = a.getAttribute('data-code') || '';
+    var p = TOURPS[code];
+    if (!p) return;
+    try {
+      var payload = {
+        code: code, title: p.ko || p.en || code, titleEn: p.en || '', region: p.region || '',
+        days: p.days || 0, nights: p.nights || 0,
+        itinerary: (p.it && p.it.length ? p.it : (p.itinerary || []))
+      };
+      localStorage.setItem('mta_map_tour_payload_v1:' + code, JSON.stringify(payload));
+    } catch (err) { /* 저장 못 해도 지도가 Supabase에서 다시 읽습니다 */ }
+  }, false);
 
   function html(p, lang) {
     if (!p) return '';
@@ -831,7 +853,7 @@
       '<div class="mdt-pane" data-mdt-pane="hotel" role="tabpanel">' + paneHotel(m, lang) + '</div>' +
       '<div class="mdt-pane" data-mdt-pane="meal" role="tabpanel">' + paneMeal(m, lang) + '</div>' +
       '<div class="mdt-pane" data-mdt-pane="info" role="tabpanel">' + paneInfo(m, p, lang) + '</div>' +
-      mapCta(lang) +
+      mapCta(p, lang) +
       '</div>';
   }
 

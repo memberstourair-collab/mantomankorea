@@ -14,7 +14,7 @@
 */
 (function () {
   'use strict';
-  if (window.PPTOOLS && window.PPTOOLS.v === '20261217b') return;
+  if (window.PPTOOLS && window.PPTOOLS.v === '20261220a') return;
 
   var D = window.PP_TOOLS_DATA;
   if (!D) return;
@@ -37,7 +37,14 @@
     qt: { brand: '', area: 'jeju', os: 'japan', dur: 2, pax: 20, per: '' },
     qdoc: false,
     tax: { amt: 300000 },
-    sos: { mode: 'in' },
+    /* 2026-12-20 — SOS 실시간 위치(GPS) · 동의 · 현재 국가 응급 연결 · 본사 긴급 요청 */
+    sos: {
+      mode: 'in', consent: false, state: 'idle',
+      lat: null, lng: null, acc: 0, at: 0,
+      addr: null, addrBusy: false, addrFail: false,
+      detected: '', manual: '',
+      note: '', contact: '', sending: false, sent: null
+    },
     built: null,          /* 만들어진 일정 */
     busy: false
   };
@@ -817,8 +824,456 @@
     ['191 / 1669', { ko: '태국 (관광경찰 / 구급)', en: 'Thailand (tourist police / ambulance)', zh: '泰国（旅游警察/急救）', ja: 'タイ（観光警察／救急）', el: 'Ταϊλάνδη (τουριστική αστυνομία)', he: 'תאילנד (משטרת תיירים)' }, '191'],
     ['110 / 120', { ko: '중국 (경찰 / 구급)', en: 'China (police / ambulance)', zh: '中国（警察/急救）', ja: '中国（警察／救急）', el: 'Κίνα (αστυνομία / ασθενοφόρο)', he: 'סין (משטרה / אמבולנס)' }, '110']
   ];
+  /* 2026-12-20 — 실시간 GPS 위치 · 국가 자동 매칭 · 위치기반서비스 동의 · 본사 긴급 요청 */
+  var SOS_TEL = '+821063215945';
+  var SOS_TEL_TXT = '010-6321-5945';
+  var SOS_CONSUL_TEL = '+822232100404';
+  var LS_SOS_CONSENT = 'pp_sos_consent_v1';
+  var SOS_BCP = { ko: 'ko-KR', en: 'en-US', zh: 'zh-CN', 'zh-TW': 'zh-TW', ja: 'ja-JP', ru: 'ru-RU', es: 'es-ES', vi: 'vi-VN', th: 'th-TH', id: 'id-ID', fr: 'fr-FR', de: 'de-DE', ar: 'ar-SA', hi: 'hi-IN', el: 'el-GR', he: 'he-IL' };
+  var SOS_HELP = {
+    KR: '도와주세요!', JP: '助けてください!', CN: '请帮帮我!', TW: '請幫幫我!', HK: '請幫幫我!', TH: 'ช่วยด้วย!', VN: 'Xin hãy giúp tôi!',
+    PH: 'Tulungan ninyo ako!', ID: 'Tolong!', MY: 'Tolong!', SG: 'Please help me!', IN: 'मदद कीजिए!', US: 'Please help me!', CA: 'Please help me!',
+    GU: 'Please help me!', MX: '¡Ayuda!', BR: 'Socorro!', AU: 'Help!', NZ: 'Help!', GB: 'Help!', IE: 'Help!', FR: "À l'aide!", DE: 'Hilfe!',
+    IT: 'Aiuto!', ES: '¡Necesito ayuda!', PT: 'Socorro!', NL: 'Help!', BE: 'Help!', AT: 'Hilfe!', CH: 'Hilfe!', GR: 'Βοήθεια!', SE: 'Hjälp!',
+    NO: 'Hjelp!', DK: 'Hjælp!', FI: 'Apua!', IS: 'Hjálp!', PL: 'Pomocy!', CZ: 'Pomoc!', HU: 'Segítség!', TR: 'Yardım edin!', RU: 'Помогите!',
+    KZ: 'Помогите!', MN: 'Туслаарай!', AE: 'ساعدوني!', SA: 'ساعدوني!', IL: '!עזרו לי', EG: 'ساعدوني!', ZA: 'Help!', KE: 'Help!'
+  };
+  /* g 통합 긴급 · p 경찰 · a 구급·응급실 · t 관광경찰 · x 그 밖의 현지 번호 */
+  var SOS_CC = [
+    { c: 'KR', f: '🇰🇷', ko: '대한민국', en: 'South Korea', p: '112', a: '119', x: [
+      ['1330', { ko: '관광통역안내 (24시간 · 8개 언어)', en: 'Tourist interpretation (24h · 8 languages)', zh: '旅游翻译咨询（24小时·8种语言）', ja: '観光通訳案内（24時間・8言語）', el: 'Τουριστική διερμηνεία (24/7)', he: 'תרגום לתיירים (24 שעות)' }],
+      ['120', { ko: '서울시 다산콜센터 (외국어 상담)', en: 'Seoul Dasan Call Center (foreign languages)', zh: '首尔市茶山呼叫中心（外语咨询）', ja: 'ソウル市ダサンコールセンター（外国語）', el: 'Κέντρο Dasan Σεούλ (ξένες γλώσσες)', he: 'מוקד דסאן סיאול (שפות זרות)' }]
+    ] },
+    { c: 'JP', f: '🇯🇵', ko: '일본', en: 'Japan', p: '110', a: '119' },
+    { c: 'CN', f: '🇨🇳', ko: '중국', en: 'China', p: '110', a: '120' },
+    { c: 'TW', f: '🇹🇼', ko: '대만', en: 'Taiwan', p: '110', a: '119' },
+    { c: 'HK', f: '🇭🇰', ko: '홍콩', en: 'Hong Kong', g: '999' },
+    { c: 'SG', f: '🇸🇬', ko: '싱가포르', en: 'Singapore', p: '999', a: '995' },
+    { c: 'MY', f: '🇲🇾', ko: '말레이시아', en: 'Malaysia', g: '999' },
+    { c: 'TH', f: '🇹🇭', ko: '태국', en: 'Thailand', p: '191', a: '1669', t: '1155' },
+    { c: 'VN', f: '🇻🇳', ko: '베트남', en: 'Vietnam', p: '113', a: '115' },
+    { c: 'PH', f: '🇵🇭', ko: '필리핀', en: 'Philippines', g: '911' },
+    { c: 'ID', f: '🇮🇩', ko: '인도네시아', en: 'Indonesia', p: '110', a: '119' },
+    { c: 'IN', f: '🇮🇳', ko: '인도', en: 'India', g: '112' },
+    { c: 'US', f: '🇺🇸', ko: '미국', en: 'United States', g: '911' },
+    { c: 'CA', f: '🇨🇦', ko: '캐나다', en: 'Canada', g: '911' },
+    { c: 'GU', f: '🇬🇺', ko: '괌', en: 'Guam', g: '911' },
+    { c: 'MX', f: '🇲🇽', ko: '멕시코', en: 'Mexico', g: '911' },
+    { c: 'BR', f: '🇧🇷', ko: '브라질', en: 'Brazil', p: '190', a: '192' },
+    { c: 'AU', f: '🇦🇺', ko: '호주', en: 'Australia', g: '000' },
+    { c: 'NZ', f: '🇳🇿', ko: '뉴질랜드', en: 'New Zealand', g: '111' },
+    { c: 'GB', f: '🇬🇧', ko: '영국', en: 'United Kingdom', g: '999' },
+    { c: 'IE', f: '🇮🇪', ko: '아일랜드', en: 'Ireland', g: '112' },
+    { c: 'FR', f: '🇫🇷', ko: '프랑스', en: 'France', g: '112', p: '17', a: '15' },
+    { c: 'DE', f: '🇩🇪', ko: '독일', en: 'Germany', g: '112', p: '110' },
+    { c: 'IT', f: '🇮🇹', ko: '이탈리아', en: 'Italy', g: '112' },
+    { c: 'ES', f: '🇪🇸', ko: '스페인', en: 'Spain', g: '112' },
+    { c: 'PT', f: '🇵🇹', ko: '포르투갈', en: 'Portugal', g: '112' },
+    { c: 'NL', f: '🇳🇱', ko: '네덜란드', en: 'Netherlands', g: '112' },
+    { c: 'BE', f: '🇧🇪', ko: '벨기에', en: 'Belgium', g: '112' },
+    { c: 'AT', f: '🇦🇹', ko: '오스트리아', en: 'Austria', g: '112', p: '133', a: '144' },
+    { c: 'CH', f: '🇨🇭', ko: '스위스', en: 'Switzerland', g: '112', p: '117', a: '144' },
+    { c: 'GR', f: '🇬🇷', ko: '그리스', en: 'Greece', g: '112', p: '100', a: '166' },
+    { c: 'SE', f: '🇸🇪', ko: '스웨덴', en: 'Sweden', g: '112' },
+    { c: 'NO', f: '🇳🇴', ko: '노르웨이', en: 'Norway', g: '112' },
+    { c: 'DK', f: '🇩🇰', ko: '덴마크', en: 'Denmark', g: '112' },
+    { c: 'FI', f: '🇫🇮', ko: '핀란드', en: 'Finland', g: '112' },
+    { c: 'IS', f: '🇮🇸', ko: '아이슬란드', en: 'Iceland', g: '112' },
+    { c: 'PL', f: '🇵🇱', ko: '폴란드', en: 'Poland', g: '112' },
+    { c: 'CZ', f: '🇨🇿', ko: '체코', en: 'Czechia', g: '112' },
+    { c: 'HU', f: '🇭🇺', ko: '헝가리', en: 'Hungary', g: '112' },
+    { c: 'TR', f: '🇹🇷', ko: '튀르키예', en: 'Türkiye', g: '112' },
+    { c: 'RU', f: '🇷🇺', ko: '러시아', en: 'Russia', g: '112', p: '102', a: '103' },
+    { c: 'KZ', f: '🇰🇿', ko: '카자흐스탄', en: 'Kazakhstan', g: '112', p: '102', a: '103' },
+    { c: 'MN', f: '🇲🇳', ko: '몽골', en: 'Mongolia', p: '102', a: '103' },
+    { c: 'AE', f: '🇦🇪', ko: '아랍에미리트', en: 'UAE', p: '999', a: '998' },
+    { c: 'SA', f: '🇸🇦', ko: '사우디아라비아', en: 'Saudi Arabia', p: '999', a: '997' },
+    { c: 'IL', f: '🇮🇱', ko: '이스라엘', en: 'Israel', p: '100', a: '101' },
+    { c: 'EG', f: '🇪🇬', ko: '이집트', en: 'Egypt', p: '122', a: '123' },
+    { c: 'ZA', f: '🇿🇦', ko: '남아프리카공화국', en: 'South Africa', p: '10111', a: '10177' },
+    { c: 'KE', f: '🇰🇪', ko: '케냐', en: 'Kenya', g: '999' }
+  ];
+  var sosWatchId = null, sosGeoTimer = 0, sosGeoSeq = 0, sosLastGeoAt = 0;
+  var sosSigLoc = '', sosSigCall = '';
+
+  function sosSaveConsent(on) {
+    try { if (on) localStorage.setItem(LS_SOS_CONSENT, String(Date.now())); else localStorage.removeItem(LS_SOS_CONSENT); } catch (e) { }
+  }
+  function sosLoadConsent() {
+    try { return !!localStorage.getItem(LS_SOS_CONSENT); } catch (e) { return false; }
+  }
+  function sosCCFind(cc) {
+    for (var i = 0; i < SOS_CC.length; i++) if (SOS_CC[i].c === cc) return SOS_CC[i];
+    return null;
+  }
+  function sosCCName(cc) {
+    if (!cc) return '';
+    var o = sosCCFind(cc);
+    try {
+      var dn = new Intl.DisplayNames([SOS_BCP[S.lang] || 'en'], { type: 'region' });
+      var n = dn.of(cc);
+      if (n && n !== cc) return n;
+    } catch (e) { }
+    return o ? (S.lang === 'ko' ? o.ko : o.en) : cc;
+  }
+  function sosNowCC() {
+    var L = S.sos;
+    return L.manual || L.detected || (L.mode === 'in' ? 'KR' : '');
+  }
+  function sosDist(a, b, c, d) {
+    var R = 6371000, p = Math.PI / 180;
+    var x = (c - a) * p, y = (d - b) * p;
+    var s = Math.sin(x / 2) * Math.sin(x / 2) + Math.cos(a * p) * Math.cos(c * p) * Math.sin(y / 2) * Math.sin(y / 2);
+    return 2 * R * Math.atan2(Math.sqrt(s), Math.sqrt(1 - s));
+  }
+  function sosPlaceLine() {
+    var a = S.sos.addr;
+    if (!a) return '';
+    var parts = [], seen = {};
+    [a.country, a.city, a.road].forEach(function (x) {
+      x = String(x || '').trim();
+      if (x && !seen[x]) { seen[x] = 1; parts.push(x); }
+    });
+    return parts.join(' · ');
+  }
+  function sosMapUrl() {
+    var L = S.sos;
+    if (L.lat == null) return '';
+    return 'https://maps.google.com/?q=' + L.lat.toFixed(6) + ',' + L.lng.toFixed(6);
+  }
+  function sosNaverUrl() {
+    var L = S.sos;
+    if (L.lat == null) return '';
+    return 'https://map.naver.com/p?c=' + L.lng.toFixed(6) + ',' + L.lat.toFixed(6) + ',15';
+  }
+  function sosErUrl() {
+    var L = S.sos, q = sosNowCC() === 'KR' ? '응급실' : 'emergency room';
+    if (L.lat != null) return 'https://www.google.com/maps/search/' + encodeURIComponent(q) + '/@' + L.lat.toFixed(5) + ',' + L.lng.toFixed(5) + ',15z';
+    return 'https://www.google.com/maps/search/' + encodeURIComponent(q);
+  }
+  function sosClock(ts) {
+    try { return new Date(ts || Date.now()).toLocaleTimeString(SOS_BCP[S.lang] || 'ko-KR', { hour12: false, hour: '2-digit', minute: '2-digit', second: '2-digit' }); } catch (e) { return ''; }
+  }
+  function sosTimeStr() {
+    var L = S.sos;
+    try { return new Date(L.at || Date.now()).toLocaleString(SOS_BCP[S.lang] || 'ko-KR', { hour12: false, year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', second: '2-digit' }); } catch (e) { return ''; }
+  }
+  /* 위치·상황 구조 문구 — 카톡·왓츠앱·문자에 그대로 붙여 넣는 다국어 텍스트 */
+  function sosText() {
+    var L = S.sos, cc = sosNowCC();
+    var out = ['🆘 긴급 SOS · EMERGENCY — 도와주세요! Please help me!'];
+    var place = sosPlaceLine();
+    var cn = cc ? sosCCName(cc) : '';
+    if (place) out.push('위치 / Location: ' + place + (cn && place.indexOf(cn) < 0 ? ' (' + cn + ')' : ''));
+    if (L.lat != null) {
+      out.push('GPS: ' + L.lat.toFixed(6) + ', ' + L.lng.toFixed(6) + (L.acc ? ' (±' + L.acc + 'm)' : ''));
+      out.push('지도 / Map: ' + sosMapUrl());
+    }
+    if (cc && cc !== 'KR' && SOS_HELP[cc]) out.push(SOS_HELP[cc]);
+    var note = String(L.note || '').replace(/\s+/g, ' ').trim().slice(0, 200);
+    if (note) out.push('상황 / Note: ' + note);
+    var ct = String(L.contact || '').trim().slice(0, 80);
+    if (ct) out.push('연락처 / Contact: ' + ct);
+    out.push('시간 / Time: ' + sosTimeStr());
+    return out.join('\n');
+  }
+  function sosSmsHref() {
+    return 'sms:' + SOS_TEL + '?&body=' + encodeURIComponent(sosText().slice(0, 900));
+  }
+  /* 위치기반서비스 알림 지역 키 (genie-api /api/notify-booking region 값) */
+  function sosNotifyRegion(cc) {
+    if (!cc) return 'other';
+    if (cc === 'KR') return 'korea';
+    if (cc === 'JP') return 'japan';
+    if (cc === 'CN') return 'china';
+    if (cc === 'TW' || cc === 'HK' || cc === 'MO') return 'taiwan';
+    if (['TH', 'VN', 'SG', 'ID', 'MY', 'PH', 'KH', 'LA', 'MM'].indexOf(cc) >= 0) return 'sea';
+    if (['US', 'CA', 'MX', 'BR', 'GU'].indexOf(cc) >= 0) return 'america';
+    if (['AU', 'NZ', 'MP'].indexOf(cc) >= 0) return 'oceania';
+    if (['FR', 'IT', 'ES', 'DE', 'GB', 'CH', 'AT', 'CZ', 'HU', 'NL', 'BE', 'PT', 'GR', 'TR', 'NO', 'SE', 'FI', 'DK', 'IS', 'PL', 'IE'].indexOf(cc) >= 0) return 'europe';
+    if (['RU', 'KZ', 'UZ', 'AZ', 'GE', 'AM', 'MN'].indexOf(cc) >= 0) return 'russia_ca';
+    if (['ZA', 'KE', 'TZ', 'NA', 'ZW', 'MG', 'EG'].indexOf(cc) >= 0) return 'africa';
+    return 'other';
+  }
+  function sosBilObj(row, key) {
+    if (!row) return key || '';
+    var a = row[S.lang] || row.en || row.ko || key || '';
+    if (S.lang !== 'en' && row.en && a !== row.en) return a + ' · ' + row.en;
+    return a;
+  }
+  function sosBil(k) { return sosBilObj(D.I[k], k); }
+
+  function sosNumRow(num, label, disp) {
+    return '<a class="pt-sos-big" href="tel:' + esc(String(num).replace(/[^0-9+]/g, '')) + '">' +
+      '<span class="em" aria-hidden="true">📞</span>' +
+      '<span class="tx"><b>' + esc(disp || num) + '</b><small>' + esc(label) + '</small></span>' +
+      '<span class="go" aria-hidden="true">›</span></a>';
+  }
+
+  /* 실시간 위치 카드 내용 */
+  function sosLocHTML() {
+    var L = S.sos;
+    var has = (typeof navigator !== 'undefined' && 'geolocation' in navigator);
+    if (!L.consent) {
+      return '<button type="button" class="pt-go sos" data-pt-sos-locate>📍 ' + esc(t('sos.locate')) + '</button>';
+    }
+    if (!has) {
+      return '<div class="pt-sos-warn"><b>⚠️ ' + esc(t('sos.unsupported')) + '</b></div>';
+    }
+    var h = '';
+    if (L.lat != null) {
+      var place = sosPlaceLine();
+      var addrLine;
+      if (place) addrLine = '<div class="pt-sos-place">' + esc(place) + '</div>';
+      else if (L.addrFail) addrLine = '<div class="pt-sos-place mut">' + esc(t('sos.geoFail')) + '</div>';
+      else addrLine = '<div class="pt-sos-place mut">' + esc(t('sos.geocoding')) + '</div>';
+      var cc = sosNowCC();
+      var links = '<a class="pt-sos-link" href="' + esc(sosMapUrl()) + '" target="_blank" rel="noopener">🗺 ' + esc(t('sos.openMap')) + '</a>' +
+        (cc === 'KR' ? '<a class="pt-sos-link" href="' + esc(sosNaverUrl()) + '" target="_blank" rel="noopener">🟢 ' + esc(t('sos.openNaver')) + '</a>' : '') +
+        '<button type="button" class="pt-sos-link" data-pt-sos-copymsg>⧉ ' + esc(t('sos.copyLoc')) + '</button>';
+      h += '<div class="pt-sos-fix">' + addrLine +
+        '<div class="pt-sos-gps"><span class="dot" aria-hidden="true">●</span> ' + esc(t('sos.live')) + ' · ' +
+        L.lat.toFixed(6) + ', ' + L.lng.toFixed(6) + ' · ±' + (L.acc || 0) + 'm' +
+        (L.at ? ' · ' + esc(sosClock(L.at)) : '') + '</div>' +
+        '<div class="pt-sos-links">' + links + '</div></div>';
+    }
+    if (L.state === 'asking' && L.lat == null) {
+      h += '<div class="pt-sos-status"><span aria-hidden="true">📡</span> ' + esc(t('sos.asking')) + '</div>';
+    }
+    if (L.state === 'denied') {
+      h += '<div class="pt-sos-warn"><b>🚫 ' + esc(t('sos.denied')) + '</b><p>' + esc(t('sos.deniedHelp')) + '</p></div>';
+    } else if (L.state === 'error' && L.lat == null) {
+      h += '<div class="pt-sos-warn"><b>⚠️ ' + esc(t('sos.err')) + '</b></div>';
+    }
+    h += '<button type="button" class="pt-go sos' + (L.state === 'asking' ? ' dim' : '') + '" data-pt-sos-locate>📍 ' +
+      esc(L.lat != null ? t('sos.relocate') : t('sos.locate')) + '</button>';
+    return h;
+  }
+
+  /* 현재 위치 국가 — 경찰 · 구급/응급실 · 영사콜센터 원탭 연결 */
+  function sosCallHTML() {
+    var cc = sosNowCC();
+    var o = sosCCFind(cc);
+    var det = S.sos.detected;
+    var h = '<div class="pt-sos-h"><b>🚨 ' + esc(t('sos.countryTitle')) + '</b>' +
+      (det && cc === det ? '<span>' + esc(t('sos.detected')) + ' · ' + esc(sosCCName(det)) + '</span>' : '') + '</div>';
+    var opts = '<option value="">— ' + esc(t('sos.countryPick')) + ' —</option>';
+    for (var i = 0; i < SOS_CC.length; i++) {
+      var c = SOS_CC[i];
+      opts += '<option value="' + esc(c.c) + '"' + (c.c === cc ? ' selected' : '') + '>' + c.f + ' ' + esc(sosCCName(c.c)) + '</option>';
+    }
+    h += '<div class="pt-sos-selrow"><label for="ptSosCc">' + esc(t('sos.countryPick')) + '</label>' +
+      '<select id="ptSosCc" data-pt-sos-cc>' + opts + '</select></div>';
+    if (!o) {
+      h += '<p class="pt-sos-hint">' + esc(t('sos.pickHint')) + '</p>' +
+        '<div class="pt-sos-acts"><a class="pt-sos-act" href="tel:' + SOS_TEL + '">📞 ' + esc(sosBil('sos.ourline')) + ' ' + SOS_TEL_TXT + '</a></div>';
+      return h;
+    }
+    var rows = '';
+    if (o.g) rows += sosNumRow(o.g, sosBil('sos.general'));
+    if (o.p) rows += sosNumRow(o.p, sosBil('sos.police'));
+    if (o.a) rows += sosNumRow(o.a, sosBil('sos.amb'));
+    if (o.t) rows += sosNumRow(o.t, sosBil('sos.touristPolice'));
+    if (o.x) o.x.forEach(function (it) { rows += sosNumRow(it[0], sosBilObj(it[1])); });
+    if (o.c !== 'KR') rows += sosNumRow('+82-2-3210-0404', sosBil('sos.consul'));
+    rows += sosNumRow(SOS_TEL, sosBil('sos.ourline'), SOS_TEL_TXT);
+    h += '<div class="pt-sos">' + rows + '</div>';
+    h += '<div class="pt-sos-links er">' +
+      '<a class="pt-sos-link" href="' + esc(sosErUrl()) + '" target="_blank" rel="noopener">🏥 ' + esc(t('sos.er')) + '</a>' +
+      (o.c === 'KR' ? '' : '<a class="pt-sos-link" href="https://www.google.com/search?q=' + encodeURIComponent('emergency number ' + (o.en || o.c) + ' police ambulance') + '" target="_blank" rel="noopener">🔎 ' + esc(t('sos.erSearch')) + '</a>') +
+      '</div>';
+    return h;
+  }
+
+  /* 내 위치 포함 SOS 긴급 요청 — 본사 알림(genie-api /api/notify-booking) + 문자 */
+  function sosSendHTML() {
+    var L = S.sos;
+    var h = '<div class="pt-sos-h"><b>📨 ' + esc(t('sos.requestTitle')) + '</b></div>' +
+      '<input id="ptSosNote" class="pt-in sos" type="text" maxlength="200" value="' + esc(L.note || '') + '" placeholder="' + esc(t('sos.notePh')) + '" aria-label="' + esc(t('sos.notePh')) + '">' +
+      '<input id="ptSosContact" class="pt-in sos" type="text" maxlength="80" value="' + esc(L.contact || '') + '" placeholder="' + esc(t('sos.contactPh')) + '" aria-label="' + esc(t('sos.contactPh')) + '">' +
+      '<button type="button" class="pt-go sos" data-pt-sos-send' + (L.sending ? ' disabled' : '') + '>' +
+      (L.sending ? '⏳ ' + esc(t('sos.sending')) : '🆘 ' + esc(t('sos.send'))) + '</button>';
+    if (L.sent) {
+      if (L.sent.ok) {
+        h += '<div class="pt-sos-msg ' + (L.sent.delivered ? 'ok' : 'warn') + '"><b>✅ ' + esc(t('sos.sent')) + '</b>' +
+          '<span>' + esc(t('sos.ref')) + ' ' + esc(L.sent.ref) + '</span><em>' + esc(t('sos.sentSms')) + '</em></div>';
+      } else {
+        h += '<div class="pt-sos-msg fail"><b>⚠️ ' + esc(t('sos.sendFail')) + '</b></div>';
+      }
+    }
+    h += '<div class="pt-sos-acts">' +
+      '<a id="ptSosSms" class="pt-sos-act sms" href="' + esc(sosSmsHref()) + '">💬 ' + esc(t('sos.smsBtn')) + '</a>' +
+      '<a class="pt-sos-act" href="tel:' + SOS_TEL + '">📞 ' + esc(t('sos.callBtn')) + '</a>' +
+      '<button type="button" class="pt-sos-act" data-pt-sos-copymsg>⧉ ' + esc(t('sos.copyMsg')) + '</button>' +
+      '</div>';
+    return h;
+  }
+
+  function sosLocSig() {
+    var L = S.sos;
+    return [L.consent, L.state, L.lat, L.lng, L.acc, L.at, L.addrBusy, L.addrFail, L.addr ? (L.addr.country + '|' + L.addr.city + '|' + L.addr.road) : '', L.manual, L.mode, S.lang].join('~');
+  }
+  function sosCallSig() {
+    var L = S.sos;
+    return [sosNowCC(), L.detected, L.manual, S.lang, L.lat != null].join('~');
+  }
+  /* 실시간 좌표가 바뀔 때 — 시트 전체를 다시 그리지 않고 위치·국가 카드만 갱신 */
+  function sosRefresh() {
+    if (S.open !== 'sos') return;
+    var lSig = sosLocSig();
+    if (lSig !== sosSigLoc) {
+      sosSigLoc = lSig;
+      var loc = document.getElementById('ptSosLoc');
+      if (loc) loc.innerHTML = sosLocHTML();
+    }
+    var cSig = sosCallSig();
+    if (cSig !== sosSigCall) {
+      sosSigCall = cSig;
+      var call = document.getElementById('ptSosCall');
+      if (call) call.innerHTML = sosCallHTML();
+    }
+    var sms = document.getElementById('ptSosSms');
+    if (sms) sms.setAttribute('href', sosSmsHref());
+  }
+  function sosRefreshSend() {
+    if (S.open !== 'sos') return;
+    var box = document.getElementById('ptSosSend');
+    if (box) box.innerHTML = sosSendHTML();
+    else sosRefresh();
+  }
+
+  function stopSosWatch() {
+    if (sosWatchId != null) {
+      try { navigator.geolocation.clearWatch(sosWatchId); } catch (e) { }
+      sosWatchId = null;
+    }
+    if (sosGeoTimer) { clearTimeout(sosGeoTimer); sosGeoTimer = 0; }
+  }
+  function startSosWatch() {
+    var L = S.sos;
+    if (!L.consent) return;
+    if (typeof navigator === 'undefined' || !('geolocation' in navigator)) { L.state = 'unsupported'; sosRefresh(); return; }
+    stopSosWatch();
+    L.state = 'asking';
+    sosRefresh();
+    try {
+      sosWatchId = navigator.geolocation.watchPosition(sosOnPos, sosOnErr, { enableHighAccuracy: true, maximumAge: 12000, timeout: 15000 });
+    } catch (e) { L.state = 'error'; sosRefresh(); }
+  }
+  function sosOnPos(pos) {
+    var L = S.sos, c = pos && pos.coords;
+    if (!c) return;
+    var lat = Math.round(c.latitude * 1e6) / 1e6, lng = Math.round(c.longitude * 1e6) / 1e6;
+    var acc = Math.max(0, Math.round(c.accuracy || 0));
+    var moved = (L.lat == null) || sosDist(L.lat, L.lng, lat, lng) > 60;
+    L.lat = lat; L.lng = lng; L.acc = acc; L.at = Date.now(); L.state = 'on';
+    sosRefresh();
+    if (L.addrBusy) return;
+    var now = Date.now();
+    if ((!L.addr && !L.addrFail) || (moved && now - sosLastGeoAt > 20000)) {
+      if (sosGeoTimer) clearTimeout(sosGeoTimer);
+      sosGeoTimer = setTimeout(function () { sosGeoTimer = 0; sosReverse(L.lat, L.lng); }, moved ? 250 : 0);
+    }
+  }
+  function sosOnErr(err) {
+    var L = S.sos, code = err && err.code;
+    if (code === 1) { L.state = 'denied'; stopSosWatch(); }
+    else if (L.lat == null) L.state = 'error';
+    sosRefresh();
+  }
+  /* 무료 역지오코딩 — Nominatim(도로명 포함) → BigDataCloud(국가·도시) → 좌표·지도 링크 폴백 */
+  function sosReverse(lat, lng) {
+    var L = S.sos, seq = ++sosGeoSeq, lg = SOS_BCP[S.lang] || 'en';
+    sosLastGeoAt = Date.now();
+    L.addrBusy = true; L.addrFail = false;
+    sosRefresh();
+    function ok(o) {
+      if (seq !== sosGeoSeq) return;
+      L.addrBusy = false;
+      if (!o || (!o.cc && !o.country && !o.city && !o.road)) { L.addrFail = true; sosRefresh(); return; }
+      L.addr = o;
+      L.addrFail = false;
+      if (o.cc && !L.manual) L.detected = o.cc;
+      sosRefresh();
+    }
+    function fallback() {
+      if (seq !== sosGeoSeq) return;
+      fetch('https://api.bigdatacloud.net/data/reverse-geocode-client?latitude=' + lat + '&longitude=' + lng + '&localityLanguage=' + encodeURIComponent(String(lg).slice(0, 2)), { cache: 'no-store' })
+        .then(function (r) { if (!r.ok) throw 0; return r.json(); })
+        .then(function (j) {
+          var cc = String(j.countryCode || '').toUpperCase();
+          var cty = [];
+          [j.principalSubdivision, j.city && j.city !== j.principalSubdivision ? j.city : '', j.locality].forEach(function (x) { x = String(x || '').trim(); if (x && cty.indexOf(x) < 0) cty.push(x); });
+          ok({ cc: cc, country: j.countryName || '', city: cty.join(' '), road: '' });
+        }).catch(function () {
+          if (seq !== sosGeoSeq) return;
+          L.addrBusy = false; L.addrFail = true; sosRefresh();
+        });
+    }
+    var u = 'https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=' + lat + '&lon=' + lng + '&zoom=18&addressdetails=1&accept-language=' + encodeURIComponent(lg);
+    fetch(u, { cache: 'no-store' })
+      .then(function (r) { if (!r.ok) throw 0; return r.json(); })
+      .then(function (j) {
+        if (!j || j.error) throw 0;
+        var a = j.address || {};
+        var cc = String(a.country_code || '').toUpperCase();
+        var city = a.city || a.town || a.village || a.municipality || a.county || a.state || a.province || '';
+        var dist = a.borough || a.city_district || a.district || a.suburb || '';
+        var cityLine = (city && dist && dist !== city) ? (city + ' ' + dist) : (city || dist || a.state || '');
+        var road = a.road ? (a.road + (a.house_number ? ' ' + a.house_number : '')) : (a.neighbourhood || a.suburb || '');
+        ok({ cc: cc, country: a.country || '', city: cityLine, road: road });
+      }).catch(fallback);
+  }
+
+  function sosRef() {
+    return 'SOS-' + new Date().toISOString().slice(2, 10).replace(/-/g, '') + '-' + Math.random().toString(36).slice(2, 6).toUpperCase();
+  }
+  function sosSend() {
+    var L = S.sos;
+    if (!L.consent) { toast(t('sos.needConsent')); return; }
+    if (L.lat == null) { toast(t('sos.needLoc')); return; }
+    if (L.sending) return;
+    var ref = sosRef();
+    var cc = sosNowCC();
+    var region = sosNotifyRegion(cc);
+    var contact = String(L.contact || '').trim();
+    var email = contact.indexOf('@') > 0 ? contact : '';
+    var phone = contact && !email ? contact : '';
+    var place = sosPlaceLine();
+    var title = '🚨 긴급 SOS · ' + (place || sosCCName(cc) || cc || '위치');
+    var data = {
+      kind: 'sos_emergency', lang: S.lang, name: '', phone: phone, email: email,
+      product_title: title.slice(0, 160),
+      note: (sosText() + '\n\n[' + t('sos.ref') + ' ' + ref + ']').slice(0, 1400),
+      region: region, city: place.slice(0, 80)
+    };
+    L.sending = true; L.sent = null;
+    sosRefreshSend();
+    function finish(r) {
+      L.sending = false;
+      var j = r && r.result ? r.result : null;
+      var ok = !!(r && r.ok);
+      var delivered = !!(ok && j && j.delivered && j.delivered.email > 0);
+      L.sent = { ok: ok, delivered: delivered, ref: ref, at: Date.now() };
+      sosRefreshSend();
+    }
+    try {
+      if (window.MTA_NOTIFY && typeof window.MTA_NOTIFY.send === 'function') {
+        window.MTA_NOTIFY.send('inquiry', data, { ref: ref, code: ref, lang: S.lang, region: region }).then(finish).catch(function () { finish(null); });
+      } else {
+        var site = /mantoman|mm\./i.test(location.hostname) ? 'mantoman' : 'memberstour';
+        fetch('https://genie-api.memberstourair.workers.dev/api/notify-booking', {
+          method: 'POST', mode: 'cors', keepalive: true, cache: 'no-store',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ type: 'inquiry', ref: ref, code: ref, lang: S.lang, site: site, region: region, data: data })
+        }).then(function (r) { return r.json(); }).then(function (j) { finish({ ok: !!(j && j.ok), result: j }); }).catch(function () { finish(null); });
+      }
+    } catch (e) { finish(null); }
+  }
+
   function sosHTML() {
     var mode = S.sos.mode === 'out' ? 'out' : 'in';
+    var L = S.sos;
     var rows = (mode === 'out' ? SOS_OUT : SOS_IN).map(function (r) {
       return '<div class="pt-sos-row">' +
         '<a class="pt-sos-n" href="tel:' + esc(r[2]) + '"><b>' + esc(r[0]) + '</b><span>' + esc(qtL(r[1])) + '</span></a>' +
@@ -830,6 +1285,19 @@
       '<span class="pt-tt"><b>' + esc(t('sos.title')) + '</b><span>' + esc(t('sos.sub')) + '</span></span></div>' +
       '<button type="button" class="pt-x" data-pt-close aria-label="' + esc(t('tr.close')) + '">✕</button></div>' +
       '<div class="pt-body">' +
+      /* ① 실시간 위치 */
+      '<div class="pt-sos-card loc">' +
+      '<div class="pt-sos-h"><b>📍 ' + esc(t('sos.locTitle')) + '</b><span>' + esc(t('sos.locSub')) + '</span></div>' +
+      '<label class="pt-sos-consent"><input type="checkbox" id="ptSosConsent" data-pt-sos-consent' + (L.consent ? ' checked' : '') + '>' +
+      '<span>' + esc(t('sos.consent')) + ' <a href="/privacy.html" target="_blank" rel="noopener">' + esc(t('sos.privacy')) + '</a></span></label>' +
+      '<div id="ptSosLoc">' + sosLocHTML() + '</div>' +
+      '</div>' +
+      /* ② 현재 위치 국가 응급 연결 */
+      '<div class="pt-sos-card call" id="ptSosCall">' + sosCallHTML() + '</div>' +
+      /* ③ 내 위치 포함 긴급 요청 */
+      '<div class="pt-sos-card send" id="ptSosSend">' + sosSendHTML() + '</div>' +
+      /* ④ 전체 번호 (국내/해외) */
+      '<div class="pt-sos-h all"><b>📞 ' + esc(t('sos.allTitle')) + '</b></div>' +
       '<div class="pt-chips" role="group">' +
       '<button type="button" class="pt-chip' + (mode === 'in' ? ' on' : '') + '" data-pt-sos-mode="in">🇰🇷 ' + esc(t('sos.in')) + '</button>' +
       '<button type="button" class="pt-chip' + (mode === 'out' ? ' on' : '') + '" data-pt-sos-mode="out">✈️ ' + esc(t('sos.out')) + '</button>' +
@@ -845,17 +1313,20 @@
     var sheet = document.getElementById('ptSheet');
     if (!scrim || !sheet) return;
     if (!S.open) {
+      stopSosWatch();
       scrim.classList.remove('on');
       sheet.innerHTML = '';
       lockBody(false);
       return;
     }
+    if (S.open !== 'sos') stopSosWatch();
     scrim.classList.add('on');
     sheet.innerHTML = S.open === 'tr' ? trHTML()
       : S.open === 'pl' ? plHTML()
       : S.open === 'qt' ? qtHTML()
       : S.open === 'tax' ? taxHTML()
       : sosHTML();
+    if (S.open === 'sos') { sosSigLoc = sosLocSig(); sosSigCall = sosCallSig(); }
     /* 히브리어(he)도 아랍어(ar)처럼 오른쪽에서 왼쪽으로 읽습니다 */
     sheet.setAttribute('dir', (S.lang === 'ar' || S.lang === 'he') ? 'rtl' : 'ltr');
     lockBody(true);
@@ -912,11 +1383,17 @@
     S.lang = siteLang();
     S.open = 'sos';
     S.sos.mode = (opt && (opt.mode === 'out' || opt.mode === 'in')) ? opt.mode : guessMode();
+    S.sos.manual = '';
+    S.sos.consent = sosLoadConsent();
+    if (!S.sos.consent) S.sos.state = 'idle';
+    S.sos.sending = false; S.sos.sent = null;
     paintDockLabels();
     paint();
+    if (S.sos.consent) startSosWatch();
   }
   function close() {
     if (S.full) { S.full = false; paintFull(); }
+    stopSosWatch();
     S.open = '';
     S.built = null;
     paint();
@@ -924,7 +1401,7 @@
 
   /* --------------------------------------------------------------- 이벤트 */
   function onDoc(e) {
-    var el = e.target && e.target.closest ? e.target.closest('[data-pt-close],[data-pt-lang],[data-pt-cat],[data-pt-speak],[data-pt-big],[data-pt-full-close],[data-pt-mode],[data-pt-dest],[data-pt-dur],[data-pt-style],[data-pt-pax],[data-pt-build],[data-pt-addp],[data-pt-pl-addall],[data-pt-pl-talk],[data-pt-pl-copy],[data-pt-pl-again],[data-pt-card],[data-pt-ask],[data-pt-qt-area],[data-pt-qt-os],[data-pt-qt-dur],[data-pt-qt-pax],[data-pt-qt-doc],[data-pt-qt-print],[data-pt-qt-copy],[data-pt-qt-send],[data-pt-sos-mode],[data-pt-sos-copy]') : null;
+    var el = e.target && e.target.closest ? e.target.closest('[data-pt-close],[data-pt-lang],[data-pt-cat],[data-pt-speak],[data-pt-big],[data-pt-full-close],[data-pt-mode],[data-pt-dest],[data-pt-dur],[data-pt-style],[data-pt-pax],[data-pt-build],[data-pt-addp],[data-pt-pl-addall],[data-pt-pl-talk],[data-pt-pl-copy],[data-pt-pl-again],[data-pt-card],[data-pt-ask],[data-pt-qt-area],[data-pt-qt-os],[data-pt-qt-dur],[data-pt-qt-pax],[data-pt-qt-doc],[data-pt-qt-print],[data-pt-qt-copy],[data-pt-qt-send],[data-pt-sos-mode],[data-pt-sos-copy],[data-pt-sos-locate],[data-pt-sos-send],[data-pt-sos-copymsg]') : null;
     if (!el) return;
     var at;
 
@@ -1030,11 +1507,41 @@
     /* ---- 긴급 SOS ---- */
     if ((at = el.getAttribute('data-pt-sos-mode'))) { e.preventDefault(); S.sos.mode = at === 'out' ? 'out' : 'in'; paint(); return; }
     if ((at = el.getAttribute('data-pt-sos-copy'))) { e.preventDefault(); copyText(at); toast(t('sos.copied') + ' · ' + at); return; }
+    if (el.hasAttribute('data-pt-sos-locate')) {
+      e.preventDefault();
+      if (!S.sos.consent) { toast(t('sos.needConsent')); return; }
+      startSosWatch();
+      return;
+    }
+    if (el.hasAttribute('data-pt-sos-copymsg')) { e.preventDefault(); copyText(sosText()); toast(t('sos.copiedMsg')); return; }
+    if (el.hasAttribute('data-pt-sos-send')) { e.preventDefault(); sosSend(); return; }
+  }
+
+  /* 긴급 SOS — 위치 동의 체크 · 국가 선택 */
+  function onSosChange(e) {
+    var el = e.target;
+    if (!el || !el.id) return;
+    if (el.id === 'ptSosConsent') {
+      S.sos.consent = !!el.checked;
+      sosSaveConsent(S.sos.consent);
+      if (!S.sos.consent) { stopSosWatch(); S.sos.state = 'idle'; }
+      paint();
+      if (S.sos.consent) startSosWatch();
+      return;
+    }
+    if (el.id === 'ptSosCc') {
+      S.sos.manual = el.value || '';
+      sosRefresh();
+      return;
+    }
   }
 
   function onInput(e) {
     var el = e.target;
     if (!el) return;
+    /* 긴급 SOS — 상황 메모 · 연락처 (다시 그려도 남도록 상태에 담고, 문자 링크 본문을 갱신) */
+    if (el.id === 'ptSosNote') { S.sos.note = String(el.value || '').slice(0, 200); var s1 = document.getElementById('ptSosSms'); if (s1) s1.setAttribute('href', sosSmsHref()); return; }
+    if (el.id === 'ptSosContact') { S.sos.contact = String(el.value || '').slice(0, 80); var s2 = document.getElementById('ptSosSms'); if (s2) s2.setAttribute('href', sosSmsHref()); return; }
     /* 단체 견적 — 다시 그려도 입력값이 남도록 상태에 먼저 담습니다 */
     if (el.id === 'ptQtBrand') { S.qt.brand = el.value; return; }
     if (el.id === 'ptQtPer') {
@@ -1166,6 +1673,7 @@
     watchPass();
     document.addEventListener('click', onDoc, true);
     document.addEventListener('input', onInput, true);
+    document.addEventListener('change', onSosChange, true);
     /* 사이트 언어가 바뀌면 도구 이름도 따라갑니다 */
     document.addEventListener('click', function (e) {
       var el = e.target && e.target.closest ? e.target.closest('[data-lang],[data-act="lang"],#langSel') : null;
@@ -1183,7 +1691,7 @@
   else boot();
 
   window.PPTOOLS = {
-    v: '20261217b',
+    v: '20261220a',
     translator: openTranslator,
     planner: openPlanner,
     quote: openQuote,

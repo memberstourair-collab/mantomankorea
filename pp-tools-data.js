@@ -10,7 +10,7 @@
 */
 (function () {
   'use strict';
-  if (window.PP_TOOLS_DATA && window.PP_TOOLS_DATA.v === '20261217b') return;
+  if (window.PP_TOOLS_DATA && window.PP_TOOLS_DATA.v === '20261220a') return;
 
   /* ---------------------------------------------------------------- 언어 */
   var LANGS = ['ko', 'en', 'zh', 'zh-TW', 'ja', 'ru', 'es', 'vi', 'th', 'id', 'fr', 'de', 'ar', 'hi'];
@@ -866,11 +866,60 @@
     'sos.copy': { ko: '번호 복사', en: 'Copy number', zh: '复制号码', ja: '番号をコピー', el: 'Αντιγραφή αριθμού', he: 'העתקת מספר' },
     'sos.copied': { ko: '번호를 복사했습니다', en: 'Number copied', zh: '已复制号码', ja: '番号をコピーしました', el: 'Ο αριθμός αντιγράφηκε', he: 'המספר הועתק' },
     'sos.note': { ko: '해외에서는 현지 번호와 한국 영사콜센터(+82-2-3210-0404)를 함께 이용하세요. 운영 시간 외 긴급 연락은 010-6321-5945로 문자·카카오톡 주시면 됩니다.', en: 'Abroad, use the local emergency number and Korea’s consular call centre (+82-2-3210-0404). Outside office hours, text 010-6321-5945 on SMS or KakaoTalk.', zh: '在海外请同时使用当地紧急号码与韩国外交部领事呼叫中心(+82-2-3210-0404)。非办公时间可短信/카카오톡联系010-6321-5945。', ja: '海外では現地の緊急番号と韓国領事コールセンター(+82-2-3210-0404)をご利用ください。営業時間外は010-6321-5945へSMS・カカオトークでご連絡ください。', el: 'Στο εξωτερικό χρησιμοποίησε τον τοπικό αριθμό και το προξενικό κέντρο Κορέας (+82-2-3210-0404). Εκτός ωρών, στείλε SMS/KakaoTalk στο 010-6321-5945.', he: 'בחו״ל השתמשו במספר המקומי ובמוקד הקונסולרי של קוריאה (+82-2-3210-0404). מחוץ לשעות הפעילות: SMS/קקאוטוק ל-010-6321-5945.' },
-    'sos.all': { ko: '전체 보기', en: 'See all', zh: '查看全部', ja: 'すべて見る', el: 'Όλα', he: 'הצג הכול' }
+    'sos.all': { ko: '전체 보기', en: 'See all', zh: '查看全部', ja: 'すべて見る', el: 'Όλα', he: 'הצג הכול' },
+
+    /* 2026-12-20 — 긴급 SOS 실시간 GPS 위치 · 현재 국가 자동 매칭 · 위치기반서비스 동의 */
+    'sos.locTitle': { ko: '실시간 내 위치', en: 'My live location', zh: '我的实时位置', ja: '現在地（リアルタイム）', el: 'Η τρέχουσα θέση μου', he: 'המיקום שלי בזמן אמת' },
+    'sos.locSub': { ko: '긴급 SOS 때만 쓰며, 위치는 상시 저장하지 않습니다.', en: 'Used only for emergency SOS — your location is never stored continuously.', zh: '仅用于紧急SOS，位置不会持续保存。', ja: '緊急SOSのときだけ使い、位置は常時保存しません。', el: 'Μόνο για SOS έκτακτης ανάγκης — η θέση δεν αποθηκεύεται συνεχώς.', he: 'לשימוש SOS חירום בלבד — המיקום אינו נשמר ברצף.' },
+    'sos.consent': { ko: '긴급 SOS 지원 목적의 실시간 위치 확인·전송에 동의합니다. 위치는 긴급 요청을 보낼 때만 전송되며 상시 저장하지 않습니다.', en: 'I agree to real-time location access and transmission for emergency SOS support only. Location is sent only with an emergency request and is not stored continuously.', zh: '同意为紧急SOS支持进行实时位置确认与传输。位置仅在发送紧急请求时传输，不会持续保存。', ja: '緊急SOS支援のためのリアルタイム位置の確認・送信に同意します。位置は緊急要請のときだけ送信され、常時保存しません。', el: 'Συμφωνώ στην πρόσβαση και αποστολή θέσης σε πραγματικό χρόνο μόνο για SOS έκτακτης ανάγκης. Η θέση αποστέλλεται μόνο με αίτημα έκτακτης ανάγκης και δεν αποθηκεύεται συνεχώς.', he: 'אני מסכים/ה לגישה ולשליחת מיקום בזמן אמת לצורך SOS חירום בלבד. המיקום נשלח רק עם בקשת חירום ואינו נשמר ברצף.' },
+    'sos.locate': { ko: '내 실시간 위치 잡기', en: 'Get my live location', zh: '获取我的实时位置', ja: '現在地を取得', el: 'Λήψη της θέσης μου', he: 'קבלת המיקום שלי' },
+    'sos.relocate': { ko: '위치 새로고침', en: 'Refresh location', zh: '刷新位置', ja: '位置を更新', el: 'Ανανέωση θέσης', he: 'רענון מיקום' },
+    'sos.asking': { ko: '위치 확인 중… 브라우저의 위치 권한을 허용해 주세요.', en: 'Locating… please allow location access in your browser.', zh: '正在定位…请在浏览器中允许位置权限。', ja: '位置を確認中…ブラウザの位置情報を許可してください。', el: 'Εντοπισμός… επιτρέψτε την πρόσβαση θέσης στο πρόγραμμα περιήγησης.', he: 'מאתר מיקום… יש לאשר גישה למיקום בדפדפן.' },
+    'sos.live': { ko: '실시간 위치 확인 중', en: 'Live location active', zh: '实时位置确认中', ja: 'リアルタイム位置を取得中', el: 'Η θέση παρακολουθείται', he: 'המיקום מתעדכן בזמן אמת' },
+    'sos.acc': { ko: '정확도', en: 'accuracy', zh: '精度', ja: '精度', el: 'ακρίβεια', he: 'דיוק' },
+    'sos.denied': { ko: '위치 권한이 거부되었습니다. 설정에서 위치를 허용한 뒤 다시 시도해 주세요.', en: 'Location permission was denied. Allow location in settings and try again.', zh: '位置权限被拒绝。请在设置中允许位置后重试。', ja: '位置情報の権限が拒否されました。設定で位置を許可してから再試行してください。', el: 'Η άδεια θέσης απορρίφθηκε. Επιτρέψτε τη θέση από τις ρυθμίσεις και δοκιμάστε ξανά.', he: 'הרשאת המיקום נדחתה. יש לאשר מיקום בהגדרות ולנסות שוב.' },
+    'sos.deniedHelp': { ko: '아이폰: 설정 > 개인정보 보호 및 보안 > 위치 서비스 > Safari(또는 이 앱) > 위치 허용. 안드로이드: 주소창 자물쇠 > 권한 > 위치 > 허용. 카카오톡 등 인앱 브라우저에서는 위치가 막힐 수 있으니 Safari·Chrome에서 열어 주세요.', en: 'iPhone: Settings > Privacy & Security > Location Services > Safari (or this app) > While Using. Android: lock icon in the address bar > Permissions > Location > Allow. In-app browsers (KakaoTalk etc.) may block location — open in Safari or Chrome.', zh: 'iPhone：设置 > 隐私与安全性 > 定位服务 > Safari（或本应用）> 使用期间允许。Android：地址栏锁形图标 > 权限 > 位置 > 允许。KakaoTalk 等应用内浏览器可能拦截定位，请在 Safari 或 Chrome 中打开。', ja: 'iPhone：設定 > プライバシーとセキュリティ > 位置情報サービス > Safari（またはこのアプリ）> 使用中のみ許可。Android：アドレスバーの鍵アイコン > 権限 > 位置情報 > 許可。KakaoTalk などのアプリ内ブラウザでは位置情報が使えない場合があるため、Safari・Chrome で開いてください。', el: 'iPhone: Ρυθμίσεις > Απόρρητο και ασφάλεια > Υπηρεσίες θέσης > Safari (ή η εφαρμογή) > Κατά τη χρήση. Android: εικονίδιο κλειδαριάς στη γραμμή διεύθυνσης > Άδειες > Θέση > Επιτρέψτε. Οι ενσωματωμένοι περιηγητές (KakaoTalk κ.ά.) μπορεί να μπλοκάρουν τη θέση — ανοίξτε σε Safari ή Chrome.', he: 'iPhone: הגדרות > פרטיות ואבטחה > שירותי מיקום > Safari (או האפליקציה) > בזמן שימוש. Android: סמל המנעול בשורת הכתובת > הרשאות > מיקום > אישור. דפדפנים פנימיים (KakaoTalk וכדומה) עלולים לחסום מיקום — יש לפתוח ב-Safari או Chrome.' },
+    'sos.unsupported': { ko: '이 기기·브라우저는 위치 확인을 지원하지 않습니다. 아래에서 국가를 고르고 위치를 직접 복사해 주세요.', en: 'This device or browser does not support location. Choose your country below and copy the location manually.', zh: '此设备或浏览器不支持定位。请在下方选择国家并手动复制位置。', ja: 'この端末・ブラウザは位置情報に対応していません。下で国を選び、位置を手動でコピーしてください。', el: 'Αυτή η συσκευή ή το πρόγραμμα περιήγησης δεν υποστηρίζει θέση. Επιλέξτε χώρα παρακάτω και αντιγράψτε τη θέση χειροκίνητα.', he: 'המכשיר או הדפדפן אינם תומכים במיקום. יש לבחור מדינה למטה ולהעתיק את המיקום ידנית.' },
+    'sos.err': { ko: '위치를 가져오지 못했습니다. 잠시 후 다시 시도해 주세요.', en: 'Could not get your location. Please try again in a moment.', zh: '未能获取位置。请稍后再试。', ja: '位置情報を取得できませんでした。しばらくしてから再試行してください。', el: 'Δεν ήταν δυνατή η λήψη θέσης. Δοκιμάστε ξανά σε λίγο.', he: 'לא ניתן לקבל את המיקום. יש לנסות שוב בעוד רגע.' },
+    'sos.geocoding': { ko: '주소 확인 중…', en: 'Finding address…', zh: '正在确认地址…', ja: '住所を確認中…', el: 'Εύρεση διεύθυνσης…', he: 'מאתר כתובת…' },
+    'sos.geoFail': { ko: '주소를 확인하지 못했습니다 — 아래 좌표와 지도 링크를 이용하세요.', en: 'Could not resolve the address — use the coordinates and map link below.', zh: '未能确认地址——请使用下方坐标和地图链接。', ja: '住所を確認できませんでした — 下の座標と地図リンクをご利用ください。', el: 'Δεν βρέθηκε διεύθυνση — χρησιμοποιήστε τις συντεταγμένες και τον σύνδεσμο χάρτη παρακάτω.', he: 'לא נמצאה כתובת — יש להשתמש בקואורדינטות ובקישור המפה למטה.' },
+    'sos.openMap': { ko: '구글 지도', en: 'Google Maps', zh: '谷歌地图', ja: 'Google マップ', el: 'Google Maps', he: 'Google Maps' },
+    'sos.openNaver': { ko: '네이버 지도', en: 'Naver Map', zh: 'Naver 地图', ja: 'Naver マップ', el: 'Naver Map', he: 'Naver Map' },
+    'sos.copyLoc': { ko: '위치 복사하기', en: 'Copy location', zh: '复制位置', ja: '位置をコピー', el: 'Αντιγραφή θέσης', he: 'העתקת מיקום' },
+    'sos.copiedLoc': { ko: '위치를 복사했습니다', en: 'Location copied', zh: '已复制位置', ja: '位置をコピーしました', el: 'Η θέση αντιγράφηκε', he: 'המיקום הועתק' },
+    'sos.countryTitle': { ko: '현재 위치 국가 응급 연결', en: 'Emergency numbers for your country', zh: '所在国家紧急联络', ja: '現在地の国の緊急連絡先', el: 'Αριθμοί έκτακτης ανάγκης της χώρας σας', he: 'מספרי חירום במדינה שלכם' },
+    'sos.countryPick': { ko: '국가 선택', en: 'Choose country', zh: '选择国家', ja: '国を選択', el: 'Επιλογή χώρας', he: 'בחירת מדינה' },
+    'sos.detected': { ko: '감지된 국가', en: 'Detected country', zh: '已识别国家', ja: '検出した国', el: 'Χώρα που εντοπίστηκε', he: 'מדינה שזוהתה' },
+    'sos.pickHint': { ko: '국가를 선택하면 현지 경찰·구급 번호가 나타납니다.', en: 'Choose a country to see local police and ambulance numbers.', zh: '选择国家后会显示当地警察·急救号码。', ja: '国を選ぶと現地の警察・救急番号が表示されます。', el: 'Επιλέξτε χώρα για να δείτε τους τοπικούς αριθμούς αστυνομίας και ασθενοφόρου.', he: 'בחירת מדינה תציג את מספרי המשטרה והאמבולנס המקומיים.' },
+    'sos.police': { ko: '경찰', en: 'Police', zh: '警察', ja: '警察', el: 'Αστυνομία', he: 'משטרה' },
+    'sos.amb': { ko: '구급 · 응급실', en: 'Ambulance · ER', zh: '急救 · 急诊', ja: '救急・救急外来', el: 'Ασθενοφόρο · Επείγοντα', he: 'אמבולנס · חדר מיון' },
+    'sos.general': { ko: '통합 긴급번호', en: 'General emergency', zh: '通用紧急号码', ja: '統合緊急番号', el: 'Γενικός αριθμός έκτακτης ανάγκης', he: 'מספר חירום כללי' },
+    'sos.touristPolice': { ko: '관광경찰', en: 'Tourist police', zh: '旅游警察', ja: '観光警察', el: 'Τουριστική αστυνομία', he: 'משטרת תיירים' },
+    'sos.consul': { ko: '외교부 영사콜센터 (24시간)', en: 'Korea MFA consular call centre (24h)', zh: '韩国外交部领事呼叫中心（24小时）', ja: '韓国外交部 領事コールセンター（24時間）', el: 'Προξενικό κέντρο Κορέας (24/7)', he: 'מוקד קונסולרי קוריאה (24 שעות)' },
+    'sos.ourline': { ko: '멤버스투어 24시간 긴급', en: 'MEMBERS Tour emergency (24h)', zh: 'MEMBERS Tour 24小时紧急联络', ja: 'MEMBERS Tour 24時間緊急連絡', el: 'Γραμμή έκτακτης ανάγκης MEMBERS Tour (24/7)', he: 'קו חירום MEMBERS Tour (24 שעות)' },
+    'sos.er': { ko: '가까운 응급실 찾기', en: 'Find nearest ER', zh: '查找附近急诊', ja: '近くの救急外来を探す', el: 'Εύρεση κοντινών επειγόντων', he: 'חיפוש חדר מיון קרוב' },
+    'sos.erSearch': { ko: '현지 응급번호 검색', en: 'Search local emergency number', zh: '搜索当地紧急号码', ja: '現地の緊急番号を検索', el: 'Αναζήτηση τοπικού αριθμού έκτακτης ανάγκης', he: 'חיפוש מספר חירום מקומי' },
+    'sos.requestTitle': { ko: '내 위치 포함 긴급 요청 보내기', en: 'Send SOS with my location', zh: '发送包含位置的紧急请求', ja: '位置付きで緊急要請を送る', el: 'Αποστολή SOS με τη θέση μου', he: 'שליחת SOS עם המיקום שלי' },
+    'sos.notePh': { ko: '상황 메모 (선택) — 예: 넘어져서 다쳤어요', en: 'Situation (optional) — e.g. fell and injured', zh: '情况备注（可选）— 例：摔倒受伤了', ja: '状況メモ（任意）— 例：転んでけがをした', el: 'Σημείωση κατάστασης (προαιρετικό) — π.χ. έπεσα και τραυματίστηκα', he: 'הערת מצב (אופציונלי) — למשל נפלתי ונפצעתי' },
+    'sos.contactPh': { ko: '연락처 (선택) — 전화·이메일', en: 'Contact (optional) — phone or email', zh: '联系方式（可选）— 电话·邮箱', ja: '連絡先（任意）— 電話・メール', el: 'Στοιχεία επικοινωνίας (προαιρετικό) — τηλέφωνο ή email', he: 'פרטי קשר (אופציונלי) — טלפון או אימייל' },
+    'sos.send': { ko: '본사에 긴급 요청 보내기', en: 'Send emergency request to HQ', zh: '向总部发送紧急请求', ja: '本部へ緊急要請を送信', el: 'Αποστολή αιτήματος έκτακτης ανάγκης στα κεντρικά', he: 'שליחת בקשת חירום למשרד הראשי' },
+    'sos.sending': { ko: '전송 중…', en: 'Sending…', zh: '发送中…', ja: '送信中…', el: 'Αποστολή…', he: 'שולח…' },
+    'sos.sent': { ko: '본사에 긴급 요청을 보냈습니다', en: 'Emergency request sent to HQ', zh: '已向总部发送紧急请求', ja: '本部へ緊急要請を送信しました', el: 'Το αίτημα έκτακτης ανάγκης στάλθηκε στα κεντρικά', he: 'בקשת החירום נשלחה למשרד הראשי' },
+    'sos.sentSms': { ko: '24시간 긴급문자 010-6321-5945로도 문자를 보내세요.', en: 'Also text 010-6321-5945 (24h) to reach a person directly.', zh: '也请发短信至 010-6321-5945（24小时）。', ja: '24時間の緊急番号 010-6321-5945 にもSMSを送ってください。', el: 'Στείλτε επίσης SMS στο 010-6321-5945 (24/7).', he: 'יש לשלוח גם SMS ל-010-6321-5945 (24 שעות).' },
+    'sos.sendFail': { ko: '자동 전송에 실패했습니다 — 아래 문자·전화로 바로 연락하세요.', en: 'Auto-send failed — use the text or call button below now.', zh: '自动发送失败——请立即用下方短信·电话联系。', ja: '自動送信に失敗しました — 下のSMS・電話ですぐに連絡してください。', el: 'Η αυτόματη αποστολή απέτυχε — χρησιμοποιήστε τώρα SMS ή κλήση παρακάτω.', he: 'השליחה האוטומטית נכשלה — יש ליצור קשר מיד ב-SMS או בשיחה למטה.' },
+    'sos.smsBtn': { ko: '010-6321-5945 문자 보내기', en: 'Text 010-6321-5945', zh: '短信发至 010-6321-5945', ja: '010-6321-5945 にSMS', el: 'SMS στο 010-6321-5945', he: 'SMS ל-010-6321-5945' },
+    'sos.callBtn': { ko: '010-6321-5945 전화', en: 'Call 010-6321-5945', zh: '致电 010-6321-5945', ja: '010-6321-5945 に電話', el: 'Κλήση 010-6321-5945', he: 'שיחה ל-010-6321-5945' },
+    'sos.copyMsg': { ko: '위치·상황 메시지 복사', en: 'Copy message with location', zh: '复制位置·情况消息', ja: '位置・状況メッセージをコピー', el: 'Αντιγραφή μηνύματος με θέση', he: 'העתקת הודעה עם מיקום' },
+    'sos.copiedMsg': { ko: '메시지를 복사했습니다', en: 'Message copied', zh: '已复制消息', ja: 'メッセージをコピーしました', el: 'Το μήνυμα αντιγράφηκε', he: 'ההודעה הועתקה' },
+    'sos.needLoc': { ko: '먼저 위치를 잡아 주세요', en: 'Get your location first', zh: '请先获取位置', ja: '先に位置を取得してください', el: 'Πάρτε πρώτα τη θέση σας', he: 'יש קודם לקבל את המיקום' },
+    'sos.needConsent': { ko: '먼저 위치 이용에 동의해 주세요', en: 'Please agree to location use first', zh: '请先同意位置使用', ja: '先に位置情報の利用に同意してください', el: 'Συμφωνήστε πρώτα στη χρήση θέσης', he: 'יש קודם להסכים לשימוש במיקום' },
+    'sos.allTitle': { ko: '전체 번호', en: 'All numbers', zh: '全部号码', ja: 'すべての番号', el: 'Όλοι οι αριθμοί', he: 'כל המספרים' },
+    'sos.privacy': { ko: '개인정보처리방침', en: 'Privacy Policy', zh: '隐私政策', ja: 'プライバシーポリシー', el: 'Πολιτική απορρήτου', he: 'מדיניות פרטיות' },
+    'sos.ref': { ko: '접수번호', en: 'Ref', zh: '受理编号', ja: '受付番号', el: 'Αρ. αίτησης', he: 'מספר אסמכתא' }
   });
 
   window.PP_TOOLS_DATA = {
-    v: '20261217b',
+    v: '20261220a',
     LANGS: LANGS, LNAME: LNAME, LFLAG: LFLAG, TTS: TTS,
     I: I, PHRASES: P, CATS: CATS,
     DEST_IN: DEST_IN, STYLE_IN: STYLE_IN,

@@ -310,3 +310,72 @@ html[dir="rtl"] .pt-step b,html[dir="rtl"] .pt-total,html[dir="rtl"] .pt-calc-r{
   .pt-fab i{font-size:19px}
 }
 html[dir="rtl"] .pt-dock{left:auto; right:8px}
+
+/* ======================================================================
+   2026-12-20 — 긴급 SOS 실시간 위치 · 현재 국가 응급 연결 · 본사 긴급 요청
+   ====================================================================== */
+.pt-sos-card{border:1px solid var(--pt-line); border-radius:16px; background:#fff; padding:11px 11px 12px; margin:0 0 10px;
+  box-shadow:0 10px 24px -22px rgba(12,38,54,.55)}
+.pt-sos-card.loc{background:linear-gradient(180deg,#F7FCFB,#FFFFFF); border-color:#CFE9E5}
+.pt-sos-card.call{background:linear-gradient(180deg,#FFF9F8,#FFFFFF); border-color:#F3D6D1}
+.pt-sos-card.send{background:linear-gradient(180deg,#F8FBFC,#FFFFFF)}
+.pt-sos-card .pt-sos{margin:0 0 8px}
+.pt-sos-h{display:flex; flex-wrap:wrap; align-items:baseline; gap:4px 8px; margin:0 0 8px}
+.pt-sos-h b{font-size:13px; font-weight:900; color:var(--pt-navy); letter-spacing:-.02em}
+.pt-sos-h span{font-size:10.5px; font-weight:700; color:var(--pt-mut); line-height:1.35}
+.pt-sos-h.all{margin:2px 2px 7px}
+.pt-sos-consent{display:flex; align-items:flex-start; gap:8px; margin:0 0 9px; padding:9px 10px; border-radius:12px;
+  background:#F2F9F8; border:1px solid #D5ECE8; font-size:11px; font-weight:700; line-height:1.5; color:#2C4A48; cursor:pointer}
+.pt-sos-consent input{flex:none; width:18px; height:18px; margin:1px 0 0; accent-color:#0D9488}
+.pt-sos-consent a{color:var(--pt-teal-d); font-weight:800; text-decoration:underline}
+.pt-sos-hint{margin:0 0 9px; font-size:11.5px; font-weight:700; line-height:1.5; color:var(--pt-mut)}
+.pt-sos-status{display:flex; align-items:center; gap:7px; margin:0 0 9px; padding:10px 12px; border-radius:12px;
+  background:#EFF8F7; border:1px solid #CFE9E5; font-size:12px; font-weight:800; color:var(--pt-teal-d); line-height:1.4}
+.pt-sos-warn{margin:0 0 9px; padding:10px 12px; border-radius:12px; background:#FFF4F2; border:1px solid #F3CBC4}
+.pt-sos-warn b{display:block; font-size:12px; font-weight:900; color:#9E2F22; line-height:1.45}
+.pt-sos-warn p{margin:5px 0 0; font-size:11px; font-weight:700; line-height:1.55; color:#7C4A43; word-break:keep-all}
+.pt-sos-fix{margin:0 0 9px; padding:10px 11px; border-radius:13px; background:#fff; border:1.5px solid #CDE9E4}
+.pt-sos-place{font-size:13px; font-weight:900; color:var(--pt-navy); letter-spacing:-.02em; line-height:1.4; word-break:keep-all; overflow-wrap:anywhere}
+.pt-sos-place.mut{font-size:11.5px; font-weight:700; color:var(--pt-mut)}
+.pt-sos-gps{margin:5px 0 0; font-size:11px; font-weight:800; color:#355853; font-variant-numeric:tabular-nums; line-height:1.45; word-break:break-word}
+.pt-sos-gps .dot{color:#E0523F; font-size:9px; vertical-align:1px}
+.pt-sos-links{display:flex; flex-wrap:wrap; gap:6px; margin:8px 0 0}
+.pt-sos-links.er{margin-top:2px}
+.pt-sos-link{display:inline-flex; align-items:center; gap:4px; min-height:36px; padding:0 11px; border-radius:999px;
+  border:1px solid #D5E8E5; background:#F7FBFA; color:var(--pt-teal-d); font:800 11.5px/1 inherit; font-family:inherit;
+  cursor:pointer; text-decoration:none; white-space:nowrap}
+.pt-sos-link:active{transform:scale(.97)}
+.pt-sos-selrow{display:flex; align-items:center; gap:8px; margin:0 0 9px}
+.pt-sos-selrow label{flex:none; font-size:11px; font-weight:800; color:var(--pt-mut)}
+.pt-sos-selrow select{flex:1 1 auto; min-width:0; height:40px; padding:0 10px; border-radius:11px; border:1.5px solid #DCE9E7;
+  background:#fff; font-family:inherit; font-size:13px; font-weight:800; color:var(--pt-ink)}
+.pt-sos-big{display:flex; align-items:center; gap:10px; min-height:54px; padding:8px 12px; border-radius:13px;
+  background:#fff; border:1.5px solid #F0D6D1; text-decoration:none; color:inherit}
+.pt-sos-big:active{background:#FFF6F4}
+.pt-sos-big .em{flex:none; width:30px; height:30px; border-radius:10px; display:grid; place-items:center;
+  background:#FDECEA; font-size:15px}
+.pt-sos-big .tx{flex:1 1 auto; min-width:0; display:flex; flex-direction:column; gap:2px}
+.pt-sos-big .tx b{font-size:17px; font-weight:900; color:#B23425; letter-spacing:-.01em; line-height:1.1; font-variant-numeric:tabular-nums}
+.pt-sos-big .tx small{font-size:11px; font-weight:700; color:#3B5452; line-height:1.35; word-break:keep-all}
+.pt-sos-big .go{flex:none; color:#C9A9A3; font-size:20px; font-weight:800; line-height:1}
+.pt-in.sos{margin-bottom:7px}
+.pt-go.sos{background:linear-gradient(180deg,#E9634F,#C23A28); box-shadow:0 14px 28px -16px rgba(178,52,37,.9);
+  font-size:14px; padding:0 10px; margin:0}
+.pt-go.sos.dim{opacity:.75}
+.pt-go.sos:disabled{opacity:.6}
+.pt-sos-msg{margin:8px 0 0; padding:10px 12px; border-radius:12px; border:1px solid #CFE9E5; background:#F2FBF8}
+.pt-sos-msg b{display:block; font-size:12.5px; font-weight:900; color:#0A6B69; line-height:1.4}
+.pt-sos-msg span{display:block; margin-top:3px; font-size:11px; font-weight:800; color:#355853; font-variant-numeric:tabular-nums}
+.pt-sos-msg em{display:block; margin-top:4px; font-style:normal; font-size:11px; font-weight:700; color:var(--pt-mut); line-height:1.45}
+.pt-sos-msg.warn{background:#FFF9E9; border-color:#F0DDB4}
+.pt-sos-msg.warn b{color:#7A5A10}
+.pt-sos-msg.fail{background:#FFF4F2; border-color:#F3CBC4}
+.pt-sos-msg.fail b{color:#9E2F22}
+.pt-sos-acts{display:flex; flex-direction:column; gap:6px; margin:8px 0 0}
+.pt-sos-act{display:flex; align-items:center; justify-content:center; gap:5px; width:100%; min-height:44px; padding:0 11px;
+  border-radius:12px; border:1.5px solid #DCE9E7; background:#F7FBFA; color:var(--pt-teal-d);
+  font:800 12.5px/1.3 inherit; font-family:inherit; text-decoration:none; cursor:pointer; text-align:center}
+.pt-sos-act.sms{background:linear-gradient(180deg,#12A89B,#0B7F7C); border-color:#0A6B69; color:#fff}
+.pt-sos-act:active{transform:scale(.985)}
+html[dir="rtl"] .pt-sos-consent,html[dir="rtl"] .pt-sos-big,html[dir="rtl"] .pt-sos-selrow{flex-direction:row-reverse}
+html[dir="rtl"] .pt-sos-big .tx,html[dir="rtl"] .pt-sos-consent span{text-align:right}

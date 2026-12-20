@@ -1,6 +1,204 @@
 /* Hidden Local Times — sample articles (창간 준비호 샘플 콘텐츠) */
 window.HLT_ARTICLES = [
  {
+  "id": "yangyang-shanghai-parata",
+  "cat": "korea",
+  "featured": "hero",
+  "date": "2026-12-21T08:05:00+09:00",
+  "read": 8,
+  "byline": {
+   "ko": "취재·글 히든로컬타임즈 강원 취재팀 / 사진 자료사진",
+   "en": "Reporting by the Hidden Local Times Gangwon desk / Photos: file",
+   "ja": "取材・文 ヒドゥンローカルタイムズ江原取材班／写真＝資料",
+   "zh": "采访·文 隐藏本地时报江原采访组／照片＝资料"
+  },
+  "place": {
+   "ko": "강원 양양·속초",
+   "en": "Yangyang & Sokcho, Gangwon",
+   "ja": "江原・襄陽・束草",
+   "zh": "江原·襄阳·束草"
+  },
+  "title": {
+   "ko": "밤 11시 45분 양양발 상하이행 — 3년 7개월 만에 다시 열린 강원의 국제선",
+   "en": "23:45 from Yangyang to Shanghai: Gangwon's international runway reopens after three years and seven months",
+   "ja": "午後11時45分、襄陽発上海行き——3年7か月ぶりに開いた江原の国際線",
+   "zh": "晚上11点45分襄阳飞上海——江原国际航线时隔3年7个月重启"
+  },
+  "dek": {
+   "ko": "파라타항공이 21일부터 양양국제공항과 상하이 푸둥을 오가는 정기편을 주 2회 운항한다. 플라이강원이 기업회생에 들어간 2023년 5월 이후 끊겼던 양양공항 국제선 정기편이 3년 7개월 만에 다시 열렸다. 첫 출국편 예약률은 88%였다.",
+   "en": "From 21 December Parata Air flies twice a week between Yangyang International Airport and Shanghai Pudong. Scheduled international service at Yangyang, cut off in May 2023 when Fly Gangwon entered rehabilitation, has resumed after three years and seven months. The first outbound flight was 88 per cent booked.",
+   "ja": "パラタ航空は21日から、襄陽（ヤンヤン）国際空港と上海プドン空港を結ぶ定期便を週2便運航する。フライ江原が企業回生手続きに入った2023年5月以降止まっていた襄陽空港の国際線定期便が、3年7か月ぶりに再開する。初便の予約率は88%だった。",
+   "zh": "Parata航空从21日起每周两班往返襄阳国际机场与上海浦东机场。自2023年5月Fly江原进入企业重整以来中断的襄阳机场国际定期航线，时隔3年7个月重新开通。首班出境航班预订率达88%。"
+  },
+  "img": {
+   "src": "assets/img/yangyang.jpg",
+   "cap": {
+    "ko": "양양읍 전경. 강원 양양국제공항은 21일부터 파라타항공의 양양~상하이 푸둥 정기편을 다시 받는다. (자료사진)",
+    "en": "Yangyang town. From 21 December Yangyang International Airport in Gangwon again receives Parata Air's scheduled service to Shanghai Pudong. (File photo)",
+    "ja": "襄陽邑の全景。江原・襄陽国際空港は21日から、パラタ航空の襄陽～上海プドン定期便を再び受け入れる。（資料写真）",
+    "zh": "襄阳邑全景。江原襄阳国际机场从21日起再次迎来Parata航空的襄阳—上海浦东定期航班。（资料照片）"
+   }
+  },
+  "inline": {
+   "src": "assets/img/shanghai.jpg",
+   "cap": {
+    "ko": "상하이 황푸강변. 파라타항공은 21일부터 양양~상하이(푸둥) 노선을 주 2회 운항한다. (자료사진)",
+    "en": "The Huangpu riverfront in Shanghai. Parata Air now flies Yangyang–Shanghai (Pudong) twice a week. (File photo)",
+    "ja": "上海・黄浦江のほとり。パラタ航空は21日から襄陽～上海（プドン）線を週2便運航する。（資料写真）",
+    "zh": "上海黄浦江畔。Parata航空从21日起每周两班运营襄阳—上海（浦东）航线。（资料照片）"
+   }
+  },
+  "body": {
+   "ko": [
+    "강원 양양국제공항에서 21일 오후 11시 45분, 중국 상하이 푸둥국제공항으로 향하는 파라타항공의 첫 국제선 정기편이 이륙한다. 2023년 5월 이후 끊겨 있던 양양공항의 국제선 정기편이 3년 7개월 만에 다시 열린다. 국토교통부는 20일 파라타항공이 이날부터 양양~상하이(푸둥) 노선을 매주 월·금요일 주 2회 운항한다고 밝혔다. 174석 규모의 에어버스 A320-200 항공기가 투입된다.",
+    "시간표는 심야 중심이다. 양양을 떠나는 WE813편은 월·금요일 오후 11시 45분에 이륙해 다음 날 오전 2시 상하이 푸둥에 닿고, 양양으로 돌아오는 WE814편은 화·토요일 오전 3시 상하이를 출발해 오전 6시 15분 양양에 내린다. 파라타항공 공지 기준 운항 기간은 12월 21일부터 내년 2월 12일까지다. 뉴스1에 따르면 첫 출국편 예약률은 전날 오후 기준 88%로, 강원도가 내놓은 초기 탑승률 목표 70~80%를 웃돌았다. 강원도는 이날 오후 9시 30분 양양공항 여객터미널 2층에서 첫 출국 기념행사를 연다.",
+    "양양공항의 국제선 정기편은 2023년 5월 양양을 거점으로 운항하던 플라이강원이 기업회생절차에 들어가면서 멈췄다. 그동안은 계절성 부정기편에 기대는 수밖에 없었다. 뉴스1에 따르면 지난해 국제선 이용객은 94편에 1만1,752명, 올해는 7월 말까지 37편에 6,345명에 그쳤다. 지난해 국제선 도착 여객 5,909명은 코로나19 이전인 2019년의 34.7% 수준이었다. 지난해 9월 양양~제주 국내선으로 양양에 돌아온 파라타항공이 이번에는 국제선까지 맡는다.",
+    "국토교통부는 이번 취항을 위해 지방전용 운수권을 확보해 배분하고, 운항 편수가 적은 양양공항에서도 지상조업 서비스를 받을 수 있도록 한국공항공사가 업체와 위탁 계약을 맺게 했다. 국토부는 양양공항 국제선 정기편으로 설악산과 동해안, 스키장을 찾는 외국인 관광객이 늘어 지역 관광과 경제가 활성화되고 강원 지역 주민의 해외 이동 편의도 높아질 것으로 기대했다.",
+    "지방공항과 중국을 잇는 하늘길은 넓어지는 추세다. 이달 2일 부산~광저우와 부산~항저우 노선이, 3일에는 청주~샤먼 노선이 새로 문을 열었다. 내년 4~10월에는 부산~청두·하얼빈과 청주~황산 노선이 새로 개설되고 대구~상하이 노선도 늘어날 예정이다.",
+    "실용 정보: 양양~상하이 노선은 월·금요일 오후 11시 45분 양양 출발, 화·토요일 오전 6시 15분 양양 도착이다. 상하이 푸둥공항은 제2터미널을 쓰고 탑승수속은 출발 3시간 전부터 1시간 전까지 받는다. 심야 출발이므로 양양·속초·강릉 시내에서 공항까지 가는 막차와 택시 편을 미리 확인하고, 설악산·동해안·스키장 일정은 Korea Pass, 상하이와 중국 현지 일정은 World Pass에서 확인해 두면 좋다."
+   ],
+   "en": [
+    "At 23:45 on 21 December, Parata Air's first scheduled international flight leaves Yangyang International Airport in Gangwon for Shanghai Pudong. Scheduled international service at the airport, halted in May 2023, resumes after three years and seven months. The Ministry of Land, Infrastructure and Transport said on 20 December that Parata Air will fly Yangyang–Shanghai (Pudong) twice a week, on Mondays and Fridays, from that day, with a 174-seat Airbus A320-200.",
+    "The timetable leans on the night. WE813 leaves Yangyang at 23:45 on Mondays and Fridays and lands at Shanghai Pudong at 02:00 the next morning; WE814 leaves Shanghai at 03:00 on Tuesdays and Saturdays and arrives in Yangyang at 06:15. According to Parata Air's notice, the route runs from 21 December to 12 February next year. News1 reported that the first outbound flight was 88 per cent booked as of the previous afternoon, above the 70–80 per cent early target set by Gangwon Province. The province holds a departure ceremony on the second floor of the passenger terminal at 21:30 that evening.",
+    "Scheduled international flights at Yangyang stopped in May 2023 when Fly Gangwon, which was based there, entered corporate rehabilitation. Since then the airport depended on seasonal charter flights. News1 reported that last year 11,752 passengers took 94 international flights; through the end of July this year, 6,345 passengers took 37. Last year's 5,909 international arrivals were 34.7 per cent of the 2019 level before the pandemic. Parata Air, which returned to Yangyang with a domestic Yangyang–Jeju service in September last year, now takes on an international route as well.",
+    "To support the launch, the ministry secured and allocated regional-only traffic rights and had the Korea Airports Corporation sign a contract with a ground-handling company so that the small airport could receive ground services. The ministry expects the scheduled international flight to bring more foreign visitors to Seoraksan, the east coast and the ski resorts, reviving the local tourism economy and making travel abroad easier for residents of Gangwon.",
+    "Air links between regional airports and China are widening. Busan–Guangzhou and Busan–Hangzhou opened on 2 December and Cheongju–Xiamen on the 3rd. Between April and October next year, Busan–Chengdu, Busan–Harbin and Cheongju–Huangshan are to open and Daegu–Shanghai is to be increased.",
+    "Practical notes: the Yangyang–Shanghai flight leaves Yangyang at 23:45 on Mondays and Fridays and arrives back at Yangyang at 06:15 on Tuesdays and Saturdays. At Shanghai Pudong it uses Terminal 2, with check-in open from three hours to one hour before departure. Because the flight leaves late at night, check the last bus or taxi from Yangyang, Sokcho or Gangneung to the airport in advance. Itineraries for Seoraksan, the east coast and the ski resorts are on Korea Pass; routes and stays in Shanghai and China are on World Pass."
+   ],
+   "ja": [
+    "江原・襄陽（ヤンヤン）国際空港から21日午後11時45分、中国・上海プドン国際空港へ向かうパラタ航空の国際線定期便第1便が飛び立つ。2023年5月以降途絶えていた襄陽空港の国際線定期便が3年7か月ぶりに再開する。国土交通部は20日、パラタ航空が同日から襄陽～上海（プドン）線を毎週月・金曜の週2便運航すると発表した。174席のエアバスA320-200が投入される。",
+    "ダイヤは深夜中心だ。襄陽を発つWE813便は月・金曜の午後11時45分に出発し、翌日午前2時に上海プドンに到着。襄陽に戻るWE814便は火・土曜の午前3時に上海を出て、午前6時15分に襄陽に着く。パラタ航空のお知らせによると運航期間は12月21日から来年2月12日まで。ニュース1によれば、初便の予約率は前日午後時点で88%と、江原道が掲げた初期搭乗率目標の70～80%を上回った。道は同日午後9時30分、襄陽空港旅客ターミナル2階で初便記念行事を開く。",
+    "襄陽空港の国際線定期便は、2023年5月に襄陽を拠点としていたフライ江原が企業回生手続きに入ったことで止まった。その後は季節ごとの不定期便に頼るしかなかった。ニュース1によると、昨年の国際線利用者は94便・1万1752人、今年は7月末までで37便・6345人にとどまった。昨年の国際線到着客5909人は、新型コロナ前の2019年の34.7%の水準だ。昨年9月に襄陽～済州の国内線で襄陽に戻ったパラタ航空が、今回国際線も担う。",
+    "国土交通部は今回の就航に向け、地方専用の運航権を確保して配分し、便数の少ない襄陽空港でも地上業務を受けられるよう、韓国空港公社が委託契約を結ぶのを支援した。同部は、襄陽空港の国際線定期便によって雪岳山や東海岸、スキー場を訪れる外国人観光客が増え、地域観光と経済が活性化し、江原の住民の海外移動の利便性も高まると期待している。",
+    "地方空港と中国を結ぶ空路は広がる傾向にある。今月2日に釜山～広州と釜山～杭州が、3日には清州～アモイが新設された。来年4～10月には釜山～成都・ハルビンと清州～黄山が新たに開かれ、大邱～上海も増便される予定だ。",
+    "実用情報：襄陽～上海線は月・金曜の午後11時45分襄陽発、火・土曜の午前6時15分襄陽着。上海プドン空港は第2ターミナルで、チェックインは出発3時間前から1時間前まで。深夜出発なので、襄陽・束草・江陵の市街地から空港までの最終バスやタクシーを先に確認しておきたい。雪岳山・東海岸・スキー場の日程はKorea Pass、上海と中国国内の日程はWorld Passで確認できる。"
+   ],
+   "zh": [
+    "21日晚上11点45分，Parata航空首班国际定期航班从江原襄阳国际机场起飞，飞往中国上海浦东国际机场。自2023年5月后中断的襄阳机场国际定期航线时隔3年7个月重新开通。韩国国土交通部20日表示，Parata航空从当天起每周一、周五共两班运营襄阳—上海（浦东）航线，投入174座的空客A320-200客机。",
+    "时刻表以深夜为主。WE813航班周一、周五晚上11点45分从襄阳起飞，次日凌晨2点抵达上海浦东；回程WE814航班周二、周六凌晨3点离开上海，上午6点15分抵达襄阳。据Parata航空公告，运营期为12月21日至明年2月12日。据News1报道，首班出境航班截至前一天下午预订率为88%，高于江原道提出的初期上座率目标70~80%。江原道当晚9点30分在襄阳机场旅客航站楼二层举行首航纪念活动。",
+    "襄阳机场国际定期航线于2023年5月中断，当时以襄阳为基地的Fly江原进入企业重整程序。此后机场只能依靠季节性包机。据News1报道，去年国际航线共94班、1万1752人次，今年截至7月底仅37班、6345人次；去年国际到达旅客5909人，仅为疫情前2019年的34.7%。去年9月以襄阳—济州国内线重返襄阳的Parata航空，此次又接下了国际航线。",
+    "为支持此次开航，国土交通部确保并分配了地方专用航权，并协调韩国机场公社与地面服务公司签订委托合同，让航班量较少的襄阳机场也能获得地面服务。国土交通部期待襄阳机场国际定期航线能带来更多前往雪岳山、东海岸和滑雪场的外国游客，带动地方旅游与经济，同时便利江原居民的海外出行。",
+    "地方机场与中国的空中通道正在拓宽。本月2日新开釜山—广州、釜山—杭州航线，3日新开清州—厦门航线。明年4月至10月还将新开釜山—成都、釜山—哈尔滨和清州—黄山航线，大邱—上海航线也将增班。",
+    "实用信息：襄阳—上海航线周一、周五晚上11点45分从襄阳出发，周二、周六上午6点15分回到襄阳。上海浦东机场使用第2航站楼，值机时间为起飞前3小时至1小时。由于是深夜航班，请提前查好从襄阳、束草、江陵市区到机场的末班车和出租车。雪岳山、东海岸与滑雪场行程可在Korea Pass查看，上海及中国行程可在World Pass查看。"
+   ]
+  },
+  "pass": {
+   "city": {
+    "ko": "강원 양양·속초",
+    "en": "Yangyang & Sokcho, Gangwon",
+    "ja": "江原・襄陽・束草",
+    "zh": "江原·襄阳·束草"
+   },
+   "note": {
+    "ko": "설악산·동해안·스키장 일정은 Korea Pass, 양양~상하이 노선과 중국 현지 일정은 World Pass에서 확인하세요.",
+    "en": "Seoraksan, east coast and ski itineraries are on Korea Pass; the Yangyang–Shanghai route and China itineraries on World Pass.",
+    "ja": "雪岳山・東海岸・スキー場の日程はKorea Pass、襄陽～上海線と中国現地の日程はWorld Passで。",
+    "zh": "雪岳山、东海岸与滑雪场行程请查看Korea Pass；襄阳—上海航线与中国当地行程请查看World Pass。"
+   }
+  }
+ },
+ {
+  "id": "foreign-delivery-kculture",
+  "cat": "food",
+  "featured": "top",
+  "date": "2026-12-21T07:20:00+09:00",
+  "read": 7,
+  "byline": {
+   "ko": "취재·글 히든로컬타임즈 미식팀 / 사진 자료사진",
+   "en": "Reporting by the Hidden Local Times food desk / Photos: file",
+   "ja": "取材・文 ヒドゥンローカルタイムズ美食班／写真＝資料",
+   "zh": "采访·文 隐藏本地时报美食组／照片＝资料"
+  },
+  "place": {
+   "ko": "서울 명동·전국",
+   "en": "Myeongdong & across Korea",
+   "ja": "ソウル・明洞・全国",
+   "zh": "首尔·明洞·全国"
+  },
+  "title": {
+   "ko": "낮엔 관광지, 밤엔 숙소에서 치킨 — 외국인 '배달도 K컬처' 주문 200% 폭증",
+   "en": "Sights by day, fried chicken at the hotel by night: foreign visitors' delivery orders more than double",
+   "ja": "昼は観光地、夜は宿でチキン——外国人観光客の「出前もKカルチャー」注文が200%急増",
+   "zh": "白天逛景点，夜里在住处点炸鸡——外国游客“外卖也是K文化”订单暴增200%"
+  },
+  "dek": {
+   "ko": "배달의민족의 해외 결제 주문은 올해 1~11월 전년 동기보다 206%, 거래액은 192% 늘었다. 요기요도 해외 결제를 강화한 9월과 비교해 지난달 외국인 주문이 210% 늘었다. 낮에는 관광지를 돌고 저녁이나 심야에는 숙소에서 야식을 시키는 '배달 문화 체험'이 외국인의 한국 여행 코스로 자리 잡고 있다.",
+   "en": "Overseas-payment orders on Baemin rose 206 per cent in January–November from a year earlier, with transaction value up 192 per cent. Yogiyo's foreign orders were 210 per cent higher last month than in September, when it strengthened overseas payments. Touring by day and ordering late-night food to the hotel has become part of the Korean itinerary.",
+   "ja": "配達の民族（ペダルの民族）の海外決済注文は今年1～11月に前年同期比206%、取引額は192%増えた。ヨギヨも海外決済を強化した9月に比べ先月の外国人注文が210%増えた。昼は観光地を巡り、夜や深夜は宿で夜食を頼む「出前文化体験」が、外国人の韓国旅行コースになりつつある。",
+   "zh": "外卖平台“配送的民族”今年1至11月海外支付订单同比增长206%，交易额增长192%。Yogiyo在9月强化海外支付后，上月外国用户订单较9月增长210%。白天逛景点、夜里在住处点夜宵的“外卖文化体验”正成为外国游客的韩国行程。"
+  },
+  "img": {
+   "src": "assets/img/myeongdong.jpg",
+   "cap": {
+    "ko": "서울 명동 거리. 낮에는 관광지를 돌고 저녁이나 심야에는 숙소에서 치킨 등 야식을 주문하는 외국인 관광객이 늘고 있다. (자료사진)",
+    "en": "Myeongdong in Seoul. More foreign visitors tour sights by day and order late-night food such as chicken to their lodgings in the evening or after midnight. (File photo)",
+    "ja": "ソウル・明洞の街。昼は観光地を巡り、夕方や深夜には宿でチキンなどの夜食を注文する外国人観光客が増えている。（資料写真）",
+    "zh": "首尔明洞街头。白天逛景点、晚上或深夜在住处点炸鸡等夜宵的外国游客正在增多。（资料照片）"
+   }
+  },
+  "inline": {
+   "src": "assets/img/gwangjang.jpg",
+   "cap": {
+    "ko": "광장시장 먹자골목. 배민의 외국인 주문은 중식(276%)과 카페(222%), 패스트푸드(195%), 치킨(183%) 순으로 고르게 늘었다. (자료사진)",
+    "en": "The food alleys of Gwangjang Market. Baemin's foreign orders grew across categories: Chinese food (276 per cent), cafes (222), fast food (195) and chicken (183). (File photo)",
+    "ja": "広蔵市場の食べ物横丁。ペダルの民族の外国人注文は中華（276%）、カフェ（222%）、ファストフード（195%）、チキン（183%）の順に広く伸びた。（資料写真）",
+    "zh": "广藏市场美食街。配送的民族的外国用户订单在各品类普遍增长：中餐（276%）、咖啡（222%）、快餐（195%）、炸鸡（183%）。（资料照片）"
+   }
+  },
+  "body": {
+   "ko": [
+    "서울 명동의 밤, 낮 동안 관광지를 돌던 외국인 관광객이 숙소로 돌아간 뒤에도 배달 오토바이는 숙소 앞을 오간다. 저녁이나 자정이 지난 뒤 숙소에서 치킨과 중식, 카페 음료를 주문하는 외국인이 늘고 있다. 서울경제가 20일 유통업계를 인용해 보도한 대로, 배달의민족(배민)의 올해 1~11월 해외 결제 수단을 통한 주문 건수는 전년 동기 대비 206%, 거래액은 192% 증가했다.",
+    "요기요도 빠르게 늘고 있다. 요기요는 해외 결제 기능을 강화한 지난 9월과 비교해 지난달(11월) 외국인 주문 건수와 거래액이 각각 210%, 207% 급증했다. 주문이 특정 메뉴에 쏠리지 않고 여러 음식 카테고리에서 고르게 늘어난 것이 특징이다.",
+    "배민 집계에서 올해 1~11월 외국인 주문 건수 증가율이 가장 높은 카테고리는 중식으로 전년 동기 대비 276% 늘었다. 카페가 222%, 패스트푸드가 195%, 치킨이 183%로 뒤를 이었다. 연합뉴스가 16일 전한 결산 보도에서는 올해 상반기 해외 발행 신용카드와 글로벌 간편결제를 이용한 배민 주문 건수와 주문액이 작년 동기보다 각각 331%, 308% 증가했고, 주문 건수는 치킨이 가장 많았으며 야식 부문 주문 건수는 520% 늘었다.",
+    "이는 한국 음식만이 아니라 배달 문화 자체를 경험하려는 외국인 관광객이 늘어난 결과로 풀이된다. 낮에는 관광지를 둘러보고 저녁이나 심야 시간대에는 숙소에서 야식을 즐기는 방식이다. 유통업계 관계자는 “K드라마나 소셜네트워크서비스(SNS) 등을 통해 한국의 배달 문화가 알려지면서 배달 음식 주문 자체가 외국인 관광객에게 하나의 체험 콘텐츠로 자리 잡고 있다”며 “방한 외국인 관광객이 늘어날수록 관련 수요도 확대될 것”이라고 말했다.",
+    "수요는 더 커질 전망이다. 한국문화관광연구원은 최근 '국제관광 수요 전망'에서 올해 2,298만 명으로 추산되는 방한 외국인 관광객이 내년에는 16% 늘어난 2,669만 명에 달할 것으로 내다봤다. 서울경제 영문판에 따르면 올해 3분기 기준 방한 외국인 10명 중 8명은 일정을 스스로 짜는 개별여행객이었다. 지자체도 배달 문화를 관광 콘텐츠로 쓴다. 서울시는 올해 8월 '2026 한강 나이트+캠핑' 행사와 연계해 한 달 동안 여의도·뚝섬한강공원에서 외국인 관광객이 배달 문화를 체험하는 캠페인을 열었다.",
+    "배달 플랫폼들은 언어와 결제 장벽을 낮추며 외국인 고객을 잡고 있다. 배민은 해외 발행 신용카드와 위챗페이, 알리페이플러스 등 글로벌 간편결제를 지원하면서 영어·중국어·일본어 다국어 서비스를 제공한다. 쿠팡이츠는 앱의 영어 버전을 통해 음식 카테고리는 물론 입점 매장의 개별 메뉴까지 영어로 보여 준다. 요기요도 지난 9월 기존 한국어·영어에 일본어·중국어를 더하고 알리페이 등 해외 결제 수단을 도입하며 외국인 고객 확보전에 뛰어들었다.",
+    "실용 정보: 외국인 관광객이 배달 앱을 쓸 때는 먼저 앱 언어를 영어·중국어·일본어로 바꾸고 해외 발행 카드나 위챗페이·알리페이플러스로 결제 수단을 등록한다. 숙소 주소는 한글과 영문을 함께 적어 두고 호수까지 정확히 입력해야 한다. 심야에는 주문 가능한 매장이 줄어들 수 있으니 배달 예상 시간과 최소 주문 금액을 확인하는 것이 좋다. 배달로 즐기는 로컬 미식과 시장·골목 일정은 Korea Pass에서, 한국 여행 전체 일정은 World Pass에서 확인할 수 있다."
+   ],
+   "en": [
+    "On a Seoul night, delivery scooters keep pulling up outside the hotels. Foreign visitors who spent the day at the sights are ordering chicken, Chinese food and café drinks to their rooms in the evening or after midnight. As Seoul Economic Daily reported on 20 December, citing the retail industry, orders placed on Baedal Minjok (Baemin) through overseas payment methods rose 206 per cent in January–November from a year earlier, and their transaction value rose 192 per cent.",
+    "Yogiyo is growing fast as well. Compared with September, when it strengthened its overseas payment function, foreign order volume and transaction value last month (November) jumped 210 per cent and 207 per cent. The growth is spread across food categories rather than concentrated on one menu.",
+    "In Baemin's figures for January–November, the category with the fastest growth in foreign orders was Chinese food, up 276 per cent from a year earlier, followed by cafés at 222 per cent, fast food at 195 per cent and chicken at 183 per cent. A year-end report by Yonhap News on 16 December said that in the first half of this year Baemin orders paid with overseas-issued credit cards and global mobile payments rose 331 per cent in number and 308 per cent in value; chicken topped the order count, and late-night orders rose 520 per cent.",
+    "The trend is read as a sign that visitors want to experience not only Korean food but the delivery culture itself — touring by day and having late-night food brought to the hotel in the evening or after midnight. An industry official said that as Korea's delivery culture became known through K-dramas and social networks, ordering delivery food has itself become a piece of experiential content for foreign visitors, and the more visitors come, the more this demand will grow.",
+    "Demand is expected to grow further. In its recent Outlook on International Tourism Demand, the Korea Culture and Tourism Institute projected that foreign visitors, estimated at 22.98 million this year, will increase 16 per cent to 26.69 million next year. According to the English edition of Seoul Economic Daily, eight of every ten foreign visitors in the third quarter were independent travellers arranging their own itineraries. Local governments are using delivery culture as tourism content too: in August the Seoul Metropolitan Government ran a month-long campaign tied to the “2026 Hangang Night+Camping” event at Yeouido and Ttukseom Hangang Parks where foreign visitors could try delivery culture.",
+    "Delivery platforms are competing to win foreign customers by lowering language and payment barriers. Baemin supports overseas-issued credit cards and global mobile payments including WeChat Pay and Alipay+, with services in English, Chinese and Japanese. Coupang Eats shows food categories and individual menu items in English in the English version of its app. Yogiyo added Japanese and Chinese to Korean and English in September and introduced overseas payment methods such as Alipay.",
+    "Practical notes: foreign visitors using delivery apps should first switch the app language to English, Chinese or Japanese and register a payment method such as an overseas card, WeChat Pay or Alipay+. Write the hotel address in both Korean and English, down to the room number. Late at night fewer shops may be open, so check the estimated delivery time and any minimum order. Local food, market and alley itineraries that you can enjoy by delivery are on Korea Pass; the whole Korea trip is on World Pass."
+   ],
+   "ja": [
+    "ソウルの夜、宿へ向かう配達バイクが増える。昼のあいだ観光地を巡っていた外国人観光客が、夕方や日付が変わるころに宿でチキンや中華、カフェの飲み物を注文するのだ。ソウル経済が20日、流通業界の話として報じたとおり、配達の民族（ペダルの民族）の今年1～11月の海外決済手段による注文件数は前年同期比206%、取引額は192%増えた。",
+    "ヨギヨも急成長している。海外決済機能を強化した9月と比べ、先月（11月）の外国人注文件数と取引額はそれぞれ210%、207%急増した。注文は特定のメニューに偏らず、複数のカテゴリでまんべんなく伸びたのが特徴だ。",
+    "ペダルの民族の集計で、1～11月に外国人注文の伸び率が最も高かったカテゴリは中華で、前年同期比276%増。カフェが222%、ファストフードが195%、チキンが183%で続いた。聯合ニュースが16日に伝えた決算報道では、上半期の海外発行クレジットカードとグローバル簡易決済によるペダルの民族の注文件数と注文額は前年同期比でそれぞれ331%、308%増え、注文件数はチキンが最多、夜食部門の注文件数は520%増えた。",
+    "これは韓国料理だけでなく、配達文化そのものを体験したい外国人観光客が増えた結果とみられる。昼は観光地を巡り、夕方や深夜は宿で夜食を楽しむスタイルだ。流通業界の関係者は「KドラマやSNSなどを通じて韓国の配達文化が知られ、配達料理の注文そのものが外国人観光客にとって一つの体験コンテンツになっている」とし、「訪韓外国人が増えるほど関連需要も拡大するだろう」と語った。",
+    "需要はさらに広がる見通しだ。韓国文化観光研究院は最近の「国際観光需要展望」で、今年2298万人と推計される訪韓外国人観光客が来年は16%増の2669万人に達すると見通した。ソウル経済の英語版によれば、今年第3四半期時点で訪韓外国人の10人のうち8人が自ら日程を組む個人旅行客だった。自治体も配達文化を観光コンテンツに使う。ソウル市は今年8月、「2026漢江ナイト+キャンプ」行事と連携し、1か月間、汝矣島・トゥクソム漢江公園で外国人観光客が配達文化を体験するキャンペーンを開いた。",
+    "配達プラットフォームは言葉と決済の壁を下げて外国人客を取り込んでいる。ペダルの民族は海外発行クレジットカードとWeChatペイ、アリペイプラスなどのグローバル簡易決済に対応し、英語・中国語・日本語の多言語サービスを提供する。クーポンイーツはアプリの英語版で、料理カテゴリはもちろん加盟店の個別メニューまで英語で示す。ヨギヨも9月、従来の韓国語・英語に日本語・中国語を加え、アリペイなどの海外決済手段を導入した。",
+    "実用情報：外国人観光客が配達アプリを使うときは、まずアプリの言語を英語・中国語・日本語に切り替え、海外発行カードやWeChatペイ・アリペイプラスで支払い方法を登録する。宿の住所はハングルと英語を併記し、部屋番号まで正確に入れたい。深夜は注文できる店が減ることがあるので、配達予想時間と最低注文金額を確認するとよい。配達で楽しむローカル美食と市場・路地の日程はKorea Pass、韓国旅行全体の日程はWorld Passで確認できる。"
+   ],
+   "zh": [
+    "首尔入夜后，驶向住处的配送摩托车多了起来。白天逛景点的外国游客，会在傍晚或午夜之后在住处点炸鸡、中餐和咖啡饮品。正如《首尔经济》20日援引零售业界报道，配送的民族（Baemin）今年1至11月通过海外支付方式的订单量同比增长206%，交易额增长192%。",
+    "Yogiyo也在快速增长。与强化海外支付功能的9月相比，上月（11月）外国用户订单量和交易额分别激增210%和207%。订单并未集中在某一菜单，而是在多个餐饮品类普遍增长。",
+    "在配送的民族的统计中，今年1至11月外国用户订单增幅最高的品类是中餐，同比增长276%；咖啡为222%，快餐为195%，炸鸡为183%。韩联社16日的年终盘点报道称，今年上半年通过海外发行信用卡和全球移动支付下单的配送的民族订单量和订单额同比分别增长331%和308%，订单量以炸鸡最多，夜宵类订单量增长520%。",
+    "这被解读为外国游客不仅想尝韩国美食，也想体验外卖文化本身：白天逛景点，傍晚或深夜在住处享用夜宵。一位零售业界人士表示：“随着K剧和社交网络让韩国外卖文化为人所知，点外卖本身已成为外国游客的一种体验内容”，“来韩外国游客越多，相关需求也会越大”。",
+    "需求有望进一步扩大。韩国文化观光研究院在近期《国际观光需求展望》中预测，今年推算为2298万人次的访韩外国游客，明年将增长16%至2669万人次。据《首尔经济》英文版，今年第三季度访韩外国游客中每10人有8人是自行安排行程的散客。地方政府也把外卖文化当作旅游资源。首尔市今年8月结合“2026汉江Night+Camping”活动，在汝矣岛和纛岛汉江公园举办了为期一个月的外国游客外卖文化体验活动。",
+    "外卖平台正通过降低语言和支付门槛争取外国顾客。配送的民族支持海外发行信用卡及微信支付、Alipay+等全球移动支付，并提供英语、中文、日语等多语言服务。Coupang Eats通过英文版应用，连入驻商家的单品菜单也用英文显示。Yogiyo也在9月在原有韩语、英语之外增加日语和中文，并引入支付宝等海外支付方式。",
+    "实用信息：外国游客使用外卖App时，先把应用语言切换为英语、中文或日语，并绑定海外发行银行卡或微信支付、Alipay+等支付方式。住处地址最好同时写韩文和英文，并准确填到房间号。深夜营业的店铺可能减少，下单前请查看预计配送时间和最低起送金额。通过外卖体验的本地美食与市场、小巷行程可在Korea Pass查看，韩国整体行程可在World Pass查看。"
+   ]
+  },
+  "pass": {
+   "city": {
+    "ko": "서울 명동·전국",
+    "en": "Myeongdong & across Korea",
+    "ja": "ソウル・明洞・全国",
+    "zh": "首尔·明洞·全国"
+   },
+   "note": {
+    "ko": "배달로 즐기는 로컬 미식과 시장·골목 일정은 Korea Pass에서 확인하세요.",
+    "en": "Local food, market and alley itineraries to enjoy by delivery are on Korea Pass.",
+    "ja": "配達で楽しむローカル美食と市場・路地の日程はKorea Passで。",
+    "zh": "通过外卖体验的本地美食与市场、小巷行程，请在Korea Pass查看。"
+   }
+  }
+ },
+ {
   "id": "busan-4m-west-vision",
   "cat": "korea",
   "featured": "hero",

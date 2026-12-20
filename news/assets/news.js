@@ -107,10 +107,10 @@
     tickerTag: { ko: '현장', en: 'FIELD', ja: '現場', zh: '现场' },
     tickerNew: { ko: '오늘', en: 'TODAY', ja: '今日', zh: '今日' },
     tickerText: {
-      ko: '부산 외국인 관광객 400만 돌파·서부산 관광 비전 … 김해–하네다 등 겨울 하늘길도 열렸습니다',
-      en: 'Busan passes four million foreign visitors and turns west … new winter routes open from Gimhae and Incheon',
-      ja: '釜山の外国人観光客が400万人突破・西部観光ビジョン … 金海–羽田など冬の空路も開通',
-      zh: '釜山外国游客突破400万、西釜山观光愿景……金海—羽田等冬季航线开通'
+      ko: '양양공항 3년 7개월 만에 국제선 재개 … 외국인 관광객 “배달도 K컬처” 주문 200% 넘게 늘어',
+      en: 'Yangyang airport reopens international flights after three years and seven months … foreign visitors’ delivery orders more than double',
+      ja: '襄陽空港、3年7か月ぶりに国際線再開 … 外国人観光客の「出前もKカルチャー」注文が200%超増',
+      zh: '襄阳机场时隔3年7个月重启国际航线……外国游客“外卖也是K文化”订单增长超200%'
     }
   };
 

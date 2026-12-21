@@ -1499,3 +1499,75 @@ Object.assign(window.MM_I18N_DATA, {
   "he": "מוצרים לאזור יפורסמו בקרוב — פנו אלינו ונבנה אותם עבורכם."
  }
 });
+
+/* 🏢 기업 전용관 폴더 · ⛳ 골프 채널 「홈으로」 보강 — 2026-12-21 */
+(function (D, add) { for (var k in add) { D[k] = D[k] || {}; for (var l in add[k]) if (!D[k][l]) D[k][l] = add[k][l]; } })(window.MM_I18N_DATA, {
+ "기업 전용관": {
+  "en": "Corporate Lounge",
+  "zh": "企业专属馆",
+  "zh-TW": "企業專屬館",
+  "ja": "企業専用ラウンジ",
+  "ru": "Корпоративный раздел",
+  "es": "Sala Corporativa",
+  "vi": "Khu vực Doanh nghiệp",
+  "th": "ห้ององค์กร",
+  "id": "Ruang Korporat",
+  "fr": "Espace Entreprise",
+  "ar": "جناح الشركات",
+  "hi": "कॉर्पोरेट लाउंज",
+  "el": "Εταιρικό Σαλόνι",
+  "he": "מתחם ארגוני"
+ },
+ "전용관 열기": {
+  "en": "Open lounge",
+  "zh": "打开专属馆",
+  "zh-TW": "開啟專屬館",
+  "ja": "専用ラウンジを開く",
+  "ru": "Открыть раздел",
+  "es": "Abrir sala",
+  "vi": "Mở khu vực",
+  "th": "เปิดห้ององค์กร",
+  "id": "Buka ruang",
+  "fr": "Ouvrir l'espace",
+  "ar": "افتح الجناح",
+  "hi": "लाउंज खोलें",
+  "el": "Άνοιγμα σαλονιού",
+  "he": "פתיחת המתחם"
+ },
+ "기업 전용관 (B2E)": {
+  "en": "Corporate Lounge (B2E)",
+  "zh": "企业专属馆 (B2E)",
+  "zh-TW": "企業專屬館 (B2E)",
+  "ja": "企業専用ラウンジ (B2E)",
+  "ru": "Корпоративный раздел (B2E)",
+  "es": "Sala Corporativa (B2E)",
+  "vi": "Khu vực Doanh nghiệp (B2E)",
+  "th": "ห้ององค์กร (B2E)",
+  "id": "Ruang Korporat (B2E)",
+  "fr": "Espace Entreprise (B2E)",
+  "ar": "جناح الشركات (B2E)",
+  "hi": "कॉर्पोरेट लाउंज (B2E)",
+  "el": "Εταιρικό Σαλόνι (B2E)",
+  "he": "מתחם ארגוני (B2E)"
+ },
+ "출장 항공·호텔 · 기업 실시간 통역 · 접대 골프 · 월말 정산": {
+  "en": "Business flights & hotels · live interpreting · corporate golf · monthly settlement",
+  "zh": "出差机票·酒店 · 企业实时翻译 · 接待高尔夫 · 月末结算",
+  "zh-TW": "出差機票·飯店 · 企業即時翻譯 · 接待高爾夫 · 月末結算",
+  "ja": "出張航空券・ホテル · 企業リアルタイム通訳 · 接待ゴルフ · 月末精算",
+  "ru": "Командировки: авиабилеты·отели · устный перевод · деловой гольф · расчёт в конце месяца",
+  "es": "Vuelos y hoteles de negocios · interpretación en vivo · golf corporativo · liquidación mensual",
+  "vi": "Vé máy bay·khách sạn công tác · phiên dịch trực tiếp · golf tiếp khách · quyết toán cuối tháng",
+  "th": "ตั๋วเครื่องบิน·โรงแรมเพื่อธุรกิจ · ล่ามสดองค์กร · กอล์ฟรับรอง · ชำระบัญชีสิ้นเดือน",
+  "id": "Tiket pesawat·hotel bisnis · penerjemah langsung · golf korporat · penyelesaian akhir bulan",
+  "fr": "Vols·hôtels d'affaires · interprétation en direct · golf d'affaires · décompte mensuel",
+  "ar": "طيران·فنادق العمل · ترجمة فورية للشركات · جولف الشركات · تسوية نهاية الشهر",
+  "hi": "बिज़नेस फ्लाइट·होटल · लाइव दुभाषिया · कॉर्पोरेट गोल्फ · मासिक निपटान",
+  "el": "Επαγγελματικές πτήσεις·ξενοδοχεία · ζωντανή διερμηνεία · εταιρικό γκολφ · μηνιαίος διακανονισμός",
+  "he": "טיסות·מלונות עסקיים · תרגום חי · גולף עסקי · סליקה חודשית"
+ },
+ "홈으로": {
+  "el": "Αρχική",
+  "he": "בית"
+ }
+});

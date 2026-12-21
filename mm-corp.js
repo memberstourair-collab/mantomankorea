@@ -363,30 +363,71 @@
     + '@media (max-width:860px){.mmcorp .mmcorp-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.mmcorp .mmcorp-note{display:none}}'
     + '@media (max-width:560px){.mmcorp{padding:11px 0 10px}.mmcorp .mmcorp-id b{font-size:15px}.mmcorp .mmcorp-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.mmcorp .mmcorp-i{padding:9px 9px;gap:7px;border-radius:12px}.mmcorp .mmcorp-i .ic{flex-basis:28px;width:28px;height:28px;font-size:15px;border-radius:9px}.mmcorp .mmcorp-i .tx b{font-size:12.5px}.mmcorp .mmcorp-i .tx small{font-size:10px}.mmcorp .mmcorp-i .go{display:none}.mmcorp .mmcorp-admin{font-size:11px;padding:7px 10px}.cf-box .cf-two{grid-template-columns:1fr}}';
 
+  /* 🏢 기업 전용관 대시보드 시트 (2026-12-21 — 엠라이브처럼 폴더 하나로) */
+  var CSS3 = ''
+    + '.sheet .body.corp-sheet{padding:20px 18px 22px}'
+    + '.cs-hero{display:flex;align-items:center;gap:12px;margin:0 0 10px}'
+    + '.cs-hero-ic{flex:none;width:52px;height:52px;border-radius:16px;display:grid;place-items:center;font-size:26px;line-height:1;background:linear-gradient(160deg,#EAF7F5,#D5EFEA);border:1px solid #C9ECE7}'
+    + '.cs-kick{display:inline-flex;align-items:center;font-size:10.5px;font-weight:800;letter-spacing:.08em;color:#0D9488;background:#E9F8F5;border:1px solid #C9ECE7;border-radius:999px;padding:3px 9px}'
+    + '.cs-hero-tx h3{margin:6px 0 3px;font-size:19px;letter-spacing:-.03em;line-height:1.25;color:#0B2228;font-weight:800;word-break:keep-all}'
+    + '.cs-hero-tx h3 em{font-style:normal;color:#0D9488}'
+    + '.cs-hero-tx p{margin:0;font-size:12px;font-weight:700;color:#5d7078;line-height:1.5;word-break:keep-all}'
+    + '.cs-hero-tx p code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:11.5px;font-weight:800;color:#0B6B67;background:#F1FAF8;border:1px solid #BDE9E4;border-radius:6px;padding:1px 6px}'
+    + '.cs-sec-h{display:flex;align-items:baseline;gap:6px;margin:14px 0 7px;font-size:12.5px;font-weight:800;color:#0B2228;letter-spacing:-.02em}'
+    + '.cs-sec-h small{font-size:11px;font-weight:600;color:#6b7f7d}'
+    + '.cs-pol{display:flex;flex-wrap:wrap;gap:5px 6px}'
+    + '.cs-pol span{display:inline-flex;align-items:center;gap:4px;background:#F7FBFA;border:1px solid #CFE9E6;border-radius:999px;padding:4px 10px;font-size:11px;font-weight:800;color:#0B6B67;white-space:nowrap}'
+    + '.cs-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}'
+    + '.cs-tile{display:flex;align-items:center;gap:9px;width:100%;min-width:0;padding:11px 11px;border:1px solid #CFE9E6;border-radius:15px;background:#fff;color:inherit;font:inherit;text-align:left;cursor:pointer;box-shadow:0 6px 14px -12px rgba(10,120,116,.5);transition:transform .15s,border-color .15s,box-shadow .15s}'
+    + '.cs-tile:hover,.cs-tile:focus-visible{transform:translateY(-1px);border-color:#0D9488;box-shadow:0 12px 22px -16px rgba(10,120,116,.7)}'
+    + '.cs-tile .cs-ic{flex:0 0 34px;width:34px;height:34px;border-radius:11px;background:#EAF7F5;display:grid;place-items:center;font-size:18px;line-height:1}'
+    + '.cs-tile .cs-tx{min-width:0;display:flex;flex-direction:column;line-height:1.25}'
+    + '.cs-tile .cs-tx b{font-size:13px;font-weight:800;letter-spacing:-.03em;color:#0B2228;word-break:keep-all}'
+    + '.cs-tile .cs-tx small{font-size:10.5px;font-weight:600;color:#6b7f7d;margin-top:2px;word-break:keep-all;line-height:1.35}'
+    + '.cs-tile .cs-go{margin-left:auto;color:#0D9488;font-weight:800;font-size:15px;line-height:1}'
+    + '.cs-tile.golf{border-color:#D3E8C0;background:linear-gradient(180deg,#FCFFF7,#F1FAE8)}'
+    + '.cs-tile.golf .cs-ic{background:#E5F4D6}'
+    + '.cs-tile.golf .cs-go{color:#4E7A23}'
+    + '.cs-tile.sos{border-color:#F3D2C4;background:#FFF9F6}'
+    + '.cs-tile.sos .cs-ic{background:#FDECE4}'
+    + '.cs-tile.sos .cs-go{color:#C2502B}'
+    + '.cs-admin{margin:14px 0 0;padding:10px 12px;border:1px dashed #BDE9E4;border-radius:13px;background:#F7FCFB;font-size:11.5px;line-height:1.55;color:#4a5a66}'
+    + '.cs-admin code{font-family:ui-monospace,Menlo,Consolas,monospace;font-weight:800;color:#0B6B67}'
+    + '.cs-admin-acts{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin-top:6px}'
+    + '.cs-admin-acts button,.cs-admin-acts a{font:inherit;font-weight:800;color:#0B6B67;text-decoration:none;white-space:nowrap;background:none;border:0;padding:0;cursor:pointer}'
+    + '.cs-admin-acts button:hover,.cs-admin-acts a:hover{text-decoration:underline}'
+    + '.cs-foot{margin:12px 0 2px;font-size:11px;color:#6b7f7d;line-height:1.55;font-weight:600}'
+    + '@media (min-width:700px){.cs-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}'
+    + '@media (max-width:360px){.cs-grid{grid-template-columns:minmax(0,1fr)}}';
+
   function injectCss() {
     if (document.getElementById('mmCorpCss')) return;
     var st = document.createElement('style');
     st.id = 'mmCorpCss';
-    st.textContent = CSS + CSS2;
+    st.textContent = CSS + CSS2 + CSS3;
     (document.head || document.documentElement).appendChild(st);
   }
 
-  /* ------------------------------------------------------------ 기업 전용관 바 (빠른 메뉴 + 규정 요약) */
-  function buildBar() {
-    var cfg = CORP.cfg;
-    var ag = window.__MM_AGENCY__;
-    if (!cfg || !isCorp(ag)) return;
-    var main = document.querySelector('main');
-    if (!main) return;
-    injectCss();
-    try { document.documentElement.classList.add('mm-corp-on'); } catch (e) { }
-    var old = document.getElementById('mmCorpBar');
-    if (old) old.parentNode.removeChild(old);
+  /* ------------------------------------------------------------ 🏢 기업 전용관 폴더 · 대시보드 시트 (2026-12-21)
+     사용자 지시: 「기업전용관을 엠라이브처럼 하나의 폴더를 만들어줘」
+     · 메인(/) 에는 엠라이브(.mlv-bar)와 같은 「🏢 기업 전용관」 폴더 카드 하나만 보입니다(index.html #corpFolderBar).
+     · /corp/ 로 들어오면 그 카드를 기업용으로 바꾸고, 첫 화면을 덮던 6타일 바(#mmCorpBar) 대신
+       「🏢 기업 전용관」 대시보드 시트를 깔끔하게 열어 줍니다 — 6대 기능 · 출장 규정 · 월말 정산.
+     · 시트를 닫아도 메인 화면은 깨끗하고, 폴더 카드를 다시 누르면 대시보드가 열립니다. */
+  var CORP_TILES = [
+    { act: 'travel',   ic: '✈️', t: '항공 · 호텔 조회',      s: '실시간 항공·호텔 · 출장 규정·한도 확인' },
+    { act: 'interp',   ic: '🗣️', t: '기업 실시간 통역관',    s: 'QR 동시 통역방 · 회의록 내보내기' },
+    { act: 'quote',    ic: '📋', t: '국내 · 해외 맞춤 견적',  s: '출장 · 워크숍 · 바이어 의전 견적' },
+    { act: 'products', ic: '🧳', t: '전체 상품 고르기',      s: '국내·해외 상품 → 기업 코드 신청' },
+    { act: 'golf',     ic: '⛳', t: '기업 골프 · 접대 라운딩', s: '접대 · 임원 라운딩 · 사내 대회', cls: 'golf' },
+    { act: 'sos',      ic: '🆘', t: '24시간 SOS',            s: '현지 경찰 · 구급 · 대사관', cls: 'sos', actAttr: 'data-act="sos-out"' }
+  ];
 
-    var name = cfg.company_name;
-    var legal = name;
+  function corpSheetHTML() {
+    var cfg = CORP.cfg; if (!cfg) return '';
+    var ag = window.__MM_AGENCY__;
     var code = cfg.corp_code;
-    var pol = cfg.policy;
+    var pol = cfg.policy || normPolicy({});
     var adminUrl = (ag && ag.corp && ag.corp.adminUrl) || 'https://memberstourkorea.com/#corp';
     var cabinTxt = (pol.cabins || ['economy']).map(function (c) { return CABIN_KO[c] || c; }).join('·');
     var polChips = ''
@@ -395,81 +436,122 @@
       + (pol.approvalThreshold ? '<span>🧾 ' + won(pol.approvalThreshold) + '원 초과 시 팀장 승인</span>' : '')
       + '<span>💳 법인 후불 · 복지포인트 ' + esc(pol.welfarePct) + '%</span>'
       + '<span>📅 매월 ' + esc(pol.settleDay) + '일 월말 통합 정산</span>';
-
-    var sec = document.createElement('section');
-    sec.id = 'mmCorpBar';
-    sec.className = 'mmcorp';
-    sec.setAttribute('aria-label', name + ' 임직원 전용 빠른 메뉴');
-    sec.innerHTML =
-      '<div class="wrap">' +
-        '<div class="mmcorp-head">' +
-          '<div class="mmcorp-id">' +
-            '<span class="mmcorp-bdg">🏢 기업 전용</span>' +
-            '<b>' + esc(name) + ' <em>임직원 전용관</em></b>' +
-            '<span class="mmcorp-code">기업 코드 <code>' + esc(code) + '</code></span>' +
+    var tiles = CORP_TILES.map(function (x) {
+      var attr = x.actAttr ? x.actAttr : ('data-corp-act="' + x.act + '"');
+      return '<button type="button" class="cs-tile' + (x.cls ? ' ' + x.cls : '') + '" ' + attr + '>' +
+        '<span class="cs-ic" aria-hidden="true">' + x.ic + '</span>' +
+        '<span class="cs-tx"><b>' + esc(x.t) + '</b><small>' + esc(x.s) + '</small></span>' +
+        '<span class="cs-go" aria-hidden="true">›</span></button>';
+    }).join('');
+    return '<button class="close" data-act="close-sheet" aria-label="닫기">✕</button>' +
+      '<div class="body corp-sheet">' +
+        '<div class="cs-hero">' +
+          '<span class="cs-hero-ic" aria-hidden="true">🏢</span>' +
+          '<div class="cs-hero-tx">' +
+            '<span class="cs-kick">기업 전용관 · B2E CORPORATE</span>' +
+            '<h3>' + esc(cfg.company_name) + ' <em>임직원 전용관</em></h3>' +
+            '<p>기업 코드 <code>' + esc(code) + '</code> — 출장·복지 여행을 한 곳에서</p>' +
           '</div>' +
-          '<span class="mmcorp-note">출장 · 복지 여행을 한 곳에서 — 별도 가입 없이 바로 이용</span>' +
         '</div>' +
-        '<div class="mmcorp-pol" aria-label="우리 회사 출장 규정">' + polChips + '</div>' +
-        '<div class="mmcorp-grid">' +
-          '<button type="button" class="mmcorp-i" data-corp-act="travel"><span class="ic" aria-hidden="true">✈️</span><span class="tx"><b>항공 · 호텔 조회</b><small>실시간 항공·호텔 · 규정·한도 확인</small></span><span class="go" aria-hidden="true">›</span></button>' +
-          '<button type="button" class="mmcorp-i" data-corp-act="interp"><span class="ic" aria-hidden="true">🗣️</span><span class="tx"><b>기업 실시간 통역관</b><small>QR 통역방 · 회의록 내보내기</small></span><span class="go" aria-hidden="true">›</span></button>' +
-          '<button type="button" class="mmcorp-i" data-corp-act="quote"><span class="ic" aria-hidden="true">📋</span><span class="tx"><b>국내 · 해외 맞춤 견적</b><small>출장·워크숍·바이어 의전 견적</small></span><span class="go" aria-hidden="true">›</span></button>' +
-          '<button type="button" class="mmcorp-i" data-corp-act="products"><span class="ic" aria-hidden="true">🧳</span><span class="tx"><b>전체 상품 고르기</b><small>국내·해외 상품 → 기업 코드 신청</small></span><span class="go" aria-hidden="true">›</span></button>' +
-          '<button type="button" class="mmcorp-i mmcorp-golf" data-corp-act="golf"><span class="ic" aria-hidden="true">⛳</span><span class="tx"><b>기업 골프 · 접대 라운딩</b><small>접대 · 임원 라운딩 · 사내 대회</small></span><span class="go" aria-hidden="true">›</span></button>' +
-          '<button type="button" class="mmcorp-i mmcorp-sos" data-act="sos-out"><span class="ic" aria-hidden="true">🆘</span><span class="tx"><b>24시간 SOS</b><small>현지 경찰 · 구급 · 대사관</small></span><span class="go" aria-hidden="true">›</span></button>' +
-        '</div>' +
-        '<div class="mmcorp-admin">' +
-          '<span>📊 <b>기업 관리자</b> — <code>' + esc(code) + '</code> 코드로 접수된 예약·문의는 멤버스투어 <b>기업 전용관(B2E)</b> 승인 큐 · 월말 통합 정산에 자동으로 모입니다.</span>' +
-          '<span class="mmcorp-acts">' +
+        '<div class="cs-sec-h">📌 우리 회사 출장 규정</div>' +
+        '<div class="cs-pol">' + polChips + '</div>' +
+        '<div class="cs-sec-h">🧭 기업 전용관 메뉴 <small>누르면 바로 열립니다</small></div>' +
+        '<div class="cs-grid">' + tiles + '</div>' +
+        '<div class="cs-admin">' +
+          '<div>📊 <b>월말 통합 정산</b> — <code>' + esc(code) + '</code> 코드로 접수된 예약·문의는 멤버스투어 <b>기업 전용관(B2E)</b> 승인 큐 · 매월 ' + esc(pol.settleDay) + '일 월말 통합 정산에 자동으로 모입니다.</div>' +
+          '<div class="cs-admin-acts">' +
             '<button type="button" data-corp-act="login">🔐 기업 로그인</button>' +
             (CORP.source !== 'agency' ? '<button type="button" data-corp-act="logout">↩ 기본 기업관으로</button>' : '') +
             '<a href="' + esc(adminUrl) + '" target="_blank" rel="noopener">기업 정산 리포트 열기 ↗</a>' +
-          '</span>' +
+          '</div>' +
         '</div>' +
+        '<p class="cs-foot">💡 이 전용관은 <b>' + esc(cfg.company_name) + '</b> 임직원만을 위한 페이지입니다 · 다른 회사는 <b>기업 로그인</b>에서 기업 코드로 입장하세요.</p>' +
       '</div>';
-    main.insertBefore(sec, main.firstChild);
-    CORP.bar = sec;
+  }
+
+  function openCorpSheet() {
+    if (!CORP.cfg) return;
+    if (typeof window.showSheet !== 'function') return;
+    window.showSheet(corpSheetHTML());
+  }
+
+  function buildBar() {
+    var cfg = CORP.cfg;
+    var ag = window.__MM_AGENCY__;
+    if (!cfg || !isCorp(ag)) return;
+    var main = document.querySelector('main');
+    if (!main) return;
+    injectCss();
+    try { document.documentElement.classList.add('mm-corp-on'); } catch (e) { }
+    /* 예전의 6타일 상단 바는 더 이상 쓰지 않는다 */
+    var old = document.getElementById('mmCorpBar');
+    if (old && old.parentNode) old.parentNode.removeChild(old);
+
+    /* 엠라이브처럼 「🏢 기업 전용관」 폴더 하나 — index.html 의 #corpFolderBar 를 기업용으로 */
+    var wrap = document.getElementById('corpBarWrap');
+    var bar = document.getElementById('corpFolderBar');
+    if (!wrap) {
+      wrap = document.createElement('div');
+      wrap.className = 'mlv-bar-wrap'; wrap.id = 'corpBarWrap';
+      var anchor = document.getElementById('mliveBarWrap') || document.getElementById('spotBarWrap');
+      var host = (anchor && anchor.parentNode) ? anchor.parentNode : (document.querySelector('#channels .wrap') || main);
+      if (anchor && anchor.nextSibling) host.insertBefore(wrap, anchor.nextSibling); else host.appendChild(wrap);
+    }
+    if (!bar) {
+      bar = document.createElement('a');
+      bar.className = 'mlv-bar corp-bar'; bar.id = 'corpFolderBar';
+      wrap.appendChild(bar);
+    }
+    bar.setAttribute('href', location.pathname + location.search);
+    bar.setAttribute('aria-label', '🏢 ' + cfg.company_name + ' 기업 전용관 — 출장 항공·호텔 · 기업 실시간 통역 · 접대 골프 · 월말 정산 열기');
+    bar.innerHTML =
+      '<span class="mlv-bar-ic" aria-hidden="true">🏢</span>' +
+      '<span class="mlv-bar-tx"><b>기업 전용관 · ' + esc(cfg.company_name) + '</b>' +
+      '<small>출장 항공·호텔 · 기업 실시간 통역 · 접대 골프 · 월말 정산</small></span>' +
+      '<span class="mlv-bar-go">전용관 열기</span>';
+    if (!bar.__corpBound) {
+      bar.__corpBound = true;
+      bar.addEventListener('click', function (e) { e.preventDefault(); openCorpSheet(); });
+    }
+    CORP.bar = bar;
+
     var oldT = document.getElementById('corpTravel');
     if (oldT && oldT.parentNode) oldT.parentNode.removeChild(oldT);
     if (TR.open) travelEnsure();
 
-    if (sec.querySelector('[data-corp-act="group"]')) {
-      sec.querySelector('[data-corp-act="group"]').addEventListener('click', function (e) {
-        e.preventDefault();
-        if (typeof window.openGroupInquiry === 'function') {
-          window.openGroupInquiry({ label: '기업 출장 · 복지' });
-          setTimeout(function () {
-            try {
-              var t = document.getElementById('gaiType');
-              if (t && !t.value) { t.value = 'corporate'; t.dispatchEvent(new Event('change', { bubbles: true })); }
-              var m = document.getElementById('gaiMsg');
-              if (m && !m.value) m.value = legal + ' 임직원 출장·복지 여행 문의입니다.';
-            } catch (err) { }
-          }, 80);
-        } else {
-          var tmp = document.createElement('button');
-          tmp.type = 'button'; tmp.setAttribute('data-act', 'group-inquiry'); tmp.setAttribute('data-gq-label', '기업 출장 · 복지');
-          tmp.style.display = 'none'; document.body.appendChild(tmp); tmp.click(); tmp.remove();
-        }
-      });
+    bindCorpActs();
+
+    /* 로그인 등으로 설정이 바뀌면 열려 있는 전용관 대시보드도 새 설정으로 다시 그린다 */
+    var panel = document.getElementById('panel');
+    if (panel && panel.querySelector('.corp-sheet') && typeof window.showSheet === 'function') {
+      try { window.showSheet(corpSheetHTML()); } catch (e) { }
     }
-    sec.addEventListener('click', function (e) {
+    try { window.dispatchEvent(new CustomEvent('mm:corp', { detail: { agency: ag, config: cfg } })); } catch (e) { }
+    try { hookHashLinks(bar); } catch (e) { }
+  }
+
+  /* 전용관 대시보드(시트)의 6대 기능 · 기업 로그인 — 문서 수준 한 번만 바인딩 */
+  function bindCorpActs() {
+    if (window.__MM_CORP_ACT_BOUND__) return;
+    window.__MM_CORP_ACT_BOUND__ = true;
+    document.addEventListener('click', function (e) {
       var b = e.target && e.target.closest ? e.target.closest('[data-corp-act]') : null;
-      if (!b) return;
+      if (!b || !CORP.cfg) return;
       var a = b.getAttribute('data-corp-act');
       if (a === 'login') { e.preventDefault(); loginSheet(); }
       else if (a === 'logout') { e.preventDefault(); logoutCorp(); }
-      else if (a === 'travel') { e.preventDefault(); travelShow('flight'); }
+      else if (a === 'travel') {
+        e.preventDefault();
+        if (typeof window.closeSheet === 'function') window.closeSheet();
+        travelShow('flight');
+      }
       else if (a === 'interp') { e.preventDefault(); interpSheet(); }
       else if (a === 'quote') { e.preventDefault(); quoteSheet(); }
       else if (a === 'products') { e.preventDefault(); productsSheet(); }
       else if (a === 'golf') { e.preventDefault(); golfSheet(); }
-      else if (a === 'hotels') { /* 해시 링크 — 아래 공통 처리 */ }
     }, true);
-    hookHashLinks(sec);
-    try { window.dispatchEvent(new CustomEvent('mm:corp', { detail: { agency: ag, config: cfg } })); } catch (e) { }
   }
+
 
   function hookHashLinks(sec) {
     if (!window.__MM_CORP_HASH__) {
@@ -788,6 +870,8 @@
     applyCorp(cfg, { source: row.auth_ok != null || row.email_ok != null ? 'db' : 'session' });
     if (typeof window.closeSheet === 'function') window.closeSheet();
     try { if (typeof window.toast === 'function') window.toast('🏢 ' + cfg.company_name + ' 임직원 전용관으로 입장했습니다'); } catch (e) { }
+    /* 우리 회사 전용관 대시보드를 바로 띄운다 */
+    setTimeout(function () { try { openCorpSheet(); } catch (e2) { } }, 160);
   }
   function logoutCorp() {
     writeJson(LS_SESSION, null);
@@ -992,14 +1076,13 @@
     var old = document.getElementById('corpTravel');
     if (old && old.parentNode) old.parentNode.removeChild(old);
     var main = document.querySelector('main');
-    var bar = document.getElementById('mmCorpBar');
     if (!main) return null;
     var sec = document.createElement('section');
     sec.id = 'corpTravel';
     sec.className = 'cftravel';
     sec.setAttribute('aria-label', CORP.cfg.company_name + ' 출장 항공 · 호텔 조회');
     sec.innerHTML = travelShellHTML();
-    if (bar && bar.nextSibling) main.insertBefore(sec, bar.nextSibling); else main.insertBefore(sec, main.firstChild);
+    main.insertBefore(sec, main.firstChild);
     bindTravel(sec);
     paintTravel();
     return sec;
@@ -1517,6 +1600,18 @@
     }
     setTimeout(function () { try { decorate(); } catch (e) { } }, 600);
     setTimeout(function () { try { decorate(); } catch (e) { } }, 2000);
+
+    /* /corp/ 로 들어오면 「🏢 기업 전용관」 대시보드 시트를 깔끔하게 열어 준다 (2026-12-21)
+       — 다른 해시(#hotels · #products …)로 바로 들어온 경우나 ?corp=0 이면 열지 않는다 */
+    setTimeout(function () {
+      if (!CORP.cfg) return;
+      var h = String(location.hash || '').toLowerCase();
+      if (h && h !== '#corp' && h !== '#corp-room') return;
+      if (qs('corp') === '0') return;
+      var sh = document.getElementById('sheet');
+      if (sh && sh.classList.contains('open')) return;
+      openCorpSheet();
+    }, 420);
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
@@ -1530,6 +1625,6 @@
     source: function () { return CORP.source; }, state: CORP,
     /* 2026-12-21 — 기업 전용관 확장 */
     interp: interpSheet, openRoom: openCorpRoom, quote: quoteSheet, products: productsSheet, golf: golfSheet,
-    travel: travelShow, travelState: TR
+    travel: travelShow, travelState: TR, dashboard: openCorpSheet, sheetHTML: corpSheetHTML
   };
 })();

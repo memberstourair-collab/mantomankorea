@@ -5,6 +5,9 @@
   https://mantomankorea.com/rights.html
 
   ⛳ 골프 · 🏌️ 파크골프 채널 (2026-12-21)
+  · 채널은 자체 화면 라우트(html.gft-on · #golf / #parkgolf)로 연다 — 메인 첫 화면(히어로 · 여행 폴더)에는
+    상품 카드가 펼쳐지지 않고, 폴더(테마 채널 · ☰ 메뉴)를 눌렀을 때만 이 화면으로 바뀐다.
+    화면 좌상단 「← 홈으로」([data-golf-back])로 메인으로 돌아간다.
   · 맨투맨코리아 main 의 #golf 섹션(.sec.mm-extra)을 그립니다 — 채널 탭(⛳ 골프 / 🏌️ 파크골프)과
     범위 탭(전체 · 🇰🇷 국내 / 🌏 해외)으로 나눠 카탈로그(MM_GOLF_DATA)를 카드로 보여 줍니다.
   · 카드: 사진 · 배지 · 지역 · 상품명 · 대표 스펙 해시태그 · 1인 기준 요금 · [상세 보기] · [견적 요청]
@@ -196,20 +199,27 @@
     G.scope = (opt.scope === 'dom' || opt.scope === 'ovs') ? opt.scope : 'all';
     var sec = document.getElementById('golf');
     if (!sec) return null;
-    /* 채널 화면에서는 일반 상품 목록(#products)을 접어 한 화면으로 봅니다 */
+    /* 2026-12-21 — 채널은 메인 위에 펼쳐지는 상품 목록이 아니라 자체 화면(html.gft-on)이다.
+       메인 첫 화면(히어로 · 여행 폴더)은 그대로 두고, 폴더를 눌렀을 때만 이 화면으로 바뀐다. */
     try {
       if (typeof window.setScope === 'function' && window.state && window.state.scope !== 'home') {
         window.setScope('home');
       }
     } catch (e) { }
-    sec.classList.add('mm-force-show');
+    document.documentElement.classList.add('gft-on');
     G.open = true;
     paint();
-    try { history.replaceState(null, '', location.pathname + location.search + '#golf'); } catch (e) { }
-    setTimeout(function () {
-      try { sec.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e2) { try { sec.scrollIntoView(); } catch (e3) { } }
-    }, 50);
+    try { history.replaceState(null, '', location.pathname + location.search + (G.ch === 'parkgolf' ? '#parkgolf' : '#golf')); } catch (e) { }
+    try { window.scrollTo({ top: 0, behavior: 'auto' }); } catch (e2) { }
     return sec;
+  }
+  function close() {
+    var on = document.documentElement.classList.contains('gft-on');
+    document.documentElement.classList.remove('gft-on');
+    G.open = false;
+    if (on) {
+      try { history.replaceState(null, '', location.pathname + location.search); } catch (e) { }
+    }
   }
 
   /* ---------------------------------------------------------------- 견적 프리필 */
@@ -298,6 +308,12 @@
     var t = e.target;
     if (!t || !t.closest) return;
     var el;
+    if ((el = t.closest('[data-golf-back]'))) {
+      e.preventDefault();
+      close();
+      try { window.scrollTo({ top: 0, behavior: 'auto' }); } catch (err) { }
+      return;
+    }
     if ((el = t.closest('[data-golf-open]'))) {
       e.preventDefault();
       open(el.getAttribute('data-golf-open') || 'golf');
@@ -308,6 +324,7 @@
       G.ch = el.getAttribute('data-golf-ch') === 'parkgolf' ? 'parkgolf' : 'golf';
       G.scope = 'all';
       paint();
+      try { if (G.open) history.replaceState(null, '', location.pathname + location.search + (G.ch === 'parkgolf' ? '#parkgolf' : '#golf')); } catch (e2) { }
       return;
     }
     if ((el = t.closest('[data-golf-scope]'))) {
@@ -365,14 +382,16 @@
     window.addEventListener('hashchange', function () {
       var h2 = String(location.hash || '').toLowerCase();
       if (h2 === '#golf' || h2 === '#parkgolf') open(h2 === '#parkgolf' ? 'parkgolf' : 'golf');
+      else if (G.open) close();   /* 다른 해시(#hotels · #products · #living …)로 이동하면 채널 화면을 닫는다 */
     });
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
   else boot();
 
   window.MM_GOLF = {
-    v: '20261221a',
+    v: '20261221b',
     open: open,
+    close: close,
     paint: paint,
     quote: quote,
     isGolf: isGolf,

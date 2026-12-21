@@ -14,7 +14,7 @@
 */
 (function () {
   'use strict';
-  if (window.PPTOOLS && window.PPTOOLS.v === '20261221a') return;
+  if (window.PPTOOLS && window.PPTOOLS.v === '20261221b') return;
 
   var D = window.PP_TOOLS_DATA;
   if (!D) return;
@@ -317,6 +317,12 @@
       '<button type="button" class="pt-x" data-pt-close aria-label="' + esc(t('tr.close')) + '">✕</button>' +
       '</div>' +
       '<div class="pt-body">' +
+      /* 2026-12-21 — 📱 QR 실시간 동시 통역방 (interpreter.html) */
+      '<div class="pt-live">' +
+        '<div class="pt-live-ic" aria-hidden="true">📱</div>' +
+        '<div class="pt-live-tx"><b>' + esc(t('tr.live.title')) + '</b><small>' + esc(t('tr.live.sub')) + '</small></div>' +
+        '<button type="button" class="pt-live-go" data-pt-qrroom>' + esc(t('tr.live.go')) + '</button>' +
+      '</div>' +
       '<div class="pt-lab">' + esc(t('tr.mine')) + '</div>' +
       '<div class="pt-langs" role="group" aria-label="' + esc(t('tr.mine')) + '">' + langs + '</div>' +
       faceHTML() +
@@ -1576,6 +1582,35 @@
     paintDockLabels();
     paint();
   }
+
+  /* ---------------------------------------------- 📱 QR 실시간 동시 통역방 열기
+     2026-12-21 — 방 코드(MT-XXXX) · 호스트 키를 만들어 interpreter.html(호스트 화면)로 이동합니다.
+     · 같은 기기에서 6시간 안에 다시 열면 그 방을 그대로 이어서 엽니다(인쇄해 둔 QR 유지).
+     · 새 방은 interpreter.html 의 「♻️ 새 방」 버튼이나 6시간 뒤 자동 생성. */
+  var LIVE_ROOM_KEY = 'mm_interp_room_v1';
+  function liveRoomCode() {
+    var s = 'ABCDEFGHJKMNPQRSTUVWXYZ23456789', r = '';
+    for (var i = 0; i < 4; i++) r += s.charAt(Math.floor(Math.random() * s.length));
+    return 'MT-' + r;
+  }
+  function liveRoomKey() {
+    var s = 'abcdef0123456789', r = '';
+    for (var i = 0; i < 16; i++) r += s.charAt(Math.floor(Math.random() * s.length));
+    return r;
+  }
+  function openQrRoom() {
+    var saved = null;
+    try { saved = JSON.parse(localStorage.getItem(LIVE_ROOM_KEY) || 'null'); } catch (e) { saved = null; }
+    var now = Date.now();
+    var room = saved;
+    if (!room || !/^MT-[A-Z0-9]{4}$/.test(room.code || '') || !room.key || (now - (room.at || 0)) > 6 * 3600 * 1000) {
+      var defLang = D.LANGS.indexOf(S.lang) >= 0 ? S.lang : 'ko';
+      room = { code: liveRoomCode(), key: liveRoomKey(), hl: defLang, at: now };
+      try { localStorage.setItem(LIVE_ROOM_KEY, JSON.stringify(room)); } catch (e) { }
+    }
+    var hl = D.LANGS.indexOf(room.hl) >= 0 ? room.hl : (D.LANGS.indexOf(S.lang) >= 0 ? S.lang : 'ko');
+    location.href = '/interpreter.html?room=' + encodeURIComponent(room.code) + '&host=' + encodeURIComponent(room.key) + '&hl=' + encodeURIComponent(hl);
+  }
   function openPlanner(opt) {
     ensureShell();
     S.lang = siteLang();
@@ -1630,11 +1665,12 @@
 
   /* --------------------------------------------------------------- 이벤트 */
   function onDoc(e) {
-    var el = e.target && e.target.closest ? e.target.closest('[data-pt-close],[data-pt-lang],[data-pt-cat],[data-pt-speak],[data-pt-big],[data-pt-full-close],[data-pt-mode],[data-pt-dest],[data-pt-dur],[data-pt-style],[data-pt-pax],[data-pt-build],[data-pt-addp],[data-pt-pl-addall],[data-pt-pl-talk],[data-pt-pl-copy],[data-pt-pl-again],[data-pt-card],[data-pt-ask],[data-pt-qt-area],[data-pt-qt-os],[data-pt-qt-dur],[data-pt-qt-pax],[data-pt-qt-doc],[data-pt-qt-print],[data-pt-qt-copy],[data-pt-qt-send],[data-pt-sos-mode],[data-pt-sos-copy],[data-pt-sos-locate],[data-pt-sos-send],[data-pt-sos-copymsg]') : null;
+    var el = e.target && e.target.closest ? e.target.closest('[data-pt-close],[data-pt-lang],[data-pt-cat],[data-pt-speak],[data-pt-big],[data-pt-full-close],[data-pt-mode],[data-pt-dest],[data-pt-dur],[data-pt-style],[data-pt-pax],[data-pt-build],[data-pt-addp],[data-pt-pl-addall],[data-pt-pl-talk],[data-pt-pl-copy],[data-pt-pl-again],[data-pt-card],[data-pt-ask],[data-pt-qt-area],[data-pt-qt-os],[data-pt-qt-dur],[data-pt-qt-pax],[data-pt-qt-doc],[data-pt-qt-print],[data-pt-qt-copy],[data-pt-qt-send],[data-pt-sos-mode],[data-pt-sos-copy],[data-pt-sos-locate],[data-pt-sos-send],[data-pt-sos-copymsg],[data-pt-qrroom]') : null;
     if (!el) return;
     var at;
 
     if (el.hasAttribute('data-pt-close')) { e.preventDefault(); close(); return; }
+    if (el.hasAttribute('data-pt-qrroom')) { e.preventDefault(); openQrRoom(); return; }
     if (el.hasAttribute('data-pt-full-close')) { e.preventDefault(); S.full = false; paintFull(); return; }
 
     if ((at = el.getAttribute('data-pt-lang'))) {
@@ -1920,7 +1956,7 @@
   else boot();
 
   window.PPTOOLS = {
-    v: '20261221a',
+    v: '20261221b',
     translator: openTranslator,
     planner: openPlanner,
     quote: openQuote,

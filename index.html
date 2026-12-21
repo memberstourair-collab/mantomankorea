@@ -1515,7 +1515,7 @@ html[dir="rtl"] .wfx-c-wx, html[dir="rtl"] .wfx-c-fx { text-align: right; }
 .wx-toast b{display:block;font-size:12px;font-weight:700;opacity:.72;margin-bottom:3px}
 </style>
 <link rel="stylesheet" href="pass.css?v=20261217b">
-<link rel="stylesheet" href="pp-tools.css?v=20261221a">
+<link rel="stylesheet" href="pp-tools.css?v=20261221b">
 <style id="wrap-cjk-2026-12-16">
 /* 2026-12-16 — 일본어·중국어는 띄어쓰기가 없어 word-break:keep-all 이면 한 줄이 끊기지 않습니다.
    그 긴 줄이 카드 폭을 밀어내 문서 폭이 510px 까지 벌어지던 문제(맨투맨 ?lang=ja)를 막습니다. */
@@ -2519,8 +2519,8 @@ html.mm-sheet-open #mbkFab,html.mm-sheet-open .genie-fab,html.mm-sheet-open .pt-
 <script>window.PP_SITE = 'mm';</script>
 <script src="mm-pass-data.js?v=20261216a"></script>
 <script src="pass.js?v=20261217c"></script>
-<script src="pp-tools-data.js?v=20261221a"></script>
-<script src="pp-tools.js?v=20261221a"></script>
+<script src="pp-tools-data.js?v=20261221b"></script>
+<script src="pp-tools.js?v=20261221b"></script>
 <style id="mm-detail-20261215">
 /* ---- 상품 상세 4탭 (하나투어·모두투어형) — 상세일정 · 호텔 · 식사 · 포함 ---- */
 .mdt{margin:16px 0 6px}
@@ -8210,6 +8210,21 @@ window.addEventListener('hashchange', function () {
   if (el) setTimeout(function () { try { el.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) { el.scrollIntoView(); } }, 60);
 });
 
+/* ---- 2026-12-21 · 딥링크: #sos(24시간 SOS) · #ai(AI 통역) · #interpreter(QR 동시 통역방 입구) ----
+   /interpreter.html(게스트 통역방) 하단 배너 「맨투맨코리아 · 24시간 SOS · 여행 지도」 가 이 주소로 옵니다. */
+(function () {
+  function mmDeepAct() {
+    var h = String(location.hash || '').toLowerCase();
+    if (h === '#sos' || h === '#sos-in') {
+      setTimeout(function () { if (window.PPTOOLS && PPTOOLS.sos) PPTOOLS.sos({ mode: 'in' }); }, 350);
+    } else if (h === '#ai' || h === '#interpreter') {
+      setTimeout(function () { if (window.PPTOOLS && PPTOOLS.translator) PPTOOLS.translator({ mode: 'in' }); }, 350);
+    }
+  }
+  window.addEventListener('hashchange', mmDeepAct);
+  if (location.hash) setTimeout(mmDeepAct, 700);
+})();
+
 /* ---- 한국 입국 비자 · 체류 안내 (국내(인바운드) 전용) ---- */
 function mmKoreaEntrySheet() {
   var ko = lang !== 'en';
@@ -9592,7 +9607,7 @@ faInit();
 </script>
 <!-- 🏢 화이트라벨 (2026-12-18) — /amen/ 등 여행사 주소·?agency=AGT-XXX 로 들어오면 로고·회사명·연락처 브랜딩 + 판매사 코드 자동 태깅 -->
 <script src="mm-whitelabel.js?v=20261221a" defer></script>
-<script src="mm-corp.js?v=20261221b" defer></script>
+<script src="mm-corp.js?v=20261221c" defer></script>
 <!-- 🧺 「내 예약」 통합 장바구니 · 지니 AI 추천 카드 (2026-12-16) -->
 <script>window.MTA_BOOK_SITE = 'mm';</script>
 <!-- 👤 회원가입·소셜 로그인 · ⭐ 상품 후기/별점 · 🤝 판매사 코드 추적 (2026-12-16) -->

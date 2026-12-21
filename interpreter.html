@@ -1,0 +1,86 @@
+<!doctype html>
+<!--
+  MAN TO MAN Korea / MEMBERS Tour — proprietary page: interpreter.html
+  © 2026 MAN TO MAN Korea · MEMBERS Tour. All rights reserved.
+  Unauthorized reproduction, distribution or automated collection is prohibited.
+  https://mantomankorea.com/rights.html
+
+  🗣️ 실시간 동시 통역방 (QR Live Interpretation Room) — 2026-12-21
+  · 호스트: mantomankorea.com AI 통역 「📱 QR 실시간 동시 통역방 열기」
+            또는 기업 전용관(/corp/) 「🗣️ 기업 실시간 통역관」
+  · 게스트: QR로 들어오는 /interpreter.html?room=MT-XXXX — 입장 코드·설치·로그인 없음
+            (lock-gate.js 를 붙이지 않습니다)
+-->
+<html lang="ko" data-site="mm">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>실시간 동시 통역방 · MAN TO MAN Korea</title>
+<meta name="description" content="맨투맨코리아 실시간 동시 통역방. QR을 찍으면 설치·로그인·입장 코드 없이 바로 입장하고, 16개 국어로 실시간 번역 자막과 음성 듣기를 받아볼 수 있습니다.">
+<meta name="theme-color" content="#0D9488">
+<meta name="robots" content="noindex, follow">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" href="icons/icon-192.png" sizes="192x192">
+<link rel="canonical" href="https://mantomankorea.com/interpreter.html">
+<meta property="og:title" content="🗣 실시간 동시 통역방 · MAN TO MAN Korea">
+<meta property="og:description" content="QR을 찍으면 설치·입장 코드 없이 바로 입장 — 16개 국어 실시간 번역 자막 · 음성 듣기.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://bbrdnbmhdpkxvzoqtbjs.supabase.co" crossorigin>
+<link rel="preconnect" href="https://genie-api.memberstourair.workers.dev" crossorigin>
+<link rel="stylesheet" href="interpreter.css?v=20261221a">
+</head>
+<body>
+<div id="ipApp" class="ip-app">
+  <header class="ip-top" id="ipTop">
+    <a class="ip-back" id="ipBack" href="/" aria-label="MAN TO MAN Korea"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></a>
+    <div class="ip-brand">
+      <span class="ip-mark" id="ipMark" aria-hidden="true">🗣</span>
+      <div class="ip-titles">
+        <b id="ipTitle">실시간 동시 통역방</b>
+        <small id="ipSub">MAN TO MAN Korea</small>
+      </div>
+    </div>
+    <div class="ip-topright">
+      <span class="ip-conn" id="ipConn"><i></i><b>연결 중…</b></span>
+      <span class="ip-count" id="ipCount" hidden><span aria-hidden="true">👥</span> <b>1</b></span>
+    </div>
+  </header>
+
+  <!-- 게스트 입장 전 — 언어 선택 -->
+  <section class="ip-pick" id="ipPick" hidden>
+    <div class="ip-pick-card">
+      <div class="ip-pick-co" id="ipPickCo" hidden></div>
+      <div class="ip-pick-ic" aria-hidden="true">🌐</div>
+      <h1 id="ipPickTitle">Choose your language</h1>
+      <p class="ip-pick-sub"><span id="ipPickLine">Tap your language to join</span> · <code id="ipPickCode"></code></p>
+      <div class="ip-pick-name">
+        <input id="ipName" type="text" maxlength="20" autocomplete="off" placeholder="Name (optional)" aria-label="Name">
+      </div>
+      <div class="ip-langgrid" id="ipLangGrid" role="group" aria-label="Language"></div>
+      <p class="ip-pick-foot" id="ipPickFoot"></p>
+    </div>
+  </section>
+
+  <!-- 통역방 (호스트 · 게스트 공용 — interpreter.js 가 그립니다) -->
+  <section class="ip-room" id="ipRoom" hidden></section>
+
+  <!-- 잘못된 입장 -->
+  <section class="ip-fail" id="ipFail" hidden>
+    <div class="ip-fail-card">
+      <div class="ip-fail-ic" aria-hidden="true">🚪</div>
+      <h1 id="ipFailTitle">방을 찾을 수 없습니다</h1>
+      <p id="ipFailMsg"></p>
+      <a class="ip-btn primary" href="/">MAN TO MAN Korea</a>
+    </div>
+  </section>
+</div>
+
+<div id="ipModal" class="ip-modal" hidden></div>
+<div id="ipToast" class="ip-toast" role="status" aria-live="polite"></div>
+
+<script src="pp-tools-data.js?v=20261221a"></script>
+<script src="qrcode.js?v=20261221a"></script>
+<script src="interpreter.js?v=20261221a"></script>
+</body>
+</html>

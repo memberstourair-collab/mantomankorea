@@ -1,0 +1,244 @@
+/* ============================================================================
+   MAN TO MAN Korea / MEMBERS Tour — proprietary file: interpreter.css
+   © 2026 MAN TO MAN Korea · MEMBERS Tour. All rights reserved.
+   https://mantomankorea.com/rights.html
+
+   🗣️ 실시간 동시 통역방 (QR Live Interpretation Room) — 2026-12-21
+   · 클래스는 모두 ip- 접두사만 씁니다(기존 사이트 스타일과 충돌 없음).
+   · 청록(--ip-brand) · 남색(--ip-navy) — 기업 전용관은 --ip-brand 를 기업 브랜드 색으로 덮어씁니다.
+   · 모바일 우선(390px) → 960px 이상에서 호스트 화면이 2단(QR 사이드 + 대화)으로 펼쳐집니다.
+   ========================================================================== */
+:root{
+  --ip-brand:#0D9488; --ip-brand-d:#0A6B69; --ip-brand-l:#E8F6F4; --ip-brand-line:#BDE9E4;
+  --ip-navy:#0F2B46; --ip-ink:#123230; --ip-mut:#61787C; --ip-line:#E3EDEB; --ip-bg:#F3F9F8;
+  --ip-gold:#C59B27; --ip-err:#B4231F;
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--ip-bg);color:var(--ip-ink);
+  font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR","Noto Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+  -webkit-font-smoothing:antialiased;overscroll-behavior:none}
+body{overflow:hidden}
+button,input,select,textarea{font-family:inherit}
+[hidden]{display:none !important}
+
+.ip-app{height:100vh; height:100dvh; display:flex; flex-direction:column; max-width:1400px; margin:0 auto; overflow:hidden; background:var(--ip-bg)}
+
+/* ---------------------------------------------------------------- 상단 바 */
+.ip-top{flex:none; display:flex; align-items:center; gap:8px; padding:8px 10px; color:#fff;
+  background:radial-gradient(420px 160px at 90% -40%, rgba(56,163,157,.5), transparent 70%),
+             linear-gradient(100deg, var(--ip-brand-d) 0%, #123C56 55%, var(--ip-navy) 100%);
+  box-shadow:0 6px 18px -14px rgba(4,24,34,.8); z-index:5}
+.ip-back{flex:none; width:34px; height:34px; border-radius:50%; display:grid; place-items:center;
+  background:rgba(255,255,255,.12); border:1px solid rgba(255,255,255,.28); color:#fff; text-decoration:none}
+.ip-back svg{width:18px; height:18px}
+.ip-brand{flex:1; min-width:0; display:flex; align-items:center; gap:8px}
+.ip-mark{flex:none; width:34px; height:34px; border-radius:11px; display:grid; place-items:center; font-size:17px;
+  background:rgba(255,255,255,.14); border:1px solid rgba(159,227,215,.42)}
+.ip-titles{min-width:0}
+.ip-titles b{display:block; font-size:14.5px; font-weight:900; letter-spacing:-.02em; line-height:1.25;
+  white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.ip-titles small{display:block; font-size:10.5px; font-weight:700; color:#A8D8CF; margin-top:1px;
+  white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.ip-topright{flex:none; display:flex; align-items:center; gap:5px}
+.ip-conn{display:inline-flex; align-items:center; gap:5px; height:26px; padding:0 8px; border-radius:999px;
+  background:rgba(255,255,255,.12); border:1px solid rgba(255,255,255,.22); font-size:10px; font-weight:800; color:#fff; white-space:nowrap}
+.ip-conn i{width:7px; height:7px; border-radius:50%; background:#F3C64E; display:block}
+.ip-conn.on i{background:#4BE39A; box-shadow:0 0 0 3px rgba(75,227,154,.22)}
+.ip-conn.off i{background:#FF7A6B}
+.ip-count{display:inline-flex; align-items:center; gap:4px; height:26px; padding:0 8px; border-radius:999px;
+  background:#fff; color:var(--ip-navy); font-size:11px; font-weight:900; white-space:nowrap}
+.ip-cotag{display:inline-flex; align-items:center; height:22px; padding:0 7px; border-radius:999px; font-size:9.5px; font-weight:900;
+  background:rgba(255,255,255,.94); color:var(--ip-brand-d); letter-spacing:.01em; white-space:nowrap}
+
+/* ------------------------------------------------------- 게스트 — 언어 선택 */
+.ip-pick{flex:1; min-height:0; overflow-y:auto; display:flex; justify-content:center; padding:16px 12px calc(22px + env(safe-area-inset-bottom))}
+.ip-pick-card{width:100%; max-width:780px; height:max-content; background:#fff; border:1px solid var(--ip-line); border-radius:22px;
+  padding:20px 14px 16px; box-shadow:0 22px 46px -30px rgba(11,34,57,.5)}
+.ip-pick-co{display:flex; flex-direction:column; align-items:center; gap:2px; margin:0 0 10px; padding:10px 12px;
+  border:1px solid var(--ip-brand-line); border-radius:16px; background:linear-gradient(160deg,var(--ip-brand-l),#fff)}
+.ip-pick-co b{font-size:15px; font-weight:900; color:var(--ip-navy)}
+.ip-pick-co span{font-size:11.5px; font-weight:800; color:var(--ip-brand-d)}
+.ip-pick-co small{font-size:9.5px; font-weight:800; letter-spacing:.06em; color:var(--ip-mut)}
+.ip-pick-ic{font-size:34px; text-align:center; line-height:1}
+.ip-pick h1{font-size:21px; font-weight:900; text-align:center; color:var(--ip-navy); margin:6px 0 4px; letter-spacing:-.02em}
+.ip-pick-sub{text-align:center; margin:0 0 12px; color:var(--ip-mut); font-size:12px; font-weight:700; line-height:1.5}
+.ip-pick-sub code{font-family:ui-monospace,Menlo,Consolas,monospace; font-weight:900; color:var(--ip-brand-d);
+  background:var(--ip-brand-l); border:1px solid var(--ip-brand-line); border-radius:7px; padding:1px 6px; letter-spacing:.04em}
+.ip-pick-name input{width:100%; height:46px; border-radius:13px; border:1.5px solid #d7e6e4; background:#F7FBFA;
+  padding:0 13px; font-size:15px; font-weight:700; color:var(--ip-navy); outline:none}
+.ip-pick-name input:focus{border-color:var(--ip-brand); background:#fff}
+.ip-langgrid{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; margin-top:12px}
+@media (min-width:600px){ .ip-langgrid{grid-template-columns:repeat(3,minmax(0,1fr))} }
+.ip-langbtn{display:flex; align-items:center; gap:8px; min-height:54px; padding:6px 11px; border-radius:14px;
+  border:1px solid var(--ip-brand-line); background:#FBFFFE; cursor:pointer; text-align:left; color:var(--ip-navy)}
+.ip-langbtn .fl{font-size:21px; line-height:1; flex:none;
+  font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji","Twemoji Mozilla",emoji,sans-serif}
+.ip-langbtn .tx{min-width:0}
+.ip-langbtn b{display:block; font-size:14px; font-weight:900; letter-spacing:-.01em; line-height:1.25;
+  white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.ip-langbtn small{display:block; font-size:10px; font-weight:700; color:var(--ip-mut); line-height:1.3;
+  white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.ip-langbtn.sug{border-color:var(--ip-brand); background:var(--ip-brand-l); box-shadow:0 10px 20px -14px rgba(13,148,136,.65)}
+.ip-langbtn:active{transform:scale(.975)}
+.ip-pick-foot{text-align:center; font-size:10.5px; color:var(--ip-mut); font-weight:700; margin:14px 0 0}
+
+/* --------------------------------------------------------------- 통역방 껍데기 */
+.ip-room{flex:1; min-height:0; display:flex; flex-direction:column; overflow:hidden}
+.ip-room.host{flex-direction:column}
+.ip-main{display:flex; flex-direction:column; flex:1; min-height:0}
+
+/* 대화 기록 */
+.ip-log{flex:1; min-height:0; overflow-y:auto; -webkit-overflow-scrolling:touch;
+  padding:12px 10px 8px; display:flex; flex-direction:column; gap:8px; scroll-behavior:smooth}
+.ip-empty{margin:auto; color:var(--ip-mut); font-size:12.5px; font-weight:700; text-align:center; padding:20px; line-height:1.6}
+.ip-m{max-width:88%; align-self:flex-start; background:#fff; border:1px solid var(--ip-line);
+  border-radius:16px 16px 16px 5px; padding:8px 11px 9px; box-shadow:0 10px 18px -20px rgba(12,38,54,.55)}
+.ip-m.mine{align-self:flex-end; background:linear-gradient(160deg,var(--ip-brand-l),#fff); border-color:var(--ip-brand-line);
+  border-radius:16px 16px 5px 16px}
+.ip-m-head{display:flex; align-items:center; gap:5px; font-size:10.5px; color:var(--ip-mut); font-weight:700; margin-bottom:3px; flex-wrap:wrap}
+.ip-m-head b{color:var(--ip-navy); font-size:11.5px; font-weight:900}
+.ip-av{font-size:14px; line-height:1;
+  font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji","Twemoji Mozilla",emoji,sans-serif}
+.ip-m-role{font-size:9.5px; font-weight:800; border-radius:999px; padding:2px 6px; background:var(--ip-brand-l);
+  color:var(--ip-brand-d); border:1px solid var(--ip-brand-line); white-space:nowrap}
+.ip-m.mine .ip-m-role{background:#fff}
+.ip-speak{flex:none; margin-left:auto; width:27px; height:27px; border-radius:50%; border:1px solid var(--ip-brand-line);
+  background:#fff; cursor:pointer; font-size:13px; line-height:1; display:grid; place-items:center; padding:0}
+.ip-speak:active{transform:scale(.94)}
+.ip-m-main{font-size:17.5px; font-weight:900; letter-spacing:-.02em; line-height:1.38; color:var(--ip-navy);
+  word-break:break-word; overflow-wrap:anywhere; white-space:pre-wrap}
+.ip-m-orig{font-size:11.5px; color:var(--ip-mut); font-weight:600; line-height:1.45; margin-top:4px;
+  word-break:break-word; overflow-wrap:anywhere; white-space:pre-wrap}
+.ip-m-orig b{font-weight:800; color:#7B9098; margin-right:4px}
+.ip-m-pend{font-size:11.5px; color:var(--ip-brand-d); font-weight:800; margin-top:4px}
+.ip-m-pend.err{color:var(--ip-err)}
+.ip-m-tr{margin-top:5px; padding-top:5px; border-top:1px dashed var(--ip-line); font-size:11.5px; color:#3D5A66; line-height:1.45}
+.ip-m-tr div{margin-top:2px; word-break:break-word; overflow-wrap:anywhere}
+.ip-m-tr b{font-weight:900; color:var(--ip-brand-d); margin-right:4px}
+.ip-m-tr .pend{color:var(--ip-mut); font-weight:700}
+
+/* 게스트 상단 바 — 호스트 정보 · 내 언어 · 자동 듣기 */
+.ip-guestbar{flex:none; display:flex; align-items:center; gap:7px; padding:6px 10px; background:#fff;
+  border-bottom:1px solid var(--ip-line); font-size:11.5px; font-weight:800; color:var(--ip-navy); flex-wrap:wrap}
+.ip-gb-host{display:inline-flex; align-items:center; gap:5px; min-width:0; max-width:100%; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.ip-gb-host small{font-weight:700; color:var(--ip-mut); font-size:10.5px}
+.ip-gb-lang{margin-left:auto; display:inline-flex; align-items:center; gap:5px; color:var(--ip-mut); font-size:10.5px; font-weight:800}
+.ip-gb-lang select{height:33px; border-radius:10px; border:1px solid var(--ip-brand-line); background:var(--ip-brand-l);
+  color:var(--ip-navy); font-weight:900; font-size:12px; padding:0 6px}
+.ip-auto{display:inline-flex; align-items:center; gap:4px; font-size:10.5px; color:var(--ip-mut); font-weight:800; white-space:nowrap; cursor:pointer}
+.ip-auto input{width:16px; height:16px; accent-color:var(--ip-brand); margin:0}
+
+/* 입력 칸 */
+.ip-micstate{flex:none; text-align:center; font-size:11px; font-weight:900; color:#B83A3A; background:#fff; padding:4px 8px 0}
+.ip-compose{flex:none; display:flex; align-items:center; gap:6px; padding:8px 10px; background:#fff; border-top:1px solid var(--ip-line)}
+.ip-mic{flex:none; width:46px; height:46px; border-radius:50%; border:1px solid var(--ip-brand-line); background:var(--ip-brand-l);
+  font-size:19px; line-height:1; cursor:pointer; display:grid; place-items:center; padding:0}
+.ip-mic.on{background:#D64545; border-color:#B83A3A; color:#fff; animation:ipPulse 1.1s infinite}
+@keyframes ipPulse{0%{box-shadow:0 0 0 0 rgba(214,69,69,.45)}70%{box-shadow:0 0 0 12px rgba(214,69,69,0)}100%{box-shadow:0 0 0 0 rgba(214,69,69,0)}}
+.ip-input{flex:1; min-width:0; height:46px; border-radius:14px; border:1px solid #d7e6e4; background:#F7FBFA; padding:0 12px;
+  font-size:15px; font-weight:600; color:var(--ip-ink); outline:none}
+.ip-input:focus{border-color:var(--ip-brand); background:#fff}
+.ip-send{flex:none; height:46px; padding:0 14px; border-radius:14px; border:0; cursor:pointer; color:#fff;
+  background:linear-gradient(180deg,#12A89B,var(--ip-brand)); font-size:13px; font-weight:900; letter-spacing:-.01em}
+.ip-send:active{transform:scale(.97)}
+
+/* 게스트 하단 배너 — 맨투맨코리아 · 24시간 SOS · 여행 지도 */
+.ip-banner{flex:none; display:flex; justify-content:center; align-items:center; gap:6px; flex-wrap:wrap;
+  padding:5px 8px calc(6px + env(safe-area-inset-bottom)); background:#EEF7F5; border-top:1px solid var(--ip-line);
+  font-size:11px; font-weight:800}
+.ip-banner a{color:var(--ip-brand-d); text-decoration:none; padding:1px 3px; white-space:nowrap}
+.ip-banner a:active{opacity:.65}
+.ip-banner span{color:#B9CBC9; font-weight:700}
+
+/* ------------------------------------------------------------- 호스트 사이드 */
+.ip-side{flex:none; display:flex; flex-direction:column; gap:8px; padding:8px 8px 2px; background:var(--ip-bg)}
+.ip-card{background:#fff; border:1px solid var(--ip-line); border-radius:16px; padding:10px 11px; box-shadow:0 10px 22px -24px rgba(12,38,54,.45)}
+.ip-card h3{margin:0 0 6px; font-size:12.5px; font-weight:900; color:var(--ip-navy); display:flex; align-items:center; gap:5px}
+.ip-card h3 small{font-weight:700; color:var(--ip-mut); font-size:10px; margin-left:auto}
+.ip-qr-head{display:flex; align-items:center; gap:5px; font-size:12.5px; font-weight:900; color:var(--ip-navy)}
+.ip-code{margin-left:auto; font-family:ui-monospace,Menlo,Consolas,monospace; font-weight:900; font-size:13px; color:var(--ip-brand-d);
+  background:var(--ip-brand-l); border:1px solid var(--ip-brand-line); border-radius:8px; padding:3px 7px; letter-spacing:.05em}
+.ip-qr-body{display:flex; gap:10px; margin-top:8px; align-items:flex-start}
+.ip-qr-cv{flex:none; width:124px; height:124px; display:block; border:1px solid var(--ip-line); border-radius:12px; background:#fff; padding:4px}
+.ip-qr-info{flex:1; min-width:0; font-size:11px; color:var(--ip-mut); font-weight:700; line-height:1.45}
+.ip-qr-url{font-size:10px; font-weight:600; word-break:break-all; color:#274A47; background:#F7FBFA; border:1px solid var(--ip-line);
+  border-radius:8px; padding:5px 6px; margin:4px 0; max-height:56px; overflow:hidden}
+.ip-qr-btns{display:flex; flex-wrap:wrap; gap:5px}
+.ip-btn{min-height:32px; height:32px; padding:0 10px; border-radius:9px; border:1px solid var(--ip-brand-line); background:#fff;
+  color:var(--ip-brand-d); font-size:11.5px; font-weight:900; cursor:pointer; white-space:nowrap;
+  display:inline-flex; align-items:center; justify-content:center; gap:4px; text-decoration:none}
+.ip-btn.primary{background:linear-gradient(180deg,#12A89B,var(--ip-brand)); color:#fff; border-color:transparent}
+.ip-btn.ghost{border-color:#d7e6e4; color:#45605F; background:#F7FBFA}
+.ip-btn.warn{border-color:#F1CDCB; color:#9E2B25; background:#FFF6F5}
+.ip-btn:active{transform:scale(.97)}
+.ip-btn:disabled{opacity:.45; cursor:default}
+.ip-btn.wide{width:100%}
+.ip-qbtns{display:grid; grid-template-columns:1fr 1fr; gap:5px; margin-top:6px}
+.ip-people-chips{display:flex; flex-wrap:wrap; gap:5px; margin-top:2px}
+.ip-chip{display:inline-flex; align-items:center; gap:4px; height:26px; padding:0 8px; border-radius:999px;
+  background:var(--ip-brand-l); border:1px solid var(--ip-brand-line); font-size:11px; font-weight:800; color:var(--ip-navy); white-space:nowrap}
+.ip-chip b{color:var(--ip-brand-d); font-weight:900}
+.ip-chips-empty{font-size:11.5px; color:var(--ip-mut); font-weight:700; margin:3px 0 0; line-height:1.5}
+.ip-setrow{display:flex; align-items:center; gap:6px; flex-wrap:wrap; font-size:11.5px; font-weight:800; color:var(--ip-navy); margin:0 0 6px}
+.ip-setrow select{height:34px; border-radius:10px; border:1px solid var(--ip-brand-line); padding:0 6px;
+  font-size:12px; font-weight:900; color:var(--ip-navy); background:var(--ip-brand-l); max-width:190px}
+.ip-setrow label{display:inline-flex; align-items:center; gap:4px; color:var(--ip-mut); font-size:11px; font-weight:800; cursor:pointer}
+.ip-setrow input[type=checkbox]{width:16px; height:16px; accent-color:var(--ip-brand); margin:0}
+.ip-quick-row{display:flex; flex-wrap:wrap; gap:5px}
+.ip-qchip{min-height:30px; padding:4px 9px; border-radius:999px; border:1px solid #d7e6e4; background:#F7FBFA; color:#274A47;
+  font-size:11.5px; font-weight:700; cursor:pointer; text-align:left; line-height:1.3}
+.ip-qchip:active{transform:scale(.97)}
+.ip-export-note{font-size:10.5px; color:var(--ip-mut); font-weight:700; margin:6px 0 0; line-height:1.45}
+
+/* 960px 이상 — 호스트 2단(사이드 · 대화) */
+@media (min-width:960px){
+  .ip-room.host{display:grid; grid-template-columns:372px minmax(0,1fr); grid-template-rows:100%; overflow:hidden}
+  .ip-room.host .ip-side{overflow-y:auto; padding:12px 4px 12px 12px; border-right:1px solid var(--ip-line); background:#F7FBFA}
+  .ip-room.host .ip-main{min-height:0; height:100%}
+  .ip-room.host .ip-log{padding:16px 18px 10px}
+  .ip-room.host .ip-compose{padding:10px 14px}
+}
+
+/* 모바일 호스트 — 사이드는 위에서 스크롤, 대화는 아래 flex */
+@media (max-width:959px){
+  .ip-room.host .ip-side{max-height:47dvh; overflow-y:auto; -webkit-overflow-scrolling:touch; padding:8px 8px 2px}
+  .ip-room.host .ip-main{flex:1; min-height:0}
+  .ip-room.host .ip-log{padding:10px 8px 6px}
+}
+
+/* ------------------------------------------------------------- 잘못된 입장 */
+.ip-fail{flex:1; display:grid; place-items:center; padding:20px}
+.ip-fail-card{max-width:430px; background:#fff; border:1px solid var(--ip-line); border-radius:20px; padding:24px 18px; text-align:center}
+.ip-fail-ic{font-size:38px}
+.ip-fail-card h1{font-size:18px; margin:8px 0 6px; color:var(--ip-navy)}
+.ip-fail-card p{font-size:13px; color:var(--ip-mut); line-height:1.6; font-weight:600}
+.ip-fail-card .ip-btn{height:42px; margin-top:12px; padding:0 18px; font-size:13px}
+
+/* ------------------------------------------------------------- QR 크게 보기 모달 */
+.ip-modal{position:fixed; inset:0; z-index:9999; background:rgba(6,28,32,.64); display:flex; align-items:center; justify-content:center; padding:16px}
+.ip-modal-card{background:#fff; border-radius:22px; padding:18px 16px 16px; width:100%; max-width:470px; text-align:center;
+  box-shadow:0 30px 70px rgba(4,24,34,.45); max-height:94dvh; overflow:auto}
+.ip-modal-card h2{font-size:16px; font-weight:900; margin:0 0 2px; color:var(--ip-navy)}
+.ip-modal-card p.sub{font-size:11.5px; color:var(--ip-mut); font-weight:700; margin:0 0 4px}
+.ip-modal-card canvas{width:min(74vw,340px); height:auto; display:block; margin:10px auto; border:1px solid var(--ip-line);
+  border-radius:14px; padding:8px; background:#fff}
+.ip-modal-code{font-family:ui-monospace,Menlo,Consolas,monospace; font-weight:900; font-size:22px; letter-spacing:.08em; color:var(--ip-brand-d); margin:2px 0 4px}
+.ip-modal-co{font-size:12.5px; font-weight:900; color:var(--ip-navy); margin:0 0 2px}
+.ip-modal-url{font-size:11px; color:#3D5A66; word-break:break-all; margin:0 0 10px; background:#F7FBFA; border:1px solid var(--ip-line);
+  border-radius:10px; padding:7px 8px; font-weight:600}
+.ip-modal-btns{display:flex; gap:6px; justify-content:center; flex-wrap:wrap; margin-top:8px}
+.ip-modal-btns .ip-btn{height:36px; padding:0 12px; font-size:12px}
+
+/* ------------------------------------------------------------- 토스트 */
+.ip-toast{position:fixed; left:50%; bottom:calc(86px + env(safe-area-inset-bottom)); transform:translate(-50%,16px);
+  background:rgba(13,46,46,.94); color:#fff; font-size:12.5px; font-weight:700; padding:10px 14px; border-radius:12px;
+  opacity:0; pointer-events:none; transition:opacity .2s, transform .2s; z-index:10001; max-width:calc(100vw - 28px);
+  text-align:center; line-height:1.45}
+.ip-toast.on{opacity:1; transform:translate(-50%,0)}
+
+/* RTL 언어(아랍어·히브리어) 메시지는 auto 방향 */
+.ip-m-main[dir="rtl"], .ip-m-orig[dir="rtl"]{text-align:right}
+@media (prefers-reduced-motion:reduce){
+  .ip-mic.on{animation:none}
+  .ip-log{scroll-behavior:auto}
+}

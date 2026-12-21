@@ -267,7 +267,7 @@
     var foot = document.getElementById('ipPickFoot');
     foot.textContent = P.b2e
       ? ((P.cn || P.b2e) + (P.co ? ' · ' + P.co : '') + ' · ' + t('poweredBy'))
-      : ('MAN TO MAN Korea · ' + t('bannerHome') + ' · ' + t('bannerSos') + ' · ' + t('bannerMap'));
+      : (t('bannerHome') + ' · ' + t('bannerSos') + ' · ' + t('bannerMap'));
     var co = document.getElementById('ipPickCo');
     if (P.b2e) {
       co.hidden = false;

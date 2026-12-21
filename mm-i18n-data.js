@@ -1448,8 +1448,8 @@ Object.assign(window.MM_I18N_DATA, {
  }
 });
 
-/* ⛳ 골프 채널에서 함께 쓰는 기존 라벨(el·he 보강) — 2026-12-21 */
-Object.assign(window.MM_I18N_DATA, {
+/* ⛳ 골프 채널에서 함께 쓰는 기존 라벨(el·he 보강 · 기존 12개 국어 위에 덧붙임) — 2026-12-21 */
+(function (D, add) { for (var k in add) { D[k] = D[k] || {}; for (var l in add[k]) if (!D[k][l]) D[k][l] = add[k][l]; } })(window.MM_I18N_DATA, {
  "국내 골프": {
   "el": "Γκολφ Κορέας",
   "he": "גולף קוריאה"

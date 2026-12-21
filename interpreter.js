@@ -794,7 +794,8 @@
   }
   function broadcast(ev, payload) {
     if (!RT.joined) return false;
-    return sendRaw({ topic: RT.topic, event: 'broadcast', payload: { type: 'broadcast', event: ev, payload: payload } });
+    /* Supabase Realtime 은 join config 의 broadcast.ack 가 true 여야 publish 를 처리합니다(ack:false 면 전송되지 않음) */
+    return sendRaw({ topic: RT.topic, event: 'broadcast', ref: String(++RT.n), payload: { type: 'broadcast', event: ev, payload: payload } });
   }
 
   function setConn(state) {
@@ -818,7 +819,7 @@
       RT.joinRef = String(++RT.n);
       sendRaw({
         topic: RT.topic, event: 'phx_join', ref: RT.joinRef,
-        payload: { config: { broadcast: { ack: false, self: false }, presence: { key: P.uid } } }
+        payload: { config: { broadcast: { ack: true, self: false }, presence: { key: P.uid } } }
       });
     };
     ws.onmessage = function (ev) {

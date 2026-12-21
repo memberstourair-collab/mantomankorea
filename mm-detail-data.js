@@ -17064,6 +17064,1412 @@ window.MM_DT = {
     }
   ]
 },
+  /* ======================================================================
+     7-b. 중국 11일 — 청두·충칭·장가계·광저우, 10박 11일 · CA402/KE868 · 고속철 3구간 (2026-12-22)
+     ====================================================================== */
+  'MTA-OB-CN11': {
+  "hotelGrade": {
+    "ko": "5성 (장자제 4~5성)",
+    "en": "5-star (Zhangjiajie 4–5 star)"
+  },
+  "flight": [
+    {
+      "no": "CA402",
+      "dep": "14:55",
+      "arr": "18:00",
+      "from": {
+        "ko": "인천",
+        "en": "Incheon"
+      },
+      "to": {
+        "ko": "청두",
+        "en": "Chengdu"
+      },
+      "days": {
+        "ko": "매일",
+        "en": "Daily"
+      }
+    },
+    {
+      "no": "KE868",
+      "dep": "13:20",
+      "arr": "17:55",
+      "from": {
+        "ko": "광저우",
+        "en": "Guangzhou"
+      },
+      "to": {
+        "ko": "인천",
+        "en": "Incheon"
+      },
+      "days": {
+        "ko": "매일",
+        "en": "Daily"
+      }
+    }
+  ],
+  "points": [
+    {
+      "ko": "청두 판다기지 · 콴자이샹쯔 · 사천 훠궈 & 천극 변검·불쇼 — 사천 3박",
+      "en": "Chengdu Panda Base, Kuanzhai Alley, Sichuan hotpot and a Sichuan opera fire show — 3 nights in Sichuan"
+    },
+    {
+      "ko": "충칭 홍야동 야경 · 리쯔바 모노레일 · 량장 유람선 & 강변 디너",
+      "en": "Hongyadong at night, the Liziba monorail, a riverside dinner and the Liangjiang night cruise"
+    },
+    {
+      "ko": "장자제 톈먼산 유리잔도 · 대협곡 유리다리 · 황룡동굴 지하 보트",
+      "en": "Tianmen Mountain glass walkway, the Grand Canyon Glass Bridge and Yellow Dragon Cave by boat"
+    },
+    {
+      "ko": "고속철 3구간으로 잇는 사천–후난–화남 동선 (10박 11일)",
+      "en": "Sichuan–Hunan–Guangdong joined by three high-speed rail sectors in 11 days"
+    },
+    {
+      "ko": "광저우 정통 딤섬 · 장룽 국제 서커스 · 광저우타워 일몰 · 주강 야유",
+      "en": "Guangzhou dim sum, Chimelong International Circus, Canton Tower sunset and a Pearl River night cruise"
+    }
+  ],
+  "days": [
+    {
+      "n": 1,
+      "dow": {
+        "ko": "출발일",
+        "en": "Dep"
+      },
+      "title": {
+        "ko": "인천 → 청두 · 사천의 첫 저녁",
+        "en": "Incheon → Chengdu · first Sichuan evening"
+      },
+      "sub": {
+        "ko": "오후 편으로 출발해 청두 저녁에 닿습니다. 첫 끼는 사천요리로 열고, 다음 날 아침 판다를 만나러 갈 호텔에서 쉽니다.",
+        "en": "An afternoon flight lands in Chengdu by evening; the first meal is Sichuan, then rest before the pandas in the morning."
+      },
+      "blocks": [
+        {
+          "t": "12:50",
+          "text": {
+            "ko": "인천국제공항 제1여객터미널 출발층 집결 · 중국국제항공(CA) 단체 탑승 수속",
+            "en": "Meet at Incheon Terminal 1 departure floor for Air China group check-in"
+          }
+        },
+        {
+          "t": "14:55",
+          "text": {
+            "ko": "CA402 인천 출발 — 약 4시간",
+            "en": "CA402 departs Incheon — about 4 hours"
+          }
+        },
+        {
+          "t": "18:00",
+          "text": {
+            "ko": "청두 톈푸 국제공항(TFU) 도착 · 입국 수속 · 현지 가이드 미팅",
+            "en": "Arrive Chengdu Tianfu (TFU), immigration, meet the local guide"
+          }
+        },
+        {
+          "t": "19:10",
+          "text": {
+            "ko": "전용차량으로 시내 이동 — 약 30km / 50분",
+            "en": "Private coach into the city — about 30 km / 50 min"
+          }
+        },
+        {
+          "t": "20:10",
+          "text": {
+            "ko": "석식 — 사천요리 (마파두부 · 회과육 · 탕수육)",
+            "en": "Dinner — Sichuan (mapo tofu, twice-cooked pork, sweet and sour pork)"
+          }
+        },
+        {
+          "t": "21:40",
+          "text": {
+            "ko": "호텔 체크인 · 휴식",
+            "en": "Hotel check-in and rest"
+          }
+        }
+      ],
+      "meals": {
+        "b": "",
+        "l": "",
+        "d": {
+          "ko": "사천요리",
+          "en": "Sichuan"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "청두 5성 호텔 (확정 예정)",
+          "en": "Chengdu 5-star hotel (to be confirmed)"
+        },
+        "grade": "5성",
+        "area": {
+          "ko": "춘시루·톈푸광장 일대",
+          "en": "Chunxi Road · Tianfu Square"
+        }
+      },
+      "move": "CA402"
+    },
+    {
+      "n": 2,
+      "dow": {
+        "ko": "2일차",
+        "en": "Day 2"
+      },
+      "title": {
+        "ko": "판다기지 · 콴자이샹쯔 · 천극 변검·불쇼",
+        "en": "Panda Base · Kuanzhai Alley · Sichuan opera fire show"
+      },
+      "sub": {
+        "ko": "판다가 가장 활발한 오전에 기지를 돌고, 오후에는 청나라 골목과 사천 훠궈, 밤에는 변검과 불쇼가 기다리는 천극 무대로 이어집니다.",
+        "en": "The pandas are liveliest in the morning at the base; afternoon brings Qing-era lanes and Sichuan hotpot, and the night ends on the Sichuan opera stage with face-changing and fire-breathing."
+      },
+      "blocks": [
+        {
+          "t": "07:30",
+          "text": {
+            "ko": "호텔 조식 (뷔페)",
+            "en": "Hotel breakfast (buffet)"
+          }
+        },
+        {
+          "t": "08:20",
+          "text": {
+            "ko": "청두 자이언트판다 번식연구기지 — 개장 직후, 새끼 판다방과 야외 방사장",
+            "en": "Chengdu Research Base of Giant Panda Breeding — just after opening, nursery and outdoor enclosures"
+          }
+        },
+        {
+          "t": "11:40",
+          "text": {
+            "ko": "우허사(武侯祠) — 삼국지 유적과 혜릉",
+            "en": "Wuhou Shrine — Three Kingdoms halls and Hui Mausoleum"
+          }
+        },
+        {
+          "t": "12:50",
+          "text": {
+            "ko": "중식 — 사천 반점 (단단면 · 자장면)",
+            "en": "Lunch — Sichuan noodles (dandan and zhajiang)"
+          }
+        },
+        {
+          "t": "14:20",
+          "text": {
+            "ko": "진리거리(锦里) — 삼국 문화 거리 산책",
+            "en": "Jinli old street — a walk through the Three Kingdoms quarter"
+          }
+        },
+        {
+          "t": "16:30",
+          "text": {
+            "ko": "콴자이샹쯔(宽窄巷子) — 청나라 골목과 찻집, 사천 간식",
+            "en": "Kuanzhai Alley — Qing-dynasty lanes, teahouses and Sichuan snacks"
+          }
+        },
+        {
+          "t": "18:40",
+          "text": {
+            "ko": "석식 — 사천 훠궈",
+            "en": "Dinner — Sichuan hotpot"
+          }
+        },
+        {
+          "t": "20:00",
+          "text": {
+            "ko": "사천극 변검·불쇼 관람 — 얼굴이 바뀌는 변검과 입에서 뿜는 불쇼 (약 70분)",
+            "en": "Sichuan opera show — face-changing and fire-breathing, about 70 minutes"
+          }
+        },
+        {
+          "t": "21:30",
+          "text": {
+            "ko": "호텔 복귀",
+            "en": "Back to the hotel"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔 뷔페",
+          "en": "Hotel buffet"
+        },
+        "l": {
+          "ko": "사천 반점",
+          "en": "Sichuan noodles"
+        },
+        "d": {
+          "ko": "사천 훠궈",
+          "en": "Sichuan hotpot"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "청두 5성 호텔 (확정 예정)",
+          "en": "Chengdu 5-star hotel (to be confirmed)"
+        },
+        "grade": "5성",
+        "area": {
+          "ko": "춘시루·톈푸광장 일대",
+          "en": "Chunxi Road · Tianfu Square"
+        }
+      },
+      "move": null
+    },
+    {
+      "n": 3,
+      "dow": {
+        "ko": "3일차",
+        "en": "Day 3"
+      },
+      "title": {
+        "ko": "두장옌 · 칭청산",
+        "en": "Dujiangyan · Qingcheng Mountain"
+      },
+      "sub": {
+        "ko": "2,200년 전에 만든 관개 유적과 도교의 산. 청두 근교에서 가장 조용하고 그늘이 많은 하루입니다.",
+        "en": "Irrigation works built 2,200 years ago and a Taoist mountain — the quietest, shadiest day near Chengdu."
+      },
+      "blocks": [
+        {
+          "t": "07:40",
+          "text": {
+            "ko": "호텔 조식 (뷔페)",
+            "en": "Hotel breakfast (buffet)"
+          }
+        },
+        {
+          "t": "08:30",
+          "text": {
+            "ko": "두장옌(都江堰) — 민강을 나눈 어저우언 · 안란삭교 · 이왕묘",
+            "en": "Dujiangyan — the Fish Mouth levee, Anlan suspension bridge and Erwang Temple"
+          }
+        },
+        {
+          "t": "11:50",
+          "text": {
+            "ko": "중식 — 두장옌 향토요리",
+            "en": "Lunch — Dujiangyan local cooking"
+          }
+        },
+        {
+          "t": "13:10",
+          "text": {
+            "ko": "칭청산(青城山) 케이블카 → 상청궁 · 도교 사찰 숲길",
+            "en": "Qingcheng Mountain cable car to Shangqing Palace and the Taoist forest paths"
+          }
+        },
+        {
+          "t": "17:00",
+          "text": {
+            "ko": "청두 복귀 — 약 1시간 20분",
+            "en": "Return to Chengdu — about 1 h 20 min"
+          }
+        },
+        {
+          "t": "18:40",
+          "text": {
+            "ko": "석식 — 사천 가정식",
+            "en": "Dinner — home-style Sichuan"
+          }
+        },
+        {
+          "t": "20:00",
+          "text": {
+            "ko": "호텔 복귀 · 휴식",
+            "en": "Back to the hotel and rest"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔 뷔페",
+          "en": "Hotel buffet"
+        },
+        "l": {
+          "ko": "두장옌 향토요리",
+          "en": "Dujiangyan local"
+        },
+        "d": {
+          "ko": "사천 가정식",
+          "en": "Home-style Sichuan"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "청두 5성 호텔 (확정 예정)",
+          "en": "Chengdu 5-star hotel (to be confirmed)"
+        },
+        "grade": "5성",
+        "area": {
+          "ko": "춘시루·톈푸광장 일대",
+          "en": "Chunxi Road · Tianfu Square"
+        }
+      }
+    },
+    {
+      "n": 4,
+      "dow": {
+        "ko": "4일차",
+        "en": "Day 4"
+      },
+      "title": {
+        "ko": "청두 → 충칭 · 츠치커우 · 홍야동",
+        "en": "Chengdu → Chongqing · Ciqikou · Hongyadong"
+      },
+      "sub": {
+        "ko": "고속철로 두 시간이면 산성 충칭입니다. 오후는 자링강변 옛 마을, 밤은 열한 층이 켜지는 홍야동.",
+        "en": "Two hours by high-speed rail to the mountain city; an old river town in the afternoon, Hongyadong lit up at night."
+      },
+      "blocks": [
+        {
+          "t": "07:20",
+          "text": {
+            "ko": "호텔 조식 (뷔페)",
+            "en": "Hotel breakfast (buffet)"
+          }
+        },
+        {
+          "t": "08:20",
+          "text": {
+            "ko": "청두동역 이동 · 열차 탑승 수속",
+            "en": "Transfer to Chengdu East station, board the train"
+          }
+        },
+        {
+          "t": "09:54",
+          "text": {
+            "ko": "G8501 청두동 출발 → 11:45 충칭북 도착 (1시간 51분)",
+            "en": "G8501 departs Chengdu East → Chongqing North 11:45 (1 h 51 min)"
+          }
+        },
+        {
+          "t": "12:10",
+          "text": {
+            "ko": "중식 — 충칭 샤오몐 · 마라탕",
+            "en": "Lunch — Chongqing xiaomian and malatang"
+          }
+        },
+        {
+          "t": "13:40",
+          "text": {
+            "ko": "츠치커우(磁器口) 고진 — 자링강변 옛 마을, 찻집과 도자기 가게",
+            "en": "Ciqikou old town — lanes above the Jialing river, teahouses and pottery shops"
+          }
+        },
+        {
+          "t": "16:20",
+          "text": {
+            "ko": "어링공원(鹅岭公园) — 량장(两江)이 만나는 지점 전망",
+            "en": "Eling Park — view over the confluence of the two rivers"
+          }
+        },
+        {
+          "t": "18:00",
+          "text": {
+            "ko": "석식 — 충칭 훠궈 (구우궁)",
+            "en": "Dinner — Chongqing hotpot (nine-grid)"
+          }
+        },
+        {
+          "t": "19:40",
+          "text": {
+            "ko": "홍야동(洪崖洞) 야경 — 11층 누각의 등불과 첸쓰먼 대교",
+            "en": "Hongyadong at night — eleven storeys of lanterns below Qiansimen bridge"
+          }
+        },
+        {
+          "t": "21:00",
+          "text": {
+            "ko": "호텔 체크인",
+            "en": "Hotel check-in"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔 뷔페",
+          "en": "Hotel buffet"
+        },
+        "l": {
+          "ko": "충칭 샤오몐",
+          "en": "Chongqing noodles"
+        },
+        "d": {
+          "ko": "충칭 훠궈",
+          "en": "Chongqing hotpot"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "충칭 5성 호텔 (확정 예정)",
+          "en": "Chongqing 5-star hotel (to be confirmed)"
+        },
+        "grade": "5성",
+        "area": {
+          "ko": "지에팡베이·홍야동 일대",
+          "en": "Jiefangbei · Hongyadong"
+        }
+      },
+      "move": "G8501"
+    },
+    {
+      "n": 5,
+      "dow": {
+        "ko": "5일차",
+        "en": "Day 5"
+      },
+      "title": {
+        "ko": "리쯔바 · 장강 케이블카 · 량장 야경",
+        "en": "Liziba · Yangtze cableway · two-rivers night"
+      },
+      "sub": {
+        "ko": "건물을 관통하는 모노레일, 강을 건너는 케이블카, 배 위에서 보는 두 강의 야경 — 충칭의 하루.",
+        "en": "A monorail through a building, a cable car over the river, two rivers at night from the water — Chongqing in a day."
+      },
+      "blocks": [
+        {
+          "t": "08:00",
+          "text": {
+            "ko": "호텔 조식 (뷔페)",
+            "en": "Hotel breakfast (buffet)"
+          }
+        },
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "리쯔바역(李子坝) — 모노레일이 19층 건물을 관통하는 장면",
+            "en": "Liziba station — the monorail running through a 19-storey building"
+          }
+        },
+        {
+          "t": "10:00",
+          "text": {
+            "ko": "중국삼협박물관 — 장강과 삼협의 역사, 이주 기록",
+            "en": "Three Gorges Museum — the Yangtze, the gorges and the resettlement record"
+          }
+        },
+        {
+          "t": "11:50",
+          "text": {
+            "ko": "중식 — 충칭 향토요리",
+            "en": "Lunch — Chongqing local cooking"
+          }
+        },
+        {
+          "t": "13:00",
+          "text": {
+            "ko": "인민대례당(人民大礼堂) 외관 · 지에팡베이 보행가",
+            "en": "People’s Great Hall exterior and Jiefangbei pedestrian square"
+          }
+        },
+        {
+          "t": "15:00",
+          "text": {
+            "ko": "장강 케이블카(长江索道) 왕복 — 강 위 1,166m",
+            "en": "Yangtze River cableway round trip — 1,166 m across the water"
+          }
+        },
+        {
+          "t": "16:40",
+          "text": {
+            "ko": "난빈루(南滨路) 산책 — 강 건너 유중반도 스카이라인",
+            "en": "Nanbin Road riverside walk facing the Yuzhong peninsula skyline"
+          }
+        },
+        {
+          "t": "18:20",
+          "text": {
+            "ko": "석식 — 충칭 강변 식당 (장강 야경)",
+            "en": "Dinner — riverside Chongqing restaurant facing the Yangtze"
+          }
+        },
+        {
+          "t": "19:50",
+          "text": {
+            "ko": "량장 유람선(两江游) — 약 60분, 두 강의 야경",
+            "en": "Two-rivers night cruise — about 60 min between the Jialing and the Yangtze"
+          }
+        },
+        {
+          "t": "21:10",
+          "text": {
+            "ko": "호텔 복귀",
+            "en": "Back to the hotel"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔 뷔페",
+          "en": "Hotel buffet"
+        },
+        "l": {
+          "ko": "충칭 향토요리",
+          "en": "Chongqing local"
+        },
+        "d": {
+          "ko": "강변 식당",
+          "en": "Riverside restaurant"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "충칭 5성 호텔 (확정 예정)",
+          "en": "Chongqing 5-star hotel (to be confirmed)"
+        },
+        "grade": "5성",
+        "area": {
+          "ko": "지에팡베이·홍야동 일대",
+          "en": "Jiefangbei · Hongyadong"
+        }
+      }
+    },
+    {
+      "n": 6,
+      "dow": {
+        "ko": "6일차",
+        "en": "Day 6"
+      },
+      "title": {
+        "ko": "충칭 → 장자제 · 톈먼산 유리잔도",
+        "en": "Chongqing → Zhangjiajie · Tianmen Mountain glass walkway"
+      },
+      "sub": {
+        "ko": "오전에 고속철로 후난에 들어가 오후에는 7,455m 케이블카로 천문동까지 — 이동과 절경을 하루에 묶었습니다.",
+        "en": "A morning train into Hunan, then the 7,455 m cable car to Heaven’s Gate in the afternoon."
+      },
+      "blocks": [
+        {
+          "t": "07:20",
+          "text": {
+            "ko": "호텔 조식 (뷔페)",
+            "en": "Hotel breakfast (buffet)"
+          }
+        },
+        {
+          "t": "08:30",
+          "text": {
+            "ko": "충칭동역 이동 · 열차 탑승 수속",
+            "en": "Transfer to Chongqing East station, board the train"
+          }
+        },
+        {
+          "t": "09:52",
+          "text": {
+            "ko": "G2445 충칭동 출발 → 11:58 장자제서 도착 (2시간 6분)",
+            "en": "G2445 departs Chongqing East → Zhangjiajie West 11:58 (2 h 06 min)"
+          }
+        },
+        {
+          "t": "12:20",
+          "text": {
+            "ko": "중식 — 후난 향토요리",
+            "en": "Lunch — Hunan local cooking"
+          }
+        },
+        {
+          "t": "13:40",
+          "text": {
+            "ko": "톈먼산 케이블카 — 세계 최장 7,455m, 약 30분",
+            "en": "Tianmen Mountain cable car — the world’s longest at 7,455 m, about 30 min"
+          }
+        },
+        {
+          "t": "14:40",
+          "text": {
+            "ko": "유리잔도(鬼谷栈道) · 톈먼사 · 윈멍선정 전망대 1,518m",
+            "en": "Guigu glass walkway, Tianmen Temple and Yunmeng summit at 1,518 m"
+          }
+        },
+        {
+          "t": "16:20",
+          "text": {
+            "ko": "에스컬레이터로 톈먼동(天門洞) — 131.5m 자연 석문, 999계단",
+            "en": "Escalators down to Tianmen Cave — a 131.5 m natural arch above 999 steps"
+          }
+        },
+        {
+          "t": "18:00",
+          "text": {
+            "ko": "케이블카로 하산 · 호텔 이동",
+            "en": "Cable car down and transfer to the hotel"
+          }
+        },
+        {
+          "t": "19:00",
+          "text": {
+            "ko": "석식 — 투자족 전통요리",
+            "en": "Dinner — Tujia traditional cooking"
+          }
+        },
+        {
+          "t": "20:20",
+          "text": {
+            "ko": "호텔 체크인",
+            "en": "Hotel check-in"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔 뷔페",
+          "en": "Hotel buffet"
+        },
+        "l": {
+          "ko": "후난 향토요리",
+          "en": "Hunan local"
+        },
+        "d": {
+          "ko": "투자족 요리",
+          "en": "Tujia"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "장자제 4~5성 호텔 (확정 예정)",
+          "en": "Zhangjiajie 4–5 star hotel (to be confirmed)"
+        },
+        "grade": "4~5성",
+        "area": {
+          "ko": "장자제 시내 — 장자제서역·톈먼산 케이블카역까지 차로 10분",
+          "en": "Zhangjiajie city — 10 min by car to Zhangjiajie West station and the Tianmen cable car"
+        }
+      },
+      "move": "G2445"
+    },
+    {
+      "n": 7,
+      "dow": {
+        "ko": "7일차",
+        "en": "Day 7"
+      },
+      "title": {
+        "ko": "장자제대협곡 유리다리 · 황룡동굴 지하 보트",
+        "en": "Zhangjiajie Grand Canyon Glass Bridge · Yellow Dragon Cave underground boat"
+      },
+      "sub": {
+        "ko": "협곡 위로 300m를 가로지르는 유리다리와, 동굴 속 지하강을 배로 지나는 하루입니다. 장자제의 또 다른 두 얼굴을 만납니다.",
+        "en": "A glass bridge hanging about 300 m above a canyon and a boat gliding along an underground river — two other faces of Zhangjiajie in a single day."
+      },
+      "blocks": [
+        {
+          "t": "07:30",
+          "text": {
+            "ko": "호텔 조식 (뷔페)",
+            "en": "Hotel breakfast (buffet)"
+          }
+        },
+        {
+          "t": "08:30",
+          "text": {
+            "ko": "전용차량으로 장자제대협곡 이동 — 약 50분",
+            "en": "Private coach to Zhangjiajie Grand Canyon — about 50 min"
+          }
+        },
+        {
+          "t": "09:20",
+          "text": {
+            "ko": "장자제대협곡 유리다리(玻璃桥) — 길이 430m, 협곡 바닥에서 약 300m 높이의 유리 다리",
+            "en": "Zhangjiajie Grand Canyon Glass Bridge — 430 m long, about 300 m above the canyon floor"
+          }
+        },
+        {
+          "t": "11:10",
+          "text": {
+            "ko": "대협곡 계곡 산책 — 절벽 잔도와 폭포 따라",
+            "en": "Canyon walk along the cliff path and waterfalls"
+          }
+        },
+        {
+          "t": "12:30",
+          "text": {
+            "ko": "중식 — 산채 요리",
+            "en": "Lunch — mountain vegetable cooking"
+          }
+        },
+        {
+          "t": "14:00",
+          "text": {
+            "ko": "황룡동굴(黄龙洞) — 동굴 속 지하강 보트 유람(약 30분), 석순·석주 군락",
+            "en": "Yellow Dragon Cave — underground river boat ride (about 30 min) among stalactites and stone pillars"
+          }
+        },
+        {
+          "t": "16:30",
+          "text": {
+            "ko": "장자제 시내 복귀 — 약 40분",
+            "en": "Return to Zhangjiajie city — about 40 min"
+          }
+        },
+        {
+          "t": "17:30",
+          "text": {
+            "ko": "호텔 체크인 (장자제서역 인근) · 휴식",
+            "en": "Hotel check-in near Zhangjiajie West station and rest"
+          }
+        },
+        {
+          "t": "18:40",
+          "text": {
+            "ko": "석식 — 후난 향토요리",
+            "en": "Dinner — Hunan local cooking"
+          }
+        },
+        {
+          "t": "20:00",
+          "text": {
+            "ko": "호텔 복귀",
+            "en": "Back to the hotel"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔 뷔페",
+          "en": "Hotel buffet"
+        },
+        "l": {
+          "ko": "산채 요리",
+          "en": "Mountain vegetable cooking"
+        },
+        "d": {
+          "ko": "후난 향토요리",
+          "en": "Hunan local cooking"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "장자제 4~5성 호텔 (확정 예정)",
+          "en": "Zhangjiajie 4–5 star hotel (to be confirmed)"
+        },
+        "grade": "4~5성",
+        "area": {
+          "ko": "장자제 시내 — 장자제서역·톈먼산 케이블카역까지 차로 10분",
+          "en": "Zhangjiajie city — 10 min by car to Zhangjiajie West station and the Tianmen cable car"
+        }
+      },
+      "move": null
+    },
+    {
+      "n": 8,
+      "dow": {
+        "ko": "8일차",
+        "en": "Day 8"
+      },
+      "title": {
+        "ko": "장자제 → 광저우 · 융칭팡 · 주강 야유",
+        "en": "Zhangjiajie → Guangzhou · Yongqingfang · Pearl River"
+      },
+      "sub": {
+        "ko": "고속철로 남쪽 광저우로 내려와, 저녁에는 치러우 골목과 강 위에서 광저우의 첫인상을 담습니다.",
+        "en": "South by high-speed rail to Guangzhou, then arcaded lanes and the river for a first impression."
+      },
+      "blocks": [
+        {
+          "t": "07:40",
+          "text": {
+            "ko": "호텔 조식 (뷔페)",
+            "en": "Hotel breakfast (buffet)"
+          }
+        },
+        {
+          "t": "08:40",
+          "text": {
+            "ko": "장자제서역 이동 · 열차 탑승 수속",
+            "en": "Transfer to Zhangjiajie West station, board the train"
+          }
+        },
+        {
+          "t": "09:42",
+          "text": {
+            "ko": "G6151 장자제서 출발 → 15:30 광저우남 도착 (5시간 48분)",
+            "en": "G6151 departs Zhangjiajie West → Guangzhou South 15:30 (5 h 48 min)"
+          }
+        },
+        {
+          "t": "15:50",
+          "text": {
+            "ko": "전용차량으로 호텔 이동 — 약 40분",
+            "en": "Private coach to the hotel — about 40 min"
+          }
+        },
+        {
+          "t": "16:40",
+          "text": {
+            "ko": "융칭팡(永慶坊) · 언닝루 — 치러우 골목과 이소룡 조거",
+            "en": "Yongqingfang and Enning Road — arcade lanes and Bruce Lee’s ancestral house"
+          }
+        },
+        {
+          "t": "18:20",
+          "text": {
+            "ko": "석식 — 광둥요리",
+            "en": "Dinner — Cantonese"
+          }
+        },
+        {
+          "t": "19:50",
+          "text": {
+            "ko": "주강 야유 — 천자부두 승선, 약 60분",
+            "en": "Pearl River night cruise — boarding at Tianzi Pier, about 60 min"
+          }
+        },
+        {
+          "t": "21:10",
+          "text": {
+            "ko": "호텔 체크인",
+            "en": "Hotel check-in"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔 뷔페",
+          "en": "Hotel buffet"
+        },
+        "l": "",
+        "d": {
+          "ko": "광둥요리",
+          "en": "Cantonese"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "광저우 5성 호텔 (확정 예정)",
+          "en": "Guangzhou 5-star hotel (to be confirmed)"
+        },
+        "grade": "5성",
+        "area": {
+          "ko": "톈허·주강변",
+          "en": "Tianhe · Pearl River"
+        }
+      },
+      "move": "G6151"
+    },
+    {
+      "n": 9,
+      "dow": {
+        "ko": "9일차",
+        "en": "Day 9"
+      },
+      "title": {
+        "ko": "진가사 · 정통 딤섬 · 사몐다오 · 장룽 국제 서커스",
+        "en": "Chen Clan Hall · dim sum · Shamian Island · Chimelong International Circus"
+      },
+      "sub": {
+        "ko": "광저우의 아침 차 한 상과 백 년의 건축, 오후의 조계지 거리, 그리고 밤을 밝히는 국제 서커스를 하루에 담았습니다.",
+        "en": "A Cantonese morning tea table and a century of architecture, an afternoon on the old concession island, and an international circus to light up the night."
+      },
+      "blocks": [
+        {
+          "t": "08:00",
+          "text": {
+            "ko": "호텔 조식 (뷔페)",
+            "en": "Hotel breakfast (buffet)"
+          }
+        },
+        {
+          "t": "09:00",
+          "text": {
+            "ko": "진가사(陈家祠) — 광둥 민간공예박물관, 목조·석조·도자 장식",
+            "en": "Chen Clan Ancestral Hall — Guangdong folk art museum of wood, stone and ceramic ornament"
+          }
+        },
+        {
+          "t": "10:40",
+          "text": {
+            "ko": "리즈완(荔枝湾) — 시관 옛 마을 산책",
+            "en": "Liwan Lake and the old Xiguan lanes"
+          }
+        },
+        {
+          "t": "11:30",
+          "text": {
+            "ko": "정통 광저우 딤섬 미식 — 하교·차슈바오·시우마이·창펀",
+            "en": "Authentic Cantonese dim sum — shrimp dumplings, char siu bao, siu mai and rice rolls"
+          }
+        },
+        {
+          "t": "13:00",
+          "text": {
+            "ko": "사몐다오(沙面岛) — 조계지 시대 건축 · 성당 · 주강변 가로수길",
+            "en": "Shamian Island — concession-era architecture, church and riverside avenues"
+          }
+        },
+        {
+          "t": "15:00",
+          "text": {
+            "ko": "베이징루(北京路) 보행가 — 송·명 노면 유적, 쇼핑",
+            "en": "Beijing Road pedestrian street — Song and Ming road remains and shopping"
+          }
+        },
+        {
+          "t": "17:30",
+          "text": {
+            "ko": "석식 — 광둥 향토요리",
+            "en": "Dinner — Cantonese local cooking"
+          }
+        },
+        {
+          "t": "18:30",
+          "text": {
+            "ko": "전용차량으로 판위 창륭(长隆) 이동 — 약 40분",
+            "en": "Private coach to Chimelong in Panyu — about 40 min"
+          }
+        },
+        {
+          "t": "19:30",
+          "text": {
+            "ko": "장룽 국제 서커스(长隆国际大马戏) — 세계적 아크로바트·곡예 쇼 (약 80분)",
+            "en": "Chimelong International Circus — world-class acrobatics and spectacle, about 80 minutes"
+          }
+        },
+        {
+          "t": "21:10",
+          "text": {
+            "ko": "전용차량으로 호텔 복귀 — 약 40분",
+            "en": "Return to the hotel — about 40 min"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔 뷔페",
+          "en": "Hotel buffet"
+        },
+        "l": {
+          "ko": "광저우 딤섬",
+          "en": "Guangzhou dim sum"
+        },
+        "d": {
+          "ko": "광둥 향토요리",
+          "en": "Cantonese local cooking"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "광저우 5성 호텔 (확정 예정)",
+          "en": "Guangzhou 5-star hotel (to be confirmed)"
+        },
+        "grade": "5성",
+        "area": {
+          "ko": "톈허·주강변",
+          "en": "Tianhe · Pearl River"
+        }
+      },
+      "move": null
+    },
+    {
+      "n": 10,
+      "dow": {
+        "ko": "10일차",
+        "en": "Day 10"
+      },
+      "title": {
+        "ko": "바이윈산 · 화청광장 · 광저우타워 488m 일몰",
+        "en": "Baiyun Mountain · Huacheng Square · Canton Tower sunset"
+      },
+      "sub": {
+        "ko": "도시를 내려다보는 산으로 아침을 열고, 해질 무렵 광저우타워 488m 전망대에 올라 일몰과 야경을 함께 담는 날입니다.",
+        "en": "Morning on the mountain above the city, then up the 488 m Canton Tower at dusk for both the sunset and the city lights."
+      },
+      "blocks": [
+        {
+          "t": "07:40",
+          "text": {
+            "ko": "호텔 조식 (뷔페)",
+            "en": "Hotel breakfast (buffet)"
+          }
+        },
+        {
+          "t": "08:40",
+          "text": {
+            "ko": "바이윈산(白云山) 케이블카 → 마싱링 전망 · 포곡 계곡 산책",
+            "en": "Baiyun Mountain cable car to Moxing Ridge and a valley waterfall walk"
+          }
+        },
+        {
+          "t": "11:30",
+          "text": {
+            "ko": "중식 — 광둥 향토요리",
+            "en": "Lunch — Cantonese local cooking"
+          }
+        },
+        {
+          "t": "13:00",
+          "text": {
+            "ko": "화청광장 · 광저우 도서관 · 오페라하우스 외관",
+            "en": "Huacheng Square, Guangzhou Library and the Opera House exterior"
+          }
+        },
+        {
+          "t": "14:30",
+          "text": {
+            "ko": "톈허 자유시간 — 쇼핑·카페 (가이드 상담 가능)",
+            "en": "Free time in Tianhe for shopping and cafés (guide on call)"
+          }
+        },
+        {
+          "t": "16:40",
+          "text": {
+            "ko": "광저우타워 전망대 488m — 일몰에서 야경까지 (약 2시간)",
+            "en": "Canton Tower 488 m observation deck — from sunset into the night lights, about 2 hours"
+          }
+        },
+        {
+          "t": "19:00",
+          "text": {
+            "ko": "석식 — 광저우 로스트구스(烧鹅)",
+            "en": "Dinner — Guangzhou roast goose"
+          }
+        },
+        {
+          "t": "20:20",
+          "text": {
+            "ko": "호텔 복귀 · 짐 정리",
+            "en": "Back to the hotel and pack"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔 뷔페",
+          "en": "Hotel buffet"
+        },
+        "l": {
+          "ko": "광둥 향토요리",
+          "en": "Cantonese local cooking"
+        },
+        "d": {
+          "ko": "로스트구스",
+          "en": "Roast goose"
+        }
+      },
+      "stay": {
+        "name": {
+          "ko": "광저우 5성 호텔 (확정 예정)",
+          "en": "Guangzhou 5-star hotel (to be confirmed)"
+        },
+        "grade": "5성",
+        "area": {
+          "ko": "톈허·주강변",
+          "en": "Tianhe · Pearl River"
+        }
+      },
+      "move": null
+    },
+    {
+      "n": 11,
+      "dow": {
+        "ko": "귀국일",
+        "en": "Return"
+      },
+      "title": {
+        "ko": "광저우 → 인천",
+        "en": "Guangzhou → Incheon"
+      },
+      "sub": {
+        "ko": "13:20 귀국 편에 맞춰 아침을 여유 있게 씁니다. 수속 시간을 넉넉히 두고 공항으로 이동합니다.",
+        "en": "A relaxed morning before the 13:20 flight, with plenty of time for airport formalities."
+      },
+      "blocks": [
+        {
+          "t": "07:40",
+          "text": {
+            "ko": "호텔 조식 (뷔페)",
+            "en": "Hotel breakfast (buffet)"
+          }
+        },
+        {
+          "t": "09:20",
+          "text": {
+            "ko": "체크아웃 · 공항 이동 — 약 50분",
+            "en": "Check out and transfer to the airport — about 50 min"
+          }
+        },
+        {
+          "t": "10:20",
+          "text": {
+            "ko": "광저우 바이윈공항 도착 · 단체 수속 · 면세점",
+            "en": "Arrive Baiyun Airport, group check-in and duty free"
+          }
+        },
+        {
+          "t": "13:20",
+          "text": {
+            "ko": "KE868 광저우 출발",
+            "en": "KE868 departs Guangzhou"
+          }
+        },
+        {
+          "t": "17:55",
+          "text": {
+            "ko": "인천 도착",
+            "en": "Arrive Incheon"
+          }
+        }
+      ],
+      "meals": {
+        "b": {
+          "ko": "호텔 뷔페",
+          "en": "Hotel buffet"
+        },
+        "l": "",
+        "d": ""
+      },
+      "move": "KE868"
+    }
+  ],
+  "hotels": [
+    {
+      "name": {
+        "ko": "청두 5성 호텔 (확정 예정)",
+        "en": "Chengdu 5-star hotel (to be confirmed)"
+      },
+      "grade": "5성",
+      "area": {
+        "ko": "춘시루·톈푸광장 중심 — 판다기지까지 차로 40분",
+        "en": "Chunxi Road and Tianfu Square — 40 min by car to the Panda Base"
+      },
+      "room": {
+        "ko": "2인 1실 (트윈)",
+        "en": "Twin sharing"
+      },
+      "amen": [
+        {
+          "ko": "수영장",
+          "en": "Pool"
+        },
+        {
+          "ko": "피트니스",
+          "en": "Gym"
+        },
+        {
+          "ko": "레스토랑 · 뷔페 조식",
+          "en": "Restaurants and buffet breakfast"
+        },
+        {
+          "ko": "무료 Wi-Fi",
+          "en": "Free Wi-Fi"
+        }
+      ],
+      "note": {
+        "ko": "확정 호텔명·객실은 예약 확정 시 안내드립니다. 후보 — 청두 리츠칼튼 · 세인트레지스 · 인터컨티넨탈. 동급 호텔로 대체될 수 있습니다.",
+        "en": "The final hotel and rooms are confirmed at booking. Candidates — The Ritz-Carlton Chengdu, The St. Regis, InterContinental. A hotel of the same grade may be substituted."
+      },
+      "nights": 3
+    },
+    {
+      "name": {
+        "ko": "충칭 5성 호텔 (확정 예정)",
+        "en": "Chongqing 5-star hotel (to be confirmed)"
+      },
+      "grade": "5성",
+      "area": {
+        "ko": "지에팡베이·홍야동 — 야경 도보권",
+        "en": "Jiefangbei and Hongyadong, walkable to the night view"
+      },
+      "room": {
+        "ko": "2인 1실 (트윈)",
+        "en": "Twin sharing"
+      },
+      "amen": [
+        {
+          "ko": "수영장",
+          "en": "Pool"
+        },
+        {
+          "ko": "피트니스",
+          "en": "Gym"
+        },
+        {
+          "ko": "레스토랑 · 뷔페 조식",
+          "en": "Restaurants and buffet breakfast"
+        },
+        {
+          "ko": "무료 Wi-Fi",
+          "en": "Free Wi-Fi"
+        }
+      ],
+      "note": {
+        "ko": "후보 — 충칭 니코 호텔 · 하얏트 리젠시 · 인터컨티넨탈. 동급 호텔로 대체될 수 있습니다.",
+        "en": "Candidates — Niccolo Chongqing, Hyatt Regency, InterContinental. A hotel of the same grade may be substituted."
+      },
+      "nights": 2
+    },
+    {
+      "name": {
+        "ko": "장자제 4~5성 호텔 (확정 예정)",
+        "en": "Zhangjiajie 4–5 star hotel (to be confirmed)"
+      },
+      "grade": "4~5성",
+      "area": {
+        "ko": "장자제 시내 — 장자제서역·톈먼산 케이블카역까지 차로 10분",
+        "en": "Zhangjiajie city — 10 min by car to Zhangjiajie West station and the Tianmen cable car"
+      },
+      "room": {
+        "ko": "2인 1실 (트윈)",
+        "en": "Twin sharing"
+      },
+      "amen": [
+        {
+          "ko": "조식 뷔페",
+          "en": "Buffet breakfast"
+        },
+        {
+          "ko": "무료 Wi-Fi",
+          "en": "Free Wi-Fi"
+        },
+        {
+          "ko": "짐 보관",
+          "en": "Luggage storage"
+        }
+      ],
+      "note": {
+        "ko": "장자제는 5성 호텔이 적어 4~5성으로 안내합니다. 후보 — 장자제 인터컨티넨탈 · 크라운 플라자. 동급 호텔로 대체될 수 있습니다.",
+        "en": "Zhangjiajie has few five-star hotels, so a 4–5 star property is used. Candidates — InterContinental Zhangjiajie, Crowne Plaza. A hotel of the same grade may be substituted."
+      },
+      "nights": 2
+    },
+    {
+      "name": {
+        "ko": "광저우 5성 호텔 (확정 예정)",
+        "en": "Guangzhou 5-star hotel (to be confirmed)"
+      },
+      "grade": "5성",
+      "area": {
+        "ko": "톈허·주강변 — 야유 부두까지 차로 15분",
+        "en": "Tianhe and the Pearl River — 15 min by car to the cruise pier"
+      },
+      "room": {
+        "ko": "2인 1실 (트윈)",
+        "en": "Twin sharing"
+      },
+      "amen": [
+        {
+          "ko": "수영장",
+          "en": "Pool"
+        },
+        {
+          "ko": "피트니스",
+          "en": "Gym"
+        },
+        {
+          "ko": "레스토랑 · 뷔페 조식",
+          "en": "Restaurants and buffet breakfast"
+        },
+        {
+          "ko": "무료 Wi-Fi",
+          "en": "Free Wi-Fi"
+        }
+      ],
+      "note": {
+        "ko": "후보 — 포시즌스 광저우 · 만다린 오리엔탈 · 화이트 스완. 동급 호텔로 대체될 수 있습니다.",
+        "en": "Candidates — Four Seasons Guangzhou, Mandarin Oriental, White Swan. A hotel of the same grade may be substituted."
+      },
+      "nights": 3
+    }
+  ],
+  "meals": {
+    "special": [
+      {
+        "name": {
+          "ko": "사천 훠궈",
+          "en": "Sichuan hotpot"
+        },
+        "desc": {
+          "ko": "홍탕과 백탕을 함께 끓여 고기·두부·채소를 익혀 먹는 청두의 대표 식사. 맵기를 조절해 드립니다.",
+          "en": "A split red-and-white broth for meat, tofu and vegetables — Chengdu’s signature meal, with the heat adjusted for you."
+        }
+      },
+      {
+        "name": {
+          "ko": "사천 마파두부",
+          "en": "Sichuan mapo tofu"
+        },
+        "desc": {
+          "ko": "두반장과 화자오로 볶은 두부 — 청두 첫 저녁에 먹습니다.",
+          "en": "Tofu braised with chilli bean paste and Sichuan pepper on the first evening in Chengdu."
+        }
+      },
+      {
+        "name": {
+          "ko": "충칭 훠궈(구우궁)",
+          "en": "Chongqing nine-grid hotpot"
+        },
+        "desc": {
+          "ko": "아홉 칸으로 나눈 냄비에 소고기·내장·두부를 담가 먹는 충칭식. 국물이 진하고 맵습니다.",
+          "en": "A nine-grid pot of beef, offal and tofu — Chongqing style, deeper and hotter than Chengdu’s."
+        }
+      },
+      {
+        "name": {
+          "ko": "충칭 강변 디너",
+          "en": "Chongqing riverside dinner"
+        },
+        "desc": {
+          "ko": "자링강과 장강이 만나는 풍경을 바라보며 먹는 저녁 — 남빈루 강변 식당에서 강 건너 야경과 함께합니다.",
+          "en": "Dinner looking out where the Jialing meets the Yangtze, at a Nanbin Road riverside restaurant facing the skyline."
+        }
+      },
+      {
+        "name": {
+          "ko": "후난 투자족 요리",
+          "en": "Hunan and Tujia cooking"
+        },
+        "desc": {
+          "ko": "장자제 산채와 훈제 고기, 매콤한 볶음 — 대협곡과 동굴 일정 뒤에 먹는 향토 식사.",
+          "en": "Mountain vegetables, smoked pork and spicy stir-fries around the Zhangjiajie days."
+        }
+      },
+      {
+        "name": {
+          "ko": "광저우 딤섬 · 로스트구스",
+          "en": "Guangzhou dim sum and roast goose"
+        },
+        "desc": {
+          "ko": "새우교자·차슈바오·시우마이·창펀을 차와 함께, 저녁은 바삭한 거위구이. 광저우의 식탁입니다.",
+          "en": "Shrimp dumplings, char siu bao, siu mai and rice rolls with tea, then crisp roast goose — the Guangzhou table."
+        }
+      }
+    ]
+  },
+  "notes": [
+    {
+      "ko": "중국국제항공 CA402(인천 14:55 → 청두 18:00) · 대한항공 KE868(광저우 13:20 → 인천 17:55) 정규편 기준입니다. 항공 스케줄은 항공사 사정에 따라 변경될 수 있습니다.",
+      "en": "Based on scheduled Air China CA402 (Incheon 14:55 → Chengdu 18:00) and Korean Air KE868 (Guangzhou 13:20 → Incheon 17:55); timings may change by airline decision."
+    },
+    {
+      "ko": "고속철은 청두동→충칭북 G8501(09:54→11:45) · 충칭동→장자제서 G2445(09:52→11:58) · 장자제서→광저우남 G6151(09:42→15:30) 기준이며, 좌석은 2등석 지정입니다. 철도 사정에 따라 차편·시각이 바뀔 수 있습니다.",
+      "en": "Rail sectors are based on G8501 Chengdu East–Chongqing North (09:54–11:45), G2445 Chongqing East–Zhangjiajie West (09:52–11:58) and G6151 Zhangjiajie West–Guangzhou South (09:42–15:30), reserved second class. Trains and times may change by railway decision."
+    },
+    {
+      "ko": "장자제→광저우 구간은 고속철 약 5시간 50분 대신 항공(약 1시간 45분, 운항일 확인)으로 바꿀 수 있습니다. 요청 시 견적에 반영합니다.",
+      "en": "The Zhangjiajie–Guangzhou sector can be swapped from the 5 h 50 min high-speed rail to a flight (about 1 h 45 min, operating days to confirm) on request; it will be reflected in the quote."
+    },
+    {
+      "ko": "톈먼산 케이블카·유리잔도, 대협곡 유리다리, 황룡동굴 보트는 강풍·우천·동굴 수위에 따라 운행이 중단될 수 있으며, 그 경우 셔틀·다른 코스로 대체합니다.",
+      "en": "The Tianmen cable car and glass walkway, the Grand Canyon Glass Bridge and the Yellow Dragon Cave boat can suspend in high wind, heavy rain or high water; shuttles or an alternative route are used instead."
+    },
+    {
+      "ko": "장룽 국제 서커스는 공연 일정과 휴연일에 따라 9일차와 10일차 순서를 바꿀 수 있습니다. 관람석 등급은 예약 시 안내드립니다.",
+      "en": "The Chimelong International Circus schedule and closing days may swap the order of days 9 and 10; seating grade is advised at booking."
+    },
+    {
+      "ko": "판다기지는 오전 관람이 가장 좋아 개장 직후로 넣었습니다. 성수기에는 입장 예약이 조기 마감될 수 있습니다.",
+      "en": "The panda base is at its best in the morning, so it is set right after opening. Peak-season entry slots can close early."
+    },
+    {
+      "ko": "중국 입국 비자·무비자 조건은 국적과 시기에 따라 달라집니다. 출발 전 담당자가 확인해 드립니다.",
+      "en": "Visa or visa-free entry depends on nationality and timing; we confirm before departure."
+    },
+    {
+      "ko": "호텔은 등급 기준으로 안내하며, 확정 호텔명은 출발 7일 전에 안내드립니다.",
+      "en": "Hotels are shown by grade; the confirmed hotel is advised 7 days before departure."
+    }
+  ]
+},
 
   /* ===== 5대 그랜드 투어 (2026-12-18) ===== */
   /* ======================================================================

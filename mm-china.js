@@ -12,6 +12,9 @@
   · 2026-12-18 중국 4대 도시 12일 (MTA-OB-CN12, 청두·충칭·장가계·광저우) 추가 —
     CA402 인천 14:55→청두 18:00 / KE868 광저우 13:20→인천 17:55, 고속철 3구간(G8501·G2445·G6151),
     세부지역 subregion 'southwest'(서남·화남 일주) — mta-taxonomy.js 20261218a
+  · 2026-12-22 중국 11일 (MTA-OB-CN11, 청두·충칭·장가계·광저우) 추가 — Bookinchina 릴스 11일 루트 기반,
+    CA402 · G8501 · G2445 · G6151 · KE868 그대로, 장자제 2박(대협곡 유리다리 · 황룡동굴 지하 보트) · 광저우 3박(장룽 서커스 · 광저우타워 일몰)
+    · 사진 cn11-a~j (AI 이미지 생성 — 외부 라이선스 없음, images/china/SOURCES.md 참고)
 */
 window.MM_CN = [
  {
@@ -812,6 +815,153 @@ window.MM_CN = [
  "sumZh": "从仁川飞抵成都，先看大熊猫繁育研究基地与锦里，再用一天走都江堰两千两百年的水利工程和青城山。高铁两小时抵达重庆：磁器口古镇、洪崖洞十一层夜景、穿楼而过的李子坝轻轨、长江索道，再乘两江游船看双江交汇。随后三天留给张家界——天门山7,455米索道与999级天梯的通天洞、袁家界“阿凡达”峰林与天子山、金鞭溪与宝峰湖。最后在广州以陈家祠、荔枝湾早茶、永庆坊、广州塔488米观景台和珠江夜游收尾。全程专车、韩语领队与当地导游、11晚酒店（含早餐）、国际机票与三段高铁、门票和旅行保险均已包含，可按家庭、情侣或小团的人数与日期调整行程。",
  "sumJa": "仁川から成都へ飛び、ジャイアントパンダ繁育研究基地と錦里で四川省の第一印象を味わい、都江堰の二千年余りの水利遺構と青城山でもう一日。高速鉄道で二時間の重慶では、磁器口の古鎮と洪崖洞の十一層の夜景、ビルを貫く李子垻のモノレールと長江ロープウェイ、両江遊覧船から二つの川が出会う街を眺めます。張家界では天门山の7,455mロープウェイと999段の階段の天門洞、袁家界の「アバター」の峰林と天子山、金鞭渓と宝峰湖まで三日間をゆっくり使います。最後の広州では陳氏書院と茘枝湾の飲茶、永慶坊、広州塔488mの展望台、珠江ナイトクルーズで旅を閉じます。全日専用車、韓国語添乗員と現地ガイド、ホテル11泊（朝食付き）、国際線航空券と高速鉄道三区間、入場料、旅行保険を含む完全プライベート商品で、ご家族・カップル・少人数の人数と日程に合わせて調整します。",
  "sumRu": "Из Инчхона вы летите в Чэнду — питомник больших панд и переулки Цзиньли, затем целый день на ирригационных сооружениях Дуцзянъяня возрастом 2200 лет и горе Цинчэн. Два часа на скоростном поезде — и вы в Чунцине: старый город Цыцикоу, одиннадцать этажей Хунъядуна в огнях, монорельс Лицзыба, проходящий сквозь дом, канатная дорога через Янцзы и ночной круиз по двум рекам. Три неторопливых дня в Чжанцзяцзе: канатная дорога Тяньмэнь 7455 м и 999 ступеней к пещере Тяньмэнь, столбы Юаньцзяцзе и гора Тяньцзы, ручей Цзиньбянь и озеро Баофэн. Гуанчжоу завершает путь храмом Чэнь, утренним чаем в Личживань, кварталом Юнцинфан, смотровой площадкой Кантон-Тауэр 488 м и круизом по Жемчужной реке. Включены частный транспорт на всём маршруте, корейскоговорящий сопровождающий с местным гидом, 11 ночей с завтраками, международные перелёты, три участка скоростной железной дороги, входные билеты и страховка."
+},
+{
+ "code": "MTA-OB-CN11",
+ "ko": "[중국 11일] 청두·충칭·장가계·광저우 서남부·화남 핵심 일주 (10박 11일)",
+ "en": "[China 11 Days] Southwest & South China Highlights — Chengdu · Chongqing · Zhangjiajie · Guangzhou (10N11D)",
+ "zh": "[中国11天] 成都·重庆·张家界·广州 西南·华南核心环线（10晚11天）",
+ "zh-TW": "[中國11天] 成都·重慶·張家界·廣州 西南·華南核心環線（10晚11天）",
+ "ja": "[中国11日] 成都・重慶・張家界・広州 西南・華南ハイライト周遊（10泊11日）",
+ "ru": "[Китай, 11 дней] Главное на юго-западе и юге — Чэнду · Чунцин · Чжанцзяцзе · Гуанчжоу (10 ночей)",
+ "es": "[China 11 días] Lo esencial del suroeste y sur de China — Chengdu · Chongqing · Zhangjiajie · Cantón (10N11D)",
+ "vi": "[Trung Quốc 11 ngày] Tinh hoa Tây Nam – Hoa Nam — Thành Đô · Trùng Khánh · Trương Gia Giới · Quảng Châu (10 đêm 11 ngày)",
+ "th": "[จีน 11 วัน] ไฮไลต์จีนตะวันตกเฉียงใต้–ตอนใต้ — เฉิงตู · ฉงชิ่ง · จางเจียเจี้ย · กว่างโจว (10 คืน 11 วัน)",
+ "id": "[Tiongkok 11 Hari] Inti Tiongkok Barat Daya–Selatan — Chengdu · Chongqing · Zhangjiajie · Guangzhou (10M11H)",
+ "fr": "[Chine 11 jours] L’essentiel du Sud-Ouest et du Sud — Chengdu · Chongqing · Zhangjiajie · Canton (10N11J)",
+ "ar": "[الصين 11 يوماً] أبرز معالم جنوب غرب وجنوب الصين — تشنغدو · تشونغتشينغ · تشانغجياتشيه · قوانغتشو (10 ليالٍ / 11 يوماً)",
+ "hi": "[चीन 11 दिन] दक्षिण-पश्चिम और दक्षिण चीन के मुख्य आकर्षण — चेंगदू · चोंगकिंग · झांगजियाजी · ग्वांगझू (10 रातें / 11 दिन)",
+ "region": "china",
+ "subregion": "southwest",
+ "style": [
+  "family",
+  "senior",
+  "group"
+ ],
+ "days": 11,
+ "nights": 10,
+ "dur": "",
+ "price": null,
+ "photo": "images/china/cn11-a.webp",
+ "badge": "서남·화남 11일",
+ "min": 2,
+ "priv": true,
+ "three": false,
+ "sum": "인천에서 청두로 들어가 사흘을 머무릅니다. 개장 직후 자이언트 판다 번식연구기지를 찾아 새끼 판다방과 야외 방사장을 보고, 우허사와 진리거리, 콴자이샹쯔의 청나라 골목을 걷습니다. 저녁에는 사천 훠궈를 끓이고 천극 변검·불쇼를 지켜보며, 하루는 두장옌의 2,200년 관개 유적과 칭청산 도교 사찰 숲길에 씁니다. 고속철로 두 시간이면 닿는 충칭에서는 츠치커우 옛 마을과 어링공원, 열한 층 누각 홍야동의 야경을 보고, 19층 건물을 뚫고 지나가는 리쯔바 모노레일과 장강 케이블카를 탄 뒤 자링강변 디너와 량장 야경 유람선으로 밤을 마무리합니다. 장자제에서는 7,455m 톈먼산 케이블카와 유리잔도, 999계단 천문동을 오르고, 대협곡을 가로지르는 유리다리와 황룡동굴 지하 보트 유람을 즐깁니다. 마지막 광저우에서는 정통 딤섬 아침 미식, 진가사와 사몐다오·융칭팡, 장룽 국제 서커스, 광저우타워 488m 전망대의 일몰과 주강 야경 크루즈로 여행을 닫습니다. 10박 11일, 고속철 3구간으로 잇는 프라이빗 투어. 전 일정 전용차량과 한국어 인솔·현지 가이드, 4~5성 호텔 10박(2인 1실·조식 포함), 국제선 항공과 고속철, 입장료와 여행자보험이 포함되었습니다.",
+ "sumEn": "Fly from Incheon into Chengdu for three nights. A morning right after opening at the Giant Panda Breeding Research Base comes first, then Wuhou Shrine, Jinli and the Qing-dynasty lanes of Kuanzhai Alley. One evening simmers Sichuan hotpot and watches a Sichuan opera face-changing and fire show; a full day goes to the 2,200-year-old Dujiangyan irrigation works and the forest paths of Qingcheng Mountain. Two hours by high-speed rail brings Chongqing, where Ciqikou old town, Eling Park overlooking the two rivers and the eleven storeys of Hongyadong lit up at night lead on to the Liziba monorail piercing a 19-storey building, the Yangtze cableway, a riverside dinner and a Liangjiang night cruise between the Jialing and the Yangtze. In Zhangjiajie the 7,455 m Tianmen cable car, the glass walkway and the 999 steps to Tianmen Cave fill one day, and the Grand Canyon Glass Bridge with an underground boat ride through Yellow Dragon Cave fills the next. Guangzhou closes the journey with authentic dim sum, the Chen Clan Hall, Shamian Island and Yongqingfang, the Chimelong International Circus, and the sunset from the 488 m Canton Tower deck with a Pearl River night cruise. Ten nights and eleven days joined by three high-speed rail sectors: a private coach throughout, a Korean-speaking tour leader with a local guide, ten hotel nights with breakfast in 4–5 star properties (5-star in the cities, 4–5 star in Zhangjiajie), international flights, rail, admissions and travel insurance are included.",
+ "it": [
+  "1일차 인천 → 청두 — 12:50 인천공항 제1여객터미널 집결 · 14:55 중국국제항공 CA402 출발 · 18:00 청두 톈푸공항(TFU) 도착 · 19:10 전용차량으로 시내 이동(약 50분) · 20:10 석식 사천요리 · 21:40 호텔 체크인",
+  "2일차 판다기지 · 우허사 · 진리거리 · 콴자이샹쯔 · 천극 변검·불쇼 — 호텔 조식 · 08:20 청두 자이언트판다 번식연구기지(개장 직후) · 11:40 우허사 · 12:50 중식 사천 반점 · 14:20 진리거리 · 16:30 콴자이샹쯔(宽窄巷子) · 18:40 석식 사천 훠궈 · 20:00 사천극 변검·불쇼 관람 · 21:30 호텔",
+  "3일차 두장옌 · 칭청산 — 호텔 조식 · 08:30 두장옌(都江堰) 관개 유적 · 11:50 중식 두장옌 향토요리 · 13:10 칭청산(青城山) 케이블카·상청궁 · 17:00 청두 복귀(약 1시간 20분) · 18:40 석식 사천 가정식 · 20:00 호텔",
+  "4일차 청두 → 충칭(고속철) · 츠치커우 · 홍야동 — 호텔 조식 · 09:54 G8501 청두동 출발 · 11:45 충칭북 도착(1시간 51분) · 12:10 중식 충칭 샤오몐 · 13:40 츠치커우(磁器口) 고진 · 16:20 어링공원 량장 전망 · 18:00 석식 충칭 훠궈 · 19:40 홍야동(洪崖洞) 야경 · 21:00 호텔",
+  "5일차 충칭 · 리쯔바 · 장강 케이블카 · 량장 야경 — 호텔 조식 · 09:00 리쯔바역(李子坝) 모노레일 관통 · 10:00 중국삼협박물관 · 11:50 중식 · 13:00 인민대례당 외관·지에팡베이 · 15:00 장강 케이블카(长江索道) 왕복 · 16:40 난빈루 산책 · 18:20 강변 디너 · 19:50 량장 야경 유람선(약 60분) · 21:10 호텔",
+  "6일차 충칭 → 장자제(고속철) · 톈먼산 유리잔도 — 호텔 조식 · 09:52 G2445 충칭동 출발 · 11:58 장자제서 도착(2시간 6분) · 12:20 중식 후난 향토요리 · 13:40 톈먼산 케이블카(7,455m)·유리잔도·톈먼사 · 16:20 톈먼동(天門洞) 999계단 · 18:00 하산 · 19:00 석식 투자족 요리 · 20:20 호텔",
+  "7일차 장자제대협곡 유리다리 · 황룡동굴 지하 보트 — 호텔 조식 · 09:20 대협곡 유리다리(길이 430m·높이 약 300m) · 11:10 협곡 산책 · 12:30 중식 산채 요리 · 14:00 황룡동굴(黄龙洞) 지하강 보트 유람 · 16:30 장자제 시내 복귀 · 17:30 호텔 체크인 · 18:40 석식 후난 향토요리",
+  "8일차 장자제 → 광저우(고속철) · 융칭팡 · 주강 야유 — 호텔 조식 · 09:42 G6151 장자제서 출발 · 15:30 광저우남 도착(5시간 48분) · 16:40 융칭팡(永慶坊)·언닝루 · 18:20 석식 광둥요리 · 19:50 주강 야유(약 60분) · 21:10 호텔",
+  "9일차 진가사 · 정통 딤섬 · 사몐다오 · 장룽 국제 서커스 — 호텔 조식 · 09:00 진가사(광둥 민간공예박물관) · 10:40 리즈완 시관 산책 · 11:30 정통 광저우 딤섬 미식 · 13:00 사몐다오(沙面岛) · 15:00 베이징루 보행가 · 17:30 석식 광둥 향토요리 · 19:30 장룽 국제 서커스(长隆国际大马戏) · 21:10 호텔",
+  "10일차 바이윈산 · 화청광장 · 광저우타워 488m 일몰 — 호텔 조식 · 08:40 바이윈산 케이블카·마싱링 전망 · 11:30 중식 광둥 향토요리 · 13:00 화청광장·광저우 오페라하우스 외관 · 14:30 톈허 자유시간 · 16:40 광저우타워 전망대 488m(일몰~야경) · 19:00 석식 로스트구스 · 20:20 호텔",
+  "11일차 광저우 → 인천 — 호텔 조식 · 09:20 체크아웃·공항 이동(약 50분) · 10:20 바이윈공항 도착·단체 수속·면세점 · 13:20 대한항공 KE868 출발 · 17:55 인천 도착"
+ ],
+ "itEn": [
+  "Day 1 Incheon → Chengdu — 12:50 meet at Incheon Terminal 1 · 14:55 Air China CA402 departs · 18:00 arrive Chengdu Tianfu (TFU) · 19:10 private coach into the city (about 50 min) · 20:10 Sichuan dinner · 21:40 hotel check-in",
+  "Day 2 Panda Base · Wuhou Shrine · Jinli · Kuanzhai Alley · Sichuan opera — hotel breakfast · 08:20 Chengdu Research Base of Giant Panda Breeding (right after opening) · 11:40 Wuhou Shrine · 12:50 Sichuan noodles · 14:20 Jinli street · 16:30 Kuanzhai Alley · 18:40 Sichuan hotpot · 20:00 Sichuan opera face-changing and fire show · 21:30 hotel",
+  "Day 3 Dujiangyan · Qingcheng Mountain — hotel breakfast · 08:30 Dujiangyan irrigation works · 11:50 Dujiangyan lunch · 13:10 Qingcheng Mountain cable car and Shangqing Palace · 17:00 back to Chengdu (about 1 h 20 min) · 18:40 Sichuan home-style dinner · 20:00 hotel",
+  "Day 4 Chengdu → Chongqing (rail) · Ciqikou · Hongyadong — hotel breakfast · 09:54 G8501 departs Chengdu East · 11:45 arrive Chongqing North (1 h 51 min) · 12:10 Chongqing xiaomian lunch · 13:40 Ciqikou old town · 16:20 Eling Park over the two rivers · 18:00 Chongqing hotpot · 19:40 Hongyadong at night · 21:00 hotel",
+  "Day 5 Chongqing · Liziba · Yangtze cableway · Liangjiang night cruise — hotel breakfast · 09:00 Liziba monorail through the building · 10:00 Three Gorges Museum · 11:50 lunch · 13:00 People’s Great Hall and Jiefangbei · 15:00 Yangtze cableway round trip · 16:40 Nanbin Road riverside walk · 18:20 riverside dinner · 19:50 Liangjiang night cruise (about 60 min) · 21:10 hotel",
+  "Day 6 Chongqing → Zhangjiajie (rail) · Tianmen Mountain glass walkway — hotel breakfast · 09:52 G2445 departs Chongqing East · 11:58 arrive Zhangjiajie West (2 h 06 min) · 12:20 Hunan lunch · 13:40 Tianmen cable car (7,455 m) · glass walkway · Tianmen Temple · 16:20 Tianmen Cave 999 steps · 18:00 cable car down · 19:00 Tujia dinner · 20:20 hotel",
+  "Day 7 Zhangjiajie Grand Canyon Glass Bridge · Yellow Dragon Cave boat — hotel breakfast · 09:20 Grand Canyon Glass Bridge (430 m long, about 300 m high) · 11:10 canyon walk · 12:30 mountain vegetable lunch · 14:00 Yellow Dragon Cave underground river boat ride · 16:30 back to Zhangjiajie city · 17:30 hotel check-in · 18:40 Hunan dinner",
+  "Day 8 Zhangjiajie → Guangzhou (rail) · Yongqingfang · Pearl River night cruise — hotel breakfast · 09:42 G6151 departs Zhangjiajie West · 15:30 arrive Guangzhou South (5 h 48 min) · 16:40 Yongqingfang and Enning Road · 18:20 Cantonese dinner · 19:50 Pearl River night cruise (about 60 min) · 21:10 hotel",
+  "Day 9 Chen Clan Hall · dim sum · Shamian Island · Chimelong International Circus — hotel breakfast · 09:00 Chen Clan Ancestral Hall · 10:40 Liwan Lake Xiguan walk · 11:30 authentic Guangzhou dim sum · 13:00 Shamian Island · 15:00 Beijing Road · 17:30 Cantonese dinner · 19:30 Chimelong International Circus · 21:10 hotel",
+  "Day 10 Baiyun Mountain · Huacheng Square · Canton Tower sunset — hotel breakfast · 08:40 Baiyun Mountain cable car and Moxing Ridge view · 11:30 Cantonese lunch · 13:00 Huacheng Square and Opera House exterior · 14:30 free time in Tianhe · 16:40 Canton Tower 488 m deck (sunset to night view) · 19:00 roast goose dinner · 20:20 hotel",
+  "Day 11 Guangzhou → Incheon — hotel breakfast · 09:20 check out and transfer to the airport (about 50 min) · 10:20 arrive Baiyun Airport, group check-in and duty free · 13:20 Korean Air KE868 departs · 17:55 arrive Incheon"
+ ],
+ "inc": [
+  "인천 ↔ 청두 / 광저우 ↔ 인천 국제선 항공료 (중국국제항공 CA402 · 대한항공 KE868) · 유류할증료 · 공항세",
+  "고속철 3구간 — 청두동→충칭북(G8501) · 충칭동→장자제서(G2445) · 장자제서→광저우남(G6151) (2등석 지정)",
+  "호텔 10박 (2인 1실 트윈 · 조식 포함) — 청두 3박 · 충칭 2박 · 장자제 2박 · 광저우 3박",
+  "전용차량 1대 · 일정 전일 (공항·역·공원 송영 포함)",
+  "한국어 인솔자 + 현지 가이드 (영어 가이드 선택 가능)",
+  "일정표 기재 식사 (조식 10 · 중식 8 · 석식 10) — 사천 훠궈 · 천극 변검·불쇼 · 충칭 훠궈 · 충칭 강변 디너 · 광저우 딤섬",
+  "관광지 입장료 — 판다기지 · 우허사 · 두장옌 · 칭청산 · 츠치커우 · 톈먼산(케이블카·유리잔도) · 대협곡 유리다리 · 황룡동굴(지하 보트) · 진가사 · 장룽 국제 서커스 · 광저우타워 488m",
+  "케이블카·엘리베이터·유람선 — 칭청산 · 톈먼산 · 장강 케이블카 · 량장 유람선 · 황룡동굴 보트 · 주강 야유",
+  "사천극 변검·불쇼 관람",
+  "여행자보험 (국내 원 보험 기준)"
+ ],
+ "incEn": [
+  "Return international air fare Incheon–Chengdu and Guangzhou–Incheon (Air China CA402 · Korean Air KE868), fuel surcharge and airport tax",
+  "Three high-speed rail sectors — Chengdu East–Chongqing North (G8501), Chongqing East–Zhangjiajie West (G2445), Zhangjiajie West–Guangzhou South (G6151), reserved second class",
+  "10 hotel nights in twin rooms with breakfast — Chengdu 3, Chongqing 2, Zhangjiajie 2, Guangzhou 3",
+  "Private coach for the whole itinerary, including airport, station and park transfers",
+  "Korean-speaking tour leader with a local guide (English-speaking guide on request)",
+  "Meals as listed (10 breakfasts, 8 lunches, 10 dinners), including Sichuan hotpot, the Sichuan opera face-changing and fire show, Chongqing hotpot, a Chongqing riverside dinner and Guangzhou dim sum",
+  "Admissions — Panda Base, Wuhou Shrine, Dujiangyan, Qingcheng Mountain, Ciqikou, Tianmen Mountain (cable car and glass walkway), Grand Canyon Glass Bridge, Yellow Dragon Cave (underground boat), Chen Clan Hall, Chimelong International Circus, Canton Tower 488 m",
+  "Cable cars, elevators and cruises — Qingcheng, Tianmen, Yangtze cableway, Liangjiang night cruise, Yellow Dragon Cave boat, Pearl River night cruise",
+  "Sichuan opera face-changing and fire show",
+  "Travel insurance (Korean domestic insurer basis)"
+ ],
+ "exc": [
+  "가이드 · 기사 팁",
+  "개인 경비 · 음료 · 주류",
+  "1인 1실 사용 시 싱글차지",
+  "자유시간 식사 · 쇼핑",
+  "선택 관광 · 추가 입장료",
+  "비자 발급 비용 (필요 시)",
+  "천재지변 · 결항 · 열차 지연에 따른 추가 비용"
+ ],
+ "excEn": [
+  "Guide and driver tips",
+  "Personal expenses, drinks and alcohol",
+  "Single supplement for sole use of a room",
+  "Meals during free time and shopping",
+  "Optional tours and extra admissions",
+  "Visa fees where required",
+  "Extra costs from weather, cancelled flights or delayed trains"
+ ],
+ "tags": [
+  "#중국11일",
+  "#서남화남",
+  "#청두판다",
+  "#충칭홍야동",
+  "#장자제유리다리",
+  "#광저우타워"
+ ],
+ "dep": {
+  "ko": "매일 출발 (프라이빗 · 최소 2명) · 인천→청두 CA402 14:55 / 광저우→인천 KE868 13:20",
+  "en": "Daily departures (private, min. 2) · Incheon→Chengdu CA402 14:55 / Guangzhou→Incheon KE868 13:20"
+ },
+ "city": {
+  "ko": "청두 · 충칭 · 장자제 · 광저우",
+  "en": "Chengdu · Chongqing · Zhangjiajie · Guangzhou"
+ },
+ "meet": [
+  {
+   "t": "14:55",
+   "ko": "인천 출발 CA402 (매일) → 18:00 청두 톈푸 도착",
+   "en": "CA402 departs Incheon 14:55 (daily) → Chengdu Tianfu 18:00"
+  },
+  {
+   "t": "13:20",
+   "ko": "광저우 출발 KE868 → 17:55 인천 도착",
+   "en": "KE868 departs Guangzhou 13:20 → Incheon 17:55"
+  }
+ ],
+ "tz": "Asia/Shanghai",
+ "rooms": [
+  1,
+  2
+ ],
+ "roomJoin": false,
+ "care": [
+  "airportPickup",
+  "guide",
+  "car",
+  "emergency"
+ ],
+ "guide": true,
+ "sumZh": "从仁川飞抵成都，连住三晚。开园即入大熊猫繁育研究基地看幼年熊猫与户外放养区，再访武侯祠、锦里和宽窄巷子的清代街巷。夜晚品尝四川火锅并观看川剧变脸·吐火表演，另用一天游览两千两百年的都江堰水利工程与青城山道观林荫。乘高铁两小时抵达重庆：磁器口古镇、鹅岭公园两江汇流观景、洪崖洞十一层夜景，接着乘穿越十九层楼的李子坝轻轨与长江索道，在嘉陵江畔用晚餐并乘两江游船欣赏夜景。张家界用两天走天门山7,455米索道与玻璃栈道、999级台阶的天门洞，以及横跨大峡谷的玻璃桥和黄龙洞地下河游船。最后在广州以正宗早茶点心、陈家祠、沙面岛与永庆坊、长隆国际大马戏、广州塔488米观景台日落和珠江夜游收尾。10晚11天，以三段高铁相连的私家团：全程专车、韩语领队与当地导游、十晚4~5星酒店含早餐（城市为5星，张家界为4~5星）、国际机票与高铁、门票及旅行保险均已包含。",
+ "sumZhTw": "從仁川飛抵成都，連住三晚。開園即入大熊貓繁育研究基地看幼年熊貓與戶外放養區，再訪武侯祠、錦里和寬窄巷子的清代街巷。夜晚品嚐四川火鍋並觀看川劇變臉·吐火表演，另用一天遊覽兩千兩百年的都江堰水利工程與青城山道觀林蔭。乘高鐵兩小時抵達重慶：磁器口古鎮、鵝嶺公園兩江匯流觀景、洪崖洞十一層夜景，接著乘穿越十九層樓的李子垻輕軌與長江索道，在嘉陵江畔用晚餐並乘兩江遊船欣賞夜景。張家界用兩天走天門山7,455米索道與玻璃棧道、999級台階的天門洞，以及橫跨大峽谷的玻璃橋和黃龍洞地下河遊船。最後在廣州以正宗早茶點心、陳家祠、沙面島與永慶坊、長隆國際大馬戲、廣州塔488米觀景台日落和珠江夜遊收尾。10晚11天，以三段高鐵相連的私家團：全程專車、韓語領隊與當地導遊、十晚4~5星酒店含早餐（城市為5星，張家界為4~5星）、國際機票與高鐵、門票及旅行保險均已包含。",
+ "sumJa": "仁川から成都へ飛び、三泊します。開園直後のジャイアントパンダ繁育研究基地で子パンダと屋外放飼場を見たあと、武侯祠、錦里、寛窄巷子の清代の路地を歩きます。夜は四川火鍋を囲み、川劇の変臉・火吹きショーを観賞。もう一日は都江堰の二千二百年の水利遺構と青城山の道観の森の道へ。高速鉄道で二時間の重慶では、磁器口の古鎮、両江の合流を見下ろす鵝嶺公園、十一層が灯る洪崖洞の夜景を巡り、十九階建てのビルを貫く李子垻モノレールと長江ロープウェイに乗り、嘉陵江沿いのディナーと両江遊覧船の夜景で締めくくります。張家界では天門山の7,455mロープウェイ、ガラス製の桟道、999段の階段の天門洞に登り、大峡谷に架かるガラス橋と黄龍洞の地下河ボート遊覧を楽しみます。最後の広州では本格的な飲茶、陳氏書院、沙面島と永慶坊、長隆国際サーカス、広州塔488m展望台の夕日と珠江ナイトクルーズで旅を閉じます。10泊11日、高速鉄道三区間で結ぶプライベートツアー。終日専用車、韓国語添乗員と現地ガイド、4〜5つ星ホテル10泊（朝食付き・都市部は5つ星、張家界は4〜5つ星）、国際線航空券と鉄道、入場料、旅行保険を含みます。",
+ "sumRu": "Из Инчхона в Чэнду — три ночи в городе. Сразу после открытия — питомник больших панд (детская комната и открытые вольеры), затем храм Ухоу, переулки Цзиньли и цинские улочки Куаньчжай. Один вечер — сычуаньский хого и представление сычуаньской оперы с меняющимися масками и огнём; ещё один день — ирригационные сооружения Дуцзянъяня возрастом 2200 лет и лесистые тропы горы Цинчэн. Два часа на скоростном поезде — и вы в Чунцине: старый город Цыцикоу, парк Элин с видом на слияние двух рек, одиннадцать этажей Хунъядуна в огнях, монорельс Лицзыба, проходящий сквозь 19-этажный дом, канатная дорога через Янцзы, ужин на набережной и ночной круиз по двум рекам. В Чжанцзяцзе — канатная дорога Тяньмэнь 7455 м, стеклянная тропа и 999 ступеней к пещере Тяньмэнь, а на следующий день — стеклянный мост через Большой каньон и лодка по подземной реке пещеры Хуанлун. Гуанчжоу завершает путь настоящим димсамом, храмом клана Чэнь, островом Шамянь и Юнцинфаном, цирком Чимэлонг, закатом со смотровой площадки Кантон-Тауэр 488 м и ночным круизом по Жемчужной реке. 10 ночей и 11 дней, три участка скоростной железной дороги; включены частный транспорт, корейскоговорящий сопровождающий с местным гидом, 10 ночей в отелях 4–5* с завтраками (5* в городах, 4–5* в Чжанцзяцзе), международные перелёты, билеты на поезда и входные билеты, страховка."
 },
 {
  "code": "MTA-OB-HAK23",

@@ -265,7 +265,9 @@
     nameInp.setAttribute('placeholder', t('namePh'));
     nameInp.setAttribute('aria-label', t('namePh'));
     var foot = document.getElementById('ipPickFoot');
-    foot.textContent = (P.b2e ? (P.cn || P.b2e) + (P.co ? ' · ' + P.co : '') + ' · ' : '') + t('poweredBy') + ' · ' + t('bannerSos') + ' · ' + t('bannerMap');
+    foot.textContent = P.b2e
+      ? ((P.cn || P.b2e) + (P.co ? ' · ' + P.co : '') + ' · ' + t('poweredBy'))
+      : ('MAN TO MAN Korea · ' + t('bannerHome') + ' · ' + t('bannerSos') + ' · ' + t('bannerMap'));
     var co = document.getElementById('ipPickCo');
     if (P.b2e) {
       co.hidden = false;

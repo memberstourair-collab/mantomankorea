@@ -400,11 +400,103 @@
     + '@media (min-width:700px){.cs-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}'
     + '@media (max-width:360px){.cs-grid{grid-template-columns:minmax(0,1fr)}}';
 
+
+  /* ⛳ 기업 골프 시트 깔끔 업그레이드 (2026-12-22) */
+  var CSS4 = ''
+    + '.cgf-sheet{padding-left:16px!important;padding-right:16px!important}'
+    + '.cgf-hero{position:relative;overflow:hidden;border-radius:20px;padding:20px 18px 18px;margin:0 0 14px;color:#fff;background:linear-gradient(104deg,rgba(5,42,48,.96) 0%,rgba(7,74,74,.93) 46%,rgba(10,124,120,.82) 80%,rgba(16,158,148,.68) 100%),url("images/golf-jeju-3.webp") center 58%/cover no-repeat;box-shadow:0 18px 34px -24px rgba(6,60,62,.8)}'
+    + '.cgf-hero::after{content:"";position:absolute;right:-60px;top:-60px;width:190px;height:190px;border-radius:50%;background:radial-gradient(circle,rgba(244,201,93,.36),rgba(244,201,93,0) 68%);pointer-events:none}'
+    + '.cgf-kick{position:relative;z-index:1;display:inline-flex;align-items:center;gap:5px;font-size:10px;font-weight:800;letter-spacing:.1em;color:#F6D77A;border:1px solid rgba(246,215,122,.45);background:rgba(246,215,122,.12);border-radius:999px;padding:4px 10px}'
+    + '.cgf-hero h3{position:relative;z-index:1;margin:10px 0 5px;font-size:21px;font-weight:800;letter-spacing:-.03em;line-height:1.25;color:#fff;word-break:keep-all}'
+    + '.cgf-hero p{position:relative;z-index:1;margin:0;font-size:12px;line-height:1.6;color:rgba(235,250,248,.92);word-break:keep-all}'
+    + '.cgf-hero p code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:11px;font-weight:800;color:#0B4A48;background:#EAFBF8;border-radius:6px;padding:1px 6px;margin-left:3px}'
+    + '.cgf-chips{position:relative;z-index:1;display:flex;flex-wrap:wrap;gap:5px 6px;margin:10px 0 0}'
+    + '.cgf-chips span{font-size:11px;font-weight:700;color:#EAFBF8;background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:4px 9px;white-space:nowrap}'
+    + '.cgf-hero-acts{position:relative;z-index:1;display:flex;gap:7px;flex-wrap:wrap;margin:14px 0 0}'
+    + '.cgf-hcta,.cgf-hghost{min-height:44px;padding:0 16px;border-radius:12px;font:inherit;font-size:13px;font-weight:800;font-family:inherit;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:5px;white-space:nowrap}'
+    + '.cgf-hcta{border:0;background:linear-gradient(135deg,#17C6BC,#0A918B);color:#fff;box-shadow:0 12px 22px -14px rgba(0,0,0,.55)}'
+    + '.cgf-hghost{background:rgba(255,255,255,.10);border:1.5px solid rgba(255,255,255,.38);color:#fff}'
+    + '.cgf-sec-h{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap;margin:16px 0 8px;font-size:13px;font-weight:800;color:#0B2228;letter-spacing:-.02em}'
+    + '.cgf-sec-h small{font-size:11px;font-weight:600;color:#6b7f7d}'
+    + '.cgf-opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin:0 0 4px}'
+    + '.cgf-opt{padding:9px 10px;gap:8px;border-radius:13px}'
+    + '.cgf-opt .ic{flex-basis:32px;width:32px;height:32px;font-size:16px;border-radius:10px}'
+    + '.cgf-opt .tx b{font-size:12.5px;white-space:normal;word-break:keep-all;line-height:1.25}'
+    + '.cgf-opt .tx small{font-size:10.5px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}'
+    + '.cgf-opt .go{display:none}'
+    + '.cgf-opt:last-child:nth-child(odd){grid-column:1/-1}'
+    + '.cgf-bens{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}'
+    + '.cgf-ben{display:flex;flex-direction:column;min-width:0;padding:13px;border:1.5px solid #D5EFE9;border-radius:17px;background:#fff;box-shadow:0 10px 22px -18px rgba(10,120,116,.55)}'
+    + '.cgf-ben.gold{border-color:#EFDDA8;background:linear-gradient(180deg,#FFFDF6,#FFFFFF)}'
+    + '.cgf-ben-top{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-bottom:7px}'
+    + '.cgf-ben-ic{width:36px;height:36px;border-radius:11px;display:grid;place-items:center;font-size:18px;line-height:1;background:linear-gradient(140deg,#E7FBF8,#D6F1F7)}'
+    + '.cgf-ben.gold .cgf-ben-ic{background:linear-gradient(140deg,#FDF3D6,#F7E3AC)}'
+    + '.cgf-ben-tag{font-size:8.5px;font-weight:800;letter-spacing:.07em;color:#0A8D86;background:#EAF8F6;border:1px solid #CFEFEA;border-radius:999px;padding:3px 7px;white-space:nowrap}'
+    + '.cgf-ben.gold .cgf-ben-tag{color:#8A6414;background:#FBF0D2;border-color:#F0E0B4}'
+    + '.cgf-ben h4{margin:0 0 4px;font-size:14px;font-weight:800;letter-spacing:-.03em;line-height:1.3;color:#0D2E2C}'
+    + '.cgf-ben h4 small{display:inline;font-size:11px;color:#5E7C79;font-weight:700}'
+    + '.cgf-ben p{margin:0 0 7px;font-size:11px;line-height:1.5;color:#5E7C79;word-break:keep-all}'
+    + '.cgf-ben ul{list-style:none;margin:0 0 10px;padding:0;display:flex;flex-direction:column;gap:4px}'
+    + '.cgf-ben li{position:relative;padding-left:15px;font-size:11px;line-height:1.45;color:#264744;word-break:keep-all}'
+    + '.cgf-ben li::before{content:"✓";position:absolute;left:0;top:0;font-size:10px;font-weight:800;color:#0D9488}'
+    + '.cgf-ben.gold li::before{color:#B8860B}'
+    + '.cgf-ben-btn{margin-top:auto;min-height:40px;width:100%;padding:5px 8px;border-radius:11px;border:1.5px solid #12B7B0;background:#fff;color:#0A7D78;font:inherit;font-family:inherit;font-size:11.5px;font-weight:800;cursor:pointer;line-height:1.3}'
+    + '.cgf-ben.gold .cgf-ben-btn{border-color:transparent;background:linear-gradient(135deg,#D9A62E,#B8860B);color:#fff}'
+    + '.cgf-note{margin:8px 0 0;font-size:10.5px;color:#7A8F8C;line-height:1.5}'
+    + '.cgf-form-wrap{scroll-margin-top:70px}'
+    + '.cgf-form{background:#fff;border:1.5px solid #CFEDE7;border-radius:18px;padding:14px;box-shadow:0 12px 28px -22px rgba(8,120,116,.65)}'
+    + '.cgf-form.cgf-flash{animation:cgfFlash 1.1s ease}'
+    + '@keyframes cgfFlash{0%{box-shadow:0 0 0 0 rgba(18,183,176,.55)}100%{box-shadow:0 0 0 12px rgba(18,183,176,0)}}'
+    + '.cgf-auto{display:flex;flex-wrap:wrap;gap:5px 7px;align-items:center;margin:0 0 10px;font-size:11px;font-weight:700;color:#45605f}'
+    + '.cgf-auto span{display:inline-flex;align-items:center;gap:4px;background:#F1FAF8;border:1px solid #CFE9E6;border-radius:999px;padding:4px 9px}'
+    + '.cgf-auto code{font-family:ui-monospace,Menlo,Consolas,monospace;font-weight:800;font-size:10.5px;color:#0B6B67}'
+    + '.cgf-two{display:grid;grid-template-columns:1fr 1fr;gap:9px}'
+    + '.cgf-row{margin:0 0 9px;min-width:0}'
+    + '.cgf-form label{display:block;font-size:11px;font-weight:800;color:#45605f;margin:0 0 4px}'
+    + '.cgf-form .opt{font-weight:600;color:#8DA3A0}'
+    + '.cgf-form input,.cgf-form select{width:100%;box-sizing:border-box;height:42px;padding:0 10px;border:1.5px solid #CFE9E6;border-radius:11px;background:#fff;font:inherit;font-size:13px;color:#0D2E2C;font-family:inherit}'
+    + '.cgf-form input:focus,.cgf-form select:focus{outline:none;border-color:#12B7B0;box-shadow:0 0 0 3px rgba(18,183,176,.14)}'
+    + '.cgf-seg{display:flex;gap:5px;flex-wrap:wrap}'
+    + '.cgf-seg-b{flex:1 1 auto;min-width:0;height:42px;padding:0 8px;border-radius:11px;border:1.5px solid #CFE9E6;background:#F7FBFA;font:inherit;font-family:inherit;font-size:12px;font-weight:800;color:#2D5552;cursor:pointer;white-space:nowrap}'
+    + '.cgf-seg-b.on{background:linear-gradient(135deg,#12B7B0,#089490);border-color:transparent;color:#fff}'
+    + '.cgf-crow{display:flex;gap:5px;align-items:center;min-width:0}'
+    + '.cgf-crow .cgf-seg{flex:0 0 auto;flex-wrap:nowrap}'
+    + '.cgf-crow .cgf-seg-b{flex:0 0 auto;padding:0 8px;font-size:11px}'
+    + '.cgf-crow input{flex:1 1 110px;min-width:0}'
+    + '.cgf-err{color:#b4231f;font-size:11.5px;font-weight:800;min-height:16px;margin:2px 0 6px;line-height:1.45}'
+    + '.cgf-sub{height:auto;min-height:48px;white-space:normal;line-height:1.3;font-size:14px}'
+    + '.cgf-foot{margin:7px 0 0;font-size:10.5px;color:#7A8F8C;line-height:1.5;text-align:center}'
+    + '.cgf-done{background:#fff;border:1.5px solid #BFE8DC;border-radius:18px;padding:20px 14px;text-align:center;box-shadow:0 12px 28px -22px rgba(8,120,116,.65)}'
+    + '.cgf-done-ic{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;margin:0 auto 8px;font-size:23px;background:linear-gradient(140deg,#E7FBF8,#D6F1F7);border:1px solid #C9ECE7}'
+    + '.cgf-done h4{margin:0 0 4px;font-size:17px;font-weight:800;letter-spacing:-.03em;color:#0D2E2C}'
+    + '.cgf-done p{margin:0;font-size:12px;color:#5E7C79;line-height:1.55}'
+    + '.cgf-done p.ref b{color:#0A7D78}'
+    + '.cgf-done p.ref code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:11px;font-weight:800;color:#0B6B67;background:#F1FAF8;border:1px solid #BDE9E4;border-radius:6px;padding:1px 5px;margin-left:3px}'
+    + '.cgf-recap{display:flex;flex-wrap:wrap;justify-content:center;gap:5px;margin:10px 0 10px}'
+    + '.cgf-recap span{font-size:11px;font-weight:800;color:#0B7A70;background:#EFF9F7;border:1px solid #D3EBE6;border-radius:999px;padding:3px 9px;white-space:nowrap}'
+    + '.cgf-done-acts{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin:10px 0 0}'
+    + '.cgf-done-acts a,.cgf-done-acts button{min-height:40px;padding:0 12px;border-radius:11px;font:inherit;font-family:inherit;font-size:12px;font-weight:800;display:inline-flex;align-items:center;justify-content:center;gap:4px;text-decoration:none;cursor:pointer;white-space:nowrap}'
+    + '.cgf-done-acts a{border:1.5px solid #12B7B0;background:#fff;color:#0A7D78}'
+    + '.cgf-done-acts a:first-child{border-color:transparent;background:linear-gradient(135deg,#12B7B0,#06807D);color:#fff}'
+    + '.cgf-done-acts button{border:1.5px solid #CFE9E6;background:#F7FBFA;color:#2D5552}'
+    + '.cgf-faq{display:flex;flex-direction:column;gap:6px}'
+    + '.cgf-faq-i{border:1.5px solid #D5EFE9;border-radius:13px;background:#fff;overflow:hidden}'
+    + '.cgf-faq-i summary{list-style:none;display:flex;align-items:center;gap:8px;padding:11px 12px;font-size:12px;font-weight:800;color:#0D2E2C;line-height:1.45;cursor:pointer}'
+    + '.cgf-faq-i summary::-webkit-details-marker{display:none}'
+    + '.cgf-faq-i summary .q{flex:none;width:20px;height:20px;border-radius:7px;display:grid;place-items:center;font-size:10px;font-weight:800;color:#fff;background:linear-gradient(135deg,#12B7B0,#089490)}'
+    + '.cgf-faq-i summary .tx{flex:1 1 auto;min-width:0}'
+    + '.cgf-faq-i summary .ar{flex:none;color:#0A8D86;font-size:16px;line-height:1;transition:transform .2s}'
+    + '.cgf-faq-i[open] summary .ar{transform:rotate(45deg)}'
+    + '.cgf-faq-i .a{padding:0 12px 11px 40px;font-size:11.5px;line-height:1.6;color:#4F6D69;word-break:keep-all}'
+    + '.cgf-faq-i .a p{margin:0}'
+    + '@media (max-width:720px){.cgf-bens{grid-template-columns:minmax(0,1fr)}.cgf-ben{padding:13px 14px}}'
+    + '@media (max-width:440px){.cgf-two{grid-template-columns:1fr;gap:0}.cgf-crow{flex-wrap:wrap}.cgf-crow .cgf-seg{flex:1 1 100%}.cgf-crow .cgf-seg-b{flex:1 1 0}.cgf-crow input{flex:1 1 100%}.cgf-hero h3{font-size:19px}.cgf-hero-acts .cgf-hcta,.cgf-hero-acts .cgf-hghost{flex:1 1 100%}}';
+
   function injectCss() {
     if (document.getElementById('mmCorpCss')) return;
     var st = document.createElement('style');
     st.id = 'mmCorpCss';
-    st.textContent = CSS + CSS2 + CSS3;
+    st.textContent = CSS + CSS2 + CSS3 + CSS4;
     (document.head || document.documentElement).appendChild(st);
   }
 
@@ -1514,55 +1606,325 @@
     });
   }
 
-  /* ------------------------------------------------------------ ⛳ 기업 골프 · 비즈니스 라운딩 (2026-12-21)
-     기업 담당자가 비즈니스 라운딩·임원 라운딩·사내 골프대회를 바로 견적 요청하거나
-     골프·파크골프 채널(#golf)로 이동합니다. 견적은 기존 quoteSheet(CORP_META 포함)로 이어집니다. */
+  /* ------------------------------------------------------------ ⛳ 기업 골프 · 비즈니스 라운딩 (2026-12-21 · 2026-12-22 깔끔 업그레이드)
+     기업 담당자가 임원·VIP 라운딩, 부서·워크숍·고객사 단체, 사내 골프대회를
+     깔끔한 히어로 + 기업 맞춤 특전 3종 + 1분 간편 견적(실DB inquiries) + FAQ 로 한 번에 요청합니다.
+     · 접수: Supabase inquiries — kind='general' · [CORP_META] · agent_code=기업코드 (기존 기업 맞춤 견적과 같은 경로)
+     · 회사명·기업코드(cfg.company_name · cfg.corp_code)는 자동으로 채워집니다. */
   var CORP_GOLF_OPTS = [
-    { k: 'dom', ic: '🇰🇷', t: '국내 비즈니스 골프', s: '제주·평창·태안·여수 — 국내 명문 코스 비즈니스 라운딩', mode: 'in', kind: '골프', dest: '제주', dur: '1박 2일', pax: 4,
-      msg: '국내 비즈니스 골프 라운딩 견적 문의입니다. 인원·코스·출발일을 조정해 주세요.' },
-    { k: 'ovs', ic: '🌏', t: '해외 비즈니스 골프', s: '해구·방콕·호치민·다낭·가고시마·하문·괌', mode: 'out', kind: '골프', dest: '해구', dur: '3박 4일', pax: 4,
-      msg: '해외 비즈니스 골프 라운딩 견적 문의입니다. 인원·코스·출발일을 조정해 주세요.' },
-    { k: 'exec', ic: '👔', t: '임원 라운딩', s: '임원·VIP 동반 — 조용한 명문 코스 · 전용 차량 · 식사', mode: 'in', kind: '골프', dest: '', dur: '일정 협의', pax: 4,
-      msg: '임원 라운딩 견적 문의입니다. 조용한 명문 코스와 전용 차량·식사 포함으로 부탁드립니다.' },
-    { k: 'event', ic: '🏆', t: '사내 골프대회', s: '전사·부서 골프대회 — 시상 · 식사 · 차량 · 기념품', mode: 'in', kind: '골프', dest: '', dur: '1박 2일', pax: 40,
-      msg: '사내 골프대회 견적 문의입니다. 인원·코스·식사·시상·차량을 함께 구성해 주세요.' },
-    { k: 'park', ic: '🏌️', t: '파크골프 단체·사내 대회', s: '동호회·시니어·사내 파크골프 대회', mode: 'in', kind: '골프', dest: '화천', dur: '1박 2일', pax: 20,
-      msg: '파크골프 단체·사내 대회 견적 문의입니다. 인원·코스·식사·차량을 함께 구성해 주세요.' }
+    { k: 'dom', ic: '🇰🇷', t: '국내 비즈니스 골프', s: '제주·평창·태안·여수 — 국내 명문 코스 비즈니스 라운딩', type: 'biz', region: 'dom', pax: 4,
+      memo: '국내 비즈니스 골프 라운딩 견적 문의입니다. 인원·코스·출발일을 조정해 주세요.' },
+    { k: 'ovs', ic: '🌏', t: '해외 비즈니스 골프', s: '해구·방콕·호치민·다낭·가고시마·하문·괌', type: 'biz', region: 'ovs', pax: 4,
+      memo: '해외 비즈니스 골프 라운딩 견적 문의입니다. 인원·코스·출발일을 조정해 주세요.' },
+    { k: 'exec', ic: '👔', t: '임원 라운딩', s: '임원·VIP 동반 — 조용한 명문 코스 · 전용 차량 · 식사', type: 'exec', region: 'any', pax: 4,
+      memo: '임원 라운딩 견적 문의입니다. 조용한 명문 코스와 전용 차량·식사 포함으로 부탁드립니다.' },
+    { k: 'event', ic: '🏆', t: '사내 골프대회', s: '전사·부서 골프대회 — 시상 · 식사 · 차량 · 기념품', type: 'event', region: 'dom', pax: 40,
+      memo: '사내 골프대회 견적 문의입니다. 인원·코스·식사·시상·차량을 함께 구성해 주세요.' },
+    { k: 'park', ic: '🏌️', t: '파크골프 단체·사내 대회', s: '동호회·시니어·사내 파크골프 대회', type: 'park', region: 'dom', pax: 20,
+      memo: '파크골프 단체·사내 대회 견적 문의입니다. 인원·코스·식사·차량을 함께 구성해 주세요.' }
   ];
-  function golfSheet() {
-    var cfg = CORP.cfg; if (!cfg) return;
-    if (window.MM_NAV && MM_NAV.enter) MM_NAV.enter({ k: 'corp-golf' });
-    var html = '<button class="close" data-act="close-sheet" aria-label="닫기">✕</button>' +
-      '<div class="body cfl-sheet" style="padding-top:20px">' +
-      '<div class="cf-interp-hd"><span class="cf-interp-ic" aria-hidden="true">⛳</span><div>' +
-      '<h3 style="margin:0">⛳ 기업 골프 · 비즈니스 라운딩</h3>' +
-      '<p class="note" style="margin:2px 0 0"><b>' + esc(cfg.company_name) + '</b> · <code>' + esc(cfg.corp_code) + '</code> — ' + esc('국내·해외 비즈니스 골프 · 임원 라운딩 · 사내 골프대회 · 파크골프 대회 견적을 한 번에 요청합니다.') + '</p></div></div>' +
-      '<div class="cfg-opt">' + CORP_GOLF_OPTS.map(function (o) {
-        return '<button type="button" class="cfg-b" data-cg-opt="' + o.k + '"><span class="ic" aria-hidden="true">' + o.ic + '</span>' +
-          '<span class="tx"><b>' + esc(o.t) + '</b><small>' + esc(o.s) + '</small></span><span class="go" aria-hidden="true">견적 ›</span></button>';
+  var CG_TYPES = [
+    { k: 'exec', t: '임원·VIP 라운딩' },
+    { k: 'group', t: '부서·워크숍·고객사 단체' },
+    { k: 'event', t: '사내 골프대회' },
+    { k: 'biz', t: '비즈니스 라운딩' },
+    { k: 'park', t: '파크골프 단체·대회' }
+  ];
+  var CG_REGS = [{ k: 'dom', t: '국내', ic: '🇰🇷' }, { k: 'ovs', t: '해외', ic: '🌏' }, { k: 'any', t: '아직 미정', ic: '🗺️' }];
+  var CG_CHS = [{ k: 'phone', t: '전화', ic: '📞' }, { k: 'email', t: '이메일', ic: '✉️' }, { k: 'kakao', t: '카톡', ic: '💬' }];
+  var CG = { type: 'biz', region: 'any', pax: '4', paxAuto: true, month: '', name: '', dept: '', ch: 'phone', contact: '', memo: '', busy: false, done: null };
+
+  function cgTypeLabel(k) { for (var i = 0; i < CG_TYPES.length; i++) if (CG_TYPES[i].k === k) return CG_TYPES[i].t; return CG_TYPES[3].t; }
+  function cgRegLabel(k) { for (var i = 0; i < CG_REGS.length; i++) if (CG_REGS[i].k === k) return CG_REGS[i].t; return '아직 미정'; }
+  function cgChLabel(k) { for (var i = 0; i < CG_CHS.length; i++) if (CG_CHS[i].k === k) return CG_CHS[i].t; return '전화'; }
+  function cgReset() {
+    CG.type = 'biz'; CG.region = 'any'; CG.pax = '4'; CG.paxAuto = true; CG.month = '';
+    CG.name = ''; CG.dept = ''; CG.ch = 'phone'; CG.contact = ''; CG.memo = ''; CG.busy = false; CG.done = null;
+  }
+  function cgMonthOptions() {
+    var out = '<option value="">선택해 주세요</option><option value="asap"' + (CG.month === 'asap' ? ' selected' : '') + '>빠른 시일 내 (1개월 이내)</option>';
+    var d = new Date(); d.setDate(1);
+    for (var i = 0; i < 12; i++) {
+      var y = d.getFullYear(), m = d.getMonth() + 1, val = y + '-' + ('0' + m).slice(-2);
+      out += '<option value="' + val + '"' + (CG.month === val ? ' selected' : '') + '>' + y + '년 ' + m + '월</option>';
+      d.setMonth(d.getMonth() + 1);
+    }
+    return out;
+  }
+  function cgFormHTML() {
+    var cfg = CORP.cfg; if (!cfg) return '';
+    var depts = cfg.departments || [];
+    var deptSel = depts.length
+      ? '<select id="cgfDept" name="dept">' + depts.map(function (d) { return '<option value="' + esc(d) + '"' + (CG.dept === d ? ' selected' : '') + '>' + esc(d) + '</option>'; }).join('') + '</select>'
+      : '<input id="cgfDept" name="dept" maxlength="40" value="' + esc(CG.dept) + '" placeholder="예: 총무팀">';
+    var ph = CG.ch === 'email' ? 'name@company.com' : (CG.ch === 'kakao' ? '예: 카카오톡 ID' : '010-0000-0000');
+    return '<form id="cgfForm" class="cgf-form" autocomplete="off" novalidate>' +
+      '<div class="cgf-auto"><span>🏢 <b>' + esc(cfg.company_name) + '</b></span><span>기업코드 <code>' + esc(cfg.corp_code) + '</code></span></div>' +
+      '<div class="cgf-two">' +
+        '<div class="cgf-row"><label for="cgfType">문의 유형</label><select id="cgfType" name="type">' +
+          CG_TYPES.map(function (t) { return '<option value="' + t.k + '"' + (CG.type === t.k ? ' selected' : '') + '>' + esc(t.t) + '</option>'; }).join('') + '</select></div>' +
+        '<div class="cgf-row"><label for="cgfMonth">출발 희망월 <span class="opt">*</span></label><select id="cgfMonth" name="month">' + cgMonthOptions() + '</select></div>' +
+      '</div>' +
+      '<div class="cgf-row"><label>희망 지역 <span class="opt">*</span></label><div class="cgf-seg" id="cgfRegion" role="group" aria-label="희망 지역">' +
+        CG_REGS.map(function (r) { return '<button type="button" class="cgf-seg-b' + (CG.region === r.k ? ' on' : '') + '" data-cgf-region="' + r.k + '" aria-pressed="' + (CG.region === r.k ? 'true' : 'false') + '">' + r.ic + ' ' + esc(r.t) + '</button>'; }).join('') +
+      '</div></div>' +
+      '<div class="cgf-two">' +
+        '<div class="cgf-row"><label for="cgfPax">인원 <span class="opt">*</span></label><input id="cgfPax" name="pax" type="number" inputmode="numeric" min="1" max="2000" value="' + esc(CG.pax) + '" placeholder="예: 4"></div>' +
+        '<div class="cgf-row"><label for="cgfDept">부서</label>' + deptSel + '</div>' +
+      '</div>' +
+      '<div class="cgf-two">' +
+        '<div class="cgf-row"><label for="cgfName">담당자 이름 <span class="opt">*</span></label><input id="cgfName" name="name" type="text" maxlength="40" value="' + esc(CG.name) + '" placeholder="예: 김민수 과장"></div>' +
+        '<div class="cgf-row"><label>연락처 <span class="opt">*</span></label><div class="cgf-crow"><div class="cgf-seg" id="cgfCh" role="group" aria-label="연락처">' +
+          CG_CHS.map(function (c) { return '<button type="button" class="cgf-seg-b' + (CG.ch === c.k ? ' on' : '') + '" data-cgf-ch="' + c.k + '" aria-pressed="' + (CG.ch === c.k ? 'true' : 'false') + '">' + c.ic + ' ' + esc(c.t) + '</button>'; }).join('') +
+        '</div><input id="cgfContact" name="contact" type="' + (CG.ch === 'email' ? 'email' : (CG.ch === 'phone' ? 'tel' : 'text')) + '" maxlength="80" value="' + esc(CG.contact) + '" placeholder="' + esc(ph) + '"></div></div>' +
+      '</div>' +
+      '<div class="cgf-row"><label for="cgfMemo">요청 메모 <span class="opt">(선택)</span></label><input id="cgfMemo" name="memo" type="text" maxlength="200" value="' + esc(CG.memo) + '" placeholder="예: 3월 워크숍, 5성급 2박 3일, 세금계산서 발행"></div>' +
+      '<p class="cgf-err" id="cgfErr" role="alert"></p>' +
+      '<button type="submit" class="btn btn-primary btn-full cgf-sub" id="cgfSubmit">⛳ 기업 골프 1분 견적 보내기</button>' +
+      '<p class="cgf-foot">접수된 견적은 <b>' + esc(cfg.corp_code) + '</b> 코드로 기업 승인 큐·월말 통합 정산에 자동으로 모입니다.</p>' +
+    '</form>';
+  }
+  function cgDoneHTML() {
+    var cfg = CORP.cfg; var d = CG.done || {};
+    return '<div class="cgf-done" id="cgfDone" role="status">' +
+      '<div class="cgf-done-ic" aria-hidden="true">✅</div>' +
+      '<h4>기업 골프 견적 요청이 접수되었습니다</h4>' +
+      '<p class="ref">접수번호 <b>' + esc(d.ref || '') + '</b> · 기업코드 <code>' + esc(cfg.corp_code) + '</code></p>' +
+      '<div class="cgf-recap">' +
+        '<span>' + esc(d.type || '') + '</span><span>' + esc(d.reg || '') + '</span><span>' + esc(String(d.pax || '')) + '명</span><span>' + esc(d.month || '') + '</span>' +
+      '</div>' +
+      '<p>담당자가 확인 후 순차적으로 연락드립니다. 법인 후불은 월말 통합 정산에 합산됩니다.</p>' +
+      '<div class="cgf-done-acts">' +
+        '<a href="tel:+827075475947">📞 070-7547-5947</a>' +
+        '<a href="https://pf.kakao.com/_Uxjjen" target="_blank" rel="noopener">💬 카카오톡 채널</a>' +
+        '<button type="button" data-cgf-reset>새 견적 작성</button>' +
+      '</div>' +
+    '</div>';
+  }
+  function cgBenefitsHTML() {
+    var pol = (CORP.cfg && CORP.cfg.policy) || {};
+    var settle = pol.settleDay || 25;
+    return '<div class="cgf-bens">' +
+      '<article class="cgf-ben"><div class="cgf-ben-top"><span class="cgf-ben-ic" aria-hidden="true">👔</span><span class="cgf-ben-tag">EXECUTIVE · VIP</span></div>' +
+        '<h4>임원 · VIP 소규모 라운딩 <small>2~4인</small></h4>' +
+        '<p>조용한 명문 코스와 전용 차량·식사까지, 임원·VIP 일정에 맞춰 조용하고 정확하게 준비합니다.</p>' +
+        '<ul><li>2~4인 소규모 · 조용한 명문 코스</li><li>전용 차량·기사 · 프라이빗 식사</li><li>항공·호텔·티타임 통합 조율</li><li>수행·동반 인원 구성 상담</li></ul>' +
+        '<button type="button" class="cgf-ben-btn" data-cgf-ben="exec">임원·VIP 상담 신청 →</button></article>' +
+      '<article class="cgf-ben gold"><div class="cgf-ben-top"><span class="cgf-ben-ic" aria-hidden="true">🏢</span><span class="cgf-ben-tag">TEAM · GROUP</span></div>' +
+        '<h4>부서 · 워크숍 · 고객사 단체 <small>8인 이상</small></h4>' +
+        '<p>부서 워크숍·고객사 초청 라운딩·사내 골프대회까지, 인원에 맞춰 차량·코스·식사를 통으로 잡아 드립니다.</p>' +
+        '<ul><li>단체 할인 (예시: 8인 이상 1인 3만 원 상당)</li><li>전담 담당자 1:1 배정</li><li>단체 전용 차량 · 조인 라운드 방지</li><li>사내 대회 시상·식사·기념품 옵션</li></ul>' +
+        '<button type="button" class="cgf-ben-btn" data-cgf-ben="group">단체·사내대회 상담 신청 →</button></article>' +
+      '<article class="cgf-ben"><div class="cgf-ben-top"><span class="cgf-ben-ic" aria-hidden="true">🧾</span><span class="cgf-ben-tag">BILLING · TAX</span></div>' +
+        '<h4>법인 월말 통합 정산 · 세금계산서</h4>' +
+        '<p>법인 후불로 진행하고 매월 ' + esc(String(settle)) + '일 월말 통합 정산합니다. 세금계산서·복지포인트·법인카드 결제를 상담합니다.</p>' +
+        '<ul><li>법인 후불 · 매월 ' + esc(String(settle)) + '일 월말 통합 정산</li><li>세금계산서 발행</li><li>복지포인트·법인카드 결제 상담</li><li>출장 규정·예산 한도 확인</li></ul>' +
+        '<button type="button" class="cgf-ben-btn" data-cgf-ben="bill">정산·세금계산서 상담 →</button></article>' +
+    '</div>' +
+    '<p class="cgf-note">※ 표시된 혜택 금액과 조건은 예시이며, 실제 혜택·정산 조건은 상담 후 확정됩니다.</p>';
+  }
+  function cgFaqHTML() {
+    var items = [
+      ['기업 골프 견적은 어떻게 진행되나요?', '유형·지역·인원·출발 희망월·담당자 연락처만 남기면 접수됩니다. 담당자가 항공·시즌·코스를 확인해 기업 코드가 붙은 견적을 드립니다.'],
+      ['법인 카드·세금계산서·월말 정산이 되나요?', '네. 법인 후불·월말 통합 정산, 세금계산서 발행, 복지포인트·법인카드 결제를 상담·계약에 따라 진행합니다.'],
+      ['임원·VIP 라운딩은 조용하게 진행할 수 있나요?', '네. 조용한 명문 코스·전용 차량·프라이빗 식사로 구성하고, 일정과 동선을 별도로 협의합니다.'],
+      ['취소·환불 규정은 어떻게 되나요?', '항공·시즌·골프장 규정에 따라 상품별로 다릅니다. 예약 전에 취소·환불 규정과 우천 시 그린피 환불 기준을 서면으로 안내합니다.']
+    ];
+    return '<div class="cgf-faq">' + items.map(function (q) {
+      return '<details class="cgf-faq-i"><summary><span class="q" aria-hidden="true">Q</span><span class="tx">' + esc(q[0]) + '</span><span class="ar" aria-hidden="true">+</span></summary><div class="a"><p>' + esc(q[1]) + '</p></div></details>';
+    }).join('') + '</div>';
+  }
+  function cgSheetHTML() {
+    var cfg = CORP.cfg; if (!cfg) return '';
+    return '<button class="close" data-act="close-sheet" aria-label="닫기">✕</button>' +
+      '<div class="body cfl-sheet cgf-sheet" style="padding-top:20px">' +
+      '<div class="cgf-hero">' +
+        '<span class="cgf-kick">⛳ CORPORATE GOLF · B2E</span>' +
+        '<h3>⛳ 기업 골프 · 비즈니스 라운딩</h3>' +
+        '<p><b>' + esc(cfg.company_name) + '</b> <code>' + esc(cfg.corp_code) + '</code> — 임원·VIP 라운딩부터 부서 워크숍·고객사 단체, 사내 골프대회·법인 정산까지 한 번에.</p>' +
+        '<div class="cgf-chips"><span>✓ 국내·해외 골프 15종</span><span>✓ 임원·단체 맞춤</span><span>✓ 법인 월말 통합 정산</span><span>✓ 1분 간편 견적</span></div>' +
+        '<div class="cgf-hero-acts">' +
+          '<button type="button" class="cgf-hcta" data-cgf-go="form"><span aria-hidden="true">⛳</span> 1분 간편 견적 받기</button>' +
+          '<button type="button" class="cgf-hghost" data-cg-channel="golf">골프 상품 보기 →</button>' +
+        '</div>' +
+      '</div>' +
+      '<div class="cgf-sec-h">빠른 견적 유형 <small>누르면 아래 1분 견적에 자동으로 채워집니다</small></div>' +
+      '<div class="cgf-opts">' + CORP_GOLF_OPTS.map(function (o) {
+        return '<button type="button" class="cfg-b cgf-opt" data-cg-opt="' + o.k + '"' + (o.k === 'park' ? ' data-pg="1"' : '') + '><span class="ic" aria-hidden="true">' + o.ic + '</span>' +
+          '<span class="tx"><b>' + esc(o.t) + '</b><small>' + esc(o.s) + '</small></span><span class="go" aria-hidden="true">선택 ›</span></button>';
       }).join('') + '</div>' +
+      '<div class="cgf-sec-h">기업 맞춤 특전</div>' +
+      cgBenefitsHTML() +
+      '<div class="cgf-form-wrap" id="cgfFormWrap">' +
+        '<div class="cgf-sec-h">1분 간편 견적 <small>회사명·기업코드는 자동으로 채워집니다</small></div>' +
+        '<div id="cgfFormHost">' + (CG.done ? cgDoneHTML() : cgFormHTML()) + '</div>' +
+      '</div>' +
+      '<div class="cgf-sec-h">자주 묻는 질문</div>' +
+      cgFaqHTML() +
       '<div class="cfg-ch">' +
         '<button type="button" class="btn btn-line btn-full" data-cg-channel="golf">⛳ 골프 · 파크골프 채널 보기</button>' +
         '<p class="note" style="margin:6px 0 0">국내·해외 골프 상품과 파크골프 라인업을 먼저 둘러보고 싶으면 채널로 이동합니다. 상품을 누르면 <b>' + esc(cfg.corp_code) + '</b> 코드로 견적·문의까지 연결됩니다.</p>' +
       '</div></div>';
-    if (typeof window.showSheet === 'function') window.showSheet(html);
+  }
+  function cgSync() {
+    var host = document.getElementById('cgfFormHost'); if (!host) return;
+    var ts = host.querySelector('#cgfType'); if (ts) ts.value = CG.type;
+    var pax = host.querySelector('#cgfPax'); if (pax && String(pax.value) !== String(CG.pax)) pax.value = CG.pax;
+    var dp = host.querySelector('#cgfDept'); if (dp && CG.dept) dp.value = CG.dept;
+    Array.prototype.forEach.call(host.querySelectorAll('[data-cgf-region]'), function (b) {
+      var on = b.getAttribute('data-cgf-region') === CG.region; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    Array.prototype.forEach.call(host.querySelectorAll('[data-cgf-ch]'), function (b) {
+      var on = b.getAttribute('data-cgf-ch') === CG.ch; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    var ci = host.querySelector('#cgfContact');
+    if (ci) {
+      ci.type = CG.ch === 'email' ? 'email' : (CG.ch === 'phone' ? 'tel' : 'text');
+      ci.placeholder = CG.ch === 'email' ? 'name@company.com' : (CG.ch === 'kakao' ? '예: 카카오톡 ID' : '010-0000-0000');
+    }
+  }
+  function cgRefreshForm() {
+    var host = document.getElementById('cgfFormHost'); if (!host) return;
+    host.innerHTML = CG.done ? cgDoneHTML() : cgFormHTML();
+  }
+  function cgScrollForm(focusEl) {
+    var w = document.getElementById('cgfFormWrap'); if (!w) return;
+    try { w.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) { try { w.scrollIntoView(); } catch (e2) { } }
+    var host = document.getElementById('cgfFormHost');
+    if (host) { var f = host.querySelector('.cgf-form'); if (f) { f.classList.remove('cgf-flash'); void f.offsetWidth; f.classList.add('cgf-flash'); } }
+    if (focusEl) { try { setTimeout(function () { focusEl.focus({ preventScroll: true }); }, 380); } catch (e3) { } }
+  }
+  function cgReadDom() {
+    var host = document.getElementById('cgfFormHost'); if (!host) return;
+    var v = function (id) { var el = host.querySelector('#' + id); return el ? String(el.value || '').trim() : ''; };
+    if (host.querySelector('#cgfType')) CG.type = v('cgfType');
+    if (host.querySelector('#cgfMonth')) CG.month = v('cgfMonth');
+    if (host.querySelector('#cgfPax')) CG.pax = v('cgfPax');
+    if (host.querySelector('#cgfName')) CG.name = v('cgfName');
+    if (host.querySelector('#cgfDept')) CG.dept = v('cgfDept');
+    if (host.querySelector('#cgfContact')) CG.contact = v('cgfContact');
+    if (host.querySelector('#cgfMemo')) CG.memo = v('cgfMemo');
+  }
+  function cgErr(msg) { var e = document.getElementById('cgfErr'); if (e) e.textContent = msg || ''; try { if (msg && typeof window.toast === 'function') window.toast(msg); } catch (x) { } }
+  function cgBusy(on) {
+    CG.busy = on;
+    var b = document.getElementById('cgfSubmit');
+    if (b) { b.disabled = on; b.textContent = on ? '⏳ 접수 중…' : '⛳ 기업 골프 1분 견적 보내기'; }
+  }
+  function cgSubmit() {
+    var cfg = CORP.cfg; if (!cfg || CG.busy) return;
+    cgReadDom();
+    cgErr('');
+    var paxNum = parseInt(CG.pax, 10);
+    if (!(paxNum >= 1 && paxNum <= 2000)) { cgErr('인원을 1명 이상 입력해 주세요.'); return; }
+    if (!CG.month) { cgErr('출발 희망월을 선택해 주세요.'); return; }
+    if (!CG.name) { cgErr('담당자 이름을 입력해 주세요.'); return; }
+    if (!CG.contact) { cgErr('연락처를 입력해 주세요.'); return; }
+    if (CG.ch === 'email' && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(CG.contact)) { cgErr('사내 이메일 주소를 확인해 주세요.'); return; }
+    if (CG.ch === 'phone' && !/^[0-9+\-\s()]{8,20}$/.test(CG.contact)) { cgErr('전화번호를 확인해 주세요.'); return; }
+    if (CG.ch === 'kakao' && CG.contact.length < 2) { cgErr('카카오톡 ID를 확인해 주세요.'); return; }
+    var typeKo = cgTypeLabel(CG.type), regKo = cgRegLabel(CG.region), chKo = cgChLabel(CG.ch);
+    var monthKo = CG.month === 'asap' ? '빠른 시일 내 (1개월 이내)' : CG.month;
+    var dp = new Date(), p2 = function (n) { return String(n).padStart(2, '0'); };
+    var s4 = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789', r4 = '';
+    for (var i = 0; i < 4; i++) r4 += s4[Math.floor(Math.random() * 18)];
+    var ref = 'CGQ-' + String(dp.getFullYear()).slice(2) + p2(dp.getMonth() + 1) + p2(dp.getDate()) + '-' + r4;
+    var meta = { corp_code: cfg.corp_code, company_name: cfg.company_name, dept: CG.dept, requester: CG.name, email: CG.ch === 'email' ? CG.contact : '',
+      kind: 'corp_golf_quote', mode: CG.region === 'ovs' ? 'out' : 'in', quote_type: typeKo, dest: regKo === '아직 미정' ? '' : regKo, date: '', dur: '일정 협의', pax: paxNum,
+      budget: '', pay: 'corp', golf_event: typeKo, source: 'corp_golf_1min', ref: ref, at: new Date().toISOString() };
+    var lines = [];
+    lines.push('[기업 골프 1분 간편 견적] ' + ref);
+    lines.push('회사: ' + cfg.company_name + ' (' + cfg.corp_code + ')');
+    lines.push('유형: ' + typeKo + ' · 희망 지역: ' + regKo);
+    lines.push('인원: ' + paxNum + '명 · 출발 희망월: ' + monthKo);
+    lines.push('부서: ' + (CG.dept || '-') + ' · 담당자: ' + CG.name + ' · 연락처(' + chKo + '): ' + CG.contact);
+    if (CG.memo) lines.push('요청 메모: ' + CG.memo);
+    lines.push('[CORP_META] ' + JSON.stringify(meta));
+    lines.push('[기업: ' + cfg.corp_code + ' · ' + cfg.company_name + ']');
+    var payload = { kind: 'general', name: CG.name, phone: CG.ch === 'email' ? '' : (CG.ch === 'kakao' ? ('카톡 ' + CG.contact) : CG.contact),
+      email: CG.ch === 'email' ? CG.contact : '', message: lines.join('\n'), lang: 'ko', status: 'new', site: 'mantoman', agent_code: cfg.corp_code };
+    if (typeof window.sbFetch !== 'function' || typeof window.sbOn !== 'function' || !window.sbOn()) { cgErr('지금 접수 연결이 지연되고 있어요. 잠시 후 다시 시도해 주세요.'); return; }
+    cgBusy(true);
+    window.sbFetch('inquiries', { method: 'POST', body: payload, headers: { 'Prefer': 'return=minimal' } })
+      .then(function () {
+        cgBusy(false);
+        CG.done = { ref: ref, type: typeKo, reg: regKo, pax: paxNum, month: monthKo, ch: chKo };
+        cgRefreshForm();
+        var dEl = document.getElementById('cgfDone'); if (dEl) { try { dEl.scrollIntoView({ behavior: 'smooth', block: 'center' }); } catch (e) { } }
+      })
+      .catch(function () {
+        cgBusy(false);
+        cgErr('접수 연결이 잠시 지연되고 있어요. 잠시 후 다시 시도하거나 070-7547-5947 · 카카오톡 채널로 문의해 주세요.');
+      });
+  }
+  function golfSheet() {
+    var cfg = CORP.cfg; if (!cfg) return;
+    if (window.MM_NAV && MM_NAV.enter) MM_NAV.enter({ k: 'corp-golf' });
+    cgReset();
+    if (typeof window.showSheet === 'function') window.showSheet(cgSheetHTML());
     if (window.__MM_CORP_GOLF_BOUND__) return;
     window.__MM_CORP_GOLF_BOUND__ = true;
+    function inSheet(t) { return !!(t && t.closest && t.closest('.cgf-sheet')); }
     document.addEventListener('click', function (e) {
-      var b = e.target && e.target.closest ? e.target.closest('[data-cg-opt],[data-cg-channel]') : null;
-      if (!b || !CORP.cfg) return;
-      var sheet = document.getElementById('sheet');
-      if (!sheet || !sheet.classList.contains('open')) return;
+      var t = e.target; if (!t || !t.closest || !inSheet(t) || !CORP.cfg) return;
+      var sheet = document.getElementById('sheet'); if (!sheet || !sheet.classList.contains('open')) return;
+      var b = t.closest('[data-cg-channel],[data-cg-opt],[data-cgf-ben],[data-cgf-region],[data-cgf-ch],[data-cgf-go],[data-cgf-reset]');
+      if (!b) return;
       if (b.hasAttribute('data-cg-channel')) {
         var ck = b.getAttribute('data-cg-channel') === 'parkgolf' ? 'parkgolf' : 'golf';
         if (typeof window.closeSheet === 'function') window.closeSheet();
         setTimeout(function () { if (window.MM_GOLF && window.MM_GOLF.open) window.MM_GOLF.open(ck, { scope: 'all' }); }, 80);
         return;
       }
-      var k = b.getAttribute('data-cg-opt'), o = null;
-      for (var i = 0; i < CORP_GOLF_OPTS.length; i++) if (CORP_GOLF_OPTS[i].k === k) o = CORP_GOLF_OPTS[i];
-      if (!o) return;
-      quoteSheet({ mode: o.mode, kind: o.kind, dest: o.dest, dur: o.dur, pax: o.pax, msg: o.msg, event: o.t });
+      if (b.hasAttribute('data-cg-opt')) {
+        cgReadDom();
+        var k = b.getAttribute('data-cg-opt'), o = null;
+        for (var i = 0; i < CORP_GOLF_OPTS.length; i++) if (CORP_GOLF_OPTS[i].k === k) o = CORP_GOLF_OPTS[i];
+        if (!o) return;
+        CG.type = o.type; CG.region = o.region; CG.pax = String(o.pax); CG.paxAuto = true;
+        if (!CG.memo) { CG.memo = o.memo; var mEl = document.querySelector('#cgfFormHost #cgfMemo'); if (mEl) mEl.value = o.memo; }
+        cgSync();
+        cgScrollForm(document.querySelector('#cgfFormHost #cgfPax'));
+        return;
+      }
+      if (b.hasAttribute('data-cgf-ben')) {
+        cgReadDom();
+        var ben = b.getAttribute('data-cgf-ben');
+        if (ben === 'exec') { CG.type = 'exec'; CG.region = 'any'; CG.pax = '4'; CG.paxAuto = true; cgSync(); cgScrollForm(document.querySelector('#cgfFormHost #cgfPax')); }
+        else if (ben === 'group') { CG.type = 'group'; CG.region = 'any'; CG.pax = '8'; CG.paxAuto = true; cgSync(); cgScrollForm(document.querySelector('#cgfFormHost #cgfPax')); }
+        else {
+          var me = document.querySelector('#cgfFormHost #cgfMemo');
+          if (me && !me.value) { me.value = '법인 월말 통합 정산·세금계산서 발행 상담을 함께 요청합니다.'; CG.memo = me.value; }
+          cgScrollForm(me || document.querySelector('#cgfFormHost #cgfName'));
+        }
+        return;
+      }
+      if (b.hasAttribute('data-cgf-region')) { cgReadDom(); CG.region = b.getAttribute('data-cgf-region') || 'any'; cgSync(); return; }
+      if (b.hasAttribute('data-cgf-ch')) {
+        cgReadDom();
+        CG.ch = b.getAttribute('data-cgf-ch') === 'email' ? 'email' : (b.getAttribute('data-cgf-ch') === 'kakao' ? 'kakao' : 'phone');
+        CG.contact = ''; var ci = document.querySelector('#cgfFormHost #cgfContact'); if (ci) ci.value = '';
+        cgSync(); return;
+      }
+      if (b.hasAttribute('data-cgf-go')) { cgScrollForm(document.querySelector('#cgfFormHost #cgfPax')); return; }
+      if (b.hasAttribute('data-cgf-reset')) { cgReset(); cgRefreshForm(); cgScrollForm(document.querySelector('#cgfFormHost #cgfPax')); return; }
+    });
+    document.addEventListener('input', function (e) {
+      var t = e.target; if (!t || !t.id || !inSheet(t)) return;
+      if (t.id === 'cgfPax') { CG.pax = t.value; CG.paxAuto = false; }
+      else if (t.id === 'cgfName') CG.name = t.value;
+      else if (t.id === 'cgfContact') CG.contact = t.value;
+      else if (t.id === 'cgfMemo') CG.memo = t.value;
+      else if (t.id === 'cgfDept') CG.dept = t.value;
+    });
+    document.addEventListener('change', function (e) {
+      var t = e.target; if (!t || !t.id || !inSheet(t)) return;
+      if (t.id === 'cgfType') CG.type = t.value;
+      else if (t.id === 'cgfMonth') CG.month = t.value;
+      else if (t.id === 'cgfDept') CG.dept = t.value;
+    });
+    document.addEventListener('submit', function (e) {
+      var f = e.target; if (f && f.id === 'cgfForm') { e.preventDefault(); cgSubmit(); }
     });
   }
 

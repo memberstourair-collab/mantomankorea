@@ -396,10 +396,10 @@
         '</div>' +
         '<div class="mmcorp-pol" aria-label="우리 회사 출장 규정">' + polChips + '</div>' +
         '<div class="mmcorp-grid">' +
-          '<button type="button" class="mmcorp-i" data-corp-act="travel"><span class="ic" aria-hidden="true">✈️</span><span class="tx"><b>항공 · 호텔 조회</b><small>출장 실시간 항공·호텔 — 규정·한도 확인</small></span><span class="go" aria-hidden="true">›</span></button>' +
-          '<button type="button" class="mmcorp-i" data-corp-act="interp"><span class="ic" aria-hidden="true">🗣️</span><span class="tx"><b>기업 실시간 통역관</b><small>QR 동시 통역방 · 회의록 내보내기</small></span><span class="go" aria-hidden="true">›</span></button>' +
-          '<button type="button" class="mmcorp-i" data-corp-act="quote"><span class="ic" aria-hidden="true">📋</span><span class="tx"><b>국내 · 해외 맞춤 견적</b><small>출장·워크숍·바이어 의전 견적 요청</small></span><span class="go" aria-hidden="true">›</span></button>' +
-          '<button type="button" class="mmcorp-i" data-corp-act="products"><span class="ic" aria-hidden="true">🧳</span><span class="tx"><b>전체 상품 고르기</b><small>맨투맨 국내·해외 상품 → 기업 코드로 신청</small></span><span class="go" aria-hidden="true">›</span></button>' +
+          '<button type="button" class="mmcorp-i" data-corp-act="travel"><span class="ic" aria-hidden="true">✈️</span><span class="tx"><b>항공 · 호텔 조회</b><small>실시간 항공·호텔 · 규정·한도 확인</small></span><span class="go" aria-hidden="true">›</span></button>' +
+          '<button type="button" class="mmcorp-i" data-corp-act="interp"><span class="ic" aria-hidden="true">🗣️</span><span class="tx"><b>기업 실시간 통역관</b><small>QR 통역방 · 회의록 내보내기</small></span><span class="go" aria-hidden="true">›</span></button>' +
+          '<button type="button" class="mmcorp-i" data-corp-act="quote"><span class="ic" aria-hidden="true">📋</span><span class="tx"><b>국내 · 해외 맞춤 견적</b><small>출장·워크숍·바이어 의전 견적</small></span><span class="go" aria-hidden="true">›</span></button>' +
+          '<button type="button" class="mmcorp-i" data-corp-act="products"><span class="ic" aria-hidden="true">🧳</span><span class="tx"><b>전체 상품 고르기</b><small>국내·해외 상품 → 기업 코드 신청</small></span><span class="go" aria-hidden="true">›</span></button>' +
           '<button type="button" class="mmcorp-i mmcorp-sos" data-act="sos-out"><span class="ic" aria-hidden="true">🆘</span><span class="tx"><b>24시간 SOS</b><small>현지 경찰 · 구급 · 대사관</small></span><span class="go" aria-hidden="true">›</span></button>' +
         '</div>' +
         '<div class="mmcorp-admin">' +

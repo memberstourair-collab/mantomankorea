@@ -3,7 +3,7 @@
   © 2026 MAN TO MAN Korea · MEMBERS Tour. All rights reserved.
   https://mantomankorea.com/rights.html
 
-  AI 통역 · AI 맞춤 설계 · 단체 견적 · 택스리펀드 · 긴급 SOS (2026-12-17)
+  AI 통역 · AI 맞춤 설계 · 단체 견적 · 택스리펀드 · 긴급 SOS (2026-12-17 · 2026-12-21 나라별 현지 긴급연락처 · 대사관 전용화)
   · 두 사이트(mantomankorea.com · memberstourkorea.com) 공통 파일입니다.
     사이트 구분은 window.PP_SITE ('mm' | 'mt') 또는 호스트 이름으로 판단합니다.
   · 화면 왼쪽 아래 도구 두 개(통역 · AI 맞춤 설계)를 띄우고,
@@ -14,7 +14,7 @@
 */
 (function () {
   'use strict';
-  if (window.PPTOOLS && window.PPTOOLS.v === '20261220a') return;
+  if (window.PPTOOLS && window.PPTOOLS.v === '20261221a') return;
 
   var D = window.PP_TOOLS_DATA;
   if (!D) return;
@@ -37,7 +37,8 @@
     qt: { brand: '', area: 'jeju', os: 'japan', dur: 2, pax: 20, per: '' },
     qdoc: false,
     tax: { amt: 300000 },
-    /* 2026-12-20 — SOS 실시간 위치(GPS) · 동의 · 현재 국가 응급 연결 · 본사 긴급 요청 */
+    /* 2026-12-20 — SOS 실시간 위치(GPS) · 동의 · 현재 국가 응급 연결 · 본사 긴급 요청
+       2026-12-21 — 대표 휴대폰(010) 삭제 · 나라별 현지 경찰·구급·대사관·영사콜센터 전용 */
     sos: {
       mode: 'in', consent: false, state: 'idle',
       lat: null, lng: null, acc: 0, at: 0,
@@ -811,12 +812,10 @@
     ['1330', { ko: '관광통역안내 (24시간 · 8개 언어)', en: 'Tourist interpretation (24h · 8 languages)', zh: '旅游翻译咨询（24小时·8种语言）', ja: '観光通訳案内（24時間・8言語）', el: 'Τουριστική διερμηνεία (24/7)', he: 'תרגום לתיירים (24 שעות)' }, '1330'],
     ['112', { ko: '경찰 (범죄·분실)', en: 'Police (crime · lost items)', zh: '警察（犯罪·遗失）', ja: '警察（犯罪・紛失）', el: 'Αστυνομία', he: 'משטרה' }, '112'],
     ['119', { ko: '구급 · 소방 (생명이 위급할 때)', en: 'Ambulance & fire (life-threatening)', zh: '急救·消防（生命危急）', ja: '救急・消防（生命の危険）', el: 'Ασθενοφόρο & πυροσβεστική', he: 'אמבולנס וכיבוי אש' }, '119'],
-    ['120', { ko: '서울시 다산콜센터 (외국어 상담)', en: 'Seoul Dasan Call Center (foreign languages)', zh: '首尔市茶山呼叫中心（外语咨询）', ja: 'ソウル市ダサンコールセンター（外国語）', el: 'Κέντρο Dasan Σεούλ (ξένες γλώσσες)', he: 'מוקד דסאן סיאול (שפות זרות)' }, '120'],
-    ['010-6321-5945', { ko: '멤버스투어 긴급 연락 (24시간)', en: 'MEMBERS Tour emergency line (24h)', zh: 'MEMBERS Tour 紧急联络（24小时）', ja: 'MEMBERS Tour 緊急連絡（24時間）', el: 'Γραμμή έκτακτης ανάγκης MEMBERS Tour', he: 'קו חירום MEMBERS Tour' }, '+821063215945']
+    ['120', { ko: '서울시 다산콜센터 (외국어 상담)', en: 'Seoul Dasan Call Center (foreign languages)', zh: '首尔市茶山呼叫中心（外语咨询）', ja: 'ソウル市ダサンコールセンター（外国語）', el: 'Κέντρο Dasan Σεούλ (ξένες γλώσσες)', he: 'מוקד דסאן סיאול (שפות זרות)' }, '120']
   ];
   var SOS_OUT = [
-    ['+82-2-3210-0404', { ko: '외교부 영사콜센터 (24시간)', en: 'Korea MFA consular call centre (24h)', zh: '韩国外交部领事呼叫中心（24小时）', ja: '韓国外交部 領事コールセンター（24時間）', el: 'Προξενικό κέντρο Κορέας (24/7)', he: 'מוקד קונסולרי קוריאה (24 שעות)' }, '+822232100404'],
-    ['010-6321-5945', { ko: '멤버스투어 긴급 연락 (24시간)', en: 'MEMBERS Tour emergency line (24h)', zh: 'MEMBERS Tour 紧急联络（24小时）', ja: 'MEMBERS Tour 緊急連絡（24時間）', el: 'Γραμμή έκτακτης ανάγκης MEMBERS Tour', he: 'קו חירום MEMBERS Tour' }, '+821063215945'],
+    ['+82-2-3210-0404', { ko: '외교부 영사안전콜센터 (24시간)', en: 'Korea MFA consular call centre (24h)', zh: '韩国外交部领事呼叫中心（24小时）', ja: '韓国外交部 領事コールセンター（24時間）', el: 'Προξενικό κέντρο Κορέας (24/7)', he: 'מוקד קונסולרי קוריאה (24 שעות)' }, '+822232100404'],
     ['112', { ko: '유럽 공통 긴급 (EU)', en: 'Europe common emergency (EU)', zh: '欧洲通用紧急（EU）', ja: 'ヨーロッパ共通緊急（EU）', el: 'Ευρωπαϊκός κοινός αριθμός (ΕΕ)', he: 'מספר חירום אירופי (EU)' }, '112'],
     ['911', { ko: '미국 · 캐나다', en: 'USA & Canada', zh: '美国·加拿大', ja: 'アメリカ・カナダ', el: 'ΗΠΑ & Καναδάς', he: 'ארה״ב וקנדה' }, '911'],
     ['110 / 119', { ko: '일본 (경찰 / 구급·소방)', en: 'Japan (police / ambulance)', zh: '日本（警察/急救）', ja: '日本（警察／救急）', el: 'Ιαπωνία (αστυνομία / ασθενοφόρο)', he: 'יפן (משטרה / אמבולנס)' }, '110'],
@@ -825,9 +824,9 @@
     ['110 / 120', { ko: '중국 (경찰 / 구급)', en: 'China (police / ambulance)', zh: '中国（警察/急救）', ja: '中国（警察／救急）', el: 'Κίνα (αστυνομία / ασθενοφόρο)', he: 'סין (משטרה / אמבולנס)' }, '110']
   ];
   /* 2026-12-20 — 실시간 GPS 위치 · 국가 자동 매칭 · 위치기반서비스 동의 · 본사 긴급 요청 */
-  var SOS_TEL = '+821063215945';
-  var SOS_TEL_TXT = '010-6321-5945';
-  var SOS_CONSUL_TEL = '+822232100404';
+  /* 2026-12-21 — 대표 휴대폰 번호 삭제. SOS는 나라별 현지 경찰·구급·대사관·영사안전콜센터 전용 */
+  var SOS_CONS_TEL = '+82-2-3210-0404';
+  var SOS_KAKAO = 'https://pf.kakao.com/_Uxjjen';
   var LS_SOS_CONSENT = 'pp_sos_consent_v1';
   var SOS_BCP = { ko: 'ko-KR', en: 'en-US', zh: 'zh-CN', 'zh-TW': 'zh-TW', ja: 'ja-JP', ru: 'ru-RU', es: 'es-ES', vi: 'vi-VN', th: 'th-TH', id: 'id-ID', fr: 'fr-FR', de: 'de-DE', ar: 'ar-SA', hi: 'hi-IN', el: 'el-GR', he: 'he-IL' };
   var SOS_HELP = {
@@ -893,6 +892,213 @@
     { c: 'ZA', f: '🇿🇦', ko: '남아프리카공화국', en: 'South Africa', p: '10111', a: '10177' },
     { c: 'KE', f: '🇰🇪', ko: '케냐', en: 'Kenya', g: '999' }
   ];
+  /* ---- 나라별 대한민국 대사관 · 총영사관 (외교부 해외안전여행 0404.go.kr 현지연락처 2026-12 확인) ----
+     [한글명, 영문명, 전화번호, 구분] · 구분 'u' = 24시간 긴급연락처(사건사고) · 'r' = 대표번호(근무시간)
+     24시간 영사 도움은 외교부 영사안전콜센터(+82-2-3210-0404)가 전담합니다. */
+  var SOS_EMB = {
+    JP: [
+      ['주일본 대한민국 대사관', 'Embassy of the Republic of Korea in Japan', '+81-70-2153-5454', 'u'],
+      ['주오사카 대한민국 총영사관', 'Consulate General of Korea in Osaka', '+81-90-3050-0746', 'u'],
+      ['주후쿠오카 대한민국 총영사관', 'Consulate General of Korea in Fukuoka', '+81-80-8588-2806', 'u'],
+      ['주나고야 대한민국 총영사관', 'Consulate General of Korea in Nagoya', '+81-52-586-9221', 'r'],
+      ['주삿포로 대한민국 총영사관', 'Consulate General of Korea in Sapporo', '+81-11-218-0288', 'r'],
+      ['주센다이 대한민국 총영사관', 'Consulate General of Korea in Sendai', '+81-90-9538-0741', 'u'],
+      ['주요코하마 대한민국 총영사관', 'Consulate General of Korea in Yokohama', '+81-45-621-4531', 'r'],
+      ['주고베 대한민국 총영사관', 'Consulate General of Korea in Kobe', '+81-90-5099-0414', 'u'],
+      ['주히로시마 대한민국 총영사관', 'Consulate General of Korea in Hiroshima', '+81-82-505-2100', 'r'],
+      ['주니가타 대한민국 총영사관', 'Consulate General of Korea in Niigata', '+81-90-8873-8853', 'u']
+    ],
+    CN: [
+      ['주중국 대한민국 대사관', 'Embassy of the Republic of Korea in China', '+86-186-1173-0089', 'u'],
+      ['주상하이 대한민국 총영사관', 'Consulate General of Korea in Shanghai', '+86-138-1650-9503', 'u'],
+      ['주광저우 대한민국 총영사관', 'Consulate General of Korea in Guangzhou', '+86-139-2247-3457', 'u'],
+      ['주칭다오 대한민국 총영사관', 'Consulate General of Korea in Qingdao', '+86-186-6026-5087', 'u'],
+      ['주선양 대한민국 총영사관', 'Consulate General of Korea in Shenyang', '+86-138-0400-6338', 'u'],
+      ['주청두 대한민국 총영사관', 'Consulate General of Korea in Chengdu', '+86-139-8095-6348', 'u'],
+      ['주시안 대한민국 총영사관', 'Consulate General of Korea in Xi’an', '+86-187-1091-0838', 'u'],
+      ['주우한 대한민국 총영사관', 'Consulate General of Korea in Wuhan', '+86-159-2626-1124', 'u'],
+      ['주다롄 대한민국 출장소', 'Korean Consulate Office in Dalian', '+86-158-4085-1230', 'u']
+    ],
+    TW: [
+      ['주타이베이 대한민국 대표부', 'Representative Office of Korea in Taipei', '+886-912-069-230', 'u']
+    ],
+    HK: [
+      ['주홍콩 대한민국 총영사관', 'Consulate General of Korea in Hong Kong', '+852-9731-0092', 'u']
+    ],
+    SG: [
+      ['주싱가포르 대한민국 대사관', 'Embassy of the Republic of Korea in Singapore', '+65-9654-3528', 'u']
+    ],
+    MY: [
+      ['주말레이시아 대한민국 대사관', 'Embassy of the Republic of Korea in Malaysia', '+60-17-623-8343', 'u'],
+      ['주코타키나발루 대한민국 분관', 'Korean Consulate in Kota Kinabalu', '+60-88-206-110', 'r']
+    ],
+    TH: [
+      ['주태국 대한민국 대사관', 'Embassy of the Republic of Korea in Thailand', '+66-81-914-5803', 'u']
+    ],
+    VN: [
+      ['주베트남 대한민국 대사관', 'Embassy of the Republic of Korea in Vietnam', '+84-90-402-6126', 'u'],
+      ['주호치민 대한민국 총영사관', 'Consulate General of Korea in Ho Chi Minh City', '+84-93-850-0238', 'u'],
+      ['주다낭 대한민국 총영사관', 'Consulate General of Korea in Da Nang', '+84-236-356-6100', 'r']
+    ],
+    PH: [
+      ['주필리핀 대한민국 대사관', 'Embassy of the Republic of Korea in the Philippines', '+63-917-817-5703', 'u'],
+      ['주세부 대한민국 분관', 'Korean Consulate in Cebu', '+63-32-231-1516', 'r']
+    ],
+    ID: [
+      ['주인도네시아 대한민국 대사관', 'Embassy of the Republic of Korea in Indonesia', '+62-811-852-446', 'u'],
+      ['주발리 대한민국 분관', 'Korean Consulate in Bali', '+62-361-958-8040', 'r']
+    ],
+    IN: [
+      ['주인도 대한민국 대사관', 'Embassy of the Republic of Korea in India', '+91-99-5359-6008', 'u'],
+      ['주뭄바이 대한민국 총영사관', 'Consulate General of Korea in Mumbai', '+91-96193-22425', 'u'],
+      ['주첸나이 대한민국 총영사관', 'Consulate General of Korea in Chennai', '+91-97-8982-3270', 'u']
+    ],
+    US: [
+      ['주미국 대한민국 대사관', 'Embassy of the Republic of Korea in the United States', '+1-202-641-8761', 'u'],
+      ['주뉴욕 대한민국 총영사관', 'Consulate General of Korea in New York', '+1-646-965-3639', 'u'],
+      ['주로스앤젤레스 대한민국 총영사관', 'Consulate General of Korea in Los Angeles', '+1-213-700-1147', 'u'],
+      ['주샌프란시스코 대한민국 총영사관', 'Consulate General of Korea in San Francisco', '+1-415-265-4859', 'u'],
+      ['주시카고 대한민국 총영사관', 'Consulate General of Korea in Chicago', '+1-312-405-4425', 'u'],
+      ['주애틀랜타 대한민국 총영사관', 'Consulate General of Korea in Atlanta', '+1-470-880-1986', 'u'],
+      ['주보스턴 대한민국 총영사관', 'Consulate General of Korea in Boston', '+1-617-264-0404', 'u'],
+      ['주시애틀 대한민국 총영사관', 'Consulate General of Korea in Seattle', '+1-206-947-8293', 'u'],
+      ['주휴스턴 대한민국 총영사관', 'Consulate General of Korea in Houston', '+1-281-785-4231', 'u'],
+      ['주호놀룰루 대한민국 총영사관', 'Consulate General of Korea in Honolulu', '+1-808-265-9349', 'u'],
+      ['주댈러스 대한민국 출장소', 'Korean Consulate Office in Dallas', '+1-214-796-3959', 'u'],
+      ['주앵커리지 대한민국 출장소', 'Korean Consulate Office in Anchorage', '+1-907-331-7135', 'u'],
+      ['주필라델피아 대한민국 출장소', 'Korean Consulate Office in Philadelphia', '+1-267-807-1830', 'r']
+    ],
+    CA: [
+      ['주캐나다 대한민국 대사관', 'Embassy of the Republic of Korea in Canada', '+1-613-986-0482', 'u'],
+      ['주토론토 대한민국 총영사관', 'Consulate General of Korea in Toronto', '+1-416-994-4490', 'u'],
+      ['주밴쿠버 대한민국 총영사관', 'Consulate General of Korea in Vancouver', '+1-604-313-0911', 'u'],
+      ['주몬트리올 대한민국 총영사관', 'Consulate General of Korea in Montreal', '+1-514-261-4677', 'u']
+    ],
+    GU: [
+      ['주하갓냐 대한민국 출장소 (괌)', 'Korean Consulate Office in Hagatna, Guam', '+1-671-647-6488', 'r']
+    ],
+    MX: [
+      ['주멕시코 대한민국 대사관', 'Embassy of the Republic of Korea in Mexico', '+52-55-8581-2808', 'u']
+    ],
+    BR: [
+      ['주브라질 대한민국 대사관', 'Embassy of the Republic of Korea in Brazil', '+55-61-99658-2421', 'u'],
+      ['주상파울루 대한민국 총영사관', 'Consulate General of Korea in São Paulo', '+55-11-97188-5194', 'u']
+    ],
+    AU: [
+      ['주호주 대한민국 대사관', 'Embassy of the Republic of Korea in Australia', '+61-408-815-922', 'u'],
+      ['주시드니 대한민국 총영사관', 'Consulate General of Korea in Sydney', '+61-403-546-058', 'u'],
+      ['주멜번 대한민국 분관', 'Korean Consulate in Melbourne', '+61-418-435-915', 'u'],
+      ['주브리즈번 대한민국 출장소', 'Korean Consulate Office in Brisbane', '+61-432-112-705', 'u']
+    ],
+    NZ: [
+      ['주뉴질랜드 대한민국 대사관', 'Embassy of the Republic of Korea in New Zealand', '+64-21-0269-3271', 'u'],
+      ['주오클랜드 대한민국 분관', 'Korean Consulate in Auckland', '+64-9-379-0818', 'r']
+    ],
+    GB: [
+      ['주영국 대한민국 대사관', 'Embassy of the Republic of Korea in the United Kingdom', '+44-78-7650-6895', 'u']
+    ],
+    IE: [
+      ['주아일랜드 대한민국 대사관', 'Embassy of the Republic of Korea in Ireland', '+353-1-609-9111', 'r']
+    ],
+    FR: [
+      ['주프랑스 대한민국 대사관', 'Embassy of the Republic of Korea in France', '+33-6-8028-5396', 'u']
+    ],
+    DE: [
+      ['주독일 대한민국 대사관', 'Embassy of the Republic of Korea in Germany', '+49-173-407-6943', 'u'],
+      ['주프랑크푸르트 대한민국 총영사관', 'Consulate General of Korea in Frankfurt', '+49-173-363-4854', 'u'],
+      ['주함부르크 대한민국 총영사관', 'Consulate General of Korea in Hamburg', '+49-40-650-677-600', 'r'],
+      ['주독일 대한민국 대사관 본분관', 'Korean Embassy Branch Office in Bonn', '+49-228-943-790', 'r']
+    ],
+    IT: [
+      ['주이탈리아 대한민국 대사관', 'Embassy of the Republic of Korea in Italy', '+39-335-185-0499', 'u'],
+      ['주밀라노 대한민국 총영사관', 'Consulate General of Korea in Milan', '+39-02-2906-2641', 'r']
+    ],
+    ES: [
+      ['주스페인 대한민국 대사관', 'Embassy of the Republic of Korea in Spain', '+34-648-924-695', 'u'],
+      ['주바르셀로나 대한민국 총영사관', 'Consulate General of Korea in Barcelona', '+34-696-146-176', 'u'],
+      ['주라스팔마스 대한민국 분관', 'Korean Consulate in Las Palmas', '+34-680-77-0404', 'u']
+    ],
+    PT: [
+      ['주포르투갈 대한민국 대사관', 'Embassy of the Republic of Korea in Portugal', '+351-21-793-7200', 'r']
+    ],
+    NL: [
+      ['주네덜란드 대한민국 대사관', 'Embassy of the Republic of Korea in the Netherlands', '+31-64-264-8412', 'u']
+    ],
+    BE: [
+      ['주벨기에·유럽연합 대한민국 대사관', 'Embassy of the Republic of Korea to Belgium and the EU', '+32-476-45-75-06', 'u']
+    ],
+    AT: [
+      ['주오스트리아 대한민국 대사관', 'Embassy of the Republic of Korea in Austria', '+43-664-527-0743', 'u']
+    ],
+    CH: [
+      ['주스위스 대한민국 대사관', 'Embassy of the Republic of Korea in Switzerland', '+41-31-356-2444', 'r']
+    ],
+    GR: [
+      ['주그리스 대한민국 대사관', 'Embassy of the Republic of Korea in Greece', '+30-210-698-4080', 'r']
+    ],
+    SE: [
+      ['주스웨덴 대한민국 대사관', 'Embassy of the Republic of Korea in Sweden', '+46-73-564-1648', 'u']
+    ],
+    NO: [
+      ['주노르웨이 대한민국 대사관', 'Embassy of the Republic of Korea in Norway', '+47-9026-3544', 'u']
+    ],
+    DK: [
+      ['주덴마크 대한민국 대사관', 'Embassy of the Republic of Korea in Denmark', '+45-3946-0400', 'r']
+    ],
+    FI: [
+      ['주핀란드 대한민국 대사관', 'Embassy of the Republic of Korea in Finland', '+358-40-903-1021', 'u']
+    ],
+    IS: [
+      ['주노르웨이 대한민국 대사관 (아이슬란드 겸임)', 'Embassy of the Republic of Korea in Norway (also Iceland)', '+47-9026-3544', 'u']
+    ],
+    PL: [
+      ['주폴란드 대한민국 대사관', 'Embassy of the Republic of Korea in Poland', '+48-887-46-0600', 'u']
+    ],
+    CZ: [
+      ['주체코 대한민국 대사관', 'Embassy of the Republic of Korea in Czechia', '+420-725-352-420', 'u']
+    ],
+    HU: [
+      ['주헝가리 대한민국 대사관', 'Embassy of the Republic of Korea in Hungary', '+36-1-462-3080', 'r']
+    ],
+    TR: [
+      ['주튀르키예 대한민국 대사관', 'Embassy of the Republic of Korea in Türkiye', '+90-312-468-4820', 'u'],
+      ['주이스탄불 대한민국 총영사관', 'Consulate General of Korea in Istanbul', '+90-212-368-8368', 'r']
+    ],
+    RU: [
+      ['주러시아 대한민국 대사관', 'Embassy of the Republic of Korea in Russia', '+7-495-783-2727', 'u'],
+      ['주블라디보스톡 대한민국 총영사관', 'Consulate General of Korea in Vladivostok', '+7-914-072-8347', 'u'],
+      ['주상트페테르부르크 대한민국 총영사관', 'Consulate General of Korea in Saint Petersburg', '+7-905-255-5496', 'u'],
+      ['주이르쿠츠크 대한민국 총영사관', 'Consulate General of Korea in Irkutsk', '+7-964-650-9403', 'u'],
+      ['주유즈노사할린스크 대한민국 출장소', 'Korean Consulate Office in Yuzhno-Sakhalinsk', '+7-4242-462-430', 'r']
+    ],
+    KZ: [
+      ['주카자흐스탄 대한민국 대사관', 'Embassy of the Republic of Korea in Kazakhstan', '+7-705-757-9922', 'u'],
+      ['주알마티 대한민국 총영사관', 'Consulate General of Korea in Almaty', '+7-777-705-6634', 'u']
+    ],
+    MN: [
+      ['주몽골 대한민국 대사관', 'Embassy of the Republic of Korea in Mongolia', '+976-9911-4119', 'u']
+    ],
+    AE: [
+      ['주아랍에미리트 대한민국 대사관', 'Embassy of the Republic of Korea in the UAE', '+971-50-133-7362', 'u'],
+      ['주두바이 대한민국 총영사관', 'Consulate General of Korea in Dubai', '+971-50-553-2816', 'u']
+    ],
+    SA: [
+      ['주사우디아라비아 대한민국 대사관', 'Embassy of the Republic of Korea in Saudi Arabia', '+966-50-080-1065', 'u'],
+      ['주젯다 대한민국 총영사관', 'Consulate General of Korea in Jeddah', '+966-55-668-3432', 'u']
+    ],
+    IL: [
+      ['주이스라엘 대한민국 대사관', 'Embassy of the Republic of Korea in Israel', '+972-50-528-8345', 'u']
+    ],
+    EG: [
+      ['주이집트 대한민국 대사관', 'Embassy of the Republic of Korea in Egypt', '+20-12-8333-3236', 'u']
+    ],
+    ZA: [
+      ['주남아프리카공화국 대한민국 대사관', 'Embassy of the Republic of Korea in South Africa', '+27-66-332-5897', 'u']
+    ],
+    KE: [
+      ['주케냐 대한민국 대사관', 'Embassy of the Republic of Korea in Kenya', '+254-708-984-891', 'u']
+    ]
+  };
   var sosWatchId = null, sosGeoTimer = 0, sosGeoSeq = 0, sosLastGeoAt = 0;
   var sosSigLoc = '', sosSigCall = '';
 
@@ -970,15 +1176,21 @@
       out.push('지도 / Map: ' + sosMapUrl());
     }
     if (cc && cc !== 'KR' && SOS_HELP[cc]) out.push(SOS_HELP[cc]);
+    var oc = sosCCFind(cc);
+    if (oc) {
+      var em = [];
+      if (oc.g) em.push(oc.g);
+      if (oc.p) em.push(oc.p);
+      if (oc.a) em.push(oc.a);
+      if (em.length) out.push('현지 긴급번호 / Local emergency: ' + em.join(' / '));
+    }
+    if (cc && cc !== 'KR') out.push('영사안전콜센터 / Consular call centre: ' + SOS_CONS_TEL);
     var note = String(L.note || '').replace(/\s+/g, ' ').trim().slice(0, 200);
     if (note) out.push('상황 / Note: ' + note);
     var ct = String(L.contact || '').trim().slice(0, 80);
     if (ct) out.push('연락처 / Contact: ' + ct);
     out.push('시간 / Time: ' + sosTimeStr());
     return out.join('\n');
-  }
-  function sosSmsHref() {
-    return 'sms:' + SOS_TEL + '?&body=' + encodeURIComponent(sosText().slice(0, 900));
   }
   /* 위치기반서비스 알림 지역 키 (genie-api /api/notify-booking region 값) */
   function sosNotifyRegion(cc) {
@@ -1030,7 +1242,7 @@
       var cc = sosNowCC();
       var links = '<a class="pt-sos-link" href="' + esc(sosMapUrl()) + '" target="_blank" rel="noopener">🗺 ' + esc(t('sos.openMap')) + '</a>' +
         (cc === 'KR' ? '<a class="pt-sos-link" href="' + esc(sosNaverUrl()) + '" target="_blank" rel="noopener">🟢 ' + esc(t('sos.openNaver')) + '</a>' : '') +
-        '<button type="button" class="pt-sos-link" data-pt-sos-copymsg>⧉ ' + esc(t('sos.copyLoc')) + '</button>';
+        '<button type="button" class="pt-sos-link" data-pt-sos-copymsg>⧉ ' + esc(t('sos.copyMsg')) + '</button>';
       h += '<div class="pt-sos-fix">' + addrLine +
         '<div class="pt-sos-gps"><span class="dot" aria-hidden="true">●</span> ' + esc(t('sos.live')) + ' · ' +
         L.lat.toFixed(6) + ', ' + L.lng.toFixed(6) + ' · ±' + (L.acc || 0) + 'm' +
@@ -1050,7 +1262,12 @@
     return h;
   }
 
-  /* 현재 위치 국가 — 경찰 · 구급/응급실 · 영사콜센터 원탭 연결 */
+  /* 현재 위치 국가 — 경찰 · 구급/응급실 · 대한민국 대사관/총영사관 · 영사안전콜센터 원탭 연결 */
+  function sosEmbRow(m) {
+    var nm = S.lang === 'ko' ? m[0] : (m[1] || m[0]);
+    var lbl = nm + ' · ' + t(m[3] === 'u' ? 'sos.embUrgent' : 'sos.embMain');
+    return sosNumRow(m[2], lbl, m[2]);
+  }
   function sosCallHTML() {
     var cc = sosNowCC();
     var o = sosCCFind(cc);
@@ -1066,7 +1283,7 @@
       '<select id="ptSosCc" data-pt-sos-cc>' + opts + '</select></div>';
     if (!o) {
       h += '<p class="pt-sos-hint">' + esc(t('sos.pickHint')) + '</p>' +
-        '<div class="pt-sos-acts"><a class="pt-sos-act" href="tel:' + SOS_TEL + '">📞 ' + esc(sosBil('sos.ourline')) + ' ' + SOS_TEL_TXT + '</a></div>';
+        '<div class="pt-sos">' + sosNumRow(SOS_CONS_TEL, sosBil('sos.consul'), SOS_CONS_TEL) + '</div>';
       return h;
     }
     var rows = '';
@@ -1075,9 +1292,18 @@
     if (o.a) rows += sosNumRow(o.a, sosBil('sos.amb'));
     if (o.t) rows += sosNumRow(o.t, sosBil('sos.touristPolice'));
     if (o.x) o.x.forEach(function (it) { rows += sosNumRow(it[0], sosBilObj(it[1])); });
-    if (o.c !== 'KR') rows += sosNumRow('+82-2-3210-0404', sosBil('sos.consul'));
-    rows += sosNumRow(SOS_TEL, sosBil('sos.ourline'), SOS_TEL_TXT);
     h += '<div class="pt-sos">' + rows + '</div>';
+    var emb = (o.c !== 'KR' && SOS_EMB[o.c]) ? SOS_EMB[o.c] : null;
+    if (emb) {
+      h += '<div class="pt-sos-h emb"><b>🇰🇷 ' + esc(t('sos.embTitle')) + '</b></div>' +
+        '<div class="pt-sos emb">' + sosEmbRow(emb[0]);
+      if (emb.length > 1) {
+        h += '<details class="pt-sos-more"><summary>' + esc(t('sos.embMore').replace('{n}', String(emb.length - 1))) + '</summary>' +
+          emb.slice(1).map(sosEmbRow).join('') + '</details>';
+      }
+      h += sosNumRow(SOS_CONS_TEL, sosBil('sos.consul'), SOS_CONS_TEL) + '</div>' +
+        '<p class="pt-sos-hint">' + esc(t('sos.embNote')) + '</p>';
+    }
     h += '<div class="pt-sos-links er">' +
       '<a class="pt-sos-link" href="' + esc(sosErUrl()) + '" target="_blank" rel="noopener">🏥 ' + esc(t('sos.er')) + '</a>' +
       (o.c === 'KR' ? '' : '<a class="pt-sos-link" href="https://www.google.com/search?q=' + encodeURIComponent('emergency number ' + (o.en || o.c) + ' police ambulance') + '" target="_blank" rel="noopener">🔎 ' + esc(t('sos.erSearch')) + '</a>') +
@@ -1085,7 +1311,7 @@
     return h;
   }
 
-  /* 내 위치 포함 SOS 긴급 요청 — 본사 알림(genie-api /api/notify-booking) + 문자 */
+  /* 내 위치 포함 SOS 긴급 요청 — 본사 알림(genie-api /api/notify-booking). 전화번호 없이 위치·상황만 전달 */
   function sosSendHTML() {
     var L = S.sos;
     var h = '<div class="pt-sos-h"><b>📨 ' + esc(t('sos.requestTitle')) + '</b></div>' +
@@ -1096,14 +1322,12 @@
     if (L.sent) {
       if (L.sent.ok) {
         h += '<div class="pt-sos-msg ' + (L.sent.delivered ? 'ok' : 'warn') + '"><b>✅ ' + esc(t('sos.sent')) + '</b>' +
-          '<span>' + esc(t('sos.ref')) + ' ' + esc(L.sent.ref) + '</span><em>' + esc(t('sos.sentSms')) + '</em></div>';
+          '<span>' + esc(t('sos.ref')) + ' ' + esc(L.sent.ref) + '</span><em>' + esc(t('sos.sentNote')) + '</em></div>';
       } else {
         h += '<div class="pt-sos-msg fail"><b>⚠️ ' + esc(t('sos.sendFail')) + '</b></div>';
       }
     }
     h += '<div class="pt-sos-acts">' +
-      '<a id="ptSosSms" class="pt-sos-act sms" href="' + esc(sosSmsHref()) + '">💬 ' + esc(t('sos.smsBtn')) + '</a>' +
-      '<a class="pt-sos-act" href="tel:' + SOS_TEL + '">📞 ' + esc(t('sos.callBtn')) + '</a>' +
       '<button type="button" class="pt-sos-act" data-pt-sos-copymsg>⧉ ' + esc(t('sos.copyMsg')) + '</button>' +
       '</div>';
     return h;
@@ -1132,8 +1356,6 @@
       var call = document.getElementById('ptSosCall');
       if (call) call.innerHTML = sosCallHTML();
     }
-    var sms = document.getElementById('ptSosSms');
-    if (sms) sms.setAttribute('href', sosSmsHref());
   }
   function sosRefreshSend() {
     if (S.open !== 'sos') return;
@@ -1304,6 +1526,13 @@
       '</div>' +
       '<div class="pt-sos">' + rows + '</div>' +
       '<p class="pt-note">' + esc(t('sos.note')) + '</p>' +
+      /* 비긴급 문의 — 전화번호 없이 카카오톡 채널 / Mtalk 로 */
+      '<div class="pt-sos-card alt">' +
+      '<div class="pt-sos-h"><b>💬 ' + esc(t('sos.altTitle')) + '</b></div>' +
+      '<div class="pt-sos-acts alt">' +
+      '<a class="pt-sos-act k" href="' + SOS_KAKAO + '" target="_blank" rel="noopener">' + esc(t('sos.altKakao')) + '</a>' +
+      '<a class="pt-sos-act" href="/talk.html">' + esc(t('sos.altTalk')) + '</a>' +
+      '</div></div>' +
       '</div>';
   }
 
@@ -1539,9 +1768,9 @@
   function onInput(e) {
     var el = e.target;
     if (!el) return;
-    /* 긴급 SOS — 상황 메모 · 연락처 (다시 그려도 남도록 상태에 담고, 문자 링크 본문을 갱신) */
-    if (el.id === 'ptSosNote') { S.sos.note = String(el.value || '').slice(0, 200); var s1 = document.getElementById('ptSosSms'); if (s1) s1.setAttribute('href', sosSmsHref()); return; }
-    if (el.id === 'ptSosContact') { S.sos.contact = String(el.value || '').slice(0, 80); var s2 = document.getElementById('ptSosSms'); if (s2) s2.setAttribute('href', sosSmsHref()); return; }
+    /* 긴급 SOS — 상황 메모 · 연락처 (다시 그려도 남도록 상태에 담아 둡니다) */
+    if (el.id === 'ptSosNote') { S.sos.note = String(el.value || '').slice(0, 200); return; }
+    if (el.id === 'ptSosContact') { S.sos.contact = String(el.value || '').slice(0, 80); return; }
     /* 단체 견적 — 다시 그려도 입력값이 남도록 상태에 먼저 담습니다 */
     if (el.id === 'ptQtBrand') { S.qt.brand = el.value; return; }
     if (el.id === 'ptQtPer') {
@@ -1691,7 +1920,7 @@
   else boot();
 
   window.PPTOOLS = {
-    v: '20261220a',
+    v: '20261221a',
     translator: openTranslator,
     planner: openPlanner,
     quote: openQuote,

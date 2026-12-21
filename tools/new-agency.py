@@ -94,7 +94,7 @@ def main():
     }
     if is_corp:
         obj['kind'] = 'corp'
-        obj['corp'] = {'demo': True, 'adminUrl': 'https://memberstourkorea.com/#settle', 'sos': '010-6321-5945'}
+        obj['corp'] = {'demo': True, 'adminUrl': 'https://memberstourkorea.com/#settle', 'sos': ''}
     list_.append(obj)
     reg['agencies'] = list_
 

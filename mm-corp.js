@@ -274,7 +274,7 @@
       ag.title = c.company_name + ' 임직원 전용 | 출장·복지 여행 서비스';
       ag.kicker = '임직원 출장·복지 여행을 한 곳에서';
       ag.corp = {
-        demo: !!ag.corp && !!ag.corp.demo, adminUrl: (ag.corp && ag.corp.adminUrl) || 'https://memberstourkorea.com/#corp', sos: (ag.corp && ag.corp.sos) || '010-6321-5945',
+        demo: !!ag.corp && !!ag.corp.demo, adminUrl: (ag.corp && ag.corp.adminUrl) || 'https://memberstourkorea.com/#corp', sos: (ag.corp && ag.corp.sos) || '',
         brandColor: c.brand_color, departments: c.departments, policy: c.policy, emailDomain: c.email_domain
       };
       try { window.__MM_AGENCY__ = ag; } catch (e) { }
@@ -400,7 +400,7 @@
           '<button type="button" class="mmcorp-i" data-act="flights"><span class="ic" aria-hidden="true">✈️</span><span class="tx"><b>출장 항공</b><small>실시간 항공권 조회</small></span><span class="go" aria-hidden="true">›</span></button>' +
           '<button type="button" class="mmcorp-i" data-corp-act="group"><span class="ic" aria-hidden="true">🧭</span><span class="tx"><b>단체·출장 문의</b><small>AI 맞춤 견적</small></span><span class="go" aria-hidden="true">›</span></button>' +
           '<button type="button" class="mmcorp-i" data-act="ai-tr-out"><span class="ic" aria-hidden="true">🗣</span><span class="tx"><b>AI 통역</b><small>15개 국어 · 듣기</small></span><span class="go" aria-hidden="true">›</span></button>' +
-          '<button type="button" class="mmcorp-i mmcorp-sos" data-act="sos-out"><span class="ic" aria-hidden="true">🆘</span><span class="tx"><b>24시간 SOS</b><small>긴급 연락 010-6321-5945</small></span><span class="go" aria-hidden="true">›</span></button>' +
+          '<button type="button" class="mmcorp-i mmcorp-sos" data-act="sos-out"><span class="ic" aria-hidden="true">🆘</span><span class="tx"><b>24시간 SOS</b><small>현지 경찰 · 구급 · 대사관</small></span><span class="go" aria-hidden="true">›</span></button>' +
         '</div>' +
         '<div class="mmcorp-admin">' +
           '<span>📊 <b>기업 관리자</b> — <code>' + esc(code) + '</code> 코드로 접수된 예약·문의는 멤버스투어 <b>기업 전용관(B2E)</b> 승인 큐 · 월말 통합 정산에 자동으로 모입니다.</span>' +

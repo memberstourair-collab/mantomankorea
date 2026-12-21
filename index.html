@@ -1789,6 +1789,20 @@ body:has(#mmGate) #mbkFab{opacity:0!important;pointer-events:none!important}
         <button type="button" class="appbar-x" data-act="app-bar-close" aria-label="닫기">✕</button>
       </div>
       <div class="channels" id="channelsGrid"></div>
+      <!-- ⛳ 골프 · 🏌️ 파크골프 — 테마 채널 바 (2026-12-21 · mm-golf.js) -->
+      <div class="themebar" id="golfThemeBar" role="group" aria-label="테마 채널">
+        <span class="themebar-hd">테마 채널</span>
+        <button type="button" class="themebar-b golf" data-golf-open="golf" aria-label="⛳ 골프 채널 열기 — 국내 골프 · 해외 골프">
+          <span class="tb-ic" aria-hidden="true">⛳</span>
+          <span class="tb-tx"><b>골프</b><small>국내·해외 그린피 · 카트 · 캐디</small></span>
+          <span class="tb-go" aria-hidden="true">›</span>
+        </button>
+        <button type="button" class="themebar-b pg" data-golf-open="parkgolf" aria-label="🏌️ 파크골프 채널 열기 — 국내 파크골프 · 해외 파크골프">
+          <span class="tb-ic" aria-hidden="true">🏌️</span>
+          <span class="tb-tx"><b>파크골프</b><small>국내·해외 파크골프 · 동호회·시니어</small></span>
+          <span class="tb-go" aria-hidden="true">›</span>
+        </button>
+      </div>
       <!-- 🏠 외국인 생활관 · Korea Living Hub — 8대 폴더 아래 특별 전용관 배너 (2026-12-09) -->
       <div class="lvh-promo-wrap" id="livingBarWrap">
         <a class="lvh-promo" href="#living">
@@ -1890,6 +1904,26 @@ body:has(#mmGate) #mbkFab{opacity:0!important;pointer-events:none!important}
       <div id="passDash" hidden></div>
       <!-- 2026-12-17 · 범위별 지상·부가 서비스 — 맨 마지막은 여행자보험 (renderSvcRow) -->
       <div class="svc-sec" id="svcRow"></div>
+    </div>
+  </section>
+
+  <!-- ===== ⛳ 골프 · 🏌️ 파크골프 채널 (2026-12-21 · mm-golf-data.js + mm-golf.js) =====
+       여행 폴더 아래 「테마 채널」 바 · ☰ 메뉴 · #golf / #parkgolf 로 들어옵니다.
+       상단: 채널 탭(⛳ 골프 · 🏌️ 파크골프) → 범위 탭(전체 · 🇰🇷 국내 · 🌏 해외) → 카드(상세 보기·견적 요청) → 단체·맞춤 견적 CTA.
+       카드는 mm-golf.js 가 MM_GOLF_DATA 로 그리고, 상세는 기존 상품 시트(openProduct),
+       견적 요청은 기존 단체·맞춤 문의(openGroupInquiry)에 골프 조건을 채워 엽니다. -->
+  <section class="sec mm-extra" id="golf" aria-labelledby="golfHubTitle">
+    <div class="wrap">
+      <div class="golf-hd">
+        <span class="golf-kick">⛳ GOLF · PARK GOLF CHANNEL</span>
+        <h2 id="golfHubTitle">골프 · 파크골프 채널</h2>
+        <p>국내·해외 골프와 파크골프 라인업 — 지역 탭을 고르고, 카드를 누르면 상세 일정과 견적까지 한 번에.</p>
+      </div>
+      <div class="gft-ch" id="golfChannelTabs" role="tablist" aria-label="⛳ 골프 · 🏌️ 파크골프"></div>
+      <div class="gft-sc" id="golfScopeTabs" role="tablist" aria-label="전체 · 국내 · 해외"></div>
+      <p class="golf-note" id="golfNote"></p>
+      <div class="gft-grid" id="golfGrid"></div>
+      <div class="gft-cta" id="golfCta"></div>
     </div>
   </section>
 
@@ -2200,6 +2234,8 @@ html[dir="rtl"] .tf-pax span,html[dir="rtl"] .cx-g b,html[dir="rtl"] .cx-g span{
       <h4>여행 상품</h4>
       <button type="button" class="mmmn-i" data-mmmn-scope="in"><span class="ic">🇰🇷</span><span class="tx"><b>국내(인바운드) 상품</b><small>방한 시장 권역 칩 · 국내 여행 상품</small></span><span class="go">›</span></button>
       <button type="button" class="mmmn-i" data-mmmn-scope="out"><span class="ic">✈️</span><span class="tx"><b>해외(아웃바운드) 상품</b><small>국가 · 세부지역 칩 · 해외 여행 상품</small></span><span class="go">›</span></button>
+      <button type="button" class="mmmn-i" data-mmmn-act="golf"><span class="ic">⛳</span><span class="tx"><b>골프 채널</b><small>국내 골프 · 해외 골프 — 그린피·카트·캐디</small></span><span class="go">›</span></button>
+      <button type="button" class="mmmn-i" data-mmmn-act="parkgolf"><span class="ic">🏌️</span><span class="tx"><b>파크골프 채널</b><small>국내 파크골프 · 해외 파크골프 — 동호회·시니어</small></span><span class="go">›</span></button>
       <a class="mmmn-i" href="#channels" data-mmmn-go="#channels"><span class="ic">🧭</span><span class="tx"><b>한 번에 예약</b><small>항공 · 호텔 · 입장권 · 단체</small></span><span class="go">›</span></a>
       <a class="mmmn-i" href="/talk.html"><span class="ic">💬</span><span class="tx"><b>Mtalk (엠톡) — 전용 메신저</b><small>손님·가이드·인솔자 · 15개 국어 · 코드로 입장</small></span><span class="go">›</span></a>
       <button type="button" class="mmmn-i" data-mmmn-act="inquiry"><span class="ic">📝</span><span class="tx"><b>단체 · 맞춤 문의</b><small>기업 · 골프 · 성지순례 · 학생단체</small></span><span class="go">›</span></button>
@@ -2513,6 +2549,8 @@ html.mm-sheet-open #mbkFab,html.mm-sheet-open .genie-fab,html.mm-sheet-open .pt-
 <script src="grand-tours.js?v=20261218d"></script>
 <script src="mm-cruise.js?v=20261218b"></script>
 <script src="mm-guizhou.js?v=20261215d"></script>
+<!-- ⛳ 골프 · 🏌️ 파크골프 채널 데이터 (2026-12-21) — MM_GOLF_DATA · 신규 해외 골프 6종(MM_GF) · 🏌️ 파크골프 데모 10종(MM_PG) -->
+<script src="mm-golf-data.js?v=20261221a"></script>
 <script src="mm-detail-data.js?v=20261218i"></script>
 <script src="mm-detail.js?v=20261221a"></script>
 <!-- ✨ Korea Pass · World Pass — 상단 대시보드 (2026-12-16) -->
@@ -2881,7 +2919,7 @@ var SEED = [
    meet:[{t:'12:00',ko:'샤를 드골 공항 T2E 도착층',en:'Charles de Gaulle T2E arrivals'}, {t:'15:00',ko:'오페라 지구 호텔 로비',en:'Opéra district hotel lobby'}]}
 ];
 
-var PRODUCTS = SEED.slice().concat(window.MM_MKT || []).concat(window.MM_AF || []).concat(window.MM_CN || []).concat(window.MM_IB || []).concat(window.MM_WD || []).concat(window.MM_GZ || []).concat(window.MM_GRT || []).concat(window.MM_CR || []);   /* 전통시장 8종 · 아프리카 15종(2026-12-10) · 장시성 2종(2026-12-12) */
+var PRODUCTS = SEED.slice().concat(window.MM_MKT || []).concat(window.MM_AF || []).concat(window.MM_CN || []).concat(window.MM_IB || []).concat(window.MM_WD || []).concat(window.MM_GZ || []).concat(window.MM_GRT || []).concat(window.MM_CR || []).concat(window.MM_GF || []).concat(window.MM_PG || []);   /* 전통시장 8종 · 아프리카 15종(2026-12-10) · 장시성 2종(2026-12-12) · 골프 6종·파크골프 데모 10종(2026-12-21) */
 /* 2026-12-16 — 국가 × 세부지역 2단계 분류 (mta-taxonomy.js 와 같은 체계)
    1차: 전체 · 국내 · 중국 · 일본 · 동남아 · 유럽 · 미주 · 대양주 · 러시아·중앙아 · 대만·홍콩 · 아프리카 · 골프 · 스키 · 전통시장
    2차: 1차를 고르면 아래 #subChips 에 세부지역 칩이 뜹니다. */
@@ -3063,7 +3101,7 @@ function loadProducts() {
       if (!Array.isArray(rows) || !rows.length) { sbState = 'empty'; return; }
       var byCode = {};
       /* 전통시장 8종은 SEED 가 아니라 window.MM_MKT 에, 아프리카 15종은 window.MM_AF 에, 장시성 2종은 window.MM_CN 에 있으므로 함께 색인한다 */
-      SEED.concat(window.MM_MKT || []).concat(window.MM_AF || []).concat(window.MM_CN || []).concat(window.MM_IB || []).concat(window.MM_WD || []).concat(window.MM_GZ || []).concat(window.MM_GRT || []).concat(window.MM_CR || []).forEach(function (p) { byCode[p.code] = p; });
+      SEED.concat(window.MM_MKT || []).concat(window.MM_AF || []).concat(window.MM_CN || []).concat(window.MM_IB || []).concat(window.MM_WD || []).concat(window.MM_GZ || []).concat(window.MM_GRT || []).concat(window.MM_CR || []).concat(window.MM_GF || []).concat(window.MM_PG || []).forEach(function (p) { byCode[p.code] = p; });
       var out = [], seen = {};
       rows.forEach(function (r) {
         var base = byCode[r.code] || { code: r.code, it: [], inc: [], exc: [] };
@@ -3084,7 +3122,7 @@ function loadProducts() {
         }));
       });
       /* Supabase 에 없는 내장 상품은 뒤에 붙입니다 */
-      SEED.concat(window.MM_MKT || []).concat(window.MM_AF || []).concat(window.MM_CN || []).concat(window.MM_IB || []).concat(window.MM_WD || []).concat(window.MM_GZ || []).concat(window.MM_GRT || []).concat(window.MM_CR || []).forEach(function (p) { if (!seen[p.code]) out.push(p); });
+      SEED.concat(window.MM_MKT || []).concat(window.MM_AF || []).concat(window.MM_CN || []).concat(window.MM_IB || []).concat(window.MM_WD || []).concat(window.MM_GZ || []).concat(window.MM_GRT || []).concat(window.MM_CR || []).concat(window.MM_GF || []).concat(window.MM_PG || []).forEach(function (p) { if (!seen[p.code]) out.push(p); });
       /* 표시 순서는 내장 상품(SEED) 순서를 기준으로 — DB 전용 상품은 뒤로 */
       var ord = {};
       SEED.forEach(function (p, i) { ord[p.code] = i; });
@@ -4001,6 +4039,7 @@ function openProduct(code) {
     '<button class="btn btn-primary" data-act="book" data-code="' + esc(p.code) + '">' + t('book') + '</button></div>' +
     (isDomestic(p) ? '' : '<div class="cq-cta"><button class="btn btn-light btn-full" data-act="custom" data-code="' + esc(p.code) + '">이대로 맞춤 견적받기</button>' +
       '<p class="note" style="margin-top:6px">상품명·지역·기본 조건이 그대로 채워집니다. 필요한 것만 바꿔 견적을 받아 보세요.</p></div>') +
+    (window.MM_GOLF && window.MM_GOLF.sheetQuoteHTML ? window.MM_GOLF.sheetQuoteHTML(p) : '') +
     (function () {
       /* 2026-12-15 — 상세일정·호텔·식사·포함 4탭 (mm-detail.js). 없으면 기존 목록으로 */
       if (window.MMDetail) return '<h4 class="s" style="margin-top:16px">' + (lang === 'en' ? 'Trip details' : '상품 상세') + '</h4>' + MMDetail.html(p, lang);
@@ -6420,7 +6459,7 @@ function startRealtime() {
 }
 
 function refreshProducts() {
-  PRODUCTS = SEED.slice().concat(window.MM_MKT || []).concat(window.MM_AF || []).concat(window.MM_CN || []).concat(window.MM_IB || []).concat(window.MM_WD || []).concat(window.MM_GZ || []).concat(window.MM_GRT || []).concat(window.MM_CR || []);
+  PRODUCTS = SEED.slice().concat(window.MM_MKT || []).concat(window.MM_AF || []).concat(window.MM_CN || []).concat(window.MM_IB || []).concat(window.MM_WD || []).concat(window.MM_GZ || []).concat(window.MM_GRT || []).concat(window.MM_CR || []).concat(window.MM_GF || []).concat(window.MM_PG || []);
   loadProducts().then(function () { renderAll(); });
 }
 
@@ -8201,6 +8240,13 @@ function mmReveal(hash) {
     if (state.scope === 'home') setScope('in');
     return document.getElementById('products');
   }
+  /* ⛳ 골프 · 🏌️ 파크골프 채널 딥링크 (#golf · #parkgolf) — 2026-12-21 */
+  if (hash === '#golf' || hash === '#parkgolf') {
+    if (window.MM_GOLF && window.MM_GOLF.open) {
+      window.MM_GOLF.open(hash === '#parkgolf' ? 'parkgolf' : 'golf');
+      return document.getElementById('golf');
+    }
+  }
   if (el.classList.contains('mm-extra')) el.classList.add('mm-force-show');
   return el;
 }
@@ -8914,6 +8960,7 @@ faInit();
         else if (kind === 'mybookings') hit = document.querySelector('[data-act="mybookings"]');
         else if (kind === 'inquiry') hit = document.querySelector('[data-act="inquiry"]');
         else if (kind === 'genie') hit = document.getElementById('genieFab');
+        else if (kind === 'golf' || kind === 'parkgolf') { if (window.MM_GOLF && window.MM_GOLF.open) window.MM_GOLF.open(kind); return; }
         if (hit) hit.click();
         else if (kind === 'mybookings' || kind === 'inquiry') location.hash = '#channels';
       }, 200);
@@ -8935,7 +8982,7 @@ faInit();
   });
 })();
 </script>
-<script src="mm-i18n-data.js?v=20261221a"></script>
+<script src="mm-i18n-data.js?v=20261221b"></script>
 <script src="mm-pass-i18n.js?v=20261216a"></script>
 <script src="brand-i18n.js?v=20261209"></script>
 <script src="mm-i18n.js?v=20261218b" defer></script>
@@ -9607,7 +9654,7 @@ faInit();
 </script>
 <!-- 🏢 화이트라벨 (2026-12-18) — /amen/ 등 여행사 주소·?agency=AGT-XXX 로 들어오면 로고·회사명·연락처 브랜딩 + 판매사 코드 자동 태깅 -->
 <script src="mm-whitelabel.js?v=20261221a" defer></script>
-<script src="mm-corp.js?v=20261221d" defer></script>
+<script src="mm-corp.js?v=20261221e" defer></script>
 <!-- 🧺 「내 예약」 통합 장바구니 · 지니 AI 추천 카드 (2026-12-16) -->
 <script>window.MTA_BOOK_SITE = 'mm';</script>
 <!-- 👤 회원가입·소셜 로그인 · ⭐ 상품 후기/별점 · 🤝 판매사 코드 추적 (2026-12-16) -->
@@ -9622,6 +9669,8 @@ faInit();
 <!-- 📍 여긴 어디지? — 영상·사진 속 여행지 찾기 (2026-12-19) -->
 <script src="mm-spot-finder.js?v=20261219b" defer></script>
 <script src="mm-finance.js?v=20261219b" defer></script>
+<!-- ⛳ 골프 · 🏌️ 파크골프 채널 (2026-12-21) — 채널 탭 · 카드 · 견적 프리필 -->
+<script src="mm-golf.js?v=20261221a" defer></script>
 <script id="ui-tidy-js-20261216">
 /* 2026-12-16 · 첫 화면 정돈 — 떠 있는 「내 예약」 알약(mbkFab)이 히어로·본문을 가리지 않도록
    맨 위(스크롤 전)에서는 숨기고, 조금 내리면 다시 보입니다. 기능·장바구니는 그대로입니다. */
@@ -9650,6 +9699,123 @@ faInit();
   else boot();
 })();
 </script>
+
+<style id="golf-20261221">
+/* ⛳ 골프 · 🏌️ 파크골프 — 테마 채널 바 · 채널/범위 탭 · 카드 · 견적 CTA (2026-12-21) */
+.themebar{margin-top:12px;display:grid;grid-template-columns:auto minmax(0,1fr) minmax(0,1fr);gap:8px;align-items:stretch}
+.themebar-hd{display:flex;align-items:center;padding:0 12px;border-radius:14px;background:linear-gradient(135deg,#0B8C86,#06807D);color:#fff;font-size:11.5px;font-weight:800;letter-spacing:.04em;white-space:nowrap}
+.themebar-b{display:flex;align-items:center;gap:9px;min-width:0;padding:10px 11px;border-radius:14px;border:1.5px solid #CBE8DF;background:linear-gradient(135deg,#F2FBF6,#EAF7F2);color:inherit;font:inherit;text-align:left;cursor:pointer;box-shadow:0 8px 18px -14px rgba(10,120,116,.5);transition:transform .15s,border-color .15s}
+.themebar-b:hover{transform:translateY(-1px);border-color:#12B7B0}
+.themebar-b .tb-ic{flex:0 0 34px;width:34px;height:34px;border-radius:11px;display:grid;place-items:center;font-size:18px;line-height:1;background:#fff;box-shadow:inset 0 0 0 1px rgba(15,163,160,.14)}
+.themebar-b .tb-tx{min-width:0;display:flex;flex-direction:column;line-height:1.25}
+.themebar-b .tb-tx b{font-size:13.5px;font-weight:800;letter-spacing:-.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.themebar-b .tb-tx small{font-size:11px;font-weight:600;color:#5E7C79;line-height:1.35;word-break:keep-all}
+.themebar-b .tb-go{margin-left:auto;color:var(--teal-deep);font-weight:800;font-size:15px;line-height:1}
+.themebar-b.pg{border-color:#D9E8CC;background:linear-gradient(135deg,#F6FBF0,#EEF8E6)}
+.themebar-b.pg .tb-ic{box-shadow:inset 0 0 0 1px rgba(106,152,66,.22)}
+.themebar-b.pg .tb-go{color:#5C8A2E}
+#golf{scroll-margin-top:72px}
+#golf .wrap{max-width:var(--max)}
+.golf-hd{margin:0 0 14px}
+.golf-kick{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:800;letter-spacing:.1em;color:#0A8D86;background:#E9F8F5;border:1px solid #C9ECE7;border-radius:999px;padding:4px 10px}
+.golf-hd h2{margin:8px 0 4px;font-size:22px;letter-spacing:-.03em;line-height:1.25;word-break:keep-all}
+.golf-hd p{margin:0;font-size:13px;color:var(--ink2);line-height:1.6;word-break:keep-all}
+.gft-ch{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:0 0 10px}
+.gft-ch-b{position:relative;display:flex;align-items:center;gap:11px;min-width:0;padding:13px 14px;border-radius:18px;border:1.5px solid #D5EFE9;background:#fff;color:inherit;font:inherit;text-align:left;cursor:pointer;box-shadow:0 10px 22px -18px rgba(10,120,116,.55);transition:transform .15s,border-color .15s,box-shadow .15s}
+.gft-ch-b:hover{transform:translateY(-1px);border-color:#9FE0DA}
+.gft-ch-b .gft-ch-ic{flex:0 0 42px;width:42px;height:42px;border-radius:14px;display:grid;place-items:center;font-size:22px;line-height:1;background:linear-gradient(140deg,#E7FBF8,#D6F1F7)}
+.gft-ch-b .gft-ch-tx{min-width:0;display:flex;flex-direction:column;line-height:1.22}
+.gft-ch-b .gft-ch-tx b{font-size:16px;font-weight:800;letter-spacing:-.02em}
+.gft-ch-b .gft-ch-tx small{font-size:11px;font-weight:600;color:#5E7C79;margin-top:2px;line-height:1.35;word-break:keep-all}
+.gft-ch-b .gft-ch-n{margin-left:auto;flex:none;font-size:11.5px;font-weight:800;color:#0A8D86;background:#EAF8F6;border-radius:999px;padding:3px 9px}
+.gft-ch-b.on{border-color:#0FA3A0;background:linear-gradient(150deg,#F1FCFA 0%,#FFFFFF 70%);box-shadow:0 14px 28px -18px rgba(8,148,144,.7)}
+.gft-ch-b.on::after{content:"";position:absolute;inset:0;border-radius:18px;box-shadow:inset 0 0 0 1px rgba(15,163,160,.35);pointer-events:none}
+.gft-ch-b.pg .gft-ch-ic{background:linear-gradient(140deg,#F2FBE8,#E4F4D4)}
+.gft-ch-b.pg .gft-ch-n{color:#4E7A23;background:#EFF8E4}
+.gft-ch-b.pg.on{border-color:#7BAE43;box-shadow:0 14px 28px -18px rgba(94,138,46,.6)}
+.gft-ch-b.pg.on::after{box-shadow:inset 0 0 0 1px rgba(94,138,46,.35)}
+.gft-ch-b.pg.on .gft-ch-n{color:#fff;background:#6C9C35}
+.gft-sc{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}
+.gft-sc-b{flex:1 1 auto;display:flex;align-items:center;justify-content:center;gap:6px;min-width:0;min-height:46px;padding:8px 12px;border-radius:14px;border:1.5px solid #D5EFE9;background:#fff;color:#26514E;font:inherit;font-weight:800;font-size:13px;cursor:pointer;box-shadow:0 5px 14px -10px rgba(10,120,116,.4);transition:transform .12s,border-color .15s,background .15s}
+.gft-sc-b:active{transform:scale(.98)}
+.gft-sc-b b{white-space:nowrap;letter-spacing:-.02em;min-width:0}
+.gft-sc-b em{font-style:normal;font-size:11px;font-weight:800;background:#EAF8F6;color:#0A8D86;border-radius:999px;padding:1px 7px;flex:none}
+.gft-sc-b .gft-sc-em{font-size:14px;line-height:1;flex:none}
+.gft-sc-b.on{background:linear-gradient(135deg,#12B7B0 0%,#089490 100%);color:#fff;border-color:transparent;box-shadow:0 12px 22px -12px rgba(8,148,144,.8)}
+.gft-sc-b.on em{background:rgba(255,255,255,.24);color:#fff}
+.golf-note{margin:0 0 12px;font-size:12px;color:#5E7C79;line-height:1.55;word-break:keep-all}
+.gft-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.gft-card{display:flex;flex-direction:column;background:#fff;border:1.5px solid #D8EFEA;border-radius:20px;overflow:hidden;cursor:pointer;min-width:0;box-shadow:0 10px 24px -18px rgba(10,120,116,.5);transition:transform .15s,box-shadow .15s,border-color .15s}
+.gft-card:hover{transform:translateY(-2px);border-color:#9FE0DA;box-shadow:0 18px 34px -18px rgba(10,120,116,.55)}
+.gft-card:focus-visible{outline:3px solid #9FE3D7;outline-offset:2px}
+.gft-card.pg{border-color:#DBEBCB}
+.gft-card.pg:hover{border-color:#A7CC74}
+.gft-ph{position:relative;aspect-ratio:16/9;overflow:hidden;background:var(--sand)}
+.gft-ph img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
+.gft-card:hover .gft-ph img{transform:scale(1.04)}
+.gft-badge{position:absolute;left:9px;top:9px;background:rgba(255,255,255,.94);border-radius:999px;padding:4px 10px;font-size:11px;font-weight:800;color:#06807D;box-shadow:0 4px 10px -6px rgba(0,0,0,.35)}
+.gft-card.pg .gft-badge{color:#4E7A23}
+.gft-code{position:absolute;right:9px;bottom:9px;background:rgba(9,40,38,.72);color:#fff;border-radius:999px;padding:3px 8px;font-size:10px;font-weight:800;letter-spacing:.04em}
+.gft-bd{display:flex;flex-direction:column;gap:6px;padding:12px 13px 13px;flex:1}
+.gft-place{font-size:11.5px;font-weight:800;color:#0A8D86;letter-spacing:-.01em}
+.gft-place i{font-style:normal}
+.gft-card h3{margin:0;font-size:15.5px;line-height:1.32;letter-spacing:-.03em;word-break:keep-all}
+.gft-sum{margin:0;font-size:12px;color:var(--ink2);line-height:1.55;word-break:keep-all;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.gft-tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:2px}
+.gft-tags span{font-size:10.5px;font-weight:800;color:#0B7A70;background:#EFF9F7;border:1px solid #D3EBE6;border-radius:999px;padding:2px 7px;white-space:nowrap}
+.gft-card.pg .gft-tags span{color:#4E7A23;background:#F2FAEA;border-color:#DCEBC9}
+.gft-foot{display:flex;align-items:flex-end;justify-content:space-between;gap:8px;margin-top:auto;padding-top:6px;border-top:1px dashed #E1F0ED}
+.gft-pr{display:flex;align-items:baseline;gap:4px;min-width:0;flex-wrap:wrap}
+.gft-pr small{font-size:10.5px;color:var(--muted);font-weight:600}
+.gft-pr b{font-size:19px;letter-spacing:-.04em;color:#0D2E2C}
+.gft-dur{font-size:11px;font-weight:700;color:#62807D;white-space:nowrap}
+.gft-act{display:flex;gap:6px;margin-top:6px}
+.gft-btn{flex:1 1 0;min-width:0;height:38px;padding:0 8px;border-radius:11px;font:inherit;font-size:12.5px;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:4px;white-space:nowrap;transition:transform .12s,filter .15s}
+.gft-btn:active{transform:scale(.98)}
+.gft-detail{background:#fff;border:1.5px solid #CBEDE7;color:#06807D}
+.gft-detail:hover{background:#F1FBFA}
+.gft-quote{background:linear-gradient(135deg,#12B7B0,#089490);border:0;color:#fff;box-shadow:0 8px 16px -10px rgba(8,148,144,.8)}
+.gft-card.pg .gft-quote{background:linear-gradient(135deg,#7DB44A,#5C8A2E);box-shadow:0 8px 16px -10px rgba(92,138,46,.8)}
+.gft-card.pg .gft-detail{border-color:#D7E8C4;color:#4E7A23}
+.gft-card.pg .gft-detail:hover{background:#F6FBF0}
+.gft-cta{margin-top:16px}
+.gft-cta-in{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:16px;border-radius:20px;border:1.5px solid #C9ECE6;background:linear-gradient(135deg,#F1FBFA 0%,#FFFFFF 70%);box-shadow:0 14px 30px -22px rgba(8,148,144,.65)}
+.gft-cta-tx{flex:1 1 260px;min-width:0}
+.gft-cta-tx b{display:flex;align-items:center;gap:6px;font-size:16px;letter-spacing:-.02em;line-height:1.3;word-break:keep-all}
+.gft-cta-tx b .ic{font-size:19px;line-height:1;flex:none}
+.gft-cta-tx p{margin:4px 0 0;font-size:12px;color:#4f6d69;line-height:1.55;word-break:keep-all}
+.gft-cta-btn{flex:0 0 auto;min-height:46px;padding:0 18px;border:0;border-radius:13px;background:linear-gradient(135deg,#12B7B0,#06807D);color:#fff;font:inherit;font-size:13.5px;font-weight:800;cursor:pointer;box-shadow:0 12px 22px -12px rgba(8,148,144,.9);display:inline-flex;align-items:center;justify-content:center;gap:6px;white-space:nowrap}
+.gft-cta-btn:active{transform:scale(.98)}
+.gft-empty{grid-column:1/-1;background:#fff;border:1px dashed var(--line);border-radius:16px;padding:22px;text-align:center;color:var(--muted);font-size:13px}
+.gft-sheet-cta{margin-top:8px}
+.gft-sheet-cta .btn{white-space:normal;line-height:1.3;height:auto;min-height:46px;padding:8px 12px}
+@media(max-width:959px){.gft-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:759px){
+  .themebar{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .themebar-hd{grid-column:1/-1;justify-content:center;padding:6px 10px}
+  .themebar-b{padding:9px 10px;gap:8px}
+  .themebar-b .tb-ic{flex-basis:30px;width:30px;height:30px;font-size:16px;border-radius:10px}
+  .themebar-b .tb-tx b{font-size:13px;white-space:normal;word-break:keep-all}
+  .themebar-b .tb-tx small{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .themebar-b .tb-go{display:none}
+}
+@media(max-width:640px){
+  .golf-hd h2{font-size:20px}
+  .gft-ch{gap:8px}
+  .gft-ch-b{padding:10px 10px;gap:8px;border-radius:16px}
+  .gft-ch-b .gft-ch-ic{flex-basis:34px;width:34px;height:34px;font-size:18px;border-radius:11px}
+  .gft-ch-b .gft-ch-tx b{font-size:14px}
+  .gft-ch-b .gft-ch-tx small{font-size:10px}
+  .gft-ch-b .gft-ch-n{position:absolute;top:8px;right:8px;font-size:10px;padding:1px 7px}
+  .gft-sc{gap:6px}
+  .gft-sc-b{font-size:12px;padding:8px 8px;gap:4px;min-height:44px}
+  .gft-sc-b em{font-size:10px;padding:1px 5px}
+  .gft-grid{grid-template-columns:minmax(0,1fr);gap:12px}
+  .gft-sum{-webkit-line-clamp:3}
+  .gft-cta-in{padding:14px}
+  .gft-cta-btn{width:100%;white-space:normal;text-align:center;padding:0 12px;min-height:48px}
+}
+</style>
 
 </body>
 </html>

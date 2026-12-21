@@ -6,7 +6,7 @@
   https://mantomankorea.com/rights.html
 */
 /* 맨투맨코리아 PWA 서비스워커 — 셸은 캐시, HTML은 네트워크 우선 */
-var CACHE = 'mantoman-v93';   /* 2026-12-21 v93 — 🗣️ QR 실시간 동시 통역방(/interpreter.html · interpreter.css/js · qrcode.js) + 기업 전용관(/corp/) 🗣️ 기업 실시간 통역관(회의명·회사명·회의록 .txt/복사) · ✈️🏨 항공·호텔 전용 폴더(출장 규정·한도 배지·예약 문의·월말 정산 안내) · 📋 국내·해외 맞춤 견적 요청 · 🧳 전체 상품 고르기 + AI 통역 시트 「📱 QR 실시간 동시 통역방 열기」 · pp-tools v20261221b · mm-corp v20261221d · 이전 v92 — 🆘 SOS 나라별 현지 긴급연락처 전용화 · 대표 휴대폰(010) 삭제 · 대사관/총영사관(외교부 0404)·영사안전콜센터 원탭 연결 · 비긴급 문의 카카오톡 채널·Mtalk · 이전 v91 — 📰 히든로컬타임즈 12/21 여행뉴스 2편 · 속보 티커 · 이전 v90 — 🗺️ 지도 동선 — 상품 1개 동선(?tour=CODE) 매칭 · map.js v20261221a · 이전 v89 — 🏢 기업 전용관(B2E) 동적 연동 · 이전 v88 — 🆘 SOS 실시간 GPS 위치 · 이전 v87 — 📰 히든로컬타임즈 12/20 · 이전 v86 — 🔔 실예약 알림 · 이전 v83 — 단체·맞춤 문의 시트 터치 리셋 수정 · v82 — 📈 환율·주식 채널 · v81 — 단체·맞춤 문의 카드 */
+var CACHE = 'mantoman-v94';   /* 2026-12-21 v94 — ⛳ 골프 채널(전체·🇰🇷 국내 골프·🌏 해외 골프) + 🏌️ 파크골프 채널(전체·🇰🇷 국내 파크골프·🌏 해외 파크골프) · 테마 채널 바 · ☰ 메뉴 · 단체·맞춤 견적 프리필 · MM_GOLF_DATA(기존 4+12 · 신규 해외 골프 6종 MM_GF · 파크골프 데모 10종 MM_PG) + 신규 사진 11장 · 🏢 /corp/ 「⛳ 기업 골프 · 접대 라운딩」 타일(6타일 3×2)+전용 시트(국내·해외 접대·임원 라운딩·사내 대회·파크골프 → CORP_META 견적·채널 이동) · mm-golf v20261221a · mm-corp v20261221e · 이전 v93 — 🗣️ QR 실시간 동시 통역방(/interpreter.html · interpreter.css/js · qrcode.js) + 기업 전용관(/corp/) 🗣️ 기업 실시간 통역관 · ✈️🏨 항공·호텔 전용 폴더 · 📋 국내·해외 맞춤 견적 요청 · 🧳 전체 상품 고르기 · pp-tools v20261221b · mm-corp v20261221d · 이전 v92 — 🆘 SOS 나라별 현지 긴급연락처 전용화 · 이전 v91 — 📰 히든로컬타임즈 12/21 여행뉴스 2편 · 이전 v90 — 🗺️ 지도 동선 · 이전 v89 — 🏢 기업 전용관(B2E) 동적 연동 · 이전 v88 — 🆘 SOS 실시간 GPS 위치 · 이전 v87 — 📰 히든로컬타임즈 12/20 · 이전 v86 — 🔔 실예약 알림 · v83 — 단체·맞춤 문의 시트 터치 리셋 수정 · v82 — 📈 환율·주식 채널 · v81 — 단체·맞춤 문의 카드 */
 var SHELL = [
   './', './index.html', './zh.html', './lock-gate.js', './manifest.json',
   './images/logo-mark.png', './images/mantoman-logo.png', './images/logo-mark-96.png',
@@ -14,7 +14,7 @@ var SHELL = [
   './images/hero-seoul.webp', './images/outbound-kyushu.webp', './images/outbound-danang.webp', './images/dom-jeju-signature.webp',
   './pass.css', './pass.js', './mm-pass-data.js', './mm-pass-i18n.js',
   './pp-tools.css', './pp-tools.js', './pp-tools-data.js',
-  './mta-taxonomy.js', './grand-tours.js', './mm-cruise.js', './mm-detail-data.js', './mta-auth.js', './mta-reviews.js', './mta-notify.js', './mta-seller.js', './mm-whitelabel.js', './mm-corp.js', './mm-live.js', './mm-spot-finder.js', './mm-finance.js',
+  './mta-taxonomy.js', './grand-tours.js', './mm-cruise.js', './mm-detail-data.js', './mta-auth.js', './mta-reviews.js', './mta-notify.js', './mta-seller.js', './mm-whitelabel.js', './mm-corp.js', './mm-live.js', './mm-spot-finder.js', './mm-finance.js', './mm-golf-data.js', './mm-golf.js',
   './map.html', './map.css', './map.js', './map-data.js', './map-i18n.js', './map-parse.js',
   './interpreter.html', './interpreter.css', './interpreter.js', './qrcode.js'
 ];

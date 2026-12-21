@@ -305,7 +305,7 @@
     + '.mmcorp .mmcorp-note{margin-left:auto;font-size:11.5px;font-weight:700;color:#6b7f7d}'
     + '.mmcorp .mmcorp-pol{display:flex;flex-wrap:wrap;gap:4px 6px;margin:0 0 10px}'
     + '.mmcorp .mmcorp-pol span{display:inline-flex;align-items:center;gap:4px;background:#fff;border:1px solid var(--corp-line,#CFE9E6);border-radius:999px;padding:3px 9px;font-size:10.5px;font-weight:800;color:var(--corp-deep,#0B6B67);white-space:nowrap}'
-    + '.mmcorp .mmcorp-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}'
+    + '.mmcorp .mmcorp-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}'
     + '.mmcorp .mmcorp-i{display:flex;align-items:center;gap:8px;width:100%;min-width:0;padding:10px 11px;border:1px solid var(--corp-line,#CFE9E6);border-radius:14px;background:#fff;color:inherit;font:inherit;text-align:left;text-decoration:none;cursor:pointer;box-shadow:0 6px 14px -12px rgba(10,120,116,.5);transition:transform .15s,border-color .15s,box-shadow .15s}'
     + '.mmcorp .mmcorp-i:hover,.mmcorp .mmcorp-i:focus-visible{transform:translateY(-1px);border-color:var(--corp,#12B7B0);box-shadow:0 12px 22px -16px rgba(10,120,116,.7)}'
     + '.mmcorp .mmcorp-i .ic{flex:0 0 32px;width:32px;height:32px;border-radius:11px;background:var(--corp-soft,#E8F6F4);display:grid;place-items:center;font-size:17px;line-height:1}'
@@ -316,6 +316,10 @@
     + '.mmcorp .mmcorp-i.mmcorp-sos{border-color:#F3D2C4;background:#FFF9F6}'
     + '.mmcorp .mmcorp-i.mmcorp-sos .ic{background:#FDECE4}'
     + '.mmcorp .mmcorp-i.mmcorp-sos .go{color:#C2502B}'
+    + '.mmcorp .mmcorp-i.mmcorp-golf{border-color:#D3E8C0;background:linear-gradient(180deg,#FCFFF7,#F1FAE8)}'
+    + '.mmcorp .mmcorp-i.mmcorp-golf .ic{background:#E5F4D6}'
+    + '.mmcorp .mmcorp-i.mmcorp-golf .go{color:#4E7A23}'
+    + '.mmcorp .mmcorp-i.mmcorp-golf .tx b,.mmcorp .mmcorp-i.mmcorp-golf .tx small{white-space:normal;overflow:visible;text-overflow:clip;word-break:keep-all;line-height:1.25}'
     + '.mmcorp .mmcorp-admin{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px 12px;margin-top:9px;padding:8px 12px;border:1px dashed var(--corp-line,#BDE9E4);border-radius:11px;background:#fff;font-size:11.5px;line-height:1.5;color:#4a5a66}'
     + '.mmcorp .mmcorp-admin code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-weight:800;color:var(--corp-deep,#0B6B67)}'
     + '.mmcorp .mmcorp-admin .mmcorp-acts{display:flex;align-items:center;gap:6px;flex-wrap:wrap}'
@@ -344,8 +348,20 @@
     + '.cfl-sheet input{width:100%;box-sizing:border-box;height:44px;padding:0 11px;border:1px solid #CFE9E6;border-radius:11px;font:inherit;font-size:14px;background:#fff}'
     + '.cfl-sheet .cfl-or{text-align:center;font-size:11px;font-weight:800;color:#7b8f8e;margin:10px 0}'
     + '.cfl-sheet .cfl-err{color:#b4231f;font-size:11.5px;font-weight:700;min-height:16px;margin:2px 0 6px}'
+    + '.cfg-opt{display:grid;grid-template-columns:1fr;gap:8px;margin:0 0 12px}'
+    + '.cfg-b{display:flex;align-items:center;gap:10px;width:100%;min-width:0;padding:11px 12px;border:1.5px solid #D5EAE4;border-radius:14px;background:#fff;color:inherit;font:inherit;text-align:left;cursor:pointer;box-shadow:0 8px 18px -14px rgba(10,120,116,.5);transition:transform .15s,border-color .15s}'
+    + '.cfg-b:hover,.cfg-b:focus-visible{transform:translateY(-1px);border-color:var(--corp,#0D9488);outline:none}'
+    + '.cfg-b .ic{flex:0 0 38px;width:38px;height:38px;border-radius:12px;background:#EEF8F5;display:grid;place-items:center;font-size:19px;line-height:1}'
+    + '.cfg-b .tx{min-width:0;display:flex;flex-direction:column;line-height:1.25}'
+    + '.cfg-b .tx b{font-size:14px;font-weight:800;letter-spacing:-.02em;color:#0B2228}'
+    + '.cfg-b .tx small{font-size:11px;font-weight:600;color:#5d7472;margin-top:2px;line-height:1.4;word-break:keep-all}'
+    + '.cfg-b .go{margin-left:auto;flex:none;font-size:11.5px;font-weight:800;color:#0B6B67;background:#EEF8F5;border-radius:999px;padding:4px 9px;white-space:nowrap}'
+    + '.cfg-b[data-cg-opt="park"] .ic{background:#EEF7E3}'
+    + '.cfg-b[data-cg-opt="park"] .go{color:#4E7A23;background:#EEF7E3}'
+    + '.cfg-ch .btn{height:auto;min-height:46px;white-space:normal;line-height:1.3;padding:8px 12px}'
+    + '.cfq-ev{display:inline-flex;align-items:center;gap:5px;margin-top:6px;padding:4px 10px;border-radius:999px;background:#EAF8F5;border:1px solid #C7EAE2;color:#076F6B;font-size:11.5px;font-weight:800}'
     + '@media (max-width:860px){.mmcorp .mmcorp-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.mmcorp .mmcorp-note{display:none}}'
-    + '@media (max-width:560px){.mmcorp{padding:11px 0 10px}.mmcorp .mmcorp-id b{font-size:15px}.mmcorp .mmcorp-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.mmcorp .mmcorp-i{padding:9px 9px;gap:7px;border-radius:12px}.mmcorp .mmcorp-i .ic{flex-basis:28px;width:28px;height:28px;font-size:15px;border-radius:9px}.mmcorp .mmcorp-i .tx b{font-size:12.5px}.mmcorp .mmcorp-i .tx small{font-size:10px}.mmcorp .mmcorp-i .go{display:none}.mmcorp .mmcorp-i.mmcorp-sos{grid-column:1/-1}.mmcorp .mmcorp-admin{font-size:11px;padding:7px 10px}.cf-box .cf-two{grid-template-columns:1fr}}';
+    + '@media (max-width:560px){.mmcorp{padding:11px 0 10px}.mmcorp .mmcorp-id b{font-size:15px}.mmcorp .mmcorp-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.mmcorp .mmcorp-i{padding:9px 9px;gap:7px;border-radius:12px}.mmcorp .mmcorp-i .ic{flex-basis:28px;width:28px;height:28px;font-size:15px;border-radius:9px}.mmcorp .mmcorp-i .tx b{font-size:12.5px}.mmcorp .mmcorp-i .tx small{font-size:10px}.mmcorp .mmcorp-i .go{display:none}.mmcorp .mmcorp-admin{font-size:11px;padding:7px 10px}.cf-box .cf-two{grid-template-columns:1fr}}';
 
   function injectCss() {
     if (document.getElementById('mmCorpCss')) return;
@@ -400,6 +416,7 @@
           '<button type="button" class="mmcorp-i" data-corp-act="interp"><span class="ic" aria-hidden="true">🗣️</span><span class="tx"><b>기업 실시간 통역관</b><small>QR 통역방 · 회의록 내보내기</small></span><span class="go" aria-hidden="true">›</span></button>' +
           '<button type="button" class="mmcorp-i" data-corp-act="quote"><span class="ic" aria-hidden="true">📋</span><span class="tx"><b>국내 · 해외 맞춤 견적</b><small>출장·워크숍·바이어 의전 견적</small></span><span class="go" aria-hidden="true">›</span></button>' +
           '<button type="button" class="mmcorp-i" data-corp-act="products"><span class="ic" aria-hidden="true">🧳</span><span class="tx"><b>전체 상품 고르기</b><small>국내·해외 상품 → 기업 코드 신청</small></span><span class="go" aria-hidden="true">›</span></button>' +
+          '<button type="button" class="mmcorp-i mmcorp-golf" data-corp-act="golf"><span class="ic" aria-hidden="true">⛳</span><span class="tx"><b>기업 골프 · 접대 라운딩</b><small>접대 · 임원 라운딩 · 사내 대회</small></span><span class="go" aria-hidden="true">›</span></button>' +
           '<button type="button" class="mmcorp-i mmcorp-sos" data-act="sos-out"><span class="ic" aria-hidden="true">🆘</span><span class="tx"><b>24시간 SOS</b><small>현지 경찰 · 구급 · 대사관</small></span><span class="go" aria-hidden="true">›</span></button>' +
         '</div>' +
         '<div class="mmcorp-admin">' +
@@ -447,6 +464,7 @@
       else if (a === 'interp') { e.preventDefault(); interpSheet(); }
       else if (a === 'quote') { e.preventDefault(); quoteSheet(); }
       else if (a === 'products') { e.preventDefault(); productsSheet(); }
+      else if (a === 'golf') { e.preventDefault(); golfSheet(); }
       else if (a === 'hotels') { /* 해시 링크 — 아래 공통 처리 */ }
     }, true);
     hookHashLinks(sec);
@@ -1254,9 +1272,11 @@
       '<div class="body cfl-sheet" style="padding-top:20px">' +
       '<div class="cf-interp-hd"><span class="cf-interp-ic" aria-hidden="true">📋</span><div>' +
       '<h3 style="margin:0">국내 · 해외 맞춤 견적 요청</h3>' +
-      '<p class="note" style="margin:2px 0 0"><b>' + esc(cfg.company_name) + '</b> · <code>' + esc(cfg.corp_code) + '</code> — 출장·워크숍·바이어 의전 등 기업 맞춤 견적을 받아 보세요</p></div></div>' +
+      '<p class="note" style="margin:2px 0 0"><b>' + esc(cfg.company_name) + '</b> · <code>' + esc(cfg.corp_code) + '</code> — 출장·워크숍·바이어 의전 등 기업 맞춤 견적을 받아 보세요</p>' +
+      (opt.event ? '<div class="cfq-ev">⛳ ' + esc(opt.event) + '</div>' : '') + '</div></div>' +
       '<form id="cfqForm" autocomplete="off">' +
       '<input type="hidden" name="mode" id="cfqModeV" value="' + mode + '">' +
+      '<input type="hidden" name="event" id="cfqEvent" value="' + esc(opt.event || '') + '">' +
       '<div class="cfq-seg" role="group" aria-label="국내 · 해외">' +
         '<button type="button" class="cfq-seg-b' + (mode === 'in' ? ' on' : '') + '" data-cfq-mode="in">🇰🇷 국내 (인바운드)</button>' +
         '<button type="button" class="cfq-seg-b' + (mode === 'out' ? ' on' : '') + '" data-cfq-mode="out">✈️ 해외 (아웃바운드)</button>' +
@@ -1266,10 +1286,10 @@
       '<div class="cfl-chips" id="cfqDestChips">' + chips(mode === 'in' ? domChips : ovsChips) + '</div>' +
       '<div class="cf-two">' +
         '<div class="cfl-row"><label for="cfqDate">출발일 <span class="opt">(선택)</span></label><input id="cfqDate" name="date" type="date" min="' + cfToday(0) + '"></div>' +
-        '<div class="cfl-row"><label for="cfqDur">기간</label><select id="cfqDur" name="dur">' + ['당일', '1박 2일', '2박 3일', '3박 4일', '4박 5일', '5박 이상', '일정 협의'].map(function (d) { return '<option>' + d + '</option>'; }).join('') + '</select></div>' +
+        '<div class="cfl-row"><label for="cfqDur">기간</label><select id="cfqDur" name="dur">' + ['당일', '1박 2일', '2박 3일', '3박 4일', '4박 5일', '5박 이상', '일정 협의'].map(function (d) { return '<option' + (opt.dur && d === opt.dur ? ' selected' : '') + '>' + d + '</option>'; }).join('') + '</select></div>' +
       '</div>' +
       '<div class="cf-two">' +
-        '<div class="cfl-row"><label for="cfqPax">인원</label><input id="cfqPax" name="pax" type="number" inputmode="numeric" min="1" max="2000" value="10"></div>' +
+        '<div class="cfl-row"><label for="cfqPax">인원</label><input id="cfqPax" name="pax" type="number" inputmode="numeric" min="1" max="2000" value="' + esc(String(opt.pax || 10)) + '"></div>' +
         '<div class="cfl-row"><label for="cfqBudget">1인 예산 <span class="opt">(선택)</span></label><input id="cfqBudget" name="budget" maxlength="30" placeholder="예: 1인 150만원"></div>' +
       '</div>' +
       '<div class="cfl-row"><label for="cfqMsg">요청 내용</label><textarea id="cfqMsg" name="msg" rows="3" maxlength="900" placeholder="예: 3월 워크숍 40명, 5성급 2박 3일, 회의실·골프 포함 견적 부탁드립니다.">' + esc(opt.msg || '') + '</textarea></div>' +
@@ -1316,7 +1336,7 @@
     var g = function (id) { var el = document.getElementById(id); return el ? String(el.value || '').trim() : ''; };
     var mode = g('cfqModeV') === 'out' ? 'out' : 'in';
     var kind = g('cfqKind'), dest = g('cfqDest'), date = g('cfqDate'), dur = g('cfqDur') || '일정 협의', pax = g('cfqPax') || '1', budget = g('cfqBudget'), msg = g('cfqMsg');
-    var dept = g('cfqDept'), name = g('cfqName'), phone = g('cfqPhone'), email = g('cfqEmail'), pay = g('cfqPay') || 'corp';
+    var dept = g('cfqDept'), name = g('cfqName'), phone = g('cfqPhone'), email = g('cfqEmail'), pay = g('cfqPay') || 'corp', evt = g('cfqEvent');
     if (!name) { if (err) err.textContent = '담당자 이름을 입력해 주세요.'; return; }
     if (!dest && !msg) { if (err) err.textContent = '여행지나 요청 내용을 적어 주세요.'; return; }
     var pol = cfPolicy();
@@ -1324,12 +1344,12 @@
     var meta = {
       corp_code: cfg.corp_code, company_name: cfg.company_name, dept: dept, requester: name, email: email,
       kind: 'corp_quote', mode: mode, quote_type: kind, dest: dest, date: date, dur: dur, pax: Number(pax) || 1,
-      budget: budget, pay: pay, at: new Date().toISOString()
+      budget: budget, pay: pay, golf_event: evt || '', at: new Date().toISOString()
     };
     var lines = [];
     lines.push('[' + (mode === 'in' ? '국내' : '해외') + ' 기업 맞춤 견적] ' + kind);
     lines.push('회사: ' + cfg.company_name + ' (' + cfg.corp_code + ')');
-    lines.push('구분: ' + (mode === 'in' ? '국내(인바운드)' : '해외(아웃바운드)') + ' · 유형: ' + kind);
+    lines.push('구분: ' + (mode === 'in' ? '국내(인바운드)' : '해외(아웃바운드)') + ' · 유형: ' + kind + (evt ? ' · 접대·행사: ' + evt : ''));
     if (dest) lines.push('여행지: ' + dest);
     if (date) lines.push('출발일: ' + date);
     lines.push('기간: ' + dur + ' · 인원: ' + (Number(pax) || 1) + '명' + (budget ? ' · 1인 예산: ' + budget : ''));
@@ -1401,6 +1421,57 @@
     });
   }
 
+  /* ------------------------------------------------------------ ⛳ 기업 골프 · 접대 라운딩 (2026-12-21)
+     기업 담당자가 접대 라운딩·임원 라운딩·사내 골프대회를 바로 견적 요청하거나
+     골프·파크골프 채널(#golf)로 이동합니다. 견적은 기존 quoteSheet(CORP_META 포함)로 이어집니다. */
+  var CORP_GOLF_OPTS = [
+    { k: 'dom', ic: '🇰🇷', t: '국내 접대 골프', s: '제주·평창·태안·여수 — 국내 명문 코스 접대 라운딩', mode: 'in', kind: '골프', dest: '제주', dur: '1박 2일', pax: 4,
+      msg: '국내 접대 골프 라운딩 견적 문의입니다. 인원·코스·출발일을 조정해 주세요.' },
+    { k: 'ovs', ic: '🌏', t: '해외 접대 골프', s: '해구·방콕·호치민·다낭·가고시마·하문·괌', mode: 'out', kind: '골프', dest: '해구', dur: '3박 4일', pax: 4,
+      msg: '해외 접대 골프 라운딩 견적 문의입니다. 인원·코스·출발일을 조정해 주세요.' },
+    { k: 'exec', ic: '👔', t: '임원 라운딩', s: '임원·VIP 동반 — 조용한 명문 코스 · 전용 차량 · 식사', mode: 'in', kind: '골프', dest: '', dur: '일정 협의', pax: 4,
+      msg: '임원 라운딩 견적 문의입니다. 조용한 명문 코스와 전용 차량·식사 포함으로 부탁드립니다.' },
+    { k: 'event', ic: '🏆', t: '사내 골프대회', s: '전사·부서 골프대회 — 시상 · 식사 · 차량 · 기념품', mode: 'in', kind: '골프', dest: '', dur: '1박 2일', pax: 40,
+      msg: '사내 골프대회 견적 문의입니다. 인원·코스·식사·시상·차량을 함께 구성해 주세요.' },
+    { k: 'park', ic: '🏌️', t: '파크골프 단체·사내 대회', s: '동호회·시니어·사내 파크골프 대회', mode: 'in', kind: '골프', dest: '화천', dur: '1박 2일', pax: 20,
+      msg: '파크골프 단체·사내 대회 견적 문의입니다. 인원·코스·식사·차량을 함께 구성해 주세요.' }
+  ];
+  function golfSheet() {
+    var cfg = CORP.cfg; if (!cfg) return;
+    var html = '<button class="close" data-act="close-sheet" aria-label="닫기">✕</button>' +
+      '<div class="body cfl-sheet" style="padding-top:20px">' +
+      '<div class="cf-interp-hd"><span class="cf-interp-ic" aria-hidden="true">⛳</span><div>' +
+      '<h3 style="margin:0">⛳ 기업 골프 · 접대 라운딩</h3>' +
+      '<p class="note" style="margin:2px 0 0"><b>' + esc(cfg.company_name) + '</b> · <code>' + esc(cfg.corp_code) + '</code> — ' + esc('국내·해외 접대 골프 · 임원 라운딩 · 사내 골프대회 · 파크골프 대회 견적을 한 번에 요청합니다.') + '</p></div></div>' +
+      '<div class="cfg-opt">' + CORP_GOLF_OPTS.map(function (o) {
+        return '<button type="button" class="cfg-b" data-cg-opt="' + o.k + '"><span class="ic" aria-hidden="true">' + o.ic + '</span>' +
+          '<span class="tx"><b>' + esc(o.t) + '</b><small>' + esc(o.s) + '</small></span><span class="go" aria-hidden="true">견적 ›</span></button>';
+      }).join('') + '</div>' +
+      '<div class="cfg-ch">' +
+        '<button type="button" class="btn btn-line btn-full" data-cg-channel="golf">⛳ 골프 · 파크골프 채널 보기</button>' +
+        '<p class="note" style="margin:6px 0 0">국내·해외 골프 상품과 파크골프 라인업을 먼저 둘러보고 싶으면 채널로 이동합니다. 상품을 누르면 <b>' + esc(cfg.corp_code) + '</b> 코드로 견적·문의까지 연결됩니다.</p>' +
+      '</div></div>';
+    if (typeof window.showSheet === 'function') window.showSheet(html);
+    if (window.__MM_CORP_GOLF_BOUND__) return;
+    window.__MM_CORP_GOLF_BOUND__ = true;
+    document.addEventListener('click', function (e) {
+      var b = e.target && e.target.closest ? e.target.closest('[data-cg-opt],[data-cg-channel]') : null;
+      if (!b || !CORP.cfg) return;
+      var sheet = document.getElementById('sheet');
+      if (!sheet || !sheet.classList.contains('open')) return;
+      if (b.hasAttribute('data-cg-channel')) {
+        var ck = b.getAttribute('data-cg-channel') === 'parkgolf' ? 'parkgolf' : 'golf';
+        if (typeof window.closeSheet === 'function') window.closeSheet();
+        setTimeout(function () { if (window.MM_GOLF && window.MM_GOLF.open) window.MM_GOLF.open(ck, { scope: 'all' }); }, 80);
+        return;
+      }
+      var k = b.getAttribute('data-cg-opt'), o = null;
+      for (var i = 0; i < CORP_GOLF_OPTS.length; i++) if (CORP_GOLF_OPTS[i].k === k) o = CORP_GOLF_OPTS[i];
+      if (!o) return;
+      quoteSheet({ mode: o.mode, kind: o.kind, dest: o.dest, dur: o.dur, pax: o.pax, msg: o.msg, event: o.t });
+    });
+  }
+
   /* ------------------------------------------------------------ boot */
   function boot() {
     var ag = window.__MM_AGENCY__;
@@ -1458,7 +1529,7 @@
     applyCorp: applyCorp, login: loginSheet, cfg: function () { return CORP.cfg; },
     source: function () { return CORP.source; }, state: CORP,
     /* 2026-12-21 — 기업 전용관 확장 */
-    interp: interpSheet, openRoom: openCorpRoom, quote: quoteSheet, products: productsSheet,
+    interp: interpSheet, openRoom: openCorpRoom, quote: quoteSheet, products: productsSheet, golf: golfSheet,
     travel: travelShow, travelState: TR
   };
 })();

@@ -419,7 +419,7 @@
     { act: 'interp',   ic: '🗣️', t: '기업 실시간 통역관',    s: 'QR 동시 통역방 · 회의록 내보내기' },
     { act: 'quote',    ic: '📋', t: '국내 · 해외 맞춤 견적',  s: '출장 · 워크숍 · 바이어 의전 견적' },
     { act: 'products', ic: '🧳', t: '전체 상품 고르기',      s: '국내·해외 상품 → 기업 코드 신청' },
-    { act: 'golf',     ic: '⛳', t: '기업 골프 · 접대 라운딩', s: '접대 · 임원 라운딩 · 사내 대회', cls: 'golf' },
+    { act: 'golf',     ic: '⛳', t: '기업 골프 · 비즈니스 라운딩', s: '비즈니스 · 임원 라운딩 · 사내 대회', cls: 'golf' },
     { act: 'sos',      ic: '🆘', t: '24시간 SOS',            s: '현지 경찰 · 구급 · 대사관', cls: 'sos', actAttr: 'data-act="sos-out"' }
   ];
 
@@ -471,6 +471,7 @@
 
   function openCorpSheet() {
     if (!CORP.cfg) return;
+    if (window.MM_NAV && MM_NAV.enter) MM_NAV.enter({ k: 'corp-dash' });
     if (typeof window.showSheet !== 'function') return;
     window.showSheet(corpSheetHTML());
   }
@@ -503,11 +504,11 @@
       wrap.appendChild(bar);
     }
     bar.setAttribute('href', location.pathname + location.search);
-    bar.setAttribute('aria-label', '🏢 ' + cfg.company_name + ' 기업 전용관 — 출장 항공·호텔 · 기업 실시간 통역 · 접대 골프 · 월말 정산 열기');
+    bar.setAttribute('aria-label', '🏢 ' + cfg.company_name + ' 기업 전용관 — 출장 항공·호텔 · 기업 실시간 통역 · 비즈니스 골프 · 월말 정산 열기');
     bar.innerHTML =
       '<span class="mlv-bar-ic" aria-hidden="true">🏢</span>' +
       '<span class="mlv-bar-tx"><b>기업 전용관 · ' + esc(cfg.company_name) + '</b>' +
-      '<small>출장 항공·호텔 · 기업 실시간 통역 · 접대 골프 · 월말 정산</small></span>' +
+      '<small>출장 항공·호텔 · 기업 실시간 통역 · 비즈니스 골프 · 월말 정산</small></span>' +
       '<span class="mlv-bar-go">전용관 열기</span>';
     if (!bar.__corpBound) {
       bar.__corpBound = true;
@@ -563,11 +564,11 @@
         if (h.charAt(0) !== '#') return;
         e.preventDefault();
         if (h.length < 2) return;
-        try { history.replaceState(null, '', location.pathname + location.search + h); } catch (err) { }
         var el = null;
         try { el = document.querySelector(h); } catch (err) { }
         if (!el) return;
         if (window.MM_REVEAL) { try { window.MM_REVEAL(h); } catch (err) { } }
+        else { try { history.replaceState(history.state || null, '', location.pathname + location.search + h); } catch (err) { } }
         if (el.classList.contains('mm-extra')) { try { el.classList.add('mm-force-show'); } catch (err) { } }
         setTimeout(function () {
           try { el.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (err) { try { el.scrollIntoView(); } catch (e2) { } }
@@ -809,6 +810,7 @@
 
   /* ------------------------------------------------------------ 기업 로그인 시트 (기업코드+인증코드 / 사내 이메일) */
   function loginSheet() {
+    if (window.MM_NAV && MM_NAV.enter) MM_NAV.enter({ k: 'corp-login' });
     var html = '<button class="close" data-act="close-sheet" aria-label="닫기">✕</button>' +
       '<div class="body cfl-sheet" style="padding-top:20px">' +
       '<h3 style="margin:0 0 4px">🔐 기업 임직원 로그인</h3>' +
@@ -992,6 +994,7 @@
   /* ------------------------------------------------------------ ① 🗣️ 기업 실시간 통역관 */
   function interpSheet() {
     var cfg = CORP.cfg; if (!cfg) return;
+    if (window.MM_NAV && MM_NAV.enter) MM_NAV.enter({ k: 'corp-interp' });
     var key = 'mm_interp_corp_' + cfg.corp_code;
     var last = readJson(key) || null;
     if (last && (!last.code || !last.key)) last = null;
@@ -1064,6 +1067,7 @@
 
   /* ------------------------------------------------------------ ② ✈️ 🏨 항공 · 호텔 전용 폴더 */
   function travelShow(tab) {
+    if (window.MM_NAV && MM_NAV.enter) MM_NAV.enter({ k: 'corp-travel', tab: tab === 'hotel' ? 'hotel' : 'flight' });
     TR.open = true;
     if (tab) TR.tab = tab === 'hotel' ? 'hotel' : 'flight';
     if (!TR.flCab) TR.flCab = cfCabins()[0];
@@ -1091,6 +1095,7 @@
     var cfg = CORP.cfg, pol = cfPolicy();
     var cabins = cfCabins().map(function (c) { return CABIN_KO[c] || c; }).join('·');
     return '<div class="wrap"><div class="cft-box">' +
+      '<div style="padding:10px 12px 0"><button type="button" class="mm-back-btn" data-mm-back="1" aria-label="뒤로가기"><span class="arr" aria-hidden="true">←</span><span class="tx">뒤로가기</span></button></div>' +
       '<div class="cft-head">' +
         '<span class="cft-ic" aria-hidden="true">✈️🏨</span>' +
         '<div><h2>출장 항공 · 호텔 조회</h2><p>' + esc(cfg.company_name) + ' 출장 규정·한도에 맞춰 실시간 조회 → 예약·문의 → 월말 통합정산으로 이어집니다</p></div>' +
@@ -1115,7 +1120,10 @@
       var b = e.target && e.target.closest ? e.target.closest('[data-cft]') : null;
       if (!b) return;
       var a = b.getAttribute('data-cft');
-      if (a === 'close') { TR.open = false; if (sec.parentNode) sec.parentNode.removeChild(sec); return; }
+      if (a === 'close') {
+        if (window.MM_NAV && MM_NAV.currentKind && MM_NAV.currentKind() === 'corp-travel') { MM_NAV.back(); return; }
+        TR.open = false; if (sec.parentNode) sec.parentNode.removeChild(sec); return;
+      }
       if (a === 'tab') { TR.tab = b.getAttribute('data-tab') === 'hotel' ? 'hotel' : 'flight'; paintTravel(); return; }
       if (a === 'fl-inq') { var f = TR.flList[Number(b.getAttribute('data-i')) || 0]; if (f) askFromFlight(f); return; }
       if (a === 'ht-inq') { var h = TR.htList[Number(b.getAttribute('data-i')) || 0]; if (h) askFromHotel(h); return; }
@@ -1341,6 +1349,7 @@
   function quoteSheet(opt) {
     var cfg = CORP.cfg; if (!cfg) return;
     opt = opt || {};
+    if (window.MM_NAV && MM_NAV.enter) MM_NAV.enter({ k: 'corp-quote', opt: opt });
     var pol = cfPolicy();
     var sess = readJson(LS_SESSION) || null;
     var mode = opt.mode === 'out' ? 'out' : 'in';
@@ -1432,7 +1441,7 @@
     var lines = [];
     lines.push('[' + (mode === 'in' ? '국내' : '해외') + ' 기업 맞춤 견적] ' + kind);
     lines.push('회사: ' + cfg.company_name + ' (' + cfg.corp_code + ')');
-    lines.push('구분: ' + (mode === 'in' ? '국내(인바운드)' : '해외(아웃바운드)') + ' · 유형: ' + kind + (evt ? ' · 접대·행사: ' + evt : ''));
+    lines.push('구분: ' + (mode === 'in' ? '국내(인바운드)' : '해외(아웃바운드)') + ' · 유형: ' + kind + (evt ? ' · 행사: ' + evt : ''));
     if (dest) lines.push('여행지: ' + dest);
     if (date) lines.push('출발일: ' + date);
     lines.push('기간: ' + dur + ' · 인원: ' + (Number(pax) || 1) + '명' + (budget ? ' · 1인 예산: ' + budget : ''));
@@ -1470,6 +1479,7 @@
   /* ------------------------------------------------------------ ④ 🧳 전체 상품 고르기 */
   function productsSheet() {
     var cfg = CORP.cfg; if (!cfg) return;
+    if (window.MM_NAV && MM_NAV.enter) MM_NAV.enter({ k: 'corp-products' });
     var html = '<button class="close" data-act="close-sheet" aria-label="닫기">✕</button>' +
       '<div class="body cfl-sheet" style="padding-top:20px">' +
       '<div class="cf-interp-hd"><span class="cf-interp-ic" aria-hidden="true">🧳</span><div>' +
@@ -1504,14 +1514,14 @@
     });
   }
 
-  /* ------------------------------------------------------------ ⛳ 기업 골프 · 접대 라운딩 (2026-12-21)
-     기업 담당자가 접대 라운딩·임원 라운딩·사내 골프대회를 바로 견적 요청하거나
+  /* ------------------------------------------------------------ ⛳ 기업 골프 · 비즈니스 라운딩 (2026-12-21)
+     기업 담당자가 비즈니스 라운딩·임원 라운딩·사내 골프대회를 바로 견적 요청하거나
      골프·파크골프 채널(#golf)로 이동합니다. 견적은 기존 quoteSheet(CORP_META 포함)로 이어집니다. */
   var CORP_GOLF_OPTS = [
-    { k: 'dom', ic: '🇰🇷', t: '국내 접대 골프', s: '제주·평창·태안·여수 — 국내 명문 코스 접대 라운딩', mode: 'in', kind: '골프', dest: '제주', dur: '1박 2일', pax: 4,
-      msg: '국내 접대 골프 라운딩 견적 문의입니다. 인원·코스·출발일을 조정해 주세요.' },
-    { k: 'ovs', ic: '🌏', t: '해외 접대 골프', s: '해구·방콕·호치민·다낭·가고시마·하문·괌', mode: 'out', kind: '골프', dest: '해구', dur: '3박 4일', pax: 4,
-      msg: '해외 접대 골프 라운딩 견적 문의입니다. 인원·코스·출발일을 조정해 주세요.' },
+    { k: 'dom', ic: '🇰🇷', t: '국내 비즈니스 골프', s: '제주·평창·태안·여수 — 국내 명문 코스 비즈니스 라운딩', mode: 'in', kind: '골프', dest: '제주', dur: '1박 2일', pax: 4,
+      msg: '국내 비즈니스 골프 라운딩 견적 문의입니다. 인원·코스·출발일을 조정해 주세요.' },
+    { k: 'ovs', ic: '🌏', t: '해외 비즈니스 골프', s: '해구·방콕·호치민·다낭·가고시마·하문·괌', mode: 'out', kind: '골프', dest: '해구', dur: '3박 4일', pax: 4,
+      msg: '해외 비즈니스 골프 라운딩 견적 문의입니다. 인원·코스·출발일을 조정해 주세요.' },
     { k: 'exec', ic: '👔', t: '임원 라운딩', s: '임원·VIP 동반 — 조용한 명문 코스 · 전용 차량 · 식사', mode: 'in', kind: '골프', dest: '', dur: '일정 협의', pax: 4,
       msg: '임원 라운딩 견적 문의입니다. 조용한 명문 코스와 전용 차량·식사 포함으로 부탁드립니다.' },
     { k: 'event', ic: '🏆', t: '사내 골프대회', s: '전사·부서 골프대회 — 시상 · 식사 · 차량 · 기념품', mode: 'in', kind: '골프', dest: '', dur: '1박 2일', pax: 40,
@@ -1521,11 +1531,12 @@
   ];
   function golfSheet() {
     var cfg = CORP.cfg; if (!cfg) return;
+    if (window.MM_NAV && MM_NAV.enter) MM_NAV.enter({ k: 'corp-golf' });
     var html = '<button class="close" data-act="close-sheet" aria-label="닫기">✕</button>' +
       '<div class="body cfl-sheet" style="padding-top:20px">' +
       '<div class="cf-interp-hd"><span class="cf-interp-ic" aria-hidden="true">⛳</span><div>' +
-      '<h3 style="margin:0">⛳ 기업 골프 · 접대 라운딩</h3>' +
-      '<p class="note" style="margin:2px 0 0"><b>' + esc(cfg.company_name) + '</b> · <code>' + esc(cfg.corp_code) + '</code> — ' + esc('국내·해외 접대 골프 · 임원 라운딩 · 사내 골프대회 · 파크골프 대회 견적을 한 번에 요청합니다.') + '</p></div></div>' +
+      '<h3 style="margin:0">⛳ 기업 골프 · 비즈니스 라운딩</h3>' +
+      '<p class="note" style="margin:2px 0 0"><b>' + esc(cfg.company_name) + '</b> · <code>' + esc(cfg.corp_code) + '</code> — ' + esc('국내·해외 비즈니스 골프 · 임원 라운딩 · 사내 골프대회 · 파크골프 대회 견적을 한 번에 요청합니다.') + '</p></div></div>' +
       '<div class="cfg-opt">' + CORP_GOLF_OPTS.map(function (o) {
         return '<button type="button" class="cfg-b" data-cg-opt="' + o.k + '"><span class="ic" aria-hidden="true">' + o.ic + '</span>' +
           '<span class="tx"><b>' + esc(o.t) + '</b><small>' + esc(o.s) + '</small></span><span class="go" aria-hidden="true">견적 ›</span></button>';

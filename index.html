@@ -1827,11 +1827,11 @@ body:has(#mmGate) #mbkFab{opacity:0!important;pointer-events:none!important}
       </div>
       <!-- 🏢 기업 전용관 (B2E) — 엠라이브처럼 하나의 폴더 카드로 (2026-12-21) · /corp/ 와 연결 -->
       <div class="mlv-bar-wrap" id="corpBarWrap">
-        <a class="mlv-bar corp-bar" id="corpFolderBar" href="/corp/" aria-label="🏢 기업 전용관 — 출장 항공·호텔 · 기업 실시간 통역 · 접대 골프 · 월말 정산 열기">
+        <a class="mlv-bar corp-bar" id="corpFolderBar" href="/corp/" aria-label="🏢 기업 전용관 — 출장 항공·호텔 · 기업 실시간 통역 · 비즈니스 골프 · 월말 정산 열기">
           <span class="mlv-bar-ic" aria-hidden="true">🏢</span>
           <span class="mlv-bar-tx">
             <b>기업 전용관</b>
-            <small>출장 항공·호텔 · 기업 실시간 통역 · 접대 골프 · 월말 정산</small>
+            <small>출장 항공·호텔 · 기업 실시간 통역 · 비즈니스 골프 · 월말 정산</small>
           </span>
           <span class="mlv-bar-go">전용관 열기</span>
         </a>
@@ -1855,6 +1855,8 @@ body:has(#mmGate) #mbkFab{opacity:0!important;pointer-events:none!important}
        서울 실측 샘플을 배지와 함께 보여 줍니다. 스크립트: hotels-live.js -->
   <section class="sec mm-extra" id="hotels">
     <div class="wrap">
+      <!-- 2026-12-22 · 🔙 호텔 섹션 상단 뒤로가기 -->
+      <button type="button" class="mm-back-btn mm-back-bar" data-mm-back="1" aria-label="뒤로가기"><span class="arr" aria-hidden="true">←</span><span class="tx">뒤로가기</span></button>
       <div class="sec-h">
         <div><h2>실시간 호텔 검색</h2><p>서울·부산·제주·도쿄·오사카·방콕·다낭 — 원화 요금으로 바로 비교</p></div>
         <button type="button" class="more" data-act="fold-hotels" style="border:0;background:none;cursor:pointer;font:inherit;color:inherit">트립닷컴 · 부킹닷컴 →</button>
@@ -1893,6 +1895,8 @@ body:has(#mmGate) #mbkFab{opacity:0!important;pointer-events:none!important}
 
   <section class="sec" id="products" hidden>
     <div class="wrap">
+      <!-- 2026-12-22 · 🔙 상품 목록 상단 뒤로가기 (직전 화면으로) -->
+      <button type="button" class="mm-back-btn mm-back-bar" data-mm-back="1" aria-label="뒤로가기"><span class="arr" aria-hidden="true">←</span><span class="tx">뒤로가기</span></button>
       <div class="sec-h">
         <div><h2 data-i18n="pr.title">지금 인기 있는 여행</h2><p data-i18n="pr.sub">1인 기준 판매가 · 출발일과 인원에 따라 달라질 수 있어요</p></div>
       </div>
@@ -1925,7 +1929,7 @@ body:has(#mmGate) #mbkFab{opacity:0!important;pointer-events:none!important}
        견적 요청은 기존 단체·맞춤 문의(openGroupInquiry)에 골프 조건을 채워 엽니다. -->
   <section class="sec mm-extra" id="golf" aria-labelledby="golfHubTitle">
     <div class="wrap">
-      <button type="button" class="gft-back" data-golf-back><span aria-hidden="true">←</span> <span>홈으로</span></button>
+      <button type="button" class="gft-back" data-golf-back aria-label="뒤로가기"><span aria-hidden="true">←</span> <span>뒤로가기</span></button>
       <div class="golf-hd">
         <span class="golf-kick">⛳ GOLF · PARK GOLF CHANNEL</span>
         <h2 id="golfHubTitle">골프 · 파크골프 채널</h2>
@@ -2266,7 +2270,7 @@ html[dir="rtl"] .tf-pax span,html[dir="rtl"] .cx-g b,html[dir="rtl"] .cx-g span{
     </div>
     <div class="mmmn-g">
       <h4>비즈니스</h4>
-      <a class="mmmn-i" href="/corp/" data-mmmn-go="/corp/"><span class="ic">🏢</span><span class="tx"><b>기업 전용관 (B2E)</b><small>출장 항공·호텔 · 기업 실시간 통역 · 접대 골프 · 월말 정산</small></span><span class="go">›</span></a>
+      <a class="mmmn-i" href="/corp/" data-mmmn-go="/corp/"><span class="ic">🏢</span><span class="tx"><b>기업 전용관 (B2E)</b><small>출장 항공·호텔 · 기업 실시간 통역 · 비즈니스 골프 · 월말 정산</small></span><span class="go">›</span></a>
       <a class="mmmn-i" href="https://memberstourkorea.com/#partner" target="_blank" rel="noopener" data-mmmn-go="https://memberstourkorea.com/#partner"><span class="ic">🤝</span><span class="tx"><b>파트너·판매사 등록</b><small>나두 여행사다 · 내 로고로 여행사 열기 — 멤버스투어로 이동 ↗</small></span><span class="go">↗</span></a>
       <a class="mmmn-i" href="https://memberstourkorea.com" target="_blank" rel="noopener" data-mmmn-go="https://memberstourkorea.com"><span class="ic">🏢</span><span class="tx"><b>멤버스투어 B2B</b><small>memberstourkorea.com ↗</small></span><span class="go">↗</span></a>
     </div>
@@ -3288,6 +3292,7 @@ function heroSwipeInit() {
 
 /* ---- 🤝 파트너ERP — 파트너 제휴관 + 미니 ERP + 판매사 코드 (2026-12-16) ---- */
 function mmPartnerErpSheet() {
+  if (window.MM_NAV && MM_NAV.enter) MM_NAV.enter({ k: 'sheet', fn: 'mmPartnerErpSheet', args: [] });
   var ko = lang !== 'en';
   var h = '<h3 class="fsheet-h">' + (ko ? '파트너ERP' : 'Partner ERP') + '</h3>' +
     '<p class="fsheet-s">' + (ko
@@ -3317,6 +3322,7 @@ function mmPartnerErpSheet() {
 
 /* ---- 폴더 안쪽 시트 : 해외 지역 · 호텔 · 지상 서비스 -------------------- */
 function mmFolderSheet(kind) {
+  if (window.MM_NAV && MM_NAV.enter) MM_NAV.enter({ k: 'sheet', fn: 'mmFolderSheet', args: [kind] });
   var h = '';
   if (kind === 'overseas') {
     var rows = REGIONS.filter(function (r) { return r[0] !== 'all' && r[0] !== 'korea' && r[0] !== 'ski' && r[0] !== 'market'; });
@@ -3816,6 +3822,7 @@ function setScope(k) {
 function mmGoProducts() {
   var p = document.getElementById('products');
   if (!p || p.hidden) return;
+  if (window.MM_NAV && MM_NAV.enter) MM_NAV.enter({ k: 'products', scope: state.scope, region: state.region, sub: state.sub, market: state.market, mktSub: state.mktSub, style: state.style });
   try { p.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) { p.scrollIntoView(); }
 }
 /* World Pass의 「9개국 한눈에」 버튼 등에서 해외 지역을 바꿀 때 (pass.js 가 호출) */
@@ -4039,6 +4046,7 @@ function findProduct(code) { for (var i = 0; i < PRODUCTS.length; i++) if (PRODU
 function openProduct(code) {
   var p = findProduct(code);
   if (!p) return;
+  if (window.MM_NAV && MM_NAV.enter) MM_NAV.enter({ k: 'product', code: code });
   var name = pName(p);
   var html = '<button class="close" data-act="close-sheet" aria-label="닫기">✕</button>' +
     '<img class="hero-img" src="' + esc(p.photo || 'images/outbound-danang.webp') + '" alt="' + esc(name) + '" onerror="this.onerror=null;this.src=\'images/hero-seoul.webp\'">' +
@@ -4187,6 +4195,7 @@ function appAlertMine() {
   catch (e) { return []; }
 }
 function appAlertSheet() {
+  if (window.MM_NAV && MM_NAV.enter) MM_NAV.enter({ k: 'sheet', fn: 'appAlertSheet', args: [] });
   var ko = (lang === 'ko');
   showSheet('<button class="close" data-act="close-sheet" aria-label="닫기">✕</button>' +
     '<div class="body" style="padding-top:20px">' +
@@ -4315,6 +4324,7 @@ function cqCheck(checked, val, title, sub) {
 function customQuoteSheet(code, draft) {
   var p = findProduct(code);
   if (!p) return;
+  if (window.MM_NAV && MM_NAV.enter) MM_NAV.enter({ k: 'sheet', fn: 'customQuoteSheet', args: [code] });
   var d = draft || CQ_DRAFT[code] || {};
   var name = pName(p);
   var hasFlight = (p.inc || []).join(' ').indexOf('항공') >= 0;
@@ -4396,6 +4406,7 @@ function submitCustomQuote(form) {
 }
 
 function bookingForm(code, preset) {
+  if (window.MM_NAV && MM_NAV.enter) MM_NAV.enter({ k: 'sheet', fn: 'bookingForm', args: [code, preset || null] });
   var p = findProduct(code) || {};
   var pre = preset || {};
   /* 맞춤 견적에서 넘어온 인원은 '성인' 칸에 그대로 (1~9) */
@@ -4560,6 +4571,7 @@ function finishBooking(b) {
 /* ---- my bookings / group expenses -------------------------------------- */
 function openMyBookings(tab) {
   tab = tab || 'lookup';
+  if (window.MM_NAV && MM_NAV.enter) MM_NAV.enter({ k: 'sheet', fn: 'openMyBookings', args: [tab] });
   var html = '<button class="close" data-act="close-sheet" aria-label="닫기">✕</button>' +
     '<div class="body" style="padding-top:20px"><h3>내 예약</h3>' +
     '<p class="note" style="margin-top:2px">예약번호로 접수한 예약의 진행 상황을 확인합니다. 예약은 서버에 접수되며, 결제 연동 전 단계에서는 접수 완료 · 담당자 확인 중으로 표시되고 담당자가 상담으로 확정합니다.</p>' +
@@ -4663,6 +4675,7 @@ function openInquiry(kind) {
   kind = kind || 'general';
   /* 2026-12-18 — 단체·맞춤 문의(general)는 AI 자동 채우기 + 상세 조건 시트로 */
   if (kind === 'general') { openGroupInquiry(); return; }
+  if (window.MM_NAV && MM_NAV.enter) MM_NAV.enter({ k: 'sheet', fn: 'openInquiry', args: [kind] });
   var title = kind === 'partner' ? '파트너 제휴관 문의'
     : kind === 'bohun' ? '국가유공자·보훈 우대 상담'
     : kind === 'pickup' ? '공항 픽업 · 전용차량 견적'
@@ -6342,6 +6355,7 @@ function openGroupInquiry(preset) {
      같은 탭이 두 번 들어오거나 다른 경로가 다시 불러도 쓰던 입력값·스크롤을 지우지 않습니다. */
   var curForm = document.getElementById('inqForm');
   if (SHEET_LOCK && SHEET_LOCK.on && document.getElementById('gaiBox') && curForm && curForm.getAttribute('data-kind') === 'general') return;
+  if (window.MM_NAV && MM_NAV.enter) MM_NAV.enter({ k: 'sheet', fn: 'openGroupInquiry', args: [preset || null] });
   var ex = gaiExampleList().map(function (s) {
     return '<button type="button" data-gai-ex="' + esc(s) + '">' + esc(s) + '</button>';
   }).join('');
@@ -7295,6 +7309,7 @@ function flDay(a, b) {
   return Math.max(0, Math.round((d2 - d1) / 86400000));
 }
 function mmFlightsSheet() {
+  if (window.MM_NAV && MM_NAV.currentKind && MM_NAV.currentKind() !== 'flight' && MM_NAV.enter) MM_NAV.enter({ k: 'flight', phase: 'form' });
   var legs = flLegsInit();
   if (!FL.date) FL.date = flDate(14);
   if (!FL.ret || FL.ret < FL.date) FL.ret = flAddDays(FL.date, 7);
@@ -7343,6 +7358,7 @@ function mmFlightsSheet() {
 }
 function mmFlightsRun() {
   flGrab();
+  if (window.MM_NAV && MM_NAV.enter) MM_NAV.enter({ k: 'flight', phase: 'results' });
   if (FL.trip === 'multi') return mmFlightsRunMulti();
   var out = $('#mmFlOut');
   if (!out) return;
@@ -8207,9 +8223,17 @@ document.addEventListener('focusout', function (e) {
     if (p.scrollTop <= 2) { try { p.scrollTop = saved; } catch (err) { } }
   }, 320);
 });
+function mmSheetNavHTML() {
+  /* 2026-12-22 — 시트 상단 고정 「← 뒤로가기」 바 (오른쪽 위 × 닫기 버튼과 겹치지 않게 배치) */
+  return '<div class="mm-sheet-nav" data-mm-sheet-nav="1">' +
+    '<button type="button" class="mm-back-btn" data-mm-back="1" aria-label="뒤로가기"><span class="arr" aria-hidden="true">←</span><span class="tx">뒤로가기</span></button>' +
+    '</div>';
+}
 function showSheet(html) {
   var wasOpen = SHEET_LOCK.on;
-  $('#panel').innerHTML = html;
+  var h = String(html);
+  if (h.indexOf('data-mm-sheet-nav') < 0) h = mmSheetNavHTML() + h;
+  $('#panel').innerHTML = h;
   $('#sheet').classList.add('open');
   if (!wasOpen) mmSheetLock();
 }
@@ -8219,8 +8243,392 @@ function closeSheet() {
   mmSheetUnlock();
 }
 
+/* ============================================================================
+   🔙 전역 뒤로가기 · 화면 히스토리 스택 — MM_NAV (2026-12-22)
+   사용자 지시: 「뒤로 가기 버튼 만들기 · 모든 상품에 뒤로가기가 없어서 불편함
+     상품도 보고 항공도 보고 호텔도 보다가 뒤로 가기가 없어서 첨부터 다시 봐야함」
+   · 화면을 view 객체({k:'home'|'products'|'product'|'flight'|'golf'|'sec'|'hotel'|
+     'sheet'|'corp-dash'|'corp-golf'|'corp-interp'|'corp-quote'|'corp-products'|
+     'corp-login'|'corp-travel'})로 기록하고 history.pushState(depth)와 동기화한다.
+   · 화면 안 「← 뒤로가기」 버튼([data-mm-back]) · 시트의 × · 브라우저/모바일 뒤로가기가
+     모두 직전 화면으로 한 단계씩 돌아간다.
+   · 해시 이동(location.hash)은 브라우저가 이미 히스토리 항목을 만들므로 pushState 대신
+     그 항목에 상태만 기록한다(hashNav).
+   ========================================================================== */
+var MM_NAV = (function () {
+  var seq = 0;
+  var cur = null;
+  var curId = 0;
+  var curDepth = 0;
+  var lastY = 0;
+  var restoring = false;
+  var lastRestoreAt = 0;
+  var hashNav = false;
+  var ready = false;
+
+  /* 기존 코드가 history.replaceState(null, …)로 URL(해시)만 바꿔도 우리 항목 상태(__mmNav)는 유지 */
+  try {
+    if (history && history.replaceState) {
+      var _mmRS = history.replaceState.bind(history);
+      history.replaceState = function (st, ti, url) {
+        try { if ((st === null || st === undefined) && history.state && history.state.__mmNav) st = history.state; } catch (e0) { }
+        return _mmRS(st, ti, url);
+      };
+    }
+  } catch (e) { }
+
+  function clone(v) {
+    try { return JSON.parse(JSON.stringify(v || {})); } catch (e) { return { k: 'home' }; }
+  }
+  function kind() { return (cur && cur.k) ? cur.k : 'home'; }
+
+  function keyOf(v) {
+    if (!v || !v.k) return 'home';
+    switch (v.k) {
+      case 'products': return ['products', v.scope || '', v.region || '', v.sub || '', v.market || '', v.mktSub || '', v.style || ''].join('|');
+      case 'golf': return ['golf', v.ch || 'golf', v.scope || 'all'].join('|');
+      case 'sec': return 'sec|' + (v.id || '');
+      case 'hotel': return 'hotel|' + (v.id || '');
+      case 'product': return 'product|' + (v.code || '');
+      case 'flight': return 'flight|' + (v.phase || 'form');
+      case 'sheet': return 'sheet|' + (v.fn || '') + '|' + JSON.stringify(v.args || []);
+      case 'corp-quote': return 'corp-quote|' + JSON.stringify(v.opt || {});
+      case 'corp-travel': return 'corp-travel|' + (v.tab || 'flight');
+      default: return v.k;
+    }
+  }
+
+  function isCorpPage() {
+    return (window.__MM_WL_SLUG__ === 'corp') || /^\/corp(\/|$)/i.test(location.pathname || '');
+  }
+
+  function initialView() {
+    var h = String(location.hash || '').toLowerCase();
+    if (h === '#golf' || h === '#parkgolf') return { k: 'golf', ch: h === '#parkgolf' ? 'parkgolf' : 'golf', scope: 'all' };
+    if (h === '#products') return { k: 'products', scope: 'in', region: 'korea', sub: 'all', market: 'all', mktSub: 'all', style: 'all' };
+    if (h && h.length > 1) {
+      var el = null;
+      try { el = document.querySelector(h); } catch (e) { el = null; }
+      if (el && el.id) {
+        if (el.id === 'livingHub') return { k: 'sec', id: 'living' };
+        if (el.id !== 'golf' && el.id !== 'parkgolf') return { k: 'sec', id: el.id };
+      }
+    }
+    if (isCorpPage()) return { k: 'corp-dash' };
+    return { k: 'home' };
+  }
+
+  function urlFor(v) {
+    var base = location.pathname + location.search;
+    if (!v) return base;
+    if (v.k === 'golf') return base + (v.ch === 'parkgolf' ? '#parkgolf' : '#golf');
+    if (v.k === 'sec' && v.id) return base + (v.id === 'living' ? '#living' : '#' + v.id);
+    if (v.k === 'home' || v.k === 'products') return base;
+    return base + (location.hash || '');
+  }
+
+  function persist() {
+    if (!cur) cur = { k: 'home' };
+    try {
+      history.replaceState({ __mmNav: 1, id: curId, depth: curDepth, view: cur }, '', location.pathname + location.search + (location.hash || ''));
+    } catch (e) { }
+  }
+
+  function enrich() {
+    if (!cur) return;
+    var k = cur.k;
+    if (k === 'products') {
+      try {
+        if (typeof state !== 'undefined' && state) {
+          cur.scope = state.scope === 'in' ? 'in' : (state.scope === 'out' ? 'out' : (cur.scope || 'out'));
+          cur.region = state.region || 'all';
+          cur.sub = state.sub || 'all';
+          cur.market = state.market || 'all';
+          cur.mktSub = state.mktSub || 'all';
+          cur.style = state.style || 'all';
+        }
+      } catch (e0) { }
+      cur.y = lastY;
+    } else if (k === 'home' || k === 'sec' || k === 'golf' || k === 'corp-travel') {
+      cur.y = lastY;
+      if (k === 'golf') {
+        try { var gs = (window.MM_GOLF && MM_GOLF.state) ? MM_GOLF.state() : null; if (gs) { cur.ch = gs.ch; cur.scope = gs.scope; } } catch (e1) { }
+      }
+      if (k === 'corp-travel') {
+        try { var tr = (window.MM_CORP && MM_CORP.travelState) ? MM_CORP.travelState() : null; if (tr && tr.tab) cur.tab = tr.tab; } catch (e2) { }
+      }
+    } else if (k === 'product' || k === 'flight' || k === 'sheet' || k === 'corp-dash' || k === 'corp-golf' || k === 'corp-interp' || k === 'corp-quote' || k === 'corp-products' || k === 'corp-login') {
+      var pn = document.getElementById('panel');
+      if (pn && SHEET_LOCK.on) cur.sy = pn.scrollTop || 0;
+    }
+  }
+
+  function enter(view) {
+    if (!view || restoring || !ready) return;
+    if (!cur) cur = { k: 'home' };
+    enrich();
+    if (keyOf(cur) === keyOf(view)) {
+      for (var kk in view) {
+        if (!Object.prototype.hasOwnProperty.call(view, kk)) continue;
+        if (kk === 'y' || kk === 'sy') continue;
+        cur[kk] = view[kk];
+      }
+      persist();
+      return;
+    }
+    persist();
+    var wasHash = hashNav;
+    seq++;
+    cur = clone(view);
+    curId = seq;
+    curDepth = curDepth + 1;
+    if (wasHash) {
+      /* 해시 이동으로 브라우저가 이미 만든 항목 — 그 항목에 상태만 기록 */
+      persist();
+      return;
+    }
+    try {
+      history.pushState({ __mmNav: 1, id: curId, depth: curDepth, view: cur }, '', urlFor(cur));
+    } catch (e) { }
+  }
+
+  function canGoBack() {
+    var st = null; try { st = history.state; } catch (e) { }
+    return !!(st && st.__mmNav && (st.depth || 0) > 0);
+  }
+  function back() {
+    if (canGoBack()) { try { history.back(); return true; } catch (e) { } }
+    return false;
+  }
+  function userBack() {
+    if (back()) return;
+    var k = kind();
+    if (k === 'home') { try { window.scrollTo({ top: 0, behavior: 'smooth' }); } catch (e) { } return; }
+    if (k === 'corp-dash' || k === 'corp-travel' || k.indexOf('corp-') === 0) {
+      try { location.href = '/'; } catch (e1) { }
+      return;
+    }
+    try { goHome(); } catch (e2) { }
+  }
+  function userClose() {
+    if (back()) return;
+    try { closeSheet(); } catch (e) { }
+    if (cur && cur.k && cur.k !== 'home') {
+      cur = { k: 'home' };
+      persist();
+    }
+  }
+
+  function scrollDoc(y) {
+    try {
+      if (typeof y === 'number' && y > 0) window.scrollTo(0, y);
+      else window.scrollTo(0, 0);
+    } catch (e) { }
+  }
+  function closeHotelModal() {
+    try {
+      var m = document.querySelectorAll('.hl-m');
+      for (var i = 0; i < m.length; i++) if (m[i].parentNode) m[i].parentNode.removeChild(m[i]);
+      if (document.body && document.body.style && document.body.style.overflow === 'hidden') document.body.style.overflow = '';
+    } catch (e) { }
+  }
+  function removeCorpTravel() {
+    try {
+      var s = document.getElementById('corpTravel');
+      if (s && s.parentNode) s.parentNode.removeChild(s);
+      if (window.MM_CORP && MM_CORP.travelState) MM_CORP.travelState().open = false;
+    } catch (e) { }
+  }
+  function hideGolf() {
+    try {
+      if (document.documentElement.classList.contains('gft-on')) {
+        if (window.MM_GOLF && window.MM_GOLF.close) window.MM_GOLF.close({ restore: true });
+        else document.documentElement.classList.remove('gft-on');
+      }
+    } catch (e) { document.documentElement.classList.remove('gft-on'); }
+  }
+  function hideLiving() {
+    try { if (document.documentElement.classList.contains('lvh-on') && typeof lvhHide === 'function') lvhHide(); } catch (e) { }
+  }
+  function clearForce() {
+    try { Array.prototype.forEach.call(document.querySelectorAll('.mm-force-show'), function (el) { el.classList.remove('mm-force-show'); }); } catch (e) { }
+  }
+  function resetBase() {
+    try { closeSheet(); } catch (e) { }
+    closeHotelModal(); removeCorpTravel(); hideGolf(); hideLiving();
+  }
+
+  function restoreHome(v) { resetBase(); clearForce(); try { if (typeof setScope === 'function') setScope('home'); } catch (e) { } scrollDoc(v && v.y); }
+
+  function restoreProducts(v) {
+    resetBase(); clearForce();
+    try {
+      if (typeof state !== 'undefined' && state) {
+        state.scope = v.scope === 'in' ? 'in' : 'out';
+        state.region = v.region || (state.scope === 'in' ? 'korea' : 'all');
+        state.sub = v.sub || 'all';
+        state.market = v.market || 'all';
+        state.mktSub = v.mktSub || 'all';
+        state.style = v.style || 'all';
+      }
+      if (typeof renderAll === 'function') renderAll();
+    } catch (e) { }
+    var y = (typeof v.y === 'number') ? v.y : 0;
+    if (!y) { var p = document.getElementById('products'); if (p) { try { y = p.getBoundingClientRect().top + (window.scrollY || 0) - 72; } catch (e2) { } } }
+    scrollDoc(y);
+  }
+
+  function restoreGolf(v) {
+    resetBase(); clearForce();
+    try {
+      if (window.MM_GOLF && window.MM_GOLF.open) window.MM_GOLF.open(v.ch === 'parkgolf' ? 'parkgolf' : 'golf', { scope: v.scope || 'all', restore: true, y: (typeof v.y === 'number') ? v.y : 0 });
+    } catch (e) { }
+  }
+
+  function restoreSec(v) {
+    resetBase();
+    if (v.id === 'living') { try { if (typeof lvhShow === 'function') lvhShow(); } catch (e) { } return; }
+    var el = null;
+    try { el = v.id ? document.getElementById(v.id) : null; } catch (e0) { el = null; }
+    if (!el) { restoreHome({}); return; }
+    if (el.classList && el.classList.contains('mm-extra')) el.classList.add('mm-force-show');
+    var y = (typeof v.y === 'number') ? v.y : (el.getBoundingClientRect().top + (window.scrollY || 0) - 72);
+    scrollDoc(y);
+  }
+
+  function restoreHotel(v) {
+    hideGolf(); removeCorpTravel(); try { closeSheet(); } catch (e) { } closeHotelModal();
+    var el = document.getElementById('hotels');
+    if (el) el.classList.add('mm-force-show');
+    try { if (window.HOTELS_LIVE && window.HOTELS_LIVE.open) window.HOTELS_LIVE.open(v.id); } catch (e1) { }
+  }
+
+  function restoreProduct(v) {
+    closeHotelModal(); removeCorpTravel();
+    var p = null;
+    try { p = (typeof findProduct === 'function') ? findProduct(v.code) : null; } catch (e) { p = null; }
+    if (!p) { try { closeSheet(); } catch (e1) { } return; }
+    try { openProduct(v.code); } catch (e2) { }
+    var pn = document.getElementById('panel');
+    if (pn) { try { pn.scrollTop = v.sy || 0; } catch (e3) { } }
+  }
+
+  function restoreFlight(v) {
+    closeHotelModal(); removeCorpTravel();
+    try {
+      if (typeof FL !== 'undefined' && FL && v.phase !== 'results') {
+        FL.rows = null; FL.err = ''; FL.ggl = ''; FL.legsOut = null; FL.legsBusy = false; FL.legsErr = '';
+      }
+    } catch (e) { }
+    try { if (typeof mmFlightsSheet === 'function') mmFlightsSheet(); } catch (e1) { }
+    var pn = document.getElementById('panel');
+    if (pn) { try { pn.scrollTop = v.sy || 0; } catch (e2) { } }
+  }
+
+  function restoreSheet(v) {
+    closeHotelModal(); removeCorpTravel();
+    try { if (v.fn && typeof window[v.fn] === 'function') window[v.fn].apply(null, v.args || []); } catch (e) { }
+    var pn = document.getElementById('panel');
+    if (pn) { try { pn.scrollTop = v.sy || 0; } catch (e2) { } }
+  }
+
+  function corpCall(name, args) {
+    try { if (window.MM_CORP && typeof MM_CORP[name] === 'function') MM_CORP[name].apply(null, args || []); } catch (e) { }
+  }
+  function restoreCorpDash() { closeHotelModal(); removeCorpTravel(); hideGolf(); hideLiving(); corpCall('dashboard'); }
+  function restoreCorpGolf() { closeHotelModal(); removeCorpTravel(); hideGolf(); corpCall('golf'); }
+  function restoreCorpInterp() { closeHotelModal(); removeCorpTravel(); hideGolf(); corpCall('interp'); }
+  function restoreCorpQuote(v) { closeHotelModal(); removeCorpTravel(); hideGolf(); corpCall('quote', [v.opt || {}]); }
+  function restoreCorpProducts() { closeHotelModal(); removeCorpTravel(); hideGolf(); corpCall('products'); }
+  function restoreCorpLogin() { closeHotelModal(); removeCorpTravel(); hideGolf(); corpCall('login'); }
+  function restoreCorpTravel(v) { try { closeSheet(); } catch (e) { } closeHotelModal(); hideGolf(); hideLiving(); corpCall('travel', [v.tab === 'hotel' ? 'hotel' : 'flight']); }
+
+  function applyView(v, depth, id) {
+    v = v || { k: 'home' };
+    var prev = restoring;
+    restoring = true;
+    try {
+      switch (v.k) {
+        case 'products': restoreProducts(v); break;
+        case 'golf': restoreGolf(v); break;
+        case 'sec': restoreSec(v); break;
+        case 'hotel': restoreHotel(v); break;
+        case 'product': restoreProduct(v); break;
+        case 'flight': restoreFlight(v); break;
+        case 'corp-dash': restoreCorpDash(v); break;
+        case 'corp-golf': restoreCorpGolf(v); break;
+        case 'corp-interp': restoreCorpInterp(v); break;
+        case 'corp-quote': restoreCorpQuote(v); break;
+        case 'corp-products': restoreCorpProducts(v); break;
+        case 'corp-login': restoreCorpLogin(v); break;
+        case 'corp-travel': restoreCorpTravel(v); break;
+        case 'sheet': restoreSheet(v); break;
+        default: restoreHome(v); break;
+      }
+    } catch (err) {
+      try { console.warn('[mm-nav] restore error', err); } catch (e0) { }
+    }
+    restoring = prev;
+    cur = clone(v);
+    curId = (id == null ? 0 : id);
+    curDepth = (depth == null ? 0 : depth);
+    lastRestoreAt = Date.now();
+  }
+
+  window.addEventListener('popstate', function (e) {
+    var st = (e && e.state) ? e.state : null;
+    if (!st || !st.__mmNav) { lastRestoreAt = Date.now(); return; }
+    applyView(st.view || { k: 'home' }, st.depth || 0, st.id || 0);
+  });
+  window.addEventListener('hashchange', function () {
+    if (Date.now() - lastRestoreAt < 400) return;
+    hashNav = true;
+    setTimeout(function () { hashNav = false; }, 0);
+  });
+  document.addEventListener('click', function (e) {
+    var b = e.target && e.target.closest ? e.target.closest('[data-mm-back]') : null;
+    if (!b) return;
+    e.preventDefault();
+    if (e.stopPropagation) e.stopPropagation();
+    try { userBack(); } catch (err) { }
+  }, true);
+
+  function init() {
+    if (ready) return;
+    ready = true;
+    var st = null; try { st = history.state; } catch (e) { }
+    if (st && st.__mmNav) { curDepth = st.depth || 0; curId = st.id || 0; }
+    cur = initialView();
+    try { lastY = window.scrollY || 0; } catch (e1) { }
+    persist();
+    window.addEventListener('scroll', function () {
+      try { if (!SHEET_LOCK.on) lastY = window.scrollY || document.documentElement.scrollTop || 0; } catch (e2) { }
+    }, { passive: true });
+  }
+
+  return {
+    v: '20261222a',
+    init: init,
+    enter: enter,
+    back: back,
+    userBack: userBack,
+    userClose: userClose,
+    applyView: applyView,
+    persist: persist,
+    canGoBack: canGoBack,
+    depth: function () { return curDepth; },
+    current: function () { return cur; },
+    currentKind: kind,
+    isRestoring: function () { return restoring; },
+    justRestored: function () { return (Date.now() - lastRestoreAt) < 400; }
+  };
+})();
+window.MM_NAV = MM_NAV;
+
+
 /* ---- 로고 → 메인 홈 : 해시를 지우고 맨 위로 (2026-12-06) ---- */
 function goHome() {
+  if (window.MM_NAV && MM_NAV.enter) MM_NAV.enter({ k: 'home' });
   closeSheet();
   try { if (window.MKMART && window.MKMART.close) window.MKMART.close(); } catch (e) {}
   var gp = document.getElementById('geniePanel');
@@ -8229,7 +8637,7 @@ function goHome() {
     if (gx) gx.click();
   }
   if (location.hash) {
-    try { if (history.replaceState) history.replaceState(null, '', location.pathname + location.search); }
+    try { if (history.replaceState) history.replaceState(history.state || null, '', location.pathname + location.search); }
     catch (e) { location.hash = ''; }
   }
   /* 메인 홈으로 — 여행 폴더 4개만 보이는 첫 화면으로 돌아가고, 열어 두었던 섹션도 다시 접습니다 */
@@ -8261,6 +8669,7 @@ function mmReveal(hash) {
   }
   if (hash === '#products') {
     if (state.scope === 'home') setScope('in');
+    if (window.MM_NAV && MM_NAV.enter) MM_NAV.enter({ k: 'products', scope: state.scope, region: state.region, sub: state.sub, market: state.market, mktSub: state.mktSub, style: state.style });
     return document.getElementById('products');
   }
   /* ⛳ 골프 · 🏌️ 파크골프 채널 딥링크 (#golf · #parkgolf) — 2026-12-21 */
@@ -8270,11 +8679,17 @@ function mmReveal(hash) {
       return document.getElementById('golf');
     }
   }
+  if (el.id === 'livingHub') {
+    if (window.MM_NAV && MM_NAV.enter) MM_NAV.enter({ k: 'sec', id: 'living' });
+    return el;
+  }
   if (el.classList.contains('mm-extra')) el.classList.add('mm-force-show');
+  if (window.MM_NAV && MM_NAV.enter) MM_NAV.enter({ k: 'sec', id: el.id || String(hash).slice(1) });
   return el;
 }
 window.MM_REVEAL = mmReveal;
 window.addEventListener('hashchange', function () {
+  if (window.MM_NAV && MM_NAV.justRestored && MM_NAV.justRestored()) return;   /* 🔙 popstate 복원으로 인한 해시 변화는 건너뛴다 */
   var el = mmReveal(location.hash);
   if (el) setTimeout(function () { try { el.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) { el.scrollIntoView(); } }, 60);
 });
@@ -8296,6 +8711,7 @@ window.addEventListener('hashchange', function () {
 
 /* ---- 한국 입국 비자 · 체류 안내 (국내(인바운드) 전용) ---- */
 function mmKoreaEntrySheet() {
+  if (window.MM_NAV && MM_NAV.enter) MM_NAV.enter({ k: 'sheet', fn: 'mmKoreaEntrySheet', args: [] });
   var ko = lang !== 'en';
   var h = '<h3 class="fsheet-h">' + (ko ? '한국 입국 · 비자 · 체류 안내' : 'Korea entry, visa & stay') + '</h3>' +
     '<p class="fsheet-s">' + (ko ? '외국인 방한객을 위한 정부 공식 안내입니다 — 유료 대행·사칭 사이트를 조심하세요.' : 'Official government guidance for visitors to Korea — beware paid look-alike sites.') + '</p>' +
@@ -8349,7 +8765,7 @@ document.addEventListener('click', function (e) {
   if (el.dataset.tab) { $$('.tabs button').forEach(function (b) { b.classList.toggle('on', b === el); }); renderMB(el.dataset.tab); return; }
   var act = el.dataset.act;
   if (!act) return;
-  if (act === 'close-sheet') closeSheet();
+  if (act === 'close-sheet') { if (window.MM_NAV && MM_NAV.userClose) MM_NAV.userClose(); else closeSheet(); }
   else if (act === 'hotel-live-go') {
     e.preventDefault(); closeSheet();
     var hh = mmReveal('#hotels');
@@ -8680,6 +9096,7 @@ function faResolveHint() {
 }
 function faOpen(pre) {
   pre = pre || {};
+  if (window.MM_NAV && MM_NAV.enter) MM_NAV.enter({ k: 'sheet', fn: 'faOpen', args: [pre] });
   FA_S.from = String(pre.from || 'ICN').toUpperCase().slice(0, 3) || 'ICN';
   FA_S.to = String(pre.to || '').toUpperCase().slice(0, 3);
   FA_S.ch = 'kakao';
@@ -8840,6 +9257,7 @@ function faInit() {
   });
 }
 
+if (window.MM_NAV && MM_NAV.init) MM_NAV.init();
 boot();
 
 /* 🏠 외국인 생활관 라우터 (#living) */
@@ -9008,12 +9426,12 @@ faInit();
   });
 })();
 </script>
-<script src="mm-i18n-data.js?v=20261221e"></script>
+<script src="mm-i18n-data.js?v=20261222a"></script>
 <script src="mm-pass-i18n.js?v=20261216a"></script>
 <script src="brand-i18n.js?v=20261209"></script>
 <script src="mm-i18n.js?v=20261218b" defer></script>
 <!-- 🏨 LiteAPI 실시간 호텔 검색 (#hotels 섹션) — 워커 없으면 실측 샘플 -->
-<script src="hotels-live.js?v=20261216a" defer></script>
+<script src="hotels-live.js?v=20261222a" defer></script>
 <div data-mtm-origin="MTM-ORIGIN-20261209-CAB98972" hidden aria-hidden="true"></div>
 
 <!-- ===== WFX — 실시간 날씨 · 환율 (2026-12-09) ===== -->
@@ -9680,7 +10098,7 @@ faInit();
 </script>
 <!-- 🏢 화이트라벨 (2026-12-18) — /amen/ 등 여행사 주소·?agency=AGT-XXX 로 들어오면 로고·회사명·연락처 브랜딩 + 판매사 코드 자동 태깅 -->
 <script src="mm-whitelabel.js?v=20261221a" defer></script>
-<script src="mm-corp.js?v=20261221f" defer></script>
+<script src="mm-corp.js?v=20261222a" defer></script>
 <!-- 🧺 「내 예약」 통합 장바구니 · 지니 AI 추천 카드 (2026-12-16) -->
 <script>window.MTA_BOOK_SITE = 'mm';</script>
 <!-- 👤 회원가입·소셜 로그인 · ⭐ 상품 후기/별점 · 🤝 판매사 코드 추적 (2026-12-16) -->
@@ -9696,7 +10114,7 @@ faInit();
 <script src="mm-spot-finder.js?v=20261219b" defer></script>
 <script src="mm-finance.js?v=20261219b" defer></script>
 <!-- ⛳ 골프 · 🏌️ 파크골프 채널 (2026-12-21) — 채널 탭 · 카드 · 견적 프리필 -->
-<script src="mm-golf.js?v=20261221b" defer></script>
+<script src="mm-golf.js?v=20261222a" defer></script>
 <script id="ui-tidy-js-20261216">
 /* 2026-12-16 · 첫 화면 정돈 — 떠 있는 「내 예약」 알약(mbkFab)이 히어로·본문을 가리지 않도록
    맨 위(스크롤 전)에서는 숨기고, 조금 내리면 다시 보입니다. 기능·장바구니는 그대로입니다. */
@@ -9853,5 +10271,28 @@ html.gft-on #golf{display:block!important;padding:14px 0 26px}
 }
 </style>
 
+<style id="mm-back-20261222">
+/* 2026-12-22 — 🔙 전역 뒤로가기 버튼 (상품 상세 시트 · 상품 목록 · 항공 · 호텔 · 골프 채널 · /corp/) */
+.mm-back-btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:42px;padding:0 16px;border-radius:999px;border:1.5px solid #C9ECE7;background:#fff;color:#0B6B67;font:800 13.5px/1 inherit;font-family:inherit;cursor:pointer;white-space:nowrap;letter-spacing:-.01em;box-shadow:0 6px 14px -10px rgba(10,120,116,.5);-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.mm-back-btn:hover{border-color:#12B7B0;background:#F1FAF8}
+.mm-back-btn:active{transform:scale(.97)}
+.mm-back-btn .arr{font-size:16px;line-height:1;font-weight:800}
+.mm-back-bar{margin:0 0 12px}
+/* 시트 상단 고정 뒤로가기 바 — 기존 × 닫기 버튼(오른쪽 위)과 겹치지 않게 오른쪽 여백 */
+.mm-sheet-nav{position:sticky;top:0;z-index:6;display:flex;align-items:center;min-height:56px;padding:8px 62px 8px 14px;background:linear-gradient(180deg,#fff 74%,rgba(255,255,255,.92) 100%);border-bottom:1px solid rgba(15,120,116,.08)}
+.mm-sheet-nav .mm-back-btn{min-height:40px;padding:0 15px;font-size:13.5px}
+.sheet .close{z-index:9}
+html[dir="rtl"] .mm-sheet-nav{padding:8px 14px 8px 62px}
+html[dir="rtl"] .mm-back-btn .arr{transform:scaleX(-1)}
+/* 골프 채널 상단 뒤로가기 (기존 .gft-back 재사용) */
+.gft-back{min-height:42px;height:auto;padding:0 15px;font-size:12.5px}
+/* 호텔 상세 모달 · 호텔 결과 상단 */
+.hl-backrow{display:flex;align-items:center;margin:6px 0 2px}
+.hl-backrow .mm-back-btn{min-height:38px;padding:0 13px;font-size:12.5px}
+.hl-m-back{position:absolute;left:10px;top:10px;z-index:3;min-height:36px;padding:0 12px;font-size:12.5px;background:rgba(8,28,38,.68);border-color:transparent;color:#fff;box-shadow:none}
+.hl-m-back:hover{background:rgba(8,28,38,.82);border-color:transparent}
+html[dir="rtl"] .hl-m-back{left:auto;right:10px}
+@media(max-width:420px){.mm-back-btn{padding:0 13px;font-size:13px}.mm-sheet-nav .mm-back-btn{padding:0 14px}}
+</style>
 </body>
 </html>

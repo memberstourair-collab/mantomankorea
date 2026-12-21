@@ -15,7 +15,7 @@
       - 견적 요청 / 채널 하단 CTA → 기존 단체·맞춤 문의(openGroupInquiry)에
         골프 조건(유형=골프 투어, 특별 요청=골프, 지역·세부지역, 인원, 상품명, 요청 본문)을 채워 엽니다.
   · 진입: 여행 폴더 아래 「테마 채널」 바(⛳ 골프 · 🏌️ 파크골프) · ☰ 메뉴 · 해시 #golf / #parkgolf
-      · 기업 전용관(/corp/) 은 mm-corp.js 가 「⛳ 기업 골프 · 접대 라운딩」 → 이 채널/견적폼으로 연결합니다.
+      · 기업 전용관(/corp/) 은 mm-corp.js 가 「⛳ 기업 골프 · 비즈니스 라운딩」 → 이 채널/견적폼으로 연결합니다.
   · 라벨은 전부 mmDict() 로 그려 15개 국어(mm-i18n-data.js)로 바뀌며, 언어가 바뀌면 MM_I18N_RERENDER 로 다시 그립니다.
 */
 (function () {
@@ -199,6 +199,8 @@
     G.scope = (opt.scope === 'dom' || opt.scope === 'ovs') ? opt.scope : 'all';
     var sec = document.getElementById('golf');
     if (!sec) return null;
+    /* 2026-12-22 — 🔙 전역 뒤로가기(MM_NAV): 채널을 열기 전 화면을 기억한다 (복원 호출 opt.restore 는 기록하지 않음) */
+    if (window.MM_NAV && MM_NAV.enter && !opt.restore) MM_NAV.enter({ k: 'golf', ch: G.ch, scope: G.scope });
     /* 2026-12-21 — 채널은 메인 위에 펼쳐지는 상품 목록이 아니라 자체 화면(html.gft-on)이다.
        메인 첫 화면(히어로 · 여행 폴더)은 그대로 두고, 폴더를 눌렀을 때만 이 화면으로 바뀐다. */
     try {
@@ -209,16 +211,20 @@
     document.documentElement.classList.add('gft-on');
     G.open = true;
     paint();
-    try { history.replaceState(null, '', location.pathname + location.search + (G.ch === 'parkgolf' ? '#parkgolf' : '#golf')); } catch (e) { }
-    try { window.scrollTo({ top: 0, behavior: 'auto' }); } catch (e2) { }
+    try { history.replaceState(history.state || null, '', location.pathname + location.search + (G.ch === 'parkgolf' ? '#parkgolf' : '#golf')); } catch (e) { }
+    try { window.scrollTo({ top: (opt.y || 0), behavior: 'auto' }); } catch (e2) { }
     return sec;
   }
-  function close() {
+  function close(opt) {
     var on = document.documentElement.classList.contains('gft-on');
     document.documentElement.classList.remove('gft-on');
     G.open = false;
     if (on) {
-      try { history.replaceState(null, '', location.pathname + location.search); } catch (e) { }
+      try {
+        var hNow = String(location.hash || '').toLowerCase();
+        if (hNow === '#golf' || hNow === '#parkgolf') history.replaceState(history.state || null, '', location.pathname + location.search);
+        else history.replaceState(history.state || null, '', location.pathname + location.search + (location.hash || ''));
+      } catch (e) { }
     }
   }
 
@@ -310,6 +316,8 @@
     var el;
     if ((el = t.closest('[data-golf-back]'))) {
       e.preventDefault();
+      /* 2026-12-22 — 🔙 뒤로가기: 직전 화면(메인 · 기업 전용관 등)으로 한 단계 복귀 */
+      if (window.MM_NAV && MM_NAV.userBack) { try { MM_NAV.userBack(); return; } catch (err0) { } }
       close();
       try { window.scrollTo({ top: 0, behavior: 'auto' }); } catch (err) { }
       return;
@@ -324,7 +332,7 @@
       G.ch = el.getAttribute('data-golf-ch') === 'parkgolf' ? 'parkgolf' : 'golf';
       G.scope = 'all';
       paint();
-      try { if (G.open) history.replaceState(null, '', location.pathname + location.search + (G.ch === 'parkgolf' ? '#parkgolf' : '#golf')); } catch (e2) { }
+      try { if (G.open) history.replaceState(history.state || null, '', location.pathname + location.search + (G.ch === 'parkgolf' ? '#parkgolf' : '#golf')); } catch (e2) { }
       return;
     }
     if ((el = t.closest('[data-golf-scope]'))) {
@@ -380,6 +388,7 @@
       if (h === '#golf' || h === '#parkgolf') open(h === '#parkgolf' ? 'parkgolf' : 'golf');
     } catch (e) { }
     window.addEventListener('hashchange', function () {
+      if (window.MM_NAV && MM_NAV.justRestored && MM_NAV.justRestored()) return;   /* 🔙 popstate 복원으로 인한 해시 변화는 건너뛴다 */
       var h2 = String(location.hash || '').toLowerCase();
       if (h2 === '#golf' || h2 === '#parkgolf') open(h2 === '#parkgolf' ? 'parkgolf' : 'golf');
       else if (G.open) close();   /* 다른 해시(#hotels · #products · #living …)로 이동하면 채널 화면을 닫는다 */
@@ -389,7 +398,7 @@
   else boot();
 
   window.MM_GOLF = {
-    v: '20261221b',
+    v: '20261222a',
     open: open,
     close: close,
     paint: paint,

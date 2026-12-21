@@ -19,7 +19,7 @@
   'use strict';
   if (window.HOTELS_LIVE && window.HOTELS_LIVE.v === '20261211a') return;
 
-  var V = '20261211e';
+  var V = '20261222a';
   var SITE = /mantomankorea/.test(location.hostname) ? 'mm' : 'mt';
   var SITE_NAME = SITE === 'mm' ? 'mantoman' : 'memberstourkorea.com';
   var DEFAULT_WORKER = 'https://genie-api.memberstourair.workers.dev';
@@ -692,7 +692,9 @@
     var note = view.mode === 'sample'
       ? '<p class="hl-note">' + esc(T('sampleNote')) + '</p>'
       : '<p class="hl-note">' + esc(T('liveHint')) + '</p>';
-    return head + note + '<div class="hl-grid">' + view.items.map(cardHTML).join('') + '</div>' +
+    /* 2026-12-22 — 🔙 호텔 결과 상단 뒤로가기 (직전 화면으로) */
+    var backRow = '<div class="hl-backrow"><button type="button" class="mm-back-btn" data-mm-back="1" aria-label="뒤로가기"><span class="arr" aria-hidden="true">←</span><span class="tx">뒤로가기</span></button></div>';
+    return backRow + head + note + '<div class="hl-grid">' + view.items.map(cardHTML).join('') + '</div>' +
       (SITE === 'mt' ? '<p class="hl-b2b">' + esc(T('b2b')) + '</p>' : '');
   }
 
@@ -910,6 +912,7 @@
       '<div class="hl-m-bg" data-hl-close="1"></div>' +
       '<div class="hl-m-card">' +
       '<div class="hl-gal"><div class="hl-gal-scroll" data-hl-gal="1">' + gal + '</div>' +
+      '<button type="button" class="mm-back-btn hl-m-back" data-hl-back="1" aria-label="뒤로가기"><span class="arr" aria-hidden="true">←</span><span class="tx">뒤로가기</span></button>' +
       '<button type="button" class="hl-m-x" data-hl-close="1" aria-label="' + esc(T('close')) + '">✕</button>' +
       (photos.length > 1 ? '<span class="hl-gal-n">' + photos.length + '</span>' : '') + '</div>' +
       '<div class="hl-m-body">' +
@@ -942,6 +945,7 @@
     var item = null;
     for (var i = 0; i < view.items.length; i++) if (view.items[i].hotelId === id) item = view.items[i];
     if (!item) return;
+    if (window.MM_NAV && MM_NAV.enter) MM_NAV.enter({ k: 'hotel', id: id });
     view.detail = null;
     var wrap = document.createElement('div');
     wrap.innerHTML = modalHTML(item, null);
@@ -1024,7 +1028,11 @@
     node.addEventListener('click', function (e) {
       var t = e.target;
       if (!t.closest) return;
-      if (t.closest('[data-hl-close]')) { closeModal(node); return; }
+      if (t.closest('[data-hl-back]') || t.closest('[data-hl-close]')) {
+        /* 2026-12-22 — 🔙 뒤로가기 · × 닫기: 호텔 상세 모달 → 호텔 검색결과(섹션)로 한 단계 복귀 */
+        if (window.MM_NAV && MM_NAV.currentKind && MM_NAV.currentKind() === 'hotel' && MM_NAV.back && MM_NAV.canGoBack && MM_NAV.canGoBack()) { MM_NAV.back(); return; }
+        closeModal(node); return;
+      }
       var rf = t.closest('[data-hl-rf]');
       if (rf) { filter(rf.getAttribute('data-hl-rf')); return; }
       var addB = t.closest('[data-hl-add]');

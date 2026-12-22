@@ -16,6 +16,10 @@
   · 예약 저장(bookings) 요청에 업무 규정 메타([CORP_META])를 함께 넣습니다 —
     DB 에 corp_meta jsonb 열이 생기면 그 열에도, 없으면 메모(note) 태그로 멤버스 올인원(#corp)이 읽습니다.
   · 일반 맨투맨 주소(/)와 판매사 화이트라벨(/amen/ 등 AGT-)에서는 아무 일도 하지 않습니다.
+  · 🚪 맨투맨코리아 홈 나가기 (2026-12-22) — /corp/ 상단에 「← 맨투맨코리아 홈」 알약 버튼(#mmCorpExitBar)을
+    항상 표시하고(스크롤해도 고정 · /corp/ 에서 여는 모든 시트 상단 바에도 함께), 누르면 즉시 /(맨투맨코리아 본체)로
+    나갑니다. 「← 뒤로가기」도 history 맨 처음이면 / 로 빠져나옵니다(MM_NAV.userBack 보정).
+    데모 기업(CORP-DEMO)이면 상단 힌트·시트 배지·제목에 (데모) 를 함께 보여 줍니다.
 */
 (function () {
   'use strict';
@@ -271,7 +275,7 @@
       ag.legal = c.company_name;
       ag.nameEn = ag.kind === 'corp' ? (ag.nameEn || 'CORPORATE') : (ag.nameEn || '');
       ag.logo = corpLogo(c);
-      ag.title = c.company_name + ' 임직원 전용 | 출장·복지 여행 서비스';
+      ag.title = corpTitle(c);
       ag.kicker = '임직원 출장·복지 여행을 한 곳에서';
       ag.corp = {
         demo: !!ag.corp && !!ag.corp.demo, adminUrl: (ag.corp && ag.corp.adminUrl) || 'https://memberstourkorea.com/#corp', sos: (ag.corp && ag.corp.sos) || '',
@@ -279,7 +283,7 @@
       };
       try { window.__MM_AGENCY__ = ag; } catch (e) { }
     }
-    if (document.title !== (c.company_name + ' 임직원 전용 | 출장·복지 여행 서비스')) document.title = c.company_name + ' 임직원 전용 | 출장·복지 여행 서비스';
+    if (document.title !== corpTitle(c)) document.title = corpTitle(c);
     try { if (window.MM_WHITELABEL && typeof window.MM_WHITELABEL.apply === 'function') window.MM_WHITELABEL.apply(); } catch (e) { }
 
     /* 판매사·기업 코드 자동 저장 (예약 태깅용) */
@@ -289,6 +293,7 @@
     } catch (e) { }
     remember(c);
     buildBar();
+    buildExitBar();
     decorate();
   }
 
@@ -492,12 +497,101 @@
     + '@media (max-width:720px){.cgf-bens{grid-template-columns:minmax(0,1fr)}.cgf-ben{padding:13px 14px}}'
     + '@media (max-width:440px){.cgf-two{grid-template-columns:1fr;gap:0}.cgf-crow{flex-wrap:wrap}.cgf-crow .cgf-seg{flex:1 1 100%}.cgf-crow .cgf-seg-b{flex:1 1 0}.cgf-crow input{flex:1 1 100%}.cgf-hero h3{font-size:19px}.cgf-hero-acts .cgf-hcta,.cgf-hero-acts .cgf-hghost{flex:1 1 100%}}';
 
+  /* 🚪 맨투맨코리아 홈 나가기 바 · 알약 버튼 · 데모 힌트 (2026-12-22) — /corp/ 에서만 */
+  var CSS5 = ''
+    + '#mmCorpExitBar{position:sticky;top:0;z-index:45;display:flex;align-items:center;min-height:48px;padding:6px max(14px,env(safe-area-inset-left)) 6px max(14px,env(safe-area-inset-right));background:rgba(255,255,255,.97);border-bottom:1px solid #CFE9E6;box-shadow:0 6px 16px -12px rgba(10,120,116,.55);backdrop-filter:saturate(160%) blur(14px);-webkit-backdrop-filter:saturate(160%) blur(14px);box-sizing:border-box}'
+    + '#mmCorpExitBar .mm-exit-in{display:flex;align-items:center;gap:8px;width:100%;max-width:var(--max,1200px);margin:0 auto;min-width:0}'
+    + '.mm-corp-exit-btn{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;gap:5px;min-height:36px;padding:0 14px;border-radius:999px;border:1.5px solid #12B7B0;background:#fff;color:#0B6B67;font:800 13px/1 inherit;font-family:inherit;letter-spacing:-.01em;white-space:nowrap;text-decoration:none;box-shadow:0 6px 14px -10px rgba(10,120,116,.5);-webkit-tap-highlight-color:transparent;touch-action:manipulation;cursor:pointer}'
+    + '.mm-corp-exit-btn:hover,.mm-corp-exit-btn:focus-visible{border-color:#0D9488;background:#F1FAF8}'
+    + '.mm-corp-exit-btn:active{transform:scale(.97)}'
+    + '.mm-corp-exit-btn .arr{font-size:15px;line-height:1;font-weight:800}'
+    + '.mm-exit-hint{min-width:0;flex:1 1 auto;font-size:11.5px;font-weight:800;color:#0B6B67;letter-spacing:-.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.3}'
+    + '.mm-exit-hint em{font-style:normal;color:#0D9488}'
+    + 'html.mm-corp-on .topbar{top:var(--mm-exit-h,48px)}'
+    + 'html.mm-corp-on #products,html.mm-corp-on #channels,html.mm-corp-on #hotels,html.mm-corp-on .mm-extra,html.mm-corp-on #brand,html.mm-corp-on #about,html.mm-corp-on #bohun{scroll-margin-top:calc(72px + var(--mm-exit-h,48px))}'
+    + '.mm-sheet-nav .mm-corp-exit-btn{min-height:40px;padding:0 14px;font-size:13px;margin-left:8px}'
+    + '.cs-kick.cs-demo{margin-left:5px;color:#8A6414;background:#FBF0D2;border-color:#F0E0B4}'
+    + '@media (max-width:420px){.mm-sheet-nav .mm-corp-exit-btn{padding:0 12px;font-size:12.5px;margin-left:6px}.mm-sheet-nav .mm-corp-exit-btn .arr{font-size:14px}}'
+    + '@media (max-width:360px){#mmCorpExitBar .mm-exit-in{gap:6px}.mm-corp-exit-btn{padding:0 11px;font-size:12px}.mm-exit-hint{font-size:10.5px}html.mm-corp-on .mm-sheet-nav .mm-corp-exit-btn{padding:0 9px;font-size:11.5px;margin-left:4px}html.mm-corp-on .mm-sheet-nav .mm-back-btn{padding:0 10px;font-size:12px}}';
+
   function injectCss() {
     if (document.getElementById('mmCorpCss')) return;
     var st = document.createElement('style');
     st.id = 'mmCorpCss';
-    st.textContent = CSS + CSS2 + CSS3 + CSS4;
+    st.textContent = CSS + CSS2 + CSS3 + CSS4 + CSS5;
     (document.head || document.documentElement).appendChild(st);
+  }
+
+  /* ------------------------------------------------------------ 🚪 맨투맨코리아 홈 나가기 바 (2026-12-22)
+     사용자 지시: 「왜 우리 맨투맨이 에이맨테크가 되어 있어? 거기서 빠져나오기가 없어 ㅠㅠ」
+     · /corp/ 이면 페이지 맨 위에 sticky 바(#mmCorpExitBar)를 두고 「← 맨투맨코리아 홈」 알약 버튼 + 데모 힌트를 항상 보여 준다.
+     · /corp/ 에서 여는 모든 시트(대시보드·기업 골프·견적·상품·통역·로그인·상품 상세 …)에는 같은 알약 버튼을
+       시트 상단 고정 바(.mm-sheet-nav)에 함께 넣는다 — 시트가 화면을 덮고 있어도 한 번에 나갈 수 있게.
+     · 버튼은 <a href="/"> — 누르면 즉시 mantomankorea.com/ (맨투맨코리아 본체)로 이동. 일반 주소(/)·판매사 페이지에서는 아무 일도 하지 않는다. */
+  var EXIT_HTML = '<span class="arr" aria-hidden="true">←</span><span>맨투맨코리아 홈</span>';
+
+  function isCorpPath() {
+    if (window.__MM_WL_SLUG__ === 'corp' || /^\/corp(\/|$)/i.test(String(location.pathname || ''))) return true;
+    return !!(CORP.cfg && isCorp(window.__MM_AGENCY__));
+  }
+  function isCorpDemo() {
+    var ag = window.__MM_AGENCY__;
+    var code = (CORP.cfg && CORP.cfg.corp_code) || (ag && ag.code) || '';
+    return !!(ag && ag.corp && ag.corp.demo) || /^CORP-DEMO$/i.test(String(code));
+  }
+  function corpTitle(c) {
+    c = c || CORP.cfg || {};
+    var nm = c.company_name || '우리 회사';
+    if (isCorpDemo()) return '(데모) ' + nm + ' 임직원 전용 | 맨투맨코리아 기업 전용관';
+    return nm + ' 임직원 전용 | 출장·복지 여행 서비스';
+  }
+  function updateExitHint() {
+    var el = document.getElementById('mmCorpExitHint');
+    if (!el) return;
+    var cfg = CORP.cfg || {};
+    var code = cfg.corp_code || 'CORP-DEMO';
+    el.innerHTML = '🏢 기업 전용관' + (isCorpDemo() ? ' <em>(데모)</em>' : '') + ' · ' + esc(code);
+  }
+  function buildExitBar() {
+    if (!isCorpPath() || !document.body) return;
+    var bar = document.getElementById('mmCorpExitBar');
+    if (bar) { updateExitHint(); return; }
+    bar = document.createElement('div');
+    bar.id = 'mmCorpExitBar';
+    bar.setAttribute('role', 'region');
+    bar.setAttribute('aria-label', '기업 전용관 — 맨투맨코리아 홈으로 나가기');
+    bar.innerHTML = '<div class="mm-exit-in">' +
+      '<a class="mm-corp-exit-btn" id="mmCorpHomeBtn" href="/" aria-label="맨투맨코리아 홈으로 나가기">' + EXIT_HTML + '</a>' +
+      '<span class="mm-exit-hint" id="mmCorpExitHint"></span>' +
+      '</div>';
+    document.body.insertBefore(bar, document.body.firstChild);
+    updateExitHint();
+    try {
+      var h = Math.round(bar.getBoundingClientRect().height) || 48;
+      document.documentElement.style.setProperty('--mm-exit-h', h + 'px');
+    } catch (e) { }
+  }
+  function paintSheetExit() {
+    if (!isCorpPath()) return;
+    var nav = document.querySelector('#panel .mm-sheet-nav');
+    if (!nav || nav.querySelector('.mm-corp-exit-btn')) return;
+    var a = document.createElement('a');
+    a.className = 'mm-corp-exit-btn';
+    a.setAttribute('href', '/');
+    a.setAttribute('aria-label', '맨투맨코리아 홈으로 나가기');
+    a.innerHTML = EXIT_HTML;
+    nav.appendChild(a);
+  }
+  function hookShowSheet() {
+    if (window.__MM_CORP_SHOWHOOK__) return;
+    if (typeof window.showSheet !== 'function') return;
+    window.__MM_CORP_SHOWHOOK__ = true;
+    var orig = window.showSheet;
+    window.showSheet = function (html) {
+      var r = orig.apply(this, arguments);
+      try { paintSheetExit(); } catch (e) { }
+      return r;
+    };
   }
 
   /* ------------------------------------------------------------ 🏢 기업 전용관 폴더 · 대시보드 시트 (2026-12-21)
@@ -540,7 +634,7 @@
         '<div class="cs-hero">' +
           '<span class="cs-hero-ic" aria-hidden="true">🏢</span>' +
           '<div class="cs-hero-tx">' +
-            '<span class="cs-kick">기업 전용관 · B2E CORPORATE</span>' +
+            '<span class="cs-kick">기업 전용관 · B2E CORPORATE</span>' + (isCorpDemo() ? '<span class="cs-kick cs-demo">데모 · DEMO</span>' : '') +
             '<h3>' + esc(cfg.company_name) + ' <em>임직원 전용관</em></h3>' +
             '<p>기업 코드 <code>' + esc(code) + '</code> — 출장·복지 여행을 한 곳에서</p>' +
           '</div>' +
@@ -1949,6 +2043,7 @@
     if (!cfg) { cfg = agCfg; src = 'agency'; }
 
     injectCss();
+    hookShowSheet();
     applyCorp(cfg, { source: src });
     hookFetch();
     hookBookingFns();

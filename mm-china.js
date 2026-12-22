@@ -1440,5 +1440,329 @@ window.MM_CN = [
  "sumZh": "两天观光、一天留白的5天4晚。第二天游骑楼老街、冯小刚电影公社和万绿园；第三天看火山口地质公园、五公祠和海甸海滩，都有车和导游。第四天无车无导游，全天自由，慢慢享受海南。最后一天绕市区一圈，午餐后前往机场，乘15:15航班回仁川。含4次早餐、观光日餐食、门票和旅行保险。",
  "sumJa": "2日観光して1日を空けておく4泊5日です。2日目は騎楼老街、馮小剛映画公社、万緑園を、3日目は火山口地質公園、五公祠、海甸ビーチを車とガイドと一緒に巡り、4日目は車もガイドもなしの終日フリーで海南をゆっくり楽しめます。最終日は市内を一回りして昼食、空港へ向かい15時15分の便で仁川へ。朝食4回、観光日の食事、入場料、旅行保険が含まれます。",
  "sumRu": "Два дня экскурсий и один свободный день — 5 дней и 4 ночи. Второй день: улица Цилоу, кино-городок Фэн Сяогана и парк Ваньлюй; третий: вулканический геопарк, храм Угунци и пляж Хайдянь, всё с машиной и гидом. Четвёртый день полностью свободен — без машины и гида. В последний день круг по городу, обед и аэропорт к рейсу 15:15. Включены четыре завтрака, питание в экскурсионные дни, билеты и страховка."
+},
+{
+ "code": "MTA-OB-HAK23E",
+ "ko": "[해남항공 2박3일] 해구 에어텔 — 4·5성 호텔 선택 · 노쇼핑·노옵션·노강요",
+ "en": "[Hainan Airlines 3D2N] Haikou Air-tel — choose a 4 or 5-star hotel · No shopping, no options, no pressure",
+ "zh": "【海南航空·3天2晚】海口机+酒 — 4·5星酒店任选 · 无购物·无自费·无强迫",
+ "ja": "【海南航空・2泊3日】海口エアテル — 4・5つ星ホテル選択 · ショッピングなし・オプションなし・強要なし",
+ "ru": "[Hainan Airlines, 3 дня] Хаоукоу: отель + перелёт — отель 4–5* на выбор · без шопинга, опций и навязывания",
+ "region": "china",
+ "subregion": "haikou",
+ "style": [
+  "family",
+  "senior"
+ ],
+ "days": 3,
+ "nights": 2,
+ "dur": "",
+ "price": null,
+ "saleNote": "판매가 별도 기입 / 문의",
+ "saleNoteEn": "Selling price: fill in separately / inquire",
+ "photo": "images/outbound-haikou.webp",
+ "badge": "노노노 3無",
+ "min": 2,
+ "priv": true,
+ "three": false,
+ "sum": "인천에서 밤 비행기로 떠나 하이커우에 새벽 1시에 닿는 2박 3일 에어텔입니다. 힐톤 햄프턴 바이·퉁파이·풀만·웨스틴 가운데 원하는 호텔을 고르고, 조식 포함 객실에서 2박을 머무릅니다. 이튿날은 온전히 자유시간 — 종루·기루 옛거리·완뤼위안·해구 구시가지 산책을 마음대로 즐기세요. 노쇼핑·노옵션·노강요(3無 노노노) 상품이며, 판매가는 호텔별 판매가 칸에 별도 기입·문의합니다. 마지막 날은 오후 3시 30분 해남항공 편으로 인천에 돌아옵니다.",
+ "sumEn": "A 2-night, 3-day air-and-hotel package that leaves Incheon on the evening flight and reaches Haikou at 01:00. Choose your hotel — Hampton by Hilton, Tongpai, Pullman or The Westin — and stay two nights with breakfast included. Day two is entirely yours: Bell Tower, Qilou Old Street, Evergreen Park or a walk through Haikou's old town. This is a No shopping · No options · No pressure (3-NO) product; the selling price is entered separately per hotel / on inquiry. On the last day you fly home on the 15:30 Hainan Airlines flight.",
+ "it": [
+  "1일차 인천 → 하이커우 — 21:20 해남항공 HU450 출발 · 01:00(+1) 하이커우 메이란공항 도착 · 공항 미팅(선택) · 호텔 이동 약 35분 · 체크인",
+  "2일차 해구 자유일정 — 호텔 조식 · 전일 자유시간 (추천: 종루 · 기루 옛거리 · 완뤼위안 · 해구 구시가지 산책) · 호텔 투숙",
+  "3일차 하이커우 → 인천 — 호텔 조식 · 자유시간 및 체크아웃 · 공항 이동 약 35분 · 15:30 해남항공 HU449 출발 · 20:15 인천 도착"
+ ],
+ "itEn": [
+  "Day 1 Incheon → Haikou — 21:20 Hainan Airlines HU450 departs · 01:00 (+1) land at Haikou Meilan · airport meeting (optional) · hotel transfer about 35 min · check-in",
+  "Day 2 Haikou at leisure — hotel breakfast · free day (suggested: Bell Tower · Qilou Old Street · Evergreen Park · Haikou old town walk) · hotel night",
+  "Day 3 Haikou → Incheon — hotel breakfast · free time and check-out · airport transfer about 35 min · 15:30 Hainan Airlines HU449 departs · 20:15 arrive Incheon"
+ ],
+ "inc": [
+  "노쇼핑 · 노옵션 · 노강요 (3無 노노노)",
+  "선택 호텔 숙박 2박 (2인 1실 · 1방 기준)",
+  "호텔 조식 (조식 포함 기준)"
+ ],
+ "incEn": [
+  "No shopping · No options · No pressure (3-NO)",
+  "2 nights at your chosen hotel (2 persons per room, per-room basis)",
+  "Hotel breakfast"
+ ],
+ "exc": [
+  "왕복 항공 운임 및 유류할증료·TAX (별도 문의)",
+  "조식 외 식사 (중식·석식)",
+  "선택 관광 및 현지 가이드",
+  "개인 경비 및 매너팁",
+  "해외여행보험"
+ ],
+ "excEn": [
+  "Return air fare, fuel surcharge and taxes (on inquiry)",
+  "Meals other than breakfast (lunch, dinner)",
+  "Optional tours and local guide",
+  "Personal expenses and gratuities",
+  "Travel insurance"
+ ],
+ "tags": [
+  "#노쇼핑·노옵션·노강요 (노노노)",
+  "#해남항공",
+  "#하이커우",
+  "#하이난",
+  "#에어텔",
+  "#2박3일"
+ ],
+ "dep": {
+  "ko": "출발일 별도 문의 · HU450 인천 21:20 → 하이커우 01:00+1 · HU449 하이커우 15:30 → 인천 20:15 · 최소 2명",
+  "en": "Departure dates on inquiry · HU450 Incheon 21:20 → Haikou 01:00 (+1) · HU449 Haikou 15:30 → Incheon 20:15 · min. 2 travellers"
+ },
+ "city": {
+  "ko": "하이커우",
+  "en": "Haikou"
+ },
+ "meet": [
+  {
+   "t": "21:20",
+   "ko": "인천공항 출발 (HU450)",
+   "en": "Depart Incheon (HU450)"
+  },
+  {
+   "t": "01:00",
+   "ko": "하이커우 메이란공항 도착 (+1)",
+   "en": "Arrive Haikou Meilan (+1)"
+  }
+ ],
+ "tz": "Asia/Shanghai",
+ "rooms": [
+  1,
+  2
+ ],
+ "roomJoin": false,
+ "care": [
+  "airportPickup",
+  "transfer",
+  "emergency"
+ ],
+ "guide": false,
+ "sumZh": "从仁川乘夜航出发、凌晨1点抵达海口的3天2晚机+酒。希尔顿欢朋、通派、铂尔曼、威斯汀酒店任选，含早入住2晚。第二天全天自由，可漫步钟楼、骑楼老街、万绿园与海口老城区。无购物·无自费·无强迫（3無）。酒店售价另行填写/咨询。最后一天乘15:30海南航空返回仁川。",
+ "sumJa": "仁川を夜便で出て海口に深夜1時に着く2泊3日のエアテルです。ヒルトン ハンプトン バイ、トンパイ、プルマン、ウェスティンから好きなホテルを選び、朝食付きで2泊。2日目は終日フリーで、鐘楼・騎楼老街・万緑園・海口旧市街を気ままに散策できます。ショッピングなし・オプションなし・強要なし（3無）。販売価格はホテル別の記入欄へ別途記入／お問い合わせ。最終日は15時30分の海南航空で仁川へ戻ります。",
+ "sumRu": "Ночной рейс из Инчхона, прибытие в Хаоукоу в час ночи — 3 дня и 2 ночи, отель плюс перелёт. Выбирайте отель — Hampton by Hilton, Tongpai, Pullman или The Westin — и живите две ночи с завтраком. Второй день полностью свободен: Башня-колокол, улица Цилоу, парк Ваньлюй и прогулка по старому городу. Без шопинга, доп. опций и навязывания (3-NO). Цена продажи вписывается отдельно по каждому отелю / по запросу. В последний день — рейс Hainan Airlines в 15:30."
+},
+{
+ "code": "MTA-OB-HAK34",
+ "ko": "[해남항공 3박4일] 해구 관광 — 종루·기루 옛거리·해남도박물관·오공사·완뤼위안 · 노쇼핑·노옵션·노팁",
+ "en": "[Hainan Airlines 4D3N] Haikou Tour — Bell Tower, Qilou Old Street, Hainan Museum, Wugong Ci, Evergreen Park · No shopping, no options, no tipping",
+ "zh": "【海南航空·4天3晚】海口观光 — 钟楼·骑楼老街·海南省博物馆·五公祠·万绿园 · 无购物·无自费·无小费",
+ "ja": "【海南航空・3泊4日】海口観光 — 鐘楼・騎楼老街・海南省博物館・五公祠・万緑園 · ショッピングなし・オプションなし・チップなし",
+ "ru": "[Hainan Airlines, 4 дня] Хаоукоу: экскурсионный тур — Башня-колокол, улица Цилоу, музей Хайнаня, храм Угунци, парк Ваньлюй · без шопинга, опций и чаевых",
+ "region": "china",
+ "subregion": "haikou",
+ "style": [
+  "senior",
+  "family"
+ ],
+ "days": 4,
+ "nights": 3,
+ "dur": "",
+ "price": null,
+ "saleNote": "판매가 별도 기입 / 문의",
+ "saleNoteEn": "Selling price: fill in separately / inquire",
+ "photo": "images/outbound-haikou.webp",
+ "badge": "노노노 3無",
+ "min": 2,
+ "priv": true,
+ "three": false,
+ "sum": "해구를 사흘 묵으며 알차게 둘러보는 3박 4일 관광입니다. 둘째 날은 종루와 기루 옛거리, 해남도박물관, 오공사, 남북광일시장을 돌고 동북요리 꿔바로우까지 맛보며, 셋째 날은 온전히 자유시간입니다. 마지막 날은 완뤼위안 공원을 산책하고 샤브샤브 점심 뒤 오후 3시 30분 해남항공 편으로 인천에 돌아옵니다. 노쇼핑·노옵션·노팁(3無 노노노) 상품으로 힐톤 햄프턴 바이·퉁파이·풀만·웨스틴 가운데 호텔을 고르며, 판매가는 호텔별 판매가 칸에 별도 기입·문의합니다.",
+ "sumEn": "A 4-day, 3-night sightseeing tour that stays three nights in Haikou. Day two visits the Bell Tower, Qilou Old Street, Hainan Museum, Wugong Ci shrine and Nanbei Guangyi Market, with northeastern-style guobaorou for dinner; day three is entirely free. On the last day you walk Evergreen Park, have shabu-shabu for lunch and fly home on the 15:30 Hainan Airlines flight. This is a No shopping · No options · No tipping (3-NO) product — choose Hampton by Hilton, Tongpai, Pullman or The Westin; the selling price is entered separately per hotel / on inquiry.",
+ "it": [
+  "1일차 인천 → 하이커우 — 21:20 해남항공 HU450 출발 · 01:00(+1) 하이커우 메이란공항 도착 · 호텔 이동 약 35분 · 호텔 투숙",
+  "2일차 해구 관광 — 호텔 조식 · 종루(钟楼) · 기루(骑楼) 옛거리 · 해남도박물관 · 중식(현지식) · 오공사(五公祠) · 남북광일시장 · 석식(동북요리 — 꿔바로우) · 호텔 투숙",
+  "3일차 해구 자유일정 — 호텔 조식 · 전일 자유시간 · 호텔 투숙",
+  "4일차 하이커우 → 인천 — 호텔 조식 · 완뤼위안(万绿园) 공원 관광 · 중식(샤브샤브) · 공항 이동 · 15:30 해남항공 HU449 출발 · 20:15 인천 도착"
+ ],
+ "itEn": [
+  "Day 1 Incheon → Haikou — 21:20 Hainan Airlines HU450 departs · 01:00 (+1) land at Haikou Meilan · hotel transfer about 35 min · hotel night",
+  "Day 2 Haikou sightseeing — hotel breakfast · Bell Tower · Qilou Old Street · Hainan Museum · lunch (local) · Wugong Ci shrine · Nanbei Guangyi Market · dinner (northeastern style — guobaorou) · hotel night",
+  "Day 3 Haikou at leisure — hotel breakfast · a full free day · hotel night",
+  "Day 4 Haikou → Incheon — hotel breakfast · Evergreen Park · lunch (shabu-shabu) · airport transfer · 15:30 Hainan Airlines HU449 departs · 20:15 arrive Incheon"
+ ],
+ "inc": [
+  "노쇼핑 · 노옵션 · 노팁 (3無 노노노)",
+  "선택 호텔 숙박 3박 (2인 1실 · 조식 포함) — 4성 힐톤 햄프턴 바이 · 4성 퉁파이 호텔 · 5성 풀만 · 5성 웨스틴 중 선택",
+  "일정 전용 차량",
+  "일정표 표기 중식+석식 (3회) — 2일차 현지식·동북요리(꿔바로우) / 4일차 샤브샤브",
+  "일정표 표기 입장료",
+  "기사 및 가이드 팁"
+ ],
+ "incEn": [
+  "No shopping · No options · No tipping (3-NO)",
+  "3 nights at your chosen hotel (twin sharing, breakfast included) — Hampton by Hilton (4-star), Tongpai Hotel (4-star), Pullman (5-star) or The Westin (5-star)",
+  "Private vehicle for the itinerary",
+  "Lunch + dinner as listed (3 meals) — Day 2 local dishes & guobaorou / Day 4 shabu-shabu",
+  "Admissions listed in the itinerary",
+  "Driver and guide tipping"
+ ],
+ "exc": [
+  "왕복 항공료 및 유류할증료·TAX",
+  "자유시간 식사 및 일정 외 선택 관광",
+  "개인 경비 및 매너팁",
+  "해외여행보험"
+ ],
+ "excEn": [
+  "Return air fare, fuel surcharge and taxes",
+  "Meals on the free day and optional tours outside the itinerary",
+  "Personal expenses and gratuities",
+  "Travel insurance"
+ ],
+ "tags": [
+  "#노쇼핑·노옵션·노팁 (노노노)",
+  "#해남항공",
+  "#하이커우",
+  "#하이난",
+  "#3박4일"
+ ],
+ "dep": {
+  "ko": "출발일 별도 문의 · HU450 인천 21:20 → 하이커우 01:00+1 · HU449 하이커우 15:30 → 인천 20:15 · 최소 2명",
+  "en": "Departure dates on inquiry · HU450 Incheon 21:20 → Haikou 01:00 (+1) · HU449 Haikou 15:30 → Incheon 20:15 · min. 2 travellers"
+ },
+ "city": {
+  "ko": "하이커우",
+  "en": "Haikou"
+ },
+ "meet": [
+  {
+   "t": "21:20",
+   "ko": "인천공항 출발 (HU450)",
+   "en": "Depart Incheon (HU450)"
+  },
+  {
+   "t": "01:00",
+   "ko": "하이커우 메이란공항 도착 (+1)",
+   "en": "Arrive Haikou Meilan (+1)"
+  }
+ ],
+ "tz": "Asia/Shanghai",
+ "rooms": [
+  1,
+  2
+ ],
+ "roomJoin": false,
+ "care": [
+  "car",
+  "guide",
+  "emergency"
+ ],
+ "guide": true,
+ "sumZh": "在海口住三晚、充实行程的4天3晚观光。第二天游钟楼、骑楼老街、海南省博物馆、五公祠和南北广益市场，晚餐尝东北菜锅包肉；第三天全天自由。最后一天逛万绿园，午餐涮涮锅后乘15:30海南航空返回仁川。无购物·无自费·无小费（3無）商品，希尔顿欢朋、通派、铂尔曼、威斯汀酒店任选，售价按酒店另行填写/咨询。",
+ "sumJa": "海口に3泊してゆっくり巡る3泊4日の観光です。2日目は鐘楼、騎楼老街、海南省博物館、五公祠、南北広益市場を回り、夕食は東北料理の鍋包肉。3日目は終日フリーです。最終日は万緑園を散策し、しゃぶしゃぶの昼食後に15時30分の海南航空で仁川へ。ショッピングなし・オプションなし・チップなし（3無）の商品で、ヒルトン ハンプトン バイ、トンパイ、プルマン、ウェスティンからホテルを選べます。販売価格はホテル別の記入欄へ別途記入／お問い合わせ。",
+ "sumRu": "Экскурсионный тур на 4 дня и 3 ночи с тремя ночами в Хаоукоу. Второй день: Башня-колокол, улица Цилоу, музей Хайнаня, храм Угунци и рынок Наньбэй Гуанъи, на ужин — гуобаожоу по-северо-восточному; третий день полностью свободен. В последний день — парк Ваньлюй, обед шуабу-шуабу и рейс Hainan Airlines в 15:30. Тур «без шопинга, доп. опций и чаевых» (3-NO): выбирайте Hampton by Hilton, Tongpai, Pullman или The Westin; цена продажи вписывается отдельно по отелю / по запросу."
+},
+{
+ "code": "MTA-OB-HAK45T",
+ "ko": "[해남항공 4박5일] 해구 관광 — 해구지질공원·하이난 열대야생동식물원·HCC 해안야경·완뤼위안 · 노쇼핑·노옵션·노팁",
+ "en": "[Hainan Airlines 5D4N] Haikou Tour — Haikou Geopark, Hainan Tropical Wildlife Park, HCC coastal night view, Evergreen Park · No shopping, no options, no tipping",
+ "zh": "【海南航空·5天4晚】海口观光 — 海口地质公园·海南热带野生动植物园·HCC海岸夜景·万绿园 · 无购物·无自费·无小费",
+ "ja": "【海南航空・4泊5日】海口観光 — 海口地質公園・海南熱帯野生動植物園・HCC海岸夜景・万緑園 · ショッピングなし・オプションなし・チップなし",
+ "ru": "[Hainan Airlines, 5 дней] Хаоукоу: экскурсионный тур — геопарк Хаоукоу, тропический зоопарк Хайнаня, ночная набережная HCC, парк Ваньлюй · без шопинга, опций и чаевых",
+ "region": "china",
+ "subregion": "haikou",
+ "style": [
+  "senior",
+  "family"
+ ],
+ "days": 5,
+ "nights": 4,
+ "dur": "",
+ "price": null,
+ "saleNote": "판매가 별도 기입 / 문의",
+ "saleNoteEn": "Selling price: fill in separately / inquire",
+ "photo": "images/outbound-haikou.webp",
+ "badge": "노노노 3無",
+ "min": 2,
+ "priv": true,
+ "three": false,
+ "sum": "해구를 나흘 묵으며 여유롭게 둘러보는 4박 5일 관광입니다. 둘째 날은 종루와 기루 옛거리, 해남도박물관, 오공사, 남북광일시장을 돌고, 셋째 날은 해구지질공원과 하이난 열대야생동식물원, HCC 해안야경까지 이어집니다. 넷째 날은 온전히 자유시간이고, 마지막 날은 완뤼위안 공원과 샤브샤브 점심 뒤 오후 3시 30분 해남항공 편으로 인천에 돌아옵니다. 노쇼핑·노옵션·노팁(3無 노노노) 상품으로 힐톤 햄프턴 바이·퉁파이·풀만·웨스틴 가운데 호텔을 고르며, 판매가는 호텔별 판매가 칸에 별도 기입·문의합니다.",
+ "sumEn": "A 5-day, 4-night sightseeing tour with four nights in Haikou. Day two visits the Bell Tower, Qilou Old Street, Hainan Museum, Wugong Ci shrine and Nanbei Guangyi Market; day three continues to Haikou Geopark, Hainan Tropical Wildlife Park and the HCC coastal night view. Day four is entirely free, and on the last day you walk Evergreen Park, have shabu-shabu for lunch and fly home on the 15:30 Hainan Airlines flight. This is a No shopping · No options · No tipping (3-NO) product — choose Hampton by Hilton, Tongpai, Pullman or The Westin; the selling price is entered separately per hotel / on inquiry.",
+ "it": [
+  "1일차 인천 → 하이커우 — 21:20 해남항공 HU450 출발 · 01:00(+1) 하이커우 메이란공항 도착 · 호텔 이동 약 35분 · 호텔 투숙",
+  "2일차 해구 관광 — 호텔 조식 · 종루(钟楼) · 기루(骑楼) 옛거리 · 해남도박물관 · 중식(현지식) · 오공사(五公祠) · 남북광일시장 · 석식(동북요리 — 꿔바로우) · 호텔 투숙",
+  "3일차 해구 관광 — 호텔 조식 · 해구지질공원(세계 유네스코 지정 분화구) · 중식(현지식) · 하이난 열대야생동식물원(판다 관람) · HCC 해안야경(차창 관광) · 석식(양꼬치) · 호텔 투숙",
+  "4일차 해구 자유일정 — 호텔 조식 · 전일 자유시간 · 호텔 투숙",
+  "5일차 하이커우 → 인천 — 호텔 조식 · 완뤼위안(万绿园) 공원 관광 · 중식(샤브샤브) · 공항 이동 · 15:30 해남항공 HU449 출발 · 20:15 인천 도착"
+ ],
+ "itEn": [
+  "Day 1 Incheon → Haikou — 21:20 Hainan Airlines HU450 departs · 01:00 (+1) land at Haikou Meilan · hotel transfer about 35 min · hotel night",
+  "Day 2 Haikou sightseeing — hotel breakfast · Bell Tower · Qilou Old Street · Hainan Museum · lunch (local) · Wugong Ci shrine · Nanbei Guangyi Market · dinner (northeastern style — guobaorou) · hotel night",
+  "Day 3 Haikou sightseeing — hotel breakfast · Haikou Geopark (UNESCO-listed volcanic crater) · lunch (local) · Hainan Tropical Wildlife Park (pandas) · HCC coastal night view (by car) · dinner (lamb skewers) · hotel night",
+  "Day 4 Haikou at leisure — hotel breakfast · a full free day · hotel night",
+  "Day 5 Haikou → Incheon — hotel breakfast · Evergreen Park · lunch (shabu-shabu) · airport transfer · 15:30 Hainan Airlines HU449 departs · 20:15 arrive Incheon"
+ ],
+ "inc": [
+  "노쇼핑 · 노옵션 · 노팁 (3無 노노노)",
+  "선택 호텔 숙박 4박 (2인 1실 · 조식 포함) — 4성 힐톤 햄프턴 바이 · 4성 퉁파이 호텔 · 5성 풀만 · 5성 웨스틴 중 선택",
+  "일정 전용 차량",
+  "일정표 표기 중식+석식 (5회) — 2일차 현지식·동북요리(꿔바로우) / 3일차 현지식·양꼬치 / 5일차 샤브샤브",
+  "일정표 표기 입장료",
+  "기사 및 가이드 팁"
+ ],
+ "incEn": [
+  "No shopping · No options · No tipping (3-NO)",
+  "4 nights at your chosen hotel (twin sharing, breakfast included) — Hampton by Hilton (4-star), Tongpai Hotel (4-star), Pullman (5-star) or The Westin (5-star)",
+  "Private vehicle for the itinerary",
+  "Lunch + dinner as listed (5 meals) — Day 2 local dishes & guobaorou / Day 3 local dishes & lamb skewers / Day 5 shabu-shabu",
+  "Admissions listed in the itinerary",
+  "Driver and guide tipping"
+ ],
+ "exc": [
+  "왕복 항공료 및 유류할증료·TAX",
+  "자유시간 식사 및 일정 외 선택 관광",
+  "개인 경비 및 매너팁",
+  "해외여행보험"
+ ],
+ "excEn": [
+  "Return air fare, fuel surcharge and taxes",
+  "Meals on the free day and optional tours outside the itinerary",
+  "Personal expenses and gratuities",
+  "Travel insurance"
+ ],
+ "tags": [
+  "#노쇼핑·노옵션·노팁 (노노노)",
+  "#해남항공",
+  "#하이커우",
+  "#하이난",
+  "#4박5일"
+ ],
+ "dep": {
+  "ko": "출발일 별도 문의 · HU450 인천 21:20 → 하이커우 01:00+1 · HU449 하이커우 15:30 → 인천 20:15 · 최소 2명",
+  "en": "Departure dates on inquiry · HU450 Incheon 21:20 → Haikou 01:00 (+1) · HU449 Haikou 15:30 → Incheon 20:15 · min. 2 travellers"
+ },
+ "city": {
+  "ko": "하이커우",
+  "en": "Haikou"
+ },
+ "meet": [
+  {
+   "t": "21:20",
+   "ko": "인천공항 출발 (HU450)",
+   "en": "Depart Incheon (HU450)"
+  },
+  {
+   "t": "01:00",
+   "ko": "하이커우 메이란공항 도착 (+1)",
+   "en": "Arrive Haikou Meilan (+1)"
+  }
+ ],
+ "tz": "Asia/Shanghai",
+ "rooms": [
+  1,
+  2
+ ],
+ "roomJoin": false,
+ "care": [
+  "car",
+  "guide",
+  "emergency"
+ ],
+ "guide": true,
+ "sumZh": "在海口住四晚、从容游览的5天4晚观光。第二天游钟楼、骑楼老街、海南省博物馆、五公祠和南北广益市场；第三天前往海口地质公园、海南热带野生动植物园和HCC海岸夜景。第四天全天自由；最后一天逛万绿园，午餐涮涮锅后乘15:30海南航空返回仁川。无购物·无自费·无小费（3無）商品，希尔顿欢朋、通派、铂尔曼、威斯汀酒店任选，售价按酒店另行填写/咨询。",
+ "sumJa": "海口に4泊してゆとりを持って巡る4泊5日の観光です。2日目は鐘楼、騎楼老街、海南省博物館、五公祠、南北広益市場へ。3日目は海口地質公園、海南熱帯野生動植物園、HCC海岸夜景まで足を延ばします。4日目は終日フリー。最終日は万緑園を散策し、しゃぶしゃぶの昼食後に15時30分の海南航空で仁川へ。ショッピングなし・オプションなし・チップなし（3無）の商品で、ヒルトン ハンプトン バイ、トンパイ、プルマン、ウェスティンからホテルを選べます。販売価格はホテル別の記入欄へ別途記入／お問い合わせ。",
+ "sumRu": "Экскурсионный тур на 5 дней и 4 ночи с четырьмя ночами в Хаоукоу. Второй день: Башня-колокол, улица Цилоу, музей Хайнаня, храм Угунци и рынок Наньбэй Гуанъи; третий — геопарк Хаоукоу, тропический зоопарк и ночная набережная HCC. Четвёртый день полностью свободен, в последний — парк Ваньлюй, обед шуабу-шуабу и рейс Hainan Airlines в 15:30. Тур «без шопинга, доп. опций и чаевых» (3-NO): выбирайте Hampton by Hilton, Tongpai, Pullman или The Westin; цена продажи вписывается отдельно по отелю / по запросу."
 }
 ];

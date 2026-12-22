@@ -17,7 +17,7 @@
    ========================================================================== */
 (function () {
   'use strict';
-  if (window.MMDetail && window.MMDetail.v === '20261218e') return;
+  if (window.MMDetail && window.MMDetail.v === '20261223a') return;
 
   /* ---- 13개 국어 라벨 ---------------------------------------------------- */
   var KO = 'ko', EN = 'en';
@@ -818,6 +818,21 @@
       '<small>' + (ko ? '이 상품의 일정 동선만 바로 · 관광지·숙소·공항 핀 · 구간 거리' : 'This product’s route only · pins, distances') + '</small></span>' +
       '<span class="mdt-mcg" aria-hidden="true">→</span></a>';
   }
+  /* 📱 모바일 일정표 열기 — 해구 3종 전용 (2026-12-23) · /itineraries/haikou-*.html (금액 0건 · 판매가 빈 칸 · 노노노 강조) */
+  var ITIN = {
+    'MTA-OB-HAK23E': { u: '/itineraries/haikou-2n3d.html', n: '노쇼핑·노옵션·노강요(노노노)' },
+    'MTA-OB-HAK34': { u: '/itineraries/haikou-3n4d.html', n: '노쇼핑·노옵션·노팁(노노노)' },
+    'MTA-OB-HAK45T': { u: '/itineraries/haikou-4n5d.html', n: '노쇼핑·노옵션·노팁(노노노)' }
+  };
+  function itinCta(p, lang) {
+    var it = p && ITIN[p.code]; if (!it) return '';
+    var ko = lang === 'ko';
+    return '<a class="mdt-mapcta mdt-itin" href="' + it.u + '" target="_blank" rel="noopener">' +
+      '<span class="mdt-mci" aria-hidden="true">📱</span>' +
+      '<span class="mdt-mct"><b>' + (ko ? '모바일 일정표 열기' : 'Open mobile itinerary') + '</b>' +
+      '<small>' + (ko ? '일정 · 호텔별 판매가 빈 칸 · 포함·불포함 — ' + it.n : 'Itinerary · hotel selling price field · included & excluded — no shopping, no options, no tipping') + '</small></span>' +
+      '<span class="mdt-mcg" aria-hidden="true">→</span></a>';
+  }
   document.addEventListener('click', function (e) {
     var a = e.target && e.target.closest ? e.target.closest('.mdt-mapcta') : null;
     if (!a) return;
@@ -854,6 +869,7 @@
       '<div class="mdt-pane" data-mdt-pane="meal" role="tabpanel">' + paneMeal(m, lang) + '</div>' +
       '<div class="mdt-pane" data-mdt-pane="info" role="tabpanel">' + paneInfo(m, p, lang) + '</div>' +
       mapCta(p, lang) +
+      itinCta(p, lang) +
       '</div>';
   }
 
@@ -936,7 +952,7 @@
 
     var price = Number(p.price) > 0
       ? Number(p.price).toLocaleString('ko-KR') + (lang === 'ko' ? '원~' : ' KRW~')
-      : L('priceTbd', lang);
+      : ((p.saleNote) ? ((lang === 'ko' || !p.saleNoteEn) ? p.saleNote : p.saleNoteEn) : L('priceTbd', lang));
 
     return '<!DOCTYPE html><html lang="' + esc(lang) + '"><head><meta charset="utf-8">' +
       '<meta name="viewport" content="width=device-width,initial-scale=1"><title>' + esc(name) + ' · MAN TO MAN</title>' +
@@ -952,6 +968,6 @@
   }
 
   window.MMDetail = {
-    v: '20261218e', build: build, html: html, printDoc: printDoc, L: L, esc: esc
+    v: '20261223a', build: build, html: html, printDoc: printDoc, L: L, esc: esc
   };
 })();

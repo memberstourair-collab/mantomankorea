@@ -55134,5 +55134,210 @@ window.MM_DT = {
       "en": "Cabin grade and location are assigned by the cruise line and confirmed before departure; the ship or cabin may be changed to an equivalent category."
     }
   }
-  /* <MM_DT_CRUISE_END> */
+  /* <MM_DT_CRUISE_END> */,
+  /* ======================================================================
+     2026-12-23 해구 3종 (노쇼핑·노옵션·노팁(노노노) · 판매가 별도 기입/문의 · 금액 0건)
+     ====================================================================== */
+  'MTA-OB-HAK23E': {
+    hotelGrade: { ko: '4성·5성 선택', en: '4-star or 5-star (your choice)' },
+    flight: [
+      { no: 'HU450', dep: '21:20', arr: '01:00 (+1)', from: { ko: '인천', en: 'Incheon' }, to: { ko: '하이커우', en: 'Haikou' }, days: { ko: '출발일 별도 문의', en: 'Departure dates on inquiry' } },
+      { no: 'HU449', dep: '15:30', arr: '20:15', from: { ko: '하이커우', en: 'Haikou' }, to: { ko: '인천', en: 'Incheon' }, days: { ko: '출발일 별도 문의', en: 'Departure dates on inquiry' } }
+    ],
+    points: [
+      { ko: '노쇼핑 · 노옵션 · 노강요 (3無 노노노)', en: 'No shopping · No options · No pressure (3-NO)' },
+      { ko: '해남항공 HU450 / HU449 직항', en: 'Hainan Airlines HU450 / HU449 nonstop' },
+      { ko: '4성·5성 호텔 선택 — 힐톤 햄프턴 바이 · 퉁파이 · 풀만 · 웨스틴', en: 'Choose 4 or 5-star: Hampton by Hilton, Tongpai, Pullman or The Westin' },
+      { ko: '2박 3일 자유일정 · 조식 포함', en: '2 nights and 3 days at leisure, breakfast included' },
+      { ko: '판매가 별도 기입 / 문의', en: 'Selling price: fill in separately / inquire' }
+    ],
+    days: [
+      { n: 1, title: { ko: '인천 → 하이커우', en: 'Incheon → Haikou' },
+        blocks: [
+          { t: '21:20', text: { ko: '해남항공 HU450 인천 출발', en: 'Hainan Airlines HU450 departs Incheon' } },
+          { t: '01:00 (+1)', text: { ko: '하이커우 메이란공항 도착', en: 'Land at Haikou Meilan' } },
+          { t: '도착 후', text: { ko: '공항 미팅(선택) · 호텔 이동 약 35분', en: 'Airport meeting (optional) · hotel transfer about 35 min' } },
+          { t: '체크인', text: { ko: '호텔 투숙 및 휴식', en: 'Hotel check-in and rest' } }
+        ],
+        meals: { b: '', l: '', d: '' },
+        stay: { name: { ko: '선택 호텔 (힐톤 햄프턴 바이 · 퉁파이 · 풀만 · 웨스틴)', en: 'Chosen hotel (Hampton by Hilton · Tongpai · Pullman · The Westin)' }, grade: '4·5성', area: { ko: '하이커우 시내', en: 'Haikou city' } } },
+      { n: 2, free: true, title: { ko: '해구 자유일정', en: 'Haikou at leisure' },
+        blocks: [
+          { t: '오전', text: { ko: '호텔 조식', en: 'Hotel breakfast' } },
+          { t: '전일', text: { ko: '자유일정 — 추천: 종루 · 기루 옛거리 · 완뤼위안 · 해구 구시가지 산책', en: 'Free day — suggested: Bell Tower, Qilou Old Street, Evergreen Park, Haikou old town' } },
+          { t: '선택', text: { ko: '선택 관광 안내 — 현지 가이드 또는 호텔 프런트에 문의 (비용 별도)', en: 'Optional tours — ask the local guide or hotel front desk (own cost)' } },
+          { t: '저녁', text: { ko: '호텔 투숙 및 휴식', en: 'Hotel night and rest' } }
+        ],
+        meals: { b: { ko: '호텔식', en: 'Hotel' }, l: '', d: '' },
+        stay: { name: { ko: '선택 호텔 (힐톤 햄프턴 바이 · 퉁파이 · 풀만 · 웨스틴)', en: 'Chosen hotel (Hampton by Hilton · Tongpai · Pullman · The Westin)' }, grade: '4·5성' } },
+      { n: 3, title: { ko: '하이커우 → 인천', en: 'Haikou → Incheon' },
+        blocks: [
+          { t: '오전', text: { ko: '호텔 조식 · 자유시간 및 체크아웃', en: 'Hotel breakfast · free time and check-out' } },
+          { t: '약 35분', text: { ko: '해구공항으로 이동', en: 'Transfer to Haikou airport' } },
+          { t: '15:30', text: { ko: '해남항공 HU449 하이커우 출발', en: 'Hainan Airlines HU449 departs Haikou' } },
+          { t: '20:15', text: { ko: '인천 국제공항 도착', en: 'Arrive Incheon' } }
+        ],
+        meals: { b: { ko: '호텔식', en: 'Hotel' }, l: '', d: '' } }
+    ],
+    hotels: [
+      { name: { ko: '힐톤 햄프턴 바이', en: 'Hampton by Hilton' }, grade: '4성', room: { ko: '2인 1실', en: 'Twin sharing' }, amen: [{ ko: '조식', en: 'Breakfast' }], nights: 2, note: { ko: '판매가 별도 기입 / 문의 · 구정 2/5~12 할증', en: 'Selling price: fill in separately / inquire · Lunar New Year surcharge 2/5–12' } },
+      { name: { ko: '퉁파이 호텔', en: 'Tongpai Hotel' }, grade: '4성', room: { ko: '2인 1실', en: 'Twin sharing' }, amen: [{ ko: '조식', en: 'Breakfast' }], nights: 2, note: { ko: '판매가 별도 기입 / 문의 · 구정 기간 동일', en: 'Selling price: fill in separately / inquire · same rate over Lunar New Year' } },
+      { name: { ko: '풀만 호텔', en: 'Pullman Hotel' }, grade: '5성', room: { ko: '2인 1실', en: 'Twin sharing' }, amen: [{ ko: '조식', en: 'Breakfast' }], nights: 2, note: { ko: '판매가 별도 기입 / 문의 · 구정 2/5~12 할증', en: 'Selling price: fill in separately / inquire · Lunar New Year surcharge 2/5–12' } },
+      { name: { ko: '웨스틴 호텔', en: 'The Westin' }, grade: '5성', room: { ko: '2인 1실', en: 'Twin sharing' }, amen: [{ ko: '조식', en: 'Breakfast' }], nights: 2, note: { ko: '판매가 별도 기입 / 문의 · 구정 2/5~13 할증', en: 'Selling price: fill in separately / inquire · Lunar New Year surcharge 2/5–13' } }
+    ],
+    notes: [
+      { ko: '노쇼핑 · 노옵션 · 노강요 (3無 노노노) — 쇼핑 없음 · 선택 관광 없음 · 강매 없음', en: 'No shopping · No options · No pressure (3-NO)' },
+      { ko: '판매가는 호텔별 판매가 칸에 별도 기입 / 문의입니다.', en: 'The selling price is entered separately per hotel / on inquiry.' },
+      { ko: '구정(춘절) 기간 — 힐톤 햄프턴 바이·풀만 2월 5일~12일 / 웨스틴 2월 5일~13일 할증, 퉁파이는 기간 중에도 동일', en: 'Lunar New Year — surcharge at Hampton by Hilton and Pullman 5–12 Feb, The Westin 5–13 Feb; Tongpai unchanged' },
+      { ko: '출발일과 항공 운임은 별도 문의입니다.', en: 'Departure dates and air fare are on inquiry.' }
+    ]
+  },
+  'MTA-OB-HAK34': {
+    hotelGrade: { ko: '4성·5성 선택', en: '4-star or 5-star (your choice)' },
+    flight: [
+      { no: 'HU450', dep: '21:20', arr: '01:00 (+1)', from: { ko: '인천', en: 'Incheon' }, to: { ko: '하이커우', en: 'Haikou' }, days: { ko: '출발일 별도 문의', en: 'Departure dates on inquiry' } },
+      { no: 'HU449', dep: '15:30', arr: '20:15', from: { ko: '하이커우', en: 'Haikou' }, to: { ko: '인천', en: 'Incheon' }, days: { ko: '출발일 별도 문의', en: 'Departure dates on inquiry' } }
+    ],
+    points: [
+      { ko: '노쇼핑 · 노옵션 · 노팁 (3無 노노노)', en: 'No shopping · No options · No tipping (3-NO)' },
+      { ko: '해남항공 HU450 / HU449 직항', en: 'Hainan Airlines HU450 / HU449 nonstop' },
+      { ko: '종루 · 기루 옛거리 · 해남도박물관 · 오공사 · 완뤼위안', en: 'Bell Tower, Qilou Old Street, Hainan Museum, Wugong Ci, Evergreen Park' },
+      { ko: '3일차 전일 자유일정', en: 'A full free day on day 3' },
+      { ko: '판매가 별도 기입 / 문의', en: 'Selling price: fill in separately / inquire' }
+    ],
+    days: [
+      { n: 1, title: { ko: '인천 → 하이커우', en: 'Incheon → Haikou' },
+        blocks: [
+          { t: '21:20', text: { ko: '해남항공 HU450 인천 출발', en: 'Hainan Airlines HU450 departs Incheon' } },
+          { t: '01:00 (+1)', text: { ko: '하이커우 메이란공항 도착', en: 'Land at Haikou Meilan' } },
+          { t: '약 35분', text: { ko: '호텔 이동', en: 'Transfer to the hotel' } },
+          { t: '체크인', text: { ko: '호텔 투숙 및 휴식 (첫날 식사 불포함)', en: 'Hotel check-in and rest (no meals on day 1)' } }
+        ],
+        meals: { b: '', l: '', d: '' },
+        stay: { name: { ko: '선택 호텔 (4성·5성)', en: 'Chosen hotel (4 or 5-star)' }, grade: '4·5성', area: { ko: '하이커우 시내', en: 'Haikou city' } } },
+      { n: 2, title: { ko: '해구 관광', en: 'Haikou sightseeing' },
+        blocks: [
+          { t: '조식 후', text: { ko: '호텔 조식', en: 'Hotel breakfast' } },
+          { t: '오전', text: { ko: '종루(钟楼) — 해구 구시가지의 상징적인 시계탑', en: 'Bell Tower — the iconic clock tower of old Haikou' } },
+          { t: '', text: { ko: '기루(骑楼) 옛거리 — 남양풍 아케이드 건축이 이어지는 옛 거리', en: 'Qilou Old Street — arcade architecture of the Nanyang style' } },
+          { t: '', text: { ko: '해남도박물관 — 하이난의 역사와 문화를 보여 주는 박물관', en: 'Hainan Museum — the history and culture of Hainan' } },
+          { t: '중식', text: { ko: '중식 — 현지식', en: 'Lunch — local dishes' } },
+          { t: '오후', text: { ko: '오공사(五公祠) — 당·송 시대 오공을 기리는 사당', en: 'Wugong Ci shrine — honouring five exiled officials of the Tang and Song' } },
+          { t: '', text: { ko: '남북광일시장 관광 — 해구 최대 규모의 재래시장', en: 'Nanbei Guangyi Market — Haikou’s largest traditional market' } },
+          { t: '석식', text: { ko: '석식 — 동북요리(꿔바로우)', en: 'Dinner — northeastern style (guobaorou)' } },
+          { t: '저녁', text: { ko: '호텔 투숙 및 휴식', en: 'Hotel night and rest' } }
+        ],
+        meals: { b: { ko: '호텔식', en: 'Hotel' }, l: { ko: '현지식', en: 'Local' }, d: { ko: '동북요리(꿔바로우)', en: 'Northeastern (guobaorou)' } },
+        stay: { name: { ko: '선택 호텔 (4성·5성)', en: 'Chosen hotel (4 or 5-star)' }, grade: '4·5성' } },
+      { n: 3, free: true, title: { ko: '해구 자유일정', en: 'Haikou at leisure' },
+        blocks: [
+          { t: '조식 후', text: { ko: '호텔 조식 · 전일 자유일정', en: 'Hotel breakfast · a full free day' } },
+          { t: '저녁', text: { ko: '호텔 투숙 및 휴식', en: 'Hotel night and rest' } }
+        ],
+        meals: { b: { ko: '호텔식', en: 'Hotel' }, l: '', d: '' },
+        stay: { name: { ko: '선택 호텔 (4성·5성)', en: 'Chosen hotel (4 or 5-star)' }, grade: '4·5성' } },
+      { n: 4, title: { ko: '하이커우 → 인천', en: 'Haikou → Incheon' },
+        blocks: [
+          { t: '조식 후', text: { ko: '호텔 조식', en: 'Hotel breakfast' } },
+          { t: '오전', text: { ko: '완뤼위안(万绿园) 공원 관광 — 해구 시내의 대표 해안 공원', en: 'Evergreen Park — Haikou’s signature waterfront park' } },
+          { t: '중식', text: { ko: '중식 — 샤브샤브', en: 'Lunch — shabu-shabu' } },
+          { t: '중식 후', text: { ko: '공항 이동', en: 'Transfer to the airport' } },
+          { t: '15:30', text: { ko: '해남항공 HU449 하이커우 출발', en: 'Hainan Airlines HU449 departs Haikou' } },
+          { t: '20:15', text: { ko: '인천 국제공항 도착', en: 'Arrive Incheon' } }
+        ],
+        meals: { b: { ko: '호텔식', en: 'Hotel' }, l: { ko: '샤브샤브', en: 'Shabu-shabu' }, d: '' } }
+    ],
+    hotels: [
+      { name: { ko: '힐톤 햄프턴 바이', en: 'Hampton by Hilton' }, grade: '4성', room: { ko: '2인 1실', en: 'Twin sharing' }, amen: [{ ko: '조식', en: 'Breakfast' }], nights: 3, note: { ko: '판매가 별도 기입 / 문의 · 구정 2/5~12 할증', en: 'Selling price: fill in separately / inquire · Lunar New Year surcharge 2/5–12' } },
+      { name: { ko: '퉁파이 호텔', en: 'Tongpai Hotel' }, grade: '4성', room: { ko: '2인 1실', en: 'Twin sharing' }, amen: [{ ko: '조식', en: 'Breakfast' }], nights: 3, note: { ko: '판매가 별도 기입 / 문의 · 구정 기간 동일', en: 'Selling price: fill in separately / inquire · same rate over Lunar New Year' } },
+      { name: { ko: '풀만 호텔', en: 'Pullman Hotel' }, grade: '5성', room: { ko: '2인 1실', en: 'Twin sharing' }, amen: [{ ko: '조식', en: 'Breakfast' }], nights: 3, note: { ko: '판매가 별도 기입 / 문의 · 구정 2/5~12 할증', en: 'Selling price: fill in separately / inquire · Lunar New Year surcharge 2/5–12' } },
+      { name: { ko: '웨스틴 호텔', en: 'The Westin' }, grade: '5성', room: { ko: '2인 1실', en: 'Twin sharing' }, amen: [{ ko: '조식', en: 'Breakfast' }], nights: 3, note: { ko: '판매가 별도 기입 / 문의 · 구정 2/5~13 할증', en: 'Selling price: fill in separately / inquire · Lunar New Year surcharge 2/5–13' } }
+    ],
+    notes: [
+      { ko: '노쇼핑 · 노옵션 · 노팁 (3無 노노노) — 쇼핑 없음 · 선택 관광 강요 없음 · 기사·가이드 팁 포함', en: 'No shopping · No options · No tipping (3-NO)' },
+      { ko: '판매가는 호텔별 판매가 칸에 별도 기입 / 문의입니다.', en: 'The selling price is entered separately per hotel / on inquiry.' },
+      { ko: '구정(춘절) 기간 — 힐톤 햄프턴 바이·풀만 2월 5일~12일 / 웨스틴 2월 5일~13일 할증, 퉁파이는 기간 중에도 동일', en: 'Lunar New Year — surcharge at Hampton by Hilton and Pullman 5–12 Feb, The Westin 5–13 Feb; Tongpai unchanged' },
+      { ko: '출발일과 항공 운임은 별도 문의입니다.', en: 'Departure dates and air fare are on inquiry.' }
+    ]
+  },
+  'MTA-OB-HAK45T': {
+    hotelGrade: { ko: '4성·5성 선택', en: '4-star or 5-star (your choice)' },
+    flight: [
+      { no: 'HU450', dep: '21:20', arr: '01:00 (+1)', from: { ko: '인천', en: 'Incheon' }, to: { ko: '하이커우', en: 'Haikou' }, days: { ko: '출발일 별도 문의', en: 'Departure dates on inquiry' } },
+      { no: 'HU449', dep: '15:30', arr: '20:15', from: { ko: '하이커우', en: 'Haikou' }, to: { ko: '인천', en: 'Incheon' }, days: { ko: '출발일 별도 문의', en: 'Departure dates on inquiry' } }
+    ],
+    points: [
+      { ko: '노쇼핑 · 노옵션 · 노팁 (3無 노노노)', en: 'No shopping · No options · No tipping (3-NO)' },
+      { ko: '해남항공 HU450 / HU449 직항', en: 'Hainan Airlines HU450 / HU449 nonstop' },
+      { ko: '해구지질공원 · 하이난 열대야생동식물원 · HCC 해안야경', en: 'Haikou Geopark, Hainan Tropical Wildlife Park, HCC coastal night view' },
+      { ko: '4일차 전일 자유일정', en: 'A full free day on day 4' },
+      { ko: '판매가 별도 기입 / 문의', en: 'Selling price: fill in separately / inquire' }
+    ],
+    days: [
+      { n: 1, title: { ko: '인천 → 하이커우', en: 'Incheon → Haikou' },
+        blocks: [
+          { t: '21:20', text: { ko: '해남항공 HU450 인천 출발', en: 'Hainan Airlines HU450 departs Incheon' } },
+          { t: '01:00 (+1)', text: { ko: '하이커우 메이란공항 도착', en: 'Land at Haikou Meilan' } },
+          { t: '약 35분', text: { ko: '호텔 이동', en: 'Transfer to the hotel' } },
+          { t: '체크인', text: { ko: '호텔 투숙 및 휴식 (첫날 식사 불포함)', en: 'Hotel check-in and rest (no meals on day 1)' } }
+        ],
+        meals: { b: '', l: '', d: '' },
+        stay: { name: { ko: '선택 호텔 (4성·5성)', en: 'Chosen hotel (4 or 5-star)' }, grade: '4·5성', area: { ko: '하이커우 시내', en: 'Haikou city' } } },
+      { n: 2, title: { ko: '해구 관광', en: 'Haikou sightseeing' },
+        blocks: [
+          { t: '조식 후', text: { ko: '호텔 조식', en: 'Hotel breakfast' } },
+          { t: '오전', text: { ko: '종루(钟楼) — 해구 구시가지의 상징적인 시계탑', en: 'Bell Tower — the iconic clock tower of old Haikou' } },
+          { t: '', text: { ko: '기루(骑楼) 옛거리 — 남양풍 아케이드 건축이 이어지는 옛 거리', en: 'Qilou Old Street — arcade architecture of the Nanyang style' } },
+          { t: '', text: { ko: '해남도박물관 — 하이난의 역사와 문화를 보여 주는 박물관', en: 'Hainan Museum — the history and culture of Hainan' } },
+          { t: '중식', text: { ko: '중식 — 현지식', en: 'Lunch — local dishes' } },
+          { t: '오후', text: { ko: '오공사(五公祠) — 당·송 시대 오공을 기리는 사당', en: 'Wugong Ci shrine — honouring five exiled officials of the Tang and Song' } },
+          { t: '', text: { ko: '남북광일시장 관광 — 해구 최대 규모의 재래시장', en: 'Nanbei Guangyi Market — Haikou’s largest traditional market' } },
+          { t: '석식', text: { ko: '석식 — 동북요리(꿔바로우)', en: 'Dinner — northeastern style (guobaorou)' } },
+          { t: '저녁', text: { ko: '호텔 투숙 및 휴식', en: 'Hotel night and rest' } }
+        ],
+        meals: { b: { ko: '호텔식', en: 'Hotel' }, l: { ko: '현지식', en: 'Local' }, d: { ko: '동북요리(꿔바로우)', en: 'Northeastern (guobaorou)' } },
+        stay: { name: { ko: '선택 호텔 (4성·5성)', en: 'Chosen hotel (4 or 5-star)' }, grade: '4·5성' } },
+      { n: 3, title: { ko: '해구 관광', en: 'Haikou sightseeing' },
+        blocks: [
+          { t: '조식 후', text: { ko: '호텔 조식', en: 'Hotel breakfast' } },
+          { t: '오전', text: { ko: '해구지질공원 — 세계 유네스코 지정 분화구', en: 'Haikou Geopark — UNESCO-listed volcanic crater' } },
+          { t: '중식', text: { ko: '중식 — 현지식', en: 'Lunch — local dishes' } },
+          { t: '오후', text: { ko: '하이난 열대야생동식물원 — 판다 관람', en: 'Hainan Tropical Wildlife Park — panda viewing' } },
+          { t: '저녁', text: { ko: 'HCC 해안야경 — 차창 관광', en: 'HCC coastal night view — from the car' } },
+          { t: '석식', text: { ko: '석식 — 양꼬치', en: 'Dinner — lamb skewers' } },
+          { t: '저녁', text: { ko: '호텔 투숙 및 휴식', en: 'Hotel night and rest' } }
+        ],
+        meals: { b: { ko: '호텔식', en: 'Hotel' }, l: { ko: '현지식', en: 'Local' }, d: { ko: '양꼬치', en: 'Lamb skewers' } },
+        stay: { name: { ko: '선택 호텔 (4성·5성)', en: 'Chosen hotel (4 or 5-star)' }, grade: '4·5성' } },
+      { n: 4, free: true, title: { ko: '해구 자유일정', en: 'Haikou at leisure' },
+        blocks: [
+          { t: '조식 후', text: { ko: '호텔 조식 · 전일 자유일정', en: 'Hotel breakfast · a full free day' } },
+          { t: '저녁', text: { ko: '호텔 투숙 및 휴식', en: 'Hotel night and rest' } }
+        ],
+        meals: { b: { ko: '호텔식', en: 'Hotel' }, l: '', d: '' },
+        stay: { name: { ko: '선택 호텔 (4성·5성)', en: 'Chosen hotel (4 or 5-star)' }, grade: '4·5성' } },
+      { n: 5, title: { ko: '하이커우 → 인천', en: 'Haikou → Incheon' },
+        blocks: [
+          { t: '조식 후', text: { ko: '호텔 조식', en: 'Hotel breakfast' } },
+          { t: '오전', text: { ko: '완뤼위안(万绿园) 공원 관광 — 해구 시내의 대표 해안 공원', en: 'Evergreen Park — Haikou’s signature waterfront park' } },
+          { t: '중식', text: { ko: '중식 — 샤브샤브', en: 'Lunch — shabu-shabu' } },
+          { t: '중식 후', text: { ko: '공항 이동', en: 'Transfer to the airport' } },
+          { t: '15:30', text: { ko: '해남항공 HU449 하이커우 출발', en: 'Hainan Airlines HU449 departs Haikou' } },
+          { t: '20:15', text: { ko: '인천 국제공항 도착', en: 'Arrive Incheon' } }
+        ],
+        meals: { b: { ko: '호텔식', en: 'Hotel' }, l: { ko: '샤브샤브', en: 'Shabu-shabu' }, d: '' } }
+    ],
+    hotels: [
+      { name: { ko: '힐톤 햄프턴 바이', en: 'Hampton by Hilton' }, grade: '4성', room: { ko: '2인 1실', en: 'Twin sharing' }, amen: [{ ko: '조식', en: 'Breakfast' }], nights: 4, note: { ko: '판매가 별도 기입 / 문의 · 구정 2/5~12 할증', en: 'Selling price: fill in separately / inquire · Lunar New Year surcharge 2/5–12' } },
+      { name: { ko: '퉁파이 호텔', en: 'Tongpai Hotel' }, grade: '4성', room: { ko: '2인 1실', en: 'Twin sharing' }, amen: [{ ko: '조식', en: 'Breakfast' }], nights: 4, note: { ko: '판매가 별도 기입 / 문의 · 구정 기간 동일', en: 'Selling price: fill in separately / inquire · same rate over Lunar New Year' } },
+      { name: { ko: '풀만 호텔', en: 'Pullman Hotel' }, grade: '5성', room: { ko: '2인 1실', en: 'Twin sharing' }, amen: [{ ko: '조식', en: 'Breakfast' }], nights: 4, note: { ko: '판매가 별도 기입 / 문의 · 구정 2/5~12 할증', en: 'Selling price: fill in separately / inquire · Lunar New Year surcharge 2/5–12' } },
+      { name: { ko: '웨스틴 호텔', en: 'The Westin' }, grade: '5성', room: { ko: '2인 1실', en: 'Twin sharing' }, amen: [{ ko: '조식', en: 'Breakfast' }], nights: 4, note: { ko: '판매가 별도 기입 / 문의 · 구정 2/5~13 할증', en: 'Selling price: fill in separately / inquire · Lunar New Year surcharge 2/5–13' } }
+    ],
+    notes: [
+      { ko: '노쇼핑 · 노옵션 · 노팁 (3無 노노노) — 쇼핑 없음 · 선택 관광 강요 없음 · 기사·가이드 팁 포함', en: 'No shopping · No options · No tipping (3-NO)' },
+      { ko: '판매가는 호텔별 판매가 칸에 별도 기입 / 문의입니다.', en: 'The selling price is entered separately per hotel / on inquiry.' },
+      { ko: '구정(춘절) 기간 — 힐톤 햄프턴 바이·풀만 2월 5일~12일 / 웨스틴 2월 5일~13일 할증, 퉁파이는 기간 중에도 동일', en: 'Lunar New Year — surcharge at Hampton by Hilton and Pullman 5–12 Feb, The Westin 5–13 Feb; Tongpai unchanged' },
+      { ko: '출발일과 항공 운임은 별도 문의입니다.', en: 'Departure dates and air fare are on inquiry.' }
+    ]
+  }
 };

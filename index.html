@@ -2585,10 +2585,10 @@ html.mm-sheet-open #mbkFab,html.mm-sheet-open .genie-fab,html.mm-sheet-open .pt-
 }
 </style>
 
-<script src="mta-taxonomy.js?v=20261222a"></script>
+<script src="mta-taxonomy.js?v=20261223a"></script>
 <script src="mm-markets.js?v=20261210c"></script>
 <script src="mm-africa.js?v=20261210a"></script>
-<script src="mm-china.js?v=20261222a"></script>
+<script src="mm-china.js?v=20261223a"></script>
 <script src="mm-inbound.js?v=20261215d"></script>
 <script src="mm-world.js?v=20261215d"></script>
 <script src="grand-tours.js?v=20261218d"></script>
@@ -2596,8 +2596,8 @@ html.mm-sheet-open #mbkFab,html.mm-sheet-open .genie-fab,html.mm-sheet-open .pt-
 <script src="mm-guizhou.js?v=20261215d"></script>
 <!-- ⛳ 골프 · 🏌️ 파크골프 채널 데이터 (2026-12-21) — MM_GOLF_DATA · 신규 해외 골프 6종(MM_GF) · 🏌️ 파크골프 데모 10종(MM_PG) -->
 <script src="mm-golf-data.js?v=20261221a"></script>
-<script src="mm-detail-data.js?v=20261222a"></script>
-<script src="mm-detail.js?v=20261221a"></script>
+<script src="mm-detail-data.js?v=20261223a"></script>
+<script src="mm-detail.js?v=20261223a"></script>
 <!-- ✨ Korea Pass · World Pass — 상단 대시보드 (2026-12-16) -->
 <script>window.PP_SITE = 'mm';</script>
 <script src="mm-pass-data.js?v=20261216a"></script>
@@ -2632,6 +2632,10 @@ html.mm-sheet-open #mbkFab,html.mm-sheet-open .genie-fab,html.mm-sheet-open .pt-
 .mdt-mapcta b{display:block;font-size:12.5px;font-weight:900;letter-spacing:-.01em;color:var(--teal-deep);line-height:1.3}
 .mdt-mapcta small{display:block;font-size:10.5px;font-weight:700;color:var(--muted);line-height:1.35}
 .mdt-mapcta .mdt-mcg{flex:none;font-size:15px;font-weight:800;color:var(--teal)}
+.mdt-mapcta.mdt-itin{border-color:#e0c27a;background:linear-gradient(135deg,#FFF6E0 0%,#FFFFFF 70%);color:#5a4310}
+.mdt-mapcta.mdt-itin .mdt-mci{background:#FBEFD2}
+.mdt-mapcta.mdt-itin b{color:#3f3014}
+.mdt-mapcta.mdt-itin .mdt-mcg{color:#9c772c}
 .mdt-pane{display:none}
 .mdt-pane.on{display:block;animation:mdtfade .18s ease-out}
 @keyframes mdtfade{from{opacity:.55;transform:translateY(3px)}to{opacity:1;transform:none}}
@@ -3073,6 +3077,8 @@ function mkBlock(p) {
 }
 function priceTbdText() { return mmDict('가격 미정 · 파트너 입력 예정'); }
 function priceTbdShort() { return mmDict('가격 미정'); }
+/* 💰 2026-12-23 해구 3종 — 금액 0건 · 판매가 별도 기입 / 문의 (상품 saleNote · saleNoteEn) */
+function saleNoteText(p) { return (p && p.saleNote) ? ((lang === 'ko' || !p.saleNoteEn) ? p.saleNote : p.saleNoteEn) : ''; }
 function quoteAfterText() { return mmDict('견적 후 안내'); }
 function regionLabel(r) {
   for (var i = 0; i < REGIONS.length; i++) if (REGIONS[i][0] === r) return lang === 'en' ? (REGIONS[i][2] || REGIONS[i][1]) : REGIONS[i][1];
@@ -3685,7 +3691,7 @@ function ovRoomSec(p) {
             : 'Solo travellers share a twin room with a same-gender traveller; a single room with supplement is arranged otherwise.')
       : (ko ? '1인 여행은 1인실(싱글차지)로 안내합니다. 룸조인은 운영하지 않습니다.'
             : 'Single occupancy with supplement; room share is not offered.')) + '</p>' +
-    (Number(p.price) > 0 ? '' : '<p class="ov-note">' + (ko ? '객실별 요금은 파트너 입력 예정입니다.' : 'Room rates will be entered by the partner.') + '</p>') +
+    (Number(p.price) > 0 ? '' : '<p class="ov-note">' + (saleNoteText(p) ? (ko ? '판매가는 별도 기입 / 문의입니다.' : 'The selling price is entered separately / on inquiry.') : (ko ? '객실별 요금은 파트너 입력 예정입니다.' : 'Room rates will be entered by the partner.')) + '</p>') +
     '</div>';
 }
 function ovMeetSec(p) {
@@ -3807,7 +3813,9 @@ function cardHTML(p) {
       ? '<small>' + t('from') + '</small><b>' + money(p.price) + '</b><small>원~</small>'
       : (p.code === 'MTA-AF-VIP'
         ? '<b style="font-size:13px">' + (lang === 'en' ? 'Tailor-made quote' : '맞춤 견적') + '</b>'
-        : '<b class="price-tbd" style="font-size:11.5px;color:var(--muted);font-weight:700;line-height:1.35">' + priceTbdText() + '</b>')) + '</div>' +
+        : (saleNoteText(p)
+          ? '<b class="price-tbd" style="font-size:11.5px;color:#0c7c7b;font-weight:900;line-height:1.35">' + esc(saleNoteText(p)) + '</b>'
+          : '<b class="price-tbd" style="font-size:11.5px;color:var(--muted);font-weight:700;line-height:1.35">' + priceTbdText() + '</b>'))) + '</div>' +
     (isDomestic(p) ? '' : '<div class="cta cta-cust" data-act="custom" data-code="' + esc(p.code) + '">이대로 맞춤 견적받기</div>') +
     '<div class="cta" data-act="book" data-code="' + esc(p.code) + '">' + t('book') + '</div>' +
     '</div></article>';
@@ -4084,7 +4092,9 @@ function openProduct(code) {
       ? '<b>' + money(p.price) + '</b> <small style="display:inline">원</small><small>' + t('from') + '</small>'
       : (p.code === 'MTA-AF-VIP'
         ? '<b style="font-size:14px">' + (lang === 'en' ? 'Tailor-made quote' : '맞춤 견적') + '</b><small>' + (lang === 'en' ? 'quoted to your plan' : '일정에 맞춰 견적') + '</small>'
-        : '<b class="price-tbd" style="font-size:12.5px;color:var(--muted);font-weight:700;line-height:1.4">' + priceTbdText() + '</b><small>' + (lang === 'en' ? 'partner will set the rate' : '파트너 요금 입력 전') + '</small>')) + '</div>' +
+        : (saleNoteText(p)
+          ? '<b class="price-tbd" style="font-size:13px;color:#0c7c7b;font-weight:900;line-height:1.4">' + esc(saleNoteText(p)) + '</b><small>' + (lang === 'en' ? 'price on inquiry' : '담당자 안내') + '</small>'
+          : '<b class="price-tbd" style="font-size:12.5px;color:var(--muted);font-weight:700;line-height:1.4">' + priceTbdText() + '</b><small>' + (lang === 'en' ? 'partner will set the rate' : '파트너 요금 입력 전') + '</small>'))) + '</div>' +
     '<button class="btn btn-primary" data-act="book" data-code="' + esc(p.code) + '">' + t('book') + '</button></div>' +
     (isDomestic(p) ? '' : '<div class="cq-cta"><button class="btn btn-light btn-full" data-act="custom" data-code="' + esc(p.code) + '">이대로 맞춤 견적받기</button>' +
       '<p class="note" style="margin-top:6px">상품명·지역·기본 조건이 그대로 채워집니다. 필요한 것만 바꿔 견적을 받아 보세요.</p></div>') +
@@ -5555,7 +5565,7 @@ function gaiRecCard(p) {
   var nm = pName(p);
   var rg = '';
   try { if (window.MTA_TAX) rg = [MTA_TAX.groupLabel(MTA_TAX.groupOf(p), gaiLang()), MTA_TAX.subLabelOf(p, gaiLang())].filter(Boolean).join(' · '); } catch (e) { }
-  var price = Number(p.price) > 0 ? money(p.price) + '원~' : priceTbdShort();
+  var price = Number(p.price) > 0 ? money(p.price) + '원~' : (saleNoteText(p) || priceTbdShort());
   var ph = esc(p.photo || 'images/outbound-danang.webp');
   return '<div class="gai-rec">' +
     '<img class="gai-rec-th" src="' + ph + '" alt="" loading="lazy" onerror="this.onerror=null;this.src=\'images/hero-seoul.webp\'">' +
@@ -6604,7 +6614,7 @@ function gT(k) { return (GENIE_TEXT[GENIE.lang] || GENIE_TEXT.en)[k] || GENIE_TE
 function genieCatalog() {
   var rows = PRODUCTS.slice(0, 24).map(function (p) {
     return p.code + ' | ' + (p.ko || '') + (p.en ? ' / ' + p.en : '') + ' | ' + regionLabel(p.region) +
-      ' | ' + (p.days || '') + 'D' + (p.nights ? p.nights + 'N' : '') + ' | ' + (Number(p.price) > 0 ? money(p.price) + '원~' : priceTbdShort());
+      ' | ' + (p.days || '') + 'D' + (p.nights ? p.nights + 'N' : '') + ' | ' + (Number(p.price) > 0 ? money(p.price) + '원~' : (saleNoteText(p) || priceTbdShort()));
   });
   rows.push('contact | 070-7547-5947 | memberstour@kakao.com | mantomankorea.com');
   rows.push('예약 문의는 상품 카드의 예약 문의 또는 지니 AI 전화 상담으로 연결됩니다. 확정 요금은 상담에서 안내합니다.');

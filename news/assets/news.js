@@ -107,10 +107,10 @@
     tickerTag: { ko: '현장', en: 'FIELD', ja: '現場', zh: '现场' },
     tickerNew: { ko: '오늘', en: 'TODAY', ja: '今日', zh: '今日' },
     tickerText: {
-      ko: '양양~상하이 첫 정기편 88.5% 탑승 … 부산 외국인 444만, 김해 하늘길 확대',
-      en: 'Yangyang–Shanghai inaugural flight 88.5% full … Busan foreign visitors 4.44 million, Gimhae skies widen',
-      ja: '襄陽～上海の初便搭乗率88.5% … 釜山の外国人444万人、金海の空路拡大',
-      zh: '襄阳—上海首班客座率88.5%……釜山外国游客444万、金海航线扩容'
+      ko: '2027 코리아그랜드세일 오늘 개막 … 1,800여 개사·할인권 35만 장, 한국행 최대 97% 할인',
+      en: 'Korea Grand Sale 2027 opens today … 1,800 companies, 350,000 coupons, flights to Korea up to 97% off',
+      ja: 'コリアグランドセール2027が今日開幕 … 1800社超・割引券35万枚、韓国行き最大97%オフ',
+      zh: '2027韩国购物节今日开幕……1800余家企业、35万张优惠券，飞韩航班最高优惠97%'
     }
   };
 

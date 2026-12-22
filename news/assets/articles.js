@@ -1,6 +1,208 @@
 /* Hidden Local Times — sample articles (창간 준비호 샘플 콘텐츠) */
 window.HLT_ARTICLES = [
  {
+  "id": "korea-grand-sale-2027-opening",
+  "cat": "industry",
+  "featured": "hero",
+  "date": "2026-12-23T08:20:00+09:00",
+  "read": 8,
+  "byline": {
+   "ko": "취재·글 히든로컬타임즈 관광산업 취재팀 / 사진 자료사진",
+   "en": "Reporting by the Hidden Local Times travel industry desk / Photos: file",
+   "ja": "取材・文 ヒドゥンローカルタイムズ観光産業取材班／写真＝資料",
+   "zh": "采访·文 隐藏本地时报旅游产业采访组／照片＝资料"
+  },
+  "place": {
+   "ko": "서울 명동·부산 남포동",
+   "en": "Myeongdong, Seoul & Nampo, Busan",
+   "ja": "ソウル・明洞・釜山・南浦洞",
+   "zh": "首尔明洞·釜山南浦洞"
+  },
+  "title": {
+   "ko": "한국행 항공권 최대 97% — 2027 코리아그랜드세일 오늘 개막, 53일간 1,800여 개사",
+   "en": "Flights to Korea up to 97% off: Korea Grand Sale 2027 opens today with 1,800 companies over 53 days",
+   "ja": "韓国行き航空券が最大97%オフ——コリアグランドセール2027が今日開幕、53日間・1800社超",
+   "zh": "飞韩机票最高直降97%——2027韩国购物节今日开幕，53天、1800余家企业参与"
+  },
+  "dek": {
+   "ko": "문화체육관광부와 한국방문의해위원회가 23일부터 내년 2월 13일까지 53일간 외국인 대상 쇼핑문화관광축제 '2027 코리아그랜드세일'을 연다. 항공·숙박·쇼핑·식음료 등 1,800여 개 기업이 할인권 약 35만 장을 풀고, 올해 스페셜 테마는 'K-미식(K-Tasting)'이다. 서울 명동과 부산 남포에 웰컴센터가 문을 연다.",
+   "en": "The Ministry of Culture, Sports and Tourism and the Visit Korea Committee open the 2027 Korea Grand Sale on 23 December for 53 days, until 13 February. About 1,800 companies in flights, lodging, shopping and food release some 350,000 discount coupons, and this year's special theme is K-Tasting. Welcome centres open in Myeongdong, Seoul and Nampo, Busan.",
+   "ja": "文化体育観光部と韓国訪問の年委員会は23日から来年2月13日まで53日間、外国人向けのショッピング・文化・観光フェスティバル「2027コリアグランドセール」を開く。航空・宿泊・ショッピング・飲食など約1800社が割引券約35万枚を配り、今年のスペシャルテーマは「K-ミシク（K-Tasting）」だ。ソウル・明洞と釜山・南浦洞にウェルカムセンターが開設される。",
+   "zh": "韩国文化体育观光部与韩国访问年委员会将从23日起至明年2月13日，举办为期53天、面向外国游客的购物文化旅游节“2027韩国购物节”。航空、住宿、购物、餐饮等约1800家企业发放约35万张优惠券，今年的特别主题为“K-美食（K-Tasting）”。首尔明洞与釜山南浦洞将开设欢迎中心。"
+  },
+  "img": {
+   "src": "assets/img/myeongdong.jpg",
+   "cap": {
+    "ko": "서울 명동 거리. 2027 코리아그랜드세일이 23일 개막해 내년 2월 13일까지 53일간 이어진다. 명동 눈스퀘어 1층 로비에는 매일 오전 11시부터 오후 8시까지 웰컴센터가 운영된다. (자료사진)",
+    "en": "Myeongdong, Seoul. The 2027 Korea Grand Sale opens on 23 December and runs for 53 days, until 13 February. A welcome centre operates daily from 11am to 8pm in the first-floor lobby of Noon Square in Myeongdong. (File photo)",
+    "ja": "ソウル・明洞の街。2027コリアグランドセールが23日に開幕し、来年2月13日まで53日間続く。明洞ヌンスクエア1階ロビーには毎日午前11時から午後8時までウェルカムセンターが設けられる。（資料写真）",
+    "zh": "首尔明洞街头。2027韩国购物节23日开幕，持续53天至明年2月13日。明洞Noon Square一层大厅每日上午11点至晚上8点设有欢迎中心。（资料照片）"
+   }
+  },
+  "inline": {
+   "src": "assets/img/gwangjang.jpg",
+   "cap": {
+    "ko": "광장시장의 먹거리. 올해 코리아그랜드세일의 스페셜 테마는 'K-미식(K-Tasting)'으로, 대전 빵집 순례와 부산 씨앗호떡 만들기 등 지역 먹거리 체험이 진행된다. (자료사진)",
+    "en": "Food at Gwangjang Market in Seoul. This year's special theme is K-Tasting, with local food experiences such as a Daejeon bakery tour and a Busan seed hotteok class. (File photo)",
+    "ja": "広蔵市場の食べ物。今年のコリアグランドセールのスペシャルテーマは「K-ミシク（K-Tasting）」で、大田のパン屋巡りや釜山の種ホットク作りなどの地域グルメ体験が行われる。（資料写真）",
+    "zh": "广藏市场的美食。今年韩国购物节的特别主题为“K-美食（K-Tasting）”，将推出大田面包店巡游、釜山瓜子糖饼制作等地方美食体验。（资料照片）"
+   }
+  },
+  "body": {
+   "ko": [
+    "23일 서울 중구 커뮤니티하우스 마실에서 열린 개막 행사를 시작으로 외국인 관광객 대상 쇼핑문화관광축제 '2027 코리아그랜드세일'이 막을 올렸다. 문화체육관광부와 한국방문의해위원회는 이날부터 내년 2월 13일까지 53일간 전국에서 행사를 연다고 밝혔다. 항공·숙박·쇼핑·식음료·뷰티 등 1,800여 개 기업이 참여해 할인권 약 35만 장을 푼다. 2011년 시작한 이 축제는 지난겨울 68일간 역대 최다인 1,750개 기업이 참여했는데, 올해는 기간이 15일 짧아졌지만 참여 기업이 50여 개 늘었다. 올해 슬로건은 'Come Get Your Own K'다.",
+    "항공과 숙박 혜택이 가장 눈에 띈다. 국내 항공사 8곳은 해외에서 한국으로 오는 221개 노선에서 항공권이나 부가서비스 요금을 깎는다. 파이낸셜뉴스에 따르면 에어서울은 8개 노선에서 최대 97%, 대한항공은 74개 노선에서 최대 10% 할인한다. 진에어는 22개 노선에서 초과 수하물 5㎏ 요금을 절반으로 줄이는 쿠폰을 내놓는다. 인스파이어 엔터테인먼트 리조트는 객실 요금을 최대 34% 할인하고 퇴실 시간을 1시간 무료로 연장해 준다. 온라인 여행사 아고다는 국내 숙박 상품을 최대 20% 깎아 준다.",
+    "쇼핑 혜택은 매장 문턱을 낮췄다. CJ올리브영은 할인권 사용처를 서울·부산 457개 매장에서 전국 모든 매장으로 넓혔다. 10만 원 이상 구매할 때 행사 안내소인 웰컴센터에서 받은 쿠폰을 내면 구매액의 5%를 최대 2만 원까지 깎아 준다. 롯데백화점에서는 알리페이로 10만 원 이상 결제하면 1만 5,000원을 할인받는다. 무신사 스토어와 무신사 스탠다드 매장의 시즌오프 할인율은 각각 최대 78%, 80%다.",
+    "올해 스페셜 테마는 'K-미식(K-Tasting)'이다. 문체부는 '2025 쇼핑관광 실태조사'에서 외국인이 방한을 계획할 때 고려하는 관광 활동 1위가 식도락 관광이었다며, 지역 먹거리를 앞세운 체험 프로그램을 마련했다. 대전에서는 '빵티칸 순례버스'를 타고 지역 인기 빵집을 돌고, 부산 센텀에서는 씨앗호떡 등 한식 디저트 만드는 법을 배운다. 강원 횡성군에서는 양조장을 견학하고 안흥찐빵을 빚으며, 전북 순창군에서는 명인과 함께 전통 장을 담근다. 네이버지도는 한식 요리 강습과 양조장 체험 상품을 최대 99% 할인하는 '100원딜'을 연다. 내년 1월 12일부터는 부산 지역 참여 음식점을 예약하고 현장에서 2만 원 이상 결제하면 4,000원을 할인받는다. 외국인 전용 할인권은 최대 5,000장이다.",
+    "현장 안내소도 늘었다. 문체부에 따르면 서울 명동 눈스퀘어 1층 로비의 웰컴센터는 행사 기간 매일 오전 11시부터 오후 8시까지 문을 연다. 다국어 쇼핑·관광 안내와 전용 쿠폰북을 제공하고, AI를 활용해 관광객 취향에 맞는 명동 일대 매장을 추천한다. 명동에서 5만 원 이상 구매한 영수증을 인증하면 혜택을 주고 럭키드로우 이벤트도 연다. 부산 웰컴센터는 중구 남포역 7번 출구 분수광장 앞에서 매일 낮 12시부터 오후 8시까지 운영된다. 이동형 웰컴센터는 명동을 시작으로 대전·전주·화천·경주 등 전국 5곳을 돈다. 강유정 문체부 장관은 이날 개막 행사에 참석해 “이번 행사를 통해 한국을 찾은 외국인 관광객들이 대한민국 곳곳을 누비고, 여행 가방뿐만 아니라 마음도 기쁨과 만족으로 가득 채워 돌아가기를 바란다”고 말했다.",
+    "배경에는 사상 첫 '방한 2,000만 시대'가 있다. 이투데이에 따르면 올해 1~10월 누적 방한 관광객은 1,927만 명으로 전년 동기보다 21.8% 늘었고, 7월부터 10월까지 네 달 연속 월 200만 명을 넘은 데 이어 11월 12일 연간 방문객이 처음으로 2,000만 명을 돌파했다. 같은 기간 외국인의 관광 분야 카드 소비액은 18조 259억 원으로 47.2% 늘었고, 이 가운데 36.7%(6조 6,157억 원)가 쇼핑에 쓰였다. 다만 올해 1월과 2월 방한객은 각각 127만 명, 143만 명으로 8월(225만 명)의 절반 수준에 그칠 만큼 겨울 비수기 편차가 여전히 크다. 문체부와 업계가 겨울 외국인 소비를 붙잡으려는 이유다.",
+    "실용 정보: 행사는 12월 23일부터 2027년 2월 13일까지 53일간이다. 서울 명동 웰컴센터는 눈스퀘어 1층(중구 명동길 14) 매일 11:00~20:00, 부산 웰컴센터는 남포역 7번 출구 분수광장 앞 12:00~20:00이다. 할인권은 웰컴센터와 공식 홈페이지에서 받고, 쓸 수 있는 매장·노선은 참여 기업마다 다르므로 결제 전에 확인하는 것이 좋다. 서울 명동·부산 남포 쇼핑과 K-미식 코스는 Korea Pass에서, 해외에서 출발하는 한국행 항공편과 다른 나라 일정은 World Pass에서 확인할 수 있다."
+   ],
+   "en": [
+    "The 2027 Korea Grand Sale, a shopping, culture and tourism festival for foreign visitors, opened on 23 December with a ceremony at Community House Masil in central Seoul. The Ministry of Culture, Sports and Tourism and the Visit Korea Committee are running the event nationwide for 53 days, until 13 February next year. About 1,800 companies in aviation, lodging, shopping, food and beauty are taking part and putting out roughly 350,000 discount coupons. The festival began in 2011. Last winter 1,750 companies joined over 68 days, a record, so this edition is 15 days shorter but has about 50 more participants. This year's slogan is “Come Get Your Own K”.",
+    "Flights and lodging offer the most eye-catching discounts. Eight Korean airlines are cutting fares or add-on fees on 221 routes from overseas to Korea. According to The Financial News, Air Seoul discounts eight routes by up to 97 per cent and Korean Air 74 routes by up to 10 per cent. Jin Air is offering coupons that halve the fee for an extra 5kg of baggage on 22 routes. Inspire Entertainment Resort cuts room rates by up to 34 per cent and gives a free one-hour late checkout. The online travel agency Agoda takes up to 20 per cent off domestic stays.",
+    "Shopping deals reach more shop counters. CJ Olive Young has widened its coupon redemption from 457 stores in Seoul and Busan to every store nationwide; spend 100,000 won or more and present a coupon from a welcome centre to get 5 per cent off, up to 20,000 won. At Lotte Department Store, paying 100,000 won or more with Alipay brings a 15,000 won discount. Seasonal sale discounts at Musinsa Store and Musinsa Standard reach 78 per cent and 80 per cent respectively.",
+    "This year's special theme is K-Tasting. The ministry said food was the top activity foreign visitors considered when planning a trip to Korea in the 2025 shopping tourism survey, and it has built tasting programmes around regional food. In Daejeon, the “Bbangtikan pilgrimage bus” tours popular local bakeries; in Centum City, Busan, visitors learn to make seed hotteok and other Korean desserts. In Hoengseong, Gangwon, they tour a brewery and make Anheung steamed buns, and in Sunchang, North Jeolla, they make traditional fermented sauces with a master. Naver Map is running “100-won deals” of up to 99 per cent off Korean cooking classes and brewery experiences. From 12 January, booking a participating restaurant in Busan and spending 20,000 won or more on site brings a 4,000 won discount, with up to 5,000 coupons reserved for foreign visitors.",
+    "Welcome centres are multiplying on the ground. According to the ministry, the welcome centre in the first-floor lobby of Noon Square in Myeongdong, Seoul, is open daily from 11am to 8pm throughout the festival. It offers shopping and tourism information in several languages, a dedicated coupon book, AI-based recommendations of Myeongdong shops matched to a visitor's tastes, rewards for verifying a Myeongdong receipt of 50,000 won or more, and a lucky draw. The Busan welcome centre runs daily from noon to 8pm in front of the fountain plaza at Nampo Station Exit 7 in Jung-gu. Mobile welcome centres will tour five locations nationwide, beginning in Myeongdong and continuing to Daejeon, Jeonju, Hwacheon and Gyeongju. Minister of Culture, Sports and Tourism Kang Yoo-jung attended the opening ceremony and said she hoped visitors would travel all across Korea through this event and go home with their bags — and their hearts — full of joy and satisfaction.",
+    "Behind the festival is Korea's first year of more than 20 million foreign arrivals. According to Etoday, cumulative arrivals in January–October reached 19.27 million, 21.8 per cent more than a year earlier, and topped two million a month for four straight months from July to October before the annual total passed 20 million for the first time on 12 November. Over the same period foreign visitors' tourism card spending reached 18.026 trillion won, up 47.2 per cent, of which 36.7 per cent (6.616 trillion won) went to shopping. Seasonal swings remain wide, however: January and February arrivals were 1.27 million and 1.43 million, about half the 2.25 million of August. That winter gap is why the ministry and the industry are chasing foreign spending now.",
+    "Practical notes: the festival runs for 53 days from 23 December to 13 February 2027. The Seoul welcome centre is on the first floor of Noon Square, 14 Myeongdong-gil, Jung-gu, daily 11:00–20:00; the Busan centre is in front of the fountain plaza at Nampo Station Exit 7, daily 12:00–20:00. Coupons are available at welcome centres and on the official website, and participating stores and routes differ by company, so check before paying. Myeongdong and Nampo shopping and K-Tasting itineraries are on Korea Pass; flights to Korea from overseas and itineraries in other countries are on World Pass."
+   ],
+   "ja": [
+    "ソウル・中区のコミュニティハウス・マシルで23日開かれた開幕行事を皮切りに、外国人観光客向けのショッピング・文化・観光フェスティバル「2027コリアグランドセール」が幕を開けた。文化体育観光部と韓国訪問の年委員会は、この日から来年2月13日まで53日間、全国で開催すると発表した。航空・宿泊・ショッピング・飲食・ビューティーなど約1800社が参加し、割引券約35万枚を配る。2011年に始まったこの祭りは、前の冬は68日間で過去最多の1750社が参加したが、今年は期間が15日短くなる一方、参加企業は約50社増えた。今年のスローガンは「Come Get Your Own K」だ。",
+    "航空と宿泊の特典が最も目を引く。韓国の航空会社8社は、海外から韓国へ向かう221路線で航空券や付帯サービスの料金を引き下げる。ファイナンシャルニュースによると、エアソウルは8路線で最大97%、大韓航空は74路線で最大10%割引する。ジンエアーは22路線で、超過手荷物5kgの料金を半額にするクーポンを出す。インスパイア・エンターテインメント・リゾートは客室料金を最大34%引き、チェックアウトを1時間無料で延長する。オンライン旅行会社アゴダは韓国国内の宿泊を最大20%割引する。",
+    "ショッピング特典は対象店舗を大きく広げた。CJオリーブヤングは割引券の利用対象をソウル・釜山の457店舗から全国すべての店舗に拡大。10万ウォン以上購入する際、イベント案内所のウェルカムセンターでもらったクーポンを出すと、購入額の5%（最大2万ウォン）が割引される。ロッテ百貨店ではアリペイで10万ウォン以上決済すると1万5000ウォン引き。ムシンサストアとムシンサスタンダードのシーズンオフ割引率はそれぞれ最大78%、80%だ。",
+    "今年のスペシャルテーマは「K-ミシク（K-Tasting）」。文化体育観光部は「2025ショッピング観光実態調査」で、外国人が訪韓を計画する際に考慮する観光活動の1位が食道楽観光だったとし、地域の食を生かした体験プログラムを用意した。大田では「パンティカン巡礼バス」で地元の人気パン屋を回り、釜山・センタムでは種ホットクなど韓国式デザートの作り方を学ぶ。江原・横城郡では醸造所を見学して安興蒸しパンを作り、全北・淳昌郡では名人とともに伝統的な醬（ジャン）を仕込む。ネイバーマップは韓国料理教室や醸造所体験を最大99%引きにする「100ウォンディール」を開催。来年1月12日からは、釜山の参加飲食店を予約し、現地で2万ウォン以上決済すると4000ウォンが割引になる。外国人専用の割引券は最大5000枚だ。",
+    "現地の案内所も増えた。文化体育観光部によると、ソウル・明洞のヌンスクエア1階ロビーのウェルカムセンターは、会期中毎日午前11時から午後8時まで開く。多言語のショッピング・観光案内と専用クーポンブックを提供し、AIを使って観光客の好みに合った明洞周辺の店舗を紹介する。明洞で5万ウォン以上購入したレシートを認証すると特典がもらえ、ラッキードローも行う。釜山のウェルカムセンターは中区・南浦駅7番出口の噴水広場前で毎日正午から午後8時まで運営する。移動型ウェルカムセンターは明洞を皮切りに、大田・全州・華川・慶州など全国5か所を回る。カン・ユジョン文化体育観光部長官はこの日の開幕行事に出席し、「今回の行事を通じて、韓国を訪れた外国人観光客が大韓民国の各地を巡り、旅行かばんだけでなく心も喜びと満足でいっぱいにして帰ってほしい」と述べた。",
+    "背景には、史上初の「訪韓2000万人時代」がある。イートゥデイによると、今年1～10月の累計訪韓観光客は1927万人で前年同期比21.8%増え、7月から10月まで4か月連続で月間200万人を超えたうえ、11月12日には年間の訪問客が初めて2000万人を突破した。同じ期間の外国人の観光分野のカード消費額は18兆259億ウォンで47.2%増え、そのうち36.7%（6兆6157億ウォン）がショッピングに使われた。ただ、今年1月と2月の訪韓客はそれぞれ127万人、143万人と8月（225万人）の半分程度にとどまり、冬の閑散期の差は依然として大きい。文化体育観光部と業界が冬の外国人消費を呼び込もうとする理由だ。",
+    "実用情報：イベントは12月23日から2027年2月13日まで53日間。ソウルのウェルカムセンターはヌンスクエア1階（中区明洞キル14）で毎日11:00～20:00、釜山は南浦駅7番出口の噴水広場前で12:00～20:00。割引券はウェルカムセンターと公式ホームページでもらえ、使える店舗・路線は参加企業ごとに異なるので支払い前に確認したい。ソウル・明洞と釜山・南浦のショッピングやK-ミシクのコースはKorea Pass、海外から韓国へ向かう航空便や他国の日程はWorld Passで確認できる。"
+   ],
+   "zh": [
+    "12月23日，随着在首尔中区Community House Masil举行的开幕式，“2027韩国购物节”正式拉开帷幕。韩国文化体育观光部与韩国访问年委员会表示，活动从当天起至明年2月13日在全国举行，为期53天。航空、住宿、购物、餐饮、美容等约1800家企业参与，发放约35万张优惠券。该活动始于2011年；去年冬季举办68天，参与企业达创纪录的1750家，今年会期缩短15天，但参与企业增加约50家。今年的口号是“Come Get Your Own K”。",
+    "航空与住宿优惠最为抢眼。韩国8家航空公司将在海外飞往韩国的221条航线上，对机票或附加服务费用进行打折。据《Financial News》报道，首尔航空8条航线最高优惠97%，大韩航空74条航线最高优惠10%。Jin Air在22条航线上推出超额行李5公斤费用减半的优惠券。Inspire Entertainment Resort客房价格最高降34%，并免费延长退房1小时。在线旅行社Agoda国内住宿最高优惠20%。",
+    "购物优惠范围大幅扩大。CJ Olive Young将优惠券使用门店从首尔、釜山的457家扩大到全国所有门店；消费满10万韩元，出示在欢迎中心领取的优惠券，可享5%折扣、最高2万韩元。在乐天百货用支付宝消费满10万韩元可减1.5万韩元。Musinsa Store和Musinsa Standard的季节折扣分别最高达78%和80%。",
+    "今年特别主题为“K-美食（K-Tasting）”。文化体育观光部表示，在“2025购物旅游实态调查”中，外国游客计划赴韩旅游时考虑的活动以美食旅游居首，因此推出了结合地方美食的体验项目。在大田可乘坐“面包店朝圣巴士”走访当地人气面包店；在釜山Centum可学习制作瓜子糖饼等韩式甜点；在江原道横城郡可参观酿酒厂并制作安兴蒸包；在全罗北道淳昌郡可与名人一起腌制传统酱。Naver地图推出“100韩元特惠”，韩餐烹饪课程和酿酒厂体验最高减99%。从明年1月12日起，预订釜山参与活动的餐厅并在现场消费满2万韩元可减4000韩元，外国人专用优惠券最多5000张。",
+    "现场服务中心也更多了。据文化体育观光部介绍，首尔明洞Noon Square一层大厅的欢迎中心在活动期间每日上午11点至晚上8点开放，提供多语言购物旅游咨询和专用优惠券手册，并利用AI推荐符合游客喜好的明洞周边门店。在明洞消费满5万韩元并认证小票可获奖励，还可参加抽奖。釜山欢迎中心位于中区南浦站7号出口喷泉广场前，每日中午12点至晚上8点运营。移动式欢迎中心从明洞开始，将巡回大田、全州、华川、庆州等全国5地。文化体育观光部长官当天出席开幕式并表示：“希望通过此次活动，来韩外国游客走遍韩国各地，不仅行囊满载，心里也装满喜悦与满足而归。”",
+    "背景是韩国首次迎来“访韩2000万时代”。据Etoday报道，今年1至10月累计访韩游客达1927万人次，同比增长21.8%；7月至10月连续四个月单月突破200万，11月12日年度访客首次突破2000万。同期外国人在旅游领域的刷卡消费额达18.0259万亿韩元，增长47.2%，其中36.7%（6.6157万亿韩元）用于购物。不过今年1月和2月访韩游客分别为127万和143万人次，仅为8月（225万）的一半左右，冬季淡旺季差距仍然很大。这也是文体部与业界着力拉动冬季外国消费的原因。",
+    "实用信息：活动从12月23日至2027年2月13日，为期53天。首尔欢迎中心在Noon Square一层（中区明洞街14号），每日11:00–20:00；釜山欢迎中心在南浦站7号出口喷泉广场前，每日12:00–20:00。优惠券可在欢迎中心和官方网站领取，可用门店与航线因参与企业而异，付款前请确认。首尔明洞、釜山南浦购物与K-美食路线可在Korea Pass查看，海外飞韩航班与其他国家行程可在World Pass查看。"
+   ]
+  },
+  "pass": {
+   "city": {
+    "ko": "서울 명동·부산 남포동",
+    "en": "Myeongdong, Seoul & Nampo, Busan",
+    "ja": "ソウル・明洞・釜山・南浦洞",
+    "zh": "首尔明洞·釜山南浦洞"
+   },
+   "note": {
+    "ko": "서울 명동·부산 남포 쇼핑과 K-미식 코스는 Korea Pass에서, 해외 출발 한국행 항공편과 다른 나라 일정은 World Pass에서 확인하세요.",
+    "en": "Myeongdong and Nampo shopping and K-Tasting itineraries are on Korea Pass; flights to Korea from overseas and itineraries in other countries are on World Pass.",
+    "ja": "ソウル・明洞と釜山・南浦のショッピングやK-ミシクのコースはKorea Pass、海外発の韓国行き航空便と他国の日程はWorld Passで。",
+    "zh": "首尔明洞、釜山南浦购物与K-美食路线请在Korea Pass查看；海外出发的飞韩航班与其他国家行程请在World Pass查看。"
+   }
+  }
+ },
+ {
+  "id": "cheongju-kumamoto-aerok",
+  "cat": "korea",
+  "featured": "top",
+  "date": "2026-12-23T07:45:00+09:00",
+  "read": 7,
+  "byline": {
+   "ko": "취재·글 히든로컬타임즈 충북 취재팀 / 사진 자료사진",
+   "en": "Reporting by the Hidden Local Times Chungbuk desk / Photos: file",
+   "ja": "取材・文 ヒドゥンローカルタイムズ忠北取材班／写真＝資料",
+   "zh": "采访·文 隐藏本地时报忠北采访组／照片＝资料"
+  },
+  "place": {
+   "ko": "충북 청주·일본 구마모토",
+   "en": "Cheongju, Chungbuk & Kumamoto, Japan",
+   "ja": "忠北・清州・日本・熊本",
+   "zh": "忠北清州·日本熊本"
+  },
+  "title": {
+   "ko": "청주~구마모토 하늘길 열렸다 — 에어로케이 주 3회 취항, 청주공항 이용객 첫 500만 돌파",
+   "en": "Cheongju–Kumamoto opens: Aero K flies three times a week as Cheongju Airport passes five million passengers for the first time",
+   "ja": "清州～熊本の空路開通——エアロKが週3便就航、清州空港の利用客が初の500万人突破",
+   "zh": "清州—熊本航线开通——Aero K每周3班，清州机场客流首破500万"
+  },
+  "dek": {
+   "ko": "에어로케이가 22일 청주국제공항에서 청주~일본 구마모토 정기노선 취항식을 열고 주 3회(월·수·금) 운항을 시작했다. 180석 규모 A320-200을 투입해 청주를 오후 2시 15분에 출발해 구마모토에 오후 3시 30분 도착하고, 구마모토에서 오후 4시 30분 출발해 오후 6시 10분 청주로 돌아온다. 청주공항은 지난 10일 기준 개항 이후 처음으로 연간 이용객 500만 명을 넘어섰다.",
+   "en": "Aero K held an inauguration ceremony at Cheongju International Airport on 22 December and began its Cheongju–Kumamoto scheduled service, three times a week (Monday, Wednesday and Friday) with a 180-seat A320-200. The flight leaves Cheongju at 14:15 and arrives in Kumamoto at 15:30, returning at 16:30 to reach Cheongju at 18:10. On 10 December Cheongju Airport passed five million annual passengers for the first time since opening.",
+   "ja": "エアロKは22日、清州国際空港で清州～日本の熊本を結ぶ定期路線の就航式を開き、週3便（月・水・金）の運航を始めた。180席のA320-200を投入し、清州を午後2時15分に出て熊本に午後3時30分着、熊本を午後4時30分に出て午後6時10分に清州へ戻る。清州空港は今月10日、開港以来初めて年間利用客500万人を超えた。",
+   "zh": "Aero K于22日在清州国际机场举行清州—日本熊本定期航线通航仪式，开始每周3班（周一、周三、周五）运营。航线投入180座的A320-200，下午2点15分从清州出发、3点30分抵达熊本，4点30分从熊本出发、6点10分回到清州。清州机场截至本月10日客流首次突破年度500万人次，为开港以来首次。"
+  },
+  "img": {
+   "src": "assets/img/cheongju.jpg",
+   "cap": {
+    "ko": "청주국제공항 터미널. 에어로케이가 22일 청주~구마모토 정기노선 취항식을 열고 주 3회(월·수·금) 운항을 시작했다. (자료사진)",
+    "en": "The terminal at Cheongju International Airport. On 22 December Aero K held the inauguration of its Cheongju–Kumamoto scheduled route, flying three times a week on Mondays, Wednesdays and Fridays. (File photo)",
+    "ja": "清州国際空港のターミナル。エアロKは22日、清州～熊本定期路線の就航式を開き、週3便（月・水・金）の運航を始めた。（資料写真）",
+    "zh": "清州国际机场航站楼。Aero K于22日举行清州—熊本定期航线通航仪式，开始每周3班（周一、周三、周五）运营。（资料照片）"
+   }
+  },
+  "inline": {
+   "src": "assets/img/kumamoto.jpg",
+   "cap": {
+    "ko": "아소 구마모토 공항 터미널. 이번 취항으로 구마모토공항 국제선은 한국·대만을 포함해 7개 노선, 주 53편으로 늘었다. (자료사진)",
+    "en": "The terminal at Aso Kumamoto Airport. The new route brings Kumamoto Airport's international network to seven routes and 53 weekly flights, including Korea and Taiwan. (File photo)",
+    "ja": "阿蘇くまもと空港のターミナル。今回の就航で、熊本空港の国際線は韓国・台湾を含め7路線・週53便になった。（資料写真）",
+    "zh": "阿苏熊本机场航站楼。此次开航后，熊本机场国际航线增至包括韩国、台湾在内的7条航线、每周53班。（资料照片）"
+   }
+  },
+  "body": {
+   "ko": [
+    "청주와 일본 규슈 서부 구마모토를 잇는 하늘길이 열렸다. 에어로케이는 22일 오후 1시 청주국제공항에서 청주~구마모토 정기노선 취항식을 열고 첫 운항에 나섰다. 매주 월·수·금요일 하루 왕복 1회 운항하며, 정기편 일정은 23일부터다. 연합뉴스에 따르면 구마모토현은 아소산과 온천 등 관광자원이 풍부하면서 대만 TSMC 공장을 유치해 일본의 반도체 산업 거점으로 주목받는 곳이다. 이번 취항으로 청주에서 운항하는 에어로케이의 일본 정기노선은 11개로 늘었다. 청주공항은 올해 23개 국제 정기노선을 운항하고, 지난 10일 기준 개항 이후 처음으로 연간 이용객 500만 명을 돌파했다.",
+    "투입 기종은 180석 규모의 에어버스 A320-200이다. 청주 출발편은 오후 2시 15분 이륙해 구마모토에 오후 3시 30분 도착하고, 구마모토 출발편은 오후 4시 30분 출발해 오후 6시 10분 청주에 내린다. 취항식에는 충청북도와 청주시, 한국공항공사 청주지사 등 지자체·유관기관과 일본 측 구마모토현, 주한일본대사관 관계자 등이 참석했다. 청주시는 이번 노선 개설이 양 지역 간 관광과 인적 교류를 확대하고 청주국제공항의 국제선 경쟁력을 높이는 계기가 될 것으로 기대했다.",
+    "첫 주인공은 구마모토 쪽 환대였다. 구마모토 아사히방송(KAB)에 따르면 22일 오후 3시가 조금 넘어 구마모토공항에 내린 에어로케이 첫 편에는 관계자 등을 포함해 170명이 탑승했다. 공항 측은 물줄기 아치(워터살루트)로 맞이했고 도착 게이트에서는 박수로 환영했다. 한 탑승객은 “큰 구마몬이 있다고 해서 보고 싶다. 신사도 둘러보고 싶다”고 했고, 다른 탑승객은 “구마모토는 처음이라 맛있는 걸 먹고 걸으면서 사진을 찍고 싶다”고 말했다. 강병호 에어로케이 대표는 “새 노선이 양 지역 사람들을 더 가깝게 잇고 활발한 문화 교류를 촉진해 서로에게 새로운 가능성을 가져오기를 바란다”고 했다. 이번 취항으로 구마모토공항 국제선은 한국·대만을 포함해 7개 노선, 주 53편으로 늘었다.",
+    "충북과 구마모토현은 닮은 점이 많다. 인구는 충북이 약 164만 명, 구마모토현이 약 170만 명이고 면적은 각각 약 7,400㎢로 비슷하다. 아름다운 자연과 온천, 반도체 등 첨단산업을 함께 갖춘 점도 같다. 김중열 충청북도 행정부지사는 축사에서 “관광자원과 첨단산업 등 공통점이 많은 충북과 구마모토현이 직항으로 연결돼 뜻깊다”며 “이번 취항을 계기로 관광과 경제·산업 분야에서 양 지역의 교류가 더욱 활발해지기를 기대한다”고 말했다. 이어 “충북도도 신규 노선 취항을 지속 지원해 청주공항의 하늘길을 넓히고 국내외 교류가 더 활발해지도록 힘쓰겠다”고 밝혔다.",
+    "청주공항은 지난 10일 개항 이후 처음으로 연간 이용객 500만 명을 넘었다. 뉴시스에 따르면 이날 기준 국내선 277만 9,522명, 국제선 223만 4,547명 등 모두 501만 4,069명으로, 지난해 연간 이용객 466만 9,956명보다 34만 4,113명(7.37%) 늘었다. 올해 국제선 누적 이용객만도 223만 4,547명으로 지난해 연간 실적(194만 2,061명)을 이미 넘어섰다. 청주공항 관계자는 “국제선 노선 확대와 항공 수요 증가가 맞물리면서 공항 이용객도 꾸준히 늘고 있다”며 “신규 노선 유치와 이용객 확보를 통해 청주공항의 중부권 거점 기능을 키워가겠다”고 말했다.",
+    "에어로케이는 이번 구마모토 취항으로 청주에서 운항하는 일본 정기노선을 11개로 늘렸다. 청주시 관계자는 뉴스핌에 “구마모토 노선 취항이 양 지역의 관광 교류를 확대하고 지역경제에 새로운 활력을 불어넣기를 기대한다”며 “국제노선 확대와 외국인 관광객 유치에 힘쓰겠다”고 말했다. 충북도는 이번 직항으로 관광은 물론 경제·산업 분야의 교류가 한층 활발해질 것으로 기대하고 있다.",
+    "실용 정보: 청주~구마모토 노선은 매주 월·수·금요일 운항한다. 청주 출발 오후 2시 15분·구마모토 도착 오후 3시 30분, 구마모토 출발 오후 4시 30분·청주 도착 오후 6시 10분이다. 아소산·구마모토 온천과 충청권 일정은 Korea Pass에서, 일본 현지 일정은 World Pass에서 확인할 수 있다."
+   ],
+   "en": [
+    "A new air link has opened between Cheongju in central Korea and Kumamoto in western Kyushu, Japan. Aero K held an inauguration ceremony at Cheongju International Airport at 1pm on 22 December and flew the route's first service. It operates once round trip daily on Mondays, Wednesdays and Fridays, with the regular schedule beginning on the 23rd. According to Yonhap News, Kumamoto Prefecture is rich in tourism assets such as Mount Aso and hot springs, and has drawn attention as a Japanese semiconductor hub after attracting TSMC's plant. The launch raises Aero K's scheduled routes to Japan from Cheongju to 11. Cheongju Airport runs 23 scheduled international routes this year and, on 10 December, passed five million annual passengers for the first time since it opened.",
+    "The aircraft is a 180-seat Airbus A320-200. The outbound flight leaves Cheongju at 14:15 and lands in Kumamoto at 15:30; the return leaves Kumamoto at 16:30 and arrives in Cheongju at 18:10. The ceremony was attended by local governments and agencies including Chungcheongbuk Province, Cheongju City and the Korea Airports Corporation's Cheongju branch, as well as Kumamoto Prefecture and the Japanese Embassy in Korea. Cheongju City said it expected the new route to widen tourism and people-to-people exchanges between the two regions and sharpen Cheongju International Airport's international competitiveness.",
+    "The welcome was on the Kumamoto side. According to Kumamoto Asahi Broadcasting (KAB), 170 people, including officials, were on board Aero K's first flight, which landed at Kumamoto Airport shortly after 3pm on the 22nd. The airport greeted it with a water-cannon arch and applause at the arrivals gate. One passenger told KAB, “I heard there's a big Kumamon, so I want to see it. I'd like to visit a shrine too,” while another said, “It's my first time in Kumamoto, so I want to eat something good and walk around taking photos.” Aero K CEO Kang Byung-ho said he hoped the new route would bring people in both regions closer, encourage lively cultural exchange and open new possibilities for each side. With the launch, Kumamoto Airport's international network grows to seven routes and 53 weekly flights, including Korea and Taiwan.",
+    "Chungbuk and Kumamoto Prefecture have much in common. Chungbuk has about 1.64 million people and Kumamoto about 1.7 million, and each covers roughly 7,400 square kilometres. Both combine fine nature and hot springs with advanced industries such as semiconductors. Kim Jung-yeol, administrative vice governor of Chungcheongbuk Province, said in congratulatory remarks that it was meaningful for the two regions, which share so much in tourism and high-tech industry, to be joined by a direct flight, and that he expected exchanges in tourism, the economy and industry to become livelier. He added that the province would keep supporting new routes to widen Cheongju Airport's skies and deepen exchanges at home and abroad.",
+    "Cheongju Airport passed five million annual passengers on 10 December, the first time since opening. According to Newsis, the total stood at 5,014,069 — 2,779,522 domestic and 2,234,547 international — 344,113 (7.37 per cent) more than last year's 4,669,956. International passengers alone, 2,234,547, have already exceeded last year's full-year figure of 1,942,061. An airport official said passenger numbers were rising steadily as route expansion met stronger demand, and that the airport would build on new routes and passenger growth to strengthen its role as the central region's hub.",
+    "With the Kumamoto launch, Aero K's scheduled network to Japan from Cheongju reaches 11 routes. A Cheongju City official told Newspim that the new route was expected to widen tourism exchanges and bring fresh energy to the local economy, and that the city would keep working to add international routes and attract foreign visitors. Chungcheongbuk Province expects the direct flight to boost exchanges not only in tourism but in the economy and industry.",
+    "Practical notes: the Cheongju–Kumamoto flight operates on Mondays, Wednesdays and Fridays — leaving Cheongju at 14:15 and arriving in Kumamoto at 15:30, then leaving Kumamoto at 16:30 and arriving in Cheongju at 18:10. Itineraries for Mount Aso, Kumamoto's hot springs and the Chungcheong region are on Korea Pass; itineraries within Japan are on World Pass."
+   ],
+   "ja": [
+    "韓国・忠北の清州（チョンジュ）と、日本の九州西部・熊本を結ぶ空路が開いた。エアロKは22日午後1時、清州国際空港で清州～熊本定期路線の就航式を開き、初便を運航した。毎週月・水・金曜の1日1往復で、定期便のダイヤは23日から始まる。聯合ニュースによると、熊本県は阿蘇山や温泉など観光資源が豊かで、台湾TSMCの工場を誘致して日本の半導体産業拠点として注目を集めている。今回の就航で、清州から運航するエアロKの日本定期路線は11路線に増えた。清州空港は今年23の国際定期路線を運航し、今月10日、開港以来初めて年間利用客500万人を突破した。",
+    "投入機材は180席のエアバスA320-200。清州発は午後2時15分に出発して熊本に午後3時30分着、熊本発は午後4時30分に出て午後6時10分に清州に着く。就航式には忠清北道と清州市、韓国空港公社清州支社などの自治体・関係機関のほか、日本の熊本県や在韓日本大使館の関係者らが出席した。清州市は、今回の路線開設が両地域の観光と人的交流を広げ、清州国際空港の国際線競争力を高める契機になると期待を示した。",
+    "最初の主役は熊本側の歓迎だった。熊本朝日放送（KAB）によると、22日午後3時少し過ぎに熊本空港に着いたエアロKの初便には、関係者らを含む170人が搭乗していた。空港側は放水アーチ（ウォーターサルート）で迎え、到着ゲートでは拍手で歓迎した。乗客の一人は「大きなクマモンがいると聞いたので見たい。神社も見学したい」と話し、別の乗客は「熊本は初めてなので、おいしいものを食べて歩きながら写真を撮りたい」と語った。カン・ビョンホ・エアロK代表は「新しい路線が両地域の人々をより近く結びつけ、活発な文化交流を促し、双方に新たな可能性をもたらすことを願う」と述べた。今回の就航で、熊本空港の国際線は韓国・台湾を含む7路線・週53便に増えた。",
+    "忠北と熊本県は似ている点が多い。人口は忠北が約164万人、熊本県が約170万人で、面積はそれぞれ約7400㎢とほぼ同じ。美しい自然と温泉、半導体などの先端産業を併せ持つ点も共通する。キム・ジュンヨル忠清北道行政副知事は祝辞で「観光資源と先端産業など共通点の多い忠北と熊本県が直行便で結ばれ意義深い」「今回の就航を契機に、観光・経済・産業分野で両地域の交流がいっそう活発になることを期待する」と述べた。さらに「忠北道も新規路線の就航を引き続き支援し、清州空港の空路を広げ、国内外の交流がより活発になるよう努める」と語った。",
+    "清州空港は今月10日、開港以来初めて年間利用客500万人を超えた。ニューシスによると、同日時点で国内線277万9522人、国際線223万4547人、合計501万4069人で、昨年の年間利用客466万9956人より34万4113人（7.37%）増えた。今年の国際線累計だけでも223万4547人と、昨年の年間実績（194万2061人）をすでに上回った。清州空港の関係者は「国際線の路線拡大と航空需要の増加が重なり、空港の利用客も着実に増えている」「新規路線の誘致と利用客の確保を通じて、清州空港の中部圏拠点機能を高めていきたい」と話した。",
+    "今回の熊本就航で、エアロKが清州から運航する日本の定期路線は11路線に増えた。清州市の関係者はニュースピムに「熊本路線の就航が両地域の観光交流を広げ、地域経済に新しい活力を吹き込むことを期待する」「国際路線の拡大と外国人観光客の誘致に努める」と述べた。忠清北道はこの直行便で、観光はもちろん経済・産業分野の交流がいっそう活発になると期待している。",
+    "実用情報：清州～熊本線は毎週月・水・金曜の運航。清州発午後2時15分・熊本着午後3時30分、熊本発午後4時30分・清州着午後6時10分。阿蘇山・熊本の温泉と忠清圏の日程はKorea Pass、日本現地の日程はWorld Passで確認できる。"
+   ],
+   "zh": [
+    "连接韩国忠北清州与日本九州西部熊本的空中走廊开通。Aero K于22日下午1点在清州国际机场举行清州—熊本定期航线通航仪式，并执飞首班航班。航线每周一、三、五各往返1班，定期航班时刻自23日起执行。据韩联社报道，熊本县拥有阿苏山、温泉等丰富旅游资源，又因引进台湾TSMC工厂而备受关注，成为日本半导体产业重镇。此次开航使Aero K从清州出发的日本定期航线增至11条。清州机场今年运营23条国际定期航线，截至本月10日，开港以来年客流首次突破500万人次。",
+    "执飞机型为180座的空客A320-200。去程下午2点15分从清州起飞、3点30分抵达熊本；回程4点30分从熊本起飞、6点10分抵达清州。通航仪式有忠清北道、清州市、韩国机场公社清州支社等地方政府及机构，以及熊本县、日本驻韩大使馆相关人士出席。清州市期待新航线能扩大两地旅游与人员往来，并提升清州国际机场的国际航线竞争力。",
+    "主角是熊本方面的欢迎。据熊本朝日放送（KAB）报道，22日下午3点刚过抵达熊本机场的Aero K首班航班搭载了包括相关人士在内的170人。机场以水门仪式迎接，到达口响起掌声。一位乘客说：“听说有很大的熊本熊，想看看，也想去参观神社。”另一位乘客说：“第一次来熊本，想边吃美食边散步拍照。”Aero K代表表示：“希望新航线把两地民众更紧密地连在一起，促进活跃的文化交流，为双方带来新的可能。”此次开航后，熊本机场国际航线增至包括韩国、台湾在内的7条航线、每周53班。",
+    "忠北与熊本县有许多相似之处。忠北人口约164万，熊本县约170万；面积各约7400平方公里。两地同样兼有秀美自然、温泉和半导体等尖端产业。忠清北道行政副知事在致辞中表示：“观光资源与尖端产业等共同点众多的忠北与熊本县由直航相连，意义深远”，“期待以此次开航为契机，两地观光、经济、产业交流更加活跃”。他还表示，忠北道将持续支持新航线开航，拓宽清州机场的空中走廊，深化国内外交流。",
+    "清州机场本月10日开港以来年客流首次突破500万人次。据纽西斯通讯社报道，截至当天，国内线277.9522万人次、国际线223.4547万人次，合计501.4069万人次，比去年全年466.9956万人次增加34.4113万人次（7.37%）。今年国际线累计客流已达223.4547万人次，超过了去年全年（194.2061万人次）。清州机场一位负责人说：“国际航线扩容与航空需求增长叠加，机场客流持续增加”，“将通过引进新航线、争取客源，壮大清州机场的中部地区枢纽功能”。",
+    "此次开通熊本航线后，Aero K从清州出发的日本定期航线增至11条。清州市有关人士对纽斯频通讯社表示：“期待熊本航线扩大两地旅游交流、为地方经济注入新活力”，“将努力扩大国际航线、吸引外国游客”。忠清北道期待此次直航不仅带动旅游，也让经济、产业交流更加活跃。",
+    "实用信息：清州—熊本航线每周一、三、五运营。下午2点15分从清州出发、3点30分抵达熊本；4点30分从熊本出发、6点10分抵达清州。阿苏山、熊本温泉与忠清圈行程可在Korea Pass查看，日本当地行程可在World Pass查看。"
+   ]
+  },
+  "pass": {
+   "city": {
+    "ko": "충북 청주·일본 구마모토",
+    "en": "Cheongju, Chungbuk & Kumamoto, Japan",
+    "ja": "忠北・清州・日本・熊本",
+    "zh": "忠北清州·日本熊本"
+   },
+   "note": {
+    "ko": "아소산·구마모토 온천과 충청권 일정은 Korea Pass에서, 일본 현지 일정은 World Pass에서 확인하세요.",
+    "en": "Mount Aso, Kumamoto hot springs and Chungcheong itineraries are on Korea Pass; itineraries within Japan are on World Pass.",
+    "ja": "阿蘇山・熊本の温泉と忠清圏の日程はKorea Pass、日本現地の日程はWorld Passで。",
+    "zh": "阿苏山、熊本温泉与忠清圈行程请在Korea Pass查看；日本当地行程请在World Pass查看。"
+   }
+  }
+ },
+ {
   "id": "yangyang-shanghai-first-flight",
   "cat": "korea",
   "featured": "hero",

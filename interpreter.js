@@ -1101,11 +1101,14 @@
   }
   function applyPresenceDiff(diff) {
     var j = (diff && diff.joins) || {}, l = (diff && diff.leaves) || {};
+    /* 같은 키가 leaves(예전 메타)와 joins(새 메타)에 함께 오는 언어 변경 diff —
+       leaves 를 먼저 지운 뒤 joins 를 적용해야 손님이 접속 현황에서 사라지지 않습니다 (2026-12-23)
+       (사라지면 targetLangs 가 손님 언어 대신 기본 en 으로만 번역합니다) */
+    Object.keys(l).forEach(function (k) { delete ST.people[k]; });
     Object.keys(j).forEach(function (k) {
       var metas = (j[k] && j[k].metas) || [];
       if (metas.length) ST.people[k] = metas[0];
     });
-    Object.keys(l).forEach(function (k) { delete ST.people[k]; });
     updatePeopleUI();
   }
 

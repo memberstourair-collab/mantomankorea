@@ -17,6 +17,9 @@
                 마이크/키보드 답장 · 하단 「맨투맨코리아 · 24시간 SOS · 여행 지도」 배너
   · 기업 전용관(B2E): ?b2e=CORP-… &cn=회사명 &co=회의명 &bc=브랜드색 — 상단에 회사명,
                 게스트 화면에 「회사명 · 회의명 · Powered by MANTOMAN B2E」 표시
+  · 2026-12-23 — 🎙️ 마이크 「한 번 눌러 말하기」 라벨 · 🔁 연속 통역 토글(문장마다 자동 재전송 없이
+                이어 듣기 · 300ms 재시작 가드 · 오류 무한루프 방지) · 오류 안내 세분화(권한/미지원·인앱/네트워크/마이크 없음)
+                · iOS Safari TTS 잠금 해제(첫 탭에서 무음 발화) · 중복 전송 방지
 */
 (function () {
   'use strict';
@@ -43,6 +46,7 @@
   var LS_UID = 'mm_interp_uid_v1';
   var LS_TR = 'mm_interp_tr_v1';          /* 번역 캐시 */
   var LS_AUTO = 'mm_interp_auto_v1';
+  var LS_CONT = 'mm_interp_cont_v1';      /* 🔁 연속 통역 모드 (기본 ON · '0' 이면 OFF) */
   var LS_LOG = 'mm_interp_log_v1_';       /* 방별 대화 기록 */
 
   /* ============================================================ 문구(16개 국어) */
@@ -71,6 +75,19 @@
     mic: { ko: '마이크', en: 'Microphone' },
     listening: { ko: '듣는 중… 다시 누르면 전송', en: 'Listening… tap again to send', zh: '正在听… 再点发送', 'zh-TW': '正在聆聽… 再點傳送', ja: '聞き取り中… もう一度で送信', ru: 'Слушаю… нажмите ещё раз для отправки', es: 'Escuchando… toca de nuevo para enviar', vi: 'Đang nghe… chạm lần nữa để gửi', th: 'กำลังฟัง… แตะอีกครั้งเพื่อส่ง', id: 'Mendengarkan… ketuk lagi untuk kirim', fr: 'Écoute… touchez encore pour envoyer', de: 'Hört zu… erneut tippen zum Senden', ar: 'جارٍ الاستماع… اضغط مرة أخرى للإرسال', hi: 'सुन रहे हैं… भेजने के लिए फिर टैप करें', el: 'Ακούει… πατήστε ξανά για αποστολή', he: 'מקשיב… הקישו שוב לשליחה' },
     micNo: { ko: '이 브라우저는 음성 인식을 지원하지 않습니다 — 키보드로 입력해 주세요', en: 'Voice recognition is not supported in this browser — please type', zh: '此浏览器不支持语音识别 — 请用键盘输入', 'zh-TW': '此瀏覽器不支援語音辨識 — 請用鍵盤輸入', ja: 'このブラウザは音声認識に対応していません — キーボードで入力してください', ru: 'Этот браузер не поддерживает распознавание речи — введите текстом', es: 'Este navegador no admite reconocimiento de voz: escribe el texto', vi: 'Trình duyệt này không hỗ trợ nhận diện giọng nói — hãy nhập văn bản', th: 'เบราว์เซอร์นี้ไม่รองรับการรู้จำเสียง — พิมพ์ข้อความแทน', id: 'Browser ini tidak mendukung pengenalan suara — ketik saja', fr: 'Ce navigateur ne prend pas en charge la reconnaissance vocale — saisissez le texte', de: 'Dieser Browser unterstützt keine Spracherkennung — bitte tippen', ar: 'هذا المتصفح لا يدعم التعرف على الصوت — اكتب النص', hi: 'यह ब्राउज़र वॉइस पहचान नहीं करता — टाइप करें', el: 'Αυτό το πρόγραμμα δεν υποστηρίζει αναγνώριση φωνής — πληκτρολογήστε', he: 'הדפדפן לא תומך בזיהוי דיבור — הקלידו טקסט' },
+    /* --- 2026-12-23 · 마이크 한 번 탭 · 연속 통역 · 오류 안내 (16개 국어) --- */
+    micIdle: { ko: '🎙️ 한 번 눌러 말하기', en: '🎙️ Tap once to speak', zh: '🎙️ 点一下开始说话', 'zh-TW': '🎙️ 點一下開始說話', ja: '🎙️ タップして話す', ru: '🎙️ Нажмите, чтобы говорить', es: '🎙️ Toca una vez para hablar', vi: '🎙️ Nhấn một lần để nói', th: '🎙️ แตะครั้งเดียวเพื่อพูด', id: '🎙️ Ketuk sekali untuk bicara', fr: '🎙️ Touchez une fois pour parler', de: '🎙️ Einmal tippen zum Sprechen', ar: '🎙️ اضغط مرة واحدة للتحدث', hi: '🎙️ बोलने के लिए एक बार टैप करें', el: '🎙️ Πατήστε μία φορά για να μιλήσετε', he: '🎙️ הקישו פעם אחת כדי לדבר' },
+    micTapHint: { ko: '꾹 누르지 말고 한 번만 탭하세요', en: 'Don’t hold — just tap once', zh: '不要长按，只需点一下', 'zh-TW': '不要長按，只需點一下', ja: '長押しせず、1回タップだけしてください', ru: 'Не удерживайте — просто нажмите один раз', es: 'No mantengas pulsado: solo toca una vez', vi: 'Đừng giữ — chỉ chạm một lần', th: 'อย่ากดค้าง แค่แตะครั้งเดียว', id: 'Jangan tahan — cukup ketuk sekali', fr: 'N’appuyez pas longuement — touchez une fois', de: 'Nicht gedrückt halten — nur einmal tippen', ar: 'لا تضغط مطولاً — اضغط مرة واحدة فقط', hi: 'दबाकर न रखें — बस एक बार टैप करें', el: 'Μην κρατάτε πατημένο — απλά πατήστε μία φορά', he: 'אל תלחצו לחיצה ארוכה — הקישו פעם אחת' },
+    micListening: { ko: '⏹ 듣는 중 · 다시 눌러 멈춤', en: '⏹ Listening · tap again to stop', zh: '⏹ 正在听 · 再点一下停止', 'zh-TW': '⏹ 正在聆聽 · 再點一下停止', ja: '⏹ 聞き取り中 · もう一度タップで停止', ru: '⏹ Слушаю · нажмите ещё раз, чтобы остановить', es: '⏹ Escuchando · toca de nuevo para detener', vi: '⏹ Đang nghe · nhấn lại để dừng', th: '⏹ กำลังฟัง · แตะอีกครั้งเพื่อหยุด', id: '⏹ Mendengarkan · ketuk lagi untuk berhenti', fr: '⏹ Écoute en cours · touchez encore pour arrêter', de: '⏹ Hört zu · erneut tippen zum Stoppen', ar: '⏹ جارٍ الاستماع · اضغط مرة أخرى للإيقاف', hi: '⏹ सुन रहे हैं · रोकने के लिए फिर टैप करें', el: '⏹ Ακούει · πατήστε ξανά για διακοπή', he: '⏹ מקשיב · הקישו שוב לעצור' },
+    micCont: { ko: '연속 통역', en: 'Continuous', zh: '连续翻译', 'zh-TW': '連續翻譯', ja: '連続通訳', ru: 'Непрерывный перевод', es: 'Interpretación continua', vi: 'Dịch liên tục', th: 'แปลต่อเนื่อง', id: 'Terjemahan berkelanjutan', fr: 'Traduction continue', de: 'Durchgehend dolmetschen', ar: 'ترجمة مستمرة', hi: 'लगातार अनुवाद', el: 'Συνεχής διερμηνεία', he: 'תרגום רציף' },
+    micHintCont: { ko: '문장마다 자동 전송 · 계속 듣습니다', en: 'Sends each sentence automatically · keeps listening', zh: '每句自动发送 · 持续聆听', 'zh-TW': '每句自動傳送 · 持續聆聽', ja: '文ごとに自動送信 · 聞き続けます', ru: 'Каждая фраза отправляется автоматически · слушает дальше', es: 'Envía cada frase automáticamente · sigue escuchando', vi: 'Tự động gửi từng câu · tiếp tục nghe', th: 'ส่งทุกประโยคอัตโนมัติ · ฟังต่อเนื่อง', id: 'Kirim tiap kalimat otomatis · terus mendengarkan', fr: 'Envoie chaque phrase automatiquement · écoute en continu', de: 'Sendet jeden Satz automatisch · hört weiter zu', ar: 'يرسل كل جملة تلقائيًا · يستمر في الاستماع', hi: 'हर वाक्य अपने आप भेजें · सुनते रहें', el: 'Στέλνει κάθε πρόταση αυτόματα · συνεχίζει να ακούει', he: 'שולח כל משפט אוטומטית · ממשיך להקשיב' },
+    micHintIdle: { ko: '한 문장만 듣고 멈춥니다', en: 'Listens for one sentence, then stops', zh: '只聆听一句后停止', 'zh-TW': '只聆聽一句後停止', ja: '一文だけ聞いて停止します', ru: 'Слушает одну фразу и останавливается', es: 'Escucha una frase y se detiene', vi: 'Nghe một câu rồi dừng', th: 'ฟังหนึ่งประโยคแล้วหยุด', id: 'Mendengarkan satu kalimat lalu berhenti', fr: 'Écoute une phrase puis s’arrête', de: 'Hört einen Satz und stoppt dann', ar: 'يستمع إلى جملة واحدة ثم يتوقف', hi: 'एक वाक्य सुनकर रुक जाता है', el: 'Ακούει μία πρόταση και σταματά', he: 'מקשיב למשפט אחד ואז עוצר' },
+    errPerm: { ko: '마이크 권한이 필요합니다 — 주소창의 마이크/사이트 설정에서 마이크를 「허용」으로 바꿔 주세요', en: 'Microphone permission needed — allow the microphone in your browser’s site settings', zh: '需要麦克风权限 — 请在浏览器地址栏/网站设置中允许使用麦克风', 'zh-TW': '需要麥克風權限 — 請在瀏覽器網址列/網站設定中允許使用麥克風', ja: 'マイクの許可が必要です — ブラウザのアドレスバー/サイト設定でマイクを「許可」にしてください', ru: 'Нужен доступ к микрофону — разрешите микрофон в настройках сайта в браузере', es: 'Se necesita permiso de micrófono — permite el micrófono en los ajustes del sitio de tu navegador', vi: 'Cần quyền truy cập micrô — hãy cho phép micrô trong cài đặt trang web của trình duyệt', th: 'ต้องอนุญาตไมโครโฟน — โปรดอนุญาตไมโครโฟนในการตั้งค่าเว็บไซต์ของเบราว์เซอร์', id: 'Perlu izin mikrofon — izinkan mikrofon di pengaturan situs browser Anda', fr: 'Autorisation du micro requise — autorisez le micro dans les paramètres du site de votre navigateur', de: 'Mikrofonberechtigung erforderlich — erlauben Sie das Mikrofon in den Website-Einstellungen des Browsers', ar: 'يلزم إذن الميكروفون — اسمح بالميكروفون من إعدادات الموقع في المتصفح', hi: 'माइक्रोफ़ोन की अनुमति चाहिए — ब्राउज़र की साइट सेटिंग्स में माइक्रोफ़ोन को अनुमति दें', el: 'Απαιτείται άδεια μικροφώνου — επιτρέψτε το μικρόφωνο στις ρυθμίσεις ιστότοπου του προγράμματος περιήγησης', he: 'נדרש אישור למיקרופון — אפשרו את המיקרופון בהגדרות האתר בדפדפן' },
+    errBlocked: { ko: '이 브라우저/인앱 화면에서는 마이크 인식이 제한됩니다 — Safari/Chrome에서 열거나 키보드 마이크(받아쓰기)·직접 입력을 이용해 주세요', en: 'Voice input is limited in this browser/in-app view — open in Safari/Chrome, or use the keyboard microphone (dictation) or type your message', zh: '此浏览器/应用内页面限制了语音识别 — 请在 Safari/Chrome 中打开，或使用键盘麦克风（听写）·直接输入', 'zh-TW': '此瀏覽器/應用程式內頁面限制了語音辨識 — 請在 Safari/Chrome 中開啟，或使用鍵盤麥克風（聽寫）·直接輸入', ja: 'このブラウザ/アプリ内画面では音声認識が制限されます — Safari/Chrome で開くか、キーボードのマイク（音声入力）・直接入力をご利用ください', ru: 'В этом браузере или встроенном окне распознавание речи ограничено — откройте в Safari/Chrome либо используйте микрофон клавиатуры (диктовку) или введите текст', es: 'El reconocimiento de voz está limitado en este navegador/vista integrada — ábrelo en Safari/Chrome o usa el micrófono del teclado (dictado) o escribe el mensaje', vi: 'Nhận diện giọng nói bị hạn chế trong trình duyệt/khung ứng dụng này — hãy mở bằng Safari/Chrome hoặc dùng micrô bàn phím (đọc chính tả) hoặc nhập trực tiếp', th: 'การรู้จำเสียงถูกจำกัดในเบราว์เซอร์/หน้าจอในแอปนี้ — โปรดเปิดใน Safari/Chrome หรือใช้ไมโครโฟนของแป้นพิมพ์ (การเขียนตามคำบอก) หรือพิมพ์ข้อความเอง', id: 'Pengenalan suara terbatas di browser/tampilan dalam aplikasi ini — buka di Safari/Chrome, atau gunakan mikrofon keyboard (dikte) atau ketik pesan', fr: 'La reconnaissance vocale est limitée dans ce navigateur/cette vue intégrée — ouvrez dans Safari/Chrome, ou utilisez le micro du clavier (dictée) ou saisissez le texte', de: 'Die Spracherkennung ist in diesem Browser/In-App-Fenster eingeschränkt — in Safari/Chrome öffnen oder das Tastaturmikrofon (Diktat) bzw. die Tastatur nutzen', ar: 'التعرّف على الصوت محدود في هذا المتصفح/العرض داخل التطبيق — افتح الصفحة في Safari/Chrome أو استخدم ميكروفون لوحة المفاتيح (الإملاء) أو اكتب رسالتك', hi: 'इस ब्राउज़र/इन-ऐप स्क्रीन में वॉइस पहचान सीमित है — इसे Safari/Chrome में खोलें या कीबोर्ड माइक्रोफ़ोन (डिक्टेशन)·सीधे टाइपिंग का उपयोग करें', el: 'Η αναγνώριση ομιλίας είναι περιορισμένη σε αυτό το πρόγραμμα περιήγησης/ενσωματωμένη προβολή — ανοίξτε στο Safari/Chrome ή χρησιμοποιήστε το μικρόφωνο του πληκτρολογίου (υπαγόρευση) ή πληκτρολογήστε', he: 'זיהוי דיבור מוגבל בדפדפן/בתצוגה בתוך האפליקציה — פתחו ב-Safari/Chrome או השתמשו במיקרופון המקלדת (הכתבה) או הקלידו הודעה' },
+    errNet: { ko: '네트워크 상태가 불안정해 음성 인식을 할 수 없습니다 — 연결을 확인한 뒤 다시 시도해 주세요', en: 'Network problem — check your connection and try voice input again', zh: '网络不稳定，无法进行语音识别 — 请检查网络后重试', 'zh-TW': '網路不穩定，無法進行語音辨識 — 請檢查網路後重試', ja: 'ネットワークが不安定で音声認識ができません — 接続を確認して再度お試しください', ru: 'Нестабильная сеть — распознавание речи невозможно. Проверьте подключение и повторите', es: 'Problema de red: no se puede usar el reconocimiento de voz. Comprueba la conexión y vuelve a intentarlo', vi: 'Mạng không ổn định nên không thể nhận diện giọng nói — kiểm tra kết nối rồi thử lại', th: 'เครือข่ายไม่เสถียร จึงไม่สามารถรู้จำเสียงได้ — ตรวจสอบการเชื่อมต่อแล้วลองอีกครั้ง', id: 'Jaringan bermasalah sehingga pengenalan suara tidak bisa — periksa koneksi lalu coba lagi', fr: 'Problème de réseau — la reconnaissance vocale est indisponible. Vérifiez votre connexion et réessayez', de: 'Netzwerkproblem — Spracherkennung nicht möglich. Verbindung prüfen und erneut versuchen', ar: 'مشكلة في الشبكة — تعذّر التعرف على الصوت. تحقق من الاتصال وأعد المحاولة', hi: 'नेटवर्क समस्या — वॉइस पहचान उपलब्ध नहीं। कनेक्शन जाँचें और फिर कोशिश करें', el: 'Πρόβλημα δικτύου — δεν είναι δυνατή η αναγνώριση ομιλίας. Ελέγξτε τη σύνδεση και δοκιμάστε ξανά', he: 'בעיית רשת — זיהוי דיבור אינו זמין. בדקו את החיבור ונסו שוב' },
+    errAudio: { ko: '마이크를 찾을 수 없습니다 — 마이크가 연결되어 있는지 확인해 주세요', en: 'No microphone found — check that a microphone is connected', zh: '未找到麦克风 — 请检查麦克风是否已连接', 'zh-TW': '找不到麥克風 — 請檢查麥克風是否已連接', ja: 'マイクが見つかりません — マイクが接続されているか確認してください', ru: 'Микрофон не найден — проверьте, подключён ли микрофон', es: 'No se encontró micrófono — comprueba que haya uno conectado', vi: 'Không tìm thấy micrô — kiểm tra xem micrô đã được kết nối chưa', th: 'ไม่พบไมโครโฟน — โปรดตรวจสอบว่าเชื่อมต่อไมโครโฟนแล้วหรือไม่', id: 'Mikrofon tidak ditemukan — periksa apakah mikrofon terhubung', fr: 'Aucun microphone trouvé — vérifiez qu’un micro est connecté', de: 'Kein Mikrofon gefunden — prüfen Sie, ob ein Mikrofon angeschlossen ist', ar: 'لم يتم العثور على ميكروفون — تحقق من توصيل الميكروفون', hi: 'माइक्रोफ़ोन नहीं मिला — जाँचें कि माइक्रोफ़ोन कनेक्ट है या नहीं', el: 'Δεν βρέθηκε μικρόφωνο — ελέγξτε αν είναι συνδεδεμένο μικρόφωνο', he: 'לא נמצא מיקרופון — בדקו שהמיקרופון מחובר' },
+    errUnknown: { ko: '음성 인식 중 오류가 났습니다 — 다시 시도하거나 직접 입력해 주세요', en: 'Voice recognition error — please try again or type your message', zh: '语音识别出错 — 请重试或直接输入', 'zh-TW': '語音辨識發生錯誤 — 請重試或直接輸入', ja: '音声認識でエラーが発生しました — もう一度試すか、直接入力してください', ru: 'Ошибка распознавания речи — повторите попытку или введите текст', es: 'Error de reconocimiento de voz — vuelve a intentarlo o escribe el mensaje', vi: 'Lỗi nhận diện giọng nói — hãy thử lại hoặc nhập trực tiếp', th: 'เกิดข้อผิดพลาดในการรู้จำเสียง — โปรดลองอีกครั้งหรือพิมพ์ข้อความ', id: 'Terjadi kesalahan pengenalan suara — coba lagi atau ketik pesan', fr: 'Erreur de reconnaissance vocale — réessayez ou saisissez le texte', de: 'Spracherkennungsfehler — bitte erneut versuchen oder tippen', ar: 'حدث خطأ في التعرف على الصوت — أعد المحاولة أو اكتب رسالتك', hi: 'वॉइस पहचान में त्रुटि — फिर कोशिश करें या संदेश टाइप करें', el: 'Σφάλμα αναγνώρισης ομιλίας — δοκιμάστε ξανά ή πληκτρολογήστε', he: 'שגיאת זיהוי דיבור — נסו שוב או הקלידו הודעה' },
+    errLoop: { ko: '오류가 반복되어 마이크를 꺼 두었습니다 — 다시 시도하거나 직접 입력해 주세요', en: 'Microphone stopped after repeated errors — try again or type your message', zh: '由于错误反复发生，已关闭麦克风 — 请重试或直接输入', 'zh-TW': '因錯誤反覆發生，已關閉麥克風 — 請重試或直接輸入', ja: 'エラーが続いたためマイクをオフにしました — もう一度試すか、直接入力してください', ru: 'Микрофон отключён из-за повторяющихся ошибок — повторите попытку или введите текст', es: 'Micrófono detenido tras errores repetidos — vuelve a intentarlo o escribe', vi: 'Đã tắt micrô do lỗi lặp lại — hãy thử lại hoặc nhập trực tiếp', th: 'ปิดไมโครโฟนเพราะเกิดข้อผิดพลาดซ้ำ — โปรดลองอีกครั้งหรือพิมพ์ข้อความ', id: 'Mikrofon dihentikan karena kesalahan berulang — coba lagi atau ketik pesan', fr: 'Micro arrêté après des erreurs répétées — réessayez ou saisissez le texte', de: 'Mikrofon nach wiederholten Fehlern gestoppt — erneut versuchen oder tippen', ar: 'تم إيقاف الميكروفون بسبب تكرار الأخطاء — أعد المحاولة أو اكتب رسالتك', hi: 'बार-बार त्रुटि होने पर माइक्रोफ़ोन बंद कर दिया गया — फिर कोशिश करें या टाइप करें', el: 'Το μικρόφωνο σταμάτησε μετά από επαναλαμβανόμενα σφάλματα — δοκιμάστε ξανά ή πληκτρολογήστε', he: 'המיקרופון הופסק לאחר שגיאות חוזרות — נסו שוב או הקלידו הודעה' },
     placeholder: { ko: '말하거나 입력하세요', en: 'Speak or type a message', zh: '说话或输入消息', 'zh-TW': '說話或輸入訊息', ja: '話すか、入力してください', ru: 'Говорите или введите текст', es: 'Habla o escribe un mensaje', vi: 'Nói hoặc nhập tin nhắn', th: 'พูดหรือพิมพ์ข้อความ', id: 'Bicara atau ketik pesan', fr: 'Parlez ou écrivez un message', de: 'Sprechen oder schreiben', ar: 'تحدث أو اكتب رسالة', hi: 'बोलें या संदेश लिखें', el: 'Μιλήστε ή γράψτε μήνυμα', he: 'דברו או הקלידו הודעה' },
     send: { ko: '전송', en: 'Send', zh: '发送', 'zh-TW': '傳送', ja: '送信', ru: 'Отправить', es: 'Enviar', vi: 'Gửi', th: 'ส่ง', id: 'Kirim', fr: 'Envoyer', de: 'Senden', ar: 'إرسال', hi: 'भेजें', el: 'Αποστολή', he: 'שלח' },
     empty: { ko: '아직 대화가 없습니다. 첫 문장을 보내 보세요.', en: 'No messages yet. Say something first.', zh: '还没有对话，发送第一句吧', 'zh-TW': '還沒有對話，傳送第一句吧', ja: 'まだ会話がありません。最初の一言を送ってみましょう', ru: 'Сообщений пока нет. Начните первым.', es: 'Aún no hay mensajes. Envía el primero.', vi: 'Chưa có tin nhắn. Hãy gửi câu đầu tiên.', th: 'ยังไม่มีข้อความ เริ่มส่งประโยคแรกได้เลย', id: 'Belum ada pesan. Kirim kalimat pertama.', fr: 'Aucun message. Envoyez le premier.', de: 'Noch keine Nachrichten.', ar: 'لا توجد رسائل بعد. أرسل أول جملة.', hi: 'अभी कोई संदेश नहीं। पहला वाक्य भेजें।', el: 'Δεν υπάρχουν μηνύματα. Στείλτε το πρώτο.', he: 'אין הודעות עדיין. שלחו את המשפט הראשון.' },
@@ -288,6 +305,7 @@
 
   function pickLanguage(lang) {
     if (LANGS.indexOf(lang) < 0) return;
+    unlockTts();
     MY_LANG = lang;
     lsSet(LS_LANG, lang);
     var nm = (document.getElementById('ipName') && document.getElementById('ipName').value || '').trim().slice(0, 20);
@@ -418,9 +436,17 @@
   function quickText(q) { return MY_LANG === 'en' ? q.en : q.ko; }
 
   function composeHTML() {
-    return '<div class="ip-micstate" id="ipMicState" hidden></div>' +
+    var cont = !!MIC.cont;
+    /* 🎙️ 한 번 탭 안내 · 상태 라벨 · 🔁 연속 통역 토글 (2026-12-23) */
+    return '<div class="ip-voicebar" id="ipVoiceBar">' +
+        '<button type="button" class="ip-mic" id="ipMic" data-ip="mic" aria-label="' + esc(t('micIdle')) + '" aria-pressed="false" title="' + esc(t('micTapHint')) + '">' +
+          '<span class="ip-mic-tx" id="ipMicLabel">' + esc(t('micIdle')) + '</span></button>' +
+        '<button type="button" class="ip-contbtn' + (cont ? ' on' : '') + '" id="ipContBtn" data-ip="cont" role="switch" aria-checked="' + (cont ? 'true' : 'false') + '" aria-label="🔁 ' + esc(t('micCont')) + '" title="' + esc(t('micCont')) + '">' +
+          '<span aria-hidden="true">🔁</span> <span>' + esc(t('micCont')) + '</span> <b id="ipContState">' + (cont ? 'ON' : 'OFF') + '</b></button>' +
+      '</div>' +
+      '<div class="ip-michint" id="ipMicHint">' + esc(t('micTapHint') + ' · ' + t(cont ? 'micHintCont' : 'micHintIdle')) + '</div>' +
+      '<div class="ip-micstate" id="ipMicState" role="status" aria-live="polite" hidden></div>' +
       '<form class="ip-compose" id="ipCompose" autocomplete="off">' +
-      '<button type="button" class="ip-mic" id="ipMic" data-ip="mic" aria-label="' + esc(t('mic')) + '" aria-pressed="false">🎤</button>' +
       '<input class="ip-input" id="ipInput" type="text" maxlength="600" autocomplete="off" enterkeyhint="send" placeholder="' + esc(t('placeholder')) + '" aria-label="' + esc(t('placeholder')) + '">' +
       '<button type="submit" class="ip-send" id="ipSend">' + esc(t('send')) + '</button>' +
       '</form>';
@@ -523,6 +549,9 @@
     paintLog(true);
     updatePeopleUI();
     setConn(ST.conn);
+    setCont(MIC.cont);
+    setMic(false);
+    setMicMsg('', false);
   }
 
   /* ============================================================ 로그(대화 기록) */
@@ -721,6 +750,27 @@
 
   /* ============================================================ TTS · 음성 인식 */
   var voiceCache = null;
+  var TTS_UNLOCKED = false;
+  /* iOS Safari — 사용자 제스처(첫 탭) 안에서 무음 빈 발화를 한 번 재생해 두면, 이후 번역이 도착했을 때
+     제스처 없이도 자동 듣기(TTS)가 재생될 확률이 크게 높아집니다 (2026-12-23) */
+  function unlockTts() {
+    if (TTS_UNLOCKED) return;
+    if (!('speechSynthesis' in window) || typeof SpeechSynthesisUtterance !== 'function') return;
+    TTS_UNLOCKED = true;
+    try {
+      var u = new SpeechSynthesisUtterance(' ');
+      u.volume = 0; u.rate = 1;
+      u.lang = TTS[MY_LANG] || 'en-US';
+      window.speechSynthesis.speak(u);
+    } catch (e) { TTS_UNLOCKED = false; }
+  }
+  try {
+    if ('speechSynthesis' in window && typeof window.speechSynthesis.addEventListener === 'function') {
+      window.speechSynthesis.addEventListener('voiceschanged', function () {
+        try { voiceCache = window.speechSynthesis.getVoices() || []; } catch (e) { }
+      });
+    }
+  } catch (e) { }
   function speak(text, lang) {
     text = String(text || '').trim();
     if (!text) return;
@@ -730,7 +780,7 @@
       var u = new SpeechSynthesisUtterance(text);
       u.lang = TTS[lang] || 'en-US';
       u.rate = lang === 'ko' ? 0.96 : 0.94;
-      if (!voiceCache) voiceCache = window.speechSynthesis.getVoices() || [];
+      if (!voiceCache || !voiceCache.length) voiceCache = window.speechSynthesis.getVoices() || [];
       var list = voiceCache, hit = null, base = u.lang.split('-')[0].toLowerCase();
       for (var i = 0; i < list.length; i++) {
         var vl = String(list[i].lang || '').replace('_', '-').toLowerCase();
@@ -749,43 +799,199 @@
     speak(txt || (m && m.tr && m.tr[lang]) || (m && m.text), lang);
   }
 
+  /* ------------------------------------------------------------ 음성 입력 — 「한 번 눌러 말하기」 · 🔁 연속 통역 (2026-12-23)
+     · 대기: 「🎙️ 한 번 눌러 말하기」 (툴팁·보조문구 「꾹 누르지 말고 한 번만 탭하세요」)
+       듣는 중: 빨간 펄스 + 「⏹ 듣는 중 · 다시 눌러 멈춤」
+     · 🔁 연속 통역 ON(기본): 한 문장을 인식·전송한 뒤 300ms 가드 후 자동으로 다시 듣습니다.
+       사용자가 다시 눌러 멈추거나 연속 통역을 끌 때까지 계속. OFF: 한 문장만 듣고 멈춤.
+     · 중복 전송 방지(같은 문장 2.5초) · onend 1회만 처리 · 오류 3회 반복 시 자동 정지(무한 루프 방지)
+     · 오류 안내: not-allowed/permission-denied → 권한 · service-not-allowed/미지원 → Safari/Chrome 안내
+                 network → 네트워크 · audio-capture → 마이크 없음 · 그 밖 → 일반 오류 */
   var SR = window.SpeechRecognition || window.webkitSpeechRecognition;
   var REC = null;
+  var MIC = {
+    active: false,
+    cont: lsGet(LS_CONT, '1') !== '0',
+    timer: null,
+    session: null,
+    errStreak: 0,
+    emptyStreak: 0,
+    lastSent: '', lastSentAt: 0
+  };
+  function micErrKey(code) {
+    code = String(code || '').toLowerCase();
+    if (code === 'not-allowed' || code === 'permission-denied') return 'errPerm';
+    if (code === 'service-not-allowed' || code === 'unsupported') return 'errBlocked';
+    if (code === 'network') return 'errNet';
+    if (code === 'audio-capture') return 'errAudio';
+    if (code === 'loop') return 'errLoop';
+    return 'errUnknown';
+  }
+  function setMicMsg(msg, isErr) {
+    var st = document.getElementById('ipMicState');
+    if (!st) return;
+    if (!msg) { st.hidden = true; st.textContent = ''; st.className = 'ip-micstate'; return; }
+    st.hidden = false; st.textContent = msg;
+    st.className = 'ip-micstate' + (isErr ? ' err' : '');
+  }
+  function showMicErr(code) {
+    var msg = t(micErrKey(code));
+    setMicMsg(msg, true);
+    toast(msg);
+  }
   function setMic(on) {
     var b = document.getElementById('ipMic');
-    if (b) { b.classList.toggle('on', !!on); b.setAttribute('aria-pressed', on ? 'true' : 'false'); }
-    var st = document.getElementById('ipMicState');
-    if (st) { st.textContent = on ? t('listening') : ''; st.hidden = !on; }
+    if (b) {
+      b.classList.toggle('on', !!on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      b.setAttribute('aria-label', on ? t('micListening') : t('micIdle'));
+      b.setAttribute('title', on ? t('micListening') : t('micTapHint'));
+      var lb = document.getElementById('ipMicLabel');
+      if (lb) lb.textContent = on ? t('micListening') : t('micIdle');
+    }
+    var hint = document.getElementById('ipMicHint');
+    if (hint) hint.textContent = micHintText();
+  }
+  function micHintText() {
+    if (MIC.active) return t(MIC.cont ? 'micHintCont' : 'micHintIdle');
+    return t('micTapHint') + ' · ' + t(MIC.cont ? 'micHintCont' : 'micHintIdle');
+  }
+  function setCont(on) {
+    MIC.cont = !!on;
+    lsSet(LS_CONT, MIC.cont ? '1' : '0');
+    var b = document.getElementById('ipContBtn');
+    if (b) {
+      b.classList.toggle('on', MIC.cont);
+      b.setAttribute('aria-checked', MIC.cont ? 'true' : 'false');
+      var cs = document.getElementById('ipContState');
+      if (cs) cs.textContent = MIC.cont ? 'ON' : 'OFF';
+    }
+    var hint = document.getElementById('ipMicHint');
+    if (hint) hint.textContent = micHintText();
+  }
+  function clearMicRestart() { if (MIC.timer) { clearTimeout(MIC.timer); MIC.timer = null; } }
+  function stopMic() {
+    MIC.active = false;
+    clearMicRestart();
+    var r = REC;
+    if (r) {
+      try { r.stop(); } catch (e) { }
+      /* onend 가 오지 않는 환경 대비 — 800ms 뒤에도 정리되지 않으면 강제 종료 */
+      setTimeout(function () {
+        if (REC === r) { REC = null; MIC.session = null; try { r.abort && r.abort(); } catch (e) { } setMic(false); }
+      }, 800);
+    } else {
+      MIC.session = null;
+      setMic(false);
+    }
   }
   function toggleMic() {
-    if (REC) { try { REC.stop(); } catch (e) { } return; }
-    if (!SR) { toast(t('micNo')); return; }
+    unlockTts();
+    if (MIC.active || REC) { stopMic(); return; }
+    MIC.errStreak = 0; MIC.emptyStreak = 0;
+    startMic();
+  }
+  function toggleCont() {
+    unlockTts();
+    setCont(!MIC.cont);
+    if (!MIC.cont && (MIC.active || REC)) stopMic();   /* 연속 통역을 끄면 지금 듣던 것도 멈춤 */
+  }
+  function startMic() {
+    if (!SR) { MIC.active = false; setMic(false); showMicErr('unsupported'); return; }
+    if (REC) return;
+    clearMicRestart();
     var input = document.getElementById('ipInput');
-    var base = input ? input.value.trim() : '';
     try {
-      REC = new SR();
-      REC.lang = TTS[MY_LANG] || 'en-US';
-      REC.interimResults = true;
-      REC.continuous = false;
-      REC.maxAlternatives = 1;
-      REC.onstart = function () { setMic(true); };
-      REC.onresult = function (ev) {
-        var s = '';
-        for (var i = 0; i < ev.results.length; i++) s += ev.results[i][0].transcript;
-        if (input) input.value = ((base ? base + ' ' : '') + s.trim()).slice(0, 600);
+      var r = new SR();
+      r.lang = TTS[MY_LANG] || 'en-US';
+      r.interimResults = true;
+      r.continuous = false;      /* 한 문장씩 — 연속 통역은 onend 뒤 300ms 가드로 안전하게 다시 start() */
+      r.maxAlternatives = 1;
+      var sess = { handled: 0, text: '', heard: false, ended: false, fatal: false, err: '', startedAt: Date.now(), base: input ? input.value.trim() : '' };
+      REC = r;
+      MIC.session = sess;
+      MIC.active = true;
+      r.onstart = function () {
+        if (REC !== r) return;
+        sess.startedAt = Date.now();
+        setMic(true);
+        setMicMsg('', false);
       };
-      REC.onerror = function (ev) {
-        var code = ev && ev.error;
-        if (code !== 'no-speech' && code !== 'aborted') toast(t('micNo'));
+      r.onresult = function (ev) {
+        if (REC !== r) return;
+        var res = (ev && ev.results) || [], fin = '', interim = '';
+        for (var i = sess.handled; i < res.length; i++) {
+          var row = res[i];
+          var tr = (row && row[0] && row[0].transcript || '').trim();
+          if (!tr) continue;
+          if (row.isFinal) { fin += (fin ? ' ' : '') + tr; sess.handled = i + 1; }
+          else interim += (interim ? ' ' : '') + tr;
+        }
+        if (fin) sess.text = (sess.text ? sess.text + ' ' : '') + fin;
+        var show = (sess.text + (interim ? (sess.text ? ' ' : '') + interim : '')).trim();
+        if (show) {
+          sess.heard = true;
+          if (input) input.value = ((sess.base ? sess.base + ' ' : '') + show).slice(0, 600);
+        }
       };
-      REC.onend = function () {
-        REC = null; setMic(false);
-        var v = input ? input.value.trim() : '';
-        if (v) sendUtter(v);
+      r.onerror = function (ev) {
+        if (REC !== r) return;
+        var code = String(ev && ev.error || '');
+        sess.err = code;
+        if (code === 'no-speech' || code === 'aborted') return;   /* 조용했거나 사용자가 멈춤 — 오류 아님 */
+        MIC.errStreak++;
+        showMicErr(code);
+        if (code === 'not-allowed' || code === 'service-not-allowed' || code === 'network' || code === 'audio-capture') sess.fatal = true;
       };
-      REC.start();
+      r.onend = function () {
+        if (REC === r) REC = null;
+        if (sess.ended) return;
+        sess.ended = true;
+        onRecEnd(sess);
+      };
+      r.start();
     } catch (e) {
-      REC = null; setMic(false); toast(t('micNo'));
+      REC = null; MIC.session = null;
+      MIC.errStreak++;
+      if (MIC.errStreak >= 3 || !MIC.cont) { MIC.active = false; setMic(false); showMicErr(MIC.errStreak >= 3 ? 'loop' : 'unknown'); }
+      else {
+        showMicErr('unknown');
+        setMic(true);
+        clearMicRestart();
+        MIC.timer = setTimeout(function () { MIC.timer = null; if (MIC.active && MIC.cont) startMic(); }, 400);
+      }
+    }
+  }
+  function onRecEnd(sess) {
+    var input = document.getElementById('ipInput');
+    var now = Date.now();
+    /* ① 인식된 말이 있으면 한 번만 전송 — 직전과 같은 문장이 2.5초 안에 또 들어오면 중복으로 보고 건너뜀 */
+    if (sess && sess.heard && input) {
+      var text = input.value.replace(/\s+/g, ' ').trim().slice(0, 600);
+      if (text && !(text === MIC.lastSent && now - MIC.lastSentAt < 2500)) {
+        if (sendUtter(text)) { MIC.lastSent = text; MIC.lastSentAt = now; input.value = ''; }
+      } else if (text) {
+        input.value = '';
+      }
+    }
+    if (sess && sess.heard) { MIC.errStreak = 0; MIC.emptyStreak = 0; }
+    /* ② 다시 들을지 결정 */
+    var keep = MIC.active && MIC.cont && !(sess && sess.fatal);
+    if (keep) {
+      if (MIC.errStreak >= 3) { MIC.active = false; MIC.session = null; setMic(false); showMicErr('loop'); return; }
+      if (sess && !sess.heard && (now - (sess.startedAt || now)) < 500) MIC.emptyStreak++;
+      if (MIC.emptyStreak >= 10) { MIC.active = false; MIC.session = null; setMic(false); showMicErr('loop'); return; }
+      var wait = MIC.emptyStreak >= 4 ? 400 : 300;      /* 200~400ms 재시작 가드 */
+      setMic(true);
+      clearMicRestart();
+      MIC.timer = setTimeout(function () {
+        MIC.timer = null;
+        if (MIC.active && MIC.cont) startMic();
+      }, wait);
+    } else {
+      MIC.active = false;
+      MIC.session = null;
+      setMic(false);
     }
   }
 
@@ -971,6 +1177,7 @@
       lang: MY_LANG, text: text, at: Date.now(), tr: {}
     };
     ST.msgs.push(m);
+    if (MIC.session) MIC.session.base = '';
     saveLog();
     paintLog(true);
     broadcast('utter', m);
@@ -1169,6 +1376,7 @@
 
   function bindEvents() {
     document.addEventListener('click', function (e) {
+      unlockTts();   /* iOS Safari — 첫 사용자 탭에서 TTS 잠금 해제 */
       var el = e.target && e.target.closest ? e.target.closest('[data-ip]') : null;
       if (!el) {
         if (e.target && e.target.id === 'ipModal') closeModal();
@@ -1184,6 +1392,7 @@
       if (act === 'newroom') { e.preventDefault(); newRoom(); return; }
       if (act === 'clear') { e.preventDefault(); clearRoom(); return; }
       if (act === 'mic') { e.preventDefault(); toggleMic(); return; }
+      if (act === 'cont') { e.preventDefault(); toggleCont(); return; }
       if (act === 'quick') {
         e.preventDefault();
         var qi = Number(el.getAttribute('data-i')) || 0;
@@ -1198,14 +1407,14 @@
       if (act === 'modal-close') { e.preventDefault(); closeModal(); return; }
     });
     document.addEventListener('submit', function (e) {
-      if (e.target && e.target.id === 'ipCompose') { e.preventDefault(); submitInput(); }
+      if (e.target && e.target.id === 'ipCompose') { e.preventDefault(); unlockTts(); submitInput(); }
     });
     document.addEventListener('change', function (e) {
       var el = e.target;
       if (!el || !el.id) return;
       if (el.id === 'ipMyLang') changeMyLang(el.value);
       else if (el.id === 'ipHostLang') changeHostLang(el.value);
-      else if (el.id === 'ipAuto') { ST.autoSpeak = !!el.checked; lsSet(LS_AUTO, ST.autoSpeak ? '1' : '0'); }
+      else if (el.id === 'ipAuto') { ST.autoSpeak = !!el.checked; lsSet(LS_AUTO, ST.autoSpeak ? '1' : '0'); if (ST.autoSpeak) unlockTts(); }
     });
     document.addEventListener('keydown', function (e) {
       if (e.key === 'Escape') closeModal();
@@ -1246,12 +1455,13 @@
 
   /* 검증 · 디버그용 (읽기 전용에 가깝게) */
   window.IP_INTERP = {
-    v: '20261221a',
+    v: '20261223a',
     room: function () { return P.room; },
     isHost: function () { return P.isHost; },
     myLang: function () { return MY_LANG; },
     guestUrl: guestUrl,
     state: ST,
+    mic: function () { return { active: MIC.active, cont: MIC.cont, errStreak: MIC.errStreak, hasSR: !!SR, ready: !!REC }; },
     transcript: function () { return transcriptText(); }
   };
 })();

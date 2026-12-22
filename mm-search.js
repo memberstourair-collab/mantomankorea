@@ -458,7 +458,8 @@
   }
   /* MM_NAV.restoreSheet 이 호출 — 뒤로가기로 검색 화면을 되살릴 때 */
   window.mmSearchOpen = function (q) {
-    if (typeof q === 'string' && q) S.q = q;
+    /* 뒤로가기로 되살릴 때는 직전에 입력하던 검색어(S.q)를 그대로 보존한다 — 비어 있을 때만 저장된 인자를 씁니다 */
+    if (!S.q && typeof q === 'string' && q) S.q = q;
     try { if (typeof window.closeSheet === 'function') window.closeSheet(); } catch (e) { }
     show(S.q);
   };

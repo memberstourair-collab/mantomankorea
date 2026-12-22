@@ -1,6 +1,208 @@
 /* Hidden Local Times — sample articles (창간 준비호 샘플 콘텐츠) */
 window.HLT_ARTICLES = [
  {
+  "id": "yangyang-shanghai-first-flight",
+  "cat": "korea",
+  "featured": "hero",
+  "date": "2026-12-22T08:10:00+09:00",
+  "read": 8,
+  "byline": {
+   "ko": "취재·글 히든로컬타임즈 강원 취재팀 / 사진 자료사진",
+   "en": "Reporting by the Hidden Local Times Gangwon desk / Photos: file",
+   "ja": "取材・文 ヒドゥンローカルタイムズ江原取材班／写真＝資料",
+   "zh": "采访·文 隐藏本地时报江原采访组／照片＝资料"
+  },
+  "place": {
+   "ko": "강원 양양·속초",
+   "en": "Yangyang & Sokcho, Gangwon",
+   "ja": "江原・襄陽・束草",
+   "zh": "江原·襄阳·束草"
+  },
+  "title": {
+   "ko": "174석 중 154석 채워 이륙 — 양양~상하이 첫 편 88.5%, 크리스마스엔 99%",
+   "en": "154 of 174 seats filled: Yangyang–Shanghai opens at 88.5 per cent, with 99 per cent for Christmas",
+   "ja": "174席のうち154席で離陸——襄陽～上海の初便搭乗率88.5%、クリスマス便は99%",
+   "zh": "174座中154座起飞——襄阳—上海首班客座率88.5%，圣诞航班近99%"
+  },
+  "dek": {
+   "ko": "파라타항공 양양~상하이 정기편이 21일 밤 첫 출국편 탑승률 88.5%로 문을 열었다. 174석 중 154명이 탔다. 중국에서 오는 첫 입국편은 40%에 머물렀지만 26일과 29일 입국편은 99%다. 양양군은 2월 12일까지 공항과 양양읍내를 잇는 무료 셔틀버스를 운행한다.",
+   "en": "Parata Air's scheduled Yangyang–Shanghai service opened on the night of 21 December with the first outbound flight 88.5 per cent full — 154 of 174 seats. The first inbound flight from China was 40 per cent booked, but the 26 and 29 December inbound flights stand at 99 per cent. Yangyang County runs a free shuttle between the airport and the town centre until 12 February.",
+   "ja": "パラタ航空の襄陽～上海定期便が21日夜、初便の搭乗率88.5%で開いた。174席のうち154人が乗った。中国からの初の入国便は40%にとどまったが、26日と29日の入国便は99%。襄陽郡は2月12日まで空港と襄陽邑内を結ぶ無料シャトルバスを運行する。",
+   "zh": "Parata航空襄阳—上海定期航线21日晚以首班出境航班客座率88.5%启航，174座中有154人登机。来自中国的首班入境航班预订率停留在40%，但26日和29日的入境航班已达99%。襄阳郡将在2月12日前运行机场与襄阳邑内之间的免费班车。"
+  },
+  "img": {
+   "src": "assets/img/yangyang.jpg",
+   "cap": {
+    "ko": "양양읍 전경. 양양국제공항은 21일 3년 7개월 만에 국제선 정기편을 재개하고 파라타항공 양양~상하이 첫 편을 띄웠다. (자료사진)",
+    "en": "Yangyang town. On 21 December Yangyang International Airport resumed scheduled international service after three years and seven months, launching Parata Air's first Yangyang–Shanghai flight. (File photo)",
+    "ja": "襄陽邑の全景。襄陽国際空港は21日、3年7か月ぶりに国際線定期便を再開し、パラタ航空の襄陽～上海初便を送り出した。（資料写真）",
+    "zh": "襄阳邑全景。襄阳国际机场21日时隔3年7个月重启国际定期航线，放飞Parata航空襄阳—上海首班航班。（资料照片）"
+   }
+  },
+  "inline": {
+   "src": "assets/img/shanghai.jpg",
+   "cap": {
+    "ko": "상하이 황푸강변. 파라타항공은 양양~상하이(푸둥) 노선을 매주 월·금요일 주 2회 운항한다. (자료사진)",
+    "en": "The Huangpu riverfront in Shanghai. Parata Air flies Yangyang–Shanghai (Pudong) twice a week, on Mondays and Fridays. (File photo)",
+    "ja": "上海・黄浦江のほとり。パラタ航空は襄陽～上海（プドン）線を毎週月・金曜の週2便運航する。（資料写真）",
+    "zh": "上海黄浦江畔。Parata航空每周一、周五共两班运营襄阳—上海（浦东）航线。（资料照片）"
+   }
+  },
+  "body": {
+   "ko": [
+    "21일 오후 8시 30분쯤 강원 양양국제공항 국제선 출발 전광판에 오후 11시 45분 출발하는 파라타항공 상하이 푸둥행 항공편이 떴다. 2023년 5월 플라이강원이 기업회생절차에 들어가면서 끊겼던 양양공항의 국제선 출국장이 3년 7개월 만에 다시 불을 켰다. 뉴스1이 21일 전한 대로, 이날 오후 9시 30분 양양공항 여객터미널 2층에서는 신원철 강원도 경제부지사와 김정중 양양군수, 윤철민 파라타항공 대표이사, 승객 등이 참석한 가운데 양양~상하이 정기노선 취항식이 열렸다. 참석자들은 기장과 승무원에게 꽃다발을 건네고 상하이로 떠나는 첫 승객들을 환송했다.",
+    "첫 출국편의 좌석은 174석 가운데 154석이 찼다. 파라타항공에 따르면 당초 160명이 예약했다가 6명이 취소하면서 최종 탑승률은 88.5%가 됐다. 강원도가 앞서 제시한 취항 초기 목표 탑승률 70~80%를 웃도는 수치다. 투입 기종은 174석 규모의 에어버스 A320-200이다. 국제선 출국장에서 가족과 함께 상하이 여행에 나선 속초 주민 박 모 씨는 뉴스1에 “가족 모두가 함께 떠나는 첫 여행”이라며 “지역 공항인 양양에서 출발하는 항공편이 생겨 이용하게 됐다”고 말했다. 또 다른 여행객은 “이제 인천까지 안 가도 돼서 너무 좋다”고 했다.",
+    "시간표는 심야 중심이다. 양양을 떠나는 WE813편은 매주 월·금요일 오후 11시 45분에 이륙해 다음 날 현지 시각 오전 2시 상하이 푸둥국제공항에 닿는다. 양양으로 돌아오는 WE814편은 화·토요일 오전 3시 상하이를 출발해 오전 6시 15분 양양에 내린다. 국토교통부는 지난 20일 보도자료에서 파라타항공이 21일부터 이 노선을 주 2회 운항한다고 밝혔다. 연합뉴스는 21일 취항식 소식을 전하며 강원도가 상하이와 화동권의 단체·개별 관광객을 강원으로 유치하겠다고 밝혔다고 보도했다.",
+    "중국에서 들어오는 수요는 편마다 차이가 컸다. 뉴스1에 따르면 22일 오전 양양공항에 도착하는 첫 입국편 예약률은 40% 수준에 머물렀다. 반면 오는 26일과 29일 입국편 예약률은 모두 99%로 만석에 가깝다. 성탄절과 연말 여행 수요가 몰리는 시기라는 점을 감안하면, 연말연시가 지난 뒤에도 이 흐름이 이어질지가 노선 안착의 관건이다.",
+    "강원도와 양양군의 지원도 이어진다. 파이낸셜뉴스에 따르면 강원도는 올해 국제선 운항장려금의 월 지원 한도를 6300만 원에서 1억 2600만 원으로 두 배 늘렸다. 양양군은 첫 출국 시간에 맞춰 내년 2월 12일까지 공항과 양양읍내를 잇는 무료 셔틀버스를 운행한다. 강원도는 항저우 노선 취항을 준비하고 있으며 중국동방항공의 내년 상반기 취항도 추진 중이다. 내년에는 문화체육관광부와 함께 양양·강릉·속초를 하나의 관광권으로 묶어 설악산·동해안과 연계한 체류형 상품을 늘릴 계획이다.",
+    "신원철 경제부지사는 “상하이 하늘길이 다시 이어져 중국인 관광객이 늘면 설악산과 동해안, 스키장은 물론 숙박·외식·교통업계에도 활력이 돌 것”이라며 “수요가 뒷받침되면 주 2회인 운항 횟수를 늘릴 수 있고, 이 노선이 빨리 자리 잡아야 다른 중국 도시로 정기노선을 넓히는 데도 도움이 된다”고 말했다. 김정중 양양군수는 “오랫동안 기다려 온 국제선 취항”이라며 동해안권 지자체와 관광 프로그램 연계, 교통노선 다변화를 준비해 왔다고 밝혔다. 파라타항공은 지난해 9월 양양~제주 국내선으로 양양에 돌아온 뒤 이번에 첫 국제선까지 맡게 됐다.",
+    "실용 정보: 양양~상하이 노선은 월·금요일 오후 11시 45분 양양 출발, 화·토요일 오전 6시 15분 양양 도착이다. 양양군 무료 셔틀은 내년 2월 12일까지 공항과 양양읍내를 오가므로 운행 시간표를 미리 확인하고, 심야 출발에 맞춰 공항 인근 숙소나 택시 편을 함께 살펴 두는 것이 좋다. 상하이 푸둥공항은 제2터미널을 쓰고, 설악산·동해안·스키장 일정은 Korea Pass, 상하이와 중국 현지 일정은 World Pass에서 확인할 수 있다."
+   ],
+   "en": [
+    "Around 8.30 pm on 21 December the departures board in the international hall of Yangyang International Airport in Gangwon showed a Parata Air flight to Shanghai Pudong leaving at 23:45. The international departure hall, dark since Fly Gangwon entered corporate rehabilitation in May 2023, was lit again after three years and seven months. As News1 reported that day, an inauguration ceremony was held at 9.30 pm on the second floor of the passenger terminal, attended by Gangwon Province's economic deputy governor Shin Won-cheol, Yangyang County Governor Kim Jung-joong, Parata Air CEO Yoon Chul-min and passengers. They presented bouquets to the captain and crew and saw off the first passengers bound for Shanghai.",
+    "The first outbound flight filled 154 of its 174 seats. According to Parata Air, 160 people had booked and six cancelled, leaving a final load factor of 88.5 per cent — above the 70–80 per cent initial target set by Gangwon Province. The aircraft is a 174-seat Airbus A320-200. At the departure hall, a Sokcho resident, Park, travelling to Shanghai with his family, told News1 it was “the first trip the whole family is taking together” and that “now that a flight leaves from our local airport in Yangyang, we can use it.” Another passenger said it was “great not to have to go all the way to Incheon any more.”",
+    "The timetable is built around late night. Flight WE813 leaves Yangyang at 23:45 on Mondays and Fridays and lands at Shanghai Pudong International Airport at 02:00 local time the next day. Flight WE814 leaves Shanghai at 03:00 on Tuesdays and Saturdays and arrives in Yangyang at 06:15. In a press release on 20 December the Ministry of Land, Infrastructure and Transport said Parata Air would fly the route twice a week from the 21st. Yonhap News, reporting the ceremony, said the province plans to attract group and independent visitors from Shanghai and the wider East China region to Gangwon.",
+    "Demand from China varied sharply between flights. According to News1, the first inbound flight, arriving at Yangyang on the morning of the 22nd, was 40 per cent booked. The inbound flights on the 26th and 29th, by contrast, were both at 99 per cent, close to full. Given that Christmas and year-end travel demand is concentrated in this period, whether that inflow holds after the holidays will decide whether the route settles in.",
+    "Support from Gangwon Province and Yangyang County continues. According to The Financial News, the province doubled this year's monthly ceiling for its international route incentive from 63 million won to 126 million won. Yangyang County is running a free shuttle bus between the airport and Yangyang town centre until 12 February next year, timed to the first departure. The province is preparing a Yangyang–Hangzhou route and pursuing a China Eastern Airlines service in the first half of next year. Next year it will work with the Ministry of Culture, Sports and Tourism to treat Yangyang, Gangneung and Sokcho as a single tourism zone and expand stay-oriented packages linked to Seoraksan and the east coast.",
+    "“If the Shanghai air link brings in more Chinese visitors, it will revive not only Seoraksan, the east coast and the ski resorts but also lodging, restaurants and transport,” Deputy Governor Shin said. “If demand supports it, we can increase the twice-weekly service, and this route settling in quickly will help us widen scheduled flights to other Chinese cities.” Governor Kim called it a long-awaited reopening and said the county had prepared links with neighbouring east coast governments and a wider choice of transport. Parata Air returned to Yangyang with a domestic Yangyang–Jeju service in September last year and now takes on its first international route.",
+    "Practical notes: the Yangyang–Shanghai flight leaves Yangyang at 23:45 on Mondays and Fridays and arrives back in Yangyang at 06:15 on Tuesdays and Saturdays. Yangyang County's free shuttle, which runs until 12 February, links the airport and the town centre, so check its timetable in advance and look at nearby lodging or taxis for the late departure. Shanghai Pudong uses Terminal 2. Itineraries for Seoraksan, the east coast and ski resorts are on Korea Pass; routes and stays in Shanghai and China are on World Pass."
+   ],
+   "ja": [
+    "21日午後8時30分ごろ、江原・襄陽（ヤンヤン）国際空港の国際線出発案内板に、午後11時45分発のパラタ航空・上海プドン行きの便が表示された。2023年5月にフライ江原が企業回生手続きに入って以来途絶えていた襄陽空港の国際線出発ロビーが、3年7か月ぶりに明かりをともした。ニュース1が同日伝えたように、この日午後9時30分、襄陽空港旅客ターミナル2階で、申元哲（シン・ウォンチョル）江原道経済副知事、金鎮中（キム・ジンジュン）襄陽郡守、尹哲民（ユン・チョルミン）パラタ航空代表理事、乗客らが出席して襄陽～上海定期路線の就航式が開かれた。出席者は機長と客室乗務員に花束を渡し、上海へ向かう初便の乗客を見送った。",
+    "初便は174席のうち154席が埋まった。パラタ航空によると、当初160人が予約したが6人が取り消し、最終的な搭乗率は88.5%になった。江原道が掲げた就航初期の目標搭乗率70～80%を上回る。投入機材は174席のエアバスA320-200だ。出発ロビーで家族と上海旅行に出る束草（ソクチョ）住民の朴氏はニュース1に「家族全員で出かける初めての旅行」「地元の空港・襄陽から出る便ができて利用することになった」と話した。別の旅行客は「もう仁川まで行かなくていいのでとてもいい」と語った。",
+    "ダイヤは深夜中心だ。襄陽を発つWE813便は毎週月・金曜の午後11時45分に出発し、翌日の現地時間午前2時に上海プドン国際空港に着く。襄陽に戻るWE814便は火・土曜の午前3時に上海を出て、午前6時15分に襄陽に着く。国土交通部は20日の発表資料で、パラタ航空が21日からこの路線を週2便運航すると明らかにした。聯合ニュースは21日の就航式のニュースで、道が上海と華東圏の団体・個人観光客を江原に誘致する方針だと報じた。",
+    "中国からの需要は便ごとに差が大きい。ニュース1によると、22日午前、襄陽空港に到着する最初の入国便の予約率は40%台にとどまった。一方、26日と29日の入国便の予約率はそろって99%と、満席に近い。クリスマスと年末の旅行需要が集中する時期だけに、年末年始が過ぎてもこの流れが続くかが路線定着の鍵になる。",
+    "江原道と襄陽郡の支援も続く。ファイナンシャルニュースによると、江原道は今年の国際線運航奨励金の月間支援上限を6300万ウォンから1億2600万ウォンへ2倍に引き上げた。襄陽郡は初便の時間に合わせ、来年2月12日まで空港と襄陽邑内を結ぶ無料シャトルバスを運行する。道は杭州（ハンジョウ）路線の就航を準備しており、中国東方航空の来年上半期の就航も推進している。来年は文化体育観光部とともに襄陽・江陵（カンヌン）・束草を一つの観光圏としてまとめ、雪岳山と東海岸を結ぶ滞在型商品を増やす計画だ。",
+    "申経済副知事は「上海の空路が再びつながり中国人観光客が増えれば、雪岳山や東海岸、スキー場だけでなく宿泊・外食・交通業界にも活力が戻る」とし、「需要が支えれば週2便の運航回数を増やせるし、この路線が早く定着してこそ他の中国都市への定期便拡大にもつながる」と述べた。金郡守は「長く待ち望んだ国際線就航」と話し、東海岸圏の自治体との観光プログラム連携や交通路線の多様化を準備してきたことを明らかにした。パラタ航空は昨年9月、襄陽～済州の国内線で襄陽に戻り、今回初めて国際線も担う。",
+    "実用情報：襄陽～上海線は月・金曜の午後11時45分襄陽発、火・土曜の午前6時15分襄陽着。襄陽郡の無料シャトルは来年2月12日まで空港と襄陽邑内を結ぶので、運行時刻表を先に確認し、深夜出発に合わせて空港近くの宿やタクシーも調べておくとよい。上海プドン空港は第2ターミナルを使用。雪岳山・東海岸・スキー場の日程はKorea Pass、上海と中国現地の日程はWorld Passで確認できる。"
+   ],
+   "zh": [
+    "21日晚8点30分许，江原襄阳国际机场国际出发大屏上出现了晚上11点45分起飞的Parata航空上海浦东航班。自2023年5月Fly江原进入企业重整程序后中断的襄阳机场国际出发大厅，时隔3年7个月重新亮灯。据News1当天报道，当晚9点30分，襄阳机场旅客航站楼二层举行了襄阳—上海定期航线通航仪式，江原道经济副知事申元哲、襄阳郡守金镇中、Parata航空代表理事尹哲民及乘客等出席。与会者向机长和乘务员献花，并送别首批飞往上海的旅客。",
+    "首班出境航班174座中有154座坐满。据Parata航空介绍，原订票160人，6人退票，最终客座率为88.5%，超过江原道提出的初期目标客座率70~80%。执飞机型为174座的空客A320-200。在出发大厅，带着家人赴上海旅行的束草居民朴某对News1说：“这是全家人第一次一起旅行”，“本地机场襄阳有了出发航班，就用上了”。另一位旅客说：“现在不用大老远跑去仁川，太好了。”",
+    "时刻表以深夜为主。WE813航班每周一、周五晚上11点45分从襄阳起飞，次日当地时间凌晨2点抵达上海浦东国际机场；回程WE814航班周二、周六凌晨3点离开上海，上午6点15分抵达襄阳。韩国国土交通部在20日的新闻稿中表示，Parata航空将从21日起每周两班运营该航线。韩联社在21日的通航仪式报道中称，江原道计划吸引上海及华东地区的团体和散客前往江原。",
+    "来自中国的需求因航班而异。据News1报道，22日上午抵达襄阳的首班入境航班预订率停留在40%左右；而26日和29日的入境航班预订率均达99%，接近满座。由于正值圣诞和年末出行需求集中的时期，假期过后这一势头能否延续，将是航线站稳脚跟的关键。",
+    "江原道和襄阳郡的支持也在持续。据韩国财经媒体Financial News报道，江原道将今年国际航线运营奖励金的月度支持上限从6300万韩元提高到1亿2600万韩元，翻了一倍。襄阳郡配合首班出发时间，在明年2月12日前运行机场与襄阳邑内之间的免费班车。江原道正在筹备襄阳—杭州航线，并推动中国东方航空明年上半年通航。明年还将与文化体育观光部一起，把襄阳、江陵、束草划为一个观光圈，扩大与雪岳山、东海岸联动的停留型产品。",
+    "申经济副知事说：“上海航线重新连通、中国游客增加后，不仅雪岳山、东海岸和滑雪场，住宿、餐饮、交通行业也会恢复活力”，“需求跟得上就能把每周两班增加班次，这条航线尽快站稳，也有助于把定期航线扩展到中国其他城市”。金郡守称这是“期待已久的国际航线通航”，并表示已准备好与东海岸圈地方政府联动观光项目、丰富交通线路。Parata航空去年9月以襄阳—济州国内线重返襄阳后，此次又接手了首条国际航线。",
+    "实用信息：襄阳—上海航线周一、周五晚上11点45分从襄阳出发，周二、周六上午6点15分回到襄阳。襄阳郡免费班车运行至明年2月12日，往返机场与襄阳邑内，请提前查看时刻表；深夜出发最好同时留意机场附近的住宿和出租车。上海浦东机场使用第2航站楼。雪岳山、东海岸和滑雪场行程可在Korea Pass查看，上海及中国当地行程可在World Pass查看。"
+   ]
+  },
+  "pass": {
+   "city": {
+    "ko": "강원 양양·속초",
+    "en": "Yangyang & Sokcho, Gangwon",
+    "ja": "江原・襄陽・束草",
+    "zh": "江原·襄阳·束草"
+   },
+   "note": {
+    "ko": "설악산·동해안·스키장 일정은 Korea Pass, 양양~상하이 노선과 중국 현지 일정은 World Pass에서 확인하세요.",
+    "en": "Seoraksan, east coast and ski itineraries are on Korea Pass; the Yangyang–Shanghai route and China itineraries on World Pass.",
+    "ja": "雪岳山・東海岸・スキー場の日程はKorea Pass、襄陽～上海線と中国現地の日程はWorld Passで。",
+    "zh": "雪岳山、东海岸与滑雪场行程请查看Korea Pass；襄阳—上海航线与中国当地行程请查看World Pass。"
+   }
+  }
+ },
+ {
+  "id": "busan-skies-444m-foreign",
+  "cat": "industry",
+  "featured": "top",
+  "date": "2026-12-22T07:35:00+09:00",
+  "read": 7,
+  "byline": {
+   "ko": "취재·글 히든로컬타임즈 부산 취재팀 / 사진 자료사진",
+   "en": "Reporting by the Hidden Local Times Busan desk / Photos: file",
+   "ja": "取材・文 ヒドゥンローカルタイムズ釜山取材班／写真＝資料",
+   "zh": "采访·文 隐藏本地时报釜山采访组／照片＝资料"
+  },
+  "place": {
+   "ko": "부산 해운대·김해",
+   "en": "Haeundae & Gimhae, Busan",
+   "ja": "釜山・海雲台・金海",
+   "zh": "釜山·海云台·金海"
+  },
+  "title": {
+   "ko": "외국인 444만 명이 띄운 부산 하늘길 — 김해공항, 5개월 연속 월 100만 명",
+   "en": "4.44 million foreign visitors lift Busan's skies — Gimhae tops a million a month for five months running",
+   "ja": "外国人444万人が押し上げた釜山の空路——金海空港、5か月連続で月間100万人",
+   "zh": "444万外国游客托起釜山航线——金海机场连续5个月月客流破百万"
+  },
+  "dek": {
+   "ko": "올해 1~10월 부산을 찾은 외국인은 444만 1,778명으로 전년 동기보다 47.1% 늘었다. 전국 증가율 21.8%를 크게 웃돈다. 김해공항 국제선은 1~11월 1,138만 229명(+20.4%)으로 5개월 연속 월 100만 명을 넘었다. 트리니티항공 부산~하네다와 제주항공 부산~마닐라가 잇달아 취항했고, 내년 3월 통합 LCC 출범을 앞두고 부산발 하늘길 경쟁이 달아오르고 있다.",
+   "en": "From January to October 4,441,778 foreign visitors came to Busan, 47.1 per cent more than a year earlier and far above the 21.8 per cent national rise. Gimhae's international terminal handled 11.38 million passengers in January–November (+20.4 per cent) and has topped a million a month for five months. Trinity Air's Busan–Haneda and Jeju Air's Busan–Manila launches have widened the runway, with an integrated LCC due in March.",
+   "ja": "今年1～10月に釜山を訪れた外国人は444万1778人で、前年同期比47.1%増えた。全国の増加率21.8%を大きく上回る。金海空港の国際線は1～11月に1138万人（+20.4%）と、5か月連続で月間100万人を超えた。トリニティ航空の釜山～羽田と済州航空の釜山～マニラが相次いで就航し、来年3月の統合LCC発足を前に釜山発の空路競争が熱を帯びている。",
+   "zh": "今年1至10月到访釜山的外国游客达444.1778万人次，同比增长47.1%，远高于全国21.8%的增幅。金海机场国际航线1至11月客流1138.0229万人次（+20.4%），连续5个月单月突破百万。Trinity航空釜山—羽田与济州航空釜山—马尼拉航线相继开通，明年3月整合LCC成立在即，釜山出发航线竞争升温。"
+  },
+  "img": {
+   "src": "assets/img/gimhae.jpg",
+   "cap": {
+    "ko": "김해국제공항 국제선 출국장. 올해 1~11월 김해공항 국제선 이용객은 1,138만 229명으로 지난해 같은 기간보다 20.4% 늘었다. (자료사진)",
+    "en": "The international departure hall at Gimhae International Airport. In January–November the airport handled 11,380,229 international passengers, 20.4 per cent more than a year earlier. (File photo)",
+    "ja": "金海国際空港の国際線出発ロビー。今年1～11月の国際線利用客は1138万229人で、前年同期比20.4%増えた。（資料写真）",
+    "zh": "金海国际机场国际出发大厅。今年1至11月国际航线客流1138.0229万人次，同比增长20.4%。（资料照片）"
+   }
+  },
+  "inline": {
+   "src": "assets/img/haeundae.jpg",
+   "cap": {
+    "ko": "부산 해운대해수욕장. 부산시와 부산관광공사는 'Warm Up in Busan' 겨울 캠페인과 연계해 일본 수도권 관광객 유치에 나섰다. (자료사진)",
+    "en": "Haeundae Beach in Busan. The city and the Busan Tourism Organization are tying their push for Tokyo-area visitors to the 'Warm Up in Busan' winter campaign. (File photo)",
+    "ja": "釜山・海雲台（ヘウンデ）海水浴場。釜山市と釜山観光公社は「Warm Up in Busan」冬キャンペーンと連携し、日本の首都圏からの誘客に乗り出した。（資料写真）",
+    "zh": "釜山海云台海水浴场。釜山市与釜山观光公社结合“Warm Up in Busan”冬季活动，吸引日本首都圈游客。（资料照片）"
+   }
+  },
+  "body": {
+   "ko": [
+    "부산발 국제선이 잇달아 늘고 있다. 매일경제가 21일 항공업계를 인용해 보도한 대로, 트리니티항공은 지난 18일 부산~도쿄 하네다 노선에 신규 취항했고 하루 앞선 17일에는 제주항공이 부산~마닐라 노선을 열었다. 외국인 관광객 증가와 내년 3월 통합 저비용항공사(LCC) 출범이 맞물리면서 김해국제공항을 중심으로 한 지방 거점 선점 경쟁이 본격화하는 모습이다.",
+    "트리니티항공의 부산~하네다 노선은 매일 왕복 1회 운항한다. 김해공항을 오후 10시 10분에 출발해 다음 날 오전 0시 30분 하네다에 닿고, 하네다에서는 오전 5시에 출발해 오전 7시 30분 김해에 내린다. 퇴근 후 떠나는 여행과 비즈니스 일정을 함께 겨냥한 시간표다. 기존 오사카·후쿠오카·삿포로에 도쿄를 더한 것으로, 첫 운항편 탑승률은 93%를 기록했다. 부산일보가 21일 전한 대로 취항 첫 사흘 탑승률은 18일 97%, 19일 95%, 20일 96%로 평균 96%였다. 이 노선은 내년 3월 27일까지 매일 1회 운항하는 야간 부정기편이다.",
+    "제주항공은 17일 부산~마닐라 노선에 취항해 주 5회 운항한다. 첫 항공편에는 185명이 탑승해 탑승률 98%를 기록했다. 이번 취항으로 제주항공의 동계 기간 부산발 국제선 정기 노선은 15개로 늘었다. 부산에서 13개 노선을 운영 중인 이스타항공은 최근 경력직 객실승무원 공개 채용에 나섰다. 지난 11~15일 서류를 받았고, 최종 합격자는 내년 2월 입사한다.",
+    "노선 확대의 배경에는 외국인 관광 수요가 있다. 부산시에 따르면 올해 1~10월 부산을 찾은 외국인은 444만 1,778명으로 전년 동기보다 47.1% 증가했다. 같은 기간 전국 증가율 21.8%를 크게 웃돈다. 10월 한 달에만 50만 6,902명이 방문했다. 입국 경로를 보면 김해공항을 통한 입국이 190만 956명(42.8%)으로 가장 많았고, 부산항 이용객은 72만 4,680명(16.3%), 다른 지역을 거쳐 부산을 찾은 방문객은 181만 6,142명(40.9%)이었다. 한국공항공사 통계로는 올해 1~11월 김해공항 국제선 이용객이 1,138만 229명으로 전년 동기보다 20.4% 늘었다. 지난달에도 104만 4,611명이 이용해 5개월 연속 월 100만 명을 넘어섰다.",
+    "부산시와 부산관광공사는 19일 김해국제공항에서 트리니티항공 하네다~김해 노선 신규 취항을 기념해 일본인 관광객 대상 환대행사를 열었다. '더 가까이, 더 가볍게, 부산으로(もっと近くに、もっと気軽に、釜山へ)'를 슬로건으로, 부산시 소통캐릭터 '부기'와 한국관광공사 캐릭터 '호종이'가 전통한복 모델과 함께 관광객을 맞았다. 행사는 부산 겨울관광 캠페인 'Warm Up in Busan'과 연계해 동래·해운대 온천과 스파, 돼지국밥·어묵·기장대게, 해운대 빛축제와 광복로 트리축제를 소개했다. 그동안 부산~도쿄 직항은 나리타공항에 한정돼 있었다. 도쿄 도심에 가까운 하네다가 문을 열면서 주말 단기여행과 개별여행객(FIT) 수요가 늘 것으로 기대된다.",
+    "내년 3월에는 판이 한 번 더 바뀐다. 진에어·에어부산·에어서울을 합친 통합 LCC가 출범해 김해공항 국제선을 28개에서 33개로, 주간 운항을 281회에서 339회로 늘리는 부산 제2허브 계획을 제출했다. 부산시와 한진그룹은 통합 LCC 본사를 부산에 두는 데 합의한 상태다. 다만 과제도 있다. 김해공항은 슬롯 사용률이 90%에 달해 사실상 포화 상태로, 항공업계 관계자는 매일경제에 “일부 시간대 슬롯이 포화 상태에 이르고 터미널 혼잡도 커지고 있다”며 “노선 확대가 안정적인 운항과 지역 경제 효과로 이어지려면 공항 인프라 개선도 뒷받침돼야 한다”고 했다. 하네다 주간 운수권은 대한항공과 아시아나항공이 보유해 야간 운항이 정기편으로 바뀔지는 아직 불투명하다.",
+    "실용 정보: 부산~하네다 노선은 오후 10시 10분 김해 출발, 하네다 오전 5시 출발·오전 7시 30분 김해 도착이다. 심야 출발이므로 부산김해경전철과 시내버스 막차 시간을 미리 확인하는 것이 좋다. 부산~마닐라 노선은 주 5회 운항한다. 겨울의 동래·해운대 온천, 해운대 빛축제, 광복로 트리축제 등 부산 일정은 Korea Pass에서, 도쿄와 마닐라 현지 일정은 World Pass에서 확인할 수 있다."
+   ],
+   "en": [
+    "International routes out of Busan keep growing. As Maeil Business Newspaper reported on 21 December, citing the airline industry, Trinity Air launched Busan–Tokyo Haneda on the 18th, and a day earlier, on the 17th, Jeju Air opened Busan–Manila. Rising foreign visitor demand and the launch of an integrated low-cost carrier (LCC) next March are together fueling a race for regional hubs centred on Gimhae International Airport.",
+    "Trinity Air's Busan–Haneda service flies once round trip daily, leaving Gimhae at 22:10 and landing at Haneda at 00:30 the next day, then leaving Haneda at 05:00 and arriving back at Gimhae at 07:30. The schedule targets both after-work trips and business itineraries. It adds Tokyo to the carrier's existing Osaka, Fukuoka and Sapporo routes, and the first flight was 93 per cent full. As Busan Ilbo reported on the 21st, the first three days' load factors were 97 per cent on the 18th, 95 per cent on the 19th and 96 per cent on the 20th — 96 per cent on average. It is a nightly charter service, once a day, running until 27 March next year.",
+    "Jeju Air launched Busan–Manila on the 17th, flying five times a week. Its first flight carried 185 passengers, a 98 per cent load factor. The launch brings Jeju Air's scheduled international routes out of Busan this winter to 15. Eastar Jet, which runs 13 routes out of Busan, has opened a recruitment of experienced cabin crew; applications closed on 15 December and successful candidates join in February.",
+    "Foreign visitor demand underlies the expansion. According to Busan City, 4,441,778 foreign visitors came to Busan from January to October, 47.1 per cent more than a year earlier and far above the national rise of 21.8 per cent. In October alone 506,902 arrived. By entry point, Gimhae Airport brought 1,900,956 (42.8 per cent), Busan Port 724,680 (16.3 per cent) and other regions en route 1,816,142 (40.9 per cent). Korea Airports Corporation statistics show Gimhae's international terminal handled 11,380,229 passengers in January–November, up 20.4 per cent, including 1,044,611 last month — more than a million for five consecutive months.",
+    "On the 19th Busan City and the Busan Tourism Organization held a welcome event for Japanese visitors at Gimhae International Airport to mark Trinity Air's new Haneda–Gimhae route. Under the slogan “Closer, lighter, to Busan” (もっと近くに、もっと気軽に、釜山へ), the city's mascot Boogi and the Korea Tourism Organization's mascot Hojong-i greeted arrivals alongside models in hanbok. Tied to Busan's winter campaign 'Warm Up in Busan', the event introduced Dongnae and Haeundae hot springs and spas, pork gukbap, fish cakes and Gijang snow crab, and the Haeundae light festival and Gwangbok-ro tree festival. Direct flights between Busan and Tokyo had been limited to Narita; Haneda, closer to central Tokyo, is expected to draw more weekend breaks and independent travellers.",
+    "Next March the board changes again. The integrated LCC combining Jin Air, Air Busan and Air Seoul has submitted a Busan second-hub plan to grow Gimhae's international routes from 28 to 33 and weekly flights from 281 to 339, and Busan City and Hanjin Group have agreed to base the carrier in Busan. Challenges remain: Gimhae's slot use stands at 90 per cent, effectively saturated. An airline industry official told Maeil Business Newspaper that slots at some hours are full and the terminal is getting crowded, and that infrastructure improvements must back the expansion for it to lead to stable operations and local economic gains. Daytime Haneda traffic rights are held by Korean Air and Asiana, so it is not yet clear whether the nightly service will become scheduled.",
+    "Practical notes: the Busan–Haneda flight leaves Gimhae at 22:10 and returns from Haneda at 05:00, arriving at Gimhae at 07:30. Because it leaves late at night, check the last Busan–Gimhae light rail and city bus times in advance. Busan–Manila flies five times a week. Winter itineraries — Dongnae and Haeundae hot springs, the Haeundae light festival and the Gwangbok-ro tree festival — are on Korea Pass, and Tokyo and Manila itineraries on World Pass."
+   ],
+   "ja": [
+    "釜山発の国際線が相次いで増えている。毎日経済が21日、航空業界の話として報じたとおり、トリニティ航空は今月18日に釜山～東京・羽田線に新規就航し、その前日の17日には済州航空が釜山～マニラ線を開いた。外国人観光客の増加と来年3月の統合LCC発足が重なり、金海（キムヘ）国際空港を中心とした地方拠点の獲得競争が本格化している。",
+    "トリニティ航空の釜山～羽田線は毎日1往復。金海空港を午後10時10分に出発し、翌日午前0時30分に羽田に着く。羽田からは午前5時に出て午前7時30分に金海へ戻る。退勤後に出かける旅行とビジネス日程の両方を狙ったダイヤだ。既存の大阪・福岡・札幌に東京を加え、初便の搭乗率は93%だった。釜山日報が21日に伝えたように、就航初日の18日が97%、19日が95%、20日が96%で、最初の3日間の平均は96%に達した。この路線は来年3月27日まで毎日1便運航する夜間の不定期便だ。",
+    "済州航空は17日に釜山～マニラ線に就航し、週5便運航する。初便には185人が乗り、搭乗率98%を記録した。今回の就航で済州航空の冬期の釜山発国際線定期路線は15路線に増えた。釜山で13路線を運航するイースター航空は最近、経験者の客室乗務員の公募を始めた。今月11～15日に書類を受け付け、最終合格者は来年2月に入社する。",
+    "路線拡大の背景には外国人観光需要がある。釜山市によると、今年1～10月に釜山を訪れた外国人は444万1778人で前年同期比47.1%増え、全国の増加率21.8%を大きく上回った。10月だけでも50万6902人が訪れた。入国経路別では金海空港が190万956人（42.8%）で最も多く、釜山港が72万4680人（16.3%）、他地域を経由して釜山を訪れた人が181万6142人（40.9%）だった。韓国空港公社の統計では、今年1～11月の金海空港の国際線利用客は1138万229人で前年同期比20.4%増。先月も104万4611人が利用し、5か月連続で月間100万人を超えた。",
+    "釜山市と釜山観光公社は19日、金海国際空港でトリニティ航空の羽田～金海線新規就航を記念し、日本人観光客向けの歓迎行事を開いた。「もっと近くに、もっと気軽に、釜山へ」をスローガンに、釜山市のキャラクター「ブギ」と韓国観光公社のキャラクター「ホジョンイ」が韓服モデルとともに行き交う観光客を迎えた。行事は釜山の冬観光キャンペーン「Warm Up in Busan」と連携し、東莱・海雲台の温泉とスパ、豚クッパ・練り物・機張（キジャン）ズワイガニ、海雲台の光の祭りと光復路のツリー祭りを紹介した。これまで釜山～東京の直行便は成田空港に限られていたが、東京中心部に近い羽田が開いたことで、週末の短期旅行や個人旅行客（FIT）の需要拡大が見込まれている。",
+    "来年3月には状況がもう一段変わる。ジンエアー・エア釜山・エアソウルを統合したLCCが発足し、金海空港の国際線を28路線から33路線へ、週間運航を281便から339便へ増やす「釜山第2ハブ計画」を提出した。釜山市とハンジングループは統合LCCの本社を釜山に置くことで合意している。ただ課題もある。金海空港のスロット使用率は90%で事実上飽和状態だ。航空業界の関係者は毎日経済に「一部の時間帯でスロットが飽和し、ターミナルの混雑も増している」「路線拡大が安定運航と地域経済効果につながるには、空港インフラの改善も必要だ」と語った。羽田の昼間の運航権は大韓航空とアシアナ航空が握っており、夜間運航が定期便に変わるかはまだ不透明だ。",
+    "実用情報：釜山～羽田線は午後10時10分金海発、羽田午前5時発・午前7時30分金海着。深夜出発なので、釜山～金海軽電鉄と市内バスの最終時間を先に確認しておきたい。釜山～マニラ線は週5便運航する。冬の東莱・海雲台の温泉、海雲台の光の祭り、光復路のツリー祭りなど釜山の日程はKorea Pass、東京とマニラ現地の日程はWorld Passで確認できる。"
+   ],
+   "zh": [
+    "釜山出发的国际航线接连增加。据《每日经济》21日援引航空业界报道，Trinity航空于18日新开釜山—东京羽田航线，前一天17日济州航空开通了釜山—马尼拉航线。外国游客增加与明年3月整合LCC成立相互叠加，以金海国际机场为中心的地区枢纽争夺战全面展开。",
+    "Trinity航空的釜山—羽田航线每天往返1班：晚上10点10分从金海机场出发，次日凌晨0点30分抵达羽田；羽田凌晨5点起飞，上午7点30分回到金海。运力安排兼顾下班后出行和商务行程。该航线在原有大阪、福冈、札幌基础上增加了东京，首班客座率达93%。据釜山日报21日报道，执飞首三日18日97%、19日95%、20日96%，平均达96%。该航线是每晚1班的夜间不定期航班，运行至明年3月27日。",
+    "济州航空17日开通釜山—马尼拉航线，每周5班，首班185人登机，客座率98%。此次开航使济州航空冬季釜山出发国际定期航线增至15条。在釜山运营13条航线的易斯达航空近日公开招聘有经验的客舱乘务员，11日至15日接收材料，最终合格者明年2月入职。",
+    "航线扩张的背后是外国游客需求。釜山市数据显示，今年1至10月到访釜山的外国游客为444.1778万人次，同比增长47.1%，远高于全国21.8%的增幅，仅10月就有50.6902万人次。按入境渠道看，经金海机场入境190.0956万人次（42.8%），釜山港72.468万人次（16.3%），经由其他地区来釜山181.6142万人次（40.9%）。韩国机场公社统计显示，今年1至11月金海机场国际航线客流1138.0229万人次，同比增长20.4%；上月104.4611万人次，连续5个月单月超过百万。",
+    "釜山市与釜山观光公社19日在金海国际机场举行Trinity航空羽田—金海新航线通航纪念活动，迎接日本游客。活动以“更近、更轻松，到釜山”（もっと近くに、もっと気軽に、釜山へ）为口号，釜山市吉祥物“Boogi”与韩国观光公社吉祥物“Hojong-i”身着韩服与模特一起迎接游客。活动结合釜山冬季旅游活动“Warm Up in Busan”，推介东莱、海云台温泉与水疗，猪肉汤饭、鱼糕、机张雪蟹，以及海云台灯光节和光复路圣诞树节。此前釜山—东京直航仅限成田机场；靠近东京市中心的羽田开航后，有望带动周末短途游和自由行客源。",
+    "明年3月格局还将再变。Jin Air、釜山航空、首尔航空合并的整合LCC已提交“釜山第二枢纽计划”，拟将金海机场国际航线从28条增至33条、周航班从281班增至339班；釜山市与韩进集团已就整合LCC总部设在釜山达成一致。但挑战犹存：金海机场时刻槽使用率已达90%，实际上接近饱和。一位航空业界人士对《每日经济》表示，“部分时段时刻槽饱和、航站楼拥挤加剧”，“航线扩张要带来稳定运营和地区经济效益，还需机场基础设施改善配套”。羽田白天航权由大韩航空和韩亚航空持有，夜间航班能否转为定期航班仍不明朗。",
+    "实用信息：釜山—羽田航线晚上10点10分从金海出发，羽田凌晨5点起飞、上午7点30分抵达金海。由于深夜出发，请提前查好釜山—金海轻轨和市内公交末班时间。釜山—马尼拉航线每周5班。冬季东莱、海云台温泉、海云台灯光节、光复路圣诞树节等釜山行程可在Korea Pass查看，东京与马尼拉当地行程可在World Pass查看。"
+   ]
+  },
+  "pass": {
+   "city": {
+    "ko": "부산 해운대·김해",
+    "en": "Haeundae & Gimhae, Busan",
+    "ja": "釜山・海雲台・金海",
+    "zh": "釜山·海云台·金海"
+   },
+   "note": {
+    "ko": "부산 겨울 온천·빛축제와 부산발 하늘길 일정은 Korea Pass에서 확인하세요.",
+    "en": "Busan's winter hot springs, light festivals and routes out of Busan are on Korea Pass.",
+    "ja": "釜山の冬の温泉・光の祭りと釜山発の空路はKorea Passで。",
+    "zh": "釜山冬季温泉、灯光节与釜山出发航线请在Korea Pass查看。"
+   }
+  }
+ },
+ {
   "id": "yangyang-shanghai-parata",
   "cat": "korea",
   "featured": "hero",

@@ -107,10 +107,10 @@
     tickerTag: { ko: '현장', en: 'FIELD', ja: '現場', zh: '现场' },
     tickerNew: { ko: '오늘', en: 'TODAY', ja: '今日', zh: '今日' },
     tickerText: {
-      ko: '양양공항 3년 7개월 만에 국제선 재개 … 외국인 관광객 “배달도 K컬처” 주문 200% 넘게 늘어',
-      en: 'Yangyang airport reopens international flights after three years and seven months … foreign visitors’ delivery orders more than double',
-      ja: '襄陽空港、3年7か月ぶりに国際線再開 … 外国人観光客の「出前もKカルチャー」注文が200%超増',
-      zh: '襄阳机场时隔3年7个月重启国际航线……外国游客“外卖也是K文化”订单增长超200%'
+      ko: '양양~상하이 첫 정기편 88.5% 탑승 … 부산 외국인 444만, 김해 하늘길 확대',
+      en: 'Yangyang–Shanghai inaugural flight 88.5% full … Busan foreign visitors 4.44 million, Gimhae skies widen',
+      ja: '襄陽～上海の初便搭乗率88.5% … 釜山の外国人444万人、金海の空路拡大',
+      zh: '襄阳—上海首班客座率88.5%……釜山外国游客444万、金海航线扩容'
     }
   };
 

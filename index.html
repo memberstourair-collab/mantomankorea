@@ -1865,8 +1865,7 @@ body:has(#mmGate) #mbkFab{opacity:0!important;pointer-events:none!important}
       <!-- 2026-12-22 · 🔙 호텔 섹션 상단 뒤로가기 -->
       <button type="button" class="mm-back-btn mm-back-bar" data-mm-back="1" aria-label="뒤로가기"><span class="arr" aria-hidden="true">←</span><span class="tx">뒤로가기</span></button>
       <div class="sec-h">
-        <div><h2>실시간 호텔 검색</h2><p>서울·부산·제주·도쿄·오사카·방콕·다낭 — 원화 요금으로 바로 비교</p></div>
-        <button type="button" class="more" data-act="fold-hotels" style="border:0;background:none;cursor:pointer;font:inherit;color:inherit">트립닷컴 · 부킹닷컴 →</button>
+        <div><h2>실시간 호텔 검색</h2><p>전 세계 도시의 호텔을 원화 요금(세금 포함)으로 바로 비교</p></div>
       </div>
       <div class="hl" data-hl-host="1"></div>
       <p class="note">요금은 조회 시점 기준이며, 예약 확정 전에 담당자가 한 번 더 확인합니다. 단체·기업은 견적 문의로 이어 주세요.</p>
@@ -2222,7 +2221,6 @@ html[dir="rtl"] .tf-pax span,html[dir="rtl"] .cx-g b,html[dir="rtl"] .cx-g span{
     </div>
     <div class="foot-hours">고객센터 평일 09:00–18:00 (KST) · 주말·공휴일 휴무</div>
     <div class="foot-sos">🆘 24시간 긴급 SOS <a href="#" data-act="sos-out">✈️ 해외 현지 경찰·구급·대사관</a> <a href="#" data-act="sos-in">🇰🇷 국내 112·119·1330</a></div>
-    <div class="disclosure">이 사이트의 항공·호텔·입장권 예약 버튼은 제휴 링크입니다. 예약 시 맨투맨코리아에 소정의 수수료가 지급되며, 손님이 내는 금액은 같습니다.</div>
     <p class="foot-note">상품 요금·일정은 예시이며, 실제 확정 요금은 예약 상담에서 안내합니다. 취소·환불 기준은 <a href="/terms.html">이용약관</a>에 있습니다.</p>
         <div class="cg-legal cg-legal--page" data-cg="legal"><span class="cg-c">© 2026 MAN TO MAN Korea · MEMBERS Tour. All rights reserved.</span><span class="cg-p">무단 복제·배포·크롤링 금지</span><a class="cg-link" href="/rights.html">저작권 정책 · Copyright Policy</a></div>
   </div>
@@ -3212,7 +3210,7 @@ function renderChannels() {
      나머지(지도·MK 쇼핑·단체·워크숍·AI 문의·생활관·K-FOOD)는 ☰ 메뉴로 옮겼습니다. */
   var ch = [
     { ico: SVG.plane, photo: 'images/folders/fold-flights.webp', title: '항공', en: 'Flights', sub: '구글 플라이트 실시간 최저가', tag: '실시간', acts: 'flights' },
-    { ico: SVG.bed, photo: 'images/folders/fold-hotels.webp', title: '호텔', en: 'Hotels', sub: '트립닷컴 · 부킹닷컴 최저가', acts: 'fold-hotels' },
+    { ico: SVG.bed, photo: 'images/folders/fold-hotels.webp', title: '호텔', en: 'Hotels', sub: '전 세계 실시간 최저가', acts: 'fold-hotels' },
     { ico: SVG.pin, photo: 'images/folders/fold-domestic.webp', title: '국내(인바운드)', en: 'Korea (Inbound)', sub: '방한 시장 · 제주 · 도시 · 미식 · 골프 · 스키', subEn: 'Inbound markets · Jeju · cities · food · golf · ski', acts: 'fold-domestic' },
     { ico: SVG.globe, photo: 'images/folders/fold-overseas.webp', title: '해외(아웃바운드)', en: 'Overseas (Outbound)', sub: '중국 · 일본 · 동남아 · 유럽 · 미주 · 대양주 · 아프리카', subEn: 'China · Japan · Southeast Asia · Europe · Americas · Oceania · Africa', acts: 'fold-overseas' }
   ];
@@ -3396,14 +3394,10 @@ function mmFolderSheet(kind) {
       '<a class="frow" href="https://memberstourkorea.com/#insurance" target="_blank" rel="noopener"><span class="fi">🛡️</span>' +
       '<span class="ft"><b>' + (lang === 'en' ? 'Domestic travel insurance' : '국내여행자보험') + '</b><small>' + (lang === 'en' ? 'Separate cover for domestic trips' : '휴대폰으로 가입하는 국내여행자보험') + '</small></span><span class="fg">↗</span></a>';
   } else if (kind === 'hotels') {
-    h = '<h3 class="fsheet-h">' + (lang === 'en' ? 'Hotels at partner rates' : '호텔 최저가로 예약') + '</h3>' +
-      '<p class="fsheet-s">' + (lang === 'en' ? 'Same price as booking direct — we earn a small partner fee.' : '손님이 내는 금액은 같고, 예약 시 소정의 제휴 수수료를 받습니다.') + '</p>' +
+    h = '<h3 class="fsheet-h">' + (lang === 'en' ? 'Live hotel search' : '실시간 호텔 검색') + '</h3>' +
+      '<p class="fsheet-s">' + (lang === 'en' ? 'Compare hotels in cities across the world in KRW (taxes included) — then ask us to book.' : '전 세계 도시의 호텔을 원화 요금(세금 포함)으로 바로 비교하고, 예약·견적 문의까지 한 번에.') + '</p>' +
       '<a class="frow" href="#hotels" data-act="hotel-live-go"><span class="fi">🔎</span>' +
-      '<span class="ft"><b>' + (lang === 'en' ? 'Live search · KRW' : '실시간 검색 · 원화 요금') + '</b><small>' + (lang === 'en' ? 'Seoul, Tokyo, Bangkok … taxes included' : '서울·도쿄·방콕 … 세금 포함 요금') + '</small></span><span class="fg">→</span></a>' +
-      '<a class="frow" href="' + tp(AFF.trip, AFF.hotels) + '" target="_blank" rel="noopener sponsored"><span class="fi">🏨</span>' +
-      '<span class="ft"><b>Trip.com</b><small>' + (lang === 'en' ? 'Hotels, apartments, residences' : '호텔 · 아파트먼트 · 레지던스') + '</small></span><span class="fg">↗</span></a>' +
-      '<a class="frow" href="' + AFF.booking + '" target="_blank" rel="noopener sponsored"><span class="fi">🛏️</span>' +
-      '<span class="ft"><b>Booking.com</b><small>' + (lang === 'en' ? 'Free-cancellation rooms' : '무료 취소 가능한 객실') + '</small></span><span class="fg">↗</span></a>';
+      '<span class="ft"><b>' + (lang === 'en' ? 'Live search · KRW' : '실시간 검색 · 원화 요금') + '</b><small>' + (lang === 'en' ? 'Worldwide · taxes included' : '전 세계 · 세금 포함 요금') + '</small></span><span class="fg">→</span></a>';
   } else if (kind === 'ground') {
     h = '<h3 class="fsheet-h">' + (lang === 'en' ? 'Ground services' : '지상 서비스') + '</h3>' +
       '<p class="fsheet-s">' + (lang === 'en' ? 'Pickup, groups, tickets and insurance — one place.' : '공항 픽업부터 단체·입장권·보험까지 한곳에서. 보험은 해외·국내 모두 준비되어 있습니다.') + '</p>' +
@@ -7195,21 +7189,66 @@ var FL_IDX = null;
 function flFold(s) {
   return String(s == null ? '' : s).toLowerCase().replace(/[\s·.,\-–—()\/']/g, '');
 }
+/* 2026-12-22 — 항공 공항 검색: 3자리 IATA 코드 · 공항 공식 한글 이름 · 한글 초성(ㅇㅊ·ㅎㅍ)
+   FL_AP 의 kw 에 없는 공항 공식 한글 이름을 코드별로 보탭니다. */
+var FL_AP_KO = {
+  ICN: '인천국제공항 인천공항', GMP: '김포국제공항 김포공항', PUS: '김해국제공항 김해공항', CJU: '제주국제공항 제주공항',
+  YNY: '양양국제공항 양양공항', TAE: '대구국제공항 대구공항', CJJ: '청주국제공항 청주공항', KWJ: '광주공항', RSU: '여수공항', USN: '울산공항',
+  HPH: '하이퐁 캇비국제공항 깟비국제공항 캇비공항', HAN: '노이바이국제공항 노이바이', SGN: '떤선녓국제공항 떤선녓', DAD: '다낭국제공항', CXR: '깜라인국제공항 깜라인', PQC: '푸꾸옥국제공항',
+  NRT: '나리타국제공항 나리타공항', HND: '하네다공항 하네다국제공항', KIX: '간사이국제공항 간사이공항', FUK: '후쿠오카공항', OKA: '나하공항 나하국제공항', CTS: '신치토세공항 신치토세국제공항',
+  PVG: '푸둥국제공항 푸둥공항', SHA: '홍차오국제공항 홍차오공항', PEK: '서우두국제공항 서우두공항', PKX: '다싱국제공항 다싱공항', TFU: '톈푸국제공항 텐푸국제공항 톈푸공항', CTU: '솽류국제공항 솽류공항',
+  CKG: '장베이국제공항 장베이공항', CAN: '바이윈국제공항 바이윈공항', HAK: '메이란국제공항 메이란공항', HKG: '홍콩국제공항', MFM: '마카오국제공항', TPE: '타오위안국제공항', KHH: '가오슝국제공항', TSA: '쑹산공항',
+  BKK: '수완나품국제공항 수완나품공항', HKT: '푸껫국제공항 푸껫공항', CNX: '치앙마이국제공항', SIN: '창이국제공항', DPS: '응우라라이국제공항', CEB: '막탄세부국제공항', MNL: '니노이아키노국제공항',
+  KUL: '쿠알라룸푸르국제공항', CDG: '샤를드골국제공항 샤를드골공항', LHR: '히드로공항 히드로국제공항', FCO: '피우미치노국제공항 피우미치노공항', BCN: '엘프라트국제공항', MAD: '바라하스국제공항', ZRH: '취리히공항', PRG: '바츨라프하벨국제공항', VIE: '빈국제공항', IST: '이스탄불공항', AMS: '스키폴공항 스히폴공항 스키폴국제공항',
+  JFK: '케네디국제공항', EWR: '뉴어크국제공항', LAX: '로스앤젤레스국제공항', LAS: '해리리드국제공항', SFO: '샌프란시스코국제공항', HNL: '다니엘이노우에국제공항', GUM: '괌국제공항', SPN: '사이판국제공항', YYZ: '토론토피어슨국제공항', YVR: '밴쿠버국제공항',
+  DXB: '두바이국제공항', AUH: '자예드국제공항', DOH: '하마드국제공항', SYD: '시드니국제공항', MEL: '멜버른공항', AKL: '오클랜드국제공항'
+};
+/* 주요 공항 초성 별칭 — 도시 이름·줄여 친 초성(하이퐁→ㅎㅍ, 호치민→ㅎㅊㅁ, 오사카→ㅇㅅㅋ)을 앞자리로 */
+var FL_AP_CHO = {
+  ICN: 'ㅇㅊ', GMP: 'ㄱㅍ', PUS: 'ㄱㅎ ㅂㅅ', CJU: 'ㅈㅈ', YNY: 'ㅇㅇ', TAE: 'ㄷㄱ', CJJ: 'ㅊㅈ',
+  HPH: 'ㅎㅍ', HAN: 'ㅎㄴㅇ', SGN: 'ㅎㅊㅁ', DAD: 'ㄷㄴ', CXR: 'ㄴㅌ', PQC: 'ㅍㅋ',
+  NRT: 'ㄴㄹㅌ ㄷㅋ', HND: 'ㅎㄴㄷ ㄷㅋ', KIX: 'ㄱㅅㅇ ㅇㅅㅋ', FUK: 'ㅎㅋㅇㅋ', OKA: 'ㅇㅋㄴㅇ', CTS: 'ㅅㅊㅌㅅ',
+  PVG: 'ㅍㄷ ㅅㅎ', SHA: 'ㅎㅊㅇ ㅅㅎ', PEK: 'ㅅㅇㄷ ㅂㅇ', PKX: 'ㄷㅅ', TFU: 'ㅌㅍ ㅊㄷ', CTU: 'ㅅㄹ ㅊㄷ', CKG: 'ㅊㅊ', CAN: 'ㄱㅈㅇ', HAK: 'ㅎㅋ', HKG: 'ㅎㅋ', MFM: 'ㅁㅋㅇ', TPE: 'ㅌㅇㅂ', KHH: 'ㄱㅇㅅ',
+  BKK: 'ㅅㅇㄴㅍ ㅂㅋ', HKT: 'ㅍㅋ', CNX: 'ㅊㅇㅁㅇ', SIN: 'ㅊㅇ ㅅㄱㅍ', DPS: 'ㅇㄹㄹ ㅂㄹ', CEB: 'ㅅㅂ', MNL: 'ㅁㄴㄹ', KUL: 'ㅋㅇㄹ',
+  CDG: 'ㅅㄹㄷㄱ ㅍㄹ', LHR: 'ㅎㄷㄹ ㄹㄷ', FCO: 'ㅍㅇㅁㅊㄴ ㄹㅁ', BCN: 'ㅂㄹㅅ', MAD: 'ㅁㄷㄹ', ZRH: 'ㅊㄹㅎ', PRG: 'ㅍㄹㅎ', VIE: 'ㅂㅇㄴ', IST: 'ㅇㅅㅌ', AMS: 'ㅅㅋㅍ ㅇㅅㅌㄷ',
+  JFK: 'ㅋㄴㄷ ㄴㅇ', EWR: 'ㄴㅇㅋ ㄴㅇ', LAX: 'ㄹㅅ', LAS: 'ㄹㅅㅂ', SFO: 'ㅅㅍㄹ', HNL: 'ㅎㄴㄹㄹ', SPN: 'ㅅㅇㅍ', YYZ: 'ㅌㄹㅌ', YVR: 'ㅂㅋㅂ',
+  DXB: 'ㄷㅂㅇ', AUH: 'ㅇㅂㄷㅂ', DOH: 'ㄷㅎ', SYD: 'ㅅㄷㄴ', MEL: 'ㅁㅂㄹ', AKL: 'ㅇㅋㄹㄷ'
+};
+var FL_CHO = 'ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ';
+var FL_TENSE = { 'ㄲ': 'ㄱㄱ', 'ㄸ': 'ㄷㄷ', 'ㅃ': 'ㅂㅂ', 'ㅆ': 'ㅅㅅ', 'ㅉ': 'ㅈㅈ' };
+function flCho(str) {
+  var out = '';
+  for (var i = 0; i < str.length; i++) {
+    var c = str.charCodeAt(i);
+    if (c >= 0xAC00 && c <= 0xD7A3) out += FL_CHO.charAt(Math.floor((c - 0xAC00) / 588));
+  }
+  return out;
+}
+function flTense(k) {
+  var out = '';
+  for (var i = 0; i < k.length; i++) out += (FL_TENSE[k.charAt(i)] || k.charAt(i));
+  return out;
+}
 function flPrep() {
   if (FL_IDX) return FL_IDX;
   var idx = { list: [], by: {}, pop: [] };
   for (var i = 0; i < FL_AP.length; i++) {
     var r = FL_AP[i];
     var cn = FL_CN[r[4]] || ['', ''];
+    var kx = FL_AP_KO[r[0]] || '';
     var a = {
       code: r[0], city: r[1], ko: r[2], ap: r[3], cc: r[4], region: r[5],
-      lat: r[6], lon: r[7], kw: r[8], name: r[9], sz: r[10] || 0,
+      lat: r[6], lon: r[7], kw: [r[8], kx].filter(Boolean).join(' '), name: r[9], sz: r[10] || 0,
       cKo: cn[0] || '', cEn: cn[1] || ''
     };
     a.big = a.sz * 10 + (a.ko ? 1 : 0) + (a.ap ? 2 : 0);
     a.nCode = flFold(a.code); a.nKo = flFold(a.ko); a.nAp = flFold(a.ap);
     a.nCity = flFold(a.city); a.nKw = flFold(a.kw); a.nName = flFold(a.name);
     a.nCKo = flFold(a.cKo); a.nCEn = flFold(a.cEn);
+    /* 초성 — 도시·공항·공식 한글 이름을 낱말별 초성으로 (낱말 앞자리만 맞춤 — '공항' 같은 꼬리 글자로 엉뚱한 공항이 걸리지 않게) */
+    a.choAp = flCho(a.ap); a.choKo = flCho(a.ko);
+    a.choAliases = (FL_AP_CHO[a.code] || '').split(' ').filter(Boolean);
+    a.choWords = (a.ko + ' ' + a.ap + ' ' + kx).split(/\s+/).map(flCho).filter(Boolean);
     idx.list.push(a);
     idx.by[a.code] = a;
   }
@@ -7223,14 +7262,33 @@ function flPrep() {
 function flFind(q) {
   var idx = flPrep(), nq = flFold(q), out = [], i, a, rank;
   if (!nq) return idx.pop.slice(0, 24);
+  var isCho = /^[ㄱ-ㅎ]+$/.test(nq);   /* 한글 초성만 입력 (ㅇㅊ → 인천) */
+  var qc = isCho ? [nq] : [];
+  if (isCho) { var ex = flTense(nq); if (ex !== nq) qc.push(ex); }
   for (i = 0; i < idx.list.length; i++) {
     a = idx.list[i]; rank = 99;
-    if (a.nCode === nq) rank = 0;
+    if (isCho) {
+      for (var ci = 0; ci < qc.length; ci++) {
+        var k = qc[ci];
+        if (a.choAliases.indexOf(k) >= 0) { rank = Math.min(rank, 0); break; }
+        if (a.choAp === k || a.choKo === k) { rank = Math.min(rank, 1); break; }
+        var wPref = false, wExact = false;
+        for (var wi = 0; wi < a.choWords.length; wi++) {
+          var w = a.choWords[wi];
+          if (w === k) { wExact = true; break; }
+          if (w.indexOf(k) === 0) wPref = true;
+        }
+        if (wExact) { rank = Math.min(rank, 1); break; }
+        if (wPref) { rank = Math.min(rank, 2); break; }
+      }
+    } else if (a.nCode === nq) rank = 0;
     else if (a.nKo && a.nKo === nq) rank = 1;
     else if (a.nAp && a.nAp === nq) rank = 2;
     else if (a.nCity && a.nCity === nq) rank = 2;
+    else if (a.nKw && a.nKw === nq) rank = 2;          /* 공항 공식 이름 정확히 (인천국제공항) */
     else if (a.nKo && a.nKo.indexOf(nq) === 0) rank = 3;
     else if (a.nAp && a.nAp.indexOf(nq) === 0) rank = 3;
+    else if (a.nKw && a.nKw.indexOf(nq) === 0) rank = 3;
     else if (a.nCity && a.nCity.indexOf(nq) === 0) rank = 4;
     else if (a.nCode.indexOf(nq) === 0) rank = 5;
     else if (a.nKw && a.nKw.indexOf(nq) >= 0) rank = 6;
@@ -7380,7 +7438,6 @@ function mmFlightsSheet() {
     '<div id="mmFlOut" style="margin-top:12px"></div>' +
     '<button type="button" class="fa-inlink" data-act="fare-alert"><span class="ic">🔔</span><span><b>이 노선 특가 알림 받기</b><small>가격이 떨어지면 카카오톡·문자·메일로 먼저 알려드립니다</small></span><span class="go">›</span></button>' +
     '<p class="note">발권·좌석 확정은 상담으로 진행합니다. 070-7547-5947 · memberstour@kakao.com</p>' +
-    '<div style="padding:4px 0 10px"><a class="btn btn-line btn-full" href="' + tp(AFF.trip, AFF.flights) + '" target="_blank" rel="noopener sponsored">트립닷컴에서 호텔·항공 함께 보기</a></div>' +
     '</div>';
   showSheet(html);
   if (FL.trip === 'multi') { if (FL.legsOut || FL.legsBusy) mmFlightsPaintMulti(); }
@@ -7420,7 +7477,7 @@ function mmFlightsRun() {
     mmFlightsPaint();
   }).catch(function () {
     FL.busy = false;
-    FL.err = '지금 실시간 조회가 잠시 지연되고 있어요. 트립닷컴 링크로 보시거나 070-7547-5947 로 문의해 주세요.';
+    FL.err = '지금 실시간 조회가 잠시 지연되고 있어요. 잠시 후 다시 시도하시거나 070-7547-5947 로 문의해 주세요.';
     mmFlightsPaint();
   });
 }
@@ -7525,7 +7582,7 @@ function mmFlightsPaintMulti() {
 }
 function flApInput(id, code, label) {
   return '<input' + (id ? ' id="' + id + '"' : '') + ' class="ap-x" type="text" inputmode="search" autocomplete="off"' +
-    ' spellcheck="false" aria-label="' + label + '" placeholder="도시·공항·코드로 검색"' +
+    ' spellcheck="false" aria-label="' + label + '" placeholder="도시·공항·코드·초성 (예: ㅇㅊ, ICN, 인천)"' +
     ' value="' + esc(flText(code)) + '">';
 }
 function flLegHtml(l, i) {
@@ -9463,7 +9520,7 @@ faInit();
 <script src="brand-i18n.js?v=20261209"></script>
 <script src="mm-i18n.js?v=20261218b" defer></script>
 <!-- 🏨 LiteAPI 실시간 호텔 검색 (#hotels 섹션) — 워커 없으면 실측 샘플 -->
-<script src="hotels-live.js?v=20261222a" defer></script>
+<script src="hotels-live.js?v=20261222b" defer></script>
 <div data-mtm-origin="MTM-ORIGIN-20261209-CAB98972" hidden aria-hidden="true"></div>
 
 <!-- ===== WFX — 실시간 날씨 · 환율 (2026-12-09) ===== -->

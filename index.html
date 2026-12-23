@@ -1753,6 +1753,12 @@ body:has(#mmGate) #mbkFab{opacity:0!important;pointer-events:none!important}
 #channels,.mm-extra,#hotels,#brand,#about,#bohun{scroll-margin-top:72px}
 </style>
 <link rel="stylesheet" href="mm-search.css?v=20261222a">
+
+<style id="qa-fix-20261223">
+/* 2026-12-23 전수 QA — ① 폰(390px)에서 통역·AI 도크(.pt-dock)가 히어로 카드 「해외 여행지 둘러보기 →」를 가리던 문제
+   → 카드 캡션 하단 여백을 늘려 CTA를 도크 위로 올립니다(겹침 0). */
+@media (max-width:619px){ .dst-cap{padding-bottom:40px} }
+</style>
 </head>
 <body>
 <!-- 정식 오픈 전 관계자 전용 입장 잠금 (2026-12-15) · lock-gate.js -->
@@ -1864,7 +1870,7 @@ body:has(#mmGate) #mbkFab{opacity:0!important;pointer-events:none!important}
         <a class="mlv-bar" href="#mlive" data-mlive-open aria-label="📺 엠라이브 (M-Live) · 엠튜브 쇼핑관 열기">
           <span class="mlv-bar-ic" aria-hidden="true">📺</span>
           <span class="mlv-bar-tx">
-            <b>📺 엠라이브 (M-Live) · 엠튜브</b>
+            <b>엠라이브 (M-Live) · 엠튜브</b>
             <small>라이브쇼핑 영상 보고 그 자리에서 바로 예약 · 장바구니 담기</small>
           </span>
           <span class="mlv-bar-go">쇼핑관 열기</span>
@@ -9168,6 +9174,11 @@ function goHome() {
 /* ---- ☰·해시로 숨겨 둔 여행 외 섹션 열기 (호텔 실시간 · 브랜드 · 보훈 등) ---- */
 function mmReveal(hash) {
   if (!hash || String(hash).charAt(0) !== '#') return null;
+  /* 2026-12-23 — 판매사(#sellers)·파트너 제휴관(#partner)은 멤버스투어(B2B)로 이전 — 그쪽 해시로 연결 (무반응 방지) */
+  if (hash === '#sellers' || hash === '#partner') {
+    try { location.replace('https://memberstourkorea.com/' + hash); } catch (e) {}
+    return null;
+  }
   var el = null;
   try { el = document.querySelector(hash); } catch (e) { return null; }
   if (!el) return null;
@@ -10629,7 +10640,7 @@ faInit();
 <script src="mta-reviews.js?v=20261217a" defer></script>
 <script src="mta-notify.js?v=20261221a" defer></script>
 <script src="mta-seller.js?v=20261220a" defer></script>
-<script src="mta-book.js?v=20261221a" defer></script>
+<script src="mta-book.js?v=20261223a" defer></script>
 <script src="mm-book-hooks.js?v=20261216a" defer></script>
 <!-- 📺 엠라이브 (M-Live) · 엠튜브 쇼핑관 — 라이브쇼핑 영상 + 바로 예약 / 장바구니 (2026-12-19) -->
 <script src="mm-live.js?v=20261219c" defer></script>
@@ -10647,9 +10658,11 @@ faInit();
   function attach(fab) {
     if (!fab || fab.dataset.tidyBound) return;
     fab.dataset.tidyBound = '1';
+    var mqNarrow = window.matchMedia ? window.matchMedia('(max-width: 759px)') : null;
     function sync() {
       var y = window.scrollY || document.documentElement.scrollTop || 0;
-      var hide = y < 420;
+      /* 2026-12-23 — PC(≥760px) 첫 화면에서도 「내 예약」 알약을 바로 클릭할 수 있게, 숨김은 폰(≤759px)에서만 */
+      var hide = (mqNarrow ? mqNarrow.matches : true) && y < 420;
       fab.style.opacity = hide ? '0' : '';
       fab.style.transform = hide ? 'translateY(12px)' : '';
       fab.style.pointerEvents = hide ? 'none' : '';

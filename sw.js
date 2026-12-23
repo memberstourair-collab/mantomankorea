@@ -6,7 +6,7 @@
   https://mantomankorea.com/rights.html
 */
 /* 맨투맨코리아 PWA 서비스워커 — 셸은 캐시, HTML은 네트워크 우선 */
-var CACHE = 'mantoman-v116';   /* 2026-12-23 v116 — 🚫 마감 상품 배지·「마감 · 대기 상담」 전환 · 📅 출발일·기간별 현황(기간/특정일/요일 · 우선순위 · 15개 국어) */
+var CACHE = 'mantoman-v117';   /* 2026-12-23 v117 — 🛫 출발지 필터 칩·출발지 배지 · ✈️ 항공 좌석 블록(전세기·하드·소프트블럭) 필터/카드/상세 · 15개 국어 (B2B 입금가 비노출) */
 var SHELL = [
   './', './index.html', './zh.html', './lock-gate.js', './manifest.json',
   './images/logo-mark.png', './images/mantoman-logo.png', './images/logo-mark-96.png',

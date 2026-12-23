@@ -17,7 +17,7 @@
 
 /* ---------------------------------------------------- 플로팅 도구(좌측) */
 .pt-dock{
-  position:fixed; left:10px; bottom:calc(122px + env(safe-area-inset-bottom));
+  position:fixed; left:12px; bottom:calc(122px + env(safe-area-inset-bottom));
   z-index:57; display:flex; flex-direction:column; gap:7px; align-items:flex-start;
   font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
   -webkit-font-smoothing:antialiased;
@@ -232,7 +232,8 @@ html[dir="rtl"] .pt-prod .pt-pp{text-align:left}
 }
 /* 태블릿·PC */
 @media (min-width:760px){
-  .pt-dock{left:22px; bottom:84px}
+  /* 2026-12-23 — 장바구니(mbkFab · left 12 · bottom 20 · 높이 32)와 좌측 정렬 + 8px 간격 */
+  .pt-dock{left:12px; bottom:60px}
   .pt-scrim.on{align-items:center}
   .pt-sheet{border-radius:22px; max-height:88vh; }
   .pt-body{padding:16px 18px 18px}
@@ -302,9 +303,10 @@ html[dir="rtl"] .pt-prod .pt-pp{text-align:left}
 html[dir="rtl"] .pt-sos-n,html[dir="rtl"] .pt-doc-t th,html[dir="rtl"] .pt-doc-t td{text-align:right}
 html[dir="rtl"] .pt-step b,html[dir="rtl"] .pt-total,html[dir="rtl"] .pt-calc-r{flex-direction:row-reverse}
 
-/* 2026-12-17 — 폰에서는 플로팅 도구를 아이콘 원형 두 개로 (상품 카드 가림 최소화) */
+/* 2026-12-17 — 폰에서는 플로팅 도구를 아이콘 원형 두 개로 (상품 카드 가림 최소화)
+   2026-12-23 — 장바구니(mbkFab · 44×44 원형 · bottom 64px)와 겹치지 않게 그 위로 8px(116px) 띄워 좌측 12px 정렬 */
 @media (max-width:619px){
-  .pt-dock{flex-direction:row; gap:8px; left:8px; bottom:calc(74px + env(safe-area-inset-bottom)); align-items:flex-end}
+  .pt-dock{flex-direction:row; gap:8px; left:12px; bottom:calc(116px + env(safe-area-inset-bottom)); align-items:flex-end}
   .pt-fab{width:44px; height:44px; padding:0; justify-content:center; border-radius:50%}
   .pt-fab span[data-pt-lbl]{display:none}
   .pt-fab i{font-size:19px}

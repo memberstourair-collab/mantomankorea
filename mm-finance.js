@@ -27,6 +27,8 @@
   var SEC_ID = 'finance';
   var FX_URL = 'https://genie-api.memberstourair.workers.dev/api/rates';
   var FX_BACKUP = 'https://open.er-api.com/v6/latest/KRW';
+  /* 2026-12-23 — 실시간 환율 API 모두 실패·캐시 없음 → 멤버스투어 ERP 와 같은 폴백 기준 환율 (USD 1,380 · CNY 195 · JPY 9.3 · EUR 1,500) */
+  var FX_FALLBACK = { USD: 1380, CNY: 195, JPY: 9.3, EUR: 1500, THB: 38.5, TWD: 43, PHP: 24, VND: 0.054, HKD: 170, SGD: 1020 };
   var TV_URL = 'https://scanner.tradingview.com/global/scan';
   var FX_CACHE_KEY = 'mmfin_fx_v1';
   var ST_CACHE_KEY = 'mmfin_stock_v1';
@@ -76,7 +78,7 @@
   addI18n('바트', { en: 'Thai baht', zh: '泰铢', 'zh-TW': '泰銖', ja: 'タイバーツ', ru: 'Бат', es: 'Baht', vi: 'Baht Thái', th: 'บาท', id: 'Baht', fr: 'Baht', ar: 'بات تايلندي', hi: 'थाई बात' });
   addI18n('대만달러', { en: 'Taiwan dollar', zh: '新台币', 'zh-TW': '新台幣', ja: '台湾ドル', ru: 'Тайваньский доллар', es: 'Dólar taiwanés', vi: 'Đô la Đài Loan', th: 'ดอลลาร์ไต้หวัน', id: 'Dolar Taiwan', fr: 'Dollar taïwanais', ar: 'دولار تايواني', hi: 'ताइवान डॉलर' });
   addI18n('홍콩달러', { en: 'Hong Kong dollar', zh: '港币', 'zh-TW': '港幣', ja: '香港ドル', ru: 'Гонконгский доллар', es: 'Dólar de Hong Kong', vi: 'Đô la Hồng Kông', th: 'ดอลลาร์ฮ่องกง', id: 'Dolar Hong Kong', fr: 'Dollar de Hong Kong', ar: 'دولار هونغ كونغ', hi: 'हांगकांग डॉलर' });
-  addI18n('참고용 고시 환율입니다. 은행·카드사의 우대율·수수료에 따라 실제 결제 금액이 달라질 수 있어요.', { en: 'Indicative rates only — your bank or card provider may apply different rates and fees.', zh: '仅供参考的基准汇率，实际结算金额可能因银行或发卡行的优惠与手续费而不同。', 'zh-TW': '僅供參考的基準匯率，實際結算金額可能因銀行或發卡行的優惠與手續費而不同。', ja: '参考レートです。銀行・カード会社の優遇率や手数料で実際の決済額は変わります。', ru: 'Справочный курс. Итоговая сумма зависит от курса и комиссии банка или карты.', es: 'Tipo orientativo. El importe real puede variar según el banco o la tarjeta.', vi: 'Tỷ giá tham khảo. Số tiền thực tế có thể khác tùy ngân hàng hoặc thẻ.', th: 'เป็นอัตราอ้างอิง ยอดชำระจริงอาจต่างตามธนาคารหรือบัตร', id: 'Kurs indikatif. Jumlah sebenarnya dapat berbeda menurut bank atau kartu.', fr: 'Taux indicatif. Le montant réel dépend de la banque ou de la carte.', ar: 'سعر استرشادي. قد يختلف المبلغ الفعلي حسب البنك أو البطاقة.', hi: 'यह संकेतात्मक दर है। असल राशि बैंक या कार्ड के अनुसार बदल सकती है।' });
+  addI18n('참고용 · 실제 정산은 정산일 고시환율 기준. 참고용 고시 환율입니다. 은행·카드사의 우대율·수수료에 따라 실제 결제 금액이 달라질 수 있어요.', { en: 'Indicative rates only — your bank or card provider may apply different rates and fees.', zh: '仅供参考的基准汇率，实际结算金额可能因银行或发卡行的优惠与手续费而不同。', 'zh-TW': '僅供參考的基準匯率，實際結算金額可能因銀行或發卡行的優惠與手續費而不同。', ja: '参考レートです。銀行・カード会社の優遇率や手数料で実際の決済額は変わります。', ru: 'Справочный курс. Итоговая сумма зависит от курса и комиссии банка или карты.', es: 'Tipo orientativo. El importe real puede variar según el banco o la tarjeta.', vi: 'Tỷ giá tham khảo. Số tiền thực tế có thể khác tùy ngân hàng hoặc thẻ.', th: 'เป็นอัตราอ้างอิง ยอดชำระจริงอาจต่างตามธนาคารหรือบัตร', id: 'Kurs indikatif. Jumlah sebenarnya dapat berbeda menurut bank atau kartu.', fr: 'Taux indicatif. Le montant réel dépend de la banque ou de la carte.', ar: 'سعر استرشادي. قد يختلف المبلغ الفعلي حسب البنك أو البطاقة.', hi: 'यह संकेतात्मक दर है। असल राशि बैंक या कार्ड के अनुसार बदल सकती है।' });
   addI18n('지수·종목 시세는 트레이딩뷰 공개 시세입니다. 한국 20분·미국 10~15분 지연될 수 있고, 장 마감 뒤에는 직전 종가입니다. 투자 권유가 아니며 정확한 시세는 네이버 증권·야후 파이낸스에서 확인하세요.', { en: 'Quotes come from the public TradingView feed: Korean stocks may be 20 minutes and US 10–15 minutes delayed; after the close it is the last close. Not investment advice — check Naver Finance or Yahoo Finance for exact prices.', zh: '行情来自 TradingView 公开数据。韩国股票可能延迟 20 分钟、美国 10~15 分钟，收盘后为最近收盘价。不构成投资建议，准确价格请查看 Naver 证券或 Yahoo 财经。', 'zh-TW': '行情來自 TradingView 公開數據。韓國股票可能延遲 20 分鐘、美國 10~15 分鐘，收盤後為最近收盤價。不構成投資建議，準確價格請查看 Naver 證券或 Yahoo 財經。', ja: '相場はTradingViewの公開データです。韓国株は20分、米国株は10〜15分遅れる場合があり、取引時間外は直近の終値です。投資助言ではありません。正確な価格はNaver証券・Yahoo!ファイナンスでご確認ください。', ru: 'Котировки из открытого потока TradingView: корейские акции могут отставать на 20 минут, американские — на 10–15; после закрытия — последняя цена закрытия. Это не инвестиционный совет; точные цены — на Naver Finance и Yahoo Finance.', es: 'Cotizaciones del flujo público de TradingView: las acciones coreanas pueden retrasarse 20 minutos y las de EE. UU. 10–15; tras el cierre es el último cierre. No es asesoramiento financiero; consulta Naver Finance o Yahoo Finanzas.', vi: 'Giá lấy từ nguồn công khai của TradingView: cổ phiếu Hàn Quốc có thể trễ 20 phút, Mỹ 10–15 phút; sau giờ đóng cửa là giá đóng cửa gần nhất. Không phải lời khuyên đầu tư; giá chính xác xem tại Naver Finance hoặc Yahoo Finance.', th: 'ราคาจากฟีดสาธารณะของ TradingView หุ้นเกาหลีอาจดีเลย์ 20 นาที สหรัฐ 10–15 นาที หลังปิดตลาดเป็นราคาปิดล่าสุด ไม่ใช่คำแนะนำการลงทุน ราคาที่แน่นอนดูที่ Naver Finance หรือ Yahoo Finance', id: 'Harga dari feed publik TradingView: saham Korea dapat tertunda 20 menit, AS 10–15 menit; setelah tutup adalah harga penutupan terakhir. Bukan saran investasi; cek Naver Finance atau Yahoo Finance untuk harga tepat.', fr: 'Cotations issues du flux public TradingView : les actions coréennes peuvent être différées de 20 minutes et les américaines de 10 à 15 ; hors séance, c’est la dernière clôture. Ce n’est pas un conseil en investissement ; vérifiez sur Naver Finance ou Yahoo Finance.', ar: 'الأسعار من مصدر TradingView العام: قد تتأخر الأسهم الكورية 20 دقيقة والأمريكية 10–15 دقيقة، وبعد الإغلاق تُعرض آخر أسعار الإغلاق. ليست نصيحة استثمارية؛ تحقق من Naver Finance أو Yahoo Finance.', hi: 'कोटेशन TradingView के सार्वजनिक फ़ीड से हैं: कोरियाई शेयर 20 मिनट और अमेरिकी 10–15 मिनट विलंबित हो सकते हैं; बाज़ार बंद होने पर अंतिम बंद भाव। यह निवेश सलाह नहीं है; सटीक भाव Naver Finance या Yahoo Finance पर देखें।' });
   addI18n('최대 {n}분 지연', { en: 'up to {n} min delay', zh: '最多延迟 {n} 分钟', 'zh-TW': '最多延遲 {n} 分鐘', ja: '最大 {n}分遅延', ru: 'задержка до {n} мин', es: 'hasta {n} min de retraso', vi: 'trễ tối đa {n} phút', th: 'ดีเลย์ไม่เกิน {n} นาที', id: 'tertunda hingga {n} menit', fr: 'jusqu’à {n} min de retard', ar: 'تأخير حتى {n} دقيقة', hi: 'अधिकतम {n} मिनट विलंब' });
   addI18n('{d} 종가 기준', { en: 'close of {d}', zh: '{d} 收盘价', 'zh-TW': '{d} 收盤價', ja: '{d} 終値', ru: 'закрытие {d}', es: 'cierre del {d}', vi: 'giá đóng cửa {d}', th: 'ปิดที่ {d}', id: 'penutupan {d}', fr: 'clôture du {d}', ar: 'إغلاق {d}', hi: '{d} का बंद भाव' });
@@ -308,7 +310,7 @@
       + '<div class="fin-fx" id="finFxGrid"></div>'
       + '<div class="fin-err" id="finFxErr" hidden><span>' + esc(tr('일시 조회 지연')) + '</span>'
       + '<button type="button" data-fin-retry="fx">' + esc(tr('다시 시도')) + '</button></div>'
-      + '<p class="fin-note" id="finFxNote">' + esc(tr('참고용 고시 환율입니다. 은행·카드사의 우대율·수수료에 따라 실제 결제 금액이 달라질 수 있어요.')) + '</p>'
+      + '<p class="fin-note" id="finFxNote">' + esc(tr('참고용 · 실제 정산은 정산일 고시환율 기준. 참고용 고시 환율입니다. 은행·카드사의 우대율·수수료에 따라 실제 결제 금액이 달라질 수 있어요.')) + '</p>'
       + '</div>'
 
       + '<div class="fin-block">'
@@ -550,6 +552,10 @@
       });
     }).catch(function () {
       S.fx.busy = false;
+      /* 실시간 API 모두 실패 · 캐시 없음 → 폴백 기준 환율(참고용)로 표시 */
+      if (!S.fx.per || !Number(S.fx.per.USD)) {
+        S.fx.per = FX_FALLBACK; S.fx.src = ''; S.fx.at = Date.now(); S.fx.atStamp = 0;
+      }
       S.fx.fail = true;
       paintFx();
       return false;

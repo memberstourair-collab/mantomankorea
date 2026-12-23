@@ -177,6 +177,15 @@ a{color:inherit;text-decoration:none}
 .card .pr b{font-size:17px;letter-spacing:-.04em}
 .card .pr small{font-size:10.5px;color:var(--muted)}
 .card .cta{margin-top:8px;height:38px;border-radius:11px;background:var(--teal-soft);color:var(--teal-deep);font-size:12.5px;font-weight:800;display:grid;place-items:center}
+/* 2026-12-23 — 「상담 후 확정가」 배지(딥틸·골드) + 1클릭 상담 버튼 */
+.price-consult{display:inline-flex;align-items:center;justify-content:center;gap:5px;background:linear-gradient(135deg,#0B4F4C 0%,#0E6E64 100%);color:#F6E7B8;border:1px solid #C9A96A;border-radius:999px;padding:3px 10px;font-size:11px;font-weight:900;letter-spacing:-.01em;line-height:1.3;white-space:nowrap}
+.card .pr .price-consult{font-size:10.5px;padding:3px 9px}
+.price-box .price-consult{font-size:13px;padding:6px 13px}
+.card .cta-consult{margin-top:6px;height:36px;border:1.5px solid #C9A96A;background:linear-gradient(135deg,#0B4F4C 0%,#0E6E64 100%);color:#F6E7B8;font-family:inherit;font-size:12.5px;font-weight:800;cursor:pointer;width:100%;padding:0}
+.card .cta-consult:active{transform:scale(.98)}
+.btn-consult{display:flex!important;width:100%;height:46px;margin-top:8px;border:1.5px solid #C9A96A;background:linear-gradient(135deg,#0B4F4C 0%,#0E6E64 100%);color:#F6E7B8!important;font-size:14px;font-weight:900;font-family:inherit;cursor:pointer}
+.btn-consult:active{transform:scale(.98)}
+html[dir="rtl"] .price-consult,html[dir="rtl"] .cta-consult,html[dir="rtl"] .btn-consult{letter-spacing:0}
 
 /* ---------- 국내 테마 묶음 · 가로 레일 ---------- */
 .grid-host{display:block}
@@ -2643,7 +2652,7 @@ html.mm-sheet-open #mbkFab,html.mm-sheet-open .genie-fab,html.mm-sheet-open .pt-
 <!-- ⛳ 골프 · 🏌️ 파크골프 채널 데이터 (2026-12-21) — MM_GOLF_DATA · 신규 해외 골프 6종(MM_GF) · 🏌️ 파크골프 데모 10종(MM_PG) -->
 <script src="mm-golf-data.js?v=20261221a"></script>
 <script src="mm-detail-data.js?v=20261223a"></script>
-<script src="mm-detail.js?v=20261223a"></script>
+<script src="mm-detail.js?v=20261223b"></script>
 <!-- ✨ Korea Pass · World Pass — 상단 대시보드 (2026-12-16) -->
 <script>window.PP_SITE = 'mm';</script>
 <script src="mm-pass-data.js?v=20261216a"></script>
@@ -3121,8 +3130,27 @@ function mkBlock(p) {
   return '<div class="mkt-block">' + html +
     '<p class="note" style="margin-top:6px">' + esc(mktT('note')) + '</p></div>';
 }
-function priceTbdText() { return mmDict('가격 미정 · 파트너 입력 예정'); }
-function priceTbdShort() { return mmDict('가격 미정'); }
+function priceTbdText() { return mmDict('상담 후 확정가'); }
+function priceTbdShort() { return mmDict('상담 후 확정가'); }
+/* 2026-12-23 — 「상담 후 확정가」 배지 + 1클릭 상담 버튼(해당 상품명 프리필 문의 모달) */
+function isPriceConsult(p) { return !(Number(p && p.price) > 0) && String((p && p.code) || '') !== 'MTA-AF-VIP' && !saleNoteText(p); }
+function consultBadgeHTML(lg) { return '<b class="price-consult' + (lg ? ' price-consult-lg' : '') + '">' + esc(priceTbdText()) + '</b>'; }
+function consultBtnHTML(p, full) {
+  return '<button type="button" class="' + (full ? 'btn btn-consult' : 'cta cta-consult') + '" data-act="consult" data-code="' + esc((p && p.code) || '') + '">' + esc(mmDict('상담하기')) + '</button>';
+}
+function consultPreset(p) {
+  var r = String((p && p.region) || '').toLowerCase();
+  var reg = '';
+  if (r === 'jeju' || r === 'dom') reg = 'korea';
+  else if (r === 'ovs') reg = 'world';
+  else if (r !== 'sea' && gaiRegionByKey(r)) reg = r;
+  return { region: reg, sub: r === 'jeju' ? 'jeju' : '', product: pName(p), code: (p && p.code) || '', label: pName(p) };
+}
+function openConsult(code) {
+  var p = findProduct(code);
+  if (!p) { openInquiry('general'); return; }
+  openGroupInquiry(consultPreset(p));
+}
 /* 💰 2026-12-23 해구 3종 — 금액 0건 · 판매가 별도 기입 / 문의 (상품 saleNote · saleNoteEn) */
 function saleNoteText(p) { return (p && p.saleNote) ? ((lang === 'ko' || !p.saleNoteEn) ? p.saleNote : p.saleNoteEn) : ''; }
 function quoteAfterText() { return mmDict('견적 후 안내'); }
@@ -3737,7 +3765,7 @@ function ovRoomSec(p) {
             : 'Solo travellers share a twin room with a same-gender traveller; a single room with supplement is arranged otherwise.')
       : (ko ? '1인 여행은 1인실(싱글차지)로 안내합니다. 룸조인은 운영하지 않습니다.'
             : 'Single occupancy with supplement; room share is not offered.')) + '</p>' +
-    (Number(p.price) > 0 ? '' : '<p class="ov-note">' + (saleNoteText(p) ? (ko ? '판매가는 별도 기입 / 문의입니다.' : 'The selling price is entered separately / on inquiry.') : (ko ? '객실별 요금은 파트너 입력 예정입니다.' : 'Room rates will be entered by the partner.')) + '</p>') +
+    (Number(p.price) > 0 ? '' : '<p class="ov-note">' + (saleNoteText(p) ? (ko ? '판매가는 별도 기입 / 문의입니다.' : 'The selling price is entered separately / on inquiry.') : (ko ? '객실별 요금은 상담 후 확정됩니다.' : 'Room rates are confirmed after consultation.')) + '</p>') +
     '</div>';
 }
 function ovMeetSec(p) {
@@ -3791,7 +3819,7 @@ function mmGuidePrint(code) {
   var inc = (p.inc || []).map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('');
   var exc = (p.exc || []).map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('');
   var price = Number(p.price) > 0 ? money(p.price) + (ko ? '원~' : ' KRW~')
-    : (ko ? '가격 미정 · 파트너 입력 예정' : 'Price TBD · partner rates');
+    : (ko ? '상담 후 확정가' : 'Final price after consultation');
   var html = '<!DOCTYPE html><html lang="' + (ko ? 'ko' : 'en') + '"><head><meta charset="utf-8">' +
     '<meta name="viewport" content="width=device-width,initial-scale=1"><title>' + esc(name) + ' · MAN TO MAN</title><style>' +
     'body{font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:#1B2B3A;margin:0;padding:22px 18px 40px;line-height:1.6}' +
@@ -3809,8 +3837,8 @@ function mmGuidePrint(code) {
     (it ? '<h2>' + (ko ? '일정' : 'Itinerary') + '</h2><ul>' + it + '</ul>' : '') +
     (inc || exc ? '<h2>' + (ko ? '포함 · 불포함' : 'Included / not included') + '</h2><ul>' + inc + exc + '</ul>' : '') +
     '<div class="price">' + esc(price) + '</div>' +
-    '<p class="note">' + (ko ? '가격 미정 상품은 파트너 요금 입력 후 확정됩니다. 공급사·취소 규정은 상세의 「공급·책임 안내」를 확인하세요.'
-      : 'Rates are confirmed after the partner enters them. See “Supplier & responsibility” on the product page.') + '</p>' +
+    '<p class="note">' + (ko ? '표시된 상품은 상담 후 확정가로 안내됩니다. 공급사·취소 규정은 상세의 「공급·책임 안내」를 확인하세요.'
+      : 'Prices for these products are confirmed after consultation. See “Supplier & responsibility” on the product page.') + '</p>' +
     '<button class="print" onclick="window.print()">' + (ko ? '인쇄 / PDF 저장' : 'Print / Save PDF') + '</button>' +
     '</body></html>';
   var w = window.open('', '_blank');
@@ -3861,7 +3889,8 @@ function cardHTML(p) {
         ? '<b style="font-size:13px">' + (lang === 'en' ? 'Tailor-made quote' : '맞춤 견적') + '</b>'
         : (saleNoteText(p)
           ? '<b class="price-tbd" style="font-size:11.5px;color:#0c7c7b;font-weight:900;line-height:1.35">' + esc(saleNoteText(p)) + '</b>'
-          : '<b class="price-tbd" style="font-size:11.5px;color:var(--muted);font-weight:700;line-height:1.35">' + priceTbdText() + '</b>'))) + '</div>' +
+          : consultBadgeHTML(false)))) + '</div>' +
+    (isPriceConsult(p) ? consultBtnHTML(p) : '') +
     (isDomestic(p) ? '' : '<div class="cta cta-cust" data-act="custom" data-code="' + esc(p.code) + '">이대로 맞춤 견적받기</div>') +
     '<div class="cta" data-act="book" data-code="' + esc(p.code) + '">' + t('book') + '</div>' +
     '</div></article>';
@@ -4140,8 +4169,9 @@ function openProduct(code) {
         ? '<b style="font-size:14px">' + (lang === 'en' ? 'Tailor-made quote' : '맞춤 견적') + '</b><small>' + (lang === 'en' ? 'quoted to your plan' : '일정에 맞춰 견적') + '</small>'
         : (saleNoteText(p)
           ? '<b class="price-tbd" style="font-size:13px;color:#0c7c7b;font-weight:900;line-height:1.4">' + esc(saleNoteText(p)) + '</b><small>' + (lang === 'en' ? 'price on inquiry' : '담당자 안내') + '</small>'
-          : '<b class="price-tbd" style="font-size:12.5px;color:var(--muted);font-weight:700;line-height:1.4">' + priceTbdText() + '</b><small>' + (lang === 'en' ? 'partner will set the rate' : '파트너 요금 입력 전') + '</small>'))) + '</div>' +
+          : consultBadgeHTML(true) + '<small>' + esc(mmDict('상담 시 확정 안내')) + '</small>'))) + '</div>' +
     '<button class="btn btn-primary" data-act="book" data-code="' + esc(p.code) + '">' + t('book') + '</button></div>' +
+    (isPriceConsult(p) ? consultBtnHTML(p, true) : '') +
     (isDomestic(p) ? '' : '<div class="cq-cta"><button class="btn btn-light btn-full" data-act="custom" data-code="' + esc(p.code) + '">이대로 맞춤 견적받기</button>' +
       '<p class="note" style="margin-top:6px">상품명·지역·기본 조건이 그대로 채워집니다. 필요한 것만 바꿔 견적을 받아 보세요.</p></div>') +
     (window.MM_GOLF && window.MM_GOLF.sheetQuoteHTML ? window.MM_GOLF.sheetQuoteHTML(p) : '') +
@@ -6484,6 +6514,16 @@ function openGroupInquiry(preset) {
     '</form></div>';
   showSheet(html);
   gaiBind();
+  /* 2026-12-23 — 카드·상세 「상담하기」 1클릭: 해당 상품명을 메모·요청 본문에 미리 채운다 */
+  var pushed = false;
+  if (preset && (preset.product || preset.code)) {
+    var pTag = String(preset.product || '') + (preset.code ? ' (' + preset.code + ')' : '');
+    var gTa = $('#gaiText'); if (gTa) { gTa.value = '「' + pTag + '」 ' + mmDict('상품 상담 문의'); pushed = true; }
+    var gMsg0 = $('#gaiMsg'); if (gMsg0) { gMsg0.value = mmDict('상품명') + ': ' + pTag; pushed = true; }
+    var gBoxP = $('#gaiBox');
+    if (pushed && gBoxP && gBoxP.scrollIntoView) { try { gBoxP.scrollIntoView({ block: 'start' }); } catch (e) { } }
+    if (pushed) gaiStatus(gaiT('preset.hint') + (preset.label ? ' · ' + preset.label : ''), 'on');
+  }
   /* 📋 목록 하단 카드로 열면 지금 보던 지역·세부지역을 먼저 채운다 (2026-12-19) */
   if (preset && preset.region && gaiRegionByKey(preset.region)) {
     var prEl = $('#gaiRegion');
@@ -9296,6 +9336,7 @@ document.addEventListener('click', function (e) {
     if (hh) setTimeout(function () { hh.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 60);
   }
   else if (act === 'book') { e.stopPropagation(); bookingForm(el.dataset.code); }
+  else if (act === 'consult') { e.preventDefault(); e.stopPropagation(); openConsult(el.dataset.code); }
   else if (act === 'custom') { e.stopPropagation(); e.preventDefault(); customQuoteSheet(el.dataset.code); }
   else if (act === 'share') { shareProduct(el.dataset.code); }
   else if (act === 'copy') { copyProduct(el.dataset.code); }
@@ -9790,7 +9831,6 @@ lvhBoot();
 sjBoot();
 faInit();
 </script>
-<script defer src="https://tpembars.com/NjE1Nzc0.js?t=615774"></script>
 <script defer src="keyring/pass.js?v=20261221a"></script>
 <script src="mkmart.js?v=20261216a"></script>
 <script id="mm-menu-script">
@@ -9952,7 +9992,7 @@ faInit();
   });
 })();
 </script>
-<script src="mm-i18n-data.js?v=20261223b"></script>
+<script src="mm-i18n-data.js?v=20261223c"></script>
 <script src="mm-pass-i18n.js?v=20261216a"></script>
 <script src="brand-i18n.js?v=20261209"></script>
 <script src="mm-i18n.js?v=20261218b" defer></script>

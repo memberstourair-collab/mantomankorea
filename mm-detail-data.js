@@ -55339,5 +55339,527 @@ window.MM_DT = {
       { ko: '구정(춘절) 기간 — 힐톤 햄프턴 바이·풀만 2월 5일~12일 / 웨스틴 2월 5일~13일 할증, 퉁파이는 기간 중에도 동일', en: 'Lunar New Year — surcharge at Hampton by Hilton and Pullman 5–12 Feb, The Westin 5–13 Feb; Tongpai unchanged' },
       { ko: '출발일과 항공 운임은 별도 문의입니다.', en: 'Departure dates and air fare are on inquiry.' }
     ]
+  },
+
+  /* ======================================================================
+     🎤 노래교실 훼리여행 7종 (2026-12-23) — 위동/단동/화동/석도/한중/대인훼리
+     ====================================================================== */
+    "MTA-CR-FERRY-WDW": {
+    "hotelGrade": {
+      "ko": "2018년 건조 최신선",
+      "en": "Built 2018 · newest vessel"
+    },
+    "hotels": [
+      {
+        "name": {
+          "ko": "뉴골든브릿지 7호 (위동훼리)",
+          "en": "New Golden Bridge 7 (Weidong Ferry)"
+        },
+        "grade": {
+          "ko": "2018년 건조 최신선",
+          "en": "Built 2018 · newest vessel"
+        },
+        "area": {
+          "ko": "인천 ↔ 웨이하이 · 선상 2박 + 웨이하이 1박",
+          "en": "Incheon ↔ Weihai · 2 nights aboard + 1 night Weihai"
+        },
+        "room": {
+          "ko": "선실 등급 상담 시 확정 (2인 1실 기준)",
+          "en": "Cabin grade confirmed on consultation (twin sharing)"
+        },
+        "amen": [
+          {
+            "ko": "선상 노래교실 · 미니 콘서트/노래자랑 대관 협의",
+            "en": "Onboard singing class · mini concert / singing contest hire by arrangement"
+          },
+          {
+            "ko": "전담 강사 동행 가능",
+            "en": "Dedicated instructor may accompany"
+          },
+          {
+            "ko": "단체 20~100명 맞춤",
+            "en": "Tailored for groups of 20–100"
+          },
+          {
+            "ko": "노쇼핑·노옵션 상담",
+            "en": "No-shopping / no-option consultation"
+          }
+        ],
+        "nights": 2,
+        "note": ""
+      }
+    ],
+    "points": [
+      {
+        "ko": "2018년 건조 최신선 뉴골든브릿지 7호",
+        "en": "New Golden Bridge 7 — built in 2018"
+      },
+      {
+        "ko": "선상 노래교실 · 미니 콘서트 · 노래자랑 대관 협의",
+        "en": "Onboard singing class · mini concert · singing contest hire"
+      },
+      {
+        "ko": "웨이하이 · 봉래각 · 해안 · 온천",
+        "en": "Weihai · Penglai Pavilion · coast · hot springs"
+      },
+      {
+        "ko": "정상 운항 · 추천 (2026-04-29 인천항여객터미널 · 해양한국 기준)",
+        "en": "Operating normally · Recommended (as of 29 Apr 2026 · Incheon Port Passenger Terminal / Marine Korea)"
+      }
+    ],
+    "notes": [
+      {
+        "ko": "운항 현황은 2026-04-29 인천항여객터미널 · 해양한국 기준 '정상 운항 · 추천' 표기이며, 출항일 운항사 사정에 따라 달라질 수 있어 예약 전 다시 확인합니다.",
+        "en": "Operating status is 'Operating normally · Recommended' as of 29 Apr 2026 · Incheon Port Passenger Terminal / Marine Korea; schedules may change and are re-confirmed with the operator before booking."
+      },
+      {
+        "ko": "선상 식사·선실 등급·각종 요금은 선사 기준과 상담으로 확정합니다. 금액은 상담 후 확정가입니다.",
+        "en": "Onboard meals, cabin grade and all rates follow the ferry operator and are confirmed by consultation. Price is confirmed after consultation."
+      }
+    ]
+  },
+    "MTA-CR-FERRY-WDQ": {
+    "hotelGrade": {
+      "ko": "2027년 2월 선령 30년 도래 예정 · 대체선·일정 사전 확인",
+      "en": "Turns 30 in Feb 2027 · substitute vessel / schedule checked in advance"
+    },
+    "hotels": [
+      {
+        "name": {
+          "ko": "뉴골든브릿지 5호 (위동훼리)",
+          "en": "New Golden Bridge 5 (Weidong Ferry)"
+        },
+        "grade": {
+          "ko": "2027년 2월 선령 30년 도래 예정 · 대체선·일정 사전 확인",
+          "en": "Turns 30 in Feb 2027 · substitute vessel / schedule checked in advance"
+        },
+        "area": {
+          "ko": "인천 ↔ 칭다오 · 선상 2박 + 칭다오 1박",
+          "en": "Incheon ↔ Qingdao · 2 nights aboard + 1 night Qingdao"
+        },
+        "room": {
+          "ko": "선실 등급 상담 시 확정 (2인 1실 기준)",
+          "en": "Cabin grade confirmed on consultation (twin sharing)"
+        },
+        "amen": [
+          {
+            "ko": "선상 노래교실 · 미니 콘서트/노래자랑 대관 협의",
+            "en": "Onboard singing class · mini concert / singing contest hire by arrangement"
+          },
+          {
+            "ko": "전담 강사 동행 가능",
+            "en": "Dedicated instructor may accompany"
+          },
+          {
+            "ko": "단체 20~100명 맞춤",
+            "en": "Tailored for groups of 20–100"
+          },
+          {
+            "ko": "노쇼핑·노옵션 상담",
+            "en": "No-shopping / no-option consultation"
+          }
+        ],
+        "nights": 2,
+        "note": ""
+      }
+    ],
+    "points": [
+      {
+        "ko": "칭다오 맥주박물관 · 노산 · 해안 드라이브",
+        "en": "Qingdao Beer Museum · Laoshan · coastal drive"
+      },
+      {
+        "ko": "선상 노래교실 · 미니 콘서트 · 노래자랑 대관 협의",
+        "en": "Onboard singing class · mini concert · singing contest hire"
+      },
+      {
+        "ko": "2027년 2월 선령 30년 도래 예정 — 대체선·일정 사전 확인",
+        "en": "Ship turns 30 in Feb 2027 — substitute vessel and schedule checked in advance"
+      },
+      {
+        "ko": "2027-02 선령 확인 (2026-04-29 인천항여객터미널 · 해양한국 기준)",
+        "en": "Ship age check · Feb 2027 (as of 29 Apr 2026 · Incheon Port Passenger Terminal / Marine Korea)"
+      }
+    ],
+    "notes": [
+      {
+        "ko": "뉴골든브릿지 5호는 2027년 2월 선령 30년 도래 예정입니다. 대체선 투입·일정 변동이 있을 수 있어 예약 전 운항사에 반드시 확인합니다.",
+        "en": "New Golden Bridge 5 turns 30 in February 2027; a substitute vessel or schedule change is possible, so it is always checked with the operator before booking."
+      },
+      {
+        "ko": "운항 현황은 2026-04-29 인천항여객터미널 · 해양한국 기준 '2027-02 선령 확인' 표기입니다. 금액은 상담 후 확정가입니다.",
+        "en": "Operating status is marked 'Ship age check · Feb 2027' as of 29 Apr 2026 · Incheon Port Passenger Terminal / Marine Korea. Price is confirmed after consultation."
+      }
+    ]
+  },
+    "MTA-CR-FERRY-DD": {
+    "hotelGrade": {
+      "ko": "매주 월 · 수 · 금 운항 · 약 16시간",
+      "en": "Sails Mon · Wed · Fri · about 16 hours"
+    },
+    "hotels": [
+      {
+        "name": {
+          "ko": "동방명주 VIII호 (단동훼리)",
+          "en": "Dongbang Myeongju VIII (Dandong Ferry)"
+        },
+        "grade": {
+          "ko": "매주 월 · 수 · 금 운항 · 약 16시간",
+          "en": "Sails Mon · Wed · Fri · about 16 hours"
+        },
+        "area": {
+          "ko": "인천 ↔ 단둥 · 선상 2박 + 단둥 1박",
+          "en": "Incheon ↔ Dandong · 2 nights aboard + 1 night Dandong"
+        },
+        "room": {
+          "ko": "선실 등급 상담 시 확정 (2인 1실 기준)",
+          "en": "Cabin grade confirmed on consultation (twin sharing)"
+        },
+        "amen": [
+          {
+            "ko": "선상 노래교실 · 미니 콘서트/노래자랑 대관 협의",
+            "en": "Onboard singing class · mini concert / singing contest hire by arrangement"
+          },
+          {
+            "ko": "전담 강사 동행 가능",
+            "en": "Dedicated instructor may accompany"
+          },
+          {
+            "ko": "단체 20~100명 맞춤",
+            "en": "Tailored for groups of 20–100"
+          },
+          {
+            "ko": "노쇼핑·노옵션 상담",
+            "en": "No-shopping / no-option consultation"
+          }
+        ],
+        "nights": 2,
+        "note": ""
+      }
+    ],
+    "points": [
+      {
+        "ko": "동방명주 VIII호 — 매주 월·수·금 운항, 약 16시간",
+        "en": "Dongbang Myeongju VIII — Mon · Wed · Fri, about 16 hours"
+      },
+      {
+        "ko": "압록강 유람선 · 호산장성",
+        "en": "Yalu River cruise · Hushan Great Wall"
+      },
+      {
+        "ko": "백두산 연계 옵션 상담",
+        "en": "Mt. Baekdu add-on by consultation"
+      },
+      {
+        "ko": "정상 운항 (2026-04-29 인천항여객터미널 · 해양한국 기준)",
+        "en": "Operating normally (as of 29 Apr 2026 · Incheon Port Passenger Terminal / Marine Korea)"
+      }
+    ],
+    "notes": [
+      {
+        "ko": "운항 현황은 2026-04-29 인천항여객터미널 · 해양한국 기준 '정상 운항' 표기이며, 매주 월·수·금 운항(약 16시간)입니다. 출항일 운항사 사정에 따라 달라질 수 있어 예약 전 다시 확인합니다.",
+        "en": "Operating status is 'Operating normally' as of 29 Apr 2026 · Incheon Port Passenger Terminal / Marine Korea, sailing Mon · Wed · Fri (about 16 hours). Schedules may change and are re-confirmed before booking."
+      },
+      {
+        "ko": "백두산 연계 옵션은 상담으로 추가하며, 선상 식사·선실 등급은 선사 기준과 상담으로 확정합니다. 금액은 상담 후 확정가입니다.",
+        "en": "The Mt. Baekdu add-on is arranged by consultation; onboard meals and cabin grade follow the operator. Price is confirmed after consultation."
+      }
+    ]
+  },
+    "MTA-CR-FERRY-HD": {
+    "hotelGrade": {
+      "ko": "산동성 스다오 취항 · 인천 출항",
+      "en": "Serves Shidao, Shandong · from Incheon"
+    },
+    "hotels": [
+      {
+        "name": {
+          "ko": "화동명주 VIII호 (화동훼리)",
+          "en": "Huadong Myeongju VIII (Huadong Ferry)"
+        },
+        "grade": {
+          "ko": "산동성 스다오 취항 · 인천 출항",
+          "en": "Serves Shidao, Shandong · from Incheon"
+        },
+        "area": {
+          "ko": "인천 ↔ 스다오 · 선상 2박 + 스다오 1박",
+          "en": "Incheon ↔ Shidao · 2 nights aboard + 1 night Shidao"
+        },
+        "room": {
+          "ko": "선실 등급 상담 시 확정 (2인 1실 기준)",
+          "en": "Cabin grade confirmed on consultation (twin sharing)"
+        },
+        "amen": [
+          {
+            "ko": "선상 노래교실 · 미니 콘서트/노래자랑 대관 협의",
+            "en": "Onboard singing class · mini concert / singing contest hire by arrangement"
+          },
+          {
+            "ko": "전담 강사 동행 가능",
+            "en": "Dedicated instructor may accompany"
+          },
+          {
+            "ko": "단체 20~100명 맞춤",
+            "en": "Tailored for groups of 20–100"
+          },
+          {
+            "ko": "노쇼핑·노옵션 상담",
+            "en": "No-shopping / no-option consultation"
+          }
+        ],
+        "nights": 2,
+        "note": ""
+      }
+    ],
+    "points": [
+      {
+        "ko": "화동명주 VIII호 · 산동성 동부 해안",
+        "en": "Huadong Myeongju VIII · eastern Shandong coast"
+      },
+      {
+        "ko": "적산법화원 · 성산두",
+        "en": "Chishan Fahua Temple · Chengshantou"
+      },
+      {
+        "ko": "선상 노래교실 · 미니 콘서트 대관 협의",
+        "en": "Onboard singing class · mini concert hire by arrangement"
+      },
+      {
+        "ko": "정상 운항 (2026-04-29 인천항여객터미널 · 해양한국 기준)",
+        "en": "Operating normally (as of 29 Apr 2026 · Incheon Port Passenger Terminal / Marine Korea)"
+      }
+    ],
+    "notes": [
+      {
+        "ko": "운항 현황은 2026-04-29 인천항여객터미널 · 해양한국 기준 '정상 운항' 표기이며, 출항일 운항사 사정에 따라 달라질 수 있어 예약 전 다시 확인합니다.",
+        "en": "Operating status is 'Operating normally' as of 29 Apr 2026 · Incheon Port Passenger Terminal / Marine Korea; schedules may change and are re-confirmed with the operator before booking."
+      },
+      {
+        "ko": "선상 식사·선실 등급·각종 요금은 선사 기준과 상담으로 확정합니다. 금액은 상담 후 확정가입니다.",
+        "en": "Onboard meals, cabin grade and all rates follow the ferry operator and are confirmed by consultation. Price is confirmed after consultation."
+      }
+    ]
+  },
+    "MTA-CR-FERRY-SD": {
+    "hotelGrade": {
+      "ko": "여객 1,200명 대형선",
+      "en": "1,200-passenger large ferry"
+    },
+    "hotels": [
+      {
+        "name": {
+          "ko": "군산펄호 (석도국제훼리)",
+          "en": "Gunsan Pearl (Shidao International Ferry)"
+        },
+        "grade": {
+          "ko": "여객 1,200명 대형선",
+          "en": "1,200-passenger large ferry"
+        },
+        "area": {
+          "ko": "군산 ↔ 스다오 · 선상 2박 + 스다오 1박",
+          "en": "Gunsan ↔ Shidao · 2 nights aboard + 1 night Shidao"
+        },
+        "room": {
+          "ko": "선실 등급 상담 시 확정 (2인 1실 기준)",
+          "en": "Cabin grade confirmed on consultation (twin sharing)"
+        },
+        "amen": [
+          {
+            "ko": "선상 노래교실 · 미니 콘서트/노래자랑 대관 협의",
+            "en": "Onboard singing class · mini concert / singing contest hire by arrangement"
+          },
+          {
+            "ko": "전담 강사 동행 가능",
+            "en": "Dedicated instructor may accompany"
+          },
+          {
+            "ko": "단체 20~100명 맞춤",
+            "en": "Tailored for groups of 20–100"
+          },
+          {
+            "ko": "노쇼핑·노옵션 상담",
+            "en": "No-shopping / no-option consultation"
+          }
+        ],
+        "nights": 2,
+        "note": ""
+      }
+    ],
+    "points": [
+      {
+        "ko": "여객 1,200명 대형선 군산펄호",
+        "en": "Gunsan Pearl — 1,200-passenger ferry"
+      },
+      {
+        "ko": "호남·충청권 출발 최적 — 군산항",
+        "en": "Best departure for Honam and Chungcheong — Gunsan port"
+      },
+      {
+        "ko": "선상 대형 노래자랑 · 산동성 해안·온천",
+        "en": "Grand onboard singing contest · Shandong coast & hot springs"
+      },
+      {
+        "ko": "정상 운항 · 1,200명 대형선 (2026-04-29 인천항여객터미널 · 해양한국 기준)",
+        "en": "Operating normally · 1,200-passenger ship (as of 29 Apr 2026 · Incheon Port Passenger Terminal / Marine Korea)"
+      }
+    ],
+    "notes": [
+      {
+        "ko": "운항 현황은 2026-04-29 인천항여객터미널 · 해양한국 기준 '정상 운항 · 1,200명 대형선' 표기이며, 출항일 운항사 사정에 따라 달라질 수 있어 예약 전 다시 확인합니다.",
+        "en": "Operating status is 'Operating normally · 1,200-passenger ship' as of 29 Apr 2026 · Incheon Port Passenger Terminal / Marine Korea; schedules may change and are re-confirmed with the operator before booking."
+      },
+      {
+        "ko": "선상 식사·선실 등급·각종 요금은 선사 기준과 상담으로 확정합니다. 금액은 상담 후 확정가입니다.",
+        "en": "Onboard meals, cabin grade and all rates follow the ferry operator and are confirmed by consultation. Price is confirmed after consultation."
+      }
+    ]
+  },
+    "MTA-CR-FERRY-HJ": {
+    "hotelGrade": {
+      "ko": "2021년 건조 최신선 · 700명 수용",
+      "en": "Built 2021 · 700 passengers"
+    },
+    "hotels": [
+      {
+        "name": {
+          "ko": "신향설란호 (한중훼리)",
+          "en": "Xin Xiang Xue Lan (Hanjung Ferry)"
+        },
+        "grade": {
+          "ko": "2021년 건조 최신선 · 700명 수용",
+          "en": "Built 2021 · 700 passengers"
+        },
+        "area": {
+          "ko": "인천 ↔ 옌타이 · 선상 2박 + 옌타이 1박",
+          "en": "Incheon ↔ Yantai · 2 nights aboard + 1 night Yantai"
+        },
+        "room": {
+          "ko": "선실 등급 상담 시 확정 (2인 1실 기준)",
+          "en": "Cabin grade confirmed on consultation (twin sharing)"
+        },
+        "amen": [
+          {
+            "ko": "선상 노래교실 · 미니 콘서트/노래자랑 대관 협의",
+            "en": "Onboard singing class · mini concert / singing contest hire by arrangement"
+          },
+          {
+            "ko": "전담 강사 동행 가능",
+            "en": "Dedicated instructor may accompany"
+          },
+          {
+            "ko": "단체 20~100명 맞춤",
+            "en": "Tailored for groups of 20–100"
+          },
+          {
+            "ko": "노쇼핑·노옵션 상담",
+            "en": "No-shopping / no-option consultation"
+          }
+        ],
+        "nights": 2,
+        "note": ""
+      }
+    ],
+    "points": [
+      {
+        "ko": "2021년 건조 최신선 신향설란호 (700명 수용)",
+        "en": "Xin Xiang Xue Lan — built 2021, 700 passengers"
+      },
+      {
+        "ko": "옌타이 와이너리 · 장유카스텔 · 봉래각",
+        "en": "Yantai winery · Changyu Castel · Penglai Pavilion"
+      },
+      {
+        "ko": "선상 노래교실 · 미니 콘서트 대관 협의",
+        "en": "Onboard singing class · mini concert hire by arrangement"
+      },
+      {
+        "ko": "정상 운항 · 최신선 (2026-04-29 인천항여객터미널 · 해양한국 기준)",
+        "en": "Operating normally · Newest ship (as of 29 Apr 2026 · Incheon Port Passenger Terminal / Marine Korea)"
+      }
+    ],
+    "notes": [
+      {
+        "ko": "운항 현황은 2026-04-29 인천항여객터미널 · 해양한국 기준 '정상 운항 · 최신선' 표기이며, 출항일 운항사 사정에 따라 달라질 수 있어 예약 전 다시 확인합니다.",
+        "en": "Operating status is 'Operating normally · Newest ship' as of 29 Apr 2026 · Incheon Port Passenger Terminal / Marine Korea; schedules may change and are re-confirmed with the operator before booking."
+      },
+      {
+        "ko": "선상 식사·선실 등급·각종 요금은 선사 기준과 상담으로 확정합니다. 금액은 상담 후 확정가입니다.",
+        "en": "Onboard meals, cabin grade and all rates follow the ferry operator and are confirmed by consultation. Price is confirmed after consultation."
+      }
+    ]
+  },
+    "MTA-CR-FERRY-DI": {
+    "hotelGrade": {
+      "ko": "일시 휴항 · 신조선 준비 중",
+      "en": "Temporarily suspended · new vessel in preparation"
+    },
+    "hotels": [
+      {
+        "name": {
+          "ko": "대인훼리 신조선 (준비 중)",
+          "en": "Daeyin Ferry new vessel (in preparation)"
+        },
+        "grade": {
+          "ko": "일시 휴항 · 신조선 준비 중",
+          "en": "Temporarily suspended · new vessel in preparation"
+        },
+        "area": {
+          "ko": "인천 ↔ 다롄 · 재개 시 선상 2박 + 다롄 1박",
+          "en": "Incheon ↔ Dalian · on resumption, 2 nights aboard + 1 night Dalian"
+        },
+        "room": {
+          "ko": "선실 등급 상담 시 확정 (2인 1실 기준)",
+          "en": "Cabin grade confirmed on consultation (twin sharing)"
+        },
+        "amen": [
+          {
+            "ko": "선상 노래교실 · 미니 콘서트/노래자랑 대관 협의",
+            "en": "Onboard singing class · mini concert / singing contest hire by arrangement"
+          },
+          {
+            "ko": "전담 강사 동행 가능",
+            "en": "Dedicated instructor may accompany"
+          },
+          {
+            "ko": "단체 20~100명 맞춤",
+            "en": "Tailored for groups of 20–100"
+          },
+          {
+            "ko": "노쇼핑·노옵션 상담",
+            "en": "No-shopping / no-option consultation"
+          }
+        ],
+        "nights": 2,
+        "note": ""
+      }
+    ],
+    "points": [
+      {
+        "ko": "기존 비룡호 2026년 1월 선령 만료 · 여객 운항 일시 중단",
+        "en": "Former Biryongho reached its age limit in Jan 2026 · passenger service suspended"
+      },
+      {
+        "ko": "신조선 건조 준비 중 · 재개 시 우선 안내",
+        "en": "New vessel in preparation · waitlisted groups notified first"
+      },
+      {
+        "ko": "사전 단체 대기 접수 전용",
+        "en": "Group pre-waitlist registration only"
+      },
+      {
+        "ko": "일시 휴항 · 신조선 준비 중 (2026-04-29 인천항여객터미널 · 해양한국 기준)",
+        "en": "Temporarily suspended · new vessel in preparation (as of 29 Apr 2026 · Incheon Port Passenger Terminal / Marine Korea)"
+      }
+    ],
+    "notes": [
+      {
+        "ko": "현재 여객 운항이 일시 중단된 상태입니다 — 2026-04-29 인천항여객터미널 · 해양한국 기준 '일시 휴항 · 신조선 준비 중'. 지금 접수되는 것은 운항 재개 시 우선 안내를 위한 사전 단체 대기 접수입니다.",
+        "en": "Passenger service is currently suspended — 'Temporarily suspended · New vessel in preparation' as of 29 Apr 2026 · Incheon Port Passenger Terminal / Marine Korea. Registrations now are for the group pre-waitlist, so waitlisted groups are notified first when service resumes."
+      },
+      {
+        "ko": "재개 시점·운임·선실은 확정되는 대로 대기 접수 단체에 먼저 안내합니다. 금액은 상담 후 확정가입니다.",
+        "en": "Restart date, fares and cabins are advised to waitlisted groups first once confirmed. Price is confirmed after consultation."
+      }
+    ]
   }
 };

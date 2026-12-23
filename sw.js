@@ -6,7 +6,7 @@
   https://mantomankorea.com/rights.html
 */
 /* 맨투맨코리아 PWA 서비스워커 — 셸은 캐시, HTML은 네트워크 우선 */
-var CACHE = 'mantoman-v119';   /* 2026-12-23 v119 — ✈️ 항공 좌석 블록 4단(달별·기간·특정일·요일) · 패턴·운항기간·최소/최대 인원 · 전세기 직접기입 안내 · 15개 국어 */
+var CACHE = 'mantoman-v120';   /* 2026-12-24 v120 — 1차 UI 단순화: 여행 폴더 4메뉴 단일화 · 테마관 한 줄 · 플로팅 버튼 겹침 0 · 테마관 15개 국어 */
 var SHELL = [
   './', './index.html', './zh.html', './lock-gate.js', './manifest.json',
   './images/logo-mark.png', './images/mantoman-logo.png', './images/logo-mark-96.png',

@@ -1768,6 +1768,65 @@ body:has(#mmGate) #mbkFab{opacity:0!important;pointer-events:none!important}
    → 카드 캡션 하단 여백을 늘려 CTA를 도크 위로 올립니다(겹침 0). */
 @media (max-width:619px){ .dst-cap{padding-bottom:40px} }
 </style>
+<style id="ui-simplify-20261224">
+/* =====================================================================
+   2026-12-24 · 1차 UI 단순화 — mm v120
+   ① 여행 폴더 4메뉴(히어로 맨 위 4칸) 하나로 통합 — 아래 큰 카드 중복 제거
+   ② 흩어진 채널 → 「테마관」 가로 스크롤 한 줄
+   ③ 폰(≤619px) 좌·우 플로팅 버튼(장바구니 · 동시통역 · AI 맞춤설계 · 지니 AI) 겹침 0건
+   ===================================================================== */
+.hero-grid>div{min-width:0}
+
+/* ── ② 테마관 한 줄 ─────────────────────────────────────────────── */
+#channels.theme-sec{margin:9px 0 4px;padding:0;scroll-margin-top:76px}
+.theme-hall{display:flex;align-items:center;gap:7px;overflow-x:auto;overflow-y:hidden;
+  -webkit-overflow-scrolling:touch;scrollbar-width:none;-ms-overflow-style:none;
+  padding:2px 2px 5px;margin:0 -2px;max-width:100%}
+.theme-hall::-webkit-scrollbar{display:none}
+.theme-hall-hd{flex:0 0 auto;display:inline-flex;align-items:center;height:40px;padding:0 12px;border-radius:999px;
+  background:linear-gradient(135deg,#0B8C86,#06807D);color:#fff;font-size:12px;font-weight:800;letter-spacing:.02em;white-space:nowrap}
+#themeHall>.themebar,#themeHall>.lvh-promo-wrap,#themeHall>.mlv-bar-wrap,#themeHall>.mfn-bar-wrap,#themeHall>.sj-bar-wrap{display:contents!important}
+#themeHall .themebar-hd{display:none!important}
+#themeHall .themebar-b,
+#themeHall .lvh-promo,
+#themeHall .mlv-bar,
+#themeHall .mfn-bar,
+#themeHall .th-chip{flex:0 0 auto;display:inline-flex;align-items:center;gap:7px;width:auto;min-width:0;height:40px;margin:0;
+  padding:0 12px 0 6px;border-radius:999px;border:1px solid #DCEDE9;background:#fff;color:#123230;
+  box-shadow:0 6px 14px -12px rgba(10,90,88,.55);text-align:left;text-decoration:none;font-style:normal;line-height:1;
+  font-size:12.5px;font-weight:800;letter-spacing:-.02em;white-space:nowrap;cursor:pointer;
+  transition:border-color .12s,transform .12s}
+#themeHall .themebar-b:hover,#themeHall .lvh-promo:hover,#themeHall .mlv-bar:hover,#themeHall .mfn-bar:hover,#themeHall .th-chip:hover{transform:none;border-color:#9FE0DA}
+#themeHall .themebar-b:active,#themeHall .lvh-promo:active,#themeHall .mlv-bar:active,#themeHall .mfn-bar:active,#themeHall .th-chip:active{transform:scale(.97)}
+#themeHall .tb-ic,#themeHall .lvh-promo-ic,#themeHall .mlv-bar-ic,#themeHall .mfn-ic,#themeHall .th-ic{
+  width:28px;height:28px;flex:0 0 28px;display:grid;place-items:center;border-radius:999px;font-size:15px;line-height:1;background:#EAF7F4;border:0;box-shadow:none}
+#themeHall .tb-tx,#themeHall .lvh-promo-tx,#themeHall .mlv-bar-tx,#themeHall .mfn-tx,#themeHall .th-tx{display:block;min-width:0;flex:0 0 auto;line-height:1.2}
+#themeHall .tb-tx b,#themeHall .lvh-promo-tx b,#themeHall .mlv-bar-tx b,#themeHall .mfn-tx b,#themeHall .th-tx b{
+  display:block;font-size:12.5px;font-weight:800;letter-spacing:-.02em;color:#123230;white-space:nowrap}
+#themeHall .tb-tx small,#themeHall .lvh-promo-tx small,#themeHall .mlv-bar-tx small,#themeHall .mfn-tx small{display:none!important}
+#themeHall .tb-go,#themeHall .lvh-promo-go,#themeHall .mlv-bar-go,#themeHall .mfn-go{display:none!important}
+#themeHall .themebar-b.golf .tb-ic{background:#E9F7EC}
+#themeHall .themebar-b.pg .tb-ic{background:#F1F8E4}
+#themeHall .lvh-promo .lvh-promo-ic{background:#FFF3E0}
+#themeHall .mlv-bar .mlv-bar-ic{background:#EAF2FB}
+#themeHall .th-sangjo .th-ic{background:#F3EEFB}
+
+/* ── ③ 플로팅 버튼 — 폰(≤619px)에서는 탭바 위 한 줄, 겹침 0 ────────── */
+@media (max-width:619px){
+  .pt-dock{left:12px;bottom:calc(72px + env(safe-area-inset-bottom))}
+  #mbkRoot #mbkFab{left:116px;bottom:calc(72px + env(safe-area-inset-bottom));width:44px;height:44px;padding:0;gap:0;justify-content:center;border-radius:50%;font-size:18px}
+  #mbkRoot #mbkFab b{display:none}
+  #mbkRoot #mbkFab .n{position:absolute;top:-4px;right:-4px;box-shadow:0 0 0 2px #fff}
+  .genie-fab{right:14px;bottom:calc(80px + env(safe-area-inset-bottom))}
+}
+/* 데스크톱은 한눈에 다 보이게 줄바꿈 (가로 스크롤 없이) */
+@media (min-width:760px){
+  .theme-hall{flex-wrap:wrap;overflow-x:visible;row-gap:7px}
+}
+/* 앱 설치 안내 띠 — 여행 폴더에서 분리해 히어로 아래로 */
+#appBarHost{padding-top:0;padding-bottom:0}
+html.gft-on #appBarHost,html.lvh-on #appBarHost,html.sj-on #appBarHost{display:none!important}
+</style>
 </head>
 <body>
 <!-- 정식 오픈 전 관계자 전용 입장 잠금 (2026-12-15) · lock-gate.js -->
@@ -1810,6 +1869,75 @@ body:has(#mmGate) #mbkFab{opacity:0!important;pointer-events:none!important}
       <div>
         <!-- 2026-12-12 · 첫 화면 상품 바로가기 : 국내 → 해외 → 항공 → 호텔 (renderChannels가 채움) -->
         <div class="qc" id="quickCats" role="group" aria-label="국내 · 해외 · 항공 · 호텔 바로 가기"></div>
+        <!-- 2026-12-24 · 테마관 한 줄 — 흩어져 있던 채널(골프·파크골프·M-Live·기업관·외국인 생활관·상조·여긴 어디지?·환율/주식)을 가로 스크롤 한 줄로 -->
+        <section class="theme-sec" id="channels" aria-label="테마관">
+          <div class="theme-hall" id="themeHall" role="group" aria-label="테마관">
+            <span class="theme-hall-hd">테마관</span>
+          <!-- ⛳ 골프 · 🏌️ 파크골프 — 테마 채널 바 (2026-12-21 · mm-golf.js) -->
+          <div class="themebar" id="golfThemeBar" role="group" aria-label="테마 채널">
+            <span class="themebar-hd">테마 채널</span>
+            <button type="button" class="themebar-b golf" data-golf-open="golf" aria-label="⛳ 골프 채널 열기 — 국내 골프 · 해외 골프">
+              <span class="tb-ic" aria-hidden="true">⛳</span>
+              <span class="tb-tx"><b>골프</b><small>국내·해외 그린피 · 카트 · 캐디</small></span>
+              <span class="tb-go" aria-hidden="true">›</span>
+            </button>
+            <button type="button" class="themebar-b pg" data-golf-open="parkgolf" aria-label="🏌️ 파크골프 채널 열기 — 국내 파크골프 · 해외 파크골프">
+              <span class="tb-ic" aria-hidden="true">🏌️</span>
+              <span class="tb-tx"><b>파크골프</b><small>국내·해외 파크골프 · 동호회·시니어</small></span>
+              <span class="tb-go" aria-hidden="true">›</span>
+            </button>
+          </div>
+          <!-- 🏠 외국인 생활관 · Korea Living Hub — 8대 폴더 아래 특별 전용관 배너 (2026-12-09) -->
+          <div class="lvh-promo-wrap" id="livingBarWrap">
+            <a class="lvh-promo" href="#living">
+              <span class="lvh-promo-ic" aria-hidden="true">🏠</span>
+              <span class="lvh-promo-tx">
+                <b>외국인 생활관</b>
+                <small>한국에 사는 외국인·다문화 가정을 위한 13가지 생활 서비스 · 주거·통신·교육·쇼핑·의료·뷰티·교통·면세·문화·일자리·창업·법률·세무·상조·장례·본국 송환</small>
+              </span>
+              <span class="lvh-promo-go">생활관 열기</span>
+            </a>
+          </div>
+          <!-- 📺 엠라이브 (M-Live) · 엠튜브 — 라이브쇼핑 영상 보고 바로 예약·장바구니 (2026-12-19) -->
+          <div class="mlv-bar-wrap" id="mliveBarWrap">
+            <a class="mlv-bar" href="#mlive" data-mlive-open aria-label="📺 엠라이브 (M-Live) · 엠튜브 쇼핑관 열기">
+              <span class="mlv-bar-ic" aria-hidden="true">📺</span>
+              <span class="mlv-bar-tx">
+                <b>엠라이브 (M-Live)</b>
+                <small>라이브쇼핑 영상 보고 그 자리에서 바로 예약 · 장바구니 담기</small>
+              </span>
+              <span class="mlv-bar-go">쇼핑관 열기</span>
+            </a>
+          </div>
+          <!-- 🏢 기업 전용관 (B2E) — 엠라이브처럼 하나의 폴더 카드로 (2026-12-21) · /corp/ 와 연결 -->
+          <div class="mlv-bar-wrap" id="corpBarWrap">
+            <a class="mlv-bar corp-bar" id="corpFolderBar" href="/corp/" aria-label="🏢 기업 전용관 — 출장 항공·호텔 · 기업 실시간 통역 · 비즈니스 골프 · 월말 정산 열기">
+              <span class="mlv-bar-ic" aria-hidden="true">🏢</span>
+              <span class="mlv-bar-tx">
+                <b>기업 전용관</b>
+                <small>출장 항공·호텔 · 기업 실시간 통역 · 비즈니스 골프 · 월말 정산</small>
+              </span>
+              <span class="mlv-bar-go">전용관 열기</span>
+            </a>
+          </div>
+          <!-- 📍 여긴 어디지? — 영상·사진 속 여행지 찾기 (2026-12-19) · mm-spot-finder.js -->
+          <div class="mlv-bar-wrap" id="spotBarWrap">
+            <button type="button" class="mlv-bar spf-bar" data-spot-open aria-label="여긴 어디지? — 영상·사진 올리면 여행지 바로 찾기">
+              <span class="mlv-bar-ic" aria-hidden="true">📍</span>
+              <span class="mlv-bar-tx">
+                <b>여긴 어디지?</b>
+                <small>영상·사진 올리면 여행지 바로 찾기</small>
+              </span>
+              <span class="mlv-bar-go">찾아보기</span>
+            </button>
+          </div>
+            <!-- 🕊️ 상조 · 라이프케어 — 상조관(#sangjo)으로 -->
+            <a class="th-chip th-sangjo" href="#sangjo" aria-label="상조 · 라이프케어 열기">
+              <span class="th-ic" aria-hidden="true">🕊️</span>
+              <span class="th-tx"><b>상조 · 라이프케어</b></span>
+            </a>
+          </div>
+        </section>
         <span class="kicker"><i></i> 사람과 사람을 이어주는 매칭 여행</span>
         <h1>여행은<br><em>여기 다 있다!</em></h1>
         <p class="lead">새로운 만남, 설레는 만남. <b>맨투맨</b>이 항공·호텔·입장권부터 단체 맞춤 일정까지 한 번에 준비합니다.</p>
@@ -1832,83 +1960,22 @@ body:has(#mmGate) #mbkFab{opacity:0!important;pointer-events:none!important}
     </div>
   </section>
 
-  <section class="sec" id="channels">
-    <div class="wrap">
-      <div class="sec-h">
-        <div><h2 data-i18n="ch.title">여행 폴더</h2><p data-i18n="ch.sub">항공 · 호텔 · 국내(인바운드) · 해외(아웃바운드) — 한 번 누르면 바로 열립니다</p></div>
-      </div>
-      <!-- 앱 설치 안내 띠 (2026-12-10 · 2026-12-17 갱신) — 아이폰 앱은 App Store에 출시되었습니다.
-           설치 안내·스토어 링크는 전용 페이지 /app(app.html) 한 곳에서 관리합니다.
-           스토어 주소는 app-status.json 한 줄만 고치면 이 띠도 /app 도 함께 바뀝니다. -->
-      <div class="appbar" id="appBar" hidden>
-        <span class="appbar-ic" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="6.5" y="2.6" width="11" height="18.8" rx="2.6"/><path d="M10.4 5.2h3.2M11 18.6h2"/></svg>
-        </span>
-        <a class="appbar-tx" id="appBarLine" href="/app" aria-label="앱 설치 안내">앱으로 더 편하게 — App Store 출시 · 내려받기</a>
-        <a class="appbar-cta" id="appBarCta" href="/app">앱 내려받기</a>
-        <button type="button" class="appbar-x" data-act="app-bar-close" aria-label="닫기">✕</button>
-      </div>
-      <div class="channels" id="channelsGrid"></div>
-      <!-- ⛳ 골프 · 🏌️ 파크골프 — 테마 채널 바 (2026-12-21 · mm-golf.js) -->
-      <div class="themebar" id="golfThemeBar" role="group" aria-label="테마 채널">
-        <span class="themebar-hd">테마 채널</span>
-        <button type="button" class="themebar-b golf" data-golf-open="golf" aria-label="⛳ 골프 채널 열기 — 국내 골프 · 해외 골프">
-          <span class="tb-ic" aria-hidden="true">⛳</span>
-          <span class="tb-tx"><b>골프</b><small>국내·해외 그린피 · 카트 · 캐디</small></span>
-          <span class="tb-go" aria-hidden="true">›</span>
-        </button>
-        <button type="button" class="themebar-b pg" data-golf-open="parkgolf" aria-label="🏌️ 파크골프 채널 열기 — 국내 파크골프 · 해외 파크골프">
-          <span class="tb-ic" aria-hidden="true">🏌️</span>
-          <span class="tb-tx"><b>파크골프</b><small>국내·해외 파크골프 · 동호회·시니어</small></span>
-          <span class="tb-go" aria-hidden="true">›</span>
-        </button>
-      </div>
-      <!-- 🏠 외국인 생활관 · Korea Living Hub — 8대 폴더 아래 특별 전용관 배너 (2026-12-09) -->
-      <div class="lvh-promo-wrap" id="livingBarWrap">
-        <a class="lvh-promo" href="#living">
-          <span class="lvh-promo-ic" aria-hidden="true">🏠</span>
-          <span class="lvh-promo-tx">
-            <b>외국인 생활관</b>
-            <small>한국에 사는 외국인·다문화 가정을 위한 13가지 생활 서비스 · 주거·통신·교육·쇼핑·의료·뷰티·교통·면세·문화·일자리·창업·법률·세무·상조·장례·본국 송환</small>
-          </span>
-          <span class="lvh-promo-go">생활관 열기</span>
-        </a>
-      </div>
-      <!-- 📺 엠라이브 (M-Live) · 엠튜브 — 라이브쇼핑 영상 보고 바로 예약·장바구니 (2026-12-19) -->
-      <div class="mlv-bar-wrap" id="mliveBarWrap">
-        <a class="mlv-bar" href="#mlive" data-mlive-open aria-label="📺 엠라이브 (M-Live) · 엠튜브 쇼핑관 열기">
-          <span class="mlv-bar-ic" aria-hidden="true">📺</span>
-          <span class="mlv-bar-tx">
-            <b>엠라이브 (M-Live) · 엠튜브</b>
-            <small>라이브쇼핑 영상 보고 그 자리에서 바로 예약 · 장바구니 담기</small>
-          </span>
-          <span class="mlv-bar-go">쇼핑관 열기</span>
-        </a>
-      </div>
-      <!-- 🏢 기업 전용관 (B2E) — 엠라이브처럼 하나의 폴더 카드로 (2026-12-21) · /corp/ 와 연결 -->
-      <div class="mlv-bar-wrap" id="corpBarWrap">
-        <a class="mlv-bar corp-bar" id="corpFolderBar" href="/corp/" aria-label="🏢 기업 전용관 — 출장 항공·호텔 · 기업 실시간 통역 · 비즈니스 골프 · 월말 정산 열기">
-          <span class="mlv-bar-ic" aria-hidden="true">🏢</span>
-          <span class="mlv-bar-tx">
-            <b>기업 전용관</b>
-            <small>출장 항공·호텔 · 기업 실시간 통역 · 비즈니스 골프 · 월말 정산</small>
-          </span>
-          <span class="mlv-bar-go">전용관 열기</span>
-        </a>
-      </div>
-      <!-- 📍 여긴 어디지? — 영상·사진 속 여행지 찾기 (2026-12-19) · mm-spot-finder.js -->
-      <div class="mlv-bar-wrap" id="spotBarWrap">
-        <button type="button" class="mlv-bar spf-bar" data-spot-open aria-label="여긴 어디지? — 영상·사진 올리면 여행지 바로 찾기">
-          <span class="mlv-bar-ic" aria-hidden="true">📍</span>
-          <span class="mlv-bar-tx">
-            <b>여긴 어디지?</b>
-            <small>영상·사진 올리면 여행지 바로 찾기</small>
-          </span>
-          <span class="mlv-bar-go">찾아보기</span>
-        </button>
-      </div>
+    <!-- 앱 설치 안내 띠 (2026-12-10 · 2026-12-17 갱신) — 여행 폴더 섹션에서 분리 (2026-12-24)
+       아이폰 앱은 App Store에 출시되었습니다. 스토어 주소는 app-status.json 한 줄로 관리합니다. -->
+  <div class="wrap appbar-host" id="appBarHost">
+    <!-- 앱 설치 안내 띠 (2026-12-10 · 2026-12-17 갱신) — 아이폰 앱은 App Store에 출시되었습니다.
+         설치 안내·스토어 링크는 전용 페이지 /app(app.html) 한 곳에서 관리합니다.
+         스토어 주소는 app-status.json 한 줄만 고치면 이 띠도 /app 도 함께 바뀝니다. -->
+    <div class="appbar" id="appBar" hidden>
+      <span class="appbar-ic" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="6.5" y="2.6" width="11" height="18.8" rx="2.6"/><path d="M10.4 5.2h3.2M11 18.6h2"/></svg>
+      </span>
+      <a class="appbar-tx" id="appBarLine" href="/app" aria-label="앱 설치 안내">앱으로 더 편하게 — App Store 출시 · 내려받기</a>
+      <a class="appbar-cta" id="appBarCta" href="/app">앱 내려받기</a>
+      <button type="button" class="appbar-x" data-act="app-bar-close" aria-label="닫기">✕</button>
     </div>
-  </section>
+  </div>
+
 
   <!-- ===== 🏨 실시간 호텔 검색 · LiteAPI (2026-12-11) =====
        워커(genie-api)의 /api/hotels/search 로 실제 요금을 받고, 워커가 아직 없으면

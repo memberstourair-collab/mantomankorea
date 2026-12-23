@@ -55141,8 +55141,8 @@ window.MM_DT = {
   'MTA-OB-HAK23E': {
     hotelGrade: { ko: '4성·5성 선택', en: '4-star or 5-star (your choice)' },
     flight: [
-      { no: 'HU450', dep: '21:20', arr: '01:00 (+1)', from: { ko: '인천', en: 'Incheon' }, to: { ko: '하이커우', en: 'Haikou' }, days: { ko: '출발일 별도 문의', en: 'Departure dates on inquiry' } },
-      { no: 'HU449', dep: '15:30', arr: '20:15', from: { ko: '하이커우', en: 'Haikou' }, to: { ko: '인천', en: 'Incheon' }, days: { ko: '출발일 별도 문의', en: 'Departure dates on inquiry' } }
+      { no: 'HU450', dep: '21:20', arr: '01:00 (+1)', from: { ko: '인천', en: 'Incheon' }, to: { ko: '하이커우', en: 'Haikou' }, days: { ko: '2027년 3월 1·6·13·20·27일', en: '1, 6, 13, 20, 27 March 2027' } },
+      { no: 'HU449', dep: '15:30', arr: '20:15', from: { ko: '하이커우', en: 'Haikou' }, to: { ko: '인천', en: 'Incheon' }, days: { ko: '2027년 3월 1·6·13·20·27일', en: '1, 6, 13, 20, 27 March 2027' } }
     ],
     points: [
       { ko: '노쇼핑 · 노옵션 · 노강요 (3無 노노노)', en: 'No shopping · No options · No pressure (3-NO)' },

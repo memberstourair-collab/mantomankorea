@@ -1463,8 +1463,8 @@ window.MM_CN = [
  "min": 2,
  "priv": true,
  "three": false,
- "sum": "인천에서 밤 비행기로 떠나 하이커우에 새벽 1시에 닿는 2박 3일 에어텔입니다. 힐톤 햄프턴 바이·퉁파이·풀만·웨스틴 가운데 원하는 호텔을 고르고, 조식 포함 객실에서 2박을 머무릅니다. 이튿날은 온전히 자유시간 — 종루·기루 옛거리·완뤼위안·해구 구시가지 산책을 마음대로 즐기세요. 노쇼핑·노옵션·노강요(3無 노노노) 상품이며, 판매가는 호텔별 판매가 칸에 별도 기입·문의합니다. 마지막 날은 오후 3시 30분 해남항공 편으로 인천에 돌아옵니다.",
- "sumEn": "A 2-night, 3-day air-and-hotel package that leaves Incheon on the evening flight and reaches Haikou at 01:00. Choose your hotel — Hampton by Hilton, Tongpai, Pullman or The Westin — and stay two nights with breakfast included. Day two is entirely yours: Bell Tower, Qilou Old Street, Evergreen Park or a walk through Haikou's old town. This is a No shopping · No options · No pressure (3-NO) product; the selling price is entered separately per hotel / on inquiry. On the last day you fly home on the 15:30 Hainan Airlines flight.",
+ "sum": "인천에서 밤 비행기로 떠나 하이커우에 새벽 1시에 닿는 2박 3일 에어텔입니다. 힐톤 햄프턴 바이·퉁파이·풀만·웨스틴 가운데 원하는 호텔을 고르고, 조식 포함 객실에서 2박을 머무릅니다. 이튿날은 온전히 자유시간 — 종루·기루 옛거리·완뤼위안·해구 구시가지 산책을 마음대로 즐기세요. 노쇼핑·노옵션·노강요(3無 노노노) 상품이며, 1인 판매가는 599,000원부터입니다(2027년 3월 1·6·13·20·27일 출발·2인 이상 기준). 마지막 날은 오후 3시 30분 해남항공 편으로 인천에 돌아옵니다.",
+ "sumEn": "A 2-night, 3-day air-and-hotel package that leaves Incheon on the evening flight and reaches Haikou at 01:00. Choose your hotel — Hampton by Hilton, Tongpai, Pullman or The Westin — and stay two nights with breakfast included. Day two is entirely yours: Bell Tower, Qilou Old Street, Evergreen Park or a walk through Haikou's old town. This is a No shopping · No options · No pressure (3-NO) product; the price starts from KRW 599,000 per person (1, 6, 13, 20, 27 March 2027 departures, from 2 travellers). On the last day you fly home on the 15:30 Hainan Airlines flight.",
  "it": [
   "1일차 인천 → 하이커우 — 21:20 해남항공 HU450 출발 · 01:00(+1) 하이커우 메이란공항 도착 · 공항 미팅(선택) · 호텔 이동 약 35분 · 체크인",
   "2일차 해구 자유일정 — 호텔 조식 · 전일 자유시간 (추천: 종루 · 기루 옛거리 · 완뤼위안 · 해구 구시가지 산책) · 호텔 투숙",

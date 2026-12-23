@@ -3381,6 +3381,16 @@ function mmPortBadge(code) {
   if (l === 'he') return 'מ-' + name;
   return mmAbL('from') + ' ' + name;
 }
+function mmArrName(a) {
+  var code = String((a && a.arrPort) || '').toUpperCase(), label = (a && a.arrLabel) || '';
+  if (MM_PORTS[code]) return mmPortName(code);
+  var l = mmCurLang();
+  if (l === 'ko') return (label && label.toUpperCase() !== code) ? (label + (code ? ' (' + code + ')' : '')) : (label || code);
+  var t = label ? mmDict(label) : '';
+  if (t && !/[가-힣]/.test(t)) return code ? (t + ' (' + code + ')') : t;
+  if (/^[A-Z]{3}$/.test(code)) return code;
+  return label || code;
+}
 function mmAbTypeName(type) { return mmAbL(type === 'hard' ? 'tHard' : (type === 'soft' ? 'tSoft' : 'tCharter')); }
 function mmAbTypeLab(type) { return (type === 'hard' ? '🔒 ' : (type === 'soft' ? '🕊️ ' : '✈️ ')) + mmAbTypeName(type); }
 function mmPortsOfMeta(meta) {
@@ -3414,7 +3424,7 @@ function mmDepBadgesHTML(p) {
 function mmAbMiniHTML(p) {
   var a = p && p.ab; if (!a) return '';
   var dep = a.depPorts && a.depPorts.length ? a.depPorts.map(mmPortName).join(' · ') : '';
-  var arr = a.arrLabel || a.arrPort || '';
+  var arr = mmArrName(a);
   var bits = [];
   if (dep || arr) bits.push('<b>' + esc(dep || '—') + ' → ' + esc(arr || '—') + '</b>');
   var fl = '';
@@ -3429,7 +3439,7 @@ function mmAbBlockHTML(p) {
   if (!p || p.kind !== 'air_block' || !p.ab) return '';
   var a = p.ab;
   var dep = a.depPorts && a.depPorts.length ? a.depPorts.map(mmPortName).join(' · ') : '—';
-  var arr = (a.arrLabel && a.arrPort && String(a.arrLabel).toUpperCase() !== String(a.arrPort).toUpperCase()) ? (a.arrLabel + ' (' + a.arrPort + ')') : (a.arrLabel || a.arrPort || '—');
+  var arr = mmArrName(a) || '—';
   var row = function (k, v) { return v ? '<div class="mdt-ab-row"><dt>' + esc(k) + '</dt><dd>' + v + '</dd></div>' : ''; };
   var typeNote = a.type === 'soft' ? mmAbL('tlSoft') : (a.type === 'hard' ? mmAbL('tlHard') : mmAbL('tlCharter'));
   var tlTxt = a.tl ? (esc(a.tl) + (a.tlNote ? ' · ' + esc(a.tlNote) : '')) : '—';

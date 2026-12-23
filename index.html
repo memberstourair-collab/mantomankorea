@@ -8468,10 +8468,9 @@ function sjRoute() {
 }
 function sjBack() {
   sjHide();
-  try {
-    if (window.MM_NAV && MM_NAV.enter) MM_NAV.enter({ k: 'home' });
-    else if (location.hash === '#sangjo') history.replaceState(null, '', location.pathname + location.search);
-  } catch (e) { try { if (location.hash === '#sangjo') history.replaceState(null, '', location.pathname + location.search); } catch (e2) { } }
+  /* 해시(#sangjo)를 먼저 지우고 홈 뷰로 — 뒤로가기 후에도 주소가 #sangjo 로 남지 않게 */
+  try { if (location.hash === '#sangjo') history.replaceState(null, '', location.pathname + location.search); } catch (e) { }
+  try { if (window.MM_NAV && MM_NAV.enter) MM_NAV.enter({ k: 'home' }); } catch (e1) { }
   window.scrollTo({ top: 0, behavior: 'auto' });
 }
 function sjSetErr(msg) {

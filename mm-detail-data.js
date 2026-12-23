@@ -55139,16 +55139,17 @@ window.MM_DT = {
      2026-12-23 해구 3종 (노쇼핑·노옵션·노팁(노노노) · 판매가 별도 기입/문의 · 금액 0건)
      ====================================================================== */
   'MTA-OB-HAK23E': {
-    hotelGrade: { ko: '4성·5성 선택', en: '4-star or 5-star (your choice)' },
+    hotelGrade: { ko: '준5성 · 힐튼 햄프턴 바이 하이커우 동급', en: 'Near 5-star · Hampton by Hilton Haikou or equivalent' },
     flight: [
       { no: 'HU450', dep: '21:20', arr: '01:00 (+1)', from: { ko: '인천', en: 'Incheon' }, to: { ko: '하이커우', en: 'Haikou' }, days: { ko: '2027년 3월 1·6·13·20·27일', en: '1, 6, 13, 20, 27 March 2027' } },
       { no: 'HU449', dep: '15:30', arr: '20:15', from: { ko: '하이커우', en: 'Haikou' }, to: { ko: '인천', en: 'Incheon' }, days: { ko: '2027년 3월 1·6·13·20·27일', en: '1, 6, 13, 20, 27 March 2027' } }
     ],
     points: [
       { ko: '노쇼핑 · 노옵션 · 노강요 (3無 노노노)', en: 'No shopping · No options · No pressure (3-NO)' },
-      { ko: '해남항공 HU450 / HU449 직항', en: 'Hainan Airlines HU450 / HU449 nonstop' },
-      { ko: '4성·5성 호텔 선택 — 힐톤 햄프턴 바이 · 퉁파이 · 풀만 · 웨스틴', en: 'Choose 4 or 5-star: Hampton by Hilton, Tongpai, Pullman or The Westin' },
-      { ko: '2박 3일 자유일정 · 조식 포함', en: '2 nights and 3 days at leisure, breakfast included' },
+      { ko: '해남항공 HU450 / HU449 직항 · 왕복 항공료·TAX·유류할증료 포함', en: 'Hainan Airlines HU450 / HU449 nonstop · return flights, taxes and fuel surcharges included' },
+      { ko: '준5성 힐튼 햄프턴 바이 하이커우 동급 · 2인 1실 · 조식 포함', en: 'Near 5-star Hampton by Hilton Haikou or equivalent · twin sharing · breakfast included' },
+      { ko: '해외여행자보험 · 공항 미팅·샌딩 포함 (편도 약 35분)', en: 'Travel insurance · airport meeting and sending included (about 35 min one way)' },
+      { ko: '2박 3일 자유일정', en: '2 nights and 3 days at leisure' },
       { ko: '1인 판매가 599,000원~ · 2027년 3월 1·6·13·20·27일 출발 · 2인 이상', en: 'From KRW 599,000 per person · 1, 6, 13, 20, 27 March 2027 departures · from 2 travellers' }
     ],
     days: [
@@ -55156,40 +55157,38 @@ window.MM_DT = {
         blocks: [
           { t: '21:20', text: { ko: '해남항공 HU450 인천 출발', en: 'Hainan Airlines HU450 departs Incheon' } },
           { t: '01:00 (+1)', text: { ko: '하이커우 메이란공항 도착', en: 'Land at Haikou Meilan' } },
-          { t: '도착 후', text: { ko: '공항 미팅(선택) · 호텔 이동 약 35분', en: 'Airport meeting (optional) · hotel transfer about 35 min' } },
+          { t: '도착 후', text: { ko: '공항 미팅 서비스 · 호텔 이동 약 35분', en: 'Airport meeting service · hotel transfer about 35 min' } },
           { t: '체크인', text: { ko: '호텔 투숙 및 휴식', en: 'Hotel check-in and rest' } }
         ],
         meals: { b: '', l: '', d: '' },
-        stay: { name: { ko: '선택 호텔 (힐톤 햄프턴 바이 · 퉁파이 · 풀만 · 웨스틴)', en: 'Chosen hotel (Hampton by Hilton · Tongpai · Pullman · The Westin)' }, grade: '4·5성', area: { ko: '하이커우 시내', en: 'Haikou city' } } },
+        stay: { name: { ko: '힐튼 햄프턴 바이 하이커우 호텔 동급', en: 'Hampton by Hilton Haikou or equivalent' }, grade: '준5성', area: { ko: '하이커우 시내', en: 'Haikou city' } } },
       { n: 2, free: true, title: { ko: '해구 자유일정', en: 'Haikou at leisure' },
         blocks: [
           { t: '오전', text: { ko: '호텔 조식', en: 'Hotel breakfast' } },
           { t: '전일', text: { ko: '자유일정 — 추천: 종루 · 기루 옛거리 · 완뤼위안 · 해구 구시가지 산책', en: 'Free day — suggested: Bell Tower, Qilou Old Street, Evergreen Park, Haikou old town' } },
-          { t: '선택', text: { ko: '선택 관광 안내 — 현지 가이드 또는 호텔 프런트에 문의 (비용 별도)', en: 'Optional tours — ask the local guide or hotel front desk (own cost)' } },
+          { t: '전일', text: { ko: '전일정 차량·관광·가이드 없음 (NO SVC)', en: 'No vehicle, tours or guide (no service)' } },
           { t: '저녁', text: { ko: '호텔 투숙 및 휴식', en: 'Hotel night and rest' } }
         ],
         meals: { b: { ko: '호텔식', en: 'Hotel' }, l: '', d: '' },
-        stay: { name: { ko: '선택 호텔 (힐톤 햄프턴 바이 · 퉁파이 · 풀만 · 웨스틴)', en: 'Chosen hotel (Hampton by Hilton · Tongpai · Pullman · The Westin)' }, grade: '4·5성' } },
+        stay: { name: { ko: '힐튼 햄프턴 바이 하이커우 호텔 동급', en: 'Hampton by Hilton Haikou or equivalent' }, grade: '준5성' } },
       { n: 3, title: { ko: '하이커우 → 인천', en: 'Haikou → Incheon' },
         blocks: [
           { t: '오전', text: { ko: '호텔 조식 · 자유시간 및 체크아웃', en: 'Hotel breakfast · free time and check-out' } },
-          { t: '약 35분', text: { ko: '해구공항으로 이동', en: 'Transfer to Haikou airport' } },
+          { t: '약 35분', text: { ko: '호텔 로비 미팅 후 공항 샌딩 (편도 약 35분)', en: 'Airport sending after hotel lobby meeting (about 35 min one way)' } },
           { t: '15:30', text: { ko: '해남항공 HU449 하이커우 출발', en: 'Hainan Airlines HU449 departs Haikou' } },
           { t: '20:15', text: { ko: '인천 국제공항 도착', en: 'Arrive Incheon' } }
         ],
         meals: { b: { ko: '호텔식', en: 'Hotel' }, l: '', d: '' } }
     ],
     hotels: [
-      { name: { ko: '힐톤 햄프턴 바이', en: 'Hampton by Hilton' }, grade: '4성', room: { ko: '2인 1실', en: 'Twin sharing' }, amen: [{ ko: '조식', en: 'Breakfast' }], nights: 2, note: { ko: '구정 2/5~12 할증', en: 'Lunar New Year surcharge 2/5–12' } },
-      { name: { ko: '퉁파이 호텔', en: 'Tongpai Hotel' }, grade: '4성', room: { ko: '2인 1실', en: 'Twin sharing' }, amen: [{ ko: '조식', en: 'Breakfast' }], nights: 2, note: { ko: '구정 기간 동일', en: 'same rate over Lunar New Year' } },
-      { name: { ko: '풀만 호텔', en: 'Pullman Hotel' }, grade: '5성', room: { ko: '2인 1실', en: 'Twin sharing' }, amen: [{ ko: '조식', en: 'Breakfast' }], nights: 2, note: { ko: '구정 2/5~12 할증', en: 'Lunar New Year surcharge 2/5–12' } },
-      { name: { ko: '웨스틴 호텔', en: 'The Westin' }, grade: '5성', room: { ko: '2인 1실', en: 'Twin sharing' }, amen: [{ ko: '조식', en: 'Breakfast' }], nights: 2, note: { ko: '구정 2/5~13 할증', en: 'Lunar New Year surcharge 2/5–13' } }
+      { name: { ko: '힐튼 햄프턴 바이 하이커우 호텔 동급', en: 'Hampton by Hilton Haikou or equivalent' }, grade: '준5성', room: { ko: '2인 1실', en: 'Twin sharing' }, amen: [{ ko: '조식', en: 'Breakfast' }], nights: 2, note: { ko: '준5성 · 2인 1실 · 조식 포함', en: 'Near 5-star · twin sharing · breakfast included' } }
     ],
     notes: [
       { ko: '노쇼핑 · 노옵션 · 노강요 (3無 노노노) — 쇼핑 없음 · 선택 관광 없음 · 강매 없음', en: 'No shopping · No options · No pressure (3-NO)' },
-      { ko: '표시 판매가(1인 599,000원~)는 힐튼 햄프턴 바이 하이커우 호텔 동급 기준입니다. 다른 호텔 선택 시 판매가는 상담으로 안내드립니다.', en: 'The displayed price (from KRW 599,000 per person) is for Hampton by Hilton Haikou or equivalent. Other hotels are quoted on request.' },
-      { ko: '구정(춘절) 기간 — 힐톤 햄프턴 바이·풀만 2월 5일~12일 / 웨스틴 2월 5일~13일 할증, 퉁파이는 기간 중에도 동일', en: 'Lunar New Year — surcharge at Hampton by Hilton and Pullman 5–12 Feb, The Westin 5–13 Feb; Tongpai unchanged' },
-      { ko: '출발일(2027년 3월 1·6·13·20·27일)과 항공 운임 등 상세 조건은 상담으로 안내드립니다.', en: 'Departure dates (1, 6, 13, 20, 27 March 2027) and air fare details are advised on consultation.' }
+      { ko: '포함: 왕복 항공료(해남항공 HU450 / HU449) · 각종 TAX 및 유류할증료 · 해외여행자보험 · 호텔 2박(준5성 힐튼 햄프턴 바이 하이커우 동급 · 2인 1실) 및 조식 · 공항 미팅·샌딩(편도 약 35분)', en: 'Included: return flights (Hainan Airlines HU450 / HU449) · all taxes and fuel surcharges · travel insurance · 2 hotel nights (near 5-star Hampton by Hilton Haikou or equivalent, twin sharing) with breakfast · airport meeting and sending (about 35 min one way)' },
+      { ko: '불포함: 전일정 중식·석식 · 전일정 차량·관광·가이드(NO SVC) · 음료·주류 등 개인경비 및 매너팁', en: 'Not included: all lunches and dinners · vehicle, tours and guide throughout (no service) · drinks, alcohol and other personal expenses, and gratuities' },
+      { ko: '출발 조건: 2027년 3월 1·6·13·20·27일 출발 · 2인 이상 출발. 1인 판매가 599,000원부터입니다.', en: 'Departure conditions: 1, 6, 13, 20, 27 March 2027 · from 2 travellers. Price from KRW 599,000 per person.' },
+      { ko: '여권 유효기간은 귀국일(리턴일) 기준 6개월 이상 남아 있어야 합니다.', en: 'Your passport must be valid for at least 6 months from the return date.' }
     ]
   },
   'MTA-OB-HAK34': {

@@ -1443,11 +1443,11 @@ window.MM_CN = [
 },
 {
  "code": "MTA-OB-HAK23E",
- "ko": "[해남항공 2박3일] 해구 에어텔 — 4·5성 호텔 선택 · 노쇼핑·노옵션·노강요",
- "en": "[Hainan Airlines 3D2N] Haikou Air-tel — choose a 4 or 5-star hotel · No shopping, no options, no pressure",
- "zh": "【海南航空·3天2晚】海口机+酒 — 4·5星酒店任选 · 无购物·无自费·无强迫",
- "ja": "【海南航空・2泊3日】海口エアテル — 4・5つ星ホテル選択 · ショッピングなし・オプションなし・強要なし",
- "ru": "[Hainan Airlines, 3 дня] Хаоукоу: отель + перелёт — отель 4–5* на выбор · без шопинга, опций и навязывания",
+ "ko": "[해남항공 2박3일] 해구 에어텔 — 준5성 힐튼 햄프턴 바이 하이커우 동급 · 노쇼핑·노옵션·노강요",
+ "en": "[Hainan Airlines 3D2N] Haikou Air-tel — Hampton by Hilton Haikou (near 5-star) or equivalent · No shopping, no options, no pressure",
+ "zh": "【海南航空·3天2晚】海口机+酒 — 准5星 海口希尔顿欢朋酒店或同级 · 无购物·无自费·无强迫",
+ "ja": "【海南航空・2泊3日】海口エアテル — 準5つ星 ヒルトン ハンプトン バイ ハイコウ または同等 · ショッピングなし・オプションなし・強要なし",
+ "ru": "[Hainan Airlines, 3 дня] Хаоукоу: отель + перелёт — Hampton by Hilton Haikou (уровень 5*) или аналог · без шопинга, опций и навязывания",
  "region": "china",
  "subregion": "haikou",
  "style": [
@@ -1463,41 +1463,43 @@ window.MM_CN = [
  "min": 2,
  "priv": true,
  "three": false,
- "sum": "인천에서 밤 비행기로 떠나 하이커우에 새벽 1시에 닿는 2박 3일 에어텔입니다. 힐톤 햄프턴 바이·퉁파이·풀만·웨스틴 가운데 원하는 호텔을 고르고, 조식 포함 객실에서 2박을 머무릅니다. 이튿날은 온전히 자유시간 — 종루·기루 옛거리·완뤼위안·해구 구시가지 산책을 마음대로 즐기세요. 노쇼핑·노옵션·노강요(3無 노노노) 상품이며, 1인 판매가는 599,000원부터입니다(2027년 3월 1·6·13·20·27일 출발·2인 이상 기준). 마지막 날은 오후 3시 30분 해남항공 편으로 인천에 돌아옵니다.",
- "sumEn": "A 2-night, 3-day air-and-hotel package that leaves Incheon on the evening flight and reaches Haikou at 01:00. Choose your hotel — Hampton by Hilton, Tongpai, Pullman or The Westin — and stay two nights with breakfast included. Day two is entirely yours: Bell Tower, Qilou Old Street, Evergreen Park or a walk through Haikou's old town. This is a No shopping · No options · No pressure (3-NO) product; the price starts from KRW 599,000 per person (1, 6, 13, 20, 27 March 2027 departures, from 2 travellers). On the last day you fly home on the 15:30 Hainan Airlines flight.",
+ "sum": "인천에서 밤 비행기로 떠나 하이커우에 새벽 1시에 닿는 2박 3일 에어텔입니다. 준5성 힐튼 햄프턴 바이 하이커우 호텔 동급(2인 1실)에서 조식 포함으로 2박을 머뭅니다. 왕복 항공료(해남항공 HU450 / HU449)와 각종 TAX·유류할증료, 해외여행자보험, 공항 미팅·샌딩(편도 약 35분)까지 포함되어 있습니다. 이튿날은 온전히 자유시간 — 종루·기루 옛거리·완뤼위안·해구 구시가지 산책을 마음대로 즐기세요. 노쇼핑·노옵션·노강요(3無 노노노) 상품이며, 1인 판매가는 599,000원부터입니다(2027년 3월 1·6·13·20·27일 출발·2인 이상 기준). 마지막 날은 오후 3시 30분 해남항공 편으로 인천에 돌아옵니다.",
+ "sumEn": "A 2-night, 3-day air-and-hotel package that leaves Incheon on the evening flight and reaches Haikou at 01:00. Stay two nights with breakfast at a near-5-star hotel — Hampton by Hilton Haikou or equivalent (twin sharing). Return flights (Hainan Airlines HU450 / HU449), all taxes and fuel surcharges, travel insurance, and airport meeting and sending (about 35 minutes one way) are included. Day two is entirely yours: Bell Tower, Qilou Old Street, Evergreen Park or a walk through Haikou's old town. This is a No shopping · No options · No pressure (3-NO) product; the price starts from KRW 599,000 per person (1, 6, 13, 20, 27 March 2027 departures, from 2 travellers). On the last day you fly home on the 15:30 Hainan Airlines flight.",
  "it": [
-  "1일차 인천 → 하이커우 — 21:20 해남항공 HU450 출발 · 01:00(+1) 하이커우 메이란공항 도착 · 공항 미팅(선택) · 호텔 이동 약 35분 · 체크인",
+  "1일차 인천 → 하이커우 — 21:20 해남항공 HU450 출발 · 01:00(+1) 하이커우 메이란공항 도착 · 공항 미팅 · 호텔 이동 약 35분 · 체크인",
   "2일차 해구 자유일정 — 호텔 조식 · 전일 자유시간 (추천: 종루 · 기루 옛거리 · 완뤼위안 · 해구 구시가지 산책) · 호텔 투숙",
-  "3일차 하이커우 → 인천 — 호텔 조식 · 자유시간 및 체크아웃 · 공항 이동 약 35분 · 15:30 해남항공 HU449 출발 · 20:15 인천 도착"
+  "3일차 하이커우 → 인천 — 호텔 조식 · 자유시간 및 체크아웃 · 공항 샌딩 약 35분 · 15:30 해남항공 HU449 출발 · 20:15 인천 도착"
  ],
  "itEn": [
-  "Day 1 Incheon → Haikou — 21:20 Hainan Airlines HU450 departs · 01:00 (+1) land at Haikou Meilan · airport meeting (optional) · hotel transfer about 35 min · check-in",
+  "Day 1 Incheon → Haikou — 21:20 Hainan Airlines HU450 departs · 01:00 (+1) land at Haikou Meilan · airport meeting · hotel transfer about 35 min · check-in",
   "Day 2 Haikou at leisure — hotel breakfast · free day (suggested: Bell Tower · Qilou Old Street · Evergreen Park · Haikou old town walk) · hotel night",
-  "Day 3 Haikou → Incheon — hotel breakfast · free time and check-out · airport transfer about 35 min · 15:30 Hainan Airlines HU449 departs · 20:15 arrive Incheon"
+  "Day 3 Haikou → Incheon — hotel breakfast · free time and check-out · airport sending about 35 min · 15:30 Hainan Airlines HU449 departs · 20:15 arrive Incheon"
  ],
  "inc": [
   "노쇼핑 · 노옵션 · 노강요 (3無 노노노)",
-  "선택 호텔 숙박 2박 (2인 1실 · 1방 기준)",
-  "호텔 조식 (조식 포함 기준)"
+  "왕복 항공료 — 해남항공 HU450 / HU449",
+  "각종 TAX 및 유류할증료",
+  "해외여행자보험",
+  "호텔 2박 — 준5성 힐튼 햄프턴 바이 하이커우 호텔 동급 (2인 1실) 및 호텔 조식",
+  "공항 미팅 · 공항 샌딩 서비스 (편도 약 35분)"
  ],
  "incEn": [
   "No shopping · No options · No pressure (3-NO)",
-  "2 nights at your chosen hotel (2 persons per room, per-room basis)",
-  "Hotel breakfast"
+  "Return flights — Hainan Airlines HU450 / HU449",
+  "All taxes and fuel surcharges",
+  "Travel insurance",
+  "2 nights at a near-5-star hotel — Hampton by Hilton Haikou or equivalent (twin sharing) with breakfast",
+  "Airport meeting and airport sending service (about 35 minutes one way)"
  ],
  "exc": [
-  "왕복 항공 운임 및 유류할증료·TAX (별도 문의)",
-  "조식 외 식사 (중식·석식)",
-  "선택 관광 및 현지 가이드",
-  "개인 경비 및 매너팁",
-  "해외여행보험"
+  "전일정 중식 · 석식",
+  "전일정 차량 · 관광 · 가이드 (NO SVC)",
+  "음료 및 주류 등 · 개인경비 및 매너팁"
  ],
  "excEn": [
-  "Return air fare, fuel surcharge and taxes (on inquiry)",
-  "Meals other than breakfast (lunch, dinner)",
-  "Optional tours and local guide",
-  "Personal expenses and gratuities",
-  "Travel insurance"
+  "All lunches and dinners",
+  "Vehicle, tours and guide throughout (no service)",
+  "Drinks, alcohol and other personal expenses, and gratuities"
  ],
  "tags": [
   "#노쇼핑·노옵션·노강요 (노노노)",
@@ -1508,8 +1510,8 @@ window.MM_CN = [
   "#2박3일"
  ],
  "dep": {
-  "ko": "출발일 별도 문의 · HU450 인천 21:20 → 하이커우 01:00+1 · HU449 하이커우 15:30 → 인천 20:15 · 최소 2명",
-  "en": "Departure dates on inquiry · HU450 Incheon 21:20 → Haikou 01:00 (+1) · HU449 Haikou 15:30 → Incheon 20:15 · min. 2 travellers"
+  "ko": "2027년 3월 1·6·13·20·27일 출발 · 2인 이상 · HU450 인천 21:20 → 하이커우 01:00+1 · HU449 하이커우 15:30 → 인천 20:15",
+  "en": "Departures 1, 6, 13, 20, 27 March 2027 · from 2 travellers · HU450 Incheon 21:20 → Haikou 01:00 (+1) · HU449 Haikou 15:30 → Incheon 20:15"
  },
  "city": {
   "ko": "하이커우",
@@ -1539,9 +1541,9 @@ window.MM_CN = [
   "emergency"
  ],
  "guide": false,
- "sumZh": "从仁川乘夜航出发、凌晨1点抵达海口的3天2晚机+酒。希尔顿欢朋、通派、铂尔曼、威斯汀酒店任选，含早入住2晚。第二天全天自由，可漫步钟楼、骑楼老街、万绿园与海口老城区。无购物·无自费·无强迫（3無）。酒店售价另行填写/咨询。最后一天乘15:30海南航空返回仁川。",
- "sumJa": "仁川を夜便で出て海口に深夜1時に着く2泊3日のエアテルです。ヒルトン ハンプトン バイ、トンパイ、プルマン、ウェスティンから好きなホテルを選び、朝食付きで2泊。2日目は終日フリーで、鐘楼・騎楼老街・万緑園・海口旧市街を気ままに散策できます。ショッピングなし・オプションなし・強要なし（3無）。販売価格はホテル別の記入欄へ別途記入／お問い合わせ。最終日は15時30分の海南航空で仁川へ戻ります。",
- "sumRu": "Ночной рейс из Инчхона, прибытие в Хаоукоу в час ночи — 3 дня и 2 ночи, отель плюс перелёт. Выбирайте отель — Hampton by Hilton, Tongpai, Pullman или The Westin — и живите две ночи с завтраком. Второй день полностью свободен: Башня-колокол, улица Цилоу, парк Ваньлюй и прогулка по старому городу. Без шопинга, доп. опций и навязывания (3-NO). Цена продажи вписывается отдельно по каждому отелю / по запросу. В последний день — рейс Hainan Airlines в 15:30."
+ "sumZh": "从仁川乘夜航出发、凌晨1点抵达海口的3天2晚机+酒。入住准5星海口希尔顿欢朋酒店或同级（2人1间），含早餐2晚。包含往返机票（海南航空 HU450 / HU449）、各类税费及燃油附加费、海外旅行保险、机场接送服务（单程约35分钟）。第二天全天自由，可漫步钟楼、骑楼老街、万绿园与海口老城区。无购物·无自费·无强迫（3無）。1人售价599,000韩元起（2027年3月1、6、13、20、27日出发，2人以上）。最后一天乘15:30海南航空返回仁川。",
+ "sumJa": "仁川を夜便で出て海口に深夜1時に着く2泊3日のエアテルです。準5つ星のヒルトン ハンプトン バイ ハイコウ ホテルまたは同等（2名1室）に朝食付きで2泊します。往復航空券（海南航空 HU450 / HU449）・各種TAX・燃油サーチャージ・海外旅行保険・空港ミーティング＆サンディング（片道約35分）込みです。2日目は終日フリーで、鐘楼・騎楼老街・万緑園・海口旧市街を気ままに散策できます。ショッピングなし・オプションなし・強要なし（3無）。お一人様販売価格は599,000ウォンから（2027年3月1・6・13・20・27日発・2名以上）。最終日は15時30分の海南航空で仁川へ戻ります。",
+ "sumRu": "Ночной рейс из Инчхона, прибытие в Хайкоу в час ночи — 3 дня и 2 ночи, отель плюс перелёт. Проживание 2 ночи с завтраком в отеле уровня 5* Hampton by Hilton Haikou или аналог (2 человека в номере). Включены авиабилеты туда-обратно (Hainan Airlines HU450 / HU449), таксы и топливные сборы, страховка, встреча в аэропорту и проводы (около 35 минут в одну сторону). Второй день полностью свободен: Башня-колокол, улица Цилоу, парк Ваньлюй и прогулка по старому городу. Без шопинга и доп. опций (3-NO). Цена — от 599 000 вон на человека (выезды 1, 6, 13, 20, 27 марта 2027 г., от 2 человек). В последний день — рейс Hainan Airlines в 15:30."
 },
 {
  "code": "MTA-OB-HAK34",

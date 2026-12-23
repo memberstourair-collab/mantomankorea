@@ -2686,3 +2686,25 @@ Object.assign(window.MM_I18N_DATA, {
   "상조 · 라이프케어 열기": {"ko":"상조 · 라이프케어 열기","en":"Open Sangjo · Life Care","zh":"打开丧葬 · 生活照护","zh-TW":"開啟喪葬 · 生活照護","ja":"葬儀 · ライフケアを開く","ru":"Открыть Санджо · забота о жизни","es":"Abrir Sangjo · Cuidado de vida","vi":"Mở Sangjo · Chăm sóc cuộc sống","th":"เปิดซังโจ · ไลฟ์แคร์","id":"Buka Sangjo · Perawatan Hidup","fr":"Ouvrir Sangjo · Soins de vie","ar":"افتح سانغجو · رعاية الحياة","hi":"सांगजो · लाइफ केयर खोलें","el":"Άνοιγμα Σάντζο · Φροντίδα ζωής","he":"פתיחת סאנג'ו · טיפול בחיים"},
   "엠라이브 (M-Live)": {"ko":"엠라이브 (M-Live)","en":"M-Live","zh":"M-Live 直播","zh-TW":"M-Live 直播","ja":"M-Live ライブ","ru":"M-Live","es":"M-Live","vi":"M-Live","th":"M-Live","id":"M-Live","fr":"M-Live","ar":"M-Live","hi":"M-Live","el":"M-Live","he":"M-Live"}
 });
+
+
+/* 2026-12-24 — 푸터 「여행 상품 판매·주최: 멤버스투어」 표기 (토스페이먼츠 PG 재심사 · 15개 국어) [footer-members-20261224] */
+Object.assign(window.MM_I18N_DATA, {
+  "여행 상품 판매·주최: 멤버스투어 (대표 이승우) · 사업자등록번호 209-06-64087 · 관광사업자 등록번호 제2019-000075호": {
+    "ko": "여행 상품 판매·주최: 멤버스투어 (대표 이승우) · 사업자등록번호 209-06-64087 · 관광사업자 등록번호 제2019-000075호",
+    "en": "Travel product sales & operation: MEMBERS Tour (CEO Lee Seung-woo) · Business registration no. 209-06-64087 · Tourism business registration no. 2019-000075",
+    "zh": "旅游产品销售·主办：MEMBERS Tour（代表 李承宇）· 营业执照号 209-06-64087 · 旅游业登记 第2019-000075号",
+    "zh-TW": "旅遊產品銷售·主辦：MEMBERS Tour（代表 李承宇）· 營業執照號 209-06-64087 · 觀光業登記 第2019-000075號",
+    "ja": "旅行商品の販売・主催：MEMBERS Tour（代表 イ・スンウ）· 事業者登録番号 209-06-64087 · 観光事業者登録番号 第2019-000075号",
+    "ru": "Продажа и организация туров: MEMBERS Tour (генеральный директор Ли Сын-у) · Рег. номер 209-06-64087 · Тур. регистрация № 2019-000075",
+    "es": "Venta y operación de productos turísticos: MEMBERS Tour (CEO Lee Seung-woo) · Registro mercantil n.º 209-06-64087 · Registro turístico n.º 2019-000075",
+    "vi": "Bán và tổ chức sản phẩm du lịch: MEMBERS Tour (Tổng giám đốc Lee Seung-woo) · Mã số đăng ký kinh doanh 209-06-64087 · Đăng ký kinh doanh du lịch số 2019-000075",
+    "th": "การขายและจัดกิจกรรมท่องเที่ยว: MEMBERS Tour (ซีอีโอ ลีซึงอู) · เลขทะเบียนธุรกิจ 209-06-64087 · ทะเบียนธุรกิจท่องเที่ยว ฉบับที่ 2019-000075",
+    "id": "Penjualan dan penyelenggaraan produk wisata: MEMBERS Tour (CEO Lee Seung-woo) · Nomor registrasi bisnis 209-06-64087 · Registrasi pariwisata No. 2019-000075",
+    "fr": "Vente et organisation de produits touristiques : MEMBERS Tour (PDG Lee Seung-woo) · N° d'enregistrement commercial 209-06-64087 · Enregistrement touristique n° 2019-000075",
+    "ar": "بيع وتنظيم المنتجات السياحية: MEMBERS Tour (الرئيس التنفيذي لي سيونغ-وو) · رقم التسجيل التجاري 209-06-64087 · تسجيل السياحة رقم 2019-000075",
+    "hi": "यात्रा उत्पादों की बिक्री व आयोजन: MEMBERS Tour (सीईओ ली सुंग-वू) · व्यवसाय पंजीकरण संख्या 209-06-64087 · पर्यटन पंजीकरण संख्या 2019-000075",
+    "el": "Πώληση και διοργάνωση ταξιδιωτικών προϊόντων: MEMBERS Tour (Διευθύνων Σύμβουλος Lee Seung-woo) · Αρ. μητρώου επιχείρησης 209-06-64087 · Μητρώο τουρισμού αρ. 2019-000075",
+    "he": "מכירה והפעלה של מוצרי תיירות: MEMBERS Tour (מנכ״ל לי סונג-וו) · מספר רישום עסק 209-06-64087 · רישום תיירות מס׳ 2019-000075"
+  }
+});

@@ -3140,10 +3140,14 @@ function consultBtnHTML(p, full) {
 }
 function consultPreset(p) {
   var r = String((p && p.region) || '').toLowerCase();
-  var reg = '';
-  if (r === 'jeju' || r === 'dom') reg = 'korea';
-  else if (r === 'ovs') reg = 'world';
-  else if (r !== 'sea' && gaiRegionByKey(r)) reg = r;
+  /* 상품 region 값 → 상담 시트의 희망 지역 키 (인바운드·시·도·별칭 포함) */
+  var MAP = { inbound: 'korea', dom: 'korea', korea: 'korea', jeju: 'korea', seoul: 'korea', busan: 'korea', daegu: 'korea', incheon: 'korea',
+    gwangju: 'korea', daejeon: 'korea', ulsan: 'korea', gyeonggi: 'korea', gangwon: 'korea', chungbuk: 'korea', chungnam: 'korea',
+    jeonbuk: 'korea', jeonnam: 'korea', gyeongbuk: 'korea', gyeongnam: 'korea', jeonju: 'korea', gyeongju: 'korea', yeosu: 'korea',
+    ulleungdo: 'korea', gapyeong: 'korea', pyeongchang: 'korea', taebaek: 'korea', ovs: 'world', world: 'world', all: 'world',
+    caucasus: 'europe', centralasia: 'russia_ca', russia: 'russia_ca', kenya: 'africa' };
+  var reg = MAP[r] || '';
+  if (!reg && r !== 'sea' && r !== 'golf' && gaiRegionByKey(r)) reg = r;
   return { region: reg, sub: r === 'jeju' ? 'jeju' : '', product: pName(p), code: (p && p.code) || '', label: pName(p) };
 }
 function openConsult(code) {

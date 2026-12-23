@@ -55149,7 +55149,7 @@ window.MM_DT = {
       { ko: '해남항공 HU450 / HU449 직항', en: 'Hainan Airlines HU450 / HU449 nonstop' },
       { ko: '4성·5성 호텔 선택 — 힐톤 햄프턴 바이 · 퉁파이 · 풀만 · 웨스틴', en: 'Choose 4 or 5-star: Hampton by Hilton, Tongpai, Pullman or The Westin' },
       { ko: '2박 3일 자유일정 · 조식 포함', en: '2 nights and 3 days at leisure, breakfast included' },
-      { ko: '판매가 별도 기입 / 문의', en: 'Selling price: fill in separately / inquire' }
+      { ko: '1인 판매가 599,000원~ · 2027년 3월 1·6·13·20·27일 출발 · 2인 이상', en: 'From KRW 599,000 per person · 1, 6, 13, 20, 27 March 2027 departures · from 2 travellers' }
     ],
     days: [
       { n: 1, title: { ko: '인천 → 하이커우', en: 'Incheon → Haikou' },
@@ -55180,16 +55180,16 @@ window.MM_DT = {
         meals: { b: { ko: '호텔식', en: 'Hotel' }, l: '', d: '' } }
     ],
     hotels: [
-      { name: { ko: '힐톤 햄프턴 바이', en: 'Hampton by Hilton' }, grade: '4성', room: { ko: '2인 1실', en: 'Twin sharing' }, amen: [{ ko: '조식', en: 'Breakfast' }], nights: 2, note: { ko: '판매가 별도 기입 / 문의 · 구정 2/5~12 할증', en: 'Selling price: fill in separately / inquire · Lunar New Year surcharge 2/5–12' } },
-      { name: { ko: '퉁파이 호텔', en: 'Tongpai Hotel' }, grade: '4성', room: { ko: '2인 1실', en: 'Twin sharing' }, amen: [{ ko: '조식', en: 'Breakfast' }], nights: 2, note: { ko: '판매가 별도 기입 / 문의 · 구정 기간 동일', en: 'Selling price: fill in separately / inquire · same rate over Lunar New Year' } },
-      { name: { ko: '풀만 호텔', en: 'Pullman Hotel' }, grade: '5성', room: { ko: '2인 1실', en: 'Twin sharing' }, amen: [{ ko: '조식', en: 'Breakfast' }], nights: 2, note: { ko: '판매가 별도 기입 / 문의 · 구정 2/5~12 할증', en: 'Selling price: fill in separately / inquire · Lunar New Year surcharge 2/5–12' } },
-      { name: { ko: '웨스틴 호텔', en: 'The Westin' }, grade: '5성', room: { ko: '2인 1실', en: 'Twin sharing' }, amen: [{ ko: '조식', en: 'Breakfast' }], nights: 2, note: { ko: '판매가 별도 기입 / 문의 · 구정 2/5~13 할증', en: 'Selling price: fill in separately / inquire · Lunar New Year surcharge 2/5–13' } }
+      { name: { ko: '힐톤 햄프턴 바이', en: 'Hampton by Hilton' }, grade: '4성', room: { ko: '2인 1실', en: 'Twin sharing' }, amen: [{ ko: '조식', en: 'Breakfast' }], nights: 2, note: { ko: '구정 2/5~12 할증', en: 'Lunar New Year surcharge 2/5–12' } },
+      { name: { ko: '퉁파이 호텔', en: 'Tongpai Hotel' }, grade: '4성', room: { ko: '2인 1실', en: 'Twin sharing' }, amen: [{ ko: '조식', en: 'Breakfast' }], nights: 2, note: { ko: '구정 기간 동일', en: 'same rate over Lunar New Year' } },
+      { name: { ko: '풀만 호텔', en: 'Pullman Hotel' }, grade: '5성', room: { ko: '2인 1실', en: 'Twin sharing' }, amen: [{ ko: '조식', en: 'Breakfast' }], nights: 2, note: { ko: '구정 2/5~12 할증', en: 'Lunar New Year surcharge 2/5–12' } },
+      { name: { ko: '웨스틴 호텔', en: 'The Westin' }, grade: '5성', room: { ko: '2인 1실', en: 'Twin sharing' }, amen: [{ ko: '조식', en: 'Breakfast' }], nights: 2, note: { ko: '구정 2/5~13 할증', en: 'Lunar New Year surcharge 2/5–13' } }
     ],
     notes: [
       { ko: '노쇼핑 · 노옵션 · 노강요 (3無 노노노) — 쇼핑 없음 · 선택 관광 없음 · 강매 없음', en: 'No shopping · No options · No pressure (3-NO)' },
-      { ko: '판매가는 호텔별 판매가 칸에 별도 기입 / 문의입니다.', en: 'The selling price is entered separately per hotel / on inquiry.' },
+      { ko: '표시 판매가(1인 599,000원~)는 힐튼 햄프턴 바이 하이커우 호텔 동급 기준입니다. 다른 호텔 선택 시 판매가는 상담으로 안내드립니다.', en: 'The displayed price (from KRW 599,000 per person) is for Hampton by Hilton Haikou or equivalent. Other hotels are quoted on request.' },
       { ko: '구정(춘절) 기간 — 힐톤 햄프턴 바이·풀만 2월 5일~12일 / 웨스틴 2월 5일~13일 할증, 퉁파이는 기간 중에도 동일', en: 'Lunar New Year — surcharge at Hampton by Hilton and Pullman 5–12 Feb, The Westin 5–13 Feb; Tongpai unchanged' },
-      { ko: '출발일과 항공 운임은 별도 문의입니다.', en: 'Departure dates and air fare are on inquiry.' }
+      { ko: '출발일(2027년 3월 1·6·13·20·27일)과 항공 운임 등 상세 조건은 상담으로 안내드립니다.', en: 'Departure dates (1, 6, 13, 20, 27 March 2027) and air fare details are advised on consultation.' }
     ]
   },
   'MTA-OB-HAK34': {

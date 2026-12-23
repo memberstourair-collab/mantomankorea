@@ -148,9 +148,14 @@
     { id: 'sos', ic: '🆘', t: '24시간 긴급 SOS', te: '24h emergency SOS', d: '해외 현지 경찰·구급·대사관 · 국내 112·119·1330', kw: '긴급 응급 사고 대사관 sos emergency', run: function () { if (window.PPTOOLS && PPTOOLS.sos) PPTOOLS.sos({ mode: 'out' }); } },
     { id: 'spot', ic: '📍', t: '여긴 어디지?', te: 'Where is this?', d: '영상·사진 올리면 여행지 바로 찾기', kw: '여행지 사진 영상 찾기 spot', run: function () { var b = document.querySelector('[data-spot-open]'); if (b) b.click(); } },
     { id: 'mlive', ic: '📺', t: '엠라이브 (M-Live) · 엠튜브', te: 'M-Live · M-Tube', d: '라이브쇼핑 영상 보고 그 자리에서 바로 예약 · 장바구니', kw: '라이브 쇼핑 영상 엠튜브 mlive live', run: function () { goReveal('#mlive'); } },
-    { id: 'living', ic: '🏠', t: '외국인 생활관', te: 'Living hub for foreigners in Korea', d: '주거·통신·교육·의료·뷰티·교통·면세·일자리·창업·법률·세무 12대 서비스', kw: '외국인 생활 정착 living', run: function () {
+    { id: 'living', ic: '🏠', t: '외국인 생활관', te: 'Living hub for foreigners in Korea', d: '주거·통신·교육·의료·뷰티·교통·면세·일자리·창업·법률·세무·상조 13대 서비스', kw: '외국인 생활 정착 living', run: function () {
         try { if (typeof window.lvhShow === 'function') window.lvhShow(); } catch (e) { }
         if (window.MM_NAV && MM_NAV.enter) MM_NAV.enter({ k: 'sec', id: 'living' });
+      } },
+    { id: 'sangjo', ic: '🕊️', t: '상조 · 라이프케어 제휴관', te: 'Sangjo · Life Care partner channel', d: '장례·후불제 상조 · 본국 송환·유해 운구 · 크루즈 전환 · 상조회사 입점', kw: '상조 장례 라이프케어 후불제 본국송환 유해운구 상조회사 sangjo funeral', run: function () {
+        if (location.hash !== '#sangjo') location.hash = '#sangjo';
+        else { try { if (typeof window.sjShow === 'function') window.sjShow(); } catch (e) { } }
+        if (window.MM_NAV && MM_NAV.enter) MM_NAV.enter({ k: 'sec', id: 'sangjo' });
       } },
     { id: 'talk', ic: '💬', t: 'Mtalk (엠톡) — 여행 전용 메신저', te: 'Mtalk travel messenger', d: '투어 단체방 · 1:1 상담 · 외국인 생활관 · 코드로 입장', kw: '메신저 채팅 mtalk talk', url: '/talk.html' },
     { id: 'mkmart', ic: '🛒', t: 'MK 쇼핑', te: 'MK Shopping', d: '멤버스코리아 마트 · 직구/유통', kw: '쇼핑 마트 쇼핑몰 mkmart', run: function () { if (window.MKMART && MKMART.open) MKMART.open(); } },

@@ -1840,3 +1840,518 @@ Object.assign(window.MM_I18N_DATA, {"전 세계 도시의 호텔을 원화 요�
 
 /* 2026-12-22 — 항공 검색 안내문(초성·3코드·공항명) */
 Object.assign(window.MM_I18N_DATA, {"도시명·공항명·국가명·공항코드·초성 아무거나 입력하세요. 예: ㅎㅍ, ICN, 인천국제공항": {"en": "Enter a city, airport, country, code or Korean initials. E.g. ㅎㅍ, ICN, Incheon", "zh": "城市名·机场名·国家名·机场代码·韩文初声均可输入。例：ㅎㅍ、ICN、仁川", "zh-TW": "城市名·機場名·國家名·機場代碼·韓文初聲皆可輸入。例：ㅎㅍ、ICN、仁川", "ja": "都市名・空港名・国名・空港コード・韓国語の初声、何でも入力できます。例：ㅎㅍ、ICN、仁川", "ru": "Введите город, аэропорт, страну, код или корейские начальные согласные. Напр.: ㅎㅍ, ICN, Инчхон", "es": "Escriba ciudad, aeropuerto, país, código o iniciales coreanas. Ej.: ㅎㅍ, ICN, Incheon", "vi": "Nhập thành phố, sân bay, quốc gia, mã hoặc chữ cái đầu tiếng Hàn. VD: ㅎㅍ, ICN, Incheon", "th": "พิมพ์ชื่อเมือง สนามบิน ประเทศ รหัส หรือตัวอักษรต้นเกาหลี ตัวอย่าง: ㅎㅍ, ICN, อินชอน", "id": "Masukkan kota, bandara, negara, kode, atau huruf awal Korea. Mis.: ㅎㅍ, ICN, Incheon", "fr": "Saisissez ville, aéroport, pays, code ou initiales coréennes. Ex. : ㅎㅍ, ICN, Incheon", "ar": "أدخل مدينة أو مطاراً أو دولة أو رمزاً أو حروفاً أولى كورية. مثال: ㅎㅍ، ICN، إنتشون", "hi": "शहर, हवाई अड्डा, देश, कोड या कोरियाई आरंभिक अक्षर — कुछ भी लिखें। उदा. ㅎㅍ, ICN, इंचियोन"}});
+
+
+/* 🕊️ 상조 · 라이프케어 제휴관 (#sangjo) + 외국인 생활관 13번 카드 — 15개 국어 사전 (2026-12-23) */
+Object.assign(window.MM_I18N_DATA, {
+ "한국에 사는 외국인·다문화 가정을 위한 13가지 생활 서비스 · 주거·통신·교육·쇼핑·의료·뷰티·교통·면세·문화·일자리·창업·법률·세무·상조·장례·본국 송환": {
+  "en": "13 living services for foreigners and multicultural families in Korea · housing, mobile, education, shopping, medical, beauty, transport, duty-free, culture, jobs, start-up, legal & tax, sangjo/funeral & repatriation",
+  "zh": "为在韩外国人和多元文化家庭提供的13项生活服务 · 住房·通信·教育·购物·医疗·美容·交通·免税·文化·就业·创业·法律·税务·丧葬·回国送还",
+  "zh-TW": "為在韓外國人與多元文化家庭提供的13項生活服務 · 住宿·通訊·教育·購物·醫療·美容·交通·免稅·文化·就業·創業·法律·稅務·喪葬·回國送還",
+  "ja": "韓国に住む外国人・多文化家庭のための13の生活サービス · 住まい·通信·教育·買い物·医療·ビューティー·交通·免税·文化·仕事·起業·法律·税務·葬儀·本国送還"
+ },
+ "주거·통신·교육·쇼핑·의료·법률·세무에 뷰티·웰니스, 교통·택시, 면세·할인, 상조·장례·본국 송환까지. 한국에 머무는 외국인과 다문화 가정을 위해 13가지 생활 서비스를 제휴 파트너와 함께 연결합니다.": {
+  "en": "Housing, mobile, education, shopping, medical, legal and tax — plus beauty & wellness, transport & taxi, duty-free & discounts, and sangjo/funeral & repatriation. We connect 13 living services with partner providers for foreigners and multicultural families staying in Korea.",
+  "zh": "从住房、通信、教育、购物、医疗到法律·税务，再加上美容·养生、交通·出租车、免税·折扣以及丧葬·回国送还。我们与合作伙伴一起，为在韩外国人和多元文化家庭连接13项生活服务。",
+  "zh-TW": "從住宿、通訊、教育、購物、醫療到法律·稅務，再加上美容·養生、交通·計程車、免稅·折扣以及喪葬·回國送還。我們與合作夥伴一起，為在韓外國人與多元文化家庭連結13項生活服務。",
+  "ja": "住まい・通信・教育・買い物・医療から法律・税務まで、さらにビューティー・ウェルネス、交通・タクシー、免税・割引、葬儀・本国送還も。韓国に滞在する外国人と多文化家庭のために、13の生活サービスを提携パートナーとつなぎます。"
+ },
+ "13가지 생활 서비스": {
+  "en": "13 living services",
+  "zh": "13项生活服务",
+  "zh-TW": "13項生活服務",
+  "ja": "13の生活サービス"
+ },
+ "주거·통신·교육·의료·뷰티·교통·면세·일자리·창업·법률·세무·상조 — 13가지 생활 서비스": {
+  "en": "Housing·mobile·education·medical·beauty·transport·duty-free·jobs·start-up·legal & tax·sangjo — 13 living services",
+  "zh": "住房·通信·教育·医疗·美容·交通·免税·就业·创业·法律·税务·丧葬 — 13项生活服务",
+  "zh-TW": "住宿·通訊·教育·醫療·美容·交通·免稅·就業·創業·法律·稅務·喪葬 — 13項生活服務",
+  "ja": "住まい·通信·教育·医療·ビューティー·交通·免税·仕事·起業·法律·税務·葬儀 — 13の生活サービス"
+ },
+ "13가지 서비스 둘러보기": {
+  "en": "Browse the 13 services",
+  "zh": "浏览13项服务",
+  "zh-TW": "瀏覽13項服務",
+  "ja": "13のサービスを見る"
+ },
+ "외국인 생활관 · 이주·정착 13대 서비스": {
+  "en": "Korea Living Hub · 13 settling-in services",
+  "zh": "外国人生活馆 · 13项定居服务",
+  "zh-TW": "外國人生活館 · 13項定居服務",
+  "ja": "外国人生活館 · 定住サポート13サービス"
+ },
+ "상조 · 장례 · 본국 송환": {
+  "en": "Sangjo · funeral · repatriation",
+  "zh": "丧葬互助 · 殡葬 · 回国送还",
+  "zh-TW": "喪葬互助 · 殯葬 · 回國送還",
+  "ja": "葬儀互助会 · 葬儀 · 本国送還"
+ },
+ "장례·후불제 상조부터 외국인 본국 송환·유해 운구·대사관 서류·다국어 장례 통역까지, 검증된 제휴 상조회사 연결로 안내합니다. 플랫폼은 상담 접수만 하며 선불 납입금을 직접 받지 않습니다.": {
+  "en": "From funeral and post-paid sangjo to repatriation, remains transport, embassy paperwork and multilingual funeral interpretation for foreigners, we connect you with verified partner sangjo companies. The platform only receives consultation requests and never collects prepaid sangjo contributions directly.",
+  "zh": "从殡葬·后付费丧葬互助，到外国人的回国送还、遗骸运送、大使馆文件与多语言殡葬口译，为您连接经过验证的合作丧葬互助公司。平台仅受理咨询，不直接收取预付丧葬费。",
+  "zh-TW": "從殯葬·後付費喪葬互助，到外國人的回國送還、遺骸運送、大使館文件與多語言殯葬口譯，為您連結經過驗證的合作喪葬互助公司。平台僅受理諮詢，不直接收取預付喪葬費。",
+  "ja": "葬儀・後払い葬儀互助会から、外国人の本国送還・遺体搬送・大使館書類・多言語の葬儀通訳まで、検証済みの提携葬儀互助会へつなぎます。プラットフォームは相談受付のみを行い、前払いの葬儀掛金を直接受け取りません。"
+ },
+ "장례·후불제 상조 상담 · 외국인 본국 송환·유해 운구 · 대사관 서류·다국어 장례 통역 · 크루즈·여행 전환 · 웨딩·칠순·라이프케어": {
+  "en": "Funeral & post-paid sangjo consultation · Repatriation & remains transport · Embassy paperwork & multilingual funeral interpretation · Cruise/travel conversion · Wedding, 70th birthday & life care",
+  "zh": "殡葬·后付费丧葬互助咨询 · 外国人回国送还·遗骸运送 · 大使馆文件·多语言殡葬口译 · 邮轮·旅行转换 · 婚礼·七旬·生活关怀",
+  "zh-TW": "殯葬·後付費喪葬互助諮詢 · 外國人回國送還·遺骸運送 · 大使館文件·多語言殯葬口譯 · 郵輪·旅行轉換 · 婚禮·七旬·生活關懷",
+  "ja": "葬儀・後払い葬儀互助会の相談 · 外国人本国送還・遺体搬送 · 大使館書類・多言語葬儀通訳 · クルーズ・旅行への転換 · ウェディング・古希祝い・ライフケア"
+ },
+ "🕊️ 상조 · 라이프케어 상담 열기": {
+  "en": "Open sangjo · life care consultation",
+  "zh": "打开丧葬互助·生活关怀咨询",
+  "zh-TW": "開啟喪葬互助·生活關懷諮詢",
+  "ja": "葬儀互助会・ライフケア相談を開く"
+ },
+ "상조 · 라이프케어": {
+  "en": "Sangjo · Life Care",
+  "zh": "丧葬互助 · 生活关怀",
+  "zh-TW": "喪葬互助 · 生活關懷",
+  "ja": "葬儀互助会 · ライフケア"
+ },
+ "장례·후불제 상조 · 본국 송환·유해 운구 · 크루즈 전환 · 상조회사 입점": {
+  "en": "Funerals & post-paid sangjo · Repatriation & remains transport · Cruise conversion · Sangjo company onboarding",
+  "zh": "殡葬·后付费丧葬互助 · 回国送还·遗骸运送 · 邮轮转换 · 丧葬公司入驻",
+  "zh-TW": "殯葬·後付費喪葬互助 · 回國送還·遺骸運送 · 郵輪轉換 · 喪葬公司入駐",
+  "ja": "葬儀・後払い葬儀互助会 · 本国送還・遺体搬送 · クルーズ転換 · 葬儀会社の入居"
+ },
+ "주거·통신·교육·의료·뷰티·교통·면세·일자리·창업·법률·세무·상조 — 13대 서비스": {
+  "en": "Housing·mobile·education·medical·beauty·transport·duty-free·jobs·start-up·legal & tax·sangjo — 13 services",
+  "zh": "住房·通信·教育·医疗·美容·交通·免税·就业·创业·法律·税务·丧葬 — 13项服务",
+  "zh-TW": "住宿·通訊·教育·醫療·美容·交通·免稅·就業·創業·法律·稅務·喪葬 — 13項服務",
+  "ja": "住まい·通信·教育·医療·ビューティー·交通·免税·仕事·起業·法律·税務·葬儀 — 13サービス"
+ },
+ "제휴·검증 상조회사 연결 · 상담 접수": {
+  "en": "Verified partner sangjo company connection · consultation requests",
+  "zh": "合作·验证丧葬公司连接 · 咨询受理",
+  "zh-TW": "合作·驗證喪葬公司連結 · 諮詢受理",
+  "ja": "提携・検証済み葬儀会社への接続 · 相談受付"
+ },
+ "상조 · 라이프케어 제휴관": {
+  "en": "Sangjo · Life Care Partner Channel",
+  "zh": "丧葬互助 · 生活关怀合作馆",
+  "zh-TW": "喪葬互助 · 生活關懷合作館",
+  "ja": "葬儀互助会・ライフケア提携館"
+ },
+ "장례·후불제 상조부터 크루즈·여행 전환, 웨딩·칠순·라이프케어, 외국인 본국 송환·유해 운구·다국어 장례 통역까지 — 검증된 제휴 상조회사를 연결합니다.": {
+  "en": "From funeral and post-paid sangjo to cruise/travel conversion, wedding, 70th birthday and life care, and repatriation, remains transport and multilingual funeral interpretation — we connect you with verified partner sangjo companies.",
+  "zh": "从殡葬·后付费丧葬互助到邮轮·旅行转换、婚礼·七旬·生活关怀，以及外国人回国送还·遗骸运送·多语言殡葬口译，为您连接经过验证的合作丧葬公司。",
+  "zh-TW": "從殯葬·後付費喪葬互助到郵輪·旅行轉換、婚禮·七旬·生活關懷，以及外國人回國送還·遺骸運送·多語言殯葬口譯，為您連結經過驗證的合作喪葬公司。",
+  "ja": "葬儀・後払い葬儀互助会からクルーズ・旅行への転換、ウェディング・古希祝い・ライフケア、外国人の本国送還・遺体搬送・多言語葬儀通訳まで、検証済みの提携葬儀会社へつなぎます。"
+ },
+ "고객 상담 접수": {
+  "en": "Request a consultation",
+  "zh": "提交客户咨询",
+  "zh-TW": "提交客戶諮詢",
+  "ja": "ご相談を受け付ける"
+ },
+ "상조회사 입점 문의": {
+  "en": "Sangjo company onboarding",
+  "zh": "丧葬公司入驻咨询",
+  "zh-TW": "喪葬公司入駐諮詢",
+  "ja": "葬儀会社の入居相談"
+ },
+ "상조 서비스": {
+  "en": "Sangjo services",
+  "zh": "丧葬服务",
+  "zh-TW": "喪葬服務",
+  "ja": "葬儀サービス"
+ },
+ "4대 서비스": {
+  "en": "Four services",
+  "zh": "四大服务",
+  "zh-TW": "四大服務",
+  "ja": "4つのサービス"
+ },
+ "검증된 제휴 상조회사를 연결합니다": {
+  "en": "We connect verified partner sangjo companies",
+  "zh": "连接经过验证的合作丧葬公司",
+  "zh-TW": "連結經過驗證的合作喪葬公司",
+  "ja": "検証済みの提携葬儀会社へつなぎます"
+ },
+ "플랫폼 직접 선불 모집 없음": {
+  "en": "No direct prepaid collection by the platform",
+  "zh": "平台不直接募集预付费",
+  "zh-TW": "平台不直接募集預付費",
+  "ja": "プラットフォームによる前払い募集はありません"
+ },
+ "맨투맨코리아·에이맨컴퍼니는 선불식 상조 납입금을 직접 모집·수납하지 않습니다. 실제 가입·계약·납입은 공정거래위원회에 등록된 해당 상조회사와 진행됩니다.": {
+  "en": "MAN TO MAN Korea and AMEN COMPANY do not directly collect prepaid sangjo contributions. Actual joining, contracts and payments are handled with the sangjo company registered with the Korea Fair Trade Commission.",
+  "zh": "曼投曼韩国与AMEN COMPANY不直接募集·收取预付丧葬费。实际加入·签约·缴纳均与在韩国公正交易委员会登记的相应丧葬公司进行。",
+  "zh-TW": "Man To Man Korea與AMEN COMPANY不直接募集·收取預付喪葬費。實際加入·簽約·繳納均與在韓國公平交易委員會登記的相應喪葬公司進行。",
+  "ja": "MAN TO MAN Korea・AMEN COMPANYは前払いの葬儀掛金を直接募集・収受しません。実際の加入・契約・納付は韓国公正取引委員会に登録された該当の葬儀会社と行います。"
+ },
+ "고객 제휴 상담": {
+  "en": "Customer consultation",
+  "zh": "客户合作咨询",
+  "zh-TW": "客戶合作諮詢",
+  "ja": "お客様の提携相談"
+ },
+ "상조·장례·라이프케어 서비스는 제휴 상조회사가 제공하며, 맨투맨코리아·에이맨컴퍼니는 상담 접수와 제휴사 연결을 지원합니다. 플랫폼은 선불식 상조 납입금을 직접 모집·수납하지 않으며, 실제 가입·계약·납입은 해당 상조회사와 진행됩니다. 안내는 참고용이며 실제 조건은 상조회사와 확정됩니다.": {
+  "en": "Sangjo, funeral and life care services are provided by partner sangjo companies. MAN TO MAN Korea and AMEN COMPANY support consultation intake and connection to partners. The platform does not directly collect prepaid sangjo contributions; actual joining, contracts and payments are handled with the relevant sangjo company. Information is for reference and final terms are confirmed with the sangjo company.",
+  "zh": "丧葬互助·殡葬·生活关怀服务由合作丧葬公司提供，曼投曼韩国与AMEN COMPANY仅支持咨询受理与合作伙伴连接。平台不直接募集·收取预付丧葬费，实际加入·签约·缴纳均与相应丧葬公司进行。以上信息仅供参考，实际条件由丧葬公司确定。",
+  "zh-TW": "喪葬互助·殯葬·生活關懷服務由合作喪葬公司提供，Man To Man Korea與AMEN COMPANY僅支持諮詢受理與合作夥伴連結。平台不直接募集·收取預付喪葬費，實際加入·簽約·繳納均與相應喪葬公司進行。以上資訊僅供參考，實際條件由喪葬公司確定。",
+  "ja": "葬儀互助会・葬儀・ライフケアサービスは提携葬儀会社が提供し、MAN TO MAN Korea・AMEN COMPANYは相談受付と提携先への接続を支援します。プラットフォームは前払いの葬儀掛金を直接募集・収受せず、実際の加入・契約・納付は該当の葬儀会社と行います。ご案内は参考情報であり、実際の条件は葬儀会社と確定します。"
+ },
+ "기타 상담": {
+  "en": "Other inquiry",
+  "zh": "其他咨询",
+  "zh-TW": "其他諮詢",
+  "ja": "その他の相談"
+ },
+ "장례 · 후불제 상조": {
+  "en": "Funeral · post-paid sangjo",
+  "zh": "殡葬 · 后付费丧葬互助",
+  "zh-TW": "殯葬 · 後付費喪葬互助",
+  "ja": "葬儀 · 後払い葬儀互助会"
+ },
+ "장례 절차·후불제 상조·장례 지원 상담을 검증된 제휴 상조회사로 연결합니다.": {
+  "en": "We connect funeral procedures, post-paid sangjo and funeral support consultations with verified partner sangjo companies.",
+  "zh": "将殡葬流程·后付费丧葬互助·殡葬支援咨询连接到经过验证的合作丧葬公司。",
+  "zh-TW": "將殯葬流程·後付費喪葬互助·殯葬支援諮詢連結到經過驗證的合作喪葬公司。",
+  "ja": "葬儀の流れ・後払い葬儀互助会・葬儀支援のご相談を、検証済みの提携葬儀会社へつなぎます。"
+ },
+ "장례 절차 안내 · 후불제 상조 상담 · 장례 지원": {
+  "en": "Funeral procedure guidance · Post-paid sangjo consultation · Funeral support",
+  "zh": "殡葬流程说明 · 后付费丧葬互助咨询 · 殡葬支援",
+  "zh-TW": "殯葬流程說明 · 後付費喪葬互助諮詢 · 殯葬支援",
+  "ja": "葬儀の流れのご案内 · 後払い葬儀互助会の相談 · 葬儀支援"
+ },
+ "크루즈 · 여행 전환 제휴": {
+  "en": "Cruise · travel conversion partnership",
+  "zh": "邮轮 · 旅行转换合作",
+  "zh-TW": "郵輪 · 旅行轉換合作",
+  "ja": "クルーズ · 旅行への転換提携"
+ },
+ "기존 상조 상품의 크루즈·여행 전환 가능 여부를 제휴 상조회사와 상담합니다.": {
+  "en": "We consult with partner sangjo companies on whether an existing sangjo product can be converted to a cruise or travel product.",
+  "zh": "与合作伙伴丧葬公司咨询现有丧葬互助商品能否转换为邮轮·旅行商品。",
+  "zh-TW": "與合作夥伴喪葬公司諮詢現有喪葬互助商品能否轉換為郵輪·旅行商品。",
+  "ja": "既存の葬儀互助商品をクルーズ・旅行商品へ転換できるかを提携葬儀会社と相談します。"
+ },
+ "크루즈 전환 상담 · 여행 전환 안내": {
+  "en": "Cruise conversion consultation · Travel conversion guidance",
+  "zh": "邮轮转换咨询 · 旅行转换说明",
+  "zh-TW": "郵輪轉換諮詢 · 旅行轉換說明",
+  "ja": "クルーズ転換の相談 · 旅行転換のご案内"
+ },
+ "웨딩 · 칠순 · 라이프케어": {
+  "en": "Wedding · 70th birthday · life care",
+  "zh": "婚礼 · 七旬 · 生活关怀",
+  "zh-TW": "婚禮 · 七旬 · 生活關懷",
+  "ja": "ウェディング · 古希祝い · ライフケア"
+ },
+ "웨딩·칠순·가족 행사와 라이프케어 서비스를 제휴사와 함께 상담합니다.": {
+  "en": "We consult with partners on weddings, 70th birthday celebrations, family events and life care services.",
+  "zh": "与合作伙伴一起咨询婚礼·七旬·家庭活动与生活关怀服务。",
+  "zh-TW": "與合作夥伴一起諮詢婚禮·七旬·家庭活動與生活關懷服務。",
+  "ja": "ウェディング・古希祝い・家族行事とライフケアサービスを提携先とご相談いただきます。"
+ },
+ "웨딩 · 칠순 · 가족 행사 · 라이프케어": {
+  "en": "Wedding · 70th birthday · family events · life care",
+  "zh": "婚礼 · 七旬 · 家庭活动 · 生活关怀",
+  "zh-TW": "婚禮 · 七旬 · 家庭活動 · 生活關懷",
+  "ja": "ウェディング · 古希祝い · 家族行事 · ライフケア"
+ },
+ "외국인 본국 송환 · 유해 운구 · 다국어 장례 통역": {
+  "en": "Repatriation · remains transport · multilingual funeral interpretation",
+  "zh": "外国人回国送还 · 遗骸运送 · 多语言殡葬口译",
+  "zh-TW": "外國人回國送還 · 遺骸運送 · 多語言殯葬口譯",
+  "ja": "外国人の本国送還 · 遺体搬送 · 多言語葬儀通訳"
+ },
+ "외국인 본국 송환, 유해 운구, 대사관 서류와 다국어 장례 통역을 제휴사와 연결합니다.": {
+  "en": "We connect repatriation, remains transport, embassy paperwork and multilingual funeral interpretation with partners.",
+  "zh": "将外国人回国送还、遗骸运送、大使馆文件与多语言殡葬口译与合作伙伴连接。",
+  "zh-TW": "將外國人回國送還、遺骸運送、大使館文件與多語言殯葬口譯與合作夥伴連結。",
+  "ja": "外国人の本国送還、遺体搬送、大使館書類、多言語の葬儀通訳を提携先へつなぎます。"
+ },
+ "본국 송환 · 유해 운구 · 대사관 서류 · 다국어 장례 통역": {
+  "en": "Repatriation · remains transport · embassy paperwork · multilingual funeral interpretation",
+  "zh": "回国送还 · 遗骸运送 · 大使馆文件 · 多语言殡葬口译",
+  "zh-TW": "回國送還 · 遺骸運送 · 大使館文件 · 多語言殯葬口譯",
+  "ja": "本国送還 · 遺体搬送 · 大使館書類 · 多言語葬儀通訳"
+ },
+ "아래 내용을 남겨 주시면 담당자가 확인 후 검증된 제휴 상조회사를 연결해 드립니다.": {
+  "en": "Leave your details below and our staff will review them and connect you with a verified partner sangjo company.",
+  "zh": "请留下以下内容，负责人确认后将为您连接经过验证的合作丧葬公司。",
+  "zh-TW": "請留下以下內容，負責人確認後將為您連結經過驗證的合作喪葬公司。",
+  "ja": "以下をご記入いただければ、担当者が確認後、検証済みの提携葬儀会社へつなぎます。"
+ },
+ "이름 *": {
+  "en": "Name *",
+  "zh": "姓名 *",
+  "zh-TW": "姓名 *",
+  "ja": "お名前 *"
+ },
+ "연락처 *": {
+  "en": "Contact *",
+  "zh": "联系方式 *",
+  "zh-TW": "聯絡方式 *",
+  "ja": "連絡先 *"
+ },
+ "예: NGUYEN VAN AN": {
+  "en": "e.g. NGUYEN VAN AN",
+  "zh": "例：NGUYEN VAN AN",
+  "zh-TW": "例：NGUYEN VAN AN",
+  "ja": "例：NGUYEN VAN AN"
+ },
+ "예: +82 10-1234-5678 · Kakao ID": {
+  "en": "e.g. +82 10-1234-5678 · Kakao ID",
+  "zh": "例：+82 10-1234-5678 · Kakao ID",
+  "zh-TW": "例：+82 10-1234-5678 · Kakao ID",
+  "ja": "例：+82 10-1234-5678 · Kakao ID"
+ },
+ "상담 분야": {
+  "en": "Consultation topic",
+  "zh": "咨询领域",
+  "zh-TW": "諮詢領域",
+  "ja": "ご相談内容の分野"
+ },
+ "국가 · 지역 · 언어": {
+  "en": "Country · region · language",
+  "zh": "国家·地区·语言",
+  "zh-TW": "國家·地區·語言",
+  "ja": "国・地域・言語"
+ },
+ "예: Vietnam · 한국어/English": {
+  "en": "e.g. Vietnam · Korean/English",
+  "zh": "例：Vietnam · 韩语/English",
+  "zh-TW": "例：Vietnam · 韓語/English",
+  "ja": "例：Vietnam · 韓国語/English"
+ },
+ "상담 내용 *": {
+  "en": "Message *",
+  "zh": "咨询内容 *",
+  "zh-TW": "諮詢內容 *",
+  "ja": "ご相談内容 *"
+ },
+ "예: 장례 절차와 후불제 상조 가능 여부를 알고 싶습니다.": {
+  "en": "e.g. I would like to know about funeral procedures and post-paid sangjo options.",
+  "zh": "例：想了解殡葬流程和后付费丧葬互助是否可行。",
+  "zh-TW": "例：想了解殯葬流程和後付費喪葬互助是否可行。",
+  "ja": "例：葬儀の流れと後払い葬儀互助会の可否を知りたいです。"
+ },
+ "상담 접수하기": {
+  "en": "Submit consultation",
+  "zh": "提交咨询",
+  "zh-TW": "提交諮詢",
+  "ja": "相談を送信する"
+ },
+ "플랫폼 직접 선불 모집 없음 — 접수된 상담은 제휴 상조회사 연결 목적으로만 사용됩니다.": {
+  "en": "No direct prepaid collection by the platform — consultation requests are used only to connect you with a partner sangjo company.",
+  "zh": "平台不直接募集预付费 — 所收到的咨询仅用于连接合作丧葬公司。",
+  "zh-TW": "平台不直接募集預付費 — 所收到的諮詢僅用於連結合作喪葬公司。",
+  "ja": "プラットフォームによる前払い募集はありません — 受け付けた相談は提携葬儀会社への接続目的にのみ使用します。"
+ },
+ "상조회사 B2B 입점 신청": {
+  "en": "Sangjo company B2B onboarding application",
+  "zh": "丧葬公司B2B入驻申请",
+  "zh-TW": "喪葬公司B2B入駐申請",
+  "ja": "葬儀会社のB2B入居申請"
+ },
+ "공정위 등록번호와 선수금 보전기관을 확인한 뒤 승인합니다. 플랫폼은 선불 납입금을 직접 받지 않습니다.": {
+  "en": "We approve after checking the FTC registration number and customer-deposit protection institution. The platform does not directly collect prepaid contributions.",
+  "zh": "确认公正交易委员会登记编号与预收款保全机构后予以批准。平台不直接收取预付费用。",
+  "zh-TW": "確認公平交易委員會登記編號與預收款保全機構後予以批准。平台不直接收取預付費用。",
+  "ja": "公正取引委員会の登録番号と前受金保全機関を確認したうえで承認します。プラットフォームは前払い金を直接受け取りません。"
+ },
+ "회사명 *": {
+  "en": "Company name *",
+  "zh": "公司名称 *",
+  "zh-TW": "公司名稱 *",
+  "ja": "会社名 *"
+ },
+ "사업자등록번호 *": {
+  "en": "Business registration number *",
+  "zh": "营业执照编号 *",
+  "zh-TW": "商業登記編號 *",
+  "ja": "事業者登録番号 *"
+ },
+ "예: (주)한빛상조": {
+  "en": "e.g. Hanbit Sangjo Co., Ltd.",
+  "zh": "例：(株)韩光丧葬",
+  "zh-TW": "例：(株)韓光喪葬",
+  "ja": "例：ハンビッ葬儀互助会(株)"
+ },
+ "상조 유형 *": {
+  "en": "Sangjo type *",
+  "zh": "丧葬类型 *",
+  "zh-TW": "喪葬類型 *",
+  "ja": "葬儀の種類 *"
+ },
+ "선택해 주세요": {
+  "en": "Please select",
+  "zh": "请选择",
+  "zh-TW": "請選擇",
+  "ja": "選択してください"
+ },
+ "선불식 할부거래업자 (공정위 등록)": {
+  "en": "Prepaid installment trader (FTC-registered)",
+  "zh": "预付费分期交易经营者（公正委登记）",
+  "zh-TW": "預付費分期交易業者（公平會登記）",
+  "ja": "前払い割賦取引事業者（公正委登録）"
+ },
+ "후불제 상조 · 장례지원": {
+  "en": "Post-paid sangjo · funeral support",
+  "zh": "后付费丧葬互助·殡葬支援",
+  "zh-TW": "後付費喪葬互助·殯葬支援",
+  "ja": "後払い葬儀互助会・葬儀支援"
+ },
+ "해외 운구 · 본국 송환 · 장례지원": {
+  "en": "Overseas remains transport · repatriation · funeral support",
+  "zh": "海外遗骸运送·回国送还·殡葬支援",
+  "zh-TW": "海外遺骸運送·回國送還·殯葬支援",
+  "ja": "海外遺体搬送・本国送還・葬儀支援"
+ },
+ "기타": {
+  "en": "Other",
+  "zh": "其他",
+  "zh-TW": "其他",
+  "ja": "その他"
+ },
+ "공정위 선불식 등록번호": {
+  "en": "FTC prepaid registration number",
+  "zh": "公正委预付费登记编号",
+  "zh-TW": "公平會預付費登記編號",
+  "ja": "公正委の前払い登録番号"
+ },
+ "선불식 할부거래업자만 입력": {
+  "en": "Prepaid installment traders only",
+  "zh": "仅预付费分期交易经营者填写",
+  "zh-TW": "僅預付費分期交易業者填寫",
+  "ja": "前払い割賦取引事業者のみ記入"
+ },
+ "선수금 보전기관": {
+  "en": "Customer-deposit protection institution",
+  "zh": "预收款保全机构",
+  "zh-TW": "預收款保全機構",
+  "ja": "前受金保全機関"
+ },
+ "예: 상조공제조합 · OO은행 예치": {
+  "en": "e.g. Sangjo Mutual Aid Association · deposit at OO Bank",
+  "zh": "例：丧葬共济组合·OO银行存放",
+  "zh-TW": "例：喪葬共濟組合·OO銀行存放",
+  "ja": "例：葬儀共済組合・OO銀行預託"
+ },
+ "주요 상품 · 가능 분야 *": {
+  "en": "Main products · available areas *",
+  "zh": "主要商品·可承接领域 *",
+  "zh-TW": "主要商品·可承接領域 *",
+  "ja": "主な商品・対応可能分野 *"
+ },
+ "담당자명 *": {
+  "en": "Contact person *",
+  "zh": "负责人姓名 *",
+  "zh-TW": "負責人姓名 *",
+  "ja": "担当者名 *"
+ },
+ "예: 김민수": {
+  "en": "e.g. Min-su Kim",
+  "zh": "例：金敏秀",
+  "zh-TW": "例：金敏秀",
+  "ja": "例：キム・ミンス"
+ },
+ "이메일": {
+  "en": "Email",
+  "zh": "电子邮箱",
+  "zh-TW": "電子郵件",
+  "ja": "メールアドレス"
+ },
+ "회사 소개 · 제휴 제안": {
+  "en": "Company introduction · partnership proposal",
+  "zh": "公司介绍·合作提案",
+  "zh-TW": "公司介紹·合作提案",
+  "ja": "会社紹介・提携のご提案"
+ },
+ "주요 상품, 서비스 지역, 실적 등을 간단히 적어 주세요.": {
+  "en": "Briefly describe your main products, service area, track record, etc.",
+  "zh": "请简要填写主要商品、服务地区、业绩等。",
+  "zh-TW": "請簡要填寫主要商品、服務地區、業績等。",
+  "ja": "主な商品、サービス地域、実績などを簡単にご記入ください。"
+ },
+ "선불식 할부거래업자일 경우 공정위 선불식 등록번호와 선수금 보전기관을 반드시 적어 주세요.": {
+  "en": "For prepaid installment traders, please enter the FTC registration number and customer-deposit protection institution.",
+  "zh": "如为预付费分期交易经营者，请务必填写公正委登记编号和预收款保全机构。",
+  "zh-TW": "如為預付費分期交易業者，請務必填寫公平會登記編號和預收款保全機構。",
+  "ja": "前払い割賦取引事業者の場合は、公正委登録番号と前受金保全機関を必ずご記入ください。"
+ },
+ "개인정보 수집·이용에 동의합니다 (입점 심사·제휴 상담 목적, 상담 완료 후 파기).": {
+  "en": "I agree to the collection and use of personal information (for onboarding review and partnership consultation; destroyed after completion).",
+  "zh": "同意收集·使用个人信息（用于入驻审核·合作咨询，咨询结束后销毁）。",
+  "zh-TW": "同意收集·使用個人資訊（用於入駐審核·合作諮詢，諮詢結束後銷毀）。",
+  "ja": "個人情報の収集・利用に同意します（入居審査・提携相談の目的、完了後に破棄）。"
+ },
+ "입점 신청 접수하기": {
+  "en": "Submit onboarding application",
+  "zh": "提交入驻申请",
+  "zh-TW": "提交入駐申請",
+  "ja": "入居申請を送信する"
+ },
+ "플랫폼 직접 선불 모집 없음 — 입점 심사 후 상조회사 코드(SJ-)와 상담 연결이 열립니다.": {
+  "en": "No direct prepaid collection by the platform — after onboarding review, a sangjo company code (SJ-) and consultation connection will open.",
+  "zh": "平台不直接募集预付费 — 入驻审核后开通丧葬公司代码（SJ-）与咨询连接。",
+  "zh-TW": "平台不直接募集預付費 — 入駐審核後開通喪葬公司代碼（SJ-）與諮詢連結。",
+  "ja": "プラットフォームによる前払い募集はありません — 入居審査後、葬儀会社コード（SJ-）と相談接続が開きます。"
+ },
+ "회사명을 입력해 주세요.": {
+  "en": "Please enter the company name.",
+  "zh": "请输入公司名称。",
+  "zh-TW": "請輸入公司名稱。",
+  "ja": "会社名をご入力ください。"
+ },
+ "사업자등록번호를 입력해 주세요.": {
+  "en": "Please enter the business registration number.",
+  "zh": "请输入营业执照编号。",
+  "zh-TW": "請輸入商業登記編號。",
+  "ja": "事業者登録番号をご入力ください。"
+ },
+ "상조 유형을 선택해 주세요.": {
+  "en": "Please select a sangjo type.",
+  "zh": "请选择丧葬类型。",
+  "zh-TW": "請選擇喪葬類型。",
+  "ja": "葬儀の種類を選択してください。"
+ },
+ "선불식 할부거래업자는 공정위 선불식 등록번호를 반드시 입력해 주세요.": {
+  "en": "Prepaid installment traders must enter the FTC prepaid registration number.",
+  "zh": "预付费分期交易经营者必须填写公正委预付费登记编号。",
+  "zh-TW": "預付費分期交易業者必須填寫公平會預付費登記編號。",
+  "ja": "前払い割賦取引事業者は公正委の前払い登録番号を必ずご入力ください。"
+ },
+ "선불식 할부거래업자는 선수금 보전기관(공제조합·은행 예치)을 반드시 입력해 주세요.": {
+  "en": "Prepaid installment traders must enter the customer-deposit protection institution (mutual aid association or bank deposit).",
+  "zh": "预付费分期交易经营者必须填写预收款保全机构（共济组合·银行存放）。",
+  "zh-TW": "預付費分期交易業者必須填寫預收款保全機構（共濟組合·銀行存放）。",
+  "ja": "前払い割賦取引事業者は前受金保全機関（共済組合・銀行預託）を必ずご入力ください。"
+ },
+ "주요 상품·가능 분야를 하나 이상 선택해 주세요.": {
+  "en": "Please select at least one main product or available area.",
+  "zh": "请至少选择一个主要商品·可承接领域。",
+  "zh-TW": "請至少選擇一個主要商品·可承接領域。",
+  "ja": "主な商品・対応可能分野を1つ以上選択してください。"
+ },
+ "담당자명을 입력해 주세요.": {
+  "en": "Please enter the contact person's name.",
+  "zh": "请输入负责人姓名。",
+  "zh-TW": "請輸入負責人姓名。",
+  "ja": "担当者名をご入力ください。"
+ },
+ "접수에 실패했습니다. 잠시 후 다시 시도하거나 070-7547-5947로 전화 주세요.": {
+  "en": "Submission failed. Please try again shortly or call 070-7547-5947.",
+  "zh": "提交失败。请稍后重试或致电 070-7547-5947。",
+  "zh-TW": "提交失敗。請稍後重試或致電 070-7547-5947。",
+  "ja": "送信に失敗しました。しばらくして再試行するか、070-7547-5947までお電話ください。"
+ },
+ "다시 작성": {
+  "en": "Write again",
+  "zh": "重新填写",
+  "zh-TW": "重新填寫",
+  "ja": "もう一度入力"
+ },
+ "플랫폼 직접 선불 모집 없음 — 실제 가입·계약·납입은 공정거래위원회에 등록된 해당 상조회사와 진행됩니다.": {
+  "en": "No direct prepaid collection by the platform — actual joining, contracts and payments are handled with the sangjo company registered with the Korea Fair Trade Commission.",
+  "zh": "平台不直接募集预付费 — 实际加入·签约·缴纳均与在韩国公正交易委员会登记的相应丧葬公司进行。",
+  "zh-TW": "平台不直接募集預付費 — 實際加入·簽約·繳納均與在韓國公平交易委員會登記的相應喪葬公司進行。",
+  "ja": "プラットフォームによる前払い募集はありません — 実際の加入・契約・納付は韓国公正取引委員会に登録された該当の葬儀会社と行います。"
+ }
+});

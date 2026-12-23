@@ -180,7 +180,7 @@
     var leadB = document.querySelector('.hero .lead b');
     if (leadB) {
       setText(leadB, name);
-      /* 2026-12-23 — 「에이맨컴퍼니이」 조사 오류: 이름의 받침 여부에 맞춰 뒤 조사 이↔가 교정 */
+      /* 2026-12-23 — 화이트라벨 이름이 모음으로 끝날 때(예: 에이맨컴퍼니+가) 뒤 조사를 받침에 맞춰 이↔가 교정 */
       var nxtL = leadB.nextSibling;
       if (nxtL && nxtL.nodeType === 3) {
         var lastC = name.charAt(name.length - 1), cd = lastC.charCodeAt(0) - 0xAC00;

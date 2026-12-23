@@ -178,7 +178,17 @@
 
     /* 첫 화면 문구 — 「맨투맨이 … 」 → 여행사 이름 */
     var leadB = document.querySelector('.hero .lead b');
-    if (leadB) setText(leadB, name);
+    if (leadB) {
+      setText(leadB, name);
+      /* 2026-12-23 — 「에이맨컴퍼니이」 조사 오류: 이름의 받침 여부에 맞춰 뒤 조사 이↔가 교정 */
+      var nxtL = leadB.nextSibling;
+      if (nxtL && nxtL.nodeType === 3) {
+        var lastC = name.charAt(name.length - 1), cd = lastC.charCodeAt(0) - 0xAC00;
+        var hasB = cd >= 0 && cd <= 11171 && (cd % 28) > 0;
+        if (hasB) { if (/^\s*가(\s|$)/.test(nxtL.nodeValue)) nxtL.nodeValue = nxtL.nodeValue.replace(/^(\s*)가/, '$1이'); }
+        else if (/^\s*이(\s|$)/.test(nxtL.nodeValue)) nxtL.nodeValue = nxtL.nodeValue.replace(/^(\s*)이/, '$1가');
+      }
+    }
     var kick = document.querySelector('.hero .kicker');
     if (kick && ag.kicker && !/i$/i.test(ag.kicker)) {
       var kn = kick.childNodes, done = false;

@@ -17,11 +17,34 @@
    ========================================================================== */
 (function () {
   'use strict';
-  if (window.MMDetail && window.MMDetail.v === '20261223a') return;
+  if (window.MMDetail && window.MMDetail.v === '20261223b') return;
 
   /* ---- 13개 국어 라벨 ---------------------------------------------------- */
   var KO = 'ko', EN = 'en';
   var LB = {
+    depTitle:  { ko: '출발일·기간별 현황', en: 'Departures & seasonal rates', zh: '出发日期·区间价格', 'zh-TW': '出發日期·區間價格', ja: '出発日・期間別料金', ru: 'Даты выездов и сезонные цены', es: 'Salidas y tarifas por temporada', vi: 'Ngày khởi hành & giá theo giai đoạn', th: 'วันออกเดินทางและราคาตามช่วง', id: 'Tanggal keberangkatan & tarif musiman', fr: 'Départs et tarifs par période', ar: 'مواعيد المغادرة والأسعار الموسمية', hi: 'प्रस्थान तिथि और मौसमी दरें', el: 'Ημερομηνίες αναχώρησης & εποχιακές τιμές', he: 'תאריכי יציאה ותעריפים עונתיים' },
+    depPri:    { ko: '적용 순서: 특정일 ＞ 기간 ＞ 요일 ＞ 기본 요금', en: 'Priority: specific date ＞ period ＞ weekday ＞ base rate', zh: '适用顺序：特定日期 ＞ 区间 ＞ 星期 ＞ 基础价', 'zh-TW': '適用順序：特定日期 ＞ 區間 ＞ 星期 ＞ 基礎價', ja: '適用順：特定日 ＞ 期間 ＞ 曜日 ＞ 基本料金', ru: 'Порядок: конкретная дата ＞ период ＞ день недели ＞ базовая цена', es: 'Prioridad: fecha específica ＞ periodo ＞ día ＞ tarifa base', vi: 'Ưu tiên: ngày cụ thể ＞ giai đoạn ＞ thứ ＞ giá cơ bản', th: 'ลำดับ: วันเจาะจง ＞ ช่วงเวลา ＞ วันในสัปดาห์ ＞ ราคาพื้นฐาน', id: 'Urutan: tanggal tertentu ＞ periode ＞ hari ＞ tarif dasar', fr: 'Priorité : date précise ＞ période ＞ jour ＞ tarif de base', ar: 'الأولوية: تاريخ محدد ＞ فترة ＞ يوم الأسبوع ＞ السعر الأساسي', hi: 'प्राथमिकता: विशेष तिथि ＞ अवधि ＞ सप्ताह का दिन ＞ मूल दर', el: 'Σειρά: συγκεκριμένη ημερομηνία ＞ περίοδος ＞ ημέρα ＞ βασική τιμή', he: 'סדר עדיפות: תאריך מסוים ＞ תקופה ＞ יום בשבוע ＞ מחיר בסיס' },
+    depBDate:  { ko: '특정일', en: 'Date', zh: '特定日', 'zh-TW': '特定日', ja: '特定日', ru: 'Дата', es: 'Fecha', vi: 'Ngày cụ thể', th: 'วันเจาะจง', id: 'Tanggal', fr: 'Date', ar: 'تاريخ محدد', hi: 'विशेष तिथि', el: 'Ημερομηνία', he: 'תאריך' },
+    depBRange: { ko: '기간', en: 'Period', zh: '区间', 'zh-TW': '區間', ja: '期間', ru: 'Период', es: 'Periodo', vi: 'Giai đoạn', th: 'ช่วงเวลา', id: 'Periode', fr: 'Période', ar: 'فترة', hi: 'अवधि', el: 'Περίοδος', he: 'תקופה' },
+    depBWeek:  { ko: '요일', en: 'Weekday', zh: '星期', 'zh-TW': '星期', ja: '曜日', ru: 'День недели', es: 'Día', vi: 'Thứ', th: 'วัน', id: 'Hari', fr: 'Jour', ar: 'يوم الأسبوع', hi: 'सप्ताह का दिन', el: 'Ημέρα', he: 'יום בשבוע' },
+    depOpen:   { ko: '예약가능', en: 'Available', zh: '可预约', 'zh-TW': '可預約', ja: '予約可', ru: 'Доступно', es: 'Disponible', vi: 'Còn chỗ', th: 'ว่าง', id: 'Tersedia', fr: 'Disponible', ar: 'متاح', hi: 'उपलब्ध', el: 'Διαθέσιμο', he: 'זמין' },
+    depSold:   { ko: '마감', en: 'Sold out', zh: '已满员', 'zh-TW': '已滿員', ja: '満席', ru: 'Мест нет', es: 'Agotado', vi: 'Hết chỗ', th: 'เต็ม', id: 'Penuh', fr: 'Complet', ar: 'مكتمل', hi: 'हाउसफुल', el: 'Εξαντλήθηκε', he: 'אזל' },
+    depClosed: { ko: '휴항', en: 'No service', zh: '停航', 'zh-TW': '停航', ja: '運休', ru: 'Нет рейса', es: 'Sin servicio', vi: 'Tạm nghỉ', th: 'งดให้บริการ', id: 'Tidak beroperasi', fr: 'Suspendu', ar: 'لا خدمة', hi: 'सेवा बंद', el: 'Δεν εκτελείται', he: 'ללא שירות' },
+    depUpcoming: { ko: '다가오는 출발일', en: 'Upcoming departure dates', zh: '近期出发日期', 'zh-TW': '近期出發日期', ja: '今後の出発日', ru: 'Ближайшие даты выезда', es: 'Próximas fechas de salida', vi: 'Ngày khởi hành sắp tới', th: 'วันออกเดินทางที่กำลังจะมาถึง', id: 'Tanggal keberangkatan mendatang', fr: 'Prochaines dates de départ', ar: 'مواعيد المغادرة القادمة', hi: 'आगामी प्रस्थान तिथियाँ', el: 'Επόμενες ημερομηνίες αναχώρησης', he: 'תאריכי יציאה קרובים' },
+    depRules:  { ko: '등록된 요금 구간', en: 'Registered rate periods', zh: '已登记的区间价格', 'zh-TW': '已登記的區間價格', ja: '登録された料金期間', ru: 'Зарегистрированные периоды тарифов', es: 'Tarifas por periodo registradas', vi: 'Các giai đoạn giá đã đăng ký', th: 'ช่วงราคาที่ลงทะเบียน', id: 'Periode tarif terdaftar', fr: 'Périodes tarifaires enregistrées', ar: 'فترات الأسعار المسجلة', hi: 'पंजीकृत दर अवधियां', el: 'Καταχωρημένες περίοδοι τιμών', he: 'תקופות מחיר רשומות' },
+    depSeats:  { ko: '잔여', en: 'left', zh: '余位', 'zh-TW': '餘位', ja: '残席', ru: 'мест', es: 'disp.', vi: 'còn', th: 'เหลือ', id: 'tersisa', fr: 'rest.', ar: 'متبقي', hi: 'शेष', el: 'απομ.', he: 'נותרו' },
+    depEvery:  { ko: '매주', en: 'Every', zh: '每周', 'zh-TW': '每週', ja: '毎週', ru: 'Кажд.', es: 'Cada', vi: 'Mỗi', th: 'ทุก', id: 'Setiap', fr: 'Chaque', ar: 'كل', hi: 'हर', el: 'Κάθε', he: 'כל' },
+    depAllDates: { ko: '전체 기간 반복', en: 'all dates', zh: '全期间重复', 'zh-TW': '全期間重複', ja: '全期間繰り返し', ru: 'весь период', es: 'todas las fechas', vi: 'mọi ngày', th: 'ทุกวัน', id: 'semua tanggal', fr: 'toutes dates', ar: 'كل التواريخ', hi: 'सभी तिथियाँ', el: 'όλες τις ημερομηνίες', he: 'כל התאריכים' },
+    depWd: {
+      ko: ['일', '월', '화', '수', '목', '금', '토'], en: ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'],
+      zh: ['日', '一', '二', '三', '四', '五', '六'], 'zh-TW': ['日', '一', '二', '三', '四', '五', '六'],
+      ja: ['日', '月', '火', '水', '木', '金', '土'], ru: ['Вс', 'Пн', 'Вт', 'Ср', 'Чт', 'Пт', 'Сб'],
+      es: ['Dom', 'Lun', 'Mar', 'Mié', 'Jue', 'Vie', 'Sáb'], vi: ['CN', 'T2', 'T3', 'T4', 'T5', 'T6', 'T7'],
+      th: ['อา', 'จ', 'อ', 'พ', 'พฤ', 'ศ', 'ส'], id: ['Min', 'Sen', 'Sel', 'Rab', 'Kam', 'Jum', 'Sab'],
+      fr: ['Dim', 'Lun', 'Mar', 'Mer', 'Jeu', 'Ven', 'Sam'], ar: ['أحد', 'إثن', 'ثلا', 'أرب', 'خمي', 'جمع', 'سبت'],
+      hi: ['रवि', 'सोम', 'मंगल', 'बुध', 'गुरु', 'शुक्र', 'शनि'], el: ['Κυρ', 'Δευ', 'Τρι', 'Τετ', 'Πεμ', 'Παρ', 'Σάβ'],
+      he: ['א', 'ב', 'ג', 'ד', 'ה', 'ו', 'ש']
+    },
     tabsDay:   { ko: '상세일정', en: 'Itinerary', zh: '详细行程', 'zh-TW': '詳細行程', ja: '詳細日程', ru: 'Программа', es: 'Itinerario', vi: 'Lịch trình', th: 'กำหนดการ', id: 'Itinerary', fr: 'Programme', ar: 'البرنامج', hi: 'यात्रा क्रम' },
     tabsHotel: { ko: '호텔정보', en: 'Hotels', zh: '酒店信息', 'zh-TW': '飯店資訊', ja: 'ホテル情報', ru: 'Отели', es: 'Hoteles', vi: 'Khách sạn', th: 'โรงแรม', id: 'Hotel', fr: 'Hôtels', ar: 'الفنادق', hi: 'होटल' },
     tabsMeal:  { ko: '식사정보', en: 'Meals', zh: '餐饮信息', 'zh-TW': '餐飲資訊', ja: '食事情報', ru: 'Питание', es: 'Comidas', vi: 'Bữa ăn', th: 'มื้ออาหาร', id: 'Makan', fr: 'Repas', ar: 'الوجبات', hi: 'भोजन' },
@@ -849,6 +872,89 @@
     } catch (err) { /* 저장 못 해도 지도가 Supabase에서 다시 읽습니다 */ }
   }, false);
 
+  /* ---- 📅 출발일·기간별 현황 (2026-12-23) ---------------------------------
+     멤버스투어 상품 등록기의 날짜별·요일별 요금(기간 구간 / 특정 일자 / 요일별)을
+     B2C 상세에 그대로 보여 줍니다. B2B 입금가는 이 사이트에 표시하지 않습니다.
+     우선순위: 특정 일자 > 기간 구간 > 요일별 > 기본 요금(없으면 상담 후 확정가) */
+  function depBlock(p, lang) {
+    if (!p || !p.dep || typeof p.dep !== 'object') return '';
+    var dep = p.dep;
+    var lst = function (a) { return Array.isArray(a) ? a : []; };
+    var wk = lst(dep.weekday), rg = lst(dep.range), dt = lst(dep.date);
+    if (!wk.length && !rg.length && !dt.length) return '';
+    var wdArr = (LB.depWd && (LB.depWd[lang] || LB.depWd.en)) || LB.depWd.ko;
+    function wdName(d) { return wdArr[Number(d)] || ''; }
+    function stBadge(st) {
+      st = st || 'open';
+      var cls = st === 'soldout' ? 'soldout' : (st === 'closed' ? 'closed' : 'open');
+      var tx = st === 'soldout' ? L('depSold', lang) : (st === 'closed' ? L('depClosed', lang) : L('depOpen', lang));
+      return '<span class="mdt-dep-st ' + cls + '">' + esc(tx) + '</span>';
+    }
+    function srcBadge(src) {
+      var cls = src === 'date' ? 'dt' : (src === 'range' ? 'rng' : 'wk');
+      var tx = src === 'date' ? L('depBDate', lang) : (src === 'range' ? L('depBRange', lang) : L('depBWeek', lang));
+      return '<span class="mdt-dep-b ' + cls + '">' + esc(tx) + '</span>';
+    }
+    function priceHtml(v) {
+      return (v != null && v !== '' && Number(v) > 0)
+        ? '<span class="mdt-dep-pr">' + Number(v).toLocaleString('ko-KR') + (lang === 'ko' ? '원' : ' KRW') + '</span>'
+        : '<span class="mdt-dep-pr tbd">' + esc(L('priceTbd', lang)) + '</span>';
+    }
+    function seatsHtml(v) { return (v != null && v !== '') ? '<span class="mdt-dep-seat">' + esc(L('depSeats', lang)) + ' ' + esc(v) + '</span>' : ''; }
+    var ruleRows = [];
+    rg.forEach(function (x) {
+      ruleRows.push('<div class="mdt-dep-rule">' + srcBadge('range') + '<b>' + esc(x.label || L('depBRange', lang)) + '</b>' +
+        '<span class="mdt-dep-per">' + esc(x.from || '') + ' ~ ' + esc(x.to || '') + '</span>' + stBadge(x.st) + priceHtml(x.b2c) +
+        (x.memo ? '<em class="mdt-dep-em">' + esc(x.memo) + '</em>' : '') + seatsHtml(x.seats) + '</div>');
+    });
+    dt.forEach(function (x) {
+      ruleRows.push('<div class="mdt-dep-rule">' + srcBadge('date') + '<b>' + esc(x.date) + '</b><i>' + esc(wdName(mmDowOf(x.date))) + '</i>' +
+        stBadge(x.st) + priceHtml(x.b2c) + (x.memo ? '<em class="mdt-dep-em">' + esc(x.memo) + '</em>' : '') + seatsHtml(x.seats) + '</div>');
+    });
+    wk.forEach(function (x) {
+      var days = lst(x.days).map(Number).sort(function (a, b) { return a - b; }).map(function (d) { return wdName(d); }).join('·');
+      var per = (x.from || x.to) ? (esc(x.from || '∞') + ' ~ ' + esc(x.to || '∞')) : esc(L('depAllDates', lang));
+      ruleRows.push('<div class="mdt-dep-rule">' + srcBadge('weekday') + '<b>' + esc(L('depEvery', lang)) + ' ' + esc(days) + '</b>' +
+        '<span class="mdt-dep-per">' + per + '</span>' + stBadge(x.st) + priceHtml(x.b2c) +
+        (x.memo ? '<em class="mdt-dep-em">' + esc(x.memo) + '</em>' : '') + seatsHtml(x.seats) + '</div>');
+    });
+    /* 다가오는 출발일 — 등록 규칙(특정일·기간·요일)에서 next 16개 날짜를 뽑아 우선순위 적용 결과로 표시 */
+    var today = mmTodayYmd(), horizon = mmYmdAdd(today, 120);
+    var cand = {}, list = [];
+    function push(d) { if (!d || d < today) return; if (!cand[d]) { cand[d] = 1; list.push(d); } }
+    dt.forEach(function (x) { if (x.date) push(x.date); });
+    rg.forEach(function (x) {
+      if (!x.from || !x.to) return;
+      var d0 = x.from < today ? today : x.from, dEnd = x.to, n = 0;
+      while (d0 <= dEnd && n < 45) { push(d0); d0 = mmYmdAdd(d0, 1); n++; }
+    });
+    var wmap = {};
+    wk.forEach(function (x) { lst(x.days).forEach(function (d) { wmap[Number(d)] = 1; }); });
+    if (Object.keys(wmap).length) {
+      var d1 = today, k = 0;
+      while (d1 <= horizon && k < 120) {
+        if (wmap[mmDowOf(d1)]) { var e0 = mmDepEffective(dep, d1, { b2c: p.price }); if (e0.src !== 'base') push(d1); }
+        d1 = mmYmdAdd(d1, 1); k++;
+      }
+    }
+    list.sort();
+    var maxN = 16, rows = [];
+    list.slice(0, maxN).forEach(function (ds) {
+      var eff = mmDepEffective(dep, ds, { b2c: p.price });
+      if (eff.src === 'base') return;
+      rows.push('<div class="mdt-dep-row"><b>' + esc(ds) + '</b><i>' + esc(wdName(mmDowOf(ds))) + '</i>' + srcBadge(eff.src) + stBadge(eff.st) +
+        priceHtml(eff.b2c) + (eff.memo ? '<em class="mdt-dep-em">' + esc(eff.memo) + '</em>' : '') +
+        ((eff.label && eff.src === 'range') ? '<span class="mdt-dep-em">' + esc(eff.label) + '</span>' : '') + seatsHtml(eff.seats) + '</div>');
+    });
+    var more = list.length > maxN ? '<div class="mdt-dep-seat">+' + (list.length - maxN) + '</div>' : '';
+    return '<div class="mdt-dep">' +
+      '<div class="mdt-dep-h"><span aria-hidden="true">📅</span><b>' + esc(L('depTitle', lang)) + '</b><small>' + esc(L('depPri', lang)) + '</small></div>' +
+      '<div class="mdt-dep-sub">' + esc(L('depRules', lang)) + '</div>' +
+      '<div class="mdt-dep-rules">' + ruleRows.join('') + '</div>' +
+      (rows.length ? '<div class="mdt-dep-sub">' + esc(L('depUpcoming', lang)) + '</div><div class="mdt-dep-list">' + rows.join('') + more + '</div>' : '') +
+      '</div>';
+  }
+
   function html(p, lang) {
     if (!p) return '';
     lang = lang || 'ko';
@@ -860,6 +966,7 @@
     };
     return '<div class="mdt" data-code="' + esc(p.code) + '">' +
       summaryBar(m, p, lang) +
+      depBlock(p, lang) +
       '<div class="mdt-tabs" role="tablist">' +
       tb('tabsDay', '📅', 'day', true) + tb('tabsHotel', '🏨', 'hotel', false) +
       tb('tabsMeal', '🍽️', 'meal', false) + tb('tabsInfo', '✅', 'info', false) +
@@ -968,6 +1075,6 @@
   }
 
   window.MMDetail = {
-    v: '20261223a', build: build, html: html, printDoc: printDoc, L: L, esc: esc
+    v: '20261223b', build: build, html: html, printDoc: printDoc, depBlock: depBlock, L: L, esc: esc
   };
 })();

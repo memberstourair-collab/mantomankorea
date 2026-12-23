@@ -2652,7 +2652,7 @@ html.mm-sheet-open #mbkFab,html.mm-sheet-open .genie-fab,html.mm-sheet-open .pt-
 <!-- ⛳ 골프 · 🏌️ 파크골프 채널 데이터 (2026-12-21) — MM_GOLF_DATA · 신규 해외 골프 6종(MM_GF) · 🏌️ 파크골프 데모 10종(MM_PG) -->
 <script src="mm-golf-data.js?v=20261221a"></script>
 <script src="mm-detail-data.js?v=20261223b"></script>
-<script src="mm-detail.js?v=20261223b"></script>
+<script src="mm-detail.js?v=20261223c"></script>
 <!-- ✨ Korea Pass · World Pass — 상단 대시보드 (2026-12-16) -->
 <script>window.PP_SITE = 'mm';</script>
 <script src="mm-pass-data.js?v=20261216a"></script>
@@ -2772,6 +2772,42 @@ html.mm-sheet-open #mbkFab,html.mm-sheet-open .genie-fab,html.mm-sheet-open .pt-
   .mdt-sum{background:none!important}
   .mdt-day,.mdt-hcard,.mdt-icol{break-inside:avoid}
 }
+</style>
+<style id="mm-dep-20261223">
+/* ============================================================================
+   🚫 마감 상품 배지 · 📅 출발일·기간별 현황 (2026-12-23)
+   ========================================================================== */
+.card.is-soldout .ph img{filter:grayscale(.35);opacity:.82}
+.card .ph .badge-soldout{background:#B4413A;color:#fff;left:auto;right:8px;top:8px;font-weight:900;letter-spacing:.01em;box-shadow:0 2px 8px rgba(180,65,58,.35)}
+.card .ph .badge.badge-under{top:32px}
+.card .cta-soldout{background:#B4413A;color:#fff;border:0}
+.card .cta-soldout:active{transform:scale(.98)}
+.pill.pill-soldout{background:#FDECEC;color:#B4413A;border-color:#F0BEB9;font-weight:900}
+.btn.btn-soldout{background:#B4413A;color:#fff;font-weight:900}
+.mdt-dep{margin:12px 0 4px;border:1px solid var(--teal-line);border-radius:16px;background:linear-gradient(160deg,#F6FBFF 0%,#FFFFFF 65%);padding:11px 12px}
+.mdt-dep-h{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-bottom:6px}
+.mdt-dep-h b{font-size:13px;color:var(--teal-deep);letter-spacing:-.02em}
+.mdt-dep-h small{font-size:10.5px;color:var(--muted);font-weight:700}
+.mdt-dep-sub{font-size:11px;font-weight:900;color:var(--teal-deep);margin:8px 0 4px}
+.mdt-dep-rules,.mdt-dep-list{display:flex;flex-direction:column;gap:4px}
+.mdt-dep-rule,.mdt-dep-row{display:flex;gap:5px;flex-wrap:wrap;align-items:center;border:1px solid var(--line);border-radius:9px;padding:5px 7px;font-size:11.5px;background:#fff}
+.mdt-dep-rule b,.mdt-dep-row b{color:var(--ink);letter-spacing:-.01em}
+.mdt-dep-rule i,.mdt-dep-row i{font-style:normal;color:var(--muted);font-weight:800;font-size:10.5px}
+.mdt-dep-per{font-size:11px;color:var(--ink2);font-weight:700}
+.mdt-dep-b{display:inline-flex;align-items:center;height:19px;padding:0 6px;border-radius:6px;font-size:10px;font-weight:900;white-space:nowrap}
+.mdt-dep-b.rng{background:#EAF2FD;color:#1B5E96}
+.mdt-dep-b.dt{background:#FDECEC;color:#B4413A}
+.mdt-dep-b.wk{background:#E4F6EF;color:#0B6E55}
+.mdt-dep-st{display:inline-flex;align-items:center;height:19px;padding:0 6px;border-radius:6px;font-size:10px;font-weight:900;white-space:nowrap}
+.mdt-dep-st.open{background:#E4F6EF;color:#0B6E55}
+.mdt-dep-st.soldout{background:#FDECEC;color:#B4413A}
+.mdt-dep-st.closed{background:#EDF1F4;color:#516378}
+.mdt-dep-pr{font-weight:900;color:#0A6A5F;font-size:11.5px;white-space:nowrap}
+.mdt-dep-pr.tbd{color:#8A6A00;background:#FFF6E0;border-radius:5px;padding:1px 5px;font-size:10.5px}
+.mdt-dep-em{font-style:normal;font-size:10.5px;font-weight:800;color:#7A5A12;background:#FFF6E0;border-radius:5px;padding:1px 5px}
+.mdt-dep-seat{font-size:10.5px;color:var(--muted);font-weight:700}
+[dir="rtl"] .mdt-dep-rule,[dir="rtl"] .mdt-dep-row{justify-content:flex-start}
+@media print{.mdt-dep{break-inside:avoid;background:none!important}}
 </style>
 <script>
 /* ============================================================================
@@ -3222,6 +3258,52 @@ function sbFetch(path, opt) {
 function mlvVideoOf(s) { var m = String(s || '').match(/\[\[mlive:([^\]\s]+)\]\]/); return m ? m[1] : ''; }
 function mlvClean(s) { return String(s || '').replace(/\s*\[\[mlive:[^\]\s]+\]\]\s*/g, ' ').replace(/[ \t]+\n/g, '\n').trim(); }
 
+/* 2026-12-23 — 📅 날짜별·요일별 출발/요금 메타 (멤버스투어 등록기가 products.itinerary 끝에 넣는 {__mta:{…}} 객체)
+   적용 우선순위: 특정 일자(date) > 기간 구간(range) > 요일별(weekday) > 기본 요금(없으면 상담 후 확정가) */
+function mmDepParse(itin) {
+  var lines = [], meta = null;
+  (itin || []).forEach(function (x) {
+    if (x && typeof x === 'object' && !Array.isArray(x) && x.__mta) { meta = x.__mta; return; }
+    if (typeof x === 'string') lines.push(x);
+  });
+  return { lines: lines, meta: meta || {} };
+}
+function mmDepNorm(d) {
+  d = d || {};
+  var lst = function (a) { return Array.isArray(a) ? a.filter(function (x) { return x && typeof x === 'object'; }) : []; };
+  return { weekday: lst(d.weekday), range: lst(d.range), date: lst(d.date) };
+}
+function mmDepAny(d) { d = mmDepNorm(d); return !!(d.weekday.length || d.range.length || d.date.length); }
+function mmDowOf(s) { var p = String(s || '').split('-'); var dt = new Date(Date.UTC(+p[0], (+p[1] || 1) - 1, +p[2] || 1)); return isNaN(dt.getTime()) ? 0 : dt.getUTCDay(); }
+function mmYmdAdd(s, n) { var p = String(s || '').split('-'); var dt = new Date(Date.UTC(+p[0], +p[1] - 1, +p[2])); dt.setUTCDate(dt.getUTCDate() + (Number(n) || 0)); return dt.getUTCFullYear() + '-' + ('0' + (dt.getUTCMonth() + 1)).slice(-2) + '-' + ('0' + dt.getUTCDate()).slice(-2); }
+function mmTodayYmd() { var dt = new Date(); return dt.getFullYear() + '-' + ('0' + (dt.getMonth() + 1)).slice(-2) + '-' + ('0' + dt.getDate()).slice(-2); }
+function mmDepEffective(dep, dateStr, base) {
+  dep = mmDepNorm(dep); base = base || {};
+  var i, x;
+  for (i = dep.date.length - 1; i >= 0; i--) { x = dep.date[i]; if (x.date === dateStr) return { src: 'date', st: x.st || 'open', b2c: x.b2c, seats: x.seats, memo: x.memo || '', label: x.label || '' }; }
+  for (i = dep.range.length - 1; i >= 0; i--) { x = dep.range[i]; if (x.from && x.to && dateStr >= x.from && dateStr <= x.to) return { src: 'range', st: x.st || 'open', b2c: x.b2c, seats: x.seats, memo: x.memo || '', label: x.label || '' }; }
+  var w = mmDowOf(dateStr);
+  for (i = dep.weekday.length - 1; i >= 0; i--) {
+    x = dep.weekday[i]; var ds = Array.isArray(x.days) ? x.days.map(Number) : [];
+    if (ds.indexOf(w) < 0) continue;
+    if (x.from && dateStr < x.from) continue;
+    if (x.to && dateStr > x.to) continue;
+    return { src: 'weekday', st: x.st || 'open', b2c: x.b2c, seats: x.seats, memo: x.memo || '', label: x.label || '' };
+  }
+  return { src: 'base', st: 'open', b2c: base.b2c, seats: null, memo: '', label: '' };
+}
+function mmIsSoldOut(p) { return !!(p && p.mstate === 'soldout'); }
+/* 🚫 마감 · 대기 상담 / 마감 — 15개 국어 라벨 */
+var MM_SOLD_L = {
+  sold: { ko: '마감', en: 'Sold out', zh: '已满员', 'zh-TW': '已滿員', ja: '満席', ru: 'Мест нет', es: 'Agotado', vi: 'Hết chỗ', th: 'เต็ม', id: 'Penuh', fr: 'Complet', ar: 'مكتمل', hi: 'हाउसफुल', el: 'Εξαντλήθηκε', he: 'אזל' },
+  wait: { ko: '마감 · 대기 상담', en: 'Sold out · Join waitlist', zh: '已满 · 候补咨询', 'zh-TW': '已滿 · 候補諮詢', ja: '満席 · キャンセル待ち相談', ru: 'Мест нет · лист ожидания', es: 'Agotado · lista de espera', vi: 'Hết chỗ · tư vấn chờ', th: 'เต็ม · ปรึกษาคิวสำรอง', id: 'Penuh · konsultasi daftar tunggu', fr: 'Complet · liste d’attente', ar: 'مكتمل · استشارة قائمة الانتظار', hi: 'हाउसफुल · वेटलिस्ट परामर्श', el: 'Εξαντλήθηκε · λίστα αναμονής', he: 'אזל · ייעוץ רשימת המתנה' }
+};
+function mmSoldLabel(kind) {
+  var r = MM_SOLD_L[kind] || {};
+  var l = (window.MM_I18N && window.MM_I18N.lang) ? window.MM_I18N.lang() : (typeof lang !== 'undefined' ? lang : 'ko');
+  return r[l] || r.en || r.ko || '';
+}
+
 /* 상품 — 테이블이 있으면 Supabase 행이 내장 상품을 덮어씁니다 */
 function loadProducts() {
   if (!sbOn()) return Promise.resolve();
@@ -3235,7 +3317,10 @@ function loadProducts() {
       rows.forEach(function (r) {
         var base = byCode[r.code] || { code: r.code, it: [], inc: [], exc: [] };
         seen[r.code] = 1;
-        var it = Array.isArray(r.itinerary) ? r.itinerary : (typeof r.itinerary === 'string' ? tryJSON(r.itinerary, []) : []);
+        var itRaw = Array.isArray(r.itinerary) ? r.itinerary : (typeof r.itinerary === 'string' ? tryJSON(r.itinerary, []) : []);
+        var dpart = mmDepParse(itRaw);
+        var it = dpart.lines;
+        var pmeta = dpart.meta || {};
         var inc = Array.isArray(r.includes) ? r.includes : (typeof r.includes === 'string' ? tryJSON(r.includes, []) : []);
         var exc = Array.isArray(r.excludes) ? r.excludes : (typeof r.excludes === 'string' ? tryJSON(r.excludes, []) : []);
         out.push(Object.assign({}, base, {
@@ -3247,6 +3332,9 @@ function loadProducts() {
           videoUrl: mlvVideoOf(r.summary_ko) || mlvVideoOf(r.summary_en) || '',
           min: r.min_pax || base.min || 2,
           three: normRegion(r.region) === 'africa' ? false : base.three,
+          dep: mmDepNorm(pmeta.dep),
+          depSrc: pmeta.src || '',
+          mstate: (pmeta.state === 'soldout') ? 'soldout' : '',
           _db: true
         }));
       });
@@ -3879,9 +3967,11 @@ function pList(p, base) {
 }
 function cardHTML(p) {
   var name = pName(p);
-  return '<article class="card" data-code="' + esc(p.code) + '">' +
+  var sld = mmIsSoldOut(p);
+  return '<article class="card' + (sld ? ' is-soldout' : '') + '" data-code="' + esc(p.code) + '">' +
     '<div class="ph"><img loading="lazy" src="' + esc(p.photo || 'images/outbound-danang.webp') + '" alt="' + esc(name) + '" onerror="this.onerror=null;this.src=\'images/hero-seoul.webp\'">' +
-    ((p.badge || p.mk) ? '<span class="badge">' + esc(p.mk ? mktT('badge') : p.badge) + '</span>' : '') + '</div>' +
+    (sld ? '<span class="badge badge-soldout">' + esc(mmSoldLabel('sold')) + '</span>' : '') +
+    ((p.badge || p.mk) ? '<span class="badge' + (sld ? ' badge-under' : '') + '">' + esc(p.mk ? mktT('badge') : p.badge) + '</span>' : '') + '</div>' +
     '<div class="bd"><span class="rg">' + esc(regionLabel(p.region)) + ' · ' + esc(p.code || '') + '</span>' +
     '<h3>' + esc(name) + '</h3>' +
     ovTagsHTML(p) +
@@ -3896,7 +3986,8 @@ function cardHTML(p) {
           : consultBadgeHTML(false)))) + '</div>' +
     (isPriceConsult(p) ? consultBtnHTML(p) : '') +
     (isDomestic(p) ? '' : '<div class="cta cta-cust" data-act="custom" data-code="' + esc(p.code) + '">이대로 맞춤 견적받기</div>') +
-    '<div class="cta" data-act="book" data-code="' + esc(p.code) + '">' + t('book') + '</div>' +
+    (sld ? '<div class="cta cta-soldout" data-act="consult" data-code="' + esc(p.code) + '">' + esc(mmSoldLabel('wait')) + '</div>'
+         : '<div class="cta" data-act="book" data-code="' + esc(p.code) + '">' + t('book') + '</div>') +
     '</div></article>';
 }
 
@@ -4159,12 +4250,13 @@ function openProduct(code) {
   if (!p) return;
   if (window.MM_NAV && MM_NAV.enter) MM_NAV.enter({ k: 'product', code: code });
   var name = pName(p);
+  var sld = mmIsSoldOut(p);
   var html = '<button class="close" data-act="close-sheet" aria-label="닫기">✕</button>' +
     '<img class="hero-img" src="' + esc(p.photo || 'images/outbound-danang.webp') + '" alt="' + esc(name) + '" onerror="this.onerror=null;this.src=\'images/hero-seoul.webp\'">' +
     '<div class="body"><span class="rg" style="font-size:11px;font-weight:800;color:var(--muted);letter-spacing:.06em">' + esc(regionLabel(p.region)) + ' · ' + esc(p.code) + '</span>' +
     '<h3>' + esc(name) + '</h3>' +
     (p.sum ? '<p style="margin:6px 0 2px;font-size:12.8px;color:var(--ink2);line-height:1.6">' + esc(pSum(p)) + '</p>' : '') +
-    '<div class="pill-row"><span class="pill">' + durLabel(p) + '</span>' +
+    '<div class="pill-row">' + (sld ? '<span class="pill pill-soldout">🚫 ' + esc(mmSoldLabel('sold')) + '</span>' : '') + '<span class="pill">' + durLabel(p) + '</span>' +
     '<span class="pill">' + (lang === 'en' ? 'Min ' + (p.min || 4) + ' pax' : '최소 ' + (p.min || 4) + '명 출발') + '</span><span class="pill">' + (p.region === 'cruise' ? (lang === 'en' ? 'Cruise package' : '크루즈 상품') : (p.res ? (lang === 'en' ? 'Local guide' : '현지 가이드') : (p.region === 'africa' ? (lang === 'en' ? 'English-speaking local guide' : '현지 영어 가이드') : '한국어 가이드'))) + '</span>' + (p.badge ? '<span class="pill">' + esc(p.badge) + '</span>' : '') + '</div>' +
     ovTzHTML(p) + ovCareMini(p) +
     '<div class="price-box"><div>' + (Number(p.price) > 0
@@ -4174,7 +4266,8 @@ function openProduct(code) {
         : (saleNoteText(p)
           ? '<b class="price-tbd" style="font-size:13px;color:#0c7c7b;font-weight:900;line-height:1.4">' + esc(saleNoteText(p)) + '</b><small>' + (lang === 'en' ? 'price on inquiry' : '담당자 안내') + '</small>'
           : consultBadgeHTML(true) + '<small>' + esc(mmDict('상담 시 확정 안내')) + '</small>'))) + '</div>' +
-    '<button class="btn btn-primary" data-act="book" data-code="' + esc(p.code) + '">' + t('book') + '</button></div>' +
+    (sld ? '<button class="btn btn-soldout" data-act="consult" data-code="' + esc(p.code) + '">' + esc(mmSoldLabel('wait')) + '</button>'
+         : '<button class="btn btn-primary" data-act="book" data-code="' + esc(p.code) + '">' + t('book') + '</button>') + '</div>' +
     (isPriceConsult(p) ? consultBtnHTML(p, true) : '') +
     (isDomestic(p) ? '' : '<div class="cq-cta"><button class="btn btn-light btn-full" data-act="custom" data-code="' + esc(p.code) + '">이대로 맞춤 견적받기</button>' +
       '<p class="note" style="margin-top:6px">상품명·지역·기본 조건이 그대로 채워집니다. 필요한 것만 바꿔 견적을 받아 보세요.</p></div>') +
@@ -9339,7 +9432,7 @@ document.addEventListener('click', function (e) {
     var hh = mmReveal('#hotels');
     if (hh) setTimeout(function () { hh.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 60);
   }
-  else if (act === 'book') { e.stopPropagation(); bookingForm(el.dataset.code); }
+  else if (act === 'book') { e.stopPropagation(); var bp = findProduct(el.dataset.code); if (mmIsSoldOut(bp)) { openConsult(el.dataset.code); } else bookingForm(el.dataset.code); }
   else if (act === 'consult') { e.preventDefault(); e.stopPropagation(); openConsult(el.dataset.code); }
   else if (act === 'custom') { e.stopPropagation(); e.preventDefault(); customQuoteSheet(el.dataset.code); }
   else if (act === 'share') { shareProduct(el.dataset.code); }

@@ -1968,11 +1968,11 @@ body:has(#mmGate) #mbkFab{opacity:0!important;pointer-events:none!important}
       <!-- 국내(인바운드) 방한 시장 권역 + 2단계 세부 시장(권역 선택 시에만) — 전체 칩 없음 -->
       <div class="chips" id="mktChips" hidden aria-label="방한 시장 권역"></div>
       <div class="chips sub-chips" id="mktSubChips" hidden aria-label="방한 세부 시장"></div>
-      <!-- 🛫 출발지 필터 + ✈️ 항공 블록(전세기·좌석) 필터 (2026-12-23) -->
+      <!-- 🛫 출발지 필터 (2026-12-23) — ✈️ 항공 좌석 블록은 「항공」 탭(#flights) 안으로 이동 (2026-12-23 2차) -->
       <div class="dep-filter" id="depFilter" hidden>
         <div class="dep-filter-h"><b id="depFilterTitle">출발지</b><span id="depFilterSub"></span></div>
         <div class="chips dep-chips" id="depChips" role="group" aria-label="출발지 필터"></div>
-        <div class="chips ab-chips" id="abChips" role="group" aria-label="항공 블록 필터"></div>
+        <div class="ab-jump-wrap" id="abJumpWrap"></div>
       </div>
       <div class="ob-style-wrap" id="styleWrap" hidden>
         <div class="ob-style-h"><b>여행 스타일</b><span>걷는 양과 일정 속도로 골라 보세요</span></div>
@@ -2857,6 +2857,58 @@ html.mm-sheet-open #mbkFab,html.mm-sheet-open .genie-fab,html.mm-sheet-open .pt-
 .mdt-ab-note{margin-top:8px;font-size:10.5px;font-weight:800;border-radius:8px;padding:5px 8px;background:#EFFAF9;color:#0A6B69;border:1px solid #BFEAE6}
 .mdt-ab.ab-hard .mdt-ab-note{background:#FFF7EA;color:#8A4B00;border-color:#F3D2A6}
 .mdt-ab.ab-soft .mdt-ab-note{background:#EFFAF9;color:#0B6E55}
+/* ✈️ 항공 탭(#flights) — 실시간 항공권 ↔ 항공 좌석 블록(전세기·하드블록·소프트블럭) 탭 전환 (2026-12-23 2차) */
+.fl-tabs{display:flex;gap:6px;margin:0 0 12px;background:#F2F6F5;border:1px solid var(--line);border-radius:12px;padding:3px}
+.fl-tabs button{flex:1 1 0;min-width:0;height:38px;border:0;border-radius:9px;background:none;font:inherit;font-size:12.5px;font-weight:800;color:var(--ink2);cursor:pointer;white-space:nowrap;padding:0 6px;display:inline-flex;align-items:center;justify-content:center;gap:5px}
+.fl-tabs button.on{background:#fff;color:var(--teal-deep);box-shadow:0 1px 3px rgba(10,40,38,.14)}
+.fl-tabs button em{font-style:normal;font-size:10.5px;font-weight:900;background:rgba(10,143,139,.12);color:var(--teal-deep);border-radius:999px;padding:1px 6px}
+.fl-tabs button.on em{background:var(--teal-deep);color:#fff}
+.fl-ab-panel{margin-top:2px}
+.fl-ab-h3{margin:0 0 4px!important;font-size:19px!important;letter-spacing:-.03em;line-height:1.3}
+.fl-ab-h3 small{font-size:12px;font-weight:800;color:var(--muted);letter-spacing:0;margin-left:2px}
+.fl-ab-sub{margin:0 0 10px;font-size:11.5px;line-height:1.5;color:var(--muted);font-weight:700;word-break:keep-all}
+.fl-ab-fl{margin:0 0 8px}
+.fl-ab-fl>b{display:block;font-size:11.5px;font-weight:900;color:var(--teal-deep);margin:0 0 4px}
+.fl-ab-chips{display:flex;flex-wrap:wrap;gap:6px}
+.fl-ab-chips button{font-size:12px;font-weight:800;padding:6px 11px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink2);cursor:pointer;font-family:inherit;white-space:nowrap}
+.fl-ab-chips button.on{background:var(--teal-deep);border-color:var(--teal-deep);color:#fff}
+.fl-ab-list{margin-top:10px}
+.fl-ab-card{border:1px solid var(--line);border-radius:16px;padding:12px;margin:0 0 10px;
+  background:linear-gradient(160deg,#F1FBFA 0%,#FFFFFF 70%);cursor:pointer;box-shadow:0 8px 20px -18px rgba(10,60,58,.55)}
+.fl-ab-card.ab-hard{background:linear-gradient(160deg,#FFF8EE 0%,#FFFFFF 70%)}
+.fl-ab-card.ab-soft{background:linear-gradient(160deg,#EFFAF5 0%,#FFFFFF 70%)}
+.fl-ab-card.is-soldout{filter:grayscale(.25);opacity:.86}
+.fl-ab-ch{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:0 0 6px}
+.fl-ab-badge{display:inline-flex;align-items:center;gap:3px;height:24px;padding:0 9px;border-radius:8px;font-size:11.5px;font-weight:900;background:#EAF2FD;color:#1B5E96}
+.fl-ab-badge.ab-hard{background:#FFF1E0;color:#8A4B00}
+.fl-ab-badge.ab-soft{background:#E4F6EF;color:#0B6E55}
+.fl-ab-sold{font-size:11px;font-weight:900;color:#fff;background:#B4413A;border-radius:999px;padding:2px 8px}
+.fl-ab-code{margin-left:auto;font-size:10.5px;font-weight:800;color:var(--muted);letter-spacing:.02em}
+.fl-ab-route{display:flex;align-items:center;gap:7px;flex-wrap:wrap;font-size:17px;font-weight:900;color:var(--teal-deep);letter-spacing:-.02em;line-height:1.25}
+.fl-ab-route .arr{color:var(--muted);font-weight:900}
+.fl-ab-nm{margin:3px 0 8px;font-size:12.5px;font-weight:800;color:var(--ink2);line-height:1.4;word-break:keep-all}
+.fl-ab-grid{margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px 8px}
+.fl-ab-grid>div{border:1px solid var(--line);border-radius:9px;padding:5px 8px;background:#fff;min-width:0}
+.fl-ab-grid>div.wide{grid-column:1/-1}
+.fl-ab-grid dt{font-size:10px;font-weight:800;color:var(--muted)}
+.fl-ab-grid dd{margin:1px 0 0;font-size:12px;font-weight:800;color:var(--ink);word-break:break-word}
+.fl-ab-grid dd b{color:var(--teal-deep);font-weight:900}
+.fl-ab-foot{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-top:10px}
+.fl-ab-price{font-size:12px;color:var(--muted);font-weight:700;min-width:0}
+.fl-ab-price b{font-size:16px;font-weight:900;color:var(--teal-deep)}
+.fl-ab-cta{margin:0 0 0 auto;height:40px;padding:0 18px;border:0;border-radius:999px;background:#0A8F8B;color:#fff;font-family:inherit;font-size:13px;font-weight:900;cursor:pointer;white-space:nowrap}
+.fl-ab-cta.is-wait{background:#5B6B69}
+.fl-ab-cta:active{transform:scale(.98)}
+.fl-ab-empty{border:1.5px dashed #BFEAE6;border-radius:16px;background:#F7FCFB;padding:20px 14px 16px;text-align:center;margin:12px 0 0}
+.fl-ab-empty-ic{display:inline-grid;place-items:center;width:46px;height:46px;border-radius:50%;background:#E4F6EF;font-size:22px;margin:0 0 8px}
+.fl-ab-empty-tx{margin:0 auto 12px;max-width:310px;font-size:13px;font-weight:800;line-height:1.6;color:var(--ink);word-break:keep-all}
+.fl-ab-inq{display:inline-flex;align-items:center;justify-content:center;gap:6px;width:100%;max-width:320px;height:46px;border:0;border-radius:13px;background:#0A8F8B;color:#fff;font-family:inherit;font-size:14px;font-weight:900;cursor:pointer;box-shadow:0 8px 18px -10px rgba(10,143,139,.9)}
+.fl-ab-inq:active{transform:scale(.98)}
+.fl-ab-nomatch{padding:18px 10px;text-align:center;font-size:12.5px;font-weight:800;color:var(--muted);line-height:1.55;border:1px dashed var(--line);border-radius:14px}
+.fl-ab-nomatch button{margin-top:10px;height:36px;padding:0 14px;border:1px solid var(--line);border-radius:999px;background:#fff;font-family:inherit;font-size:12px;font-weight:800;color:var(--teal-deep);cursor:pointer}
+.ab-jump{display:inline-flex;align-items:center;gap:5px;margin:0 0 4px;padding:6px 11px;border-radius:999px;border:1px dashed #BFEAE6;background:#F4FBFA;color:var(--teal-deep);font-family:inherit;font-size:11.5px;font-weight:800;cursor:pointer;white-space:normal;text-align:left;line-height:1.35}
+.ab-jump em{font-style:normal;font-size:10.5px;font-weight:900;background:rgba(10,143,139,.12);border-radius:999px;padding:1px 6px}
+@media (max-width:360px){.fl-ab-grid{grid-template-columns:1fr}}
 </style>
 <script>
 /* ============================================================================
@@ -3474,12 +3526,124 @@ function renderDepChips() {
       return '<button type="button" data-depchips="' + x[0] + '"' + (on ? ' class="on"' : '') + ' aria-pressed="' + (on ? 'true' : 'false') + '">' + esc(mmAbL(x[1])) + '</button>';
     }).join(''));
   }
-  var ab = $('#abChips');
-  if (ab) {
-    var n = PRODUCTS.filter(function (p) { return p.kind === 'air_block'; }).length;
-    var on2 = !!state.ab;
-    mmHTML(ab, '<button type="button" class="ab-chip' + (on2 ? ' on' : '') + '" data-abchip="1" aria-pressed="' + (on2 ? 'true' : 'false') + '">' + esc(mmAbL('abFilter')) + '<em>' + n + '</em></button>');
+  /* 2026-12-23 2차 — 상품 목록의 「✈️ 항공 블록」 필터는 「항공」 탭(#flights) 안으로 이동.
+     여기에는 항공 탭의 항공 좌석 블록 섹션으로 점프하는 링크만 둡니다. */
+  var jw = $('#abJumpWrap');
+  if (jw) {
+    var nab = PRODUCTS.filter(function (p) { return p.kind === 'air_block'; }).length;
+    mmHTML(jw, '<button type="button" class="ab-jump" data-act="ab-goto">✈️ ' + esc(mmAbL('abTitle')) + ' (' + esc(mmAbL('tCharter')) + ' · ' + esc(mmAbL('tHard')) + ' · ' + esc(mmAbL('tSoft')) + ') <em>' + nab + '</em><span class="go" aria-hidden="true">→</span></button>');
   }
+}
+
+/* ============================================================================
+   ✈️ 항공 탭(#flights) — 항공 좌석 블록(전세기 · 하드블록 · 소프트블럭) 섹션 (2026-12-23 2차)
+   · 항공 화면(mmFlightsSheet) 상단 탭 전환: 기본 = 항공 좌석 블록 / 🔎 실시간 항공권 검색.
+   · 활성 블록 = PRODUCTS 의 kind==='air_block' (loadProducts 가 is_active=true 만 불러옵니다).
+   · 고객 판매가(B2C)만 표시하고, 도매·원가 열은 아예 그리지 않습니다.
+   ========================================================================== */
+var FL_AB_DEP_CHIPS = [['all', 'depAll'], ['icn', 'grpIcn'], ['pus', 'grpPus'], ['tae', 'grpTae'], ['cjj', 'grpCjj'], ['mwx', 'grpMwx'], ['cju', 'grpCju'], ['other', 'grpOther']];
+var FL_AB_TYPE_CHIPS = [['all', 'depAll'], ['charter', 'tCharter'], ['hard', 'tHard'], ['soft', 'tSoft']];
+function flAbBlocks() {
+  return (typeof PRODUCTS !== 'undefined' && PRODUCTS ? PRODUCTS : []).filter(function (p) { return p && p.kind === 'air_block' && p.ab; });
+}
+function flAbDepGroup(p) {
+  var out = [];
+  var ports = (p && p.ab && p.ab.depPorts) ? p.ab.depPorts : [];
+  ports.forEach(function (c) { var g = MM_PORT_GRP[String(c || '').toUpperCase()] || 'other'; if (out.indexOf(g) < 0) out.push(g); });
+  return out;
+}
+function flAbFiltered() {
+  var list = flAbBlocks();
+  if (FL.abDep && FL.abDep !== 'all') list = list.filter(function (p) { return flAbDepGroup(p).indexOf(FL.abDep) >= 0; });
+  if (FL.abType && FL.abType !== 'all') list = list.filter(function (p) { return (p.ab.type || 'charter') === FL.abType; });
+  return list;
+}
+function flTabsHTML() {
+  var cur = (FL.tab === 'search') ? 'search' : 'air';
+  var n = flAbBlocks().length;
+  return '<button type="button" role="tab" data-fltab="air" class="' + (cur === 'air' ? 'on' : '') + '" aria-selected="' + (cur === 'air' ? 'true' : 'false') + '">✈️ <span>' + esc(mmAbL('abTitle')) + '</span><em id="flAbCount">' + n + '</em></button>' +
+    '<button type="button" role="tab" data-fltab="search" class="' + (cur === 'search' ? 'on' : '') + '" aria-selected="' + (cur === 'search' ? 'true' : 'false') + '">🔎 <span>' + esc(mmDict('실시간 항공권 검색')) + '</span></button>';
+}
+function flTabSet(t) {
+  t = (t === 'search') ? 'search' : 'air';
+  FL.tab = t;
+  var bar = document.querySelector('#panel .fl-tabs');
+  if (bar) mmHTML(bar, flTabsHTML());
+  var airP = document.getElementById('flAirPanel'), srP = document.getElementById('flSearchPanel');
+  if (airP) airP.hidden = (t !== 'air');
+  if (srP) srP.hidden = (t !== 'search');
+  if (t === 'air') renderFlAirBlock();
+}
+function flAbCardHTML(p) {
+  var a = p.ab || {};
+  var sld = mmIsSoldOut(p);
+  var type = (a.type === 'hard' || a.type === 'soft') ? a.type : 'charter';
+  var dep = (a.depPorts && a.depPorts.length) ? a.depPorts.map(mmPortName).join(' · ') : '—';
+  var arr = mmArrName(a) || '—';
+  var nm = pName(p);
+  var flOut = a.fltOut ? ('<b>' + esc(a.fltOut) + '</b>' + (a.fltOutTime ? ' ' + esc(a.fltOutTime) : '')) : '—';
+  var flIn = a.fltIn ? ('<b>' + esc(a.fltIn) + '</b>' + (a.fltInTime ? ' ' + esc(a.fltInTime) : '')) : '—';
+  var seats = (a.remainSeats != null || a.totalSeats != null)
+    ? ('<b>' + (a.remainSeats != null ? esc(a.remainSeats) : '?') + '</b>' + (a.totalSeats != null ? ' / ' + esc(a.totalSeats) : '')) : '—';
+  var tlTxt = a.tl ? (esc(a.tl) + (a.tlNote ? ' · ' + esc(a.tlNote) : '')) : '—';
+  var price = Number(p.price) > 0
+    ? '<small>' + t('from') + '</small> <b>' + money(p.price) + '</b><small>' + (mmCurLang() === 'ko' ? '원~' : 'KRW~') + '</small>'
+    : (saleNoteText(p) ? '<b class="price-tbd" style="font-size:11.5px;color:#0c7c7b;font-weight:900">' + esc(saleNoteText(p)) + '</b>' : consultBadgeHTML(false));
+  var cta = sld
+    ? '<button type="button" class="fl-ab-cta is-wait" data-act="consult" data-code="' + esc(p.code) + '">' + esc(mmSoldLabel('wait')) + '</button>'
+    : '<button type="button" class="fl-ab-cta" data-act="consult" data-code="' + esc(p.code) + '">' + esc(mmAbL('consult')) + '</button>';
+  return '<article class="fl-ab-card ab-' + esc(type) + (sld ? ' is-soldout' : '') + '" data-code="' + esc(p.code) + '">' +
+    '<div class="fl-ab-ch"><span class="fl-ab-badge ab-' + esc(type) + '">' + esc(mmAbTypeLab(type)) + '</span>' +
+      (sld ? '<span class="fl-ab-sold">' + esc(mmSoldLabel('sold')) + '</span>' : '') +
+      '<span class="fl-ab-code">' + esc(p.code || '') + '</span></div>' +
+    '<div class="fl-ab-route"><b>' + esc(dep) + '</b><span class="arr" aria-hidden="true">→</span><b>' + esc(arr) + '</b></div>' +
+    (nm ? '<div class="fl-ab-nm">' + esc(nm) + '</div>' : '') +
+    '<dl class="fl-ab-grid">' +
+      '<div><dt>' + esc(mmAbL('airline')) + '</dt><dd>' + esc(a.airline || '—') + '</dd></div>' +
+      '<div><dt>' + esc(mmAbL('out')) + '</dt><dd>' + flOut + '</dd></div>' +
+      '<div><dt>' + esc(mmAbL('in')) + '</dt><dd>' + flIn + '</dd></div>' +
+      '<div><dt>' + esc(mmAbL('seats')) + '</dt><dd>' + seats + '</dd></div>' +
+      '<div class="wide"><dt>' + esc(mmAbL('tl')) + '</dt><dd>' + tlTxt + '</dd></div>' +
+    '</dl>' +
+    '<div class="fl-ab-foot"><div class="fl-ab-price">' + price + '</div>' + cta + '</div>' +
+    '</article>';
+}
+function renderFlAirBlock() {
+  var host = document.getElementById('flAirPanel');
+  if (!host) return;
+  var nAll = flAbBlocks().length;
+  var list = flAbFiltered();
+  var chipsHTML = function (attr, chips, curVal) {
+    return chips.map(function (x) {
+      var on = (curVal || 'all') === x[0];
+      return '<button type="button" data-' + attr + '="' + x[0] + '"' + (on ? ' class="on"' : '') + ' aria-pressed="' + (on ? 'true' : 'false') + '">' + esc(mmAbL(x[1])) + '</button>';
+    }).join('');
+  };
+  var body = '';
+  if (!nAll) {
+    body = '<div class="fl-ab-empty" id="flAbEmpty">' +
+      '<span class="fl-ab-empty-ic" aria-hidden="true">🛫</span>' +
+      '<p class="fl-ab-empty-tx">' + esc(mmDict('현재 등록된 전세기·항공 좌석 블록이 없습니다. 파트너가 등록·승인하면 여기에 바로 노출됩니다.')) + '</p>' +
+      '<button type="button" class="fl-ab-inq" data-act="ab-inquire">' + esc(mmDict('단체 전세기·좌석 문의하기')) + '</button>' +
+      '</div>';
+  } else if (!list.length) {
+    body = '<div class="fl-ab-nomatch">' + esc(mmDict('선택한 조건에 맞는 항공 좌석 블록이 없습니다.')) +
+      '<br><button type="button" data-flabreset="1">' + esc(mmDict('전체 보기')) + '</button></div>';
+  } else {
+    body = '<div class="fl-ab-list" id="flAbList">' + list.map(flAbCardHTML).join('') + '</div>';
+  }
+  mmHTML(host, '<h3 class="fl-ab-h3">✈️ ' + esc(mmAbL('abTitle')) + ' <small>(' + esc(mmAbL('tCharter')) + ' · ' + esc(mmAbL('tHard')) + ' · ' + esc(mmAbL('tSoft')) + ')</small></h3>' +
+    '<p class="fl-ab-sub">' + esc(mmDict('파트너가 등록·승인한 전세기·하드블록·소프트블럭 좌석을 한눈에 확인하세요.')) + '</p>' +
+    '<div class="fl-ab-fl"><b>' + esc(mmAbL('depTitle')) + '</b><div class="fl-ab-chips" id="flAbDepChips" role="group" aria-label="' + esc(mmAbL('depTitle')) + '">' + chipsHTML('flabdep', FL_AB_DEP_CHIPS, FL.abDep) + '</div></div>' +
+    '<div class="fl-ab-fl"><b>' + esc(mmDict('블록 유형')) + '</b><div class="fl-ab-chips" id="flAbTypeChips" role="group" aria-label="' + esc(mmDict('블록 유형')) + '">' + chipsHTML('flabtype', FL_AB_TYPE_CHIPS, FL.abType) + '</div></div>' +
+    body);
+  var cnt = document.getElementById('flAbCount');
+  if (cnt) cnt.textContent = String(nAll);
+}
+function refreshFlAirUI() {
+  var bar = document.querySelector('#panel .fl-tabs');
+  if (bar) mmHTML(bar, flTabsHTML());
+  renderFlAirBlock();
 }
 
 /* 상품 — 테이블이 있으면 Supabase 행이 내장 상품을 덮어씁니다 */
@@ -3539,6 +3703,7 @@ function loadProducts() {
       });
       PRODUCTS = out;
       sbState = 'on';
+      try { if (typeof refreshFlAirUI === 'function') refreshFlAirUI(); } catch (e) { }
       /* 📺 엠라이브(M-Live) 쇼핑관 — 실데이터 live 상품이 들어오면 샘플 대신 바로 반영 */
       try { if (window.MM_LIVE && window.MM_LIVE.render) window.MM_LIVE.render(); } catch (e) { }
     })
@@ -3553,7 +3718,7 @@ function dedupe(list) {
 
 /* ---- render ------------------------------------------------------------- */
 /* 2026-12-17 — scope: all(전체) · in(국내·인바운드) · out(해외·아웃바운드) */
-var state = { region: 'all', style: 'all', sub: 'all', market: 'all', mktSub: 'all', scope: 'home', dep: 'all', ab: false };
+var state = { region: 'all', style: 'all', sub: 'all', market: 'all', mktSub: 'all', scope: 'home', dep: 'all' };
 
 function renderChannels() {
   var SVG = {
@@ -3925,7 +4090,6 @@ function filtered() {
   var list = PRODUCTS.filter(function (p) {
     if (p.region === 'live') return false;   /* 📺 엠라이브(M-Live) 상품은 엠라이브 쇼핑관에서만 보입니다 */
     if (state.scope === 'in') {
-      if (state.ab) return false;
       if (!isDomestic(p)) return false;
       if (state.market && state.market !== 'all') {
         return taxOn() ? MTA_TAX.matchSubmarket(p, state.market, state.mktSub || 'all') : marketsOf(p).indexOf(state.market) >= 0;
@@ -3933,8 +4097,7 @@ function filtered() {
       return true;
     }
     if (state.scope === 'out') {
-      if (state.ab) { if (p.kind !== 'air_block') return false; }   /* ✈️ 항공 블록 필터 — 활성 항공 좌석 블록만 */
-      else if (isDomestic(p)) return false;   /* 해외(아웃바운드) 범위 — 국내 상품 없음 */
+      if (isDomestic(p)) return false;   /* 해외(아웃바운드) 범위 — 국내 상품 없음 */
       if (!state.region || state.region === 'all') return true;
       return taxOn() ? MTA_TAX.matchOutbound(p, state.region, state.sub || 'all') : p.region === state.region;
     }
@@ -4217,7 +4380,7 @@ function setScope(k) {
   if (k === 'in') { state.scope = 'in'; state.region = 'korea'; }
   else if (k === 'out') { state.scope = 'out'; state.region = 'all'; }
   else { state.scope = 'home'; state.region = 'all'; }
-  state.sub = 'all'; state.market = 'all'; state.mktSub = 'all'; state.style = 'all'; state.ab = false;
+  state.sub = 'all'; state.market = 'all'; state.mktSub = 'all'; state.style = 'all';
   renderAll();
 }
 /* 상품 섹션으로 이동 — sticky 상단바에 제목이 가리지 않게 scroll-margin(#products 68px) 사용 */
@@ -4244,6 +4407,7 @@ window.MM_I18N_RERENDER = function () {
   try { renderChipHead(); } catch (e) { }
   try { renderDepChips(); } catch (e) { }
   try { renderGrid(); } catch (e) { }
+  try { refreshFlAirUI(); } catch (e) { }
 };
 function renderScopeTabs() {
   var host = document.getElementById('scopeTabs');
@@ -4396,10 +4560,7 @@ function renderGrid() {
     return;
   }
   var html = '';
-  if (state.ab) {
-    /* ✈️ 항공 블록(전세기·좌석) 필터 — 활성 항공 좌석 블록만 한 묶음으로 */
-    html = blockHTML(mmAbL('abTitle'), '✈️', list);
-  } else if (state.scope === 'in') {
+  if (state.scope === 'in') {
     /* 국내(인바운드) — 테마별 가로 레일 */
     THEMES.forEach(function (th) {
       var g = list.filter(function (p) { return themeOf(p) === th.key; });
@@ -6832,6 +6993,14 @@ function openGroupInquiry(preset) {
     if (pushed && gBoxP && gBoxP.scrollIntoView) { try { gBoxP.scrollIntoView({ block: 'start' }); } catch (e) { } }
     if (pushed) gaiStatus(gaiT('preset.hint') + (preset.label ? ' · ' + preset.label : ''), 'on');
   }
+  /* ✈️ 항공 좌석 블록 빈 상태 「단체 전세기·좌석 문의하기」 1클릭 — 문의 내용 프리필 (2026-12-23 2차) */
+  if (preset && preset.text) {
+    var gTaT = $('#gaiText'); if (gTaT) gTaT.value = preset.text;
+    var gMsgT = $('#gaiMsg'); if (gMsgT) gMsgT.value = preset.text;
+    var gBoxT = $('#gaiBox');
+    if (gBoxT && gBoxT.scrollIntoView) { try { gBoxT.scrollIntoView({ block: 'start' }); } catch (e) { } }
+    gaiStatus(mmDict('문의 내용을 미리 채워 두었어요 — 조건만 확인해 주세요.'), 'on');
+  }
   /* 📋 목록 하단 카드로 열면 지금 보던 지역·세부지역을 먼저 채운다 (2026-12-19) */
   if (preset && preset.region && gaiRegionByKey(preset.region)) {
     var prEl = $('#gaiRegion');
@@ -7588,6 +7757,7 @@ function krBoot() {
    타이핑하면 바로 걸러지고, 목록에 없어도 3자리 코드는 그대로 조회합니다.
    ---------------------------------------------------------------------- */
 var FL = { rows: null, busy: false, err: '', ggl: '', nonstop: false,
+  tab: 'air', abDep: 'all', abType: 'all',
   trip: 'round', from: 'ICN', to: 'NRT', date: '', ret: '',
   adults: 2, children: 0, infants: 0, cabin: 'economy', sum: null,
   legs: [], legsOut: null, legsBusy: false, legsErr: '', legsStep: 0, legsN: 0 };
@@ -7838,8 +8008,15 @@ function mmFlightsSheet() {
     '<div class="full"><label class="fl-chk"><input id="flDirect" type="checkbox"' +
       (FL.nonstop ? ' checked' : '') + '><span>직항만</span></label></div>' +
     '</div>';
+  /* 2026-12-23 2차 — 항공 화면 상단 탭 전환: ✈️ 항공 좌석 블록(기본) ↔ 🔎 실시간 항공권 검색 */
+  if (FL.tab !== 'search') FL.tab = 'air';
+  var curTab = FL.tab;
   var html = '<button class="close" data-act="close-sheet" aria-label="닫기">✕</button>' +
-    '<div class="body" style="padding-top:20px"><h3>항공권 실시간 최저가</h3>' +
+    '<div class="body" id="flights" style="padding-top:20px">' +
+    '<div class="fl-tabs" role="tablist" aria-label="항공">' + flTabsHTML() + '</div>' +
+    '<section id="flAirPanel" class="fl-ab-panel" role="tabpanel"' + (curTab === 'search' ? ' hidden' : '') + '></section>' +
+    '<section id="flSearchPanel" role="tabpanel"' + (curTab === 'air' ? ' hidden' : '') + '>' +
+    '<h3>항공권 실시간 최저가</h3>' +
     '<p class="note" style="margin-top:2px">구글 플라이트에서 지금 바로 조회합니다. 요금은 1인·세금 포함 기준입니다.</p>' +
     '<form id="mmFlForm" style="margin-top:12px">' +
     '<div class="fl-trip" role="group">' + tabs + '</div>' +
@@ -7852,8 +8029,10 @@ function mmFlightsSheet() {
     '<div id="mmFlOut" style="margin-top:12px"></div>' +
     '<button type="button" class="fa-inlink" data-act="fare-alert"><span class="ic">🔔</span><span><b>이 노선 특가 알림 받기</b><small>가격이 떨어지면 카카오톡·문자·메일로 먼저 알려드립니다</small></span><span class="go">›</span></button>' +
     '<p class="note">발권·좌석 확정은 상담으로 진행합니다. 070-7547-5947 · memberstour@kakao.com</p>' +
+    '</section>' +
     '</div>';
   showSheet(html);
+  renderFlAirBlock();
   if (FL.trip === 'multi') { if (FL.legsOut || FL.legsBusy) mmFlightsPaintMulti(); }
   else if (FL.rows || FL.err) mmFlightsPaint();
 }
@@ -9161,6 +9340,7 @@ var MM_NAV = (function () {
     var h = String(location.hash || '').toLowerCase();
     if (h === '#golf' || h === '#parkgolf') return { k: 'golf', ch: h === '#parkgolf' ? 'parkgolf' : 'golf', scope: 'all' };
     if (h === '#products') return { k: 'products', scope: 'in', region: 'korea', sub: 'all', market: 'all', mktSub: 'all', style: 'all' };
+    if (h === '#flights') return { k: 'flight', phase: 'form' };
     if (h && h.length > 1) {
       var el = null;
       try { el = document.querySelector(h); } catch (e) { el = null; }
@@ -9527,6 +9707,12 @@ function mmReveal(hash) {
     try { location.replace('https://memberstourkorea.com/' + hash); } catch (e) {}
     return null;
   }
+  /* ✈️ 항공 탭(#flights) — 항공 좌석 블록 섹션 (2026-12-23 2차) */
+  if (hash === '#flights') {
+    try { FL.tab = 'air'; } catch (e0) { }
+    try { if (typeof mmFlightsSheet === 'function') mmFlightsSheet(); } catch (e1) { }
+    return null;
+  }
   var el = null;
   try { el = document.querySelector(hash); } catch (e) { return null; }
   if (!el) return null;
@@ -9606,7 +9792,7 @@ function mmOutEntryGo() {
 
 /* ---- events ------------------------------------------------------------- */
 document.addEventListener('click', function (e) {
-  var el = e.target.closest('[data-act],[data-r],[data-st],[data-tab],[data-code],[data-lang],[data-fr],[data-mk],[data-sub],[data-mksub],[data-scope],[data-dst],[data-dst-dot],[data-depchips],[data-abchip]');
+  var el = e.target.closest('[data-act],[data-r],[data-st],[data-tab],[data-code],[data-lang],[data-fr],[data-mk],[data-sub],[data-mksub],[data-scope],[data-dst],[data-dst-dot],[data-depchips],[data-fltab],[data-flabdep],[data-flabtype],[data-flabreset]');
   if (!el) return;
   if (el.dataset.dst) { e.preventDefault(); heroStep(Number(el.dataset.dst) || 1); return; }
   if (el.dataset.dstDot !== undefined) { e.preventDefault(); heroGoDot(Number(el.dataset.dstDot) || 0); return; }
@@ -9621,12 +9807,18 @@ document.addEventListener('click', function (e) {
     state.dep = (!dc || dc === 'all' || state.dep === dc) ? 'all' : dc;
     renderAll(); return;
   }
-  if (el.dataset.abchip !== undefined) {
-    state.ab = !state.ab;
-    if (state.ab) { state.scope = 'out'; state.region = 'all'; state.sub = 'all'; state.market = 'all'; state.mktSub = 'all'; }
-    renderAll(); try { mmGoProducts(); } catch (e) { }
-    return;
+  if (el.dataset.fltab !== undefined) { flTabSet(el.dataset.fltab); return; }
+  if (el.dataset.flabdep !== undefined) {
+    var fad = el.dataset.flabdep;
+    FL.abDep = (!fad || fad === 'all' || FL.abDep === fad) ? 'all' : fad;
+    renderFlAirBlock(); return;
   }
+  if (el.dataset.flabtype !== undefined) {
+    var fat = el.dataset.flabtype;
+    FL.abType = (!fat || fat === 'all' || FL.abType === fat) ? 'all' : fat;
+    renderFlAirBlock(); return;
+  }
+  if (el.dataset.flabreset !== undefined) { FL.abDep = 'all'; FL.abType = 'all'; renderFlAirBlock(); return; }
   if (el.dataset.sub !== undefined) { state.sub = (state.sub === el.dataset.sub) ? 'all' : el.dataset.sub; renderAll(); return; }
   if (el.dataset.mk) { state.market = (state.market === el.dataset.mk) ? 'all' : el.dataset.mk; state.mktSub = 'all'; renderAll(); return; }
   if (el.dataset.st) { state.style = el.dataset.st; renderAll(); return; }
@@ -9656,6 +9848,7 @@ document.addEventListener('click', function (e) {
   }
   else if (act === 'book') { e.stopPropagation(); var bp = findProduct(el.dataset.code); if (mmIsSoldOut(bp)) { openConsult(el.dataset.code); } else bookingForm(el.dataset.code); }
   else if (act === 'consult') { e.preventDefault(); e.stopPropagation(); openConsult(el.dataset.code); }
+  else if (act === 'ab-inquire') { e.preventDefault(); openGroupInquiry({ text: mmDict('전세기·항공 좌석 블록 문의') }); }
   else if (act === 'custom') { e.stopPropagation(); e.preventDefault(); customQuoteSheet(el.dataset.code); }
   else if (act === 'share') { shareProduct(el.dataset.code); }
   else if (act === 'copy') { copyProduct(el.dataset.code); }
@@ -9675,7 +9868,8 @@ document.addEventListener('click', function (e) {
   else if (act === 'insurance-inquiry') { e.preventDefault(); openInquiry('insurance'); }
   else if (act === 'search') { mmGoProducts(); }
   else if (act === 'all') { state.region = 'all'; state.sub = 'all'; state.market = 'all'; state.mktSub = 'all'; renderAll(); }
-  else if (act === 'flights') { mmFlightsSheet(); }
+  else if (act === 'flights') { try { FL.tab = 'air'; } catch (e0) { } mmFlightsSheet(); }
+  else if (act === 'ab-goto') { e.preventDefault(); try { FL.tab = 'air'; } catch (e0) { } mmFlightsSheet(); }
   else if (act === 'fare-alert') {
     e.preventDefault();
     var faPre = { from: el.getAttribute('data-fa-from') || '', to: el.getAttribute('data-fa-to') || '', mine: el.hasAttribute('data-fa-mine') };
@@ -9737,6 +9931,8 @@ document.addEventListener('submit', function (e) {
 document.addEventListener('click', function (e) {
   var card = e.target.closest('.card');
   if (card && !e.target.closest('[data-act]')) openProduct(card.dataset.code);
+  var abcard = e.target.closest('.fl-ab-card');
+  if (abcard && !e.target.closest('[data-act]')) openProduct(abcard.dataset.code);
 });
 
 function setLang(l) {
@@ -10311,7 +10507,7 @@ faInit();
   });
 })();
 </script>
-<script src="mm-i18n-data.js?v=20261223d"></script>
+<script src="mm-i18n-data.js?v=20261223e"></script>
 <script src="mm-pass-i18n.js?v=20261216a"></script>
 <script src="brand-i18n.js?v=20261209"></script>
 <script src="mm-i18n.js?v=20261218b" defer></script>

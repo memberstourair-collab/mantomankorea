@@ -2658,7 +2658,7 @@ html.mm-sheet-open #mbkFab,html.mm-sheet-open .genie-fab,html.mm-sheet-open .pt-
 <!-- ⛳ 골프 · 🏌️ 파크골프 채널 데이터 (2026-12-21) — MM_GOLF_DATA · 신규 해외 골프 6종(MM_GF) · 🏌️ 파크골프 데모 10종(MM_PG) -->
 <script src="mm-golf-data.js?v=20261221a"></script>
 <script src="mm-detail-data.js?v=20261223b"></script>
-<script src="mm-detail.js?v=20261223c"></script>
+<script src="mm-detail.js?v=20261223d"></script>
 <!-- ✨ Korea Pass · World Pass — 상단 대시보드 (2026-12-16) -->
 <script>window.PP_SITE = 'mm';</script>
 <script src="mm-pass-data.js?v=20261216a"></script>
@@ -2802,6 +2802,7 @@ html.mm-sheet-open #mbkFab,html.mm-sheet-open .genie-fab,html.mm-sheet-open .pt-
 .mdt-dep-per{font-size:11px;color:var(--ink2);font-weight:700}
 .mdt-dep-b{display:inline-flex;align-items:center;height:19px;padding:0 6px;border-radius:6px;font-size:10px;font-weight:900;white-space:nowrap}
 .mdt-dep-b.rng{background:#EAF2FD;color:#1B5E96}
+.mdt-dep-b.mn{background:#F3EEFF;color:#5B3FA8}
 .mdt-dep-b.dt{background:#FDECEC;color:#B4413A}
 .mdt-dep-b.wk{background:#E4F6EF;color:#0B6E55}
 .mdt-dep-st{display:inline-flex;align-items:center;height:19px;padding:0 6px;border-radius:6px;font-size:10px;font-weight:900;white-space:nowrap}
@@ -2899,6 +2900,19 @@ html.mm-sheet-open #mbkFab,html.mm-sheet-open .genie-fab,html.mm-sheet-open .pt-
 .fl-ab-cta{margin:0 0 0 auto;height:40px;padding:0 18px;border:0;border-radius:999px;background:#0A8F8B;color:#fff;font-family:inherit;font-size:13px;font-weight:900;cursor:pointer;white-space:nowrap}
 .fl-ab-cta.is-wait{background:#5B6B69}
 .fl-ab-cta:active{transform:scale(.98)}
+/* ✈️ 항공 좌석 블록 4단(달별·기간·특정일·요일) + 패턴·운항기간·인원·정규노선 안내 (2026-12-23 3차) */
+.fl-ab-tiers{margin:5px 0 0}
+.fl-ab-tiers-l{display:flex;flex-wrap:wrap;gap:4px}
+.ab-tier{display:inline-flex;align-items:center;height:20px;padding:0 7px;border-radius:6px;font-size:10px;font-weight:900;white-space:nowrap}
+.ab-tier.t-date{background:#FDECEC;color:#B4413A}
+.ab-tier.t-range{background:#EAF2FD;color:#1B5E96}
+.ab-tier.t-month{background:#F3EEFF;color:#5B3FA8}
+.ab-tier.t-week{background:#E4F6EF;color:#0B6E55}
+.fl-ab-prio{margin:3px 0 0;font-size:10px;font-weight:800;color:var(--muted);line-height:1.4;word-break:keep-all}
+.fl-ab-pat{margin:4px 0 0;font-size:11.5px;font-weight:800;color:#4B3AA8}
+.fl-ab-regnote{margin:8px 0 0;font-size:10.5px;font-weight:800;border-radius:8px;padding:5px 8px;background:#FFF7E0;color:#7A5A12;border:1px solid #F0D590;line-height:1.4}
+.mdt-ab-regnote{margin-top:6px;font-size:10.5px;font-weight:800;border-radius:8px;padding:5px 8px;background:#FFF7E0;color:#7A5A12;border:1px solid #F0D590}
+.mdt-ab .fl-ab-tiers{margin:2px 0 8px}
 .fl-ab-empty{border:1.5px dashed #BFEAE6;border-radius:16px;background:#F7FCFB;padding:20px 14px 16px;text-align:center;margin:12px 0 0}
 .fl-ab-empty-ic{display:inline-grid;place-items:center;width:46px;height:46px;border-radius:50%;background:#E4F6EF;font-size:22px;margin:0 0 8px}
 .fl-ab-empty-tx{margin:0 auto 12px;max-width:310px;font-size:13px;font-weight:800;line-height:1.6;color:var(--ink);word-break:keep-all}
@@ -3360,7 +3374,7 @@ function mlvVideoOf(s) { var m = String(s || '').match(/\[\[mlive:([^\]\s]+)\]\]
 function mlvClean(s) { return String(s || '').replace(/\s*\[\[mlive:[^\]\s]+\]\]\s*/g, ' ').replace(/[ \t]+\n/g, '\n').trim(); }
 
 /* 2026-12-23 — 📅 날짜별·요일별 출발/요금 메타 (멤버스투어 등록기가 products.itinerary 끝에 넣는 {__mta:{…}} 객체)
-   적용 우선순위: 특정 일자(date) > 기간 구간(range) > 요일별(weekday) > 기본 요금(없으면 상담 후 확정가) */
+   적용 우선순위: 특정 일자(date) > 기간 구간(range) > 달별(month) > 요일별(weekday) > 기본 요금(없으면 상담 후 확정가) */
 function mmDepParse(itin) {
   var lines = [], meta = null;
   (itin || []).forEach(function (x) {
@@ -3372,9 +3386,9 @@ function mmDepParse(itin) {
 function mmDepNorm(d) {
   d = d || {};
   var lst = function (a) { return Array.isArray(a) ? a.filter(function (x) { return x && typeof x === 'object'; }) : []; };
-  return { weekday: lst(d.weekday), range: lst(d.range), date: lst(d.date) };
+  return { month: lst(d.month), weekday: lst(d.weekday), range: lst(d.range), date: lst(d.date) };
 }
-function mmDepAny(d) { d = mmDepNorm(d); return !!(d.weekday.length || d.range.length || d.date.length); }
+function mmDepAny(d) { d = mmDepNorm(d); return !!(d.month.length || d.weekday.length || d.range.length || d.date.length); }
 function mmDowOf(s) { var p = String(s || '').split('-'); var dt = new Date(Date.UTC(+p[0], (+p[1] || 1) - 1, +p[2] || 1)); return isNaN(dt.getTime()) ? 0 : dt.getUTCDay(); }
 function mmYmdAdd(s, n) { var p = String(s || '').split('-'); var dt = new Date(Date.UTC(+p[0], +p[1] - 1, +p[2])); dt.setUTCDate(dt.getUTCDate() + (Number(n) || 0)); return dt.getUTCFullYear() + '-' + ('0' + (dt.getUTCMonth() + 1)).slice(-2) + '-' + ('0' + dt.getUTCDate()).slice(-2); }
 function mmTodayYmd() { var dt = new Date(); return dt.getFullYear() + '-' + ('0' + (dt.getMonth() + 1)).slice(-2) + '-' + ('0' + dt.getDate()).slice(-2); }
@@ -3383,6 +3397,9 @@ function mmDepEffective(dep, dateStr, base) {
   var i, x;
   for (i = dep.date.length - 1; i >= 0; i--) { x = dep.date[i]; if (x.date === dateStr) return { src: 'date', st: x.st || 'open', b2c: x.b2c, seats: x.seats, memo: x.memo || '', label: x.label || '' }; }
   for (i = dep.range.length - 1; i >= 0; i--) { x = dep.range[i]; if (x.from && x.to && dateStr >= x.from && dateStr <= x.to) return { src: 'range', st: x.st || 'open', b2c: x.b2c, seats: x.seats, memo: x.memo || '', label: x.label || '' }; }
+  /* 달별(월별) — 2027-02 처럼 그 달 전체에 적용 (기간 다음, 요일보다 먼저) */
+  var ym = String(dateStr || '').slice(0, 7);
+  for (i = dep.month.length - 1; i >= 0; i--) { x = dep.month[i]; if (x.month && x.month === ym) return { src: 'month', st: x.st || 'open', b2c: x.b2c, seats: x.seats, memo: x.memo || '', label: x.label || '' }; }
   var w = mmDowOf(dateStr);
   for (i = dep.weekday.length - 1; i >= 0; i--) {
     x = dep.weekday[i]; var ds = Array.isArray(x.days) ? x.days.map(Number) : [];
@@ -3415,6 +3432,34 @@ function mmSoldLabel(kind) {
 var MM_PORTS = {"ICN": {"ko": "인천", "en": "Incheon", "zh": "仁川", "zh-TW": "仁川", "ja": "仁川", "ru": "Инчхон", "th": "อินชอน", "ar": "إنتشون", "hi": "इंचियोन", "el": "Ίντσον", "he": "אינצ׳ון"}, "GMP": {"ko": "김포", "en": "Gimpo", "zh": "金浦", "zh-TW": "金浦", "ja": "金浦", "ru": "Кимпо", "th": "คิมโป", "ar": "كيمبو", "hi": "गिम्पो", "el": "Κίμπο", "he": "קימפו"}, "PUS": {"ko": "부산·김해", "en": "Busan·Gimhae", "zh": "釜山·金海", "zh-TW": "釜山·金海", "ja": "釜山・金海", "ru": "Пусан·Кимхэ", "th": "ปูซาน·คิมแฮ", "ar": "بوسان·كيمهاي", "hi": "बुसान·गिमहे", "el": "Πουσάν·Κίμχε", "he": "בוסאן·קימה"}, "TAE": {"ko": "대구", "en": "Daegu", "zh": "大邱", "zh-TW": "大邱", "ja": "大邱", "ru": "Тэгу", "th": "แทกู", "ar": "دايغو", "hi": "देगू", "el": "Τεγκού", "he": "טגו"}, "CJJ": {"ko": "청주", "en": "Cheongju", "zh": "清州", "zh-TW": "清州", "ja": "清州", "ru": "Чхонджу", "th": "ชองจู", "ar": "تشونغجو", "hi": "चेओंगजू", "el": "Τσόνγκτζου", "he": "צ׳ונגג׳ו"}, "MWX": {"ko": "무안", "en": "Muan", "zh": "务安", "zh-TW": "務安", "ja": "務安", "ru": "Муан", "th": "มูอัน", "ar": "موآن", "hi": "मुआन", "el": "Μουάν", "he": "מואן"}, "CJU": {"ko": "제주", "en": "Jeju", "zh": "济州", "zh-TW": "濟州", "ja": "済州", "ru": "Чеджу", "th": "เชจู", "ar": "جيجو", "hi": "जेजू", "el": "Τζέτζου", "he": "ג׳ג׳ו"}, "YNY": {"ko": "양양", "en": "Yangyang", "zh": "襄阳", "zh-TW": "襄陽", "ja": "襄陽", "ru": "Янъян", "th": "ยังยาง", "ar": "يانغيانغ", "hi": "यांगयांग", "el": "Γιανγκγιάνγκ", "he": "יאנגיאנג"}, "KWJ": {"ko": "광주", "en": "Gwangju", "zh": "光州", "zh-TW": "光州", "ja": "光州", "ru": "Кванджу", "th": "ควังจู", "ar": "غوانغجو", "hi": "ग्वांगजू", "el": "Γκβανγκτζού", "he": "גוואנגג׳ו"}, "RSU": {"ko": "여수", "en": "Yeosu", "zh": "丽水", "zh-TW": "麗水", "ja": "麗水", "ru": "Йосу", "th": "ยอซู", "ar": "يوسو", "hi": "येओसू", "el": "Γέοσου", "he": "יוסו"}, "USN": {"ko": "울산", "en": "Ulsan", "zh": "蔚山", "zh-TW": "蔚山", "ja": "蔚山", "ru": "Ульсан", "th": "อุลซาน", "ar": "ألسان", "hi": "उल्सान", "el": "Ούλσαν", "he": "אולסן"}, "KPO": {"ko": "포항경주", "en": "Pohang·Gyeongju", "zh": "浦项·庆州", "zh-TW": "浦項·慶州", "ja": "浦項・慶州", "ru": "Пхохан·Кёнджу", "th": "โพฮัง·คยองจู", "ar": "بوهانغ·كيونغجو", "hi": "पोहांग·ग्योंगजू", "el": "Πόχανγκ·Κιόνγκτζου", "he": "פוהאנג·קיונגג׳ו"}, "HIN": {"ko": "사천", "en": "Sacheon", "zh": "泗川", "zh-TW": "泗川", "ja": "泗川", "ru": "Сачхон", "th": "ซาชอน", "ar": "ساتشون", "hi": "साचिओन", "el": "Σατσόν", "he": "סאצ׳ון"}, "WJU": {"ko": "원주", "en": "Wonju", "zh": "原州", "zh-TW": "原州", "ja": "原州", "ru": "Вонджу", "th": "วอนจู", "ar": "وونجو", "hi": "वोन्जू", "el": "Γουόντζου", "he": "וונג׳ו"}, "ICNP": {"ko": "인천항", "en": "Incheon Port", "zh": "仁川港", "zh-TW": "仁川港", "ja": "仁川港", "ru": "Порт Инчхон", "th": "ท่าเรืออินชอน", "ar": "ميناء إنتشون", "hi": "इंचियोन बंदरगाह", "el": "Λιμάνι Ίντσον", "he": "נמל אינצ׳ון"}, "KUNP": {"ko": "군산항", "en": "Gunsan Port", "zh": "群山港", "zh-TW": "群山港", "ja": "群山港", "ru": "Порт Кунсан", "th": "ท่าเรือคุนซาน", "ar": "ميناء غونسان", "hi": "गुनसान बंदरगाह", "el": "Λιμάνι Κουνσάν", "he": "נמל גונסאן"}, "PUSP": {"ko": "부산항", "en": "Busan Port", "zh": "釜山港", "zh-TW": "釜山港", "ja": "釜山港", "ru": "Порт Пусан", "th": "ท่าเรือปูซาน", "ar": "ميناء بوسان", "hi": "बुसान बंदरगाह", "el": "Λιμάνι Πουσάν", "he": "נמל בוסאן"}};
 var MM_PORT_GRP = { ICN: 'icn', GMP: 'icn', PUS: 'pus', TAE: 'tae', CJJ: 'cjj', MWX: 'mwx', CJU: 'cju' };
 var MM_AB_L = {"depTitle": {"ko": "출발지", "en": "Departure", "zh": "出发地", "zh-TW": "出發地", "ja": "出発地", "ru": "Пункт вылета", "es": "Salida", "vi": "Nơi khởi hành", "th": "ต้นทาง", "id": "Keberangkatan", "fr": "Départ", "ar": "مكان المغادرة", "hi": "प्रस्थान", "el": "Αφετηρία", "he": "מוצא"}, "depSub": {"ko": "지방공항·항구에서 출발하는 상품을 골라 보세요", "en": "Filter by regional airport or port", "zh": "按地方机场·港口筛选", "zh-TW": "依地方機場·港口篩選", "ja": "地方空港・港からの出発で絞り込み", "ru": "Фильтр по региональным аэропортам и портам", "es": "Filtra por aeropuerto o puerto regional", "vi": "Lọc theo sân bay hoặc cảng địa phương", "th": "กรองตามสนามบินหรือท่าเรือท้องถิ่น", "id": "Saring berdasarkan bandara atau pelabuhan daerah", "fr": "Filtrer par aéroport ou port régional", "ar": "التصفية حسب المطار أو الميناء الإقليمي", "hi": "क्षेत्रीय हवाई अड्डे या बंदरगाह से फ़िल्टर करें", "el": "Φίλτρο ανά περιφερειακό αεροδρόμιο ή λιμάνι", "he": "סינון לפי שדה תעופה או נמל אזורי"}, "depAll": {"ko": "전체", "en": "All", "zh": "全部", "zh-TW": "全部", "ja": "すべて", "ru": "Все", "es": "Todo", "vi": "Tất cả", "th": "ทั้งหมด", "id": "Semua", "fr": "Tous", "ar": "الكل", "hi": "सभी", "el": "Όλα", "he": "הכל"}, "grpIcn": {"ko": "인천·김포", "en": "Incheon·Gimpo", "zh": "仁川·金浦", "zh-TW": "仁川·金浦", "ja": "仁川・金浦", "ru": "Инчхон·Кимпо", "es": "Incheon·Gimpo", "vi": "Incheon·Gimpo", "th": "อินชอน·คิมโป", "id": "Incheon·Gimpo", "fr": "Incheon·Gimpo", "ar": "إنتشون·كيمبو", "hi": "इंचियोन·गिम्पो", "el": "Ίντσον·Κίμπο", "he": "אינצ׳ון·קימפו"}, "grpPus": {"ko": "부산·김해", "en": "Busan·Gimhae", "zh": "釜山·金海", "zh-TW": "釜山·金海", "ja": "釜山・金海", "ru": "Пусан·Кимхэ", "es": "Busán·Gimhae", "vi": "Busan·Gimhae", "th": "ปูซาน·คิมแฮ", "id": "Busan·Gimhae", "fr": "Busan·Gimhae", "ar": "بوسان·كيمهاي", "hi": "बुसान·गिमहे", "el": "Πουσάν·Κίμχε", "he": "בוסאן·קימה"}, "grpTae": {"ko": "대구", "en": "Daegu", "zh": "大邱", "zh-TW": "大邱", "ja": "大邱", "ru": "Тэгу", "es": "Daegu", "vi": "Daegu", "th": "แทกู", "id": "Daegu", "fr": "Daegu", "ar": "دايغو", "hi": "देगू", "el": "Τεγκού", "he": "טגו"}, "grpCjj": {"ko": "청주", "en": "Cheongju", "zh": "清州", "zh-TW": "清州", "ja": "清州", "ru": "Чхонджу", "es": "Cheongju", "vi": "Cheongju", "th": "ชองจู", "id": "Cheongju", "fr": "Cheongju", "ar": "تشونغجو", "hi": "चेओंगजू", "el": "Τσόνγκτζου", "he": "צ׳ונגג׳ו"}, "grpMwx": {"ko": "무안", "en": "Muan", "zh": "务安", "zh-TW": "務安", "ja": "務安", "ru": "Муан", "es": "Muan", "vi": "Muan", "th": "มูอัน", "id": "Muan", "fr": "Muan", "ar": "موآن", "hi": "मुआन", "el": "Μουάν", "he": "מואן"}, "grpCju": {"ko": "제주", "en": "Jeju", "zh": "济州", "zh-TW": "濟州", "ja": "済州", "ru": "Чеджу", "es": "Jeju", "vi": "Jeju", "th": "เชจู", "id": "Jeju", "fr": "Jeju", "ar": "جيجو", "hi": "जेजू", "el": "Τζέτζου", "he": "ג׳ג׳ו"}, "grpOther": {"ko": "기타·항구", "en": "Other · ports", "zh": "其他·港口", "zh-TW": "其他·港口", "ja": "その他・港", "ru": "Прочие · порты", "es": "Otros · puertos", "vi": "Khác · cảng", "th": "อื่นๆ·ท่าเรือ", "id": "Lainnya · pelabuhan", "fr": "Autres · ports", "ar": "أخرى · موانئ", "hi": "अन्य · बंदरगाह", "el": "Άλλα · λιμάνια", "he": "אחר · נמלים"}, "abFilter": {"ko": "✈️ 항공 블록(전세기·좌석)", "en": "✈️ Air seat block (charter · seats)", "zh": "✈️ 航空包位（包机·座位）", "zh-TW": "✈️ 航空包位（包機·座位）", "ja": "✈️ 航空座席ブロック（チャーター・座席）", "ru": "✈️ Блок авиамест (чартер · места)", "es": "✈️ Bloque de asientos aéreos (chárter · plazas)", "vi": "✈️ Khối chỗ máy bay (thuê chuyến · ghế)", "th": "✈️ บล็อกที่นั่งเครื่องบิน (เช่าเหมาลำ·ที่นั่ง)", "id": "✈️ Blok kursi pesawat (charter · kursi)", "fr": "✈️ Bloc de sièges aériens (charter · places)", "ar": "✈️ حجز مقاعد الطيران (رحلة عارضة · مقاعد)", "hi": "✈️ एयर सीट ब्लॉक (चार्टर · सीटें)", "el": "✈️ Μπλοκ αεροπορικών θέσεων (ναυλωμένη πτήση · θέσεις)", "he": "✈️ בלוק מושבי טיסה (צ׳ארטר · מושבים)"}, "abTitle": {"ko": "항공 좌석 블록", "en": "Air seat block", "zh": "航空包位", "zh-TW": "航空包位", "ja": "航空座席ブロック", "ru": "Блок авиамест", "es": "Bloque de asientos aéreos", "vi": "Khối chỗ máy bay", "th": "บล็อกที่นั่งเครื่องบิน", "id": "Blok kursi pesawat", "fr": "Bloc de sièges aériens", "ar": "حجز مقاعد الطيران", "hi": "एयर सीट ब्लॉक", "el": "Μπλοκ αεροπορικών θέσεων", "he": "בלוק מושבי טיסה"}, "tCharter": {"ko": "전세기", "en": "Charter", "zh": "包机", "zh-TW": "包機", "ja": "チャーター", "ru": "Чартер", "es": "Chárter", "vi": "Thuê chuyến", "th": "เช่าเหมาลำ", "id": "Charter", "fr": "Charter", "ar": "رحلة عارضة", "hi": "चार्टर", "el": "Ναυλωμένη", "he": "צ׳ארטר"}, "tHard": {"ko": "하드블록", "en": "Hard block", "zh": "买断机位", "zh-TW": "買斷機位", "ja": "ハードブロック", "ru": "Хард-блок", "es": "Bloque fijo", "vi": "Chỗ cứng", "th": "ฮาร์ดบล็อก", "id": "Blok keras", "fr": "Bloc ferme", "ar": "حجز ثابت", "hi": "हार्ड ब्लॉक", "el": "Σκληρό μπλοκ", "he": "בלוק קשיח"}, "tSoft": {"ko": "소프트블럭", "en": "Soft block", "zh": "软切位", "zh-TW": "軟切位", "ja": "ソフトブロック", "ru": "Софт-блок", "es": "Bloque blando", "vi": "Chỗ mềm", "th": "ซอฟต์บล็อก", "id": "Blok lunak", "fr": "Bloc souple", "ar": "حجز مرن", "hi": "सॉफ्ट ब्लॉक", "el": "Εύκαμπτο μπλοκ", "he": "בלוק גמיש"}, "airline": {"ko": "항공사", "en": "Airline", "zh": "航空公司", "zh-TW": "航空公司", "ja": "航空会社", "ru": "Авиакомпания", "es": "Aerolínea", "vi": "Hãng bay", "th": "สายการบิน", "id": "Maskapai", "fr": "Compagnie", "ar": "شركة الطيران", "hi": "एयरलाइन", "el": "Αεροπορική", "he": "חברת תעופה"}, "out": {"ko": "출국", "en": "Outbound", "zh": "去程", "zh-TW": "去程", "ja": "往路", "ru": "Туда", "es": "Ida", "vi": "Lượt đi", "th": "ขาไป", "id": "Berangkat", "fr": "Aller", "ar": "الذهاب", "hi": "जाना", "el": "Μετάβαση", "he": "יציאה"}, "in": {"ko": "귀국", "en": "Return", "zh": "回程", "zh-TW": "回程", "ja": "復路", "ru": "Обратно", "es": "Regreso", "vi": "Lượt về", "th": "ขากลับ", "id": "Pulang", "fr": "Retour", "ar": "العودة", "hi": "वापसी", "el": "Επιστροφή", "he": "חזרה"}, "seats": {"ko": "잔여석", "en": "Seats left", "zh": "剩余座位", "zh-TW": "剩餘座位", "ja": "残席", "ru": "Осталось мест", "es": "Asientos disponibles", "vi": "Ghế còn lại", "th": "ที่นั่งเหลือ", "id": "Kursi tersisa", "fr": "Places restantes", "ar": "المقاعد المتبقية", "hi": "शेष सीटें", "el": "Διαθέσιμες θέσεις", "he": "מושבים נותרו"}, "seatLeft": {"ko": "잔여", "en": "Left", "zh": "余", "zh-TW": "餘", "ja": "残", "ru": "Ост.", "es": "Disp.", "vi": "Còn", "th": "เหลือ", "id": "Sisa", "fr": "Rest.", "ar": "متبقي", "hi": "शेष", "el": "Απομ.", "he": "נותרו"}, "tl": {"ko": "TL (발권·반납 마감일)", "en": "TL (ticketing · return deadline)", "zh": "TL（出票·退还截止日）", "zh-TW": "TL（開票·退還截止日）", "ja": "TL（発券・返却期限）", "ru": "TL (срок выписки · возврата)", "es": "TL (límite de emisión · devolución)", "vi": "TL (hạn xuất vé · hoàn trả)", "th": "TL (กำหนดออกตั๋ว·คืนที่นั่ง)", "id": "TL (batas penerbitan · pengembalian)", "fr": "TL (limite d’émission · retour)", "ar": "TL (آخر موعد الإصدار · الإرجاع)", "hi": "TL (टिकटिंग · वापसी की समय सीमा)", "el": "TL (προθεσμία έκδοσης · επιστροφής)", "he": "TL (מועד הנפקה · החזרה)"}, "tlSoft": {"ko": "소프트블럭 — 반납 TL 안에 확정하지 않으면 좌석이 반납됩니다.", "en": "Soft block — seats are released if not confirmed by the TL (return deadline).", "zh": "软切位 — 未在退还 TL 前确认，座位将被退回。", "zh-TW": "軟切位 — 未在退還 TL 前確認，座位將被退回。", "ja": "ソフトブロック — 返却 TL までに確定しないと座席が返却されます。", "ru": "Софт-блок — места возвращаются, если не подтвердить до TL (срока возврата).", "es": "Bloque blando — las plazas se liberan si no se confirman antes del TL.", "vi": "Chỗ mềm — ghế sẽ bị hoàn trả nếu không xác nhận trước TL.", "th": "ซอฟต์บล็อก — ที่นั่งจะถูกคืนหากไม่ยืนยันภายใน TL", "id": "Blok lunak — kursi dikembalikan jika tidak dikonfirmasi sebelum TL.", "fr": "Bloc souple — les places sont libérées si non confirmées avant le TL.", "ar": "حجز مرن — تُعاد المقاعد إذا لم يتم التأكيد قبل موعد TL.", "hi": "सॉफ्ट ब्लॉक — TL (वापसी समय सीमा) तक पुष्टि न होने पर सीटें छोड़ दी जाती हैं।", "el": "Εύκαμπτο μπλοκ — οι θέσεις επιστρέφονται αν δεν επιβεβαιωθούν έως το TL.", "he": "בלוק גמיש — המושבים מוחזרים אם לא אושרו עד ה-TL."}, "tlHard": {"ko": "하드블록 — 확정 매입 · 반납 조건 별도 확인", "en": "Hard block — purchased firm · return terms confirmed separately", "zh": "买断机位 — 已确定买断 · 退还条件另行确认", "zh-TW": "買斷機位 — 已確定買斷 · 退還條件另行確認", "ja": "ハードブロック — 確定仕入れ・返却条件は別途確認", "ru": "Хард-блок — выкуплено твёрдо · условия возврата уточняются отдельно", "es": "Bloque fijo — compra en firme · condiciones de devolución aparte", "vi": "Chỗ cứng — mua chắc chắn · điều kiện hoàn trả xác nhận riêng", "th": "ฮาร์ดบล็อก — ซื้อขาดแน่นอน · เงื่อนไขคืนยืนยันแยกต่างหาก", "id": "Blok keras — beli pasti · syarat pengembalian dikonfirmasi terpisah", "fr": "Bloc ferme — achat ferme · conditions de retour à confirmer séparément", "ar": "حجز ثابت — شراء مؤكد · شروط الإرجاع تُؤكد بشكل منفصل", "hi": "हार्ड ब्लॉक — निश्चित खरीद · वापसी की शर्तें अलग से पुष्टि", "el": "Σκληρό μπλοκ — αγορά σε σταθερή βάση · όροι επιστροφής κατ’ ιδίαν", "he": "בלוק קשיח — רכישה ודאית · תנאי החזרה יאושרו בנפרד"}, "tlCharter": {"ko": "전세기 블록 — 좌석 소진 시 마감", "en": "Charter block — closed when seats are sold out", "zh": "包机机位 — 座位售罄即止", "zh-TW": "包機機位 — 座位售罄即止", "ja": "チャーター枠 — 座席売り切れ次第締切", "ru": "Чартерный блок — закрывается при продаже всех мест", "es": "Bloque chárter — se cierra al agotarse las plazas", "vi": "Khối thuê chuyến — đóng khi hết ghế", "th": "บล็อกเช่าเหมาลำ — ปิดเมื่อที่นั่งเต็ม", "id": "Blok charter — ditutup saat kursi habis", "fr": "Bloc charter — clôturé dès que les places sont épuisées", "ar": "بلوك الرحلة العارضة — يُغلق عند نفاد المقاعد", "hi": "चार्टर ब्लॉक — सीटें बिकने पर बंद", "el": "Μπλοκ ναυλωμένης πτήσης — κλείνει όταν εξαντληθούν οι θέσεις", "he": "בלוק צ׳ארטר — נסגר כשהמושבים אזלו"}, "consult": {"ko": "상담하기", "en": "Consult", "zh": "咨询", "zh-TW": "諮詢", "ja": "相談する", "ru": "Проконсультироваться", "es": "Consultar", "vi": "Tư vấn", "th": "ปรึกษา", "id": "Konsultasi", "fr": "Consulter", "ar": "استشارة", "hi": "परामर्श करें", "el": "Επικοινωνία", "he": "התייעצות"}, "from": {"ko": "출발", "en": "From", "zh": "出发", "zh-TW": "出發", "ja": "発", "ru": "Из", "es": "Desde", "vi": "Từ", "th": "จาก", "id": "Dari", "fr": "Depuis", "ar": "من", "hi": "से", "el": "Από", "he": "מ-"}};
+/* ✈️ 항공 좌석 블록 4단(달별·기간·특정일·요일) + 패턴·운항기간·인원·정규노선 안내 — 15개 국어 (2026-12-23 3차) */
+var MM_AB_L_ADD = {"mMonth": {"ko": "달별", "en": "Month", "zh": "按月", "zh-TW": "按月", "ja": "月別", "ru": "По месяцам", "es": "Por mes", "vi": "Theo tháng", "th": "รายเดือน", "id": "Per bulan", "fr": "Par mois", "ar": "حسب الشهر", "hi": "माह-वार", "el": "Ανά μήνα", "he": "לפי חודש"}, "mRange": {"ko": "기간", "en": "Period", "zh": "区间", "zh-TW": "區間", "ja": "期間", "ru": "Период", "es": "Periodo", "vi": "Giai đoạn", "th": "ช่วงเวลา", "id": "Periode", "fr": "Période", "ar": "فترة", "hi": "अवधि", "el": "Περίοδος", "he": "תקופה"}, "mDate": {"ko": "특정일", "en": "Date", "zh": "特定日", "zh-TW": "特定日", "ja": "特定日", "ru": "Дата", "es": "Fecha", "vi": "Ngày cụ thể", "th": "วันเจาะจง", "id": "Tanggal", "fr": "Date", "ar": "تاريخ محدد", "hi": "विशेष तिथि", "el": "Ημερομηνία", "he": "תאריך"}, "mWeek": {"ko": "요일", "en": "Weekday", "zh": "星期", "zh-TW": "星期", "ja": "曜日", "ru": "День недели", "es": "Día", "vi": "Thứ", "th": "วัน", "id": "Hari", "fr": "Jour", "ar": "يوم الأسبوع", "hi": "सप्ताह का दिन", "el": "Ημέρα", "he": "יום בשבוע"}, "pattern": {"ko": "패턴", "en": "Pattern", "zh": "行程模式", "zh-TW": "行程模式", "ja": "パターン", "ru": "Шаблон", "es": "Patrón", "vi": "Mẫu chuyến", "th": "รูปแบบ", "id": "Pola", "fr": "Formule", "ar": "النمط", "hi": "पैटर्न", "el": "Πρόγραμμα", "he": "דפוס"}, "opPeriod": {"ko": "운항 기간", "en": "Operating period", "zh": "运营期间", "zh-TW": "營運期間", "ja": "運航期間", "ru": "Период выполнения", "es": "Periodo de operación", "vi": "Thời gian khai thác", "th": "ช่วงเวลาให้บริการ", "id": "Periode operasi", "fr": "Période d’exploitation", "ar": "فترة التشغيل", "hi": "संचालन अवधि", "el": "Περίοδος λειτουργίας", "he": "תקופת הפעלה"}, "pax": {"ko": "인원", "en": "Passengers", "zh": "人数", "zh-TW": "人數", "ja": "人数", "ru": "Пассажиры", "es": "Pasajeros", "vi": "Số khách", "th": "จำนวนผู้โดยสาร", "id": "Jumlah peserta", "fr": "Passagers", "ar": "عدد المسافرين", "hi": "यात्री", "el": "Επιβάτες", "he": "נוסעים"}, "prio": {"ko": "우선순위 — 특정일 > 기간 > 달별 > 요일 > 기본 요금", "en": "Priority: Date > Period > Month > Weekday > Base rate", "zh": "优先级：特定日 > 区间 > 按月 > 星期 > 基础价", "zh-TW": "優先順序：特定日 > 區間 > 按月 > 星期 > 基礎價", "ja": "優先順位：特定日 > 期間 > 月別 > 曜日 > 基本料金", "ru": "Приоритет: дата > период > месяц > день недели > базовая цена", "es": "Prioridad: fecha > periodo > mes > día > tarifa base", "vi": "Ưu tiên: ngày cụ thể > giai đoạn > theo tháng > thứ > giá cơ bản", "th": "ลำดับ: วันเจาะจง > ช่วงเวลา > รายเดือน > วันในสัปดาห์ > ราคาพื้นฐาน", "id": "Urutan: tanggal tertentu > periode > per bulan > hari > tarif dasar", "fr": "Priorité : date > période > mois > jour > tarif de base", "ar": "الأولوية: تاريخ محدد > فترة > حسب الشهر > يوم الأسبوع > السعر الأساسي", "hi": "प्राथमिकता: विशेष तिथि > अवधि > माह > सप्ताह का दिन > मूल दर", "el": "Σειρά: ημερομηνία > περίοδος > μήνας > ημέρα > βασική τιμή", "he": "עדיפות: תאריך > תקופה > חודש > יום בשבוע > מחיר בסיס"}, "regNote": {"ko": "파트너 직접 기입 · 정규노선 외 전세기", "en": "Entered by partner · Charter outside regular routes", "zh": "合作伙伴直接填写 · 非定期航线的包机", "zh-TW": "合作夥伴直接填寫 · 非定期航線的包機", "ja": "パートナーが直接入力 · 定期便以外のチャーター", "ru": "Указано партнёром · Чартер вне регулярных рейсов", "es": "Ingresado por el socio · Chárter fuera de rutas regulares", "vi": "Đối tác tự nhập · Thuê chuyến ngoài tuyến bay thường lệ", "th": "ป้อนโดยพาร์ทเนอร์ · เช่าเหมาลำนอกเส้นทางบินประจำ", "id": "Diisi oleh mitra · Charter di luar rute reguler", "fr": "Saisi par le partenaire · Charter hors lignes régulières", "ar": "يُدخل من الشريك · رحلة عارضة خارج الخطوط المنتظمة", "hi": "पार्टनर द्वारा भरा गया · नियमित मार्गों से अतिरिक्त चार्टर", "el": "Καταχώριση από τον συνεργάτη · Ναυλωμένη πτήση εκτός τακτικών δρομολογίων", "he": "הוזן על ידי השותף · צ׳ארטר מחוץ לקווים סדירים"}, "rules": {"ko": "규칙", "en": "Rules", "zh": "规则", "zh-TW": "規則", "ja": "ルール", "ru": "Правила", "es": "Reglas", "vi": "Quy tắc", "th": "กติกา", "id": "Aturan", "fr": "Règles", "ar": "قواعد", "hi": "नियम", "el": "Κανόνες", "he": "כללים"}};
+(function (t, a) { for (var k in a) t[k] = a[k]; })(MM_AB_L, MM_AB_L_ADD);
+var MM_LANG_LOC = { en: 'en-US', zh: 'zh-CN', 'zh-TW': 'zh-TW', ja: 'ja-JP', ru: 'ru-RU', es: 'es-ES', vi: 'vi-VN', th: 'th-TH', id: 'id-ID', fr: 'fr-FR', ar: 'ar-SA', hi: 'hi-IN', el: 'el-GR', he: 'he-IL' };
+function mmAbPatName(s) { s = String(s || ''); if (!s) return ''; var l = mmCurLang(); if (l === 'ko') return s; var t = (window.MM_I18N_DATA && window.MM_I18N_DATA[s]) || null; if (t && (t[l] || t.en)) return t[l] || t.en; return s; }
+function mmAbPaxTxt(a) {
+  a = a || {}; var mn = a.minPax, mx = a.maxPax; if (mn == null && mx == null) return '';
+  var l = mmCurLang();
+  var u = { ko: '명', ja: '名', zh: '人', 'zh-TW': '人' }[l] || 'pax';
+  if (mn != null && mx != null) return l === 'ko' ? ('최소 ' + mn + u + ' · 최대 ' + mx + u) : (mn + '–' + mx + ' ' + u);
+  if (mn != null) return l === 'ko' ? ('최소 ' + mn + u) : ('≥ ' + mn + ' ' + u);
+  return l === 'ko' ? ('최대 ' + mx + u) : ('≤ ' + mx + ' ' + u);
+}
+function mmAbMonthLabel(ym) {
+  var p = String(ym || '').split('-'), y = Number(p[0]), m = Number(p[1]); if (!y || !m) return String(ym || '');
+  var l = mmCurLang(); if (l === 'ko') return y + '년 ' + m + '월';
+  var loc = MM_LANG_LOC[l] || 'en-US';
+  try { return new Intl.DateTimeFormat(loc, { year: 'numeric', month: 'long' }).format(new Date(Date.UTC(y, m - 1, 1))); } catch (e) { return String(ym || ''); }
+}
+function mmAbTierBadgesHTML(p) {
+  var d = mmDepNorm(p && p.dep), out = [];
+  if (d.date.length) out.push('<span class="ab-tier t-date">' + esc(mmAbL('mDate')) + ' ' + d.date.length + '</span>');
+  if (d.range.length) out.push('<span class="ab-tier t-range">' + esc(mmAbL('mRange')) + ' ' + d.range.length + '</span>');
+  if (d.month.length) out.push('<span class="ab-tier t-month">' + esc(mmAbL('mMonth')) + ' ' + d.month.length + '</span>');
+  if (d.weekday.length) out.push('<span class="ab-tier t-week">' + esc(mmAbL('mWeek')) + ' ' + d.weekday.length + '</span>');
+  if (!out.length) return '';
+  return '<div class="fl-ab-tiers-l">' + out.join('') + '</div><div class="fl-ab-prio">' + esc(mmAbL('prio')) + '</div>';
+}
 function mmCurLang() { return (window.MM_I18N && window.MM_I18N.lang) ? window.MM_I18N.lang() : (typeof lang !== 'undefined' ? lang : 'ko'); }
 function mmAbL(key) { var r = MM_AB_L[key] || {}; var l = mmCurLang(); return r[l] || r.en || r.ko || ''; }
 function mmPortName(code) {
@@ -3483,6 +3528,9 @@ function mmAbMiniHTML(p) {
   if (a.fltOut) fl += esc(a.fltOut) + (a.fltOutTime ? ' ' + esc(a.fltOutTime) : '');
   if (a.fltIn) fl += (fl ? ' / ' : '') + esc(a.fltIn) + (a.fltInTime ? ' ' + esc(a.fltInTime) : '');
   if (fl) bits.push(fl);
+  if (a.pattern) bits.push('🎯 ' + esc(mmAbPatName(a.pattern)));
+  if (a.opStart || a.opEnd) bits.push(esc(a.opStart || '?') + ' ~ ' + esc(a.opEnd || '?'));
+  if (a.minPax != null || a.maxPax != null) bits.push(esc(mmAbPaxTxt(a)));
   if (a.remainSeats != null) bits.push(esc(mmAbL('seatLeft')) + ' ' + esc(a.remainSeats) + (a.totalSeats != null ? ' / ' + esc(a.totalSeats) : ''));
   if (a.tl) bits.push('TL ' + esc(a.tl));
   return '<div class="ab-mini">' + bits.join('<span class="dot">·</span>') + '</div>';
@@ -3497,10 +3545,18 @@ function mmAbBlockHTML(p) {
   var tlTxt = a.tl ? (esc(a.tl) + (a.tlNote ? ' · ' + esc(a.tlNote) : '')) : '—';
   var seats = (a.totalSeats != null || a.remainSeats != null)
     ? ('<b>' + (a.remainSeats != null ? esc(a.remainSeats) : '?') + '</b>' + (a.totalSeats != null ? ' / ' + esc(a.totalSeats) : '')) : '';
+  var opTxt = (a.opStart || a.opEnd) ? (esc(a.opStart || '?') + ' ~ ' + esc(a.opEnd || '?')) : '';
+  var patTxt = a.pattern ? esc(mmAbPatName(a.pattern)) : '';
+  var paxTxt = (a.minPax != null || a.maxPax != null) ? esc(mmAbPaxTxt(a)) : '';
+  var tiers = mmAbTierBadgesHTML(p);
   return '<div class="mdt-ab mdt-ab-' + esc(a.type) + '">' +
     '<div class="mdt-ab-h"><span class="mdt-ab-b ab-' + esc(a.type) + '">' + esc(mmAbTypeLab(a.type)) + '</span><b>' + esc(mmAbL('abTitle')) + '</b></div>' +
     '<div class="mdt-ab-route"><b>' + esc(dep) + '</b><span aria-hidden="true">→</span><b>' + esc(arr) + '</b></div>' +
+    (tiers ? '<div class="fl-ab-tiers">' + tiers + '</div>' : '') +
     '<dl class="mdt-ab-list">' +
+      (patTxt ? row(mmAbL('pattern'), patTxt) : '') +
+      (opTxt ? row(mmAbL('opPeriod'), opTxt) : '') +
+      (paxTxt ? row(mmAbL('pax'), paxTxt) : '') +
       row(mmAbL('airline'), esc(a.airline || '—')) +
       row(mmAbL('out'), (a.fltOut ? '<b>' + esc(a.fltOut) + '</b>' + (a.fltOutTime ? ' · ' + esc(a.fltOutTime) : '') : '—')) +
       row(mmAbL('in'), (a.fltIn ? '<b>' + esc(a.fltIn) + '</b>' + (a.fltInTime ? ' · ' + esc(a.fltInTime) : '') : '—')) +
@@ -3508,6 +3564,7 @@ function mmAbBlockHTML(p) {
       row(mmAbL('tl'), tlTxt) +
     '</dl>' +
     '<div class="mdt-ab-note">' + esc(typeNote) + '</div>' +
+    (((a.type === 'hard' || a.type === 'soft') ? a.type : 'charter') === 'charter' ? '<div class="mdt-ab-regnote">' + esc(mmAbL('regNote')) + '</div>' : '') +
     '</div>';
 }
 function renderDepChips() {
@@ -3592,19 +3649,29 @@ function flAbCardHTML(p) {
   var cta = sld
     ? '<button type="button" class="fl-ab-cta is-wait" data-act="consult" data-code="' + esc(p.code) + '">' + esc(mmSoldLabel('wait')) + '</button>'
     : '<button type="button" class="fl-ab-cta" data-act="consult" data-code="' + esc(p.code) + '">' + esc(mmAbL('consult')) + '</button>';
+  var tiers = mmAbTierBadgesHTML(p);
+  var patTxt = a.pattern ? mmAbPatName(a.pattern) : '';
+  var opTxt = (a.opStart || a.opEnd) ? (esc(a.opStart || '?') + ' ~ ' + esc(a.opEnd || '?')) : '';
+  var paxTxt = (a.minPax != null || a.maxPax != null) ? mmAbPaxTxt(a) : '';
   return '<article class="fl-ab-card ab-' + esc(type) + (sld ? ' is-soldout' : '') + '" data-code="' + esc(p.code) + '">' +
     '<div class="fl-ab-ch"><span class="fl-ab-badge ab-' + esc(type) + '">' + esc(mmAbTypeLab(type)) + '</span>' +
       (sld ? '<span class="fl-ab-sold">' + esc(mmSoldLabel('sold')) + '</span>' : '') +
       '<span class="fl-ab-code">' + esc(p.code || '') + '</span></div>' +
     '<div class="fl-ab-route"><b>' + esc(dep) + '</b><span class="arr" aria-hidden="true">→</span><b>' + esc(arr) + '</b></div>' +
+    (tiers ? '<div class="fl-ab-tiers">' + tiers + '</div>' : '') +
+    (patTxt ? '<div class="fl-ab-pat">🎯 ' + esc(mmAbL('pattern')) + ' <b>' + esc(patTxt) + '</b></div>' : '') +
     (nm ? '<div class="fl-ab-nm">' + esc(nm) + '</div>' : '') +
     '<dl class="fl-ab-grid">' +
       '<div><dt>' + esc(mmAbL('airline')) + '</dt><dd>' + esc(a.airline || '—') + '</dd></div>' +
       '<div><dt>' + esc(mmAbL('out')) + '</dt><dd>' + flOut + '</dd></div>' +
       '<div><dt>' + esc(mmAbL('in')) + '</dt><dd>' + flIn + '</dd></div>' +
+      (patTxt ? '<div><dt>' + esc(mmAbL('pattern')) + '</dt><dd>' + esc(patTxt) + '</dd></div>' : '') +
+      (opTxt ? '<div><dt>' + esc(mmAbL('opPeriod')) + '</dt><dd>' + opTxt + '</dd></div>' : '') +
+      (paxTxt ? '<div><dt>' + esc(mmAbL('pax')) + '</dt><dd>' + esc(paxTxt) + '</dd></div>' : '') +
       '<div><dt>' + esc(mmAbL('seats')) + '</dt><dd>' + seats + '</dd></div>' +
       '<div class="wide"><dt>' + esc(mmAbL('tl')) + '</dt><dd>' + tlTxt + '</dd></div>' +
     '</dl>' +
+    (type === 'charter' ? '<div class="fl-ab-regnote">' + esc(mmAbL('regNote')) + '</div>' : '') +
     '<div class="fl-ab-foot"><div class="fl-ab-price">' + price + '</div>' + cta + '</div>' +
     '</article>';
 }
@@ -3686,7 +3753,11 @@ function loadProducts() {
             fltIn: pmeta.flt_in || '', fltInTime: pmeta.flt_in_time || '',
             totalSeats: (pmeta.total_seats != null && pmeta.total_seats !== '') ? Number(pmeta.total_seats) : null,
             remainSeats: (pmeta.remain_seats != null && pmeta.remain_seats !== '') ? Number(pmeta.remain_seats) : null,
-            tl: pmeta.tl || '', tlNote: pmeta.tl_note || ''
+            tl: pmeta.tl || '', tlNote: pmeta.tl_note || '',
+            pattern: pmeta.pattern || '',
+            opStart: pmeta.op_start || '', opEnd: pmeta.op_end || '',
+            minPax: (pmeta.min_pax != null && pmeta.min_pax !== '') ? Number(pmeta.min_pax) : null,
+            maxPax: (pmeta.max_pax != null && pmeta.max_pax !== '') ? Number(pmeta.max_pax) : null
           } : null,
           _db: true
         }));

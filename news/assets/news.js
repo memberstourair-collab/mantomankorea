@@ -118,10 +118,10 @@
     tickerTag: { ko: '현장', en: 'FIELD', ja: '現場', zh: '现场' },
     tickerNew: { ko: '오늘', en: 'TODAY', ja: '今日', zh: '今日' },
     tickerText: {
-      ko: '멤버스투어 준비 · 말레이시아 정부 지원으로 떠나는 쿠칭 팸투어 — 2027년 2월 22~27일 4박 6일 · 골프 3회 54홀 … 해구 에어텔 599,000원~ · 무이산 전세기 889,000원~ · 구이저우 9H 직항',
-      en: 'MEMBERS Tour readies a Kuching FAM tour backed by Malaysia’s government — 22–27 February 2027, six days, three rounds of golf … Haikou air-tel from KRW 599,000 · Wuyishan charter from KRW 889,000 · Guizhou on 9H nonstop',
-      ja: 'メンバースツアーが準備するマレーシア政府支援のクチン・ファムツアー——2027年2月22～27日、4泊6日・ゴルフ3回（54ホール） … 海口エアテル59.9万ウォン～・武夷山チャーター88.9万ウォン～・貴州9H直行',
-      zh: 'MEMBERS Tour筹备马来西亚政府支持的古晋考察团——2027年2月22日至27日，6天4晚·3场高尔夫（54洞）……海口机+酒59.9万韩元起、武夷山包机88.9万韩元起、贵州9H直航'
+      ko: '2027 코리아그랜드세일 개막 — K-미식 130곳·지역 체험·한국행 항공 최대 97% … 한일 하늘길 3,000만 명 눈앞, 대한항공·LCC 일본 지방 소도시 직항 확대',
+      en: 'Korea Grand Sale 2027 opens — 130 K-Tasting restaurants, regional experiences, flights to Korea up to 97% off … Korea–Japan skies near 30 million as Korean Air and LCCs widen Japan regional routes',
+      ja: 'コリアグランドセール2027開幕——K-ミシク130店・地域体験・韓国行き航空券最大97%オフ … 日韓の空路3000万人目前、大韓航空・LCCが日本の地方都市直行便を拡大',
+      zh: '2027韩国购物节开幕——K-美食130家餐厅、地方体验、飞韩机票最高97%优惠……韩日航线逼近3000万人次，大韩航空与廉航扩大日本地方城市直航'
     }
   };
 

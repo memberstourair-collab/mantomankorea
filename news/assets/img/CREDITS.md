@@ -62,3 +62,7 @@ SL 글로벌 매거진(SL Global Magazine) 프로토타입의 사진은 위키�
 
 - robot_beijing.jpg — Commons `Humanoid Robot.webp` (https://commons.wikimedia.org/wiki/File:Humanoid_Robot.webp) 를 880px 16:9 로 잘라 저장
 - robot_mutianyu.jpg — Commons `The Mutianyu section of the Great Wall of China.jpg` (https://commons.wikimedia.org/wiki/File:The_Mutianyu_section_of_the_Great_Wall_of_China.jpg) 를 880px 16:9 로 잘라 저장
+
+## 2026-12-25 — 12/25 여행뉴스 2편 사진 재사용
+
+- 새 기사 2편은 새 사진을 추가하지 않고 기존 사진을 재사용했습니다 — gwangjang.jpg · myeongdong.jpg (코리아그랜드세일 2027) / hiroshima.jpg · kumamoto.jpg (한일 하늘길·일본 지방 노선)

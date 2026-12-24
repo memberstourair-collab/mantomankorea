@@ -6,7 +6,7 @@
   https://mantomankorea.com/rights.html
 */
 /* 맨투맨코리아 PWA 서비스워커 — 셸은 캐시, HTML은 네트워크 우선 */
-var CACHE = 'mantoman-v142';   /* 2026-12-25 v142 — 🔐 네이버 소셜 로그인 custom:naver 연결 (mta-auth.js?v=20261225a · Supabase Custom Provider) */
+var CACHE = 'mantoman-v143';   /* 2026-12-25 v143 — 📰 SL 글로벌 매거진 12/25 여행뉴스 2편 (articles.js?v=20261225b · news.js?v=20261225c) */
 var SHELL = [
   './', './index.html', './zh.html', './lock-gate.js', './manifest.json',
   './images/logo-mark.png', './images/mantoman-logo.png', './images/logo-mark-96.png',

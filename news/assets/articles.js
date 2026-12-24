@@ -1,6 +1,202 @@
 /* SL Global Magazine — sample articles (창간 준비호 샘플 콘텐츠) */
 window.HLT_ARTICLES = [
  {
+  "id": "korea-grand-sale-2027-ktasting",
+  "cat": "korea",
+  "featured": "hero",
+  "date": "2026-12-25T08:10:00+09:00",
+  "read": 8,
+  "byline": {
+   "ko": "취재·글 SL 글로벌 매거진 서울 취재팀 / 사진 자료사진",
+   "en": "Reporting by SL Global Magazine Seoul desk / Photos: file",
+   "ja": "取材・文 SL グローバルマガジンソウル取材班／写真＝資料",
+   "zh": "采访·文 SL 环球杂志首尔采访组／照片＝资料"
+  },
+  "place": {
+   "ko": "서울 명동·전국",
+   "en": "Myeongdong, Seoul & nationwide",
+   "ja": "ソウル・明洞・全国",
+   "zh": "首尔明洞·全国"
+  },
+  "title": {
+   "ko": "Come Get Your Own K — 코리아그랜드세일 2027 개막, K-미식 130곳·지역 체험·항공 최대 97%",
+   "en": "Come Get Your Own K: Korea Grand Sale 2027 opens with 130 K-Tasting restaurants, regional experiences and flights up to 97% off",
+   "ja": "「Come Get Your Own K」コリアグランドセール2027開幕——K-ミシク130店・地域体験・韓国行き航空券最大97%オフ",
+   "zh": "“Come Get Your Own K”——2027韩国购物节开幕：K-美食130家餐厅、地方体验、飞韩机票最高97%优惠"
+  },
+  "dek": {
+   "ko": "문화체육관광부와 한국방문의해위원회가 12월 23일 서울 명동 커뮤니티하우스 마실에서 개막 행사를 열고 2027년 2월 13일까지 53일간 '2027 코리아그랜드세일'을 연다. 슬로건은 'Come Get Your Own K'. 항공·호텔·쇼핑·미식·체험 등 약 1,800개사가 참여해 할인 쿠폰 약 35만 장을 풀고, 국내 항공사 8곳이 한국행 221개 노선에서 최대 97%, 호텔이 최대 34% 할인한다. K-미식으로는 대전 빵집 순례 버스·부산 씨앗호떡 만들기·명인과의 김장·뮤지엄김치간·전통 장 체험이 준비됐고, 네이버 지도 '100원딜'과 캐치테이블 글로벌 'Taste Korea This Winter'(10개 지역 약 130개 식당)가 지역 미식을 이어 준다.",
+   "en": "The Ministry of Culture, Sports and Tourism and the Visit Korea Committee opened Korea Grand Sale 2027 with a ceremony at Community House Masil in Myeong-dong, Seoul, on 23 December; the festival runs for 53 days until 13 February 2027 under the slogan “Come Get Your Own K”. About 1,800 companies in airlines, hotels, shopping, dining and experiences are releasing some 350,000 discount coupons. Eight Korean airlines cut fares by up to 97 per cent on 221 inbound routes and hotels offer up to 34 per cent off. K-Tasting brings a Daejeon bakery pilgrimage bus, a Busan seed hotteok class, kimchi-making with a master, Museum Kimchikan and traditional jang experiences, alongside Naver Map's “KRW 100 Deal” and CATCHTABLE Global's “Taste Korea This Winter” (about 130 restaurants in 10 regions).",
+   "ja": "文化体育観光部と韓国訪問の年委員会は23日、ソウル・明洞のコミュニティハウス・マシルで開幕行事を開き、来年2月13日まで53日間の「2027コリアグランドセール」を始めた。スローガンは「Come Get Your Own K」。航空・ホテル・ショッピング・ミシク・体験など約1800社が参加し、割引券約35万枚を配る。韓国の航空会社8社が韓国行き221路線で最大97%、ホテルが最大34%割引する。K-ミシクでは大田のパン屋巡礼バス、釜山の種ホットク作り、名人とのキムジャン、キムチ博物館（Museum Kimchikan）、伝統的な醬づくり体験が用意され、ネイバーマップの「KRW 100 Deal」とキャッチテーブルグローバルの「Taste Korea This Winter」（10地域・約130店）が地域の食を支える。",
+   "zh": "韩国文化体育观光部与韩国访问年委员会23日在首尔明洞Community House Masil举行开幕式，启动为期53天、至2027年2月13日的“2027韩国购物节”，口号为“Come Get Your Own K”。航空、酒店、购物、美食、体验等约1800家企业参与，发放约35万张优惠券。8家韩国航空公司在221条飞韩航线上最高优惠97%，酒店最高优惠34%。K-美食推出大田面包店巡礼巴士、釜山瓜子糖饼制作课、与名人一起腌泡菜、辛奇博物馆（Museum Kimchikan）及传统酱体验；Naver地图“KRW 100 Deal”与CATCHTABLE Global“Taste Korea This Winter”（10个地区约130家餐厅）共同带动地方美食。"
+  },
+  "img": {
+   "src": "assets/img/gwangjang.jpg",
+   "cap": {
+    "ko": "서울 광장시장의 먹거리. 2027 코리아그랜드세일은 'K-미식(K-Tasting)'을 올해의 중심 테마로 내걸고 대전 빵집 순례 버스, 부산 씨앗호떡 만들기, 명인과의 김장 체험 등을 운영한다. (자료사진)",
+    "en": "Food stalls at Gwangjang Market in Seoul. Korea Grand Sale 2027 puts K-Tasting at the centre of this year's programme, with a Daejeon bakery pilgrimage bus, a Busan seed hotteok class and kimchi-making with a master. (File photo)",
+    "ja": "ソウル・広蔵市場の食べ物。2027コリアグランドセールは「K-ミシク（K-Tasting）」を今年の中心テーマに掲げ、大田のパン屋巡礼バス、釜山の種ホットク作り、名人とのキムジャン体験などを実施する。（資料写真）",
+    "zh": "首尔广藏市场的美食。2027韩国购物节将“K-美食（K-Tasting）”作为今年的核心主题，推出大田面包店巡礼巴士、釜山瓜子糖饼制作课、与名人一起腌泡菜等体验。（资料照片）"
+   }
+  },
+  "inline": {
+   "src": "assets/img/myeongdong.jpg",
+   "cap": {
+    "ko": "서울 명동 거리. 코리아그랜드세일 웰컴센터는 올해 명동뿐 아니라 다른 지역으로도 확대된다. 이동형 팝업은 지난해 3곳에서 올해 5개 지역 거점으로 늘어난다. (자료사진)",
+    "en": "Myeongdong in Seoul. Korea Grand Sale welcome centres are expanding beyond Myeong-dong to other regions this year, and the mobile pop-up visits five regional hubs, up from three last year. (File photo)",
+    "ja": "ソウル・明洞の街。コリアグランドセールのウェルカムセンターは今年、明洞だけでなく他の地域にも広がる。移動型ポップアップは前年の3か所から5か所の地域拠点に増える。（資料写真）",
+    "zh": "首尔明洞街头。韩国购物节的欢迎中心今年从明洞扩展到其他地区，移动快闪店也从去年的3处增至5个地方据点。（资料照片）"
+   }
+  },
+  "body": {
+   "ko": [
+    "문화체육관광부와 한국방문의해위원회가 연 외국인 관광객 대상 쇼핑·문화·관광 축제 '2027 코리아그랜드세일'이 12월 23일 서울 명동 커뮤니티하우스 마실에서 열린 개막 행사를 시작으로 53일간의 일정에 들어갔다. 행사는 2027년 2월 13일까지 이어진다. 2011년 시작된 이 축제의 올해 슬로건은 'Come Get Your Own K'로, 저마다 다른 취향으로 '나만의 한국'을 찾아가라는 뜻을 담았다. 항공·호텔·쇼핑·미식·체험 등 약 1,800개사가 참여해 할인 쿠폰 약 35만 장을 푼다.",
+    "항공과 숙박 혜택이 눈길을 끈다. 국내 항공사 8곳(대한항공·에어서울 등)이 해외에서 한국으로 들어오는 221개 노선에서 항공권·부가서비스 요금을 최대 97% 깎는다. 호텔은 객실 요금을 최대 34% 할인하고 레이트 체크아웃과 선물을 함께 내놓는다.",
+    "올해의 중심에는 'K-미식(K-Tasting)'이 있다. 대전에서는 빵집 순례 버스를 타고 지역 빵집을 돌고, 부산에서는 씨앗호떡 만들기 수업을 듣는다. 명인과 함께 김장을 담그고 뮤지엄김치간(김치박물관)을 찾는 프로그램, 참기름·간장·된장처럼 오랜 시간 정성으로 만드는 전통 양념과 장을 체험하는 프로그램도 마련됐다.",
+    "지역으로 넓히는 것도 올해의 특징이다. 웰컴센터가 서울 명동을 넘어 다른 지역에도 설치돼 축제의 주요 혜택과 참여 기업 정보를 안내하고 현장 이벤트를 연다. 전국 관광 거점을 돌며 지역 명소를 소개하고 인근 상권과 함께 현장 행사를 여는 이동형 팝업은 지난해 3곳에서 올해 5개 지역 거점으로 늘어난다.",
+    "지역 미식은 플랫폼 제휴로 이어진다. 네이버 지도는 'KRW 100 Deal' 행사로 한식 요리 강습·양조장 투어 등 지역 체험을 최대 99% 할인하고, 약 150개 지역 식당에서 쓸 수 있는 할인 쿠폰 최대 5,000장을 나눈다. 캐치테이블 글로벌은 외국인 전용 프로모션 'Taste Korea This Winter'로 서울·부산·제주 등 전국 10개 지역 약 130개 식당에서 대표 메뉴와 음료 제공 등 특별 혜택을 내놓는다.",
+    "실용 정보: 행사는 2026년 12월 23일부터 2027년 2월 13일까지 53일간이다. 참여 기업과 할인 내용은 공식 홈페이지(en.koreagrandsale.co.kr)와 웰컴센터에서 확인할 수 있고, 매장·노선마다 조건이 다르므로 결제 전에 확인하는 것이 좋다. K-미식·지역 체험과 서울 명동 일정은 Korea Pass에서 이어 볼 수 있다."
+   ],
+   "en": [
+    "Korea Grand Sale 2027, the shopping, culture and tourism festival for international visitors run by the Ministry of Culture, Sports and Tourism and the Visit Korea Committee, began its 53-day run with an opening ceremony at Community House Masil in Myeong-dong, Seoul, on 23 December. The festival continues until 13 February 2027. First held in 2011, this year's edition carries the slogan “Come Get Your Own K”, inviting visitors to discover their own version of Korea. About 1,800 companies in airlines, hotels, shopping, dining and experiences are taking part and putting out some 350,000 discount coupons.",
+    "Flights and lodging are the headline offers. Eight Korean airlines, including Korean Air and Air Seoul, are cutting fares and add-on fees by up to 97 per cent on 221 routes into Korea. Hotels are taking up to 34 per cent off room rates and adding late checkout and complimentary gifts.",
+    "At the centre of this year's programme is K-Tasting. In Daejeon, a bakery pilgrimage bus tours local bakeries; in Busan, visitors take a seed hotteok cooking class. There are programmes to make kimchi (gimjang) with a master, visit Museum Kimchikan (the kimchi museum), and try traditional seasonings and jang such as sesame oil, soy sauce and doenjang, made slowly over time.",
+    "Spreading the benefits beyond Seoul is another feature this year. Welcome centres are being set up in other regions in addition to Myeong-dong, Seoul, to explain the festival's key benefits and participating companies and to host interactive events. The mobile pop-up, which tours tourist hubs nationwide to introduce local attractions and holds on-site events with nearby businesses, is visiting five regional hubs, up from three last year.",
+    "Regional food is carried further by platform partnerships. On Naver Map, the “KRW 100 Deal” cuts Korean cooking classes, brewery tours and other local experiences by up to 99 per cent and distributes up to 5,000 discount coupons for use at about 150 local restaurants. CATCHTABLE Global is running “Taste Korea This Winter”, a promotion for international visitors, with about 130 restaurants in 10 regions including Seoul, Busan and Jeju offering special benefits such as complimentary main dishes and drinks.",
+    "Practical notes: the festival runs for 53 days from 23 December 2026 to 13 February 2027. Participating companies and discount details are listed on the official website (en.koreagrandsale.co.kr) and at welcome centres, and conditions differ by store and route, so check before paying. K-Tasting programmes, regional experiences and Myeongdong itineraries are on Korea Pass."
+   ],
+   "ja": [
+    "文化体育観光部と韓国訪問の年委員会が開く外国人観光客向けのショッピング・文化・観光フェスティバル「2027コリアグランドセール」が、12月23日にソウル・明洞のコミュニティハウス・マシルで開かれた開幕行事を皮切りに、53日間の日程に入った。会期は2027年2月13日まで。2011年に始まったこの祭りの今年のスローガンは「Come Get Your Own K」で、それぞれの好みで「自分だけの韓国」を見つけてほしいという思いが込められている。航空・ホテル・ショッピング・ミシク・体験など約1800社が参加し、割引券約35万枚を配る。",
+    "航空と宿泊の特典が目を引く。韓国の航空会社8社（大韓航空・エアソウルなど）が、海外から韓国へ向かう221路線で航空券や付帯サービスの料金を最大97%引き下げる。ホテルは客室料金を最大34%割引し、レイトチェックアウトとプレゼントを添える。",
+    "今年の中心にあるのは「K-ミシク（K-Tasting）」。大田ではパン屋巡礼バスで地元のパン屋を回り、釜山では種ホットク作りの教室に参加する。名人と一緒にキムジャン（キムチ漬け）を仕込み、キムチ博物館「Museum Kimchikan」を訪ねるプログラムや、ごま油・醤油・テンジャンなど手間をかけて作る伝統的な調味料・醬を体験するプログラムも用意された。",
+    "地域へ広げる工夫も今年の特徴だ。ウェルカムセンターはソウルの明洞に加えて他の地域にも設けられ、祭りの主な特典や参加企業の情報を案内し、会場イベントを開く。全国の観光拠点を巡って地域の見どころを紹介し、近くの商店街とともに現地イベントを行う移動型ポップアップは、前年の3か所から今年は5か所の地域拠点に増える。",
+    "地域の食はプラットフォームとの連携にもつながる。ネイバーマップは「KRW 100 Deal」で、韓国料理教室や醸造所ツアーなどの地域体験を最大99%割引し、約150店の地域飲食店で使える割引券を最大5000枚配る。キャッチテーブルグローバルは外国人向け企画「Taste Korea This Winter」で、ソウル・釜山・済州など全国10地域の約130店が、看板メニューや飲み物の提供などの特別な特典を用意する。",
+    "実用情報：イベントは2026年12月23日から2027年2月13日まで53日間。参加企業と割引内容は公式ホームページ（en.koreagrandsale.co.kr）とウェルカムセンターで確認でき、店舗や路線ごとに条件が異なるので支払い前に確かめたい。K-ミシク・地域体験とソウル・明洞の日程はKorea Passで続けて見られる。"
+   ],
+   "zh": [
+    "由韩国文化体育观光部与韩国访问年委员会主办的面向外国游客的购物文化旅游节“2027韩国购物节”，12月23日在首尔明洞Community House Masil举行开幕式，开启为期53天的会期，活动将持续至2027年2月13日。该活动始于2011年，今年口号为“Come Get Your Own K”，寓意让游客按自己的喜好发现“属于自己的韩国”。航空、酒店、购物、美食、体验等约1800家企业参与，发放约35万张优惠券。",
+    "航空与住宿优惠尤为突出。8家韩国航空公司（包括大韩航空、首尔航空等）在221条飞往韩国的航线上将机票及附加服务价格最高下调97%；酒店客房最高优惠34%，并附赠延迟退房和礼品。",
+    "今年的核心是“K-美食（K-Tasting）”。在大田可乘坐面包店巡礼巴士走访当地面包店，在釜山可参加瓜子糖饼制作课；还有与名人一起腌制泡菜、参观辛奇博物馆（Museum Kimchikan），以及体验香油、酱油、大酱等传统调味料与酱类的项目。",
+    "向地方扩展也是今年的一大特点。欢迎中心除首尔明洞外还将在其他地区设立，介绍活动主要优惠与参与企业信息并举办现场互动活动。巡回全国旅游据点、介绍地方景点并与周边商圈共同举办现场活动的移动快闪店，将从去年的3处增至5个地方据点。",
+    "地方美食还通过平台合作进一步延伸。Naver地图推出“KRW 100 Deal”，韩国料理课程、酿酒厂参观等地方体验最高优惠99%，并发放最多5000张可在约150家地方餐厅使用的优惠券。CATCHTABLE Global面向外国游客推出“Taste Korea This Winter”，首尔、釜山、济州等全国10个地区的约130家餐厅提供招牌菜、饮品等特别优惠。",
+    "实用信息：活动从2026年12月23日至2027年2月13日，为期53天。参与企业及优惠内容可在官方网站（en.koreagrandsale.co.kr）和欢迎中心查询；各门店、航线的条件不同，付款前请先确认。K-美食、地方体验与首尔明洞行程可在Korea Pass继续查看。"
+   ]
+  },
+  "pass": {
+   "city": {
+    "ko": "서울 명동·전국",
+    "en": "Myeongdong, Seoul & nationwide",
+    "ja": "ソウル・明洞・全国",
+    "zh": "首尔明洞·全国"
+   },
+   "kind": "korea",
+   "note": {
+    "ko": "코리아그랜드세일 2027의 K-미식·지역 체험과 서울 명동 웰컴센터 일정은 Korea Pass에서 확인하세요.",
+    "en": "Find Korea Grand Sale 2027's K-Tasting programmes, regional experiences and Myeongdong welcome centre details on Korea Pass.",
+    "ja": "コリアグランドセール2027のK-ミシク・地域体験とソウル・明洞ウェルカムセンターの情報はKorea Passで。",
+    "zh": "2027韩国购物节的K-美食、地方体验与首尔明洞欢迎中心信息，请在Korea Pass查看。"
+   }
+  }
+ },
+ {
+  "id": "korea-japan-30m-regional-routes",
+  "cat": "industry",
+  "featured": "top",
+  "date": "2026-12-25T07:35:00+09:00",
+  "read": 8,
+  "byline": {
+   "ko": "취재·글 SL 글로벌 매거진 항공·동북아 취재팀 / 사진 자료사진",
+   "en": "Reporting by SL Global Magazine Aviation & Northeast Asia desk / Photos: file",
+   "ja": "取材・文 SL グローバルマガジン航空・北東アジア取材班／写真＝資料",
+   "zh": "采访·文 SL 环球杂志航空·东北亚采访组／照片＝资料"
+  },
+  "place": {
+   "ko": "일본 히로시마·기타큐슈·센다이",
+   "en": "Hiroshima, Kitakyushu & Sendai, Japan",
+   "ja": "日本・広島・北九州・仙台",
+   "zh": "日本广岛·北九州·仙台"
+  },
+  "title": {
+   "ko": "한일 하늘길 3,000만 명 눈앞 — 대한항공·LCC, 일본 지방 소도시 직항 확대",
+   "en": "Korea–Japan skies near 30 million — Korean Air and LCCs widen direct flights to Japan's regional cities",
+   "ja": "日韓の空路3000万人目前——大韓航空・LCCが日本の地方都市への直行便を拡大",
+   "zh": "韩日航线逼近3000万人次——大韩航空与廉航扩大日本地方城市直航"
+  },
+  "dek": {
+   "ko": "국토교통부 항공정보포털시스템 집계로 올해 1~11월 한일 항공 노선 여객은 2,975만 9,456명으로 지난해 같은 기간보다 20.5% 늘어 전체 국제선의 31.5%를 차지했다. 2025년 연간 실적(2,731만 7,917명)을 이미 넘어선 수치로, 12월 성수기까지 더하면 사상 첫 연간 3,000만 명 돌파가 유력하다. 일본정부관광국(JNTO)에 따르면 1~11월 일본을 찾은 한국인은 1,026만 6,200명으로 처음 연간 1,000만 명을 넘었다. 대한항공은 인천~히로시마를 새로 띄우고 기타큐슈 직항을 예고했으며, 트리니티항공·에어서울·제주항공·에어로케이도 일본 지방 노선을 잇달아 넓힌다.",
+   "en": "Passengers on Korea–Japan routes reached 29,759,456 in January–November 2026, up 20.5 per cent on the same period last year and 31.5 per cent of all international traffic, according to the Ministry of Land, Infrastructure and Transport's air information portal. That already exceeds the full-year 2025 total of 27,317,917, and with the December holiday season still to come, the first annual tally above 30 million looks likely. JNTO data show 10,266,200 Korean visitors to Japan in January–November, the first time the annual figure has passed 10 million. Korean Air has launched Incheon–Hiroshima and plans Incheon–Kitakyushu, while Trinity Airways, Air Seoul, Jeju Air and Aero K are also widening Japan regional routes.",
+   "ja": "国土交通部航空情報ポータルシステムの集計によると、今年1～11月の日韓航空路線の旅客は2975万9456人で、前年同期比20.5%増え、国際線全体の31.5%を占めた。2025年通年の実績（2731万7917人）をすでに上回り、12月の繁忙期を加えれば年間で初の3000万人突破が有力だ。日本政府観光局（JNTO）によると、1～11月に日本を訪れた韓国人は1026万6200人で、初めて年間1000万人を超えた。大韓航空は仁川～広島を新たに就航させ北九州直行便を予告し、トリニティ航空・エアソウル・チェジュ航空・エアロKも日本の地方路線を相次いで広げる。",
+   "zh": "据韩国国土交通部航空信息门户系统统计，今年1至11月韩日航线旅客达2975.9456万人次，同比增长20.5%，占全部国际航线的31.5%。这一数字已超过2025年全年2731.7917万人次的纪录；加上12月旺季，全年首次突破3000万人次几成定局。日本政府观光局（JNTO）数据显示，1至11月访日韩国游客达1026.62万人次，史上首次年间突破1000万。大韩航空新开仁川—广岛航线并预告北九州直航，Trinity航空、首尔航空、济州航空、Aero K也在接连扩大日本地方航线。"
+  },
+  "img": {
+   "src": "assets/img/hiroshima.jpg",
+   "cap": {
+    "ko": "일본 히로시마 평화기념공원의 원폭 돔. 대한항공은 12월 23일부터 인천~히로시마 노선을 매일 운항한다. (자료사진)",
+    "en": "The Atomic Bomb Dome in Hiroshima Peace Memorial Park. Korean Air began daily Incheon–Hiroshima flights on 23 December. (File photo)",
+    "ja": "広島平和記念公園の原爆ドーム。大韓航空は12月23日から仁川～広島線を毎日運航する。（資料写真）",
+    "zh": "日本广岛和平纪念公园的原爆圆顶。大韩航空自12月23日起每天执飞仁川—广岛航线。（资料照片）"
+   }
+  },
+  "inline": {
+   "src": "assets/img/kumamoto.jpg",
+   "cap": {
+    "ko": "구마모토공항. 기타큐슈 노선이 더해지면 대한항공이 연결하는 규슈 지역 도시는 후쿠오카·구마모토·나가사키·가고시마·오이타·기타큐슈 6곳으로 늘어난다. (자료사진)",
+    "en": "Kumamoto Airport. With Kitakyushu added, Korean Air's Kyushu network grows to six cities: Fukuoka, Kumamoto, Nagasaki, Kagoshima, Oita and Kitakyushu. (File photo)",
+    "ja": "熊本空港。北九州線が加わると、大韓航空が結ぶ九州の都市は福岡・熊本・長崎・鹿児島・大分・北九州の6都市に増える。（資料写真）",
+    "zh": "熊本机场。加上北九州航线后，大韩航空连接的九州城市将增至福冈、熊本、长崎、鹿儿岛、大分、北九州6座。（资料照片）"
+   }
+  },
+  "body": {
+   "ko": [
+    "한일 하늘길이 사상 첫 연간 3,000만 명 시대를 눈앞에 두고 있다. 국토교통부 항공정보포털시스템에 따르면 올해 1~11월 한일 노선 여객(출발·도착 합산)은 2,975만 9,456명으로 지난해 같은 기간보다 20.5% 늘었다. 전체 국제선 여객의 31.5%가 일본 노선이었다. 지난해 연간 실적인 2,731만 7,917명을 이미 넘어선 수치로, 크리스마스 연휴가 들어 있는 12월 실적까지 더해지면 연간 3,000만 명 돌파가 유력하다.",
+    "일본 쪽 숫자도 처음 넘은 선이 있다. 일본정부관광국(JNTO)에 따르면 올해 1~11월 일본을 찾은 한국인은 1,026만 6,200명으로 사상 처음 연간 1,000만 명을 넘었다. 엔저와 상대적으로 낮은 유류할증료가 여행 수요를 밀어올린 결과로, 항공사들은 도쿄·오사카 같은 대도시를 넘어 일본 지방 소도시로 직항을 늘리고 있다.",
+    "대한항공이 먼저 지방 노선 지도를 바꿨다. 12월 23일부터 인천~히로시마 노선을 매일(주 7회) 운항한다. 프레스티지석 8석과 일반석 174석, 총 182석을 갖춘 에어버스 A321neo를 투입했다. 이어 2027년 2월 1일부터 3월 27일까지 인천~기타큐슈 노선에 매일 정기성 전세기를 띄운다. 프레스티지석 8석을 포함해 158석 규모의 보잉 737-8이다. 기타큐슈가 더해지면 대한항공이 연결하는 규슈 도시는 후쿠오카·구마모토·나가사키·가고시마·오이타·기타큐슈 6곳으로 늘어난다.",
+    "저비용항공사(LCC)의 지방 노선 경쟁도 빨라지고 있다. 트리니티항공은 이달 인천~나고야·인천~고베와 함께 부산(김해)~도쿄(하네다) 노선을 새로 띄웠다. 에어서울은 12월 26일부터 인천~요나고 노선을 주 5회에서 주 7회로 늘린다. 제주항공은 2027년 1월 8일부터 인천~센다이 노선에 주 3회 신규 취항하며, 인천~하코다테 노선은 매일 운항한다. 에어로케이는 2027년 1월 2일 청주~마쓰야마 정기편을 시작한다.",
+    "지방 직항이 늘면서 여행의 모양도 달라진다. 한 도시로 들어가 다른 도시에서 돌아오는 다구간(오픈조) 일정이 쉬워진 덕분이다. 히로시마공항에서 차로 1시간 안팎에 골프장이 여러 곳 있고 신칸센으로 오카야마 등 인근 도시로 넘어가기 좋으며, 기타큐슈에서는 고쿠라성·모지코 레트로와 간몬해협 건너 시모노세키를 묶을 수 있다. 온천·골프·겨울 미식을 한 번의 여행에 잇는 일본 지방 여행의 선택지가 넓어졌다.",
+    "항공사들은 늘어난 좌석을 채울 수요가 꾸준한지가 관건이라고 본다. 업계에서는 운임·서비스·시간대의 차별화와 성수기 이후 탑승률 유지가 수익성을 가를 것으로 전망한다. 대한항공 인천~히로시마는 주 7회(매일) 182석 A321neo, 인천~기타큐슈는 2027년 2월 1일~3월 27일 매일 158석 B737-8 정기성 전세기다. 에어서울 인천~요나고는 12월 26일부터 주 7회, 제주항공 인천~센다이는 2027년 1월 8일부터 주 3회, 에어로케이 청주~마쓰야마는 2027년 1월 2일부터다. 항공편과 다구간 일정은 World Pass의 항공 탭에서 확인할 수 있다."
+   ],
+   "en": [
+    "The Korea–Japan air corridor is on the brink of its first 30-million-passenger year. According to the Ministry of Land, Infrastructure and Transport's air information portal, passengers on Japan routes (departures and arrivals combined) totalled 29,759,456 in January–November, up 20.5 per cent on the same period last year. Japan routes accounted for 31.5 per cent of all international passengers. The figure already exceeds last year's full-year total of 27,317,917, and with December — including the Christmas holiday — still to be counted, passing 30 million for the year looks likely.",
+    "A second threshold has already been crossed on the Japanese side. JNTO reports 10,266,200 Korean visitors to Japan in January–November, the first time the annual count has passed 10 million. A weak yen and relatively low fuel surcharges have lifted demand, and carriers are adding direct flights beyond Tokyo and Osaka to smaller regional cities.",
+    "Korean Air was the first to redraw the regional map. Since 23 December it has flown Incheon–Hiroshima daily (seven times a week) with an Airbus A321neo carrying 182 seats — eight in Prestige class and 174 in economy. From 1 February to 27 March 2027 it will operate a daily scheduled charter on Incheon–Kitakyushu with a Boeing 737-8 of 158 seats, including eight in Prestige. With Kitakyushu added, Korean Air's Kyushu network reaches six cities: Fukuoka, Kumamoto, Nagasaki, Kagoshima, Oita and Kitakyushu.",
+    "Low-cost carriers are moving just as fast. Trinity Airways launched Busan (Gimhae)–Tokyo (Haneda) this month alongside Incheon–Nagoya and Incheon–Kobe. Air Seoul will increase Incheon–Yonago from five to seven flights a week from 26 December. Jeju Air launches Incheon–Sendai three times a week from 8 January 2027 and flies Incheon–Hakodate daily. Aero K begins scheduled Cheongju–Matsuyama flights on 2 January 2027.",
+    "More regional nonstops are changing the shape of a trip. It is now easier to fly into one city and out of another on a multi-city (open-jaw) itinerary. Hiroshima Airport has several golf courses within about an hour's drive and is handy for continuing to Okayama and other cities by bullet train; from Kitakyushu travellers can link Kokura Castle and the retro port district of Mojiko with Shimonoseki across the Kanmon Strait. Hot springs, golf and winter food can all sit on one Japan itinerary.",
+    "Carriers say the test will be whether steady demand can fill the added seats. The industry expects fare, service and schedule differentiation — and keeping load factors up after the peak season — to decide profitability. Practical notes: Korean Air flies Incheon–Hiroshima daily with 182-seat A321neo aircraft; Incheon–Kitakyushu runs as a daily 158-seat B737-8 scheduled charter from 1 February to 27 March 2027; Air Seoul's Incheon–Yonago goes to seven weekly flights from 26 December; Jeju Air's Incheon–Sendai starts three weekly flights on 8 January 2027; Aero K's Cheongju–Matsuyama begins 2 January 2027. Flights and multi-city itineraries are on the flights tab of World Pass."
+   ],
+   "ja": [
+    "日韓の空路が、年間乗客数で初の3000万人台を目前にしている。国土交通部航空情報ポータルシステムによると、今年1～11月の日本路線の旅客（出発・到着の合算）は2975万9456人で、前年同期比20.5%増えた。国際線旅客全体の31.5%が日本路線だった。前年の年間実績2731万7917人をすでに上回っており、クリスマス休暇を含む12月の実績を加えれば年間3000万人突破が有力だ。",
+    "日本側でも初めて超えた線がある。日本政府観光局（JNTO）によると、1～11月に日本を訪れた韓国人は1026万6200人で、史上初めて年間1000万人を超えた。円安と相対的に低い燃油サーチャージが需要を押し上げ、航空各社は東京・大阪といった大都市を超えて日本の地方都市への直行便を増やしている。",
+    "まず地方路線図を描き直したのは大韓航空だ。12月23日から仁川～広島線を毎日（週7回）運航する。プレステージ席8席とエコノミー席174席、計182席のエアバスA321neoを投入した。続いて2027年2月1日から3月27日まで、仁川～北九州線に毎日、定期性チャーター便を飛ばす。プレステージ席8席を含む158席のボーイング737-8だ。北九州が加わると、大韓航空が結ぶ九州の都市は福岡・熊本・長崎・鹿児島・大分・北九州の6都市に増える。",
+    "LCCの地方路線競争も加速している。トリニティ航空は今月、仁川～名古屋・仁川～神戸とともに釜山（金海）～東京（羽田）線を新たに就航させた。エアソウルは12月26日から仁川～米子線を週5回から週7回に増やす。チェジュ航空は2027年1月8日から仁川～仙台線に週3回で新規就航し、仁川～函館線は毎日運航する。エアロKは2027年1月2日、清州～松山の定期便を始める。",
+    "地方直行便が増えると旅の形も変わる。一つの都市に入り、別の都市から帰る多区間（オープンジョー）の旅程が組みやすくなるからだ。広島空港は車で1時間ほどの範囲にゴルフ場が多く、新幹線で岡山など近隣都市へ移動しやすい。北九州では小倉城、港町の面影を残す門司港レトロ、関門海峡を渡った下関を組み合わせられる。温泉・ゴルフ・冬の食を一度の旅につなぐ、日本地方旅の選択肢が広がった。",
+    "航空各社は、増えた座席を埋める需要が続くかが鍵だとする。業界では運賃・サービス・時間帯の差別化と、繁忙期後の搭乗率の維持が収益性を分けるとみている。実用情報：大韓航空の仁川～広島は毎日・182席のA321neo、仁川～北九州は2027年2月1日～3月27日に毎日・158席のB737-8定期性チャーター。エアソウルの仁川～米子は12月26日から週7回、チェジュ航空の仁川～仙台は2027年1月8日から週3回、エアロKの清州～松山は2027年1月2日から。便と多区間の日程はWorld Passの航空タブで確認できる。"
+   ],
+   "zh": [
+    "韩日航线正逼近史上首个年客运量3000万人次。据韩国国土交通部航空信息门户系统统计，今年1至11月韩日航线旅客（出发与到达合计）为2975.9456万人次，同比增长20.5%，占全部国际航线旅客的31.5%。这一数字已超过去年全年2731.7917万人次的纪录；加上含圣诞假期的12月数据，全年突破3000万人次几成定局。",
+    "日本方面也有一条首次跨过的线。日本政府观光局（JNTO）数据显示，1至11月访日韩国游客达1026.62万人次，史上首次年间突破1000万。日元贬值与相对较低的燃油附加费推高了出行需求，航空公司纷纷越过东京、大阪等大城市，增开日本地方城市的直飞航线。",
+    "率先重画地方航线图的是大韩航空。公司自12月23日起每天（每周7班）执飞仁川—广岛航线，投入共182座（商务舱8座、经济舱174座）的空客A321neo。接着将于2027年2月1日至3月27日每天执飞仁川—北九州定期包机，机型为含8个商务舱座位的158座波音737-8。北九州加入后，大韩航空连接的九州城市增至福冈、熊本、长崎、鹿儿岛、大分、北九州6座。",
+    "廉价航空的地方航线竞争同样在提速。Trinity航空本月在开通仁川—名古屋、仁川—神户的同时，新开釜山（金海）—东京（羽田）航线。首尔航空从12月26日起将仁川—米子航线由每周5班增至每周7班。济州航空自2027年1月8日起新开仁川—仙台航线（每周3班），仁川—函馆航线每天执飞。Aero K将于2027年1月2日开通清州—松山定期航班。",
+    "地方直飞增多，旅行的形态也随之改变。从一个城市入境、从另一个城市出境的缺口程（多航段）行程更容易安排。广岛机场车程约1小时内有多家高尔夫球场，乘新干线前往冈山等周边城市也方便；在北九州可把小仓城、保留旧港口风貌的门司港怀旧区，以及跨过关门海峡的下关串成一线。温泉、高尔夫与冬季美食可在一次旅程中串联，日本地方游的选择更加丰富。",
+    "航空公司认为，新增座位能否被稳定的需求填满才是关键。业界普遍预计，票价、服务与时刻的差异化，以及旺季过后能否维持上座率，将决定盈利能力。实用信息：大韩航空仁川—广岛每天执飞、182座A321neo；仁川—北九州为2027年2月1日至3月27日每天执飞的158座B737-8定期包机；首尔航空仁川—米子自12月26日起每周7班；济州航空仁川—仙台自2027年1月8日起每周3班；Aero K清州—松山自2027年1月2日起。航班与多航段行程可在World Pass航空标签查看。"
+   ]
+  },
+  "pass": {
+   "city": {
+    "ko": "일본 히로시마·기타큐슈·센다이",
+    "en": "Hiroshima, Kitakyushu & Sendai, Japan",
+    "ja": "日本・広島・北九州・仙台",
+    "zh": "日本广岛·北九州·仙台"
+   },
+   "kind": "world",
+   "note": {
+    "ko": "인천~히로시마·기타큐슈, 부산~하네다 등 한일 신규 노선과 일본 지방 다구간 일정은 World Pass의 항공 탭에서 확인하세요.",
+    "en": "Find the new Korea–Japan routes — Incheon–Hiroshima, Incheon–Kitakyushu, Busan–Haneda and more — and multi-city Japan itineraries on the flights tab of World Pass.",
+    "ja": "仁川～広島・北九州、釜山～羽田など日韓の新路線と日本地方の多区間日程はWorld Passの航空タブで。",
+    "zh": "仁川—广岛、仁川—北九州、釜山—羽田等韩日新航线及日本地方多航段行程，请在World Pass航空标签查看。"
+   }
+  }
+ },
+ {
   "id": "beijing-robot-week-2027-3tracks",
   "cat": "global",
   "featured": "top",

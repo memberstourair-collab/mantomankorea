@@ -52,3 +52,13 @@
 | guizhou_xiaoqikong.jpg | Nyx Ning | CC BY-SA 3.0 | http://creativecommons.org/licenses/by-sa/3.0/ |
 
 사진은 창간 준비호 샘플 기사의 자료사진으로 사용되었습니다.
+
+## 2026-12-24 추가 사진 — 2027 베이징 로봇 위크 특집 (robot_beijing · robot_mutianyu)
+
+| 파일 | 저작자 | 라이선스 | 라이선스 문서 |
+|---|---|---|---|
+| robot_beijing.jpg | Wikideas1 | CC0 (퍼블릭 도메인 기증) | http://creativecommons.org/publicdomain/zero/1.0/deed.en |
+| robot_mutianyu.jpg | Lloyd Tudor | CC BY-SA 4.0 | https://creativecommons.org/licenses/by-sa/4.0/ |
+
+- robot_beijing.jpg — Commons `Humanoid Robot.webp` (https://commons.wikimedia.org/wiki/File:Humanoid_Robot.webp) 를 880px 16:9 로 잘라 저장
+- robot_mutianyu.jpg — Commons `The Mutianyu section of the Great Wall of China.jpg` (https://commons.wikimedia.org/wiki/File:The_Mutianyu_section_of_the_Great_Wall_of_China.jpg) 를 880px 16:9 로 잘라 저장

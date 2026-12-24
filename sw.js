@@ -6,7 +6,7 @@
   https://mantomankorea.com/rights.html
 */
 /* 맨투맨코리아 PWA 서비스워커 — 셸은 캐시, HTML은 네트워크 우선 */
-var CACHE = 'mantoman-v126';   /* 2026-12-24 v126 — 생활관 명칭을 글로벌 라이프관(Global Life Hub)으로 통일 (15개 국어) */
+var CACHE = 'mantoman-v127';   /* 2026-12-24 v127 — 2027 베이징 로봇 격투·휴머노이드 투어 3트랙(MTA-OB-BJRB-A·B·C) + 히든로컬타임즈 특집 1편(26편) */
 var SHELL = [
   './', './index.html', './zh.html', './lock-gate.js', './manifest.json',
   './images/logo-mark.png', './images/mantoman-logo.png', './images/logo-mark-96.png',

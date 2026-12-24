@@ -396,6 +396,10 @@
     + '.cs-tile.sos{border-color:#F3D2C4;background:#FFF9F6}'
     + '.cs-tile.sos .cs-ic{background:#FDECE4}'
     + '.cs-tile.sos .cs-go{color:#C2502B}'
+    + '.cs-rec-wrap{margin-top:10px}'
+    + '.cs-tile.cs-rec{border-color:#D6D9F5;background:linear-gradient(180deg,#F7F8FF,#EEF1FF)}'
+    + '.cs-tile.cs-rec .cs-ic{background:#E3E7FF}'
+    + '.cs-tile.cs-rec .cs-go{color:#4A55B8}'
     + '.cs-admin{margin:14px 0 0;padding:10px 12px;border:1px dashed #BDE9E4;border-radius:13px;background:#F7FCFB;font-size:11.5px;line-height:1.55;color:#4a5a66}'
     + '.cs-admin code{font-family:ui-monospace,Menlo,Consolas,monospace;font-weight:800;color:#0B6B67}'
     + '.cs-admin-acts{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin-top:6px}'
@@ -644,6 +648,14 @@
         '<div class="cs-pol">' + polChips + '</div>' +
         '<div class="cs-sec-h">🧭 기업 전용관 메뉴 <small>누르면 바로 열립니다</small></div>' +
         '<div class="cs-grid">' + tiles + '</div>' +
+        /* 🤖 2026-12-24 — 2027 베이징 로봇 위크 기업 기술 시찰(Track B · B2E) 추천 상품 1건 — 살짝 노출 */
+        '<div class="cs-rec-wrap">' +
+        '<div class="cs-sec-h">🤖 2027 기업 연수 추천 <small>베이징 로봇 위크 · WRC 2027</small></div>' +
+        '<button type="button" class="cs-tile cs-rec" data-corp-act="open-product" data-code="MTA-OB-BJRB-B" aria-label="2027 베이징 로봇 위크 기업 기술 시찰 상품 보기">' +
+        '<span class="cs-ic" aria-hidden="true">🤖</span>' +
+        '<span class="cs-tx"><b>2027 베이징 로봇 위크 기업 기술 시찰 (3박4일 · B2E)</b><small>WRC 2027 8.18~22 확정 참관 · 이좡 로봇산업원·구심지능로봇혁신센터 견학 · 산업 특강·네트워킹 만찬 · 상담 후 확정가</small></span>' +
+        '<span class="cs-go" aria-hidden="true">›</span></button>' +
+        '</div>' +
         '<div class="cs-admin">' +
           '<div>📊 <b>월말 통합 정산</b> — <code>' + esc(code) + '</code> 코드로 접수된 예약·문의는 멤버스투어 <b>기업 전용관(B2E)</b> 승인 큐 · 매월 ' + esc(pol.settleDay) + '일 월말 통합 정산에 자동으로 모입니다.</div>' +
           '<div class="cs-admin-acts">' +
@@ -737,6 +749,12 @@
       else if (a === 'quote') { e.preventDefault(); quoteSheet(); }
       else if (a === 'products') { e.preventDefault(); productsSheet(); }
       else if (a === 'golf') { e.preventDefault(); golfSheet(); }
+      else if (a === 'open-product') {
+        e.preventDefault();
+        var cd = b.getAttribute('data-code');
+        if (typeof window.closeSheet === 'function') window.closeSheet();
+        setTimeout(function () { try { if (typeof window.openProduct === 'function') window.openProduct(cd); } catch (err) { } }, 260);
+      }
     }, true);
   }
 

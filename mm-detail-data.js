@@ -55860,5 +55860,969 @@ window.MM_DT = {
         "en": "Restart date, fares and cabins are advised to waitlisted groups first once confirmed. Price is confirmed after consultation."
       }
     ]
+  },
+  /* ======================================================================
+     2026-12-24 2027 베이징 로봇·휴머노이드 투어 3트랙 (MTA-OB-BJRB-A · B · C)
+     ====================================================================== */
+  'MTA-OB-BJRB-A': {
+    "hotelGrade": {
+      "ko": "4성 호텔 동급 (베이징 시내)",
+      "en": "4-star hotel or equivalent (Beijing city)"
+    },
+    "flight": [
+      {
+        "no": "상담 후 확정",
+        "dep": "",
+        "arr": "",
+        "from": {
+          "ko": "인천",
+          "en": "Incheon"
+        },
+        "to": {
+          "ko": "베이징",
+          "en": "Beijing"
+        },
+        "days": {
+          "ko": "2027년 8월 22일(가정) 출발",
+          "en": "Depart 22 Aug 2027 (assumed)"
+        }
+      },
+      {
+        "no": "상담 후 확정",
+        "dep": "",
+        "arr": "",
+        "from": {
+          "ko": "베이징",
+          "en": "Beijing"
+        },
+        "to": {
+          "ko": "인천",
+          "en": "Incheon"
+        },
+        "days": {
+          "ko": "2027년 8월 25일(가정) 귀국",
+          "en": "Return 25 Aug 2027 (assumed)"
+        }
+      }
+    ],
+    "points": [
+      {
+        "ko": "제3회 세계 휴머노이드 로봇 운동회 직관 1~2일 — 예선·자유 격투 40·58·80kg",
+        "en": "3rd World Humanoid Robot Games, 1–2 days — preliminaries and free fight 40·58·80kg"
+      },
+      {
+        "ko": "중국과학기술관(中国科学技术馆) · 로봇 워크숍",
+        "en": "China Science and Technology Museum · robot workshop"
+      },
+      {
+        "ko": "칭화·베이징대 캠퍼스 투어(승인 시)",
+        "en": "Tsinghua and Peking University campus tour (subject to approval)"
+      },
+      {
+        "ko": "무티위 만리장성(케이블카·토보) · 이화원(곤명호 유람선)",
+        "en": "Mutianyu Great Wall (cable car and toboggan) · Summer Palace (Kunming Lake cruise)"
+      },
+      {
+        "ko": "4성 호텔 · 2인 1실 · 조식 포함 · 전용차량",
+        "en": "4-star hotel · twin sharing · breakfast included · private vehicle"
+      },
+      {
+        "ko": "예상 상담가(추정·상담 후 확정가): 3박4일 성인 179~195만 원 / 아동(2~11세) 115~128만 원 · 4박5일 성인 216~236만 원 / 아동 135~148만 원",
+        "en": "Estimated price (provisional, final after consultation): 3N4D adult KRW 1.79–1.95M / child (2–11) KRW 1.15–1.28M · 4N5D adult KRW 2.16–2.36M / child KRW 1.35–1.48M"
+      }
+    ],
+    "days": [
+      {
+        "n": 1,
+        "title": {
+          "ko": "인천 → 베이징 · 중국과학기술관",
+          "en": "Incheon → Beijing · China Science and Technology Museum"
+        },
+        "blocks": [
+          {
+            "t": "인천 출발",
+            "text": {
+              "ko": "인천국제공항 출발 → 베이징 도착 (항공편·시각은 상담 후 확정)",
+              "en": "Depart Incheon → arrive Beijing (flight and time confirmed on consultation)"
+            }
+          },
+          {
+            "t": "오후",
+            "text": {
+              "ko": "중국과학기술관(中国科学技术馆) — 로봇·어린이 과학 체험",
+              "en": "China Science and Technology Museum — robots and hands-on science for kids"
+            }
+          },
+          {
+            "t": "저녁",
+            "text": {
+              "ko": "전용차량으로 호텔 이동 · 체크인 · 석식",
+              "en": "Private vehicle to the hotel · check-in · dinner"
+            }
+          }
+        ],
+        "meals": {
+          "b": "",
+          "l": "",
+          "d": {
+            "ko": "현지식",
+            "en": "Local"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "4성 호텔 동급 (베이징 시내)",
+            "en": "4-star hotel or equivalent (Beijing)"
+          },
+          "grade": "4성",
+          "area": {
+            "ko": "베이징 시내",
+            "en": "Beijing city"
+          }
+        }
+      },
+      {
+        "n": 2,
+        "title": {
+          "ko": "휴머노이드 로봇 운동회 종일 관람 ①",
+          "en": "Humanoid Robot Games, full-day viewing ①"
+        },
+        "blocks": [
+          {
+            "t": "아침",
+            "text": {
+              "ko": "호텔 조식",
+              "en": "Hotel breakfast"
+            }
+          },
+          {
+            "t": "종일",
+            "text": {
+              "ko": "제3회 세계 휴머노이드 로봇 운동회 종일 관람 ① — 예선 · 자유 격투 40·58·80kg",
+              "en": "3rd World Humanoid Robot Games, full-day viewing ① — preliminaries and free fight 40·58·80kg"
+            }
+          },
+          {
+            "t": "체험",
+            "text": {
+              "ko": "로봇 인터랙션 존 체험",
+              "en": "Robot interaction zone"
+            }
+          },
+          {
+            "t": "저녁",
+            "text": {
+              "ko": "호텔 투숙",
+              "en": "Hotel night"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "호텔식",
+            "en": "Hotel"
+          },
+          "l": {
+            "ko": "현지식",
+            "en": "Local"
+          },
+          "d": {
+            "ko": "현지식",
+            "en": "Local"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "4성 호텔 동급 (베이징 시내)",
+            "en": "4-star hotel or equivalent (Beijing)"
+          },
+          "grade": "4성"
+        }
+      },
+      {
+        "n": 3,
+        "title": {
+          "ko": "무티위 만리장성 · 이화원",
+          "en": "Mutianyu Great Wall · Summer Palace"
+        },
+        "blocks": [
+          {
+            "t": "아침",
+            "text": {
+              "ko": "호텔 조식",
+              "en": "Hotel breakfast"
+            }
+          },
+          {
+            "t": "오전",
+            "text": {
+              "ko": "무티위 만리장성 — 케이블카·토보",
+              "en": "Mutianyu Great Wall — cable car and toboggan"
+            }
+          },
+          {
+            "t": "중식",
+            "text": {
+              "ko": "중식 — 현지식",
+              "en": "Lunch — local dishes"
+            }
+          },
+          {
+            "t": "오후",
+            "text": {
+              "ko": "이화원 — 곤명호 유람선",
+              "en": "Summer Palace — Kunming Lake cruise"
+            }
+          },
+          {
+            "t": "저녁",
+            "text": {
+              "ko": "호텔 투숙",
+              "en": "Hotel night"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "호텔식",
+            "en": "Hotel"
+          },
+          "l": {
+            "ko": "현지식",
+            "en": "Local"
+          },
+          "d": {
+            "ko": "현지식",
+            "en": "Local"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "4성 호텔 동급 (베이징 시내)",
+            "en": "4-star hotel or equivalent (Beijing)"
+          },
+          "grade": "4성"
+        }
+      },
+      {
+        "n": 4,
+        "title": {
+          "ko": "칭화·베이징대 캠퍼스 투어 → 인천",
+          "en": "Tsinghua · Peking University campus tour → Incheon"
+        },
+        "blocks": [
+          {
+            "t": "아침",
+            "text": {
+              "ko": "호텔 조식",
+              "en": "Hotel breakfast"
+            }
+          },
+          {
+            "t": "오전",
+            "text": {
+              "ko": "칭화·베이징대 캠퍼스 투어(승인 시) 또는 운동회 오전 세션",
+              "en": "Tsinghua and Peking University campus tour (subject to approval) or Games morning session"
+            }
+          },
+          {
+            "t": "중식",
+            "text": {
+              "ko": "중식 — 현지식",
+              "en": "Lunch — local dishes"
+            }
+          },
+          {
+            "t": "공항",
+            "text": {
+              "ko": "공항 이동 → 인천 도착",
+              "en": "Airport transfer → arrive Incheon"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "호텔식",
+            "en": "Hotel"
+          },
+          "l": {
+            "ko": "현지식",
+            "en": "Local"
+          },
+          "d": ""
+        }
+      }
+    ],
+    "hotels": [
+      {
+        "name": {
+          "ko": "4성 호텔 동급 (베이징 시내)",
+          "en": "4-star hotel or equivalent (Beijing)"
+        },
+        "grade": "4성",
+        "room": {
+          "ko": "2인 1실",
+          "en": "Twin sharing"
+        },
+        "amen": [
+          {
+            "ko": "조식",
+            "en": "Breakfast"
+          }
+        ],
+        "nights": 3,
+        "note": {
+          "ko": "4성 호텔 · 2인 1실 · 조식 포함 (확정 호텔은 출발 전 안내)",
+          "en": "4-star hotel · twin sharing · breakfast included (confirmed hotel advised before departure)"
+        }
+      }
+    ],
+    "notes": [
+      {
+        "ko": "확정: WRC 2027(2027.8.18~22, 이좡 北人亦创国际会展中心) · 제3회 세계 휴머노이드 로봇 운동회는 2027년 8월 베이징 개최가 확정되었습니다.",
+        "en": "Confirmed: WRC 2027 (18–22 Aug 2027, Beijing Etrong International Exhibition & Convention Center, Yizhuang) and the 3rd World Humanoid Robot Games (Beijing, August 2027)."
+      },
+      {
+        "ko": "미확정: 운동회 정확한 일자·경기장·세부 종목·티켓 가격은 공식 발표 전입니다. 위 일정은 2026년 제2회(8.22~26) 기준 표준안(가정)이며, 가격은 추정치로 최종 금액은 상담 후 확정가입니다.",
+        "en": "Not yet confirmed: the exact dates, venue, disciplines and ticket prices of the Games are announced officially later. The schedule above is a provisional standard plan based on the 2nd Games (22–26 Aug 2026), and the prices are estimates — the final amount is confirmed after consultation."
+      },
+      {
+        "ko": "대체 플랜: 티켓 미확보·일정 변경 시 WRC 2027 · 중국과학기술관 · 이좡 로봇산업원 · 만리장성 등으로 전환하거나 차액 정산 · 전액 환불 · 출발일 변경(1회) 중 선택할 수 있습니다.",
+        "en": "Fallback plan: if tickets are unavailable or the schedule changes, the trip switches to WRC 2027, the China Science and Technology Museum, the Yizhuang Robot Industrial Park, the Great Wall and others, or you may choose a price difference settlement, a full refund or a one-time departure date change."
+      },
+      {
+        "ko": "일정·항공·호텔·티켓 가격은 대회 공식 발표와 확정에 따라 변동될 수 있습니다. 여권 유효기간은 귀국일 기준 6개월 이상 남아 있어야 하며, 무비자 여부는 출발 전 재확인합니다.",
+        "en": "Itinerary, flights, hotels and ticket prices may change with the official announcement. Your passport must be valid for at least 6 months beyond the return date; visa-free status is reconfirmed before departure."
+      },
+      {
+        "ko": "출발 조건: 최소 8인(가족 3가구~) · 2027년 티켓 가격표 판매 개시·단체 예약 조건은 공식 발표 후 확정됩니다.",
+        "en": "Departure: from 8 travellers (about 3 families) · ticket sales start and group booking terms for 2027 are confirmed after the official announcement."
+      },
+      {
+        "ko": "4박5일 옵션: +1박 · 운동회 관람 ② + 로봇 체험 워크숍 + 캠퍼스 투어 (성인 216~236만 원 / 아동 135~148만 원)",
+        "en": "4N5D option: +1 night · Games viewing ② + robot workshop + campus tour (adult KRW 2.16–2.36M / child KRW 1.35–1.48M)"
+      },
+      {
+        "ko": "포함: 인천–베이징 왕복 항공(이코노미·세금·유류 포함) · 호텔(트랙별 등급·2인 1실·조식) · 전 일정 전용차량·기사·공항 송영 · 한국어 가이드 · 일정표상 식사·입장료·체험비 · 세계 휴머노이드 로봇 운동회 입장권 · 여행자보험(기본)·현지 데이터(eSIM)",
+        "en": "Included: return flights Incheon–Beijing (economy, taxes and fuel surcharges) · hotel by track grade (twin sharing, breakfast) · private vehicle, driver and airport transfers throughout · Korean-speaking guide · listed meals, admissions and experience fees · World Humanoid Robot Games tickets · basic travel insurance and local data (eSIM)"
+      },
+      {
+        "ko": "불포함: 여권·비자(무비자 여부 출발 전 재확인) 및 개인 서류 · 개인 경비(추가 식사·음료·주류·세탁·팁·쇼핑) · 선택 관광·옵션 · 대회 공식 굿즈·유료 체험 · 취소·변경 수수료 · 확정 전 변동분(유류할증료·환율·티켓 가격 확정에 따른 차액)",
+        "en": "Not included: passport and visa (visa-free status reconfirmed before departure) and personal documents · personal expenses (extra meals, drinks, alcohol, laundry, tips, shopping) · optional tours and options · official event merchandise and paid experiences · cancellation or change fees · changes before confirmation (fuel surcharge, exchange rate, ticket price differences)"
+      }
+    ]
+  },
+  'MTA-OB-BJRB-B': {
+    "hotelGrade": {
+      "ko": "5성 호텔 동급 (베이징 시내)",
+      "en": "5-star hotel or equivalent (Beijing city)"
+    },
+    "flight": [
+      {
+        "no": "상담 후 확정",
+        "dep": "",
+        "arr": "",
+        "from": {
+          "ko": "인천",
+          "en": "Incheon"
+        },
+        "to": {
+          "ko": "베이징",
+          "en": "Beijing"
+        },
+        "days": {
+          "ko": "2027년 8월 19일(가정) 출발",
+          "en": "Depart 19 Aug 2027 (assumed)"
+        }
+      },
+      {
+        "no": "상담 후 확정",
+        "dep": "",
+        "arr": "",
+        "from": {
+          "ko": "베이징",
+          "en": "Beijing"
+        },
+        "to": {
+          "ko": "인천",
+          "en": "Incheon"
+        },
+        "days": {
+          "ko": "2027년 8월 22일(가정) 귀국",
+          "en": "Return 22 Aug 2027 (assumed)"
+        }
+      }
+    ],
+    "points": [
+      {
+        "ko": "WRC 2027 참관 — 2027.8.18~22 · 이좡 北人亦创国际会展中心 (확정)",
+        "en": "WRC 2027 visit — 18–22 Aug 2027 · Beijing Etrong International Exhibition & Convention Center, Yizhuang (confirmed)"
+      },
+      {
+        "ko": "휴머노이드 로봇 운동회 관람",
+        "en": "Humanoid Robot Games viewing"
+      },
+      {
+        "ko": "이좡 로봇산업원 · 机器人大世界(Robot Mall) · 구심지능로봇혁신센터 견학 (7~10영업일 전 명단 제출)",
+        "en": "Yizhuang Robot Industrial Park · Robot Mall (机器人大世界) · Gushin Intelligence Robot Innovation Center (roster 7–10 business days ahead)"
+      },
+      {
+        "ko": "산업 특강 · 네트워킹 만찬 · 비즈니스 통역",
+        "en": "Industry lecture · networking dinner · business interpretation"
+      },
+      {
+        "ko": "5성 호텔 · 2인 1실 · 조식 포함 · 전용차량",
+        "en": "5-star hotel · twin sharing · breakfast included · private vehicle"
+      },
+      {
+        "ko": "예상 상담가(추정·상담 후 확정가): 1인 245~270만 원 (부가세 별도 · 옵션 분리 견적)",
+        "en": "Estimated price (provisional, final after consultation): KRW 2.45–2.70M per person (VAT excluded · options quoted separately)"
+      }
+    ],
+    "days": [
+      {
+        "n": 1,
+        "title": {
+          "ko": "인천 → 베이징 · WRC 2027 참관 ①",
+          "en": "Incheon → Beijing · WRC 2027 visit ①"
+        },
+        "blocks": [
+          {
+            "t": "인천 출발",
+            "text": {
+              "ko": "인천국제공항 출발 → 베이징 도착 (항공편·시각은 상담 후 확정)",
+              "en": "Depart Incheon → arrive Beijing (flight and time confirmed on consultation)"
+            }
+          },
+          {
+            "t": "오후",
+            "text": {
+              "ko": "WRC 2027 참관 ① — 전시·기업 부스 (확정 일정 8.18~22)",
+              "en": "WRC 2027 visit ① — exhibition and corporate booths (confirmed 18–22 Aug)"
+            }
+          },
+          {
+            "t": "저녁",
+            "text": {
+              "ko": "호텔 체크인 · 석식",
+              "en": "Hotel check-in · dinner"
+            }
+          }
+        ],
+        "meals": {
+          "b": "",
+          "l": "",
+          "d": {
+            "ko": "현지식",
+            "en": "Local"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "5성 호텔 동급 (베이징 시내)",
+            "en": "5-star hotel or equivalent (Beijing)"
+          },
+          "grade": "5성",
+          "area": {
+            "ko": "베이징 시내",
+            "en": "Beijing city"
+          }
+        }
+      },
+      {
+        "n": 2,
+        "title": {
+          "ko": "이좡 로봇산업원 · 구심지능로봇혁신센터",
+          "en": "Yizhuang Robot Industrial Park · Gushin Intelligence Innovation Center"
+        },
+        "blocks": [
+          {
+            "t": "아침",
+            "text": {
+              "ko": "호텔 조식",
+              "en": "Hotel breakfast"
+            }
+          },
+          {
+            "t": "오전",
+            "text": {
+              "ko": "이좡 로봇산업원 · 机器人大世界(Robot Mall)",
+              "en": "Yizhuang Robot Industrial Park · Robot Mall (机器人大世界)"
+            }
+          },
+          {
+            "t": "오후",
+            "text": {
+              "ko": "구심지능로봇혁신센터 중시험증 플랫폼 견학",
+              "en": "Gushin Intelligence Robot Innovation Center pilot-test platform visit"
+            }
+          },
+          {
+            "t": "강연",
+            "text": {
+              "ko": "산업 특강",
+              "en": "Industry lecture"
+            }
+          },
+          {
+            "t": "저녁",
+            "text": {
+              "ko": "네트워킹 만찬",
+              "en": "Networking dinner"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "호텔식",
+            "en": "Hotel"
+          },
+          "l": {
+            "ko": "현지식",
+            "en": "Local"
+          },
+          "d": {
+            "ko": "네트워킹 만찬",
+            "en": "Networking dinner"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "5성 호텔 동급 (베이징 시내)",
+            "en": "5-star hotel or equivalent (Beijing)"
+          },
+          "grade": "5성"
+        }
+      },
+      {
+        "n": 3,
+        "title": {
+          "ko": "WRC 2027 참관 ② · 휴머노이드 로봇 운동회",
+          "en": "WRC 2027 visit ② · Humanoid Robot Games"
+        },
+        "blocks": [
+          {
+            "t": "아침",
+            "text": {
+              "ko": "호텔 조식",
+              "en": "Hotel breakfast"
+            }
+          },
+          {
+            "t": "종일",
+            "text": {
+              "ko": "WRC 2027 참관 ② (전 연령 공개일) 또는 휴머노이드 로봇 운동회 개막·예선 관람 (프리미엄석)",
+              "en": "WRC 2027 visit ② (public day) or Humanoid Robot Games opening and preliminaries (premium seats)"
+            }
+          },
+          {
+            "t": "저녁",
+            "text": {
+              "ko": "석식 현지식",
+              "en": "Local dinner"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "호텔식",
+            "en": "Hotel"
+          },
+          "l": {
+            "ko": "현지식",
+            "en": "Local"
+          },
+          "d": {
+            "ko": "현지식",
+            "en": "Local"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "5성 호텔 동급 (베이징 시내)",
+            "en": "5-star hotel or equivalent (Beijing)"
+          },
+          "grade": "5성"
+        }
+      },
+      {
+        "n": 4,
+        "title": {
+          "ko": "798 예술구 · 중관촌 → 인천",
+          "en": "798 Art District · Zhongguancun → Incheon"
+        },
+        "blocks": [
+          {
+            "t": "아침",
+            "text": {
+              "ko": "호텔 조식",
+              "en": "Hotel breakfast"
+            }
+          },
+          {
+            "t": "오전",
+            "text": {
+              "ko": "798 예술구 또는 중관촌 기업 미팅(선택)",
+              "en": "798 Art District or a Zhongguancun company meeting (optional)"
+            }
+          },
+          {
+            "t": "중식",
+            "text": {
+              "ko": "중식 — 현지식",
+              "en": "Lunch — local dishes"
+            }
+          },
+          {
+            "t": "공항",
+            "text": {
+              "ko": "공항 이동 → 인천 도착",
+              "en": "Airport transfer → arrive Incheon"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "호텔식",
+            "en": "Hotel"
+          },
+          "l": {
+            "ko": "현지식",
+            "en": "Local"
+          },
+          "d": ""
+        }
+      }
+    ],
+    "hotels": [
+      {
+        "name": {
+          "ko": "5성 호텔 동급 (베이징 시내)",
+          "en": "5-star hotel or equivalent (Beijing)"
+        },
+        "grade": "5성",
+        "room": {
+          "ko": "2인 1실",
+          "en": "Twin sharing"
+        },
+        "amen": [
+          {
+            "ko": "조식",
+            "en": "Breakfast"
+          }
+        ],
+        "nights": 3,
+        "note": {
+          "ko": "5성 호텔 · 2인 1실 · 조식 포함 (확정 호텔은 출발 전 안내)",
+          "en": "5-star hotel · twin sharing · breakfast included (confirmed hotel advised before departure)"
+        }
+      }
+    ],
+    "notes": [
+      {
+        "ko": "확정: WRC 2027(2027.8.18~22, 이좡 北人亦创国际会展中心) · 제3회 세계 휴머노이드 로봇 운동회는 2027년 8월 베이징 개최가 확정되었습니다.",
+        "en": "Confirmed: WRC 2027 (18–22 Aug 2027, Beijing Etrong International Exhibition & Convention Center, Yizhuang) and the 3rd World Humanoid Robot Games (Beijing, August 2027)."
+      },
+      {
+        "ko": "미확정: 운동회 정확한 일자·경기장·세부 종목·티켓 가격은 공식 발표 전입니다. 위 일정은 2026년 제2회(8.22~26) 기준 표준안(가정)이며, 가격은 추정치로 최종 금액은 상담 후 확정가입니다.",
+        "en": "Not yet confirmed: the exact dates, venue, disciplines and ticket prices of the Games are announced officially later. The schedule above is a provisional standard plan based on the 2nd Games (22–26 Aug 2026), and the prices are estimates — the final amount is confirmed after consultation."
+      },
+      {
+        "ko": "대체 플랜: 티켓 미확보·일정 변경 시 WRC 2027 · 중국과학기술관 · 이좡 로봇산업원 · 만리장성 등으로 전환하거나 차액 정산 · 전액 환불 · 출발일 변경(1회) 중 선택할 수 있습니다.",
+        "en": "Fallback plan: if tickets are unavailable or the schedule changes, the trip switches to WRC 2027, the China Science and Technology Museum, the Yizhuang Robot Industrial Park, the Great Wall and others, or you may choose a price difference settlement, a full refund or a one-time departure date change."
+      },
+      {
+        "ko": "일정·항공·호텔·티켓 가격은 대회 공식 발표와 확정에 따라 변동될 수 있습니다. 여권 유효기간은 귀국일 기준 6개월 이상 남아 있어야 하며, 무비자 여부는 출발 전 재확인합니다.",
+        "en": "Itinerary, flights, hotels and ticket prices may change with the official announcement. Your passport must be valid for at least 6 months beyond the return date; visa-free status is reconfirmed before departure."
+      },
+      {
+        "ko": "기업 B2E: 최소 8인~(12인 권장·30인 초과 시 분반) · 부가세 별도 · 옵션 분리 견적 · 이좡 견학은 7~10영업일 전 명단 제출(사전 협의).",
+        "en": "Corporate B2E: from 8 travellers (12 recommended; split if over 30) · VAT excluded · options quoted separately · Yizhuang visits require the roster 7–10 business days ahead (prior arrangement)."
+      },
+      {
+        "ko": "네트워킹 만찬 외 기업 미팅 주선비용은 불포함입니다. WRC 2027(8.18~22) 확정 일정에 맞춰 세부 일정을 조정합니다.",
+        "en": "Corporate meeting arrangement fees other than the networking dinner are not included. Details are adjusted to the confirmed WRC 2027 dates (18–22 Aug)."
+      },
+      {
+        "ko": "포함: 인천–베이징 왕복 항공(이코노미·세금·유류 포함) · 호텔(트랙별 등급·2인 1실·조식) · 전 일정 전용차량·기사·공항 송영 · 한국어 가이드 · 일정표상 식사·입장료·체험비 · 세계 휴머노이드 로봇 운동회 입장권 · 여행자보험(기본)·현지 데이터(eSIM)",
+        "en": "Included: return flights Incheon–Beijing (economy, taxes and fuel surcharges) · hotel by track grade (twin sharing, breakfast) · private vehicle, driver and airport transfers throughout · Korean-speaking guide · listed meals, admissions and experience fees · World Humanoid Robot Games tickets · basic travel insurance and local data (eSIM)"
+      },
+      {
+        "ko": "불포함: 여권·비자(무비자 여부 출발 전 재확인) 및 개인 서류 · 개인 경비(추가 식사·음료·주류·세탁·팁·쇼핑) · 선택 관광·옵션 · 대회 공식 굿즈·유료 체험 · 취소·변경 수수료 · 확정 전 변동분(유류할증료·환율·티켓 가격 확정에 따른 차액)",
+        "en": "Not included: passport and visa (visa-free status reconfirmed before departure) and personal documents · personal expenses (extra meals, drinks, alcohol, laundry, tips, shopping) · optional tours and options · official event merchandise and paid experiences · cancellation or change fees · changes before confirmation (fuel surcharge, exchange rate, ticket price differences)"
+      }
+    ]
+  },
+  'MTA-OB-BJRB-C': {
+    "hotelGrade": {
+      "ko": "4성 호텔 동급 (베이징 시내)",
+      "en": "4-star hotel or equivalent (Beijing city)"
+    },
+    "flight": [
+      {
+        "no": "상담 후 확정",
+        "dep": "",
+        "arr": "",
+        "from": {
+          "ko": "인천",
+          "en": "Incheon"
+        },
+        "to": {
+          "ko": "베이징",
+          "en": "Beijing"
+        },
+        "days": {
+          "ko": "2027년 8월 24일(가정) 출발",
+          "en": "Depart 24 Aug 2027 (assumed)"
+        }
+      },
+      {
+        "no": "상담 후 확정",
+        "dep": "",
+        "arr": "",
+        "from": {
+          "ko": "베이징",
+          "en": "Beijing"
+        },
+        "to": {
+          "ko": "인천",
+          "en": "Incheon"
+        },
+        "days": {
+          "ko": "2027년 8월 26일(가정) 귀국",
+          "en": "Return 26 Aug 2027 (assumed)"
+        }
+      }
+    ],
+    "points": [
+      {
+        "ko": "결승·자유 격투(40·58·80kg) 핵심 세션 2일 집중 관람 — 프리미엄석",
+        "en": "Finals and free-fight (40·58·80kg) key sessions over two days — premium seats"
+      },
+      {
+        "ko": "올림픽공원 · 빙사대 야경",
+        "en": "Olympic Park · Ice Cube night view"
+      },
+      {
+        "ko": "798 예술구 · 자금성 · 경산공원 · 왕푸징 중 택1 자유 일정",
+        "en": "Free day: choose one of 798 Art District, the Forbidden City, Jingshan Park or Wangfujing"
+      },
+      {
+        "ko": "4성 호텔 · 2인 1실 · 조식 포함 · 전용차량",
+        "en": "4-star hotel · twin sharing · breakfast included · private vehicle"
+      },
+      {
+        "ko": "예상 상담가(추정·상담 후 확정가): 1인 160~180만 원",
+        "en": "Estimated price (provisional, final after consultation): KRW 1.60–1.80M per person"
+      }
+    ],
+    "days": [
+      {
+        "n": 1,
+        "title": {
+          "ko": "인천 → 베이징 · 운동회 관람 ① · 야경",
+          "en": "Incheon → Beijing · Games session ① · night view"
+        },
+        "blocks": [
+          {
+            "t": "인천 출발",
+            "text": {
+              "ko": "인천국제공항 출발 → 베이징 도착 (항공편·시각은 상담 후 확정)",
+              "en": "Depart Incheon → arrive Beijing (flight and time confirmed on consultation)"
+            }
+          },
+          {
+            "t": "오후",
+            "text": {
+              "ko": "운동회 관람 ① — 준결승·격투 세션",
+              "en": "Games session ① — semi-finals and fight sessions"
+            }
+          },
+          {
+            "t": "저녁",
+            "text": {
+              "ko": "올림픽공원 · 빙사대 야경 · 호텔 체크인",
+              "en": "Olympic Park and Ice Cube night view · hotel check-in"
+            }
+          }
+        ],
+        "meals": {
+          "b": "",
+          "l": "",
+          "d": {
+            "ko": "현지식",
+            "en": "Local"
+          }
+        },
+        "stay": {
+          "name": {
+            "ko": "4성 호텔 동급 (베이징 시내)",
+            "en": "4-star hotel or equivalent (Beijing)"
+          },
+          "grade": "4성",
+          "area": {
+            "ko": "베이징 시내",
+            "en": "Beijing city"
+          }
+        }
+      },
+      {
+        "n": 2,
+        "title": {
+          "ko": "운동회 관람 ②③ — 결승·시상",
+          "en": "Games sessions ②③ — finals and medal ceremony"
+        },
+        "blocks": [
+          {
+            "t": "아침",
+            "text": {
+              "ko": "호텔 조식",
+              "en": "Hotel breakfast"
+            }
+          },
+          {
+            "t": "오전",
+            "text": {
+              "ko": "운동회 관람 ②",
+              "en": "Games session ②"
+            }
+          },
+          {
+            "t": "오후",
+            "text": {
+              "ko": "운동회 관람 ③ — 자유 격투 40·58·80kg 결승·시상",
+              "en": "Games session ③ — free fight 40·58·80kg finals and medal ceremony"
+            }
+          },
+          {
+            "t": "저녁",
+            "text": {
+              "ko": "저녁 자유(구이제·산리툰 추천)",
+              "en": "Free evening (Guijie / Sanlitun suggested)"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "호텔식",
+            "en": "Hotel"
+          },
+          "l": {
+            "ko": "현지식",
+            "en": "Local"
+          },
+          "d": ""
+        },
+        "stay": {
+          "name": {
+            "ko": "4성 호텔 동급 (베이징 시내)",
+            "en": "4-star hotel or equivalent (Beijing)"
+          },
+          "grade": "4성"
+        }
+      },
+      {
+        "n": 3,
+        "title": {
+          "ko": "자유 일정 → 인천",
+          "en": "Free morning → Incheon"
+        },
+        "blocks": [
+          {
+            "t": "아침",
+            "text": {
+              "ko": "호텔 조식",
+              "en": "Hotel breakfast"
+            }
+          },
+          {
+            "t": "오전",
+            "text": {
+              "ko": "자유 일정 — 798 예술구 / 자금성·경산공원 / 왕푸징 중 택1",
+              "en": "Free morning — choose one: 798 Art District / Forbidden City & Jingshan Park / Wangfujing"
+            }
+          },
+          {
+            "t": "중식",
+            "text": {
+              "ko": "중식 — 현지식",
+              "en": "Lunch — local dishes"
+            }
+          },
+          {
+            "t": "공항",
+            "text": {
+              "ko": "공항 이동 → 인천 도착",
+              "en": "Airport transfer → arrive Incheon"
+            }
+          }
+        ],
+        "meals": {
+          "b": {
+            "ko": "호텔식",
+            "en": "Hotel"
+          },
+          "l": {
+            "ko": "현지식",
+            "en": "Local"
+          },
+          "d": ""
+        }
+      }
+    ],
+    "hotels": [
+      {
+        "name": {
+          "ko": "4성 호텔 동급 (베이징 시내)",
+          "en": "4-star hotel or equivalent (Beijing)"
+        },
+        "grade": "4성",
+        "room": {
+          "ko": "2인 1실",
+          "en": "Twin sharing"
+        },
+        "amen": [
+          {
+            "ko": "조식",
+            "en": "Breakfast"
+          }
+        ],
+        "nights": 2,
+        "note": {
+          "ko": "4성 호텔 · 2인 1실 · 조식 포함 (확정 호텔은 출발 전 안내)",
+          "en": "4-star hotel · twin sharing · breakfast included (confirmed hotel advised before departure)"
+        }
+      }
+    ],
+    "notes": [
+      {
+        "ko": "확정: WRC 2027(2027.8.18~22, 이좡 北人亦创国际会展中心) · 제3회 세계 휴머노이드 로봇 운동회는 2027년 8월 베이징 개최가 확정되었습니다.",
+        "en": "Confirmed: WRC 2027 (18–22 Aug 2027, Beijing Etrong International Exhibition & Convention Center, Yizhuang) and the 3rd World Humanoid Robot Games (Beijing, August 2027)."
+      },
+      {
+        "ko": "미확정: 운동회 정확한 일자·경기장·세부 종목·티켓 가격은 공식 발표 전입니다. 위 일정은 2026년 제2회(8.22~26) 기준 표준안(가정)이며, 가격은 추정치로 최종 금액은 상담 후 확정가입니다.",
+        "en": "Not yet confirmed: the exact dates, venue, disciplines and ticket prices of the Games are announced officially later. The schedule above is a provisional standard plan based on the 2nd Games (22–26 Aug 2026), and the prices are estimates — the final amount is confirmed after consultation."
+      },
+      {
+        "ko": "대체 플랜: 티켓 미확보·일정 변경 시 WRC 2027 · 중국과학기술관 · 이좡 로봇산업원 · 만리장성 등으로 전환하거나 차액 정산 · 전액 환불 · 출발일 변경(1회) 중 선택할 수 있습니다.",
+        "en": "Fallback plan: if tickets are unavailable or the schedule changes, the trip switches to WRC 2027, the China Science and Technology Museum, the Yizhuang Robot Industrial Park, the Great Wall and others, or you may choose a price difference settlement, a full refund or a one-time departure date change."
+      },
+      {
+        "ko": "일정·항공·호텔·티켓 가격은 대회 공식 발표와 확정에 따라 변동될 수 있습니다. 여권 유효기간은 귀국일 기준 6개월 이상 남아 있어야 하며, 무비자 여부는 출발 전 재확인합니다.",
+        "en": "Itinerary, flights, hotels and ticket prices may change with the official announcement. Your passport must be valid for at least 6 months beyond the return date; visa-free status is reconfirmed before departure."
+      },
+      {
+        "ko": "출발 조건: 최소 4인~(소규모 8~12인) · 프리미엄석 2일 기준 · 일정은 2027년 8월 24~26일 가정(제2회 8.22~26 기준).",
+        "en": "Departure: from 4 travellers (small group 8–12) · two days of premium seats · itinerary assumed 24–26 Aug 2027 (based on the 2nd Games, 22–26 Aug 2026)."
+      },
+      {
+        "ko": "포함: 인천–베이징 왕복 항공(이코노미·세금·유류 포함) · 호텔(트랙별 등급·2인 1실·조식) · 전 일정 전용차량·기사·공항 송영 · 한국어 가이드 · 일정표상 식사·입장료·체험비 · 세계 휴머노이드 로봇 운동회 입장권 · 여행자보험(기본)·현지 데이터(eSIM)",
+        "en": "Included: return flights Incheon–Beijing (economy, taxes and fuel surcharges) · hotel by track grade (twin sharing, breakfast) · private vehicle, driver and airport transfers throughout · Korean-speaking guide · listed meals, admissions and experience fees · World Humanoid Robot Games tickets · basic travel insurance and local data (eSIM)"
+      },
+      {
+        "ko": "불포함: 여권·비자(무비자 여부 출발 전 재확인) 및 개인 서류 · 개인 경비(추가 식사·음료·주류·세탁·팁·쇼핑) · 선택 관광·옵션 · 대회 공식 굿즈·유료 체험 · 취소·변경 수수료 · 확정 전 변동분(유류할증료·환율·티켓 가격 확정에 따른 차액)",
+        "en": "Not included: passport and visa (visa-free status reconfirmed before departure) and personal documents · personal expenses (extra meals, drinks, alcohol, laundry, tips, shopping) · optional tours and options · official event merchandise and paid experiences · cancellation or change fees · changes before confirmation (fuel surcharge, exchange rate, ticket price differences)"
+      }
+    ]
   }
 };

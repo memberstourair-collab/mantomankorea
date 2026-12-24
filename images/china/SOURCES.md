@@ -135,3 +135,14 @@ CC BY / CC BY-SA 사진이며, 두 사이트 `/credits.html`(푸터 「사진 �
 | `china/cn21-b.webp` | Mutianyu, grande muraglia cinese, veduta (autunno 2024) 11.jpg | Francesco Bini | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Mutianyu,_grande_muraglia_cinese,_veduta_(autunno_2024)_11.jpg |
 | `china/cn21-c.webp` | Rows of terracota warriors are arranged in rows of pits (35648437816).jpg | shankar s. from Dubai, united arab emirates | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Rows_of_terracota_warriors_are_arranged_in_rows_of_pits_(35648437816).jpg |
 | `china/cn21-d.webp` | 20170130从上海中心大厦观景台眺望陆家嘴和外滩夜景.jpg | MasaneMiyaPA | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:20170130%E4%BB%8E%E4%B8%8A%E6%B5%B7%E4%B8%AD%E5%BF%83%E5%A4%A7%E5%8E%A6%E8%A7%82%E6%99%AF%E5%8F%B0%E7%9C%BA%E6%9C%9B%E9%99%86%E5%AE%B6%E5%98%B4%E5%92%8C%E5%A4%96%E6%BB%A9%E5%A4%9C%E6%99%AF.jpg |
+
+## 2027 베이징 로봇 격투·휴머노이드 투어 3트랙 — rb01 (2026-12-24 추가)
+
+`rb01-*` 3장은 '2027 베이징 로봇 격투·휴머노이드 투어' 3트랙(MTA-OB-BJRB-A · B · C) 대표 사진입니다.
+Wikimedia Commons에서 내려받아 1200px WebP(품질 78)로 줄였고, 두 사이트 `/credits.html` 에 원본 제목·저작자·라이선스를 표기했습니다.
+
+| 파일 | 원본 제목 | 저작자 | 라이선스 | 원본 |
+|---|---|---|---|---|
+| `china/rb01-a.webp` | China Science and Technology Museum (20210403155720).jpg | N509FZ | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:China_Science_and_Technology_Museum_(20210403155720).jpg |
+| `china/rb01-b.webp` | Humanoid Robot.webp | Wikideas1 | CC0 | https://commons.wikimedia.org/wiki/File:Humanoid_Robot.webp |
+| `china/rb01-c.webp` | Ameca Generation 1.jpg | Willy Jackson | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Ameca_Generation_1.jpg |

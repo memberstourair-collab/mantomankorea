@@ -1764,5 +1764,342 @@ window.MM_CN = [
  "sumZh": "在海口住四晚、从容游览的5天4晚观光。第二天游钟楼、骑楼老街、海南省博物馆、五公祠和南北广益市场；第三天前往海口地质公园、海南热带野生动植物园和HCC海岸夜景。第四天全天自由；最后一天逛万绿园，午餐涮涮锅后乘15:30海南航空返回仁川。无购物·无自费·无小费（3無）商品，希尔顿欢朋、通派、铂尔曼、威斯汀酒店任选，售价按酒店另行填写/咨询。",
  "sumJa": "海口に4泊してゆとりを持って巡る4泊5日の観光です。2日目は鐘楼、騎楼老街、海南省博物館、五公祠、南北広益市場へ。3日目は海口地質公園、海南熱帯野生動植物園、HCC海岸夜景まで足を延ばします。4日目は終日フリー。最終日は万緑園を散策し、しゃぶしゃぶの昼食後に15時30分の海南航空で仁川へ。ショッピングなし・オプションなし・チップなし（3無）の商品で、ヒルトン ハンプトン バイ、トンパイ、プルマン、ウェスティンからホテルを選べます。販売価格はホテル別の記入欄へ別途記入／お問い合わせ。",
  "sumRu": "Экскурсионный тур на 5 дней и 4 ночи с четырьмя ночами в Хаоукоу. Второй день: Башня-колокол, улица Цилоу, музей Хайнаня, храм Угунци и рынок Наньбэй Гуанъи; третий — геопарк Хаоукоу, тропический зоопарк и ночная набережная HCC. Четвёртый день полностью свободен, в последний — парк Ваньлюй, обед шуабу-шуабу и рейс Hainan Airlines в 15:30. Тур «без шопинга, доп. опций и чаевых» (3-NO): выбирайте Hampton by Hilton, Tongpai, Pullman или The Westin; цена продажи вписывается отдельно по отелю / по запросу."
+},
+{
+ "code": "MTA-OB-BJRB-A",
+ "ko": "[2027 베이징 로봇 캠프 · 가족·키즈] 베이징 휴머노이드 로봇 캠프 — 제3회 세계 휴머노이드 로봇 운동회 직관 · 중국과학기술관 · 무티위 만리장성 (3박4일·4박5일)",
+ "en": "[2027 Beijing Robot Camp · Family] Beijing Humanoid Robot Camp — World Humanoid Robot Games, China Science and Technology Museum, Mutianyu Great Wall (3N4D / 4N5D)",
+ "zh": "【2027北京机器人营·亲子】北京人形机器人营 — 第三届世界人形机器人运动会观赛 · 中国科学技术馆 · 慕田峪长城（3晚4天·4晚5天）",
+ "zh-TW": "【2027北京機器人營·親子】北京人形機器人營 — 第三屆世界人形機器人運動會觀賽 · 中國科學技術館 · 慕田峪長城（3晚4天·4晚5天）",
+ "ja": "【2027北京ロボットキャンプ・家族】北京ヒューマノイド・ロボットキャンプ — 第3回世界ヒューマノイドロボット運動会観戦 · 中国科学技術館 · 慕田峪長城（3泊4日・4泊5日）",
+ "ru": "[Пекин, робот-кемп 2027 · для семей] Пекинский лагерь гуманоидных роботов — Всемирные игры гуманоидных роботов · Музей науки и техники Китая · Великая стена Мутяньюй (4 дня / 5 дней)",
+ "region": "china",
+ "subregion": "beijing",
+ "style": [
+  "family"
+ ],
+ "days": 4,
+ "nights": 3,
+ "dur": "",
+ "price": null,
+ "photo": "images/china/rb01-a.webp",
+ "badge": "가족·키즈 로봇",
+ "min": 8,
+ "priv": true,
+ "three": false,
+ "sum": "인천에서 베이징으로 떠나 3박 4일(또는 4박 5일) 동안 제3회 세계 휴머노이드 로봇 운동회와 중국과학기술관, 무티위 만리장성·이화원을 함께 도는 가족·키즈 로봇 캠프입니다. 둘째 날은 휴머노이드 로봇 운동회를 종일 관람하고(예선·자유 격투 40·58·80kg·로봇 인터랙션 존), 셋째 날은 무티위 만리장성(케이블카·토보)과 이화원(곤명호 유람선)을 돕니다. 마지막 날은 칭화·베이징대 캠퍼스 투어(승인 시) 또는 운동회 오전 세션을 본 뒤 귀국합니다. 4성 호텔 2인 1실·조식, 전용차량, 한국어 가이드, 일정표상 식사·입장료·체험비, 여행자보험(기본)·eSIM이 포함됩니다. 예상 상담가(추정·상담 후 확정가)는 3박4일 성인 179~195만 원·아동(2~11세) 115~128만 원, 4박5일 성인 216~236만 원·아동 135~148만 원입니다. 최소 8인(가족 3가구~) 출발이며, 운동회 정확한 일자·경기장·티켓 가격은 공식 발표 전으로 일정은 2026년 제2회(8.22~26) 기준 표준안(가정)입니다.",
+ "sumEn": "A family and kids robot camp from Incheon to Beijing for 3 nights 4 days (or 4 nights 5 days), combining the 3rd World Humanoid Robot Games with the China Science and Technology Museum, the Mutianyu Great Wall and the Summer Palace. Day two is a full day at the Humanoid Robot Games (preliminaries, free fight 40·58·80kg, robot interaction zone); day three covers Mutianyu Great Wall (cable car and toboggan) and the Summer Palace (Kunming Lake cruise). On the last day you visit the Tsinghua and Peking University campuses (subject to approval) or catch the morning Games session before flying home. A 4-star hotel (twin sharing, breakfast), private vehicle, Korean-speaking guide, listed meals, admissions and experience fees, basic travel insurance and eSIM are included. Estimated consultation price (provisional; final price after consultation): 3N4D adult KRW 1.79–1.95M, child (2–11) KRW 1.15–1.28M; 4N5D adult KRW 2.16–2.36M, child KRW 1.35–1.48M. Departs from 8 travellers (about 3 families); the exact Games dates, venue and ticket prices are not yet announced, and the schedule is a provisional standard plan based on the 2nd Games (22–26 Aug 2026).",
+ "sumZh": "从仁川飞往北京，3晚4天（或4晚5天）的家庭亲子机器人营：第三届世界人形机器人运动会、中国科学技术馆、慕田峪长城与颐和园一站同游。第二天全天观看世界人形机器人运动会（预赛、自由格斗40·58·80公斤级、机器人互动区）；第三天游览慕田峪长城（缆车·滑道）与颐和园（昆明湖游船）；最后一天参观清华·北京大学校园（需审批）或观看运动会上午场次后回国。含4星酒店2人1间·早餐、专车、韩语导游、行程表所列餐食·门票·体验费、旅行保险（基本）·eSIM。预估咨询价（推算·咨询后确定价）：3晚4天成人179~195万韩元·儿童（2~11岁）115~128万韩元；4晚5天成人216~236万韩元·儿童135~148万韩元。8人起发团（约3个家庭），运动会确切日期·场馆·票价尚未公布，行程按2026年第二届（8.22~26）标准方案（暂定）。",
+ "sumJa": "仁川から北京へ、3泊4日（または4泊5日）の家族・キッズ向けロボットキャンプです。第3回世界ヒューマノイドロボット運動会と中国科学技術館、慕田峪長城・頤和園を巡ります。2日目はヒューマノイドロボット運動会を終日観戦（予選・フリー格闘40・58・80kg・ロボットインタラクションゾーン）、3日目は慕田峪長城（ケーブルカー・トボガン）と頤和園（昆明湖遊覧船）へ。最終日は清華・北京大学のキャンパス見学（承認時）または運動会午前セッションの後に帰国します。4つ星ホテル2名1室・朝食、専用車、韓国語ガイド、日程表の食事・入場料・体験費、海外旅行保険（基本）・eSIMを含みます。予想相談価格（推定・相談後確定）：3泊4日 大人179〜195万ウォン・子供（2〜11歳）115〜128万ウォン、4泊5日 大人216〜236万ウォン・子供135〜148万ウォン。最少8名（約3家族）から出発。運動会の正確な日程・会場・チケット価格は未発表で、日程は2026年第2回（8.22〜26）基準の標準案（仮定）です。",
+ "sumRu": "Семейный робот-кемп из Инчхона в Пекин на 4 дня / 3 ночи (или 5 дней / 4 ночи): 3-и Всемирные игры гуманоидных роботов, Музей науки и техники Китая, Великая стена Мутяньюй и Ихэюань. Второй день — полный день на Играх гуманоидных роботов (отбор, свободные бои 40·58·80 кг, зона роботов); третий — Мутяньюй (канатная дорога и тобогган) и Ихэюань (круиз по озеру Куньмин); в последний день — кампусы Университета Цинхуа и Пекинского университета (по согласованию) или утренняя сессия Игр, затем домой. Включено: отель 4*, двухместное размещение с завтраком, частный транспорт, гид с корейским языком, питание по программе, билеты и сборы, базовая страховка и eSIM. Ориентировочная цена по консультации (предварительно): 4 дня — взрослый 1,79–1,95 млн вон, ребёнок (2–11 лет) 1,15–1,28 млн вон; 5 дней — взрослый 2,16–2,36 млн вон, ребёнок 1,35–1,48 млн вон. Группа от 8 человек (около 3 семей). Точные даты, место и цены билетов Игр ещё не объявлены; программа составлена по стандарту 2-х Игр 2026 года (22–26 августа).",
+ "it": [
+  "1일차 인천 → 베이징 — 인천 출발 · 베이징 도착(항공편·시각은 상담 후 확정) · 중국과학기술관(로봇·어린이 과학 체험) · 전용차량으로 호텔 이동 · 체크인",
+  "2일차 휴머노이드 로봇 운동회 종일 관람 ① — 호텔 조식 · 제3회 세계 휴머노이드 로봇 운동회 종일 관람(예선·자유 격투 40·58·80kg) · 로봇 인터랙션 존 체험 · 호텔 투숙",
+  "3일차 무티위 만리장성 · 이화원 — 호텔 조식 · 오전 무티위 만리장성(케이블카·토보) · 중식 현지식 · 오후 이화원(곤명호 유람선) · 호텔 투숙",
+  "4일차 칭화·베이징대 캠퍼스 투어 → 인천 — 호텔 조식 · 오전 칭화·베이징대 캠퍼스 투어(승인 시) 또는 운동회 오전 세션 · 중식 · 공항 이동 · 인천 도착"
+ ],
+ "itEn": [
+  "Day 1 Incheon → Beijing — depart Incheon · arrive Beijing (flight and time confirmed on consultation) · China Science and Technology Museum (robots and hands-on science for kids) · private vehicle to the hotel · check-in",
+  "Day 2 Humanoid Robot Games, full day ① — hotel breakfast · 3rd World Humanoid Robot Games, full-day viewing (preliminaries, free fight 40·58·80kg) · robot interaction zone · hotel night",
+  "Day 3 Mutianyu Great Wall · Summer Palace — hotel breakfast · morning at Mutianyu Great Wall (cable car and toboggan) · local lunch · afternoon at the Summer Palace (Kunming Lake cruise) · hotel night",
+  "Day 4 Tsinghua · Peking University campus tour → Incheon — hotel breakfast · morning Tsinghua and Peking University campus tour (subject to approval) or Games morning session · lunch · airport transfer · arrive Incheon"
+ ],
+ "inc": [
+  "인천–베이징 왕복 항공(이코노미 · 세금·유류 포함)",
+  "호텔(트랙별 등급 · 2인 1실 · 조식 포함)",
+  "전 일정 전용차량 · 기사 · 공항 송영",
+  "한국어 가이드 / Track B 비즈니스 통역",
+  "일정표상 식사 및 입장료·체험비",
+  "세계 휴머노이드 로봇 운동회 입장권(트랙별 일수·등급)",
+  "WRC 2027 · 중국과학기술관 · 이좡 참관(일정 포함 시)",
+  "여행자보험(기본) · 현지 데이터(eSIM) · 국내 수속 안내"
+ ],
+ "incEn": [
+  "Return flights Incheon–Beijing (economy, taxes and fuel surcharges included)",
+  "Hotel by track grade (twin sharing, breakfast included)",
+  "Private vehicle, driver and airport transfers throughout",
+  "Korean-speaking guide / business interpretation on Track B",
+  "Meals, admissions and experience fees listed in the itinerary",
+  "World Humanoid Robot Games tickets (days and seating by track)",
+  "WRC 2027, China Science and Technology Museum and Yizhuang visits where listed",
+  "Basic travel insurance, local data (eSIM) and domestic procedure guidance"
+ ],
+ "exc": [
+  "여권·비자(무비자 여부 출발 전 재확인) 및 개인 서류",
+  "개인 경비(추가 식사·음료·주류·세탁·팁·쇼핑)",
+  "선택 관광·옵션(비즈니스석 1인실·연장 숙박·좌석 업그레이드)",
+  "대회 공식 굿즈·유료 체험, 기업 미팅 주선비, 기념품",
+  "취소·변경 수수료, 천재지변·대회 연기로 인한 추가 비용",
+  "확정 전 변동분(유류할증료·환율·티켓 가격 확정에 따른 차액)",
+  "Track B: 네트워킹 만찬 외 기업 미팅 주선비용"
+ ],
+ "excEn": [
+  "Passport, visa (visa-free status reconfirmed before departure) and personal documents",
+  "Personal expenses (extra meals, drinks, alcohol, laundry, tips, shopping)",
+  "Optional tours and options (business-class single room, extended stay, seat upgrade)",
+  "Official event merchandise and paid experiences, corporate meeting arrangement fees, souvenirs",
+  "Cancellation or change fees, and extra costs from natural disasters or event postponement",
+  "Changes before confirmation (fuel surcharge, exchange rate, ticket price differences)",
+  "Track B: corporate meeting arrangement fees other than the networking dinner"
+ ],
+ "tags": [
+  "#2027로봇",
+  "#휴머노이드",
+  "#가족·키즈",
+  "#WRC2027",
+  "#베이징"
+ ],
+ "dep": {
+  "ko": "2027년 8월 22~25일(3박4일 가정) / 22~26일(4박5일 가정) · 최소 8인(가족 3가구~) 출발 · 항공편·시각은 상담 후 확정",
+  "en": "22–25 Aug 2027 (3N4D, assumed) / 22–26 Aug (4N5D, assumed) · from 8 travellers (about 3 families) · flight and time confirmed on consultation"
+ },
+ "city": {
+  "ko": "베이징",
+  "en": "Beijing"
+ },
+ "meet": [
+  {
+   "t": "상담 후 확정",
+   "ko": "인천 출발 → 베이징 도착 (항공편은 상담 후 확정)",
+   "en": "Incheon → Beijing (flight confirmed on consultation)"
+  }
+ ],
+ "tz": "Asia/Shanghai",
+ "rooms": [
+  1,
+  2
+ ],
+ "roomJoin": false,
+ "care": [
+  "airportPickup",
+  "car",
+  "guide",
+  "emergency"
+ ],
+ "guide": true
+},
+{
+ "code": "MTA-OB-BJRB-B",
+ "ko": "[2027 베이징 로봇 위크 기업 시찰 · B2E] 베이징 로봇 위크 기업 기술 시찰 — WRC 2027 참관 · 이좡 로봇산업원·구심지능로봇혁신센터 견학 · 산업 특강·네트워킹 만찬 (3박4일)",
+ "en": "[2027 Beijing Robot Week · Corporate B2E] Beijing Robot Week Corporate Tech Mission — WRC 2027, Yizhuang Robot Industrial Park & Gushin Intelligence Innovation Center, industry lecture and networking dinner (3N4D)",
+ "zh": "【2027北京机器人周·企业B2E】北京机器人周企业技术考察 — WRC 2027参观 · 亦庄机器人产业园·具身智能机器人创新中心考察 · 产业讲座与交流晚宴（3晚4天）",
+ "zh-TW": "【2027北京機器人週·企業B2E】北京機器人週企業技術考察 — WRC 2027參觀 · 亦莊機器人產業園·具身智能機器人創新中心考察 · 產業講座與交流晚宴（3晚4天）",
+ "ja": "【2027北京ロボットウィーク・企業B2E】北京ロボットウィーク企業技術視察 — WRC 2027視察 · 亦荘ロボット産業園・具身智能ロボットイノベーションセンター視察 · 産業講座・ネットワーキングディナー（3泊4日）",
+ "ru": "[Пекин, Неделя роботов 2027 · корпоративный B2E] Пекинская Неделя роботов — деловая технологическая миссия: WRC 2027 · робопарк Ичжуан и центр инноваций · отраслевая лекция и нетворкинг-ужин (3 ночи / 4 дня)",
+ "region": "china",
+ "subregion": "beijing",
+ "style": [
+  "group"
+ ],
+ "days": 4,
+ "nights": 3,
+ "dur": "",
+ "price": null,
+ "photo": "images/china/rb01-b.webp",
+ "badge": "B2E · WRC 2027",
+ "min": 8,
+ "priv": true,
+ "three": false,
+ "sum": "기업 임원·연구소·투자사·지자체를 위한 베이징 로봇 위크 3박 4일 기업 기술 시찰입니다. 2027 세계 로봇 대회(WRC 2027 · 8.18~22 확정 · 이좡 北人亦创国际会展中心) 참관을 중심으로 휴머노이드 로봇 운동회 관람, 이좡 로봇산업원·机器人大世界(Robot Mall)·구심지능로봇혁신센터 견학(7~10영업일 전 명단 제출), 산업 특강과 네트워킹 만찬을 진행합니다. 5성 호텔 2인 1실·조식, 비즈니스 통역, 전용차량, 일정표상 식사·입장료, 여행자보험(기본)·eSIM이 포함됩니다. 예상 상담가(추정·상담 후 확정가)는 1인 245~270만 원(부가세 별도·옵션 분리 견적)입니다. 최소 8인~(12인 권장·30인 초과 시 분반) 출발이며, 일정은 2027년 8월 19~22일 가정입니다.",
+ "sumEn": "A 4-day corporate technology mission for executives, research institutes, investors, local governments and associations during Beijing Robot Week. Centred on WRC 2027 (18–22 Aug 2027, confirmed, Beijing Etrong International Exhibition & Convention Center in Yizhuang), the programme adds the Humanoid Robot Games, guided visits to the Yizhuang Robot Industrial Park, Robot Mall (机器人大世界) and the Gushin Intelligence Robot Innovation Center (roster submitted 7–10 business days ahead), an industry lecture and a networking dinner. A 5-star hotel (twin sharing, breakfast), business interpretation, private vehicle, listed meals and admissions, basic travel insurance and eSIM are included. Estimated consultation price (provisional): KRW 2.45–2.70M per person (VAT excluded; options quoted separately). Departs from 8 travellers (12 recommended; split into groups if over 30); itinerary assumed 19–22 Aug 2027.",
+ "sumZh": "面向企业高管、研究院所、投资机构与地方政府的2027北京机器人周3晚4天企业技术考察。以2027世界机器人大会（WRC 2027，8月18—22日确定，亦庄北人亦创国际会展中心）参观为核心，并安排人形机器人运动会观摩、亦庄机器人产业园·机器人大世界（Robot Mall）·具身智能机器人创新中心考察（提前7—10个工作日提交名单）、产业讲座与交流晚宴。含5星酒店2人1间·早餐、商务翻译、专车、行程表所列餐食·门票、旅行保险（基本）·eSIM。预估咨询价（推算·咨询后确定价）：每人245~270万韩元（增值税另计·选项分开报价）。8人起发团（建议12人，超过30人分组），行程暂定2027年8月19—22日。",
+ "sumJa": "企業幹部・研究機関・投資家・自治体・協会向けの、北京ロボットウィーク3泊4日 企業技術視察です。2027世界ロボット大会（WRC 2027・8月18〜22日確定・亦荘の北人亦創国際会展センター）の視察を中心に、ヒューマノイドロボット運動会の観覧、亦荘ロボット産業園・机器人大世界（Robot Mall）・具身智能ロボットイノベーションセンターの視察（7〜10営業日前に名簿提出）、産業講座とネットワーキングディナーを実施します。5つ星ホテル2名1室・朝食、ビジネス通訳、専用車、日程表の食事・入場料、海外旅行保険（基本）・eSIMを含みます。予想相談価格（推定・相談後確定）：お一人様245〜270万ウォン（付加価値税別・オプションは別見積り）。最少8名〜（12名推奨、30名超は分班）、日程は2027年8月19〜22日（仮定）。",
+ "sumRu": "Корпоративная технологическая миссия на Пекинскую неделю роботов (4 дня / 3 ночи) для руководителей, НИИ, инвесторов, муниципалитетов и ассоциаций. В центре — WRC 2027 (18–22 августа 2027, подтверждено, выставочный центр Бэйжэнь Ичуан в районе Ичжуан), а также Игры гуманоидных роботов, визиты в робопарк Ичжуан, Robot Mall (机器人大世界) и инновационный центр робототехники Гушин (список за 7–10 рабочих дней), отраслевая лекция и нетворкинг-ужин. Включено: отель 5* (двухместное размещение, завтрак), деловой перевод, частный транспорт, питание и билеты по программе, базовая страховка и eSIM. Ориентировочная цена по консультации (предварительно): 2,45–2,70 млн вон на человека (без НДС, опции — отдельная смета). Группа от 8 человек (рекомендуется 12; при >30 — деление), даты предварительно 19–22 августа 2027 г.",
+ "it": [
+  "1일차 인천 → 베이징 — 인천 출발 · 베이징 도착(항공편·시각은 상담 후 확정) · WRC 2027 참관 ① (전시·기업 부스 · 확정 일정 8.18~22) · 호텔 체크인",
+  "2일차 이좡 로봇산업원 · 구심지능로봇혁신센터 — 호텔 조식 · 이좡 로봇산업원 · 机器人大世界(Robot Mall) · 구심지능로봇혁신센터 중시험증 플랫폼 견학 · 산업 특강 · 네트워킹 만찬",
+  "3일차 WRC 2027 참관 ② · 휴머노이드 로봇 운동회 — 호텔 조식 · WRC 2027 참관 ② (전 연령 공개일) 또는 휴머노이드 로봇 운동회 개막·예선 관람(프리미엄석) · 석식 현지식",
+  "4일차 798 예술구 · 중관촌 → 인천 — 호텔 조식 · 오전 798 예술구 또는 중관촌 기업 미팅(선택) · 중식 · 공항 이동 · 인천 도착"
+ ],
+ "itEn": [
+  "Day 1 Incheon → Beijing — depart Incheon · arrive Beijing (flight and time confirmed on consultation) · WRC 2027 visit ① (exhibition and corporate booths · confirmed dates 18–22 Aug) · hotel check-in",
+  "Day 2 Yizhuang Robot Industrial Park · Gushin Intelligence Innovation Center — hotel breakfast · Yizhuang Robot Industrial Park and Robot Mall (机器人大世界) · Gushin Intelligence Robot Innovation Center pilot-test platform visit · industry lecture · networking dinner",
+  "Day 3 WRC 2027 visit ② · Humanoid Robot Games — hotel breakfast · WRC 2027 visit ② (public day) or Humanoid Robot Games opening and preliminaries (premium seats) · local dinner",
+  "Day 4 798 Art District · Zhongguancun → Incheon — hotel breakfast · morning at 798 Art District or a Zhongguancun company meeting (optional) · lunch · airport transfer · arrive Incheon"
+ ],
+ "inc": [
+  "인천–베이징 왕복 항공(이코노미 · 세금·유류 포함)",
+  "호텔(트랙별 등급 · 2인 1실 · 조식 포함)",
+  "전 일정 전용차량 · 기사 · 공항 송영",
+  "한국어 가이드 / Track B 비즈니스 통역",
+  "일정표상 식사 및 입장료·체험비",
+  "세계 휴머노이드 로봇 운동회 입장권(트랙별 일수·등급)",
+  "WRC 2027 · 중국과학기술관 · 이좡 참관(일정 포함 시)",
+  "여행자보험(기본) · 현지 데이터(eSIM) · 국내 수속 안내"
+ ],
+ "incEn": [
+  "Return flights Incheon–Beijing (economy, taxes and fuel surcharges included)",
+  "Hotel by track grade (twin sharing, breakfast included)",
+  "Private vehicle, driver and airport transfers throughout",
+  "Korean-speaking guide / business interpretation on Track B",
+  "Meals, admissions and experience fees listed in the itinerary",
+  "World Humanoid Robot Games tickets (days and seating by track)",
+  "WRC 2027, China Science and Technology Museum and Yizhuang visits where listed",
+  "Basic travel insurance, local data (eSIM) and domestic procedure guidance"
+ ],
+ "exc": [
+  "여권·비자(무비자 여부 출발 전 재확인) 및 개인 서류",
+  "개인 경비(추가 식사·음료·주류·세탁·팁·쇼핑)",
+  "선택 관광·옵션(비즈니스석 1인실·연장 숙박·좌석 업그레이드)",
+  "대회 공식 굿즈·유료 체험, 기업 미팅 주선비, 기념품",
+  "취소·변경 수수료, 천재지변·대회 연기로 인한 추가 비용",
+  "확정 전 변동분(유류할증료·환율·티켓 가격 확정에 따른 차액)",
+  "Track B: 네트워킹 만찬 외 기업 미팅 주선비용"
+ ],
+ "excEn": [
+  "Passport, visa (visa-free status reconfirmed before departure) and personal documents",
+  "Personal expenses (extra meals, drinks, alcohol, laundry, tips, shopping)",
+  "Optional tours and options (business-class single room, extended stay, seat upgrade)",
+  "Official event merchandise and paid experiences, corporate meeting arrangement fees, souvenirs",
+  "Cancellation or change fees, and extra costs from natural disasters or event postponement",
+  "Changes before confirmation (fuel surcharge, exchange rate, ticket price differences)",
+  "Track B: corporate meeting arrangement fees other than the networking dinner"
+ ],
+ "tags": [
+  "#WRC2027",
+  "#B2E",
+  "#기업시찰",
+  "#이좡",
+  "#휴머노이드"
+ ],
+ "dep": {
+  "ko": "2027년 8월 19~22일(가정 · WRC 2027 8.18~22 확정 반영) · 최소 8인~(12인 권장·30인 초과 시 분반) 출발 · 항공편·시각은 상담 후 확정",
+  "en": "19–22 Aug 2027 (assumed · WRC 2027 18–22 Aug confirmed) · from 8 travellers (12 recommended; split if over 30) · flight and time confirmed on consultation"
+ },
+ "city": {
+  "ko": "베이징",
+  "en": "Beijing"
+ },
+ "meet": [
+  {
+   "t": "상담 후 확정",
+   "ko": "인천 출발 → 베이징 도착 (항공편은 상담 후 확정)",
+   "en": "Incheon → Beijing (flight confirmed on consultation)"
+  }
+ ],
+ "tz": "Asia/Shanghai",
+ "rooms": [
+  1,
+  2
+ ],
+ "roomJoin": false,
+ "care": [
+  "airportPickup",
+  "car",
+  "guide",
+  "emergency"
+ ],
+ "guide": true
+},
+{
+ "code": "MTA-OB-BJRB-C",
+ "ko": "[2027 베이징 로봇 격투 직관 익스프레스] 베이징 로봇 격투 직관 2박3일 — 결승·자유 격투 핵심 세션 2일 집중 관람(프리미엄석) · 올림픽공원·빙사대 야경 · 자유 일정 (2박3일)",
+ "en": "[2027 Beijing Robot Fight Express] Beijing Robot Fight Viewing 3D2N — two-day finals and free-fight sessions (premium seats), Olympic Park & Ice Cube night view, free day (2N3D)",
+ "zh": "【2027北京机器人格斗观赛直通车】北京机器人格斗观赛3天2晚 — 决赛·自由格斗核心场次2天集中观赛（尊享席）· 奥林匹克公园·冰立方夜景 · 自由行程（2晚3天）",
+ "zh-TW": "【2027北京機器人格鬥觀賽直通車】北京機器人格鬥觀賽3天2晚 — 決賽·自由格鬥核心場次2天集中觀賽（尊享席）· 奧林匹克公園·冰立方夜景 · 自由行程（2晚3天）",
+ "ja": "【2027北京ロボット格闘観戦エクスプレス】北京ロボット格闘観戦 2泊3日 — 決勝・フリー格闘の核心セッションを2日間集中観戦（プレミアム席）· オリンピック公園・氷立方の夜景 · フリータイム（2泊3日）",
+ "ru": "[Пекин, бои роботов 2027 · экспресс] Пекин: бои роботов, 3 дня / 2 ночи — два дня финалов и свободных боёв (премиум-трибуна), вечерний Олимпийский парк и «Ледяной куб», свободный день (2 ночи / 3 дня)",
+ "region": "china",
+ "subregion": "beijing",
+ "style": [
+  "active"
+ ],
+ "days": 3,
+ "nights": 2,
+ "dur": "",
+ "price": null,
+ "photo": "images/china/rb01-c.webp",
+ "badge": "격투 직관 2박3일",
+ "min": 4,
+ "priv": true,
+ "three": false,
+ "sum": "로봇 격투 매니아·성인을 위한 베이징 2박 3일 직관 익스프레스입니다. 제3회 세계 휴머노이드 로봇 운동회의 결승·자유 격투(40·58·80kg) 핵심 세션을 2일 동안 프리미엄석에서 집중 관람하고, 올림픽공원·빙사대 야경을 돌아봅니다. 마지막 날은 798 예술구, 자금성·경산공원, 왕푸징 중 한 곳을 골라 자유 일정으로 보냅니다. 4성 호텔 2인 1실·조식, 프리미엄석 2일, 전용차량, 일정표상 식사·입장료, 여행자보험(기본)·eSIM이 포함됩니다. 예상 상담가(추정·상담 후 확정가)는 1인 160~180만 원입니다. 최소 4인~(소규모 8~12인) 출발이며, 일정은 2027년 8월 24~26일 가정입니다.",
+ "sumEn": "A 3-day express viewing trip for robot-fight fans and adults. You take in the key finals and free-fight sessions (40·58·80kg) of the 3rd World Humanoid Robot Games from premium seats over two days, plus the Olympic Park and Ice Cube night view. The last day is free to choose one of 798 Art District, the Forbidden City with Jingshan Park, or Wangfujing. A 4-star hotel (twin sharing, breakfast), two days of premium seats, private vehicle, listed meals and admissions, basic travel insurance and eSIM are included. Estimated consultation price (provisional): KRW 1.60–1.80M per person. Departs from 4 travellers (small group 8–12); itinerary assumed 24–26 Aug 2027.",
+ "sumZh": "面向机器人格斗爱好者与成人的北京3天2晚观赛直通车。两天在尊享席集中观看第三届世界人形机器人运动会决赛与自由格斗（40·58·80公斤级）核心场次，并游览奥林匹克公园·冰立方夜景。最后一天自由选择798艺术区、故宫·景山公园或王府井之一。含4星酒店2人1间·早餐、2天尊享席、专车、行程表所列餐食·门票、旅行保险（基本）·eSIM。预估咨询价（推算·咨询后确定价）：每人160~180万韩元。4人起发团（小团8~12人），行程暂定2027年8月24—26日。",
+ "sumJa": "ロボット格闘マニア・成人向けの北京2泊3日 観戦エクスプレスです。第3回世界ヒューマノイドロボット運動会の決勝・フリー格闘（40・58・80kg）核心セッションを2日間プレミアム席で集中観戦し、オリンピック公園・氷立方の夜景を訪れます。最終日は798芸術地区、故宮・景山公園、王府井から一つ選ぶフリータイム。4つ星ホテル2名1室・朝食、プレミアム席2日、専用車、日程表の食事・入場料、海外旅行保険（基本）・eSIMを含みます。予想相談価格（推定・相談後確定）：お一人様160〜180万ウォン。最少4名〜（少人数8〜12名）出発、日程は2027年8月24〜26日（仮定）。",
+ "sumRu": "Экспресс-тур на 3 дня / 2 ночи для взрослых любителей робобоёв. Два дня — ключевые сессии финалов и свободных боёв (40·58·80 кг) 3-х Всемирных игр гуманоидных роботов с премиум-трибуны, плюс вечерний Олимпийский парк и «Ледяной куб». В последний день — свободный выбор: 798 Art District, Запретный город с парком Цзиншань или Ванфуцзин. Включено: отель 4* (двухместное размещение, завтрак), премиум-трибуна на 2 дня, частный транспорт, питание и билеты по программе, базовая страховка и eSIM. Ориентировочная цена по консультации (предварительно): 1,60–1,80 млн вон на человека. Группа от 4 человек (малая группа 8–12), даты предварительно 24–26 августа 2027 г.",
+ "it": [
+  "1일차 인천 → 베이징 — 인천 출발 · 베이징 도착(항공편·시각은 상담 후 확정) · 운동회 관람 ① (준결승·격투 세션) · 올림픽공원·빙사대 야경 · 호텔 체크인",
+  "2일차 운동회 관람 ②③ — 호텔 조식 · 오전 관람 ② · 오후 관람 ③ (자유 격투 40·58·80kg 결승·시상) · 저녁 자유(구이제·산리툰 추천)",
+  "3일차 자유 일정 → 인천 — 호텔 조식 · 오전 자유 일정(798 예술구 / 자금성·경산공원 / 왕푸징 택1) · 중식 · 공항 이동 · 인천 도착"
+ ],
+ "itEn": [
+  "Day 1 Incheon → Beijing — depart Incheon · arrive Beijing (flight and time confirmed on consultation) · Games session ① (semi-finals and fight sessions) · Olympic Park and Ice Cube night view · hotel check-in",
+  "Day 2 Games sessions ②③ — hotel breakfast · morning session ② · afternoon session ③ (free fight 40·58·80kg finals and medal ceremony) · free evening (Guijie / Sanlitun suggested)",
+  "Day 3 Free morning → Incheon — hotel breakfast · free morning (choose one: 798 Art District / Forbidden City & Jingshan Park / Wangfujing) · lunch · airport transfer · arrive Incheon"
+ ],
+ "inc": [
+  "인천–베이징 왕복 항공(이코노미 · 세금·유류 포함)",
+  "호텔(트랙별 등급 · 2인 1실 · 조식 포함)",
+  "전 일정 전용차량 · 기사 · 공항 송영",
+  "한국어 가이드 / Track B 비즈니스 통역",
+  "일정표상 식사 및 입장료·체험비",
+  "세계 휴머노이드 로봇 운동회 입장권(트랙별 일수·등급)",
+  "WRC 2027 · 중국과학기술관 · 이좡 참관(일정 포함 시)",
+  "여행자보험(기본) · 현지 데이터(eSIM) · 국내 수속 안내"
+ ],
+ "incEn": [
+  "Return flights Incheon–Beijing (economy, taxes and fuel surcharges included)",
+  "Hotel by track grade (twin sharing, breakfast included)",
+  "Private vehicle, driver and airport transfers throughout",
+  "Korean-speaking guide / business interpretation on Track B",
+  "Meals, admissions and experience fees listed in the itinerary",
+  "World Humanoid Robot Games tickets (days and seating by track)",
+  "WRC 2027, China Science and Technology Museum and Yizhuang visits where listed",
+  "Basic travel insurance, local data (eSIM) and domestic procedure guidance"
+ ],
+ "exc": [
+  "여권·비자(무비자 여부 출발 전 재확인) 및 개인 서류",
+  "개인 경비(추가 식사·음료·주류·세탁·팁·쇼핑)",
+  "선택 관광·옵션(비즈니스석 1인실·연장 숙박·좌석 업그레이드)",
+  "대회 공식 굿즈·유료 체험, 기업 미팅 주선비, 기념품",
+  "취소·변경 수수료, 천재지변·대회 연기로 인한 추가 비용",
+  "확정 전 변동분(유류할증료·환율·티켓 가격 확정에 따른 차액)",
+  "Track B: 네트워킹 만찬 외 기업 미팅 주선비용"
+ ],
+ "excEn": [
+  "Passport, visa (visa-free status reconfirmed before departure) and personal documents",
+  "Personal expenses (extra meals, drinks, alcohol, laundry, tips, shopping)",
+  "Optional tours and options (business-class single room, extended stay, seat upgrade)",
+  "Official event merchandise and paid experiences, corporate meeting arrangement fees, souvenirs",
+  "Cancellation or change fees, and extra costs from natural disasters or event postponement",
+  "Changes before confirmation (fuel surcharge, exchange rate, ticket price differences)",
+  "Track B: corporate meeting arrangement fees other than the networking dinner"
+ ],
+ "tags": [
+  "#격투직관",
+  "#휴머노이드",
+  "#베이징",
+  "#프리미엄석",
+  "#2박3일"
+ ],
+ "dep": {
+  "ko": "2027년 8월 24~26일(가정) · 최소 4인~(소규모 8~12인) 출발 · 항공편·시각은 상담 후 확정",
+  "en": "24–26 Aug 2027 (assumed) · from 4 travellers (small group 8–12) · flight and time confirmed on consultation"
+ },
+ "city": {
+  "ko": "베이징",
+  "en": "Beijing"
+ },
+ "meet": [
+  {
+   "t": "상담 후 확정",
+   "ko": "인천 출발 → 베이징 도착 (항공편은 상담 후 확정)",
+   "en": "Incheon → Beijing (flight confirmed on consultation)"
+  }
+ ],
+ "tz": "Asia/Shanghai",
+ "rooms": [
+  1,
+  2
+ ],
+ "roomJoin": false,
+ "care": [
+  "airportPickup",
+  "car",
+  "guide",
+  "emergency"
+ ],
+ "guide": true
 }
 ];

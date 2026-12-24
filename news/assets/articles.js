@@ -1,6 +1,107 @@
 /* Hidden Local Times — sample articles (창간 준비호 샘플 콘텐츠) */
 window.HLT_ARTICLES = [
  {
+  "id": "beijing-robot-week-2027-3tracks",
+  "cat": "global",
+  "featured": "top",
+  "date": "2026-12-24T10:55:00+09:00",
+  "read": 7,
+  "byline": {
+   "ko": "취재·글 히든로컬타임즈 중국 취재팀 / 사진 자료사진",
+   "en": "Reporting by the Hidden Local Times China desk / Photos: file",
+   "ja": "取材・文 ヒドゥンローカルタイムズ中国取材班／写真＝資料",
+   "zh": "采访·文 隐藏本地时报中国采访组／照片＝资料"
+  },
+  "place": {
+   "ko": "중국 베이징",
+   "en": "Beijing, China",
+   "ja": "中国・北京",
+   "zh": "中国北京"
+  },
+  "title": {
+   "ko": "2027 베이징 로봇 위크 예고 — 휴머노이드 로봇 운동회·WRC 2027, 가족·기업·매니아 3트랙 사전 접수",
+   "en": "2027 Beijing Robot Week preview — Humanoid Robot Games and WRC 2027, three tracks for families, firms and fans open for pre-registration",
+   "ja": "2027年北京ロボットウィーク予告——ヒューマノイドロボット運動会・WRC 2027、家族・企業・マニアの3トラックで事前受付",
+   "zh": "2027北京机器人周前瞻——人形机器人运动会与WRC 2027，家庭·企业·爱好者三线路开放预登记"
+  },
+  "dek": {
+   "ko": "멤버스투어가 2027년 8월 베이징 로봇 위크를 겨냥한 3트랙 투어를 사전 접수에 올렸다. 2027 세계 로봇 대회(WRC 2027)는 8월 18~22일 이좡 北人亦创国际会展中心에서 확정, 제3회 세계 휴머노이드 로봇 운동회는 2027년 8월 베이징 개최가 확정됐다(세부 일자·경기장·티켓 가격 미확정). 가족·키즈(Track A), 기업 B2E(Track B), 매니아·성인(Track C) 세 갈래로 나눴으며, 가격은 모두 상담 후 확정가다.",
+   "en": "MEMBERS Tour has opened pre-registration for three Beijing Robot Week tours in August 2027. WRC 2027 is confirmed for 18–22 August at the Beijing Etrong International Exhibition & Convention Center in Yizhuang, and the 3rd World Humanoid Robot Games is confirmed for Beijing in August 2027 (exact dates, venue and ticket prices still pending). The three tracks are Family & Kids (A), Corporate B2E (B) and Fans & Adults (C), all priced after consultation.",
+   "ja": "メンバースツアーが、2027年8月の北京ロボットウィークを狙った3トラックのツアーを事前受付に上げた。2027世界ロボット大会（WRC 2027）は8月18〜22日、亦荘の北人亦創国際会展センターで開催が確定。第3回世界ヒューマノイドロボット運動会も2027年8月の北京開催が確定した（詳細な日程・会場・チケット価格は未確定）。家族・キッズ（トラックA）、企業B2E（トラックB）、マニア・成人（トラックC）の3本立てで、価格はいずれも相談後確定となる。",
+   "zh": "MEMBERS Tour已开放2027年8月北京机器人周三条线路的预登记。2027世界机器人大会（WRC 2027）确定于8月18—22日在亦庄北人亦创国际会展中心举行，第三届世界人形机器人运动会也确定于2027年8月在北京举行（具体日期、场馆和票价尚未确定）。三条线路分为家庭·儿童（A线）、企业B2E（B线）、爱好者·成人（C线），价格均为咨询后确定。"
+  },
+  "img": {
+   "src": "assets/img/robot_beijing.jpg",
+   "cap": {
+    "ko": "인간형 휴머노이드 로봇의 모습. 제3회 세계 휴머노이드 로봇 운동회는 2027년 8월 베이징 개최가 확정됐으나 정확한 일자·경기장·티켓 가격은 아직 발표 전이다. (자료사진)",
+    "en": "A humanoid robot. The 3rd World Humanoid Robot Games is confirmed for Beijing in August 2027, but the exact dates, venue and ticket prices have not been announced. (File photo)",
+    "ja": "ヒューマノイドロボットの姿。第3回世界ヒューマノイドロボット運動会は2027年8月の北京開催が確定したが、正確な日程・会場・チケット価格は未発表。（資料写真）",
+    "zh": "人形机器人的形象。第三届世界人形机器人运动会已确定于2027年8月在北京举行，但确切日期、场馆和票价尚未公布。（资料照片）"
+   }
+  },
+  "inline": {
+   "src": "assets/img/robot_mutianyu.jpg",
+   "cap": {
+    "ko": "무티위 만리장성. Track A '베이징 휴머노이드 로봇 캠프'는 로봇 운동회 직관과 함께 무티위 만리장성과 이화원을 묶었다. (자료사진)",
+    "en": "The Mutianyu section of the Great Wall. Track A, the Beijing Humanoid Robot Camp, pairs Games viewing with Mutianyu Great Wall and the Summer Palace. (File photo)",
+    "ja": "慕田峪長城。トラックA「北京ヒューマノイド・ロボットキャンプ」は運動会観戦とともに慕田峪長城・頤和園を組み合わせた。（資料写真）",
+    "zh": "慕田峪长城。A线路“北京人形机器人营”将运动会观赛与慕田峪长城、颐和园结合。（资料照片）"
+   }
+  },
+  "body": {
+   "ko": [
+    "멤버스투어가 2027년 8월 베이징에서 열리는 ‘로봇 위크’를 겨냥한 3트랙 투어 상품을 사전 접수에 올렸다. 2027 세계 로봇 대회(WRC 2027)가 2027년 8월 18~22일 베이징 이좡(亦庄)의 北人亦创国际会展中心에서 열리는 것이 확정됐고, 제3회 세계 휴머노이드 로봇 운동회도 2027년 8월 베이징 개최가 확정됐다. 다만 운동회의 정확한 일자·경기장·세부 종목·티켓 가격은 아직 공식 발표 전이다.",
+    "출발점은 2026년의 제2회 세계 휴머노이드 로봇 운동회다. 지난 8월 22~26일 베이징에서 열린 이 대회에는 16개국 666개 팀, 2,056대의 로봇이 나와 51개 종목, 1,301경기를 치렀다. 티켓은 98~670위안, 개·폐막식은 128위안부터였다. 멤버스투어는 이 실적과 WRC 2027의 확정 일정(8월 18~22일)을 기준으로 표준 일정을 짰고, 정확한 일정은 공식 발표 뒤 확정한다는 방침이다.",
+    "Track A ‘베이징 휴머노이드 로봇 캠프’는 여름방학 가족·키즈를 위한 3박 4일(또는 4박 5일) 상품이다. 휴머노이드 로봇 운동회 직관 1~2일과 중국과학기술관·로봇 워크숍, 칭화·베이징대 캠퍼스 투어(승인 시), 무티위 만리장성과 이화원을 묶었다. 4성 호텔(2인 1실·조식)과 전용차량 기준의 예상 상담가(추정)는 3박4일 성인 179~195만 원, 아동(2~11세) 115~128만 원이며 4박5일은 성인 216~236만 원, 아동 135~148만 원이다. 최소 8인(가족 3가구~)부터 출발한다.",
+    "Track B ‘베이징 로봇 위크 기업 기술 시찰’은 기업 B2E 대상 3박 4일 일정이다. 확정된 WRC 2027(8월 18~22일) 참관을 중심으로 이좡 로봇산업원과 机器人大世界(Robot Mall), 구심지능로봇혁신센터 견학(7~10영업일 전 명단 제출), 산업 특강과 네트워킹 만찬을 넣었다. 5성 호텔과 비즈니스 통역이 포함되며 예상 상담가(추정)는 1인 245~270만 원(부가세 별도)이다. 최소 8인~, 12인 권장이며 30인을 넘으면 분반한다.",
+    "Track C ‘베이징 로봇 격투 직관 익스프레스’는 매니아·성인을 위한 2박 3일 상품이다. 결승과 자유 격투(40·58·80kg) 핵심 세션을 2일 동안 프리미엄석에서 집중 관람하고, 올림픽공원과 빙사대 야경을 본 뒤 마지막 날은 798 예술구·자금성·경산공원·왕푸징 중 한 곳을 골라 자유 일정으로 보낸다. 예상 상담가(추정)는 1인 160~180만 원이며 최소 4인~(소규모 8~12인)부터 출발한다.",
+    "세 트랙 모두 티켓을 확보하지 못하거나 일정이 바뀌면 WRC 2027·이좡 로봇산업원·중국과학기술관·만리장성 등으로 전환하거나 차액 정산, 전액 환불, 출발일 변경(1회) 중에서 고를 수 있다. 운동회 일정은 2026년 제2회(8월 22~26일)를 기준으로 짠 표준안(가정)이며, 모든 가격은 추정치로 최종 금액은 상담 후 확정가다. 예약·문의는 멤버스투어 대표전화 070-7547-5947 또는 mantomankorea.com에서 받는다.",
+    "실용 정보: 상품 코드는 Track A MTA-OB-BJRB-A, Track B MTA-OB-BJRB-B, Track C MTA-OB-BJRB-C다. 세 상품 모두 상담 후 확정가로 접수하며, 상세 일정과 예약은 mantomankorea.com의 중국 탭에서 볼 수 있다. 전화 상담은 멤버스투어 대표전화 070-7547-5947로 하면 된다. 2026년 제2회 기준 티켓은 98~670위안, 개·폐막식은 128위안부터였으며 2027년 티켓 가격표는 공식 발표 후 확정된다."
+   ],
+   "en": [
+    "MEMBERS Tour has opened pre-registration for a three-track tour programme aimed at Beijing’s ‘Robot Week’ in August 2027. WRC 2027 is confirmed for 18–22 August 2027 at the Beijing Etrong International Exhibition & Convention Center in Yizhuang, and the 3rd World Humanoid Robot Games is also confirmed to take place in Beijing in August 2027. The exact dates, venue, disciplines and ticket prices of the Games have not yet been announced officially.",
+    "The reference point is the 2nd World Humanoid Robot Games in 2026. Held in Beijing on 22–26 August, it drew 666 teams from 16 countries and 2,056 robots across 51 disciplines and 1,301 matches. Tickets ran from 98 to 670 yuan, with opening and closing ceremonies from 128 yuan. MEMBERS Tour built its standard itinerary on that record and the confirmed WRC 2027 dates (18–22 August), and will confirm the exact schedule after the official announcement.",
+    "Track A, the ‘Beijing Humanoid Robot Camp’, is a 3-night, 4-day (or 4-night, 5-day) programme for families and children on summer break. It combines one to two days at the Humanoid Robot Games with the China Science and Technology Museum and its robot workshop, a Tsinghua and Peking University campus tour (subject to approval), Mutianyu Great Wall and the Summer Palace. Based on a 4-star hotel (twin sharing, breakfast) and a private vehicle, estimated consultation prices are KRW 1.79–1.95M per adult and KRW 1.15–1.28M per child (2–11) for 3N4D, and KRW 2.16–2.36M per adult and KRW 1.35–1.48M per child for 4N5D. Departures from 8 travellers (about three families).",
+    "Track B, the ‘Beijing Robot Week Corporate Tech Mission’, is a 4-day programme for corporate B2E clients. Around visits to the confirmed WRC 2027 (18–22 August), it adds the Yizhuang Robot Industrial Park, Robot Mall (机器人大世界) and the Gushin Intelligence Robot Innovation Center (roster submitted 7–10 business days ahead), an industry lecture and a networking dinner. A 5-star hotel and business interpretation are included; the estimated consultation price is KRW 2.45–2.70M per person (VAT excluded). From 8 travellers, 12 recommended, split into groups above 30.",
+    "Track C, the ‘Beijing Robot Fight Express’, is a 3-day, 2-night programme for fans and adults. It focuses on two days of finals and free-fight (40·58·80kg) key sessions from premium seats, then the Olympic Park and Ice Cube night view, with the last day left free to choose one of 798 Art District, the Forbidden City, Jingshan Park or Wangfujing. The estimated consultation price is KRW 1.60–1.80M per person, departing from 4 travellers (small group of 8–12).",
+    "On all three tracks, if tickets cannot be secured or the schedule changes, the trip switches to WRC 2027, the Yizhuang Robot Industrial Park, the China Science and Technology Museum, the Great Wall and others, or travellers may choose a price difference settlement, a full refund or a one-time departure date change. The Games schedule is a provisional standard plan based on the 2nd Games (22–26 August 2026), and all prices are estimates whose final amount is confirmed after consultation. Booking and enquiries go to MEMBERS Tour on 070-7547-5947 or mantomankorea.com.",
+    "Practical notes: the product codes are Track A MTA-OB-BJRB-A, Track B MTA-OB-BJRB-B and Track C MTA-OB-BJRB-C. All three are received at a final price after consultation; full details and booking are on the China tab of mantomankorea.com, and telephone enquiries go to MEMBERS Tour on 070-7547-5947. At the 2nd Games in 2026, tickets ran from 98 to 670 yuan and opening and closing ceremonies from 128 yuan; the 2027 price list will be confirmed after the official announcement."
+   ],
+   "ja": [
+    "メンバースツアーが、2027年8月に北京で開かれる「ロボットウィーク」を狙った3トラックのツアー商品を事前受付に上げた。2027世界ロボット大会（WRC 2027）は2027年8月18〜22日、北京・亦荘の北人亦創国際会展センターで開催が確定。第3回世界ヒューマノイドロボット運動会も2027年8月の北京開催が確定した。ただし運動会の正確な日程・会場・詳細種目・チケット価格はまだ公式発表前だ。",
+    "出発点は2026年の第2回世界ヒューマノイドロボット運動会。8月22〜26日に北京で開かれた大会には16か国・666チーム、2,056台のロボットが参加し、51種目・1,301試合が行われた。チケットは98〜670元、開会式・閉会式は128元から。メンバースツアーはこの実績とWRC 2027の確定日程（8月18〜22日）を基準に標準日程を組み、正確な日程は公式発表後に確定する方針だ。",
+    "トラックA「北京ヒューマノイド・ロボットキャンプ」は、夏休みの家族・キッズ向け3泊4日（または4泊5日）の商品。ヒューマノイドロボット運動会の観戦1〜2日と中国科学技術館・ロボットワークショップ、清華・北京大学キャンパス見学（承認時）、慕田峪長城と頤和園を組み合わせた。4つ星ホテル（2名1室・朝食）と専用車を基準にした予想相談価格（推定）は、3泊4日が大人179〜195万ウォン・子供（2〜11歳）115〜128万ウォン、4泊5日が大人216〜236万ウォン・子供135〜148万ウォン。最少8名（約3家族）から出発する。",
+    "トラックB「北京ロボットウィーク企業技術視察」は企業B2E向けの3泊4日。確定したWRC 2027（8月18〜22日）の視察を中心に、亦荘ロボット産業園と机器人大世界（Robot Mall）、具身智能ロボットイノベーションセンターの視察（7〜10営業日前に名簿提出）、産業講座とネットワーキングディナーを入れた。5つ星ホテルとビジネス通訳が含まれ、予想相談価格（推定）はお一人様245〜270万ウォン（付加価値税別）。最少8名〜、12名推奨、30名を超える場合は分班する。",
+    "トラックC「北京ロボット格闘観戦エクスプレス」はマニア・成人向けの2泊3日。決勝とフリー格闘（40・58・80kg）の核心セッションを2日間プレミアム席で集中観戦し、オリンピック公園と氷立方の夜景を見た後、最終日は798芸術地区・故宮・景山公園・王府井のうち1か所を選ぶフリータイム。予想相談価格（推定）はお一人様160〜180万ウォン、最少4名〜（少人数8〜12名）で出発する。",
+    "3トラックとも、チケットが確保できない場合や日程が変わった場合は、WRC 2027・亦荘ロボット産業園・中国科学技術館・万里の長城などへの変更、または差額精算・全額返金・出発日の変更（1回）から選べる。運動会の日程は2026年第2回（8月22〜26日）を基準にした標準案（仮定）で、価格はすべて推定値、最終金額は相談後確定だ。予約・問い合わせはメンバースツアー代表電話 070-7547-5947 または mantomankorea.com で受け付ける。",
+    "実用情報：商品コードはトラックA MTA-OB-BJRB-A、トラックB MTA-OB-BJRB-B、トラックC MTA-OB-BJRB-C。3商品とも相談後確定価格で受け付け、詳細日程と予約は mantomankorea.com の中国タブで確認できる。電話相談はメンバースツアー代表電話 070-7547-5947。2026年第2回基準のチケットは98〜670元、開閉会式は128元からで、2027年のチケット価格表は公式発表後に確定する。"
+   ],
+   "zh": [
+    "MEMBERS Tour已开放面向2027年8月北京“机器人周”的三条线路旅游产品预登记。2027世界机器人大会（WRC 2027）确定于2027年8月18—22日在北京亦庄北人亦创国际会展中心举行，第三届世界人形机器人运动会也确定于2027年8月在北京举行。但运动会的具体日期、场馆、细分项目和票价尚未正式公布。",
+    "参照点是2026年第二届世界人形机器人运动会。该届于8月22—26日在北京举行，有来自16个国家的666支队伍、2,056台机器人参赛，进行了51个项目、1,301场比赛。门票98~670元，开闭幕式128元起。MEMBERS Tour依据这一成绩和WRC 2027确定日程（8月18—22日）制定了标准行程，确切日程将在官方公布后确定。",
+    "A线路“北京人形机器人营”面向暑期家庭和儿童，为3晚4天（或4晚5天）产品。融合人形机器人运动会观赛1~2天、中国科学技术馆和机器人工作坊、清华·北京大学校园参观（需审批）、慕田峪长城与颐和园。按4星酒店（2人1间·早餐）和专车计算，预估咨询价（推算）为：3晚4天成人179~195万韩元、儿童（2~11岁）115~128万韩元；4晚5天成人216~236万韩元、儿童135~148万韩元。8人起发团（约3个家庭）。",
+    "B线路“北京机器人周企业技术考察”面向企业B2E，为3晚4天行程。以已确定的WRC 2027（8月18—22日）参观为核心，安排亦庄机器人产业园、机器人大世界（Robot Mall）、具身智能机器人创新中心考察（提前7~10个工作日提交名单）、产业讲座和交流晚宴。含5星酒店和商务翻译，预估咨询价（推算）为每人245~270万韩元（增值税另计）。8人起发团，建议12人，超过30人分组。",
+    "C线路“北京机器人格斗观赛直通车”面向爱好者和成人，为3天2晚产品。两天在尊享席集中观看决赛和自由格斗（40·58·80公斤级）核心场次，随后游览奥林匹克公园和冰立方夜景，最后一天自由选择798艺术区、故宫、景山公园或王府井之一。预估咨询价（推算）为每人160~180万韩元，4人起发团（小团8~12人）。",
+    "三条线路在门票未落实或日程变动时，均可改为WRC 2027、亦庄机器人产业园、中国科学技术馆、长城等行程，或选择差额结算、全额退款、更改出发日期（1次）。运动会日程是按2026年第二届（8月22—26日）制定的标准方案（暂定），所有价格均为推算值，最终金额为咨询后确定价。预约和咨询请拨MEMBERS Tour代表电话 070-7547-5947，或访问 mantomankorea.com。",
+    "实用信息：产品代码为A线路 MTA-OB-BJRB-A、B线路 MTA-OB-BJRB-B、C线路 MTA-OB-BJRB-C。三款产品均以咨询后确定价格受理，详细行程和预订见 mantomankorea.com 中国标签，电话咨询请拨 MEMBERS Tour 070-7547-5947。2026年第二届门票为98~670元、开闭幕式128元起，2027年票价表将在官方公布后确定。"
+   ]
+  },
+  "pass": {
+   "city": {
+    "ko": "중국 베이징",
+    "en": "Beijing, China",
+    "ja": "中国・北京",
+    "zh": "中国北京"
+   },
+   "note": {
+    "ko": "2027 베이징 로봇 위크 3트랙 상품과 베이징 일정은 World Pass의 중국 탭에서 확인하세요.",
+    "en": "Find the 2027 Beijing Robot Week three-track products and Beijing itineraries on the China tab of World Pass.",
+    "ja": "2027北京ロボットウィーク3トラック商品と北京の日程は World Pass の中国タブで。",
+    "zh": "2027北京机器人周三线路产品及北京行程请在 World Pass 中国标签查看。"
+   }
+  }
+ },
+ {
   "id": "kuching-famtour-2027-0222",
   "cat": "global",
   "featured": "hero",

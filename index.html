@@ -2720,10 +2720,10 @@ html.mm-sheet-open #mbkFab,html.mm-sheet-open .genie-fab,html.mm-sheet-open .pt-
 }
 </style>
 
-<script src="mta-taxonomy.js?v=20261223b"></script>
+<script src="mta-taxonomy.js?v=20261224a"></script>
 <script src="mm-markets.js?v=20261210c"></script>
 <script src="mm-africa.js?v=20261210a"></script>
-<script src="mm-china.js?v=20261224c"></script>
+<script src="mm-china.js?v=20261224d"></script>
 <script src="mm-inbound.js?v=20261215d"></script>
 <script src="mm-world.js?v=20261215d"></script>
 <script src="grand-tours.js?v=20261218d"></script>
@@ -2731,7 +2731,7 @@ html.mm-sheet-open #mbkFab,html.mm-sheet-open .genie-fab,html.mm-sheet-open .pt-
 <script src="mm-guizhou.js?v=20261215d"></script>
 <!-- ⛳ 골프 · 🏌️ 파크골프 채널 데이터 (2026-12-21) — MM_GOLF_DATA · 신규 해외 골프 6종(MM_GF) · 🏌️ 파크골프 데모 10종(MM_PG) -->
 <script src="mm-golf-data.js?v=20261221a"></script>
-<script src="mm-detail-data.js?v=20261224c"></script>
+<script src="mm-detail-data.js?v=20261224d"></script>
 <script src="mm-detail.js?v=20261223d"></script>
 <!-- ✨ Korea Pass · World Pass — 상단 대시보드 (2026-12-16) -->
 <script>window.PP_SITE = 'mm';</script>
@@ -4983,7 +4983,10 @@ function submitAppAlert(form) {
 }
 
 function cmpBlock(p) {
-  var inc = p.inc || [], exc = p.exc || [];
+  /* 2026-12-24 — EN·다국어 모드에서는 포함·불포함도 incEn·excEn 을 씁니다 */
+  var koC = lang === 'ko';
+  var inc = (koC ? p.inc : (p.incEn && p.incEn.length ? p.incEn : p.inc)) || [];
+  var exc = (koC ? p.exc : (p.excEn && p.excEn.length ? p.excEn : p.exc)) || [];
   if (!inc.length && !exc.length) return '';
   var col = function (cls, title, list) {
     return '<div class="cmp-col ' + cls + '"><b>' + title + '</b><ul>' +
@@ -10652,7 +10655,7 @@ faInit();
   });
 })();
 </script>
-<script src="mm-i18n-data.js?v=20261224b"></script>
+<script src="mm-i18n-data.js?v=20261224c"></script>
 <script src="mm-pass-i18n.js?v=20261216a"></script>
 <script src="brand-i18n.js?v=20261224a"></script>
 <script src="mm-i18n.js?v=20261218b" defer></script>
@@ -11332,7 +11335,7 @@ faInit();
 </script>
 <!-- 🏢 화이트라벨 (2026-12-18) — /amen/ 등 여행사 주소·?agency=AGT-XXX 로 들어오면 로고·회사명·연락처 브랜딩 + 판매사 코드 자동 태깅 -->
 <script src="mm-whitelabel.js?v=20261223a" defer></script>
-<script src="mm-corp.js?v=20261223a" defer></script>
+<script src="mm-corp.js?v=20261224a" defer></script>
 <!-- 🧺 「내 예약」 통합 장바구니 · 지니 AI 추천 카드 (2026-12-16) -->
 <script>window.MTA_BOOK_SITE = 'mm';</script>
 <!-- 👤 회원가입·소셜 로그인 · ⭐ 상품 후기/별점 · 🤝 판매사 코드 추적 (2026-12-16) -->

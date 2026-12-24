@@ -6,7 +6,7 @@
   https://mantomankorea.com/rights.html
 */
 /* 맨투맨코리아 PWA 서비스워커 — 셸은 캐시, HTML은 네트워크 우선 */
-var CACHE = 'mantoman-v133';   /* 2026-12-24 v133 — 🛫 부산 출발 10종 (상담 후 확정가) 지방출발 셋팅 — PUS 9종 + PUSP 선박 1종 · 부산·김해 필터 · 15개 국어 */
+var CACHE = 'mantoman-v134';   /* 2026-12-24 v134 — 🔒 입장 코드 입력창 마스킹(type=password) · lock-gate.js?v=39 */
 var SHELL = [
   './', './index.html', './zh.html', './lock-gate.js', './manifest.json',
   './images/logo-mark.png', './images/mantoman-logo.png', './images/logo-mark-96.png',

@@ -115,7 +115,8 @@
     + '<p class="mmg-desc">정식 오픈 전까지는 관계자만 입장할 수 있습니다.'
     + '<span>This site opens to the public soon. Please enter your access code.</span></p>'
     + '<form id="mmGateForm" autocomplete="off" novalidate>'
-    + '<input id="mmGateCode" type="text" name="access-code" inputmode="text" autocapitalize="characters" autocomplete="off" '
+    /* 2026-12-24 — 입장 코드는 입력 중에도 평문이 보이지 않도록 항상 마스킹(type="password") */
+    + '<input id="mmGateCode" type="password" name="access-code" inputmode="text" autocapitalize="off" autocomplete="off" '
     + 'autocorrect="off" spellcheck="false" placeholder="입장 코드 · Access code" aria-label="입장 코드 / Access code">'
     + '<button type="submit" id="mmGateBtn">입장하기 · Enter</button>'
     + '</form>'

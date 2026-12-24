@@ -2736,7 +2736,7 @@ html.mm-sheet-open #mbkFab,html.mm-sheet-open .genie-fab,html.mm-sheet-open .pt-
 <script src="mm-africa.js?v=20261210a"></script>
 <script src="mm-china.js?v=20261224d"></script>
 <!-- ✈️ 항공사별 시리즈 항공 좌석 블록 36종 — 정적 대체 데이터 (2026-12-24) · window.MM_AB36 -->
-<script src="airblock-series.js?v=20261224a"></script>
+<script src="airblock-series.js?v=20261224b"></script>
 <!-- 🛫 부산 출발 10종 (상담 후 확정가) — 정적 대체 데이터 (2026-12-24) · window.MM_PUS10 -->
 <script src="pus-products.js?v=20261224a"></script>
 <script src="mm-inbound.js?v=20261215d"></script>
@@ -2998,6 +2998,22 @@ html.mm-sheet-open #mbkFab,html.mm-sheet-open .genie-fab,html.mm-sheet-open .pt-
 .ab-tier.t-month{background:#F3EEFF;color:#5B3FA8}
 .ab-tier.t-week{background:#E4F6EF;color:#0B6E55}
 .fl-ab-prio{margin:3px 0 0;font-size:10px;font-weight:800;color:var(--muted);line-height:1.4;word-break:keep-all}
+/* ✈️ 2026-12-24 — 항공 좌석 블록 출발일별 잔여석 표 (날짜·요일·기간·잔여석) */
+.fl-ab-days{margin:8px 0 0;border:1px solid var(--teal-line);border-radius:12px;background:#fff;overflow:hidden}
+.fl-ab-days-h{display:flex;align-items:center;gap:5px;padding:6px 9px;background:#F1FBFA;border-bottom:1px solid var(--teal-line);font-size:11.5px;font-weight:900;color:var(--teal-deep)}
+.fl-ab-days-h em{font-style:normal;margin-left:auto;font-size:10.5px;font-weight:900;background:rgba(10,143,139,.12);color:var(--teal-deep);border-radius:999px;padding:1px 7px}
+.fl-ab-days-t{width:100%;border-collapse:collapse;font-size:11.5px;table-layout:fixed}
+.fl-ab-days-t th{font-size:10px;font-weight:800;color:var(--muted);text-align:left;padding:5px 8px;border-bottom:1px solid var(--line);background:#FAFDFD;white-space:nowrap}
+.fl-ab-days-t th.r,.fl-ab-days-t td.se{text-align:right}
+.fl-ab-days-t td{padding:5px 8px;border-bottom:1px solid #EEF4F3;font-weight:800;color:var(--ink);white-space:nowrap}
+.fl-ab-days-t tr:last-child td{border-bottom:0}
+.fl-ab-days-t td.dt{font-weight:900;color:var(--teal-deep)}
+.fl-ab-days-t td.dw{color:var(--ink2)}
+.fl-ab-days-t td.du{color:#4B3AA8;font-weight:900}
+.fl-ab-days-t td.se{font-weight:900;color:#0B6E55}
+.fl-ab-days-t td.se.off{color:#B4413A}
+.fl-ab-days-t col.c1{width:36%}.fl-ab-days-t col.c2{width:16%}.fl-ab-days-t col.c3{width:20%}.fl-ab-days-t col.c4{width:28%}
+
 .fl-ab-pat{margin:4px 0 0;font-size:11.5px;font-weight:800;color:#4B3AA8}
 .fl-ab-regnote{margin:8px 0 0;font-size:10.5px;font-weight:800;border-radius:8px;padding:5px 8px;background:#FFF7E0;color:#7A5A12;border:1px solid #F0D590;line-height:1.4}
 .mdt-ab-regnote{margin-top:6px;font-size:10.5px;font-weight:800;border-radius:8px;padding:5px 8px;background:#FFF7E0;color:#7A5A12;border:1px solid #F0D590}
@@ -3549,6 +3565,38 @@ function mmAbTierBadgesHTML(p) {
   if (!out.length) return '';
   return '<div class="fl-ab-tiers-l">' + out.join('') + '</div><div class="fl-ab-prio">' + esc(mmAbL('prio')) + '</div>';
 }
+/* ✈️ 2026-12-24 — 항공 좌석 블록 출발일별 잔여석 표 (날짜·요일·기간·잔여석) — 특정일(date) 규칙이 있는 블록만 표시 */
+var MM_AB_L_DAYS = {"dayTitle": {"ko": "출발일", "en": "Departure dates", "zh": "出发日期", "zh-TW": "出發日期", "ja": "出発日", "ru": "Даты выезда", "es": "Fechas de salida", "vi": "Ngày khởi hành", "th": "วันออกเดินทาง", "id": "Tanggal keberangkatan", "fr": "Dates de départ", "ar": "تواريخ المغادرة", "hi": "प्रस्थान तिथियाँ", "el": "Ημερομηνίες αναχώρησης", "he": "תאריכי יציאה"}, "colDate": {"ko": "날짜", "en": "Date", "zh": "日期", "zh-TW": "日期", "ja": "日付", "ru": "Дата", "es": "Fecha", "vi": "Ngày", "th": "วันที่", "id": "Tanggal", "fr": "Date", "ar": "التاريخ", "hi": "तिथि", "el": "Ημερομηνία", "he": "תאריך"}, "colDow": {"ko": "요일", "en": "Day", "zh": "星期", "zh-TW": "星期", "ja": "曜日", "ru": "День", "es": "Día", "vi": "Thứ", "th": "วัน", "id": "Hari", "fr": "Jour", "ar": "اليوم", "hi": "दिन", "el": "Ημέρα", "he": "יום"}, "colDur": {"ko": "기간", "en": "Trip", "zh": "行程", "zh-TW": "行程", "ja": "期間", "ru": "Длительность", "es": "Duración", "vi": "Thời gian", "th": "ระยะเวลา", "id": "Durasi", "fr": "Durée", "ar": "المدة", "hi": "अवधि", "el": "Διάρκεια", "he": "משך"}, "colSeats": {"ko": "잔여석", "en": "Seats left", "zh": "剩余座位", "zh-TW": "剩餘座位", "ja": "残席", "ru": "Осталось мест", "es": "Asientos", "vi": "Ghế còn", "th": "ที่นั่งเหลือ", "id": "Kursi tersisa", "fr": "Places rest.", "ar": "المقاعد المتبقية", "hi": "शेष सीटें", "el": "Διαθέσιμες θέσεις", "he": "מושבים נותרו"}};
+(function (t, a) { for (var k in a) t[k] = a[k]; })(MM_AB_L, MM_AB_L_DAYS);
+function mmAbDayYmd(s) { var p = String(s || '').split('-'); var y = Number(p[0]), m = Number(p[1]), d = Number(p[2]); if (!y || !m || !d) return null; return { y: y, m: m, d: d }; }
+function mmAbDayDate(s) {
+  var q = mmAbDayYmd(s); if (!q) return String(s || '');
+  var l = mmCurLang(); if (l === 'ko') return q.m + '월 ' + q.d + '일';
+  try { return new Intl.DateTimeFormat(MM_LANG_LOC[l] || 'en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' }).format(new Date(Date.UTC(q.y, q.m - 1, q.d))); } catch (e) { return String(s || ''); }
+}
+function mmAbDayDow(s) {
+  var q = mmAbDayYmd(s); if (!q) return '';
+  var l = mmCurLang();
+  try {
+    var dt = new Date(Date.UTC(q.y, q.m - 1, q.d));
+    if (l === 'ko') return ['일', '월', '화', '수', '목', '금', '토'][dt.getUTCDay()];
+    return new Intl.DateTimeFormat(MM_LANG_LOC[l] || 'en-US', { weekday: 'short', timeZone: 'UTC' }).format(dt);
+  } catch (e) { return ''; }
+}
+function mmAbDaysHTML(p) {
+  var d = mmDepNorm(p && p.dep); if (!d.date.length) return '';
+  var rows = d.date.slice().sort(function (a, b) { return String(a.date).localeCompare(String(b.date)); });
+  var ko = mmCurLang() === 'ko';
+  var body = rows.map(function (x) {
+    var st = x.st || 'open';
+    var seat = st === 'soldout'
+      ? '<td class="se off">' + esc(mmSoldLabel('sold')) + '</td>'
+      : ('<td class="se">' + esc(x.seats != null && x.seats !== '' ? (x.seats + (ko ? '석' : '')) : '—') + '</td>');
+    return '<tr><td class="dt">' + esc(mmAbDayDate(x.date)) + '</td><td class="dw">' + esc(mmAbDayDow(x.date)) + '</td><td class="du">' + esc(x.memo || '') + '</td>' + seat + '</tr>';
+  }).join('');
+  return '<div class="fl-ab-days"><div class="fl-ab-days-h"><span aria-hidden="true">📅</span><span>' + esc(mmAbL('dayTitle')) + '</span><em>' + rows.length + '</em></div>' +
+    '<table class="fl-ab-days-t"><colgroup><col class="c1"><col class="c2"><col class="c3"><col class="c4"></colgroup><thead><tr><th>' + esc(mmAbL('colDate')) + '</th><th>' + esc(mmAbL('colDow')) + '</th><th>' + esc(mmAbL('colDur')) + '</th><th class="r">' + esc(mmAbL('colSeats')) + '</th></tr></thead><tbody>' + body + '</tbody></table></div>';
+}
 function mmCurLang() { return (window.MM_I18N && window.MM_I18N.lang) ? window.MM_I18N.lang() : (typeof lang !== 'undefined' ? lang : 'ko'); }
 function mmAbL(key) { var r = MM_AB_L[key] || {}; var l = mmCurLang(); return r[l] || r.en || r.ko || ''; }
 /* 항공 좌석 블록 문구 15개 국어 — 한국어 원문을 mm-i18n-data 사전에서 찾아 바꿉니다 (없는 언어는 영어 폴백) */
@@ -3765,6 +3813,7 @@ function flAbCardHTML(p) {
       '<div><dt>' + esc(mmAbL('seats')) + '</dt><dd>' + seats + '</dd></div>' +
       '<div class="wide"><dt>' + esc(mmAbL('tl')) + '</dt><dd>' + tlTxt + '</dd></div>' +
     '</dl>' +
+    mmAbDaysHTML(p) +
     (type === 'charter' ? '<div class="fl-ab-regnote">' + esc(mmAbL('regNote')) + '</div>' : '') +
     '<div class="fl-ab-foot"><div class="fl-ab-price">' + price + '</div>' + cta + '</div>' +
     '</article>';
@@ -3860,6 +3909,18 @@ function loadProducts() {
       });
       /* Supabase 에 없는 내장 상품은 뒤에 붙입니다 */
       SEED.concat(window.MM_MKT || []).concat(window.MM_AF || []).concat(window.MM_CN || []).concat(window.MM_IB || []).concat(window.MM_WD || []).concat(window.MM_GZ || []).concat(window.MM_GRT || []).concat(window.MM_CR || []).concat(window.MM_GF || []).concat(window.MM_PG || []).concat(window.MM_AB36 || []).concat(window.MM_PUS10 || []).forEach(function (p) { if (!seen[p.code]) out.push(p); });
+      /* ✈️ 2026-12-24 — CK36 행이 아직 새 특가(19개 출발일)로 DB에 갱신되기 전이면 정적 폴백의 출발일·편명을 씁니다.
+         DB itinerary 에 dep.date 가 들어오면(아래 SQL 실행 후) DB 값이 우선합니다. */
+      try {
+        var ab36By = {}; (window.MM_AB36 || []).forEach(function (r) { if (r && r.code) ab36By[r.code] = r; });
+        out.forEach(function (p) {
+          var sr = ab36By[p.code]; if (!sr || !p.ab || !sr.dep || !(sr.dep.date || []).length) return;
+          if (p.dep && p.dep.date && p.dep.date.length) return;
+          p.dep = mmDepNorm(sr.dep);
+          if (sr.ko) p.ko = sr.ko; if (sr.en) p.en = sr.en; if (sr.sum) p.sum = sr.sum; if (sr.sumEn) p.sumEn = sr.sumEn;
+          if (sr.ab) p.ab = Object.assign({}, p.ab, { fltOut: sr.ab.fltOut, fltOutTime: sr.ab.fltOutTime, fltIn: sr.ab.fltIn, fltInTime: sr.ab.fltInTime, pattern: sr.ab.pattern, opStart: sr.ab.opStart, opEnd: sr.ab.opEnd, totalSeats: sr.ab.totalSeats, remainSeats: sr.ab.remainSeats });
+        });
+      } catch (e) { }
       /* 표시 순서는 내장 상품(SEED) 순서를 기준으로 — DB 전용 상품은 뒤로 */
       var ord = {};
       SEED.forEach(function (p, i) { ord[p.code] = i; });
@@ -4796,7 +4857,7 @@ function openProduct(code) {
     mmAbBlockHTML(p) +
     mmDepBadgesHTML(p) +
     '<div class="pill-row">' + (sld ? '<span class="pill pill-soldout">🚫 ' + esc(mmSoldLabel('sold')) + '</span>' : '') + ((p.kind === 'air_block' && p.ab) ? '<span class="pill pill-ab ab-' + esc(p.ab.type) + '">' + esc(mmAbTypeLab(p.ab.type)) + '</span>' : '') + '<span class="pill">' + durLabel(p) + '</span>' +
-    (p.kind === 'air_block' ? '' : '<span class="pill">' + (lang === 'en' ? 'Min ' + (p.min || 4) + ' pax' : '최소 ' + (p.min || 4) + '명 출발') + '</span><span class="pill">' + (p.region === 'cruise' ? (lang === 'en' ? 'Cruise package' : '크루즈 상품') : (p.res ? (lang === 'en' ? 'Local guide' : '현지 가이드') : (p.region === 'africa' ? (lang === 'en' ? 'English-speaking local guide' : '현지 영어 가이드') : '한국어 가이드'))) + '</span>') + (p.badge ? '<span class="pill">' + esc(p.badge) + '</span>' : '') + '</div>' +
+    (p.kind === 'air_block' ? '' : '<span class="pill">' + (lang === 'en' ? 'Min ' + (p.min || 4) + ' pax' : '최소 ' + (p.min || 4) + '명 출발') + '</span><span class="pill">' + (p.region === 'cruise' ? (lang === 'en' ? 'Cruise package' : '크루즈 상품') : (p.res ? (lang === 'en' ? 'Local guide' : '현지 가이드') : (p.region === 'africa' ? (lang === 'en' ? 'English-speaking local guide' : '현지 영어 가이드') : '한국어 가이드'))) + '</span>') + (p.badge ? '<span class="pill">' + esc(mmAbT(p.badge)) + '</span>' : '') + '</div>' +
     ovTzHTML(p) + ovCareMini(p) +
     '<div class="price-box"><div>' + (Number(p.price) > 0
       ? '<b>' + money(p.price) + '</b> <small style="display:inline">원</small><small>' + t('from') + '</small>'
@@ -10684,7 +10745,7 @@ faInit();
   });
 })();
 </script>
-<script src="mm-i18n-data.js?v=20261224f"></script>
+<script src="mm-i18n-data.js?v=20261224g"></script>
 <script src="mm-pass-i18n.js?v=20261216a"></script>
 <script src="brand-i18n.js?v=20261224a"></script>
 <script src="mm-i18n.js?v=20261218b" defer></script>

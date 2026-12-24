@@ -6,7 +6,7 @@
   https://mantomankorea.com/rights.html
 */
 /* 맨투맨코리아 PWA 서비스워커 — 셸은 캐시, HTML은 네트워크 우선 */
-var CACHE = 'mantoman-v135';   /* 2026-12-24 v135 — 🔒 재접속 시 입장 코드 재입력(sessionStorage) · 기존 localStorage 토큰 삭제 · lock-gate.js?v=40 */
+var CACHE = 'mantoman-v136';   /* 2026-12-24 v136 — ✈️ 에어서울(RS) 장가계 19개 출발일 블록 · 출발일별 잔여석 표(날짜·요일·기간·잔여석) · airblock-series.js?v=20261224b · mm-i18n-data.js?v=20261224g */
 var SHELL = [
   './', './index.html', './zh.html', './lock-gate.js', './manifest.json',
   './images/logo-mark.png', './images/mantoman-logo.png', './images/logo-mark-96.png',

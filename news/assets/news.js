@@ -1,14 +1,15 @@
 /* =========================================================================
-   히든로컬타임즈 · Hidden Local Times — prototype app logic
+   SL 글로벌 매거진 · SL Global Magazine (SKY × LAND) — app logic
+   2026-12-24 리브랜딩: 푸른 하늘(Sky) × 골드 땅(Land)
    ========================================================================= */
 (function () {
   'use strict';
 
   var BRAND = {
-    ko: { name: '히든로컬타임즈', alt: 'Hidden Local Times' },
-    en: { name: 'Hidden Local Times', alt: '히든로컬타임즈' },
-    ja: { name: 'ヒドゥンローカルタイムズ', alt: 'Hidden Local Times' },
-    zh: { name: '隐藏本地时报', alt: 'Hidden Local Times' }
+    ko: { name: 'SL 글로벌 매거진', alt: 'SL Global Magazine' },
+    en: { name: 'SL Global Magazine', alt: 'Sky & Land' },
+    ja: { name: 'SL グローバルマガジン', alt: 'SL Global Magazine' },
+    zh: { name: 'SL 环球杂志', alt: 'SL Global Magazine' }
   };
   var LOCALE = { ko: 'ko-KR', en: 'en-GB', ja: 'ja-JP', zh: 'zh-CN' };
 
@@ -26,13 +27,20 @@
     skip: { ko: '본문으로 바로 가기', en: 'Skip to content', ja: '本文へ', zh: '跳到正文' },
     back: { ko: '← 뒤로', en: '← Back', ja: '← 戻る', zh: '← 返回' },
     backAria: { ko: '뒤로 가기', en: 'Go back', ja: '戻る', zh: '返回' },
-    edition: { ko: '창간 준비호 · 로컬 트래블 매거진', en: 'Launch edition · Local Travel Magazine', ja: '創刊準備号 · ローカル・トラベルマガジン', zh: '创刊准备号 · 本地旅行杂志' },
+    edition: { ko: '창간 준비호 · 글로벌 여행 매거진', en: 'Launch edition · Global Travel Magazine', ja: '創刊準備号 · グローバルトラベルマガジン', zh: '创刊准备号 · 全球旅行杂志' },
     tagline: {
-      ko: '아무도 알려 주지 않은 지역을 찾아다니는 로컬 트래블 매거진',
-      en: 'A local travel magazine that goes looking for the places nobody told you about',
-      ja: '誰も教えてくれなかった地域を訪ねるローカル・トラベルマガジン',
-      zh: '专门寻找没人告诉你的地方的本地旅行杂志'
+      ko: 'SKY · LAND — 하늘과 땅을 잇는 글로벌 여행 매거진',
+      en: 'Sky & Land — Connecting Sky and Land in Travel',
+      ja: '空と大地をつなぐグローバルトラベルマガジン',
+      zh: 'Sky · Land — 连接天空与大地的全球旅行杂志'
     },
+    /* 2026-12-24 — 파트너 네트워크: 행복한경영대학 공식 홈페이지 ↗ (새 탭) */
+    partnerKicker: { ko: '파트너 네트워크', en: 'Partner network', ja: 'パートナーネットワーク', zh: '合作伙伴网络' },
+    partnerName: { ko: '행복한경영대학', en: 'Happy CEO University', ja: '幸福な経営大学', zh: '幸福经营大学' },
+    partnerSub: { ko: '공식 홈페이지', en: 'Official website', ja: '公式サイト', zh: '官方网站' },
+    partnerGo: { ko: '구경하기', en: 'Visit', ja: '見に行く', zh: '去看看' },
+    partnerFoot: { ko: '공식 홈페이지 ↗', en: 'Official website ↗', ja: '公式サイト ↗', zh: '官方网站 ↗' },
+    footNet: { ko: '파트너 · 네트워크', en: 'Partners · Network', ja: 'パートナー・ネットワーク', zh: '合作伙伴 · 网络' },
     searchLabel: { ko: '기사 검색', en: 'Search stories', ja: '記事検索', zh: '搜索报道' },
     searchPh: { ko: '기사 검색', en: 'Search stories', ja: '記事検索', zh: '搜索报道' },
     submitBtn: { ko: '기사 송고', en: 'Submit a story', ja: '記事投稿', zh: '投稿' },
@@ -55,10 +63,10 @@
     emptyTitle: { ko: '조건에 맞는 기사가 없습니다.', en: 'No stories match this filter.', ja: '条件に合う記事がありません。', zh: '没有符合条件的报道。' },
     emptyReset: { ko: '전체 기사 보기', en: 'Show all stories', ja: 'すべての記事を見る', zh: '查看全部报道' },
     footLaw: {
-      ko: '히든로컬타임즈 · 로컬 트래블 매거진은 멤버스투어(MEMBERS Tour)가 발행·운영하는 여행 매거진입니다. 취재와 제보로 만든 기사를 싣고, 창간 준비호에는 지역을 소개하는 샘플 콘텐츠와 자료사진이 함께 들어 있습니다.',
-      en: 'Hidden Local Times is a local travel magazine published and run by MEMBERS Tour. It runs stories made from reporting and reader tips; this launch edition also carries sample features and reference photographs.',
-      ja: 'ヒドゥンローカルタイムズはメンバースツアー（MEMBERS Tour）が発行・運営する旅行マガジンです。取材と情報提供から作った記事を掲載し、創刊準備号には地域紹介のサンプルと資料写真も含まれます。',
-      zh: '隐藏本地时报是由 MEMBERS Tour（成员旅行社）发行运营的旅行杂志。刊登取材与读者提供的报道，创刊准备号还包含地区介绍的样例内容与资料照片。'
+      ko: 'SL 글로벌 매거진(SL Global Magazine)은 멤버스투어(MEMBERS Tour)가 발행·운영하는 글로벌 여행 매거진입니다. 푸른 하늘(Sky)과 골드 땅(Land)을 잇는 시선으로 취재와 제보로 만든 기사를 싣고, 창간 준비호에는 지역을 소개하는 샘플 콘텐츠와 자료사진이 함께 들어 있습니다.',
+      en: 'SL Global Magazine is a global travel magazine published and run by MEMBERS Tour, connecting Sky and Land. It runs stories made from reporting and reader tips; this launch edition also carries sample features and reference photographs.',
+      ja: 'SL グローバルマガジンは、空と大地をつなぐ視点でメンバースツアー（MEMBERS Tour）が発行・運営するグローバル旅行マガジンです。取材と情報提供から作った記事を掲載し、創刊準備号には地域紹介のサンプルと資料写真も含まれます。',
+      zh: 'SL 环球杂志是由 MEMBERS Tour（成员旅行社）发行运营的全球旅行杂志，连接天空与大地。刊登取材与读者提供的报道，创刊准备号还包含地区介绍的样例内容与资料照片。'
     },
     footYouth: { ko: '청소년보호정책', en: 'Youth protection policy', ja: '青少年保護方針', zh: '青少年保护政策' },
     footEthics: { ko: '기사 윤리·정정 보도', en: 'Ethics & corrections', ja: '記事倫理・訂正方針', zh: '报道伦理·更正' },
@@ -120,19 +128,19 @@
     youth: {
       title: { ko: '청소년보호정책', en: 'Youth protection policy', ja: '青少年保護方針', zh: '青少年保护政策' },
       body: {
-        ko: ['히든로컬타임즈는 청소년이 유해한 정보에 노출되지 않도록 다음과 같이 운영합니다.', '청소년 유해 매체물은 게재하지 않으며, 제보·송고된 기사도 게재 전 같은 기준으로 확인합니다.', '청소년보호책임자는 이승우이며, 관련 신고는 편집국 메일로 접수합니다.'],
-        en: ['Hidden Local Times operates so that young readers are not exposed to harmful material.', 'We publish no material harmful to youth, and stories submitted through the desk are checked against the same standard before publication.', 'The youth protection officer is Lee Seung-woo; reports go to the newsroom mailbox.'],
-        ja: ['ヒドゥンローカルタイムズは青少年が有害情報に触れないよう運営します。', '青少年に有害な資料は掲載せず、投稿記事も掲載前に同じ基準で確認します。', '青少年保護責任者はイ・スンウで、通報は編集局のメールで受け付けます。'],
-        zh: ['隐藏本地时报确保青少年不接触有害信息。', '不刊载对青少年有害的内容，投稿也会按同一标准在刊发前审核。', '青少年保护负责人为李承佑，举报请发送至编辑部邮箱。']
+        ko: ['SL 글로벌 매거진은 청소년이 유해한 정보에 노출되지 않도록 다음과 같이 운영합니다.', '청소년 유해 매체물은 게재하지 않으며, 제보·송고된 기사도 게재 전 같은 기준으로 확인합니다.', '청소년보호책임자는 이승우이며, 관련 신고는 편집국 메일로 접수합니다.'],
+        en: ['SL Global Magazine operates so that young readers are not exposed to harmful material.', 'We publish no material harmful to youth, and stories submitted through the desk are checked against the same standard before publication.', 'The youth protection officer is Lee Seung-woo; reports go to the newsroom mailbox.'],
+        ja: ['SL グローバルマガジンは青少年が有害情報に触れないよう運営します。', '青少年に有害な資料は掲載せず、投稿記事も掲載前に同じ基準で確認します。', '青少年保護責任者はイ・スンウで、通報は編集局のメールで受け付けます。'],
+        zh: ['SL 环球杂志确保青少年不接触有害信息。', '不刊载对青少年有害的内容，投稿也会按同一标准在刊发前审核。', '青少年保护负责人为李承佑，举报请发送至编辑部邮箱。']
       }
     },
     ethics: {
       title: { ko: '기사 윤리·정정 보도', en: 'Ethics & corrections', ja: '記事倫理・訂正方針', zh: '报道伦理·更正' },
       body: {
-        ko: ['히든로컬타임즈는 취재원 보호와 사실 확인을 우선합니다.', '오보가 확인되면 해당 기사에 정정 사실과 시각을 명시하고, 같은 내용을 다시 게재하지 않습니다.', '정정 요청은 편집국 메일로 보내 주시면 접수 순서대로 확인합니다.'],
-        en: ['Hidden Local Times puts source protection and verification first.', 'When an error is confirmed, the correction and its time are marked on the story, and the same error is not repeated.', 'Correction requests go to the newsroom mailbox and are checked in order of receipt.'],
-        ja: ['ヒドゥンローカルタイムズは取材源の保護と事実確認を優先します。', '誤報が確認された場合、該当記事に訂正内容と時刻を明記し、同じ内容を再掲しません。', '訂正の要請は編集局のメールで受け付け、順次確認します。'],
-        zh: ['隐藏本地时报以保护消息来源和核实事实为先。', '确认误报后，将在该报道中注明更正内容与时间，并不再重复同一错误。', '更正请求请发送至编辑部邮箱，按收到顺序核实。']
+        ko: ['SL 글로벌 매거진은 취재원 보호와 사실 확인을 우선합니다.', '오보가 확인되면 해당 기사에 정정 사실과 시각을 명시하고, 같은 내용을 다시 게재하지 않습니다.', '정정 요청은 편집국 메일로 보내 주시면 접수 순서대로 확인합니다.'],
+        en: ['SL Global Magazine puts source protection and verification first.', 'When an error is confirmed, the correction and its time are marked on the story, and the same error is not repeated.', 'Correction requests go to the newsroom mailbox and are checked in order of receipt.'],
+        ja: ['SL グローバルマガジンは取材源の保護と事実確認を優先します。', '誤報が確認された場合、該当記事に訂正内容と時刻を明記し、同じ内容を再掲しません。', '訂正の要請は編集局のメールで受け付け、順次確認します。'],
+        zh: ['SL 环球杂志以保护消息来源和核实事实为先。', '确认误报后，将在该报道中注明更正内容与时间，并不再重复同一错误。', '更正请求请发送至编辑部邮箱，按收到顺序核实。']
       }
     },
     privacy: {
@@ -233,18 +241,28 @@
   }
 
   /* ------------------------------------------------------------ rendering */
+  /* SL 모노그램 — 하늘 S는 스카이 블루, 땅 L은 골드 */
+  function brandTitleHTML(name) {
+    return esc(name).replace(/^SL\s+/, '<span class="sl-s">S</span><span class="sl-l">L</span> ');
+  }
+
   function setLang(lang, silent) {
     state.lang = lang;
     try { localStorage.setItem(LANG_KEY, lang); } catch (e) { /* ignore */ }
     document.documentElement.lang = lang === 'zh' ? 'zh-Hans' : lang;
-    /* 2026-12-18 — 제호 뒤에 매거진 이름을 붙입니다 (히든로컬타임즈 · 로컬 트래블 매거진) */
-    var MAG = { ko: '로컬 트래블 매거진', en: 'Local Travel Magazine', ja: 'ローカル・トラベルマガジン', zh: '本地旅行杂志' };
-    document.title = BRAND[lang].name + ' · ' + MAG[lang] + ' · ' + BRAND[lang].alt;
+    /* 2026-12-24 — 제호(SL 글로벌 매거진) + 푸른 하늘 · 골드 땅 부제 */
+    var TITLES = {
+      ko: 'SL 글로벌 매거진 · SKY · LAND 글로벌 여행 매거진 · SL Global Magazine',
+      en: 'SL Global Magazine · Sky & Land — Connecting Sky and Land in Travel',
+      ja: 'SL グローバルマガジン · 空と大地をつなぐグローバルトラベルマガジン · SL Global Magazine',
+      zh: 'SL 环球杂志 · Sky · Land — 连接天空与大地的全球旅行杂志'
+    };
+    document.title = TITLES[lang] || TITLES.ko;
 
     $$('[data-i18n]').forEach(function (el) { el.textContent = t(el.getAttribute('data-i18n')); });
     $$('[data-i18n-ph]').forEach(function (el) { el.setAttribute('placeholder', t(el.getAttribute('data-i18n-ph'))); });
     $$('#headBack,#artBack').forEach(function (b) { b.setAttribute('aria-label', t('backAria')); });
-    $('#mastKo').textContent = BRAND[lang].name;
+    $('#mastKo').innerHTML = brandTitleHTML(BRAND[lang].name);
     $('#mastEn').textContent = BRAND[lang].alt;
     $('#issueDate').textContent = todayLine();
 
@@ -295,7 +313,7 @@
     if (thumb) {
       return '<span class="story-thumb ' + (cls || '') + '"><img src="' + esc(thumb) + '" alt="' + esc(pick(a.title, state.lang)) + '" width="880" height="550" decoding="async"></span>';
     }
-    return '<span class="story-thumb story-thumb--text ' + (cls || '') + '"><span>HLT</span></span>';
+    return '<span class="story-thumb story-thumb--text ' + (cls || '') + '"><span>SL</span></span>';
   }
 
   function metaHTML(a, withByline) {
@@ -475,7 +493,7 @@
       rel.map(function (x) {
         var th = x.img && x.img.src
           ? '<img src="' + esc(x.img.src) + '" alt="' + esc(pick(x.title, lang)) + '" width="300" height="188" decoding="async">'
-          : '<span class="story-thumb story-thumb--text"><span>HLT</span></span>';
+          : '<span class="story-thumb story-thumb--text"><span>SL</span></span>';
         return '<a class="related-item" href="#/article/' + esc(x.id) + '" data-open="' + esc(x.id) + '">' + th +
           '<strong>' + esc(pick(x.title, lang)) + '</strong><small>' + esc(fmtDate(x.date)) + '</small></a>';
       }).join('') + '</div></div>';

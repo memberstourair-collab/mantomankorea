@@ -1,4 +1,4 @@
-/* Hidden Local Times — sample articles (창간 준비호 샘플 콘텐츠) */
+/* SL Global Magazine — sample articles (창간 준비호 샘플 콘텐츠) */
 window.HLT_ARTICLES = [
  {
   "id": "beijing-robot-week-2027-3tracks",
@@ -7,10 +7,10 @@ window.HLT_ARTICLES = [
   "date": "2026-12-24T10:55:00+09:00",
   "read": 7,
   "byline": {
-   "ko": "취재·글 히든로컬타임즈 중국 취재팀 / 사진 자료사진",
-   "en": "Reporting by the Hidden Local Times China desk / Photos: file",
-   "ja": "取材・文 ヒドゥンローカルタイムズ中国取材班／写真＝資料",
-   "zh": "采访·文 隐藏本地时报中国采访组／照片＝资料"
+   "ko": "취재·글 SL 글로벌 매거진 중국 취재팀 / 사진 자료사진",
+   "en": "Reporting by SL Global Magazine China desk / Photos: file",
+   "ja": "取材・文 SL グローバルマガジン中国取材班／写真＝資料",
+   "zh": "采访·文 SL 环球杂志中国采访组／照片＝资料"
   },
   "place": {
    "ko": "중국 베이징",
@@ -108,10 +108,10 @@ window.HLT_ARTICLES = [
   "date": "2026-12-24T09:30:00+09:00",
   "read": 8,
   "byline": {
-   "ko": "취재·글 히든로컬타임즈 여행 취재팀 / 사진 자료사진",
-   "en": "Reporting by the Hidden Local Times travel desk / Photos: file",
-   "ja": "取材・文 ヒドゥンローカルタイムズ旅行取材班／写真＝資料",
-   "zh": "采访·文 隐藏本地时报旅游采访组／照片＝资料"
+   "ko": "취재·글 SL 글로벌 매거진 여행 취재팀 / 사진 자료사진",
+   "en": "Reporting by SL Global Magazine travel desk / Photos: file",
+   "ja": "取材・文 SL グローバルマガジン旅行取材班／写真＝資料",
+   "zh": "采访·文 SL 环球杂志旅游采访组／照片＝资料"
   },
   "place": {
    "ko": "말레이시아 쿠칭·사라왁",
@@ -213,10 +213,10 @@ window.HLT_ARTICLES = [
   "date": "2026-12-24T09:20:00+09:00",
   "read": 6,
   "byline": {
-   "ko": "취재·글 히든로컬타임즈 중국 취재팀 / 사진 자료사진",
-   "en": "Reporting by the Hidden Local Times China desk / Photos: file",
-   "ja": "取材・文 ヒドゥンローカルタイムズ中国取材班／写真＝資料",
-   "zh": "采访·文 隐藏本地时报中国采访组／照片＝资料"
+   "ko": "취재·글 SL 글로벌 매거진 중국 취재팀 / 사진 자료사진",
+   "en": "Reporting by SL Global Magazine China desk / Photos: file",
+   "ja": "取材・文 SL グローバルマガジン中国取材班／写真＝資料",
+   "zh": "采访·文 SL 环球杂志中国采访组／照片＝资料"
   },
   "place": {
    "ko": "중국 하이난 하이커우",
@@ -310,10 +310,10 @@ window.HLT_ARTICLES = [
   "date": "2026-12-24T09:10:00+09:00",
   "read": 6,
   "byline": {
-   "ko": "취재·글 히든로컬타임즈 중국 취재팀 / 사진 자료사진",
-   "en": "Reporting by the Hidden Local Times China desk / Photos: file",
-   "ja": "取材・文 ヒドゥンローカルタイムズ中国取材班／写真＝資料",
-   "zh": "采访·文 隐藏本地时报中国采访组／照片＝资料"
+   "ko": "취재·글 SL 글로벌 매거진 중국 취재팀 / 사진 자료사진",
+   "en": "Reporting by SL Global Magazine China desk / Photos: file",
+   "ja": "取材・文 SL グローバルマガジン中国取材班／写真＝資料",
+   "zh": "采访·文 SL 环球杂志中国采访组／照片＝资料"
   },
   "place": {
    "ko": "중국 푸젠 무이산·장시 상요",
@@ -407,10 +407,10 @@ window.HLT_ARTICLES = [
   "date": "2026-12-24T09:00:00+09:00",
   "read": 7,
   "byline": {
-   "ko": "취재·글 히든로컬타임즈 중국 취재팀 / 사진 자료사진",
-   "en": "Reporting by the Hidden Local Times China desk / Photos: file",
-   "ja": "取材・文 ヒドゥンローカルタイムズ中国取材班／写真＝資料",
-   "zh": "采访·文 隐藏本地时报中国采访组／照片＝资料"
+   "ko": "취재·글 SL 글로벌 매거진 중국 취재팀 / 사진 자료사진",
+   "en": "Reporting by SL Global Magazine China desk / Photos: file",
+   "ja": "取材・文 SL グローバルマガジン中国取材班／写真＝資料",
+   "zh": "采访·文 SL 环球杂志中国采访组／照片＝资料"
   },
   "place": {
    "ko": "중국 구이저우 리보·서강천호묘채",
@@ -508,10 +508,10 @@ window.HLT_ARTICLES = [
   "date": "2026-12-24T08:10:00+09:00",
   "read": 8,
   "byline": {
-   "ko": "취재·글 히든로컬타임즈 항공·관광 취재팀 / 사진 자료사진",
-   "en": "Reporting by the Hidden Local Times aviation and tourism desk / Photos: file",
-   "ja": "取材・文 ヒドゥンローカルタイムズ航空・観光取材班／写真＝資料",
-   "zh": "采访·文 隐藏本地时报航空·旅游采访组／照片＝资料"
+   "ko": "취재·글 SL 글로벌 매거진 항공·관광 취재팀 / 사진 자료사진",
+   "en": "Reporting by SL Global Magazine aviation and tourism desk / Photos: file",
+   "ja": "取材・文 SL グローバルマガジン航空・観光取材班／写真＝資料",
+   "zh": "采访·文 SL 环球杂志航空·旅游采访组／照片＝资料"
   },
   "place": {
    "ko": "김해·청주·양양공항",
@@ -609,10 +609,10 @@ window.HLT_ARTICLES = [
   "date": "2026-12-24T07:35:00+09:00",
   "read": 7,
   "byline": {
-   "ko": "취재·글 히든로컬타임즈 문화·축제 취재팀 / 사진 자료사진",
-   "en": "Reporting by the Hidden Local Times culture and festivals desk / Photos: file",
-   "ja": "取材・文 ヒドゥンローカルタイムズ文化・祭り取材班／写真＝資料",
-   "zh": "采访·文 隐藏本地时报文化·庆典采访组／照片＝资料"
+   "ko": "취재·글 SL 글로벌 매거진 문화·축제 취재팀 / 사진 자료사진",
+   "en": "Reporting by SL Global Magazine culture and festivals desk / Photos: file",
+   "ja": "取材・文 SL グローバルマガジン文化・祭り取材班／写真＝資料",
+   "zh": "采访·文 SL 环球杂志文化·庆典采访组／照片＝资料"
   },
   "place": {
    "ko": "강릉 주문진·부산 광안리·울산 간절곶",
@@ -710,10 +710,10 @@ window.HLT_ARTICLES = [
   "date": "2026-12-23T08:20:00+09:00",
   "read": 8,
   "byline": {
-   "ko": "취재·글 히든로컬타임즈 관광산업 취재팀 / 사진 자료사진",
-   "en": "Reporting by the Hidden Local Times travel industry desk / Photos: file",
-   "ja": "取材・文 ヒドゥンローカルタイムズ観光産業取材班／写真＝資料",
-   "zh": "采访·文 隐藏本地时报旅游产业采访组／照片＝资料"
+   "ko": "취재·글 SL 글로벌 매거진 관광산업 취재팀 / 사진 자료사진",
+   "en": "Reporting by SL Global Magazine travel industry desk / Photos: file",
+   "ja": "取材・文 SL グローバルマガジン観光産業取材班／写真＝資料",
+   "zh": "采访·文 SL 环球杂志旅游产业采访组／照片＝资料"
   },
   "place": {
    "ko": "서울 명동·부산 남포동",
@@ -811,10 +811,10 @@ window.HLT_ARTICLES = [
   "date": "2026-12-23T07:45:00+09:00",
   "read": 7,
   "byline": {
-   "ko": "취재·글 히든로컬타임즈 충북 취재팀 / 사진 자료사진",
-   "en": "Reporting by the Hidden Local Times Chungbuk desk / Photos: file",
-   "ja": "取材・文 ヒドゥンローカルタイムズ忠北取材班／写真＝資料",
-   "zh": "采访·文 隐藏本地时报忠北采访组／照片＝资料"
+   "ko": "취재·글 SL 글로벌 매거진 충북 취재팀 / 사진 자료사진",
+   "en": "Reporting by SL Global Magazine Chungbuk desk / Photos: file",
+   "ja": "取材・文 SL グローバルマガジン忠北取材班／写真＝資料",
+   "zh": "采访·文 SL 环球杂志忠北采访组／照片＝资料"
   },
   "place": {
    "ko": "충북 청주·일본 구마모토",
@@ -912,10 +912,10 @@ window.HLT_ARTICLES = [
   "date": "2026-12-22T08:10:00+09:00",
   "read": 8,
   "byline": {
-   "ko": "취재·글 히든로컬타임즈 강원 취재팀 / 사진 자료사진",
-   "en": "Reporting by the Hidden Local Times Gangwon desk / Photos: file",
-   "ja": "取材・文 ヒドゥンローカルタイムズ江原取材班／写真＝資料",
-   "zh": "采访·文 隐藏本地时报江原采访组／照片＝资料"
+   "ko": "취재·글 SL 글로벌 매거진 강원 취재팀 / 사진 자료사진",
+   "en": "Reporting by SL Global Magazine Gangwon desk / Photos: file",
+   "ja": "取材・文 SL グローバルマガジン江原取材班／写真＝資料",
+   "zh": "采访·文 SL 环球杂志江原采访组／照片＝资料"
   },
   "place": {
    "ko": "강원 양양·속초",
@@ -1013,10 +1013,10 @@ window.HLT_ARTICLES = [
   "date": "2026-12-22T07:35:00+09:00",
   "read": 7,
   "byline": {
-   "ko": "취재·글 히든로컬타임즈 부산 취재팀 / 사진 자료사진",
-   "en": "Reporting by the Hidden Local Times Busan desk / Photos: file",
-   "ja": "取材・文 ヒドゥンローカルタイムズ釜山取材班／写真＝資料",
-   "zh": "采访·文 隐藏本地时报釜山采访组／照片＝资料"
+   "ko": "취재·글 SL 글로벌 매거진 부산 취재팀 / 사진 자료사진",
+   "en": "Reporting by SL Global Magazine Busan desk / Photos: file",
+   "ja": "取材・文 SL グローバルマガジン釜山取材班／写真＝資料",
+   "zh": "采访·文 SL 环球杂志釜山采访组／照片＝资料"
   },
   "place": {
    "ko": "부산 해운대·김해",
@@ -1114,10 +1114,10 @@ window.HLT_ARTICLES = [
   "date": "2026-12-21T08:05:00+09:00",
   "read": 8,
   "byline": {
-   "ko": "취재·글 히든로컬타임즈 강원 취재팀 / 사진 자료사진",
-   "en": "Reporting by the Hidden Local Times Gangwon desk / Photos: file",
-   "ja": "取材・文 ヒドゥンローカルタイムズ江原取材班／写真＝資料",
-   "zh": "采访·文 隐藏本地时报江原采访组／照片＝资料"
+   "ko": "취재·글 SL 글로벌 매거진 강원 취재팀 / 사진 자료사진",
+   "en": "Reporting by SL Global Magazine Gangwon desk / Photos: file",
+   "ja": "取材・文 SL グローバルマガジン江原取材班／写真＝資料",
+   "zh": "采访·文 SL 环球杂志江原采访组／照片＝资料"
   },
   "place": {
    "ko": "강원 양양·속초",
@@ -1211,10 +1211,10 @@ window.HLT_ARTICLES = [
   "date": "2026-12-21T07:20:00+09:00",
   "read": 7,
   "byline": {
-   "ko": "취재·글 히든로컬타임즈 미식팀 / 사진 자료사진",
-   "en": "Reporting by the Hidden Local Times food desk / Photos: file",
-   "ja": "取材・文 ヒドゥンローカルタイムズ美食班／写真＝資料",
-   "zh": "采访·文 隐藏本地时报美食组／照片＝资料"
+   "ko": "취재·글 SL 글로벌 매거진 미식팀 / 사진 자료사진",
+   "en": "Reporting by SL Global Magazine food desk / Photos: file",
+   "ja": "取材・文 SL グローバルマガジン美食班／写真＝資料",
+   "zh": "采访·文 SL 环球杂志美食组／照片＝资料"
   },
   "place": {
    "ko": "서울 명동·전국",
@@ -1312,10 +1312,10 @@ window.HLT_ARTICLES = [
   "date": "2026-12-20T08:10:00+09:00",
   "read": 8,
   "byline": {
-   "ko": "취재·글 히든로컬타임즈 부산 취재팀 / 사진 자료사진",
-   "en": "Reporting by the Hidden Local Times Busan desk / Photos: file",
-   "ja": "取材・文 ヒドゥンローカルタイムズ釜山取材班／写真＝資料",
-   "zh": "采访·文 隐藏本地时报釜山采访组／照片＝资料"
+   "ko": "취재·글 SL 글로벌 매거진 부산 취재팀 / 사진 자료사진",
+   "en": "Reporting by SL Global Magazine Busan desk / Photos: file",
+   "ja": "取材・文 SL グローバルマガジン釜山取材班／写真＝資料",
+   "zh": "采访·文 SL 环球杂志釜山采访组／照片＝资料"
   },
   "place": {
    "ko": "부산 사하·서부산",
@@ -1409,10 +1409,10 @@ window.HLT_ARTICLES = [
   "date": "2026-12-20T07:35:00+09:00",
   "read": 7,
   "byline": {
-   "ko": "취재·글 히든로컬타임즈 산업팀 / 사진 자료사진",
-   "en": "Reporting by the Hidden Local Times industry desk / Photos: file",
-   "ja": "取材・文 ヒドゥンローカルタイムズ産業班／写真＝資料",
-   "zh": "采访·文 隐藏本地时报产业组／照片＝资料"
+   "ko": "취재·글 SL 글로벌 매거진 산업팀 / 사진 자료사진",
+   "en": "Reporting by SL Global Magazine industry desk / Photos: file",
+   "ja": "取材・文 SL グローバルマガジン産業班／写真＝資料",
+   "zh": "采访·文 SL 环球杂志产业组／照片＝资料"
   },
   "place": {
    "ko": "김해·인천공항",
@@ -1506,10 +1506,10 @@ window.HLT_ARTICLES = [
   "date": "2026-12-18T07:20:00+09:00",
   "read": 8,
   "byline": {
-   "ko": "취재·글 히든로컬타임즈 부산 취재팀 / 사진 자료사진",
-   "en": "Reporting by the Hidden Local Times Busan desk / Photos: file",
-   "ja": "取材・文 ヒドゥンローカルタイムズ釜山取材班／写真＝資料",
-   "zh": "采访·文 隐藏本地时报釜山采访组／照片＝资料"
+   "ko": "취재·글 SL 글로벌 매거진 부산 취재팀 / 사진 자료사진",
+   "en": "Reporting by SL Global Magazine Busan desk / Photos: file",
+   "ja": "取材・文 SL グローバルマガジン釜山取材班／写真＝資料",
+   "zh": "采访·文 SL 环球杂志釜山采访组／照片＝资料"
   },
   "place": {
    "ko": "부산 해운대·강서",
@@ -1603,10 +1603,10 @@ window.HLT_ARTICLES = [
   "date": "2026-12-18T06:40:00+09:00",
   "read": 7,
   "byline": {
-   "ko": "취재·글 히든로컬타임즈 산업팀 / 사진 자료사진",
-   "en": "Reporting by the Hidden Local Times industry desk / Photos: file",
-   "ja": "取材・文 ヒドゥンローカルタイムズ産業班／写真＝資料",
-   "zh": "采访·文 隐藏本地时报产业组／照片＝资料"
+   "ko": "취재·글 SL 글로벌 매거진 산업팀 / 사진 자료사진",
+   "en": "Reporting by SL Global Magazine industry desk / Photos: file",
+   "ja": "取材・文 SL グローバルマガジン産業班／写真＝資料",
+   "zh": "采访·文 SL 环球杂志产业组／照片＝资料"
   },
   "place": {
    "ko": "한국 지역 상권",
@@ -1691,10 +1691,10 @@ window.HLT_ARTICLES = [
   "date": "2026-12-17T06:10:00+09:00",
   "read": 8,
   "byline": {
-   "ko": "취재·글 히든로컬타임즈 취재팀 / 사진 자료사진",
-   "en": "Reporting by the Hidden Local Times desk / Photos: file",
-   "ja": "取材・文 ヒドゥンローカルタイムズ取材班／写真＝資料",
-   "zh": "采访·文 隐藏本地时报采访组／照片＝资料"
+   "ko": "취재·글 SL 글로벌 매거진 취재팀 / 사진 자료사진",
+   "en": "Reporting by SL Global Magazine desk / Photos: file",
+   "ja": "取材・文 SL グローバルマガジン取材班／写真＝資料",
+   "zh": "采访·文 SL 环球杂志采访组／照片＝资料"
   },
   "place": {
    "ko": "상하이 자딩",
@@ -1780,10 +1780,10 @@ window.HLT_ARTICLES = [
   "date": "2026-12-17T07:40:00+09:00",
   "read": 7,
   "byline": {
-   "ko": "취재·글 히든로컬타임즈 취재팀 / 사진 자료사진",
-   "en": "Reporting by the Hidden Local Times desk / Photos: file",
-   "ja": "取材・文 ヒドゥンローカルタイムズ取材班／写真＝資料",
-   "zh": "采访·文 隐藏本地时报采访组／照片＝资料"
+   "ko": "취재·글 SL 글로벌 매거진 취재팀 / 사진 자료사진",
+   "en": "Reporting by SL Global Magazine desk / Photos: file",
+   "ja": "取材・文 SL グローバルマガジン取材班／写真＝資料",
+   "zh": "采访·文 SL 环球杂志采访组／照片＝资料"
   },
   "place": {
    "ko": "서울 서대문·은평",
@@ -1868,10 +1868,10 @@ window.HLT_ARTICLES = [
   "date": "2026-12-17T09:05:00+09:00",
   "read": 7,
   "byline": {
-   "ko": "취재·글 히든로컬타임즈 제주 취재팀 / 사진 자료사진",
-   "en": "Reporting by the Hidden Local Times Jeju desk / Photos: file",
-   "ja": "取材・文 ヒドゥンローカルタイムズ済州取材班／写真＝資料",
-   "zh": "采访·文 隐藏本地时报济州采访组／照片＝资料"
+   "ko": "취재·글 SL 글로벌 매거진 제주 취재팀 / 사진 자료사진",
+   "en": "Reporting by SL Global Magazine Jeju desk / Photos: file",
+   "ja": "取材・文 SL グローバルマガジン済州取材班／写真＝資料",
+   "zh": "采访·文 SL 环球杂志济州采访组／照片＝资料"
   },
   "place": {
    "ko": "제주 구좌읍",
@@ -1956,10 +1956,10 @@ window.HLT_ARTICLES = [
   "date": "2026-12-17T11:20:00+09:00",
   "read": 6,
   "byline": {
-   "ko": "취재·글 히든로컬타임즈 취재팀 / 사진 자료사진",
-   "en": "Reporting by the Hidden Local Times desk / Photos: file",
-   "ja": "取材・文 ヒドゥンローカルタイムズ取材班／写真＝資料",
-   "zh": "采访·文 隐藏本地时报采访组／照片＝资料"
+   "ko": "취재·글 SL 글로벌 매거진 취재팀 / 사진 자료사진",
+   "en": "Reporting by SL Global Magazine desk / Photos: file",
+   "ja": "取材・文 SL グローバルマガジン取材班／写真＝資料",
+   "zh": "采访·文 SL 环球杂志采访组／照片＝资料"
   },
   "place": {
    "ko": "도야마",
@@ -2044,10 +2044,10 @@ window.HLT_ARTICLES = [
   "date": "2026-12-17T13:45:00+09:00",
   "read": 7,
   "byline": {
-   "ko": "취재·글 히든로컬타임즈 취재팀 / 사진 자료사진",
-   "en": "Reporting by the Hidden Local Times desk / Photos: file",
-   "ja": "取材・文 ヒドゥンローカルタイムズ取材班／写真＝資料",
-   "zh": "采访·文 隐藏本地时报采访组／照片＝资料"
+   "ko": "취재·글 SL 글로벌 매거진 취재팀 / 사진 자료사진",
+   "en": "Reporting by SL Global Magazine desk / Photos: file",
+   "ja": "取材・文 SL グローバルマガジン取材班／写真＝資料",
+   "zh": "采访·文 SL 环球杂志采访组／照片＝资料"
   },
   "place": {
    "ko": "베트남 달랏",
@@ -2132,10 +2132,10 @@ window.HLT_ARTICLES = [
   "date": "2026-12-17T15:30:00+09:00",
   "read": 6,
   "byline": {
-   "ko": "취재·글 히든로컬타임즈 전북 취재팀 / 사진 자료사진",
-   "en": "Reporting by the Hidden Local Times Jeonbuk desk / Photos: file",
-   "ja": "取材・文 ヒドゥンローカルタイムズ全北取材班／写真＝資料",
-   "zh": "采访·文 隐藏本地时报全北采访组／照片＝资料"
+   "ko": "취재·글 SL 글로벌 매거진 전북 취재팀 / 사진 자료사진",
+   "en": "Reporting by SL Global Magazine Jeonbuk desk / Photos: file",
+   "ja": "取材・文 SL グローバルマガジン全北取材班／写真＝資料",
+   "zh": "采访·文 SL 环球杂志全北采访组／照片＝资料"
   },
   "place": {
    "ko": "전주·남원",
@@ -2220,10 +2220,10 @@ window.HLT_ARTICLES = [
   "date": "2026-12-17T17:10:00+09:00",
   "read": 8,
   "byline": {
-   "ko": "취재·글 히든로컬타임즈 산업팀 / 사진 자료사진",
-   "en": "Reporting by the Hidden Local Times industry desk / Photos: file",
-   "ja": "取材・文 ヒドゥンローカルタイムズ産業班／写真＝資料",
-   "zh": "采访·文 隐藏本地时报产业组／照片＝资料"
+   "ko": "취재·글 SL 글로벌 매거진 산업팀 / 사진 자료사진",
+   "en": "Reporting by SL Global Magazine industry desk / Photos: file",
+   "ja": "取材・文 SL グローバルマガジン産業班／写真＝資料",
+   "zh": "采访·文 SL 环球杂志产业组／照片＝资料"
   },
   "place": {
    "ko": "한국 관광 산업",
@@ -2308,10 +2308,10 @@ window.HLT_ARTICLES = [
   "date": "2026-12-17T19:00:00+09:00",
   "read": 5,
   "byline": {
-   "ko": "취재·글 히든로컬타임즈 영동 취재팀 / 사진 자료사진",
-   "en": "Reporting by the Hidden Local Times Yeongdong desk / Photos: file",
-   "ja": "取材・文 ヒドゥンローカルタイムズ嶺東取材班／写真＝資料",
-   "zh": "采访·文 隐藏本地时报岭东采访组／照片＝资料"
+   "ko": "취재·글 SL 글로벌 매거진 영동 취재팀 / 사진 자료사진",
+   "en": "Reporting by SL Global Magazine Yeongdong desk / Photos: file",
+   "ja": "取材・文 SL グローバルマガジン嶺東取材班／写真＝資料",
+   "zh": "采访·文 SL 环球杂志岭东采访组／照片＝资料"
   },
   "place": {
    "ko": "강릉·양양",
@@ -2396,10 +2396,10 @@ window.HLT_ARTICLES = [
   "date": "2026-12-17T20:30:00+09:00",
   "read": 5,
   "byline": {
-   "ko": "취재·글 히든로컬타임즈 부산 취재팀 / 사진 자료사진",
-   "en": "Reporting by the Hidden Local Times Busan desk / Photos: file",
-   "ja": "取材・文 ヒドゥンローカルタイムズ釜山取材班／写真＝資料",
-   "zh": "采访·文 隐藏本地时报釜山采访组／照片＝资料"
+   "ko": "취재·글 SL 글로벌 매거진 부산 취재팀 / 사진 자료사진",
+   "en": "Reporting by SL Global Magazine Busan desk / Photos: file",
+   "ja": "取材・文 SL グローバルマガジン釜山取材班／写真＝資料",
+   "zh": "采访·文 SL 环球杂志釜山采访组／照片＝资料"
   },
   "place": {
    "ko": "부산 감천",

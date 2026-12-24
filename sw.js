@@ -6,7 +6,7 @@
   https://mantomankorea.com/rights.html
 */
 /* 맨투맨코리아 PWA 서비스워커 — 셸은 캐시, HTML은 네트워크 우선 */
-var CACHE = 'mantoman-v131';   /* 2026-12-24 v131 — 📰 히든로컬타임즈 쿠칭 기사에 「관광·휴양·골프 쿠칭으로 초대합니다」·「법인·MICE·기업행사 맞춤 진행 가능」 4개 국어 반영 */
+var CACHE = 'mantoman-v132';   /* 2026-12-24 v132 — 📰 SL 글로벌 매거진(SL Global Magazine · Sky × Land) 리브랜딩 — /news/ 푸른 하늘 × 골드 땅 팔레트 · 테마관 칩 · 행복한경영대학 파트너 배너 · 15개 국어 */
 var SHELL = [
   './', './index.html', './zh.html', './lock-gate.js', './manifest.json',
   './images/logo-mark.png', './images/mantoman-logo.png', './images/logo-mark-96.png',

@@ -1,6 +1,6 @@
 # 이미지 출처 — news/assets/img/
 
-히든로컬타임즈 프로토타입의 사진은 위키미디어 공용(Wikimedia Commons)의 자유 라이선스 이미지를 880px JPEG로 다시 저장해 사이트 안에 넣은 것입니다.
+SL 글로벌 매거진(SL Global Magazine) 프로토타입의 사진은 위키미디어 공용(Wikimedia Commons)의 자유 라이선스 이미지를 880px JPEG로 다시 저장해 사이트 안에 넣은 것입니다.
 사이트는 외부 이미지 URL을 불러오지 않습니다(차단·만료로 깨지지 않음). 파일별 정확한 라이선스(CC BY / CC BY-SA / 퍼블릭 도메인)와 저작자 표시는 아래 Commons 파일 문서에서 확인하세요.
 
 | 파일 | 설명(위키백과 문서) | Commons 파일 | 파일 문서 |

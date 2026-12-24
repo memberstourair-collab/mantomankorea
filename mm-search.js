@@ -144,7 +144,7 @@
     { id: 'parkgolf', ic: '🏌️', t: '파크골프 채널', te: 'Park golf channel', d: '국내·해외 파크골프 — 동호회·시니어 · 10종', kw: '파크골프 parkgolf park golf', run: function () { if (window.MM_GOLF && MM_GOLF.open) MM_GOLF.open('parkgolf'); else goReveal('#parkgolf'); } },
     { id: 'corp', ic: '🏢', t: '기업 전용관 (B2E)', te: 'Corporate portal (B2E)', d: '출장 항공·호텔 · 기업 실시간 통역 · 비즈니스 골프 · 월말 정산', kw: '기업 법인 출장 B2E corp 전용관', url: '/corp/' },
     { id: 'interp', ic: '🗣️', t: 'QR 실시간 동시 통역방', te: 'QR live interpretation room', d: 'QR 코드로 함께 들어와 15개 국어 실시간 통역', kw: '통역 번역 interpreter QR 동시통역', url: '/interpreter.html' },
-    { id: 'news', ic: '📰', t: '로컬 트래블 매거진 — 히든로컬타임즈', te: 'Local Travel Magazine — Hidden Local Times', d: '매일 아침 08:30 발행 · 로컬·여행 뉴스 4개 국어', kw: '매거진 뉴스 히든로컬타임즈 magazine news', url: '/news/' },
+    { id: 'news', ic: '📰', t: 'SL 글로벌 매거진', te: 'SL Global Magazine', d: '매일 아침 08:30 발행 · 글로벌 여행 뉴스 4개 국어', kw: '매거진 뉴스 sl 글로벌 매거진 sky land magazine news', url: '/news/' },
     { id: 'sos', ic: '🆘', t: '24시간 긴급 SOS', te: '24h emergency SOS', d: '해외 현지 경찰·구급·대사관 · 국내 112·119·1330', kw: '긴급 응급 사고 대사관 sos emergency', run: function () { if (window.PPTOOLS && PPTOOLS.sos) PPTOOLS.sos({ mode: 'out' }); } },
     { id: 'spot', ic: '📍', t: '여긴 어디지?', te: 'Where is this?', d: '영상·사진 올리면 여행지 바로 찾기', kw: '여행지 사진 영상 찾기 spot', run: function () { var b = document.querySelector('[data-spot-open]'); if (b) b.click(); } },
     { id: 'mlive', ic: '📺', t: '엠라이브 (M-Live) · 엠튜브', te: 'M-Live · M-Tube', d: '라이브쇼핑 영상 보고 그 자리에서 바로 예약 · 장바구니', kw: '라이브 쇼핑 영상 엠튜브 mlive live', run: function () { goReveal('#mlive'); } },

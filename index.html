@@ -1814,8 +1814,12 @@ body:has(#mmGate) #mbkFab{opacity:0!important;pointer-events:none!important}
 #themeHall .lvh-promo .lvh-promo-ic{background:#FFF3E0}
 #themeHall .mlv-bar .mlv-bar-ic{background:#EAF2FB}
 #themeHall .th-sangjo .th-ic{background:#F3EEFB}
-#themeHall .th-news{border-color:#BFD3EE}
-#themeHall .th-news .th-ic{background:#E8EEF9}
+/* 2026-12-24 — 📰 SL 글로벌 매거진 칩: 푸른 하늘 × 골드 땅 */
+#themeHall .th-news{border-color:#A9CFE8;background:linear-gradient(100deg,#EEF7FD 0%,#fff 55%,#FCF4E1 100%)}
+#themeHall .th-news .th-ic{background:linear-gradient(135deg,#DDF1FD,#FAEED2)}
+#themeHall .th-news .th-tx b{color:#0B3B5B}
+#themeHall .th-news:hover{border-color:#C89B3C}
+#themeHall .th-news .th-tx b::first-letter{color:#0EA5E9}
 
 /* ── ③ 플로팅 버튼 — 폰(≤619px)에서는 탭바 위 한 줄, 겹침 0 ────────── */
 @media (max-width:619px){
@@ -1875,14 +1879,14 @@ html.gft-on #appBarHost,html.lvh-on #appBarHost,html.sj-on #appBarHost{display:n
       <div>
         <!-- 2026-12-12 · 첫 화면 상품 바로가기 : 국내 → 해외 → 항공 → 호텔 (renderChannels가 채움) -->
         <div class="qc" id="quickCats" role="group" aria-label="국내 · 해외 · 항공 · 호텔 바로 가기"></div>
-        <!-- 2026-12-24 · 테마관 한 줄 — 흩어져 있던 채널(히든로컬타임즈·골프·파크골프·M-Live·기업관·글로벌 라이프관·상조·여긴 어디지?·환율/주식)을 가로 스크롤 한 줄로 -->
+        <!-- 2026-12-24 · 테마관 한 줄 — 흩어져 있던 채널(SL 글로벌 매거진·골프·파크골프·M-Live·기업관·글로벌 라이프관·상조·여긴 어디지?·환율/주식)을 가로 스크롤 한 줄로 -->
         <section class="theme-sec" id="channels" aria-label="테마관">
           <div class="theme-hall" id="themeHall" role="group" aria-label="테마관">
             <span class="theme-hall-hd">테마관</span>
-            <!-- 📰 히든로컬타임즈 — 여행정보신문(로컬 트래블 매거진 /news/) 바로가기 (2026-12-24) -->
-            <a class="th-chip th-news" href="/news/" aria-label="히든로컬타임즈 열기">
+            <!-- 📰 SL 글로벌 매거진 — 글로벌 여행 매거진(/news/) 바로가기 (2026-12-24) -->
+            <a class="th-chip th-news" href="/news/" aria-label="SL 글로벌 매거진 열기">
               <span class="th-ic" aria-hidden="true">📰</span>
-              <span class="th-tx"><b>히든로컬타임즈</b></span>
+              <span class="th-tx"><b>SL 글로벌 매거진</b></span>
             </a>
           <!-- ⛳ 골프 · 🏌️ 파크골프 — 테마 채널 바 (2026-12-21 · mm-golf.js) -->
           <div class="themebar" id="golfThemeBar" role="group" aria-label="테마 채널">
@@ -2386,7 +2390,7 @@ html[dir="rtl"] .tf-pax span,html[dir="rtl"] .cx-g b,html[dir="rtl"] .cx-g span{
       <h4>미디어 · 채널</h4>
       <a class="mmmn-i" href="#mlive" data-mmmn-go="#mlive"><span class="ic">📺</span><span class="tx"><b>엠라이브 (M-Live) · 엠튜브</b><small>라이브쇼핑 영상 · 바로 예약 · 장바구니</small></span><span class="go">›</span></a>
       <button type="button" class="mmmn-i" data-spot-open><span class="ic">📍</span><span class="tx"><b>여긴 어디지?</b><small>영상·사진 올리면 여행지 바로 찾기</small></span><span class="go">›</span></button>
-      <a class="mmmn-i" href="/news/" data-mmmn-go="/news/"><span class="ic">📰</span><span class="tx"><b>로컬 트래블 매거진</b><small>히든로컬타임즈 · 로컬·여행 뉴스</small></span><span class="go">›</span></a>
+      <a class="mmmn-i" href="/news/" data-mmmn-go="/news/"><span class="ic">📰</span><span class="tx"><b>SL 글로벌 매거진</b><small>SKY · LAND — 하늘과 땅을 잇는 글로벌 여행 매거진</small></span><span class="go">›</span></a>
     </div>
     <div class="mmmn-g">
       <h4>쇼핑 · 유통</h4>
@@ -10678,7 +10682,7 @@ faInit();
   });
 })();
 </script>
-<script src="mm-i18n-data.js?v=20261224e"></script>
+<script src="mm-i18n-data.js?v=20261224f"></script>
 <script src="mm-pass-i18n.js?v=20261216a"></script>
 <script src="brand-i18n.js?v=20261224a"></script>
 <script src="mm-i18n.js?v=20261218b" defer></script>
@@ -11376,7 +11380,7 @@ faInit();
 <!-- ⛳ 골프 · 🏌️ 파크골프 채널 (2026-12-21) — 채널 탭 · 카드 · 견적 프리필 -->
 <script src="mm-golf.js?v=20261222b" defer></script>
 <!-- 🔎 통합 검색 — 상품·골프·파크골프·채널·여행사 + 한글 초성 (2026-12-22) -->
-<script src="mm-search.js?v=20261224a" defer></script>
+<script src="mm-search.js?v=20261224b" defer></script>
 <script id="ui-tidy-js-20261216">
 /* 2026-12-16 · 첫 화면 정돈 — 떠 있는 「내 예약」 알약(mbkFab)이 히어로·본문을 가리지 않도록
    맨 위(스크롤 전)에서는 숨기고, 조금 내리면 다시 보입니다. 기능·장바구니는 그대로입니다. */

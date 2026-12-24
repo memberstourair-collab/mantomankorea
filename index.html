@@ -2104,8 +2104,8 @@ html[dir="rtl"] .ed-stops,html[dir="rtl"] .ed-bd h3{text-align:right}
       <span class="appbar-ic" aria-hidden="true">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="6.5" y="2.6" width="11" height="18.8" rx="2.6"/><path d="M10.4 5.2h3.2M11 18.6h2"/></svg>
       </span>
-      <a class="appbar-tx" id="appBarLine" href="/app" aria-label="앱 설치 안내">앱으로 더 편하게 — App Store 출시 · 내려받기</a>
-      <a class="appbar-cta" id="appBarCta" href="/app">앱 내려받기</a>
+      <a class="appbar-tx" id="appBarLine" href="/app" aria-label="앱 출시 안내">앱으로 더 편하게 — App Store · Google Play 출시 예정</a>
+      <a class="appbar-cta" id="appBarCta" href="/app">앱 출시 소식</a>
       <button type="button" class="appbar-x" data-act="app-bar-close" aria-label="닫기">✕</button>
     </div>
   </div>
@@ -2783,6 +2783,23 @@ html[dir="rtl"] .tf-pax span,html[dir="rtl"] .cx-g b,html[dir="rtl"] .cx-g span{
 @media (max-width:370px){.gai-form .three{gap:5px}.gai-form .three input{padding:0 6px}}
 </style>
 
+<style id="rrv2-mm-20261225">
+/* 🗺️ region_routing v2 — 3단 지역·유형·테마·리마크 (2026-12-25) */
+.gai-rr-hd{display:flex;align-items:center;gap:6px;margin:0 0 6px;font-size:12px;font-weight:800;color:var(--ink)}
+.gai-rr-block{margin-top:10px}
+.gai-rr-block>label{display:block;margin:0 0 5px;font-size:12px;font-weight:800;color:var(--ink)}
+.gai-rr .rrv2-chip{font-size:11.5px;padding:5px 9px}
+.gai-rr .rrv2-row .lb{flex-basis:52px;font-size:10px}
+.gai-rr .rrv2-search input{padding:10px 10px 10px 34px;font-size:13px}
+.gai-form .gai-rr-chip{font:inherit;display:inline-flex;align-items:center;min-height:34px;padding:7px 11px;font-size:12px;font-weight:700;line-height:1.25}
+.gai-rr-remark{margin-top:10px;border:1px solid rgba(12,150,145,.28);background:#F1FBFA;border-radius:12px;padding:9px 11px;font-size:12px;line-height:1.55;color:var(--ink);word-break:keep-all}
+.gai-rr-remark[hidden]{display:none}
+.gai-rr-remark .gai-rr-rh{display:block;font-size:10.5px;font-weight:800;color:var(--teal-deep);letter-spacing:.02em;margin-bottom:3px}
+.gai-rr-remark p{margin:0}
+.gai-rr-remark p.nt{margin-top:4px;color:#8A2F2F;font-weight:700}
+@media (max-width:430px){.gai-rr .rrv2 .rrv2-row{flex-direction:column}.gai-rr .rrv2-row .lb{text-align:left;padding-top:0;flex-basis:auto}}
+</style>
+
 <style id="gai-file-20261219">
 /* 📎 단체·맞춤 문의 — 일정표·견적 파일 올리기 + 자동 추출 (2026-12-19) */
 .gai-file{margin-top:10px;padding-top:10px;border-top:1px dashed var(--teal-line)}
@@ -2853,6 +2870,7 @@ html.mm-sheet-open #mbkFab,html.mm-sheet-open .genie-fab,html.mm-sheet-open .pt-
 </style>
 
 <script src="mta-taxonomy.js?v=20261224a"></script>
+<script src="region-routing-v2.js?v=20261225a"></script>
 <script src="mm-markets.js?v=20261210c"></script>
 <script src="mm-africa.js?v=20261210a"></script>
 <script src="mm-china.js?v=20261224d"></script>
@@ -3452,11 +3470,11 @@ var L = {
   ko:{'ch.title':'여행 폴더','ch.sub':'항공 · 호텔 · 국내(인바운드) · 해외(아웃바운드) — 한 번 누르면 바로 열립니다','pr.title':'지금 인기 있는 여행','pr.sub':'1인 기준 판매가 · 출발일과 인원에 따라 달라질 수 있어요',
       'tk.title':'Mtalk (엠톡)','tk.sub':'여행자와 현지 담당자가 15개 국어로 이야기해요',
       'book':'예약 문의','from':'1인 기준','days':'{d}일','noRes':'해당 지역 상품이 곧 올라옵니다. 문의 주시면 맞춰 드려요.','f.open':'열기','all':'{n}개 여행 상품','note':'{n}개 상품 · 실제 확정 요금은 상담에서 안내합니다.',
-      'appbar.line':'앱으로 더 편하게 — App Store 출시 · 내려받기','appbar.cta':'앱 내려받기'},
+      'appbar.line':'앱으로 더 편하게 — App Store · Google Play 출시 예정','appbar.cta':'앱 출시 소식'},
   en:{'ch.title':'Travel folders','ch.sub':'Flights · Hotels · Korea (Inbound) · Overseas (Outbound) — one tap opens it','pr.title':'Popular right now','pr.sub':'Per-person selling price. Final price depends on date and party size',
       'tk.title':'Mtalk','tk.sub':'Travellers and local staff, seven languages',
       'book':'Request','from':'per person','days':'{d} days','noRes':'No product in this region yet — ask us and we will tailor one.','f.open':'Open','all':'{n} travel products','note':'{n} products · final price confirmed by our staff',
-      'appbar.line':'Get the app — now on the App Store','appbar.cta':'Get the app'}
+      'appbar.line':'Get the app — coming soon on the App Store & Google Play','appbar.cta':'App news'}
 };
 var lang = localStorage.getItem('mm_lang') || 'ko';
 function t(k, v) { var s = (L[lang] && L[lang][k]) || (L.ko[k] || k); return String(s).replace(/\{(\w+)\}/g, function (_, kk) { return v && v[kk] != null ? v[kk] : ''; }); }
@@ -5126,11 +5144,11 @@ function appBarText() {
   var ko = (typeof lang === 'undefined' || lang === 'ko');
   var line = $('#appBarLine'), cta = $('#appBarCta');
   if (line) {
-    line.textContent = ko ? '앱으로 더 편하게 — App Store 출시 · 내려받기'
-                          : 'Get the app — now on the App Store';
+    line.textContent = ko ? '앱으로 더 편하게 — App Store · Google Play 출시 예정'
+                          : 'Get the app — coming soon on the App Store & Google Play';
     line.title = line.textContent;
   }
-  if (cta) cta.textContent = ko ? '앱 내려받기' : 'Get the app';
+  if (cta) cta.textContent = ko ? '앱 출시 소식' : 'App news';
 }
 function appBarInit() {
   appBarText();
@@ -5156,8 +5174,8 @@ function appAlertSheet() {
     '<span class="cq-code">APP · App Store</span>' +
     '<h3>' + (ko ? '앱 설치 안내' : 'Get the app') + '</h3>' +
     '<p class="note" style="margin-top:0">' +
-      (ko ? '아이폰 앱(맨투맨코리아)은 App Store에서 내려받을 수 있습니다. 안드로이드 앱은 비공개 테스트 중입니다. 출시 소식을 먼저 받으시려면 연락처를 남겨 주세요.'
-          : 'The iPhone app is on the App Store now. The Android app is in closed testing — leave a contact for news.') + '</p>' +
+      (ko ? '맨투맨코리아 앱은 App Store와 Google Play에 곧 출시됩니다. 출시 소식을 먼저 받으시려면 연락처를 남겨 주세요.'
+          : 'The MAN TO MAN Korea app is coming soon to the App Store and Google Play — leave a contact for launch news.') + '</p>' +
     '<form class="form" id="appAlertForm">' +
     '<div class="two">' +
       '<div><label>' + (ko ? '받는 방법' : 'Channel') + '</label>' +
@@ -5168,7 +5186,7 @@ function appAlertSheet() {
     '</div>' +
     '<div><label>' + (ko ? '이름 (선택)' : 'Name (optional)') + '</label><input name="name" maxlength="40"></div>' +
     '<button class="btn btn-primary btn-full" type="submit">' + (ko ? '안내 받기' : 'Keep me posted') + '</button>' +
-    '<p class="note">' + (ko ? '아이폰은 App Store에서 「맨투맨코리아」를 검색해 바로 설치하실 수 있습니다.' : 'On iPhone, search “맨투맨코리아” on the App Store to install now.') + '</p>' +
+    '<p class="note">' + (ko ? '출시되면 App Store와 Google Play에서 「맨투맨코리아」를 만나실 수 있습니다.' : 'At launch you will find MAN TO MAN Korea on the App Store and Google Play.') + '</p>' +
     '</form></div>');
 }
 function submitAppAlert(form) {
@@ -5760,7 +5778,12 @@ var GAI_L = {
     'file.rm': '삭제', 'file.att': '첨부 파일', 'file.attSum': '첨부 요약', 'file.noText': '본문 미추출' ,
     'gq.t': '찾는 일정이 없으신가요?', 'gq.s': '원하는 날짜·인원·예산만 알려 주시면 일정표와 견적을 만들어 드립니다.',
     'gq.now': '지금 보시는 조건', 'gq.btn': '단체 · 맞춤 문의하기', 'gq.sub': '기업 · 골프 · 성지순례 · 학생단체 · 가족모임',
-    'preset.hint': '목록에서 보던 지역을 먼저 채워 두었어요 — 조건만 확인해 주세요.'
+    'preset.hint': '목록에서 보던 지역을 먼저 채워 두었어요 — 조건만 확인해 주세요.',
+    'rr.req': '(필수)', 'rr.opt': '(선택)', 'rr.type': '요청 유형', 'rr.theme': '특수 테마',
+    'rr.remark': '접수 안내 미리보기 — 현지 시각 · 예상 첫 견적 · 최대 24시간 마감',
+    'r2.package': '패키지', 'r2.fit': '자유여행', 'r2.incentive': '인센티브·단체',
+    'th2.golf': '골프', 'th2.pilgrimage': '성지순례', 'th2.school': '학단·교육', 'th2.mice': 'MICE',
+    'rr.need': '여행 지역과 요청 유형을 골라 주세요.'
   },
   en: {
     'close': 'Close',
@@ -5833,7 +5856,12 @@ var GAI_L = {
     'file.rm': 'Remove', 'file.att': 'Attachment', 'file.attSum': 'Attachment summary', 'file.noText': 'no text',
     'gq.t': 'Can’t find the trip you want?', 'gq.s': 'Tell us the dates, group size and budget — we build the itinerary and quote.',
     'gq.now': 'Your current filter', 'gq.btn': 'Group · tailor-made inquiry', 'gq.sub': 'Corporate · golf · pilgrimage · student groups · family',
-    'preset.hint': 'We pre-filled the region you were browsing — just check the details.'
+    'preset.hint': 'We pre-filled the region you were browsing — just check the details.',
+    'rr.req': '(required)', 'rr.opt': '(optional)', 'rr.type': 'Request type', 'rr.theme': 'Special theme',
+    'rr.remark': 'Receipt notice preview — local time · first quote · 24h deadline',
+    'r2.package': 'Package', 'r2.fit': 'Independent travel', 'r2.incentive': 'Incentive · Group',
+    'th2.golf': 'Golf', 'th2.pilgrimage': 'Pilgrimage', 'th2.school': 'Student & study', 'th2.mice': 'MICE',
+    'rr.need': 'Please choose a travel region and a request type.'
   },
   ja: {
     'close': '閉じる',
@@ -5906,7 +5934,12 @@ var GAI_L = {
     'file.rm': '削除', 'file.att': '添付ファイル', 'file.attSum': '添付要約', 'file.noText': '文字抽出不可',
     'gq.t': 'ご希望の日程が見つかりませんか？', 'gq.s': '日程・人数・ご予算をお知らせいただければ、旅程とお見積りをお作りします。',
     'gq.now': '現在の絞り込み', 'gq.btn': '団体・オーダーメイド相談', 'gq.sub': '企業 · ゴルフ · 巡礼 · 学生団体 · 家族旅行',
-    'preset.hint': '一覧で見ていた地域を先に入れておきました — 条件をご確認ください。'
+    'preset.hint': '一覧で見ていた地域を先に入れておきました — 条件をご確認ください。',
+    'rr.req': '（必須）', 'rr.opt': '（任意）', 'rr.type': '依頼タイプ', 'rr.theme': '特別テーマ',
+    'rr.remark': '受付案内プレビュー — 現地時刻 · 初回見積り予定 · 最大24時間期限',
+    'r2.package': 'パッケージ', 'r2.fit': 'フリープラン', 'r2.incentive': 'インセンティブ・団体',
+    'th2.golf': 'ゴルフ', 'th2.pilgrimage': '巡礼', 'th2.school': '修学・教育', 'th2.mice': 'MICE',
+    'rr.need': '旅行地域と依頼タイプを選んでください。'
   },
   zh: {
     'close': '关闭',
@@ -5979,7 +6012,12 @@ var GAI_L = {
     'file.rm': '删除', 'file.att': '附件', 'file.attSum': '附件摘要', 'file.noText': '未提取到文字',
     'gq.t': '没有找到合适的行程吗？', 'gq.s': '告诉我们日期、人数和预算，我们为您定制行程和报价。',
     'gq.now': '当前筛选条件', 'gq.btn': '团体 · 定制咨询', 'gq.sub': '企业 · 高尔夫 · 朝圣 · 学生团体 · 家庭',
-    'preset.hint': '已先填入您正在浏览的地区 — 请确认一下条件。'
+    'preset.hint': '已先填入您正在浏览的地区 — 请确认一下条件。',
+    'rr.req': '（必选）', 'rr.opt': '（可选）', 'rr.type': '请求类型', 'rr.theme': '特别主题',
+    'rr.remark': '受理提示预览 — 当地时间 · 预计首次报价 · 最长24小时截止',
+    'r2.package': '跟团游', 'r2.fit': '自由行', 'r2.incentive': '奖励旅游·团体',
+    'th2.golf': '高尔夫', 'th2.pilgrimage': '朝圣', 'th2.school': '研学·教育', 'th2.mice': 'MICE',
+    'rr.need': '请选择旅行地区和请求类型。'
   }
 };
 /* 지역 선택 — 국가/권역(대분류) → 세부지역. g 는 MTA_TAX 분류(상품 추천 매칭에 사용) */
@@ -6100,6 +6138,8 @@ var GAI_ALIAS = [
   ['인천', 'korea', 'incheon'], ['한옥마을', 'korea', 'other'], ['경복궁', 'korea', 'seoul'], ['국내', 'korea', '']
 ];
 var GAI_STATE = { busy: false, pick: '', dateFlex: false, dateText: '', attach: [], autoMemo: '' };
+/* 🗺️ region_routing v2 상태 (2026-12-25) */
+var GAI_RRV = { picker: null, type: '', themes: [], typeTouched: false };
 
 function gaiLang() {
   var l = '';
@@ -6489,7 +6529,7 @@ function gaiRecCard(p) {
   var nm = pName(p);
   var rg = '';
   try { if (window.MTA_TAX) rg = [MTA_TAX.groupLabel(MTA_TAX.groupOf(p), gaiLang()), MTA_TAX.subLabelOf(p, gaiLang())].filter(Boolean).join(' · '); } catch (e) { }
-  var price = Number(p.price) > 0 ? money(p.price) + '원~' : (saleNoteText(p) || priceTbdShort());
+  var price = Number(p.price) > 0 ? (money(p.price) + (gaiDictLang() === 'ko' ? '원~' : ' KRW~')) : (saleNoteText(p) || priceTbdShort());
   var ph = esc(p.photo || 'images/outbound-danang.webp');
   return '<div class="gai-rec">' +
     '<img class="gai-rec-th" src="' + ph + '" alt="" loading="lazy" onerror="this.onerror=null;this.src=\'images/hero-seoul.webp\'">' +
@@ -6552,6 +6592,10 @@ function gaiBuildMessage() {
   var subK = reg && v.sub ? gaiSubKo(reg, v.sub) : '';
   if (subK) L.push('세부 지역: ' + subK);
   if (v.dest && v.dest !== subK) L.push('도시·지역: ' + v.dest);
+  var rrCode = $('#gaiRegionCode') ? String($('#gaiRegionCode').value || '') : '';
+  if (rrCode) L.push('지역 코드: ' + rrCode);
+  L.push('요청 유형: ' + gaiK('r2.' + ((GAI_RRV && GAI_RRV.type) || 'package')));
+  if (GAI_RRV && GAI_RRV.themes && GAI_RRV.themes.length) L.push('특수 테마: ' + GAI_RRV.themes.map(function (x) { return gaiK('th2.' + x); }).join(', '));
   if (v.type) L.push('행사 유형: ' + gaiK('t.' + v.type));
   if (v.date) {
     var dm = /^(\d{4})-(\d{2})-(\d{2})$/.exec(v.date);
@@ -6646,6 +6690,7 @@ function gaiPickProduct(code) {
   if (hit) {
     var rEl = $('#gaiRegion'); if (rEl) rEl.value = hit.k;
     gaiFillSubs(subHit);
+    gaiRRSyncFromLegacy();
   }
   var dEl = $('#gaiDest'); if (dEl) dEl.value = pName(p);
   GAI_STATE.pick = code;
@@ -6704,6 +6749,7 @@ function gaiApply(o, src) {
     out.hidden = !chips;
     out.innerHTML = '<span class="gai-badge' + (src === 'local' ? ' local' : '') + '">' + esc(src === 'local' ? gaiT('local.badge') : '✨ ' + gaiT('ai.badge')) + '</span>' + chips;
   }
+  gaiRRSyncFromLegacy();
   gaiRefreshRecs();
 }
 function gaiRunAI() {
@@ -6749,11 +6795,19 @@ function gaiSubmit(e) {
     message: msg, lang: lang, status: 'new', site: 'mantoman'
   };
   var local = load('inquiries', []); local.unshift(payload); save('inquiries', local.slice(0, 30));
-  if (sbOn()) sbFetch('inquiries', { method: 'POST', body: payload, headers: { 'Prefer': 'return=minimal' } })
-    .then(function () { try { if (window.MTA_NOTIFY) MTA_NOTIFY.send('inquiry', payload, { site: 'mantoman' }); } catch (e2) {} })
+  var rr = gaiRRPayload();
+  var rrRemark = '';
+  try { if (rr.region_code && window.RRV2) { var rrObj = window.RRV2.remark({ code: rr.region_code, type: rr.request_type, lang: gaiDictLang() }); if (rrObj) rrRemark = rrObj.text; } } catch (eRR) { }
+  if (sbOn()) sbFetch('inquiries', { method: 'POST', body: payload, headers: { 'Prefer': 'return=representation' } })
+    .then(function (rows) {
+      try { if (window.MTA_NOTIFY) MTA_NOTIFY.send('inquiry', payload, { site: 'mantoman' }); } catch (e2) {}
+      var rowId = rows && rows[0] && rows[0].id;
+      if (rr.region_code) gaiRRSubmitRemote(rowId, rr, msg, payload);
+    })
     .catch(function () { });
   showSheet('<button class="close" data-act="close-sheet" aria-label="' + esc(gaiT('close')) + '">✕</button><div class="body" style="padding-top:22px">' +
     '<div class="ok-box"><b>' + esc(gaiT('sent.t')) + '</b><p class="note" style="color:var(--ink2);margin-top:6px">' + esc(gaiT('sent.s')) + '</p></div>' +
+    (rrRemark ? '<div class="gai-rr-remark"><span class="gai-rr-rh">' + esc(gaiT('rr.remark')) + '</span><p>' + esc(rrRemark) + '</p></div>' : '') +
     '<a class="btn btn-line btn-full" href="mailto:memberstour@kakao.com">' + esc(gaiT('sent.mail')) + '</a></div>');
 }
 /* ============================================================================
@@ -7231,9 +7285,128 @@ function gaiAttachLines() {
   return out;
 }
 
+/* ============================================================================
+   🗺️ region_routing v2 — 3단 지역 검색·칩 + 유형/테마 + 실시간 시차·리마크 (2026-12-25)
+   · 공용 모듈 region-routing-v2.js (window.RRV2) 를 시트가 열릴 때마다 붙입니다.
+   · 기존 #gaiRegion / #gaiSub(2단 셀렉트)는 숨겨 둔 채 호환용으로 함께 맞춰 둡니다.
+   ========================================================================== */
+function gaiRRTypeFromSelect() {
+  var ty = $('#gaiType') ? String($('#gaiType').value || '') : '';
+  return (ty === 'incentive' || ty === 'workshop' || ty === 'corporate') ? 'incentive' : 'package';
+}
+function gaiRRSetType(ty, touch) {
+  GAI_RRV.type = (ty === 'fit' || ty === 'incentive') ? ty : 'package';
+  if (touch) GAI_RRV.typeTouched = true;
+  var wrap = $('#gaiRRTypes'); if (!wrap) return;
+  Array.prototype.forEach.call(wrap.querySelectorAll('[data-rr-type]'), function (b) {
+    var on = b.getAttribute('data-rr-type') === GAI_RRV.type;
+    b.classList.toggle('on', on); b.setAttribute('aria-pressed', on ? 'true' : 'false');
+  });
+  if (GAI_RRV.picker) GAI_RRV.picker.setType(GAI_RRV.type);
+  gaiUpdateRemark();
+}
+function gaiUpdateRemark() {
+  var box = $('#gaiRRRemark'); if (!box) return;
+  var code = $('#gaiRegionCode') ? String($('#gaiRegionCode').value || '') : '';
+  if (!code || !window.RRV2) { box.hidden = true; box.innerHTML = ''; return; }
+  var r = window.RRV2.remark({ code: code, type: GAI_RRV.type || 'package', lang: gaiDictLang() });
+  if (!r) { box.hidden = true; box.innerHTML = ''; return; }
+  box.hidden = false;
+  box.innerHTML = '<span class="gai-rr-rh">' + esc(gaiT('rr.remark')) + '</span><p>' + esc(r.main) + '</p>' + (r.notice ? '<p class="nt">' + esc(r.notice) + '</p>' : '');
+}
+function gaiRRSyncFromLegacy() {
+  if (!window.RRV2 || !GAI_RRV.picker) return;
+  var rSel = $('#gaiRegion'), sSel = $('#gaiSub');
+  var code = window.RRV2.codeForLegacy(rSel ? rSel.value : '', sSel ? sSel.value : '');
+  if (!code) return;
+  GAI_RRV.picker.setCode(code);
+  var hid = $('#gaiRegionCode'); if (hid) hid.value = code;
+  GAI_RRV.picker.refresh();
+  gaiUpdateRemark();
+  gaiRefreshRecs();
+}
+function gaiInitRRV() {
+  var host = $('#gaiRR'); if (!host || !window.RRV2) return;
+  GAI_RRV = { picker: null, type: gaiRRTypeFromSelect(), themes: [], typeTouched: false };
+  var lang = gaiDictLang();
+  var tyWrap = $('#gaiRRTypes');
+  if (tyWrap) {
+    tyWrap.innerHTML = ['package', 'fit', 'incentive'].map(function (k) {
+      var on = k === GAI_RRV.type;
+      return '<button type="button" class="gai-chip-l gai-rr-chip' + (on ? ' on' : '') + '" data-rr-type="' + k + '" aria-pressed="' + (on ? 'true' : 'false') + '">' + esc(gaiT('r2.' + k)) + '</button>';
+    }).join('');
+    if (!tyWrap.getAttribute('data-rr-bound')) {
+      tyWrap.setAttribute('data-rr-bound', '1');
+      tyWrap.addEventListener('click', function (e) {
+        var b = e.target && e.target.closest ? e.target.closest('[data-rr-type]') : null; if (!b) return;
+        gaiRRSetType(b.getAttribute('data-rr-type'), true);
+      });
+    }
+  }
+  var thWrap = $('#gaiRRThemes');
+  if (thWrap) {
+    thWrap.innerHTML = ['golf', 'pilgrimage', 'school', 'mice'].map(function (k) {
+      return '<label class="gai-chip-l gai-rr-chip"><input type="checkbox" name="themes" value="' + k + '"><span>' + esc(gaiT('th2.' + k)) + '</span></label>';
+    }).join('');
+    if (!thWrap.getAttribute('data-rr-bound')) {
+      thWrap.setAttribute('data-rr-bound', '1');
+      thWrap.addEventListener('change', function (e) {
+        var cb = e.target && e.target.type === 'checkbox' ? e.target : null; if (!cb) return;
+        var lab = cb.closest ? cb.closest('.gai-chip-l') : null; if (lab) lab.classList.toggle('on', !!cb.checked);
+        GAI_RRV.themes = Array.prototype.slice.call(thWrap.querySelectorAll('input[name="themes"]:checked')).map(function (x) { return x.value; });
+      });
+    }
+  }
+  GAI_RRV.picker = window.RRV2.mount(host, {
+    lang: lang, showTiming: false, type: GAI_RRV.type,
+    onChange: function (node) {
+      var code = node ? node.code : '';
+      var hid = $('#gaiRegionCode'); if (hid) hid.value = code;
+      var lg = node ? window.RRV2.legacyFor(node.code) : { region: '', sub: '' };
+      var rSel = $('#gaiRegion'), sSel = $('#gaiSub');
+      if (rSel) rSel.value = lg.region || '';
+      if (rSel) gaiFillSubs(lg.sub || '');
+      if (sSel && sSel.value !== (lg.sub || '')) sSel.value = '';
+      gaiUpdateRemark();
+      gaiRefreshRecs();
+    }
+  });
+  var tySel = $('#gaiType');
+  if (tySel && !tySel.getAttribute('data-rr-bound')) {
+    tySel.setAttribute('data-rr-bound', '1');
+    tySel.addEventListener('change', function () { if (!GAI_RRV.typeTouched) gaiRRSetType(gaiRRTypeFromSelect(), false); });
+  }
+  gaiUpdateRemark();
+}
+function gaiRRPayload() {
+  var code = $('#gaiRegionCode') ? String($('#gaiRegionCode').value || '') : '';
+  var d = $('#gaiDate') ? String($('#gaiDate').value || '') : '';
+  var pax = $('#gaiPax') ? parseInt($('#gaiPax').value, 10) : 0;
+  var budget = $('#gaiBudget') ? String($('#gaiBudget').value || '').trim().slice(0, 80) : '';
+  return {
+    region_code: code || null, request_type: (GAI_RRV && GAI_RRV.type) || 'package',
+    themes: (GAI_RRV && GAI_RRV.themes) || [], pax: pax || null, travel_date: d || null, budget: budget
+  };
+}
+/* 문의 저장 뒤: ① inquiries 새 칸(region_code …) 보정 ② notify_routing_v2 RPC
+   · v2 SQL 실행 전에는 두 호출 모두 조용히 실패하고 기존 문의 저장은 그대로 성공합니다. */
+function gaiRRSubmitRemote(rowId, rr, msg, payload) {
+  var patch = { region_code: rr.region_code, request_type: rr.request_type, themes: rr.themes, pax: rr.pax, travel_date: rr.travel_date, budget: rr.budget || null };
+  var seq = Promise.resolve();
+  if (rowId) seq = sbFetch('inquiries?id=eq.' + encodeURIComponent(rowId), { method: 'PATCH', body: patch, headers: { 'Prefer': 'return=minimal' } }).catch(function () { });
+  seq.then(function () {
+    return sbFetch('rpc/notify_routing_v2', { method: 'POST', body: { p_inquiry: {
+      inquiry_id: rowId || null, site: 'mantoman', kind: payload.kind, region_code: rr.region_code, request_type: rr.request_type,
+      themes: rr.themes, pax: rr.pax, travel_date: rr.travel_date, budget: rr.budget,
+      summary: msg.slice(0, 500), note: ($('#gaiMsg') ? String($('#gaiMsg').value || '') : '').slice(0, 1200),
+      customer_name: payload.name, customer_phone: payload.phone, customer_email: payload.email
+    } } });
+  }).catch(function () { });
+}
 function gaiBind() {
   var form = $('#inqForm'); if (!form) return;
   GAI_STATE = { busy: false, pick: '', dateFlex: false, dateText: '', attach: [], autoMemo: '' };
+  gaiInitRRV();
   var rSel = $('#gaiRegion');
   if (rSel) rSel.addEventListener('change', function () { gaiFillSubs(''); gaiRefreshRecs(); });
   var sSel = $('#gaiSub');
@@ -7337,8 +7510,14 @@ function openGroupInquiry(preset) {
     '</div>' +
     '<form class="form gai-form" id="inqForm" data-kind="general">' +
       '<div class="gai-sec">' + esc(gaiT('sec1')) + '</div>' +
-      '<div class="two"><div><label for="gaiRegion">' + esc(gaiT('lb.region')) + '</label><select id="gaiRegion" name="region">' + gaiRegionOptions() + '</select></div>' +
-      '<div><label for="gaiSub">' + esc(gaiT('lb.sub')) + '</label><select id="gaiSub" name="subregion">' + gaiSubOptions('', '') + '</select></div></div>' +
+      '<div class="gai-rr-hd"><label>' + esc(gaiT('lb.region')) + '</label><span class="gai-opt">' + esc(gaiT('rr.req')) + '</span></div>' +
+      '<div id="gaiRR" class="gai-rr"></div>' +
+      '<input type="hidden" id="gaiRegionCode" name="region_code" value="">' +
+      '<div class="two" style="display:none" hidden aria-hidden="true"><div><label for="gaiRegion">' + esc(gaiT('lb.region')) + '</label><select id="gaiRegion" name="region" tabindex="-1">' + gaiRegionOptions() + '</select></div>' +
+      '<div><label for="gaiSub">' + esc(gaiT('lb.sub')) + '</label><select id="gaiSub" name="subregion" tabindex="-1">' + gaiSubOptions('', '') + '</select></div></div>' +
+      '<div class="gai-rr-block"><label>' + esc(gaiT('rr.type')) + ' <span class="gai-opt">' + esc(gaiT('rr.req')) + '</span></label><div class="gai-chips" id="gaiRRTypes" role="group" aria-label="' + esc(gaiT('rr.type')) + '"></div></div>' +
+      '<div class="gai-rr-block"><label>' + esc(gaiT('rr.theme')) + ' <span class="gai-opt">' + esc(gaiT('rr.opt')) + '</span></label><div class="gai-chips" id="gaiRRThemes" role="group" aria-label="' + esc(gaiT('rr.theme')) + '"></div></div>' +
+      '<div id="gaiRRRemark" class="gai-rr-remark" hidden></div>' +
       '<div><label for="gaiDest">' + esc(gaiT('lb.dest')) + ' <span class="gai-opt">' + esc(gaiT('lb.opt')) + '</span></label><input id="gaiDest" name="dest" maxlength="60" placeholder="' + esc(gaiT('ph.dest')) + '"></div>' +
       '<div class="gai-sec">' + esc(gaiT('sec2')) + '</div>' +
       '<div><label for="gaiDate">' + esc(gaiT('lb.date')) + ' <span class="gai-opt">' + esc(gaiT('lb.opt')) + '</span></label><input id="gaiDate" name="date" type="date" min="' + todayISO() + '"><p class="gai-hint" id="gaiDateHint" hidden></p></div>' +
@@ -7393,6 +7572,7 @@ function openGroupInquiry(preset) {
     if (pBox && pBox.scrollIntoView) { try { pBox.scrollIntoView({ block: 'start' }); } catch (e) { } }
     gaiStatus(gaiT('preset.hint') + (preset.label ? ' · ' + preset.label : ''), 'on');
   }
+  gaiRRSyncFromLegacy();
 }
 
 /* ---- travel talk -------------------------------------------------------- */
@@ -11219,7 +11399,7 @@ faInit();
   });
 })();
 </script>
-<script src="mm-i18n-data.js?v=20261224j"></script>
+<script src="mm-i18n-data.js?v=20261225a"></script>
 <script src="mm-pass-i18n.js?v=20261216a"></script>
 <script src="brand-i18n.js?v=20261224a"></script>
 <script src="mm-i18n.js?v=20261218b" defer></script>

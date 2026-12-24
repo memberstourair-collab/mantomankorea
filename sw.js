@@ -6,7 +6,7 @@
   https://mantomankorea.com/rights.html
 */
 /* 맨투맨코리아 PWA 서비스워커 — 셸은 캐시, HTML은 네트워크 우선 */
-var CACHE = 'mantoman-v139';   /* 2026-12-24 v139 — 🎓 학단·교육여행 테마관 (4대 영역 12종 · 상담 후 확정가) · #school · 테마관 칩 · 15개 국어 · school-products.js?v=20261224a · mm-i18n-data.js?v=20261224j */
+var CACHE = 'mantoman-v140';   /* 2026-12-25 v140 — 🗺️ region_routing v2 Phase 1 (3단 지역 검색·칩 · 실시간 시차·리마크 · 유형/테마) · region-routing-v2.js · 매거진 Korea Pass→World Pass 정리 · App Store/Google Play 출시 예정 문구 */
 var SHELL = [
   './', './index.html', './zh.html', './lock-gate.js', './manifest.json',
   './images/logo-mark.png', './images/mantoman-logo.png', './images/logo-mark-96.png',
@@ -14,7 +14,7 @@ var SHELL = [
   './images/hero-seoul.webp', './images/outbound-kyushu.webp', './images/outbound-danang.webp', './images/dom-jeju-signature.webp',
   './pass.css', './pass.js', './mm-pass-data.js', './mm-pass-i18n.js',
   './pp-tools.css', './pp-tools.js', './pp-tools-data.js',
-  './mta-taxonomy.js', './grand-tours.js', './mm-cruise.js', './mm-detail-data.js', './mta-auth.js', './mta-reviews.js', './mta-notify.js', './mta-seller.js', './mm-whitelabel.js', './mm-corp.js', './mm-live.js', './mm-spot-finder.js', './mm-finance.js', './mm-golf-data.js', './mm-golf.js', './mm-search.css', './mm-search.js',
+  './mta-taxonomy.js', './region-routing-v2.js', './grand-tours.js', './mm-cruise.js', './mm-detail-data.js', './mta-auth.js', './mta-reviews.js', './mta-notify.js', './mta-seller.js', './mm-whitelabel.js', './mm-corp.js', './mm-live.js', './mm-spot-finder.js', './mm-finance.js', './mm-golf-data.js', './mm-golf.js', './mm-search.css', './mm-search.js',
   './map.html', './map.css', './map.js', './map-data.js', './map-i18n.js', './map-parse.js',
   './interpreter.html', './interpreter.css', './interpreter.js', './qrcode.js'
 ];

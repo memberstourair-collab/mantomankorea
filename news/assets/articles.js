@@ -199,10 +199,10 @@ window.HLT_ARTICLES = [
     "zh": "马来西亚古晋·砂拉越"
    },
    "note": {
-    "ko": "쿠칭 팸투어 일정과 보르네오 여행 상담은 Korea Pass에서 확인하세요.",
-    "en": "Find the Kuching FAM tour and Borneo travel enquiries on Korea Pass.",
-    "ja": "クチンのファムツアー日程とボルネオ旅行の相談は Korea Pass で。",
-    "zh": "古晋考察团行程及婆罗洲旅行咨询请在 Korea Pass 查看。"
+    "ko": "쿠칭 팸투어 일정과 보르네오 여행 상담은 World Pass에서 확인하세요.",
+    "en": "Find the Kuching FAM tour and Borneo travel enquiries on World Pass.",
+    "ja": "クチンのファムツアー日程とボルネオ旅行の相談は World Pass で。",
+    "zh": "古晋考察团行程及婆罗洲旅行咨询请在 World Pass 查看。"
    }
   }
  },
@@ -296,10 +296,10 @@ window.HLT_ARTICLES = [
     "zh": "中国海南海口"
    },
    "note": {
-    "ko": "해구 에어텔(2박 3일, 599,000원~)과 하이난 여행 일정은 Korea Pass의 중국 탭에서 확인하세요.",
-    "en": "Find the Haikou air-tel (2 nights, from KRW 599,000) and Hainan itineraries on the China tab of Korea Pass.",
-    "ja": "海口エアテル（2泊3日・59.9万ウォン～）と海南の日程は Korea Pass の中国タブで。",
-    "zh": "海口机+酒（2晚3天，59.9万韩元起）及海南行程请在 Korea Pass 中国标签查看。"
+    "ko": "해구 에어텔(2박 3일, 599,000원~)과 하이난 여행 일정은 World Pass의 중국 탭에서 확인하세요.",
+    "en": "Find the Haikou air-tel (2 nights, from KRW 599,000) and Hainan itineraries on the China tab of World Pass.",
+    "ja": "海口エアテル（2泊3日・59.9万ウォン～）と海南の日程は World Pass の中国タブで。",
+    "zh": "海口机+酒（2晚3天，59.9万韩元起）及海南行程请在 World Pass 中国标签查看。"
    }
   }
  },
@@ -393,10 +393,10 @@ window.HLT_ARTICLES = [
     "zh": "中国福建武夷山·江西上饶"
    },
    "note": {
-    "ko": "무이산 전세기(3박 4일, 889,000원~)와 상요·영산 일정은 Korea Pass의 중국 탭에서 확인하세요.",
-    "en": "Find the Wuyishan charter (four days, from KRW 889,000) and Shangrao–Lingshan itinerary on the China tab of Korea Pass.",
-    "ja": "武夷山チャーター（3泊4日・88.9万ウォン～）と上饒・霊山の日程は Korea Pass の中国タブで。",
-    "zh": "武夷山包机（4天3晚，88.9万韩元起）及上饶·灵山行程请在 Korea Pass 中国标签查看。"
+    "ko": "무이산 전세기(3박 4일, 889,000원~)와 상요·영산 일정은 World Pass의 중국 탭에서 확인하세요.",
+    "en": "Find the Wuyishan charter (four days, from KRW 889,000) and Shangrao–Lingshan itinerary on the China tab of World Pass.",
+    "ja": "武夷山チャーター（3泊4日・88.9万ウォン～）と上饒・霊山の日程は World Pass の中国タブで。",
+    "zh": "武夷山包机（4天3晚，88.9万韩元起）及上饶·灵山行程请在 World Pass 中国标签查看。"
    }
   }
  },
@@ -494,10 +494,10 @@ window.HLT_ARTICLES = [
     "zh": "中国贵州荔波·西江千户苗寨"
    },
    "note": {
-    "ko": "구이저우 9H 직항(4박 5일·3박 4일) 일정과 맞춤 상담은 Korea Pass의 중국 탭에서 확인하세요.",
-    "en": "Find the Guizhou 9H nonstop trips (five days, four days) and custom enquiries on the China tab of Korea Pass.",
-    "ja": "貴州9H直行便（4泊5日・3泊4日）の日程と相談は Korea Pass の中国タブで。",
-    "zh": "贵州9H直航（5天4晚·4天3晚）行程与定制咨询请在 Korea Pass 中国标签查看。"
+    "ko": "구이저우 9H 직항(4박 5일·3박 4일) 일정과 맞춤 상담은 World Pass의 중국 탭에서 확인하세요.",
+    "en": "Find the Guizhou 9H nonstop trips (five days, four days) and custom enquiries on the China tab of World Pass.",
+    "ja": "貴州9H直行便（4泊5日・3泊4日）の日程と相談は World Pass の中国タブで。",
+    "zh": "贵州9H直航（5天4晚·4天3晚）行程与定制咨询请在 World Pass 中国标签查看。"
    }
   }
  },
@@ -595,10 +595,10 @@ window.HLT_ARTICLES = [
     "zh": "金海·清州·襄阳·务安"
    },
    "note": {
-    "ko": "지방공항 출발 항공편과 노선별 항공 좌석 블록은 Korea Pass의 항공 탭에서 확인하세요.",
-    "en": "Check departures from regional airports and each route's seat blocks on the flights tab of Korea Pass.",
-    "ja": "地方空港発の航空便と路線別の座席ブロックはKorea Passの航空タブで。",
-    "zh": "地方机场出发航班及各航线座位区块请在 Korea Pass 航空标签查看。"
+    "ko": "지방공항 출발 항공편과 노선별 항공 좌석 블록은 World Pass의 항공 탭에서 확인하세요.",
+    "en": "Check departures from regional airports and each route's seat blocks on the flights tab of World Pass.",
+    "ja": "地方空港発の航空便と路線別の座席ブロックはWorld Passの航空タブで。",
+    "zh": "地方机场出发航班及各航线座位区块请在 World Pass 航空标签查看。"
    }
   }
  },
@@ -860,7 +860,7 @@ window.HLT_ARTICLES = [
     "충북과 구마모토현은 닮은 점이 많다. 인구는 충북이 약 164만 명, 구마모토현이 약 170만 명이고 면적은 각각 약 7,400㎢로 비슷하다. 아름다운 자연과 온천, 반도체 등 첨단산업을 함께 갖춘 점도 같다. 김중열 충청북도 행정부지사는 축사에서 “관광자원과 첨단산업 등 공통점이 많은 충북과 구마모토현이 직항으로 연결돼 뜻깊다”며 “이번 취항을 계기로 관광과 경제·산업 분야에서 양 지역의 교류가 더욱 활발해지기를 기대한다”고 말했다. 이어 “충북도도 신규 노선 취항을 지속 지원해 청주공항의 하늘길을 넓히고 국내외 교류가 더 활발해지도록 힘쓰겠다”고 밝혔다.",
     "청주공항은 지난 10일 개항 이후 처음으로 연간 이용객 500만 명을 넘었다. 뉴시스에 따르면 이날 기준 국내선 277만 9,522명, 국제선 223만 4,547명 등 모두 501만 4,069명으로, 지난해 연간 이용객 466만 9,956명보다 34만 4,113명(7.37%) 늘었다. 올해 국제선 누적 이용객만도 223만 4,547명으로 지난해 연간 실적(194만 2,061명)을 이미 넘어섰다. 청주공항 관계자는 “국제선 노선 확대와 항공 수요 증가가 맞물리면서 공항 이용객도 꾸준히 늘고 있다”며 “신규 노선 유치와 이용객 확보를 통해 청주공항의 중부권 거점 기능을 키워가겠다”고 말했다.",
     "에어로케이는 이번 구마모토 취항으로 청주에서 운항하는 일본 정기노선을 11개로 늘렸다. 청주시 관계자는 뉴스핌에 “구마모토 노선 취항이 양 지역의 관광 교류를 확대하고 지역경제에 새로운 활력을 불어넣기를 기대한다”며 “국제노선 확대와 외국인 관광객 유치에 힘쓰겠다”고 말했다. 충북도는 이번 직항으로 관광은 물론 경제·산업 분야의 교류가 한층 활발해질 것으로 기대하고 있다.",
-    "실용 정보: 청주~구마모토 노선은 매주 월·수·금요일 운항한다. 청주 출발 오후 2시 15분·구마모토 도착 오후 3시 30분, 구마모토 출발 오후 4시 30분·청주 도착 오후 6시 10분이다. 아소산·구마모토 온천과 충청권 일정은 Korea Pass에서, 일본 현지 일정은 World Pass에서 확인할 수 있다."
+    "실용 정보: 청주~구마모토 노선은 매주 월·수·금요일 운항한다. 청주 출발 오후 2시 15분·구마모토 도착 오후 3시 30분, 구마모토 출발 오후 4시 30분·청주 도착 오후 6시 10분이다. 충청권 일정은 Korea Pass에서, 아소산·구마모토 온천 등 일본 현지 일정은 World Pass에서 확인할 수 있다."
    ],
    "en": [
     "A new air link has opened between Cheongju in central Korea and Kumamoto in western Kyushu, Japan. Aero K held an inauguration ceremony at Cheongju International Airport at 1pm on 22 December and flew the route's first service. It operates once round trip daily on Mondays, Wednesdays and Fridays, with the regular schedule beginning on the 23rd. According to Yonhap News, Kumamoto Prefecture is rich in tourism assets such as Mount Aso and hot springs, and has drawn attention as a Japanese semiconductor hub after attracting TSMC's plant. The launch raises Aero K's scheduled routes to Japan from Cheongju to 11. Cheongju Airport runs 23 scheduled international routes this year and, on 10 December, passed five million annual passengers for the first time since it opened.",
@@ -869,7 +869,7 @@ window.HLT_ARTICLES = [
     "Chungbuk and Kumamoto Prefecture have much in common. Chungbuk has about 1.64 million people and Kumamoto about 1.7 million, and each covers roughly 7,400 square kilometres. Both combine fine nature and hot springs with advanced industries such as semiconductors. Kim Jung-yeol, administrative vice governor of Chungcheongbuk Province, said in congratulatory remarks that it was meaningful for the two regions, which share so much in tourism and high-tech industry, to be joined by a direct flight, and that he expected exchanges in tourism, the economy and industry to become livelier. He added that the province would keep supporting new routes to widen Cheongju Airport's skies and deepen exchanges at home and abroad.",
     "Cheongju Airport passed five million annual passengers on 10 December, the first time since opening. According to Newsis, the total stood at 5,014,069 — 2,779,522 domestic and 2,234,547 international — 344,113 (7.37 per cent) more than last year's 4,669,956. International passengers alone, 2,234,547, have already exceeded last year's full-year figure of 1,942,061. An airport official said passenger numbers were rising steadily as route expansion met stronger demand, and that the airport would build on new routes and passenger growth to strengthen its role as the central region's hub.",
     "With the Kumamoto launch, Aero K's scheduled network to Japan from Cheongju reaches 11 routes. A Cheongju City official told Newspim that the new route was expected to widen tourism exchanges and bring fresh energy to the local economy, and that the city would keep working to add international routes and attract foreign visitors. Chungcheongbuk Province expects the direct flight to boost exchanges not only in tourism but in the economy and industry.",
-    "Practical notes: the Cheongju–Kumamoto flight operates on Mondays, Wednesdays and Fridays — leaving Cheongju at 14:15 and arriving in Kumamoto at 15:30, then leaving Kumamoto at 16:30 and arriving in Cheongju at 18:10. Itineraries for Mount Aso, Kumamoto's hot springs and the Chungcheong region are on Korea Pass; itineraries within Japan are on World Pass."
+    "Practical notes: the Cheongju–Kumamoto flight operates on Mondays, Wednesdays and Fridays — leaving Cheongju at 14:15 and arriving in Kumamoto at 15:30, then leaving Kumamoto at 16:30 and arriving in Cheongju at 18:10. Chungcheong itineraries are on Korea Pass; itineraries within Japan, including Mount Aso and Kumamoto's hot springs, are on World Pass."
    ],
    "ja": [
     "韓国・忠北の清州（チョンジュ）と、日本の九州西部・熊本を結ぶ空路が開いた。エアロKは22日午後1時、清州国際空港で清州～熊本定期路線の就航式を開き、初便を運航した。毎週月・水・金曜の1日1往復で、定期便のダイヤは23日から始まる。聯合ニュースによると、熊本県は阿蘇山や温泉など観光資源が豊かで、台湾TSMCの工場を誘致して日本の半導体産業拠点として注目を集めている。今回の就航で、清州から運航するエアロKの日本定期路線は11路線に増えた。清州空港は今年23の国際定期路線を運航し、今月10日、開港以来初めて年間利用客500万人を突破した。",
@@ -878,7 +878,7 @@ window.HLT_ARTICLES = [
     "忠北と熊本県は似ている点が多い。人口は忠北が約164万人、熊本県が約170万人で、面積はそれぞれ約7400㎢とほぼ同じ。美しい自然と温泉、半導体などの先端産業を併せ持つ点も共通する。キム・ジュンヨル忠清北道行政副知事は祝辞で「観光資源と先端産業など共通点の多い忠北と熊本県が直行便で結ばれ意義深い」「今回の就航を契機に、観光・経済・産業分野で両地域の交流がいっそう活発になることを期待する」と述べた。さらに「忠北道も新規路線の就航を引き続き支援し、清州空港の空路を広げ、国内外の交流がより活発になるよう努める」と語った。",
     "清州空港は今月10日、開港以来初めて年間利用客500万人を超えた。ニューシスによると、同日時点で国内線277万9522人、国際線223万4547人、合計501万4069人で、昨年の年間利用客466万9956人より34万4113人（7.37%）増えた。今年の国際線累計だけでも223万4547人と、昨年の年間実績（194万2061人）をすでに上回った。清州空港の関係者は「国際線の路線拡大と航空需要の増加が重なり、空港の利用客も着実に増えている」「新規路線の誘致と利用客の確保を通じて、清州空港の中部圏拠点機能を高めていきたい」と話した。",
     "今回の熊本就航で、エアロKが清州から運航する日本の定期路線は11路線に増えた。清州市の関係者はニュースピムに「熊本路線の就航が両地域の観光交流を広げ、地域経済に新しい活力を吹き込むことを期待する」「国際路線の拡大と外国人観光客の誘致に努める」と述べた。忠清北道はこの直行便で、観光はもちろん経済・産業分野の交流がいっそう活発になると期待している。",
-    "実用情報：清州～熊本線は毎週月・水・金曜の運航。清州発午後2時15分・熊本着午後3時30分、熊本発午後4時30分・清州着午後6時10分。阿蘇山・熊本の温泉と忠清圏の日程はKorea Pass、日本現地の日程はWorld Passで確認できる。"
+    "実用情報：清州～熊本線は毎週月・水・金曜の運航。清州発午後2時15分・熊本着午後3時30分、熊本発午後4時30分・清州着午後6時10分。忠清圏の日程はKorea Pass、阿蘇山・熊本の温泉など日本現地の日程はWorld Passで確認できる。"
    ],
    "zh": [
     "连接韩国忠北清州与日本九州西部熊本的空中走廊开通。Aero K于22日下午1点在清州国际机场举行清州—熊本定期航线通航仪式，并执飞首班航班。航线每周一、三、五各往返1班，定期航班时刻自23日起执行。据韩联社报道，熊本县拥有阿苏山、温泉等丰富旅游资源，又因引进台湾TSMC工厂而备受关注，成为日本半导体产业重镇。此次开航使Aero K从清州出发的日本定期航线增至11条。清州机场今年运营23条国际定期航线，截至本月10日，开港以来年客流首次突破500万人次。",
@@ -887,7 +887,7 @@ window.HLT_ARTICLES = [
     "忠北与熊本县有许多相似之处。忠北人口约164万，熊本县约170万；面积各约7400平方公里。两地同样兼有秀美自然、温泉和半导体等尖端产业。忠清北道行政副知事在致辞中表示：“观光资源与尖端产业等共同点众多的忠北与熊本县由直航相连，意义深远”，“期待以此次开航为契机，两地观光、经济、产业交流更加活跃”。他还表示，忠北道将持续支持新航线开航，拓宽清州机场的空中走廊，深化国内外交流。",
     "清州机场本月10日开港以来年客流首次突破500万人次。据纽西斯通讯社报道，截至当天，国内线277.9522万人次、国际线223.4547万人次，合计501.4069万人次，比去年全年466.9956万人次增加34.4113万人次（7.37%）。今年国际线累计客流已达223.4547万人次，超过了去年全年（194.2061万人次）。清州机场一位负责人说：“国际航线扩容与航空需求增长叠加，机场客流持续增加”，“将通过引进新航线、争取客源，壮大清州机场的中部地区枢纽功能”。",
     "此次开通熊本航线后，Aero K从清州出发的日本定期航线增至11条。清州市有关人士对纽斯频通讯社表示：“期待熊本航线扩大两地旅游交流、为地方经济注入新活力”，“将努力扩大国际航线、吸引外国游客”。忠清北道期待此次直航不仅带动旅游，也让经济、产业交流更加活跃。",
-    "实用信息：清州—熊本航线每周一、三、五运营。下午2点15分从清州出发、3点30分抵达熊本；4点30分从熊本出发、6点10分抵达清州。阿苏山、熊本温泉与忠清圈行程可在Korea Pass查看，日本当地行程可在World Pass查看。"
+    "实用信息：清州—熊本航线每周一、三、五运营。下午2点15分从清州出发、3点30分抵达熊本；4点30分从熊本出发、6点10分抵达清州。忠清圈行程可在Korea Pass查看，阿苏山、熊本温泉等日本当地行程可在World Pass查看。"
    ]
   },
   "pass": {
@@ -898,10 +898,10 @@ window.HLT_ARTICLES = [
     "zh": "忠北清州·日本熊本"
    },
    "note": {
-    "ko": "아소산·구마모토 온천과 충청권 일정은 Korea Pass에서, 일본 현지 일정은 World Pass에서 확인하세요.",
-    "en": "Mount Aso, Kumamoto hot springs and Chungcheong itineraries are on Korea Pass; itineraries within Japan are on World Pass.",
-    "ja": "阿蘇山・熊本の温泉と忠清圏の日程はKorea Pass、日本現地の日程はWorld Passで。",
-    "zh": "阿苏山、熊本温泉与忠清圈行程请在Korea Pass查看；日本当地行程请在World Pass查看。"
+    "ko": "충청권 일정은 Korea Pass에서, 아소산·구마모토 온천 등 일본 현지 일정은 World Pass에서 확인하세요.",
+    "en": "Chungcheong itineraries are on Korea Pass; itineraries within Japan — Mount Aso, Kumamoto hot springs and more — are on World Pass.",
+    "ja": "忠清圏の日程はKorea Pass、阿蘇山・熊本の温泉など日本現地の日程はWorld Passで。",
+    "zh": "忠清圈行程请在Korea Pass查看；阿苏山、熊本温泉等日本当地行程请在World Pass查看。"
    }
   }
  },
@@ -1457,7 +1457,7 @@ window.HLT_ARTICLES = [
     "같은 날 인천에서도 새 노선 두 개가 문을 열었다. 뉴스투데이 보도에 따르면 트리니티항공은 18일부터 인천–나고야와 인천–고베를 매일 운항한다. 인천발 나고야행은 오전 8시에 떠나 9시 55분 주부 센트레아공항에 도착하고, 돌아오는 비행기는 10시 55분에 출발해 오후 1시 5분 인천에 닿는다. 인천발 고베행은 오후 2시 10분에 출발해 3시 55분 고베공항에 도착하고, 4시 55분 고베를 떠나 오후 6시 55분 인천으로 돌아온다. 첫 고베행은 만석으로 출발했다.",
     "나고야와 고베는 그 자체로 목적지이면서 주변으로 열린 관문이다. 나고야에서는 기후와 다카야마, 시라카와고로, 고베에서는 오사카와 교토, 고베 하버랜드와 아리마온천으로 움직일 수 있다. 트리니티항공은 계열 호텔과 묶은 항공·숙박 패키지도 내놓는다고 밝혔다.",
     "필리핀 쪽 하늘길도 넓어졌다. 대한항공은 18일부터 인천–클라크 직항을 매일 운항한다. A321neo 기종으로, 인천을 밤 10시 5분에 출발해 클라크에 다음 날 오전 1시에 닿는 KE605편과 클라크를 오전 2시 5분에 떠나 인천에 오전 7시 5분 내리는 KE606편이다. 클라크국제공항은 마닐라 수도권과 중부·북부 루손을 함께 받는 관문으로, 보라카이와 엘니도, 코론, 시아르가오 등 섬으로 가는 연결편이 이어진다. 대한항공은 이달 17일 아시아나항공과의 통합을 마치고 하나의 항공사로 운항을 시작했다.",
-    "실용 정보: 부산–하네다 노선은 밤 10시 10분 김해 출발·이튿날 오전 7시 30분 김해 도착이라 부산과 도쿄를 반나절씩 나눠 묶기 좋다. 인천–나고야는 오전 8시, 인천–고베는 오후 2시 10분, 인천–클라크는 밤 10시 5분 출발한다. 국제선은 출발 2시간 전에 공항에 닿는 것이 안전하고, 심야 출발 편은 공항철도와 공항버스 막차 시간을 먼저 확인해 두어야 한다. 새 노선 운임과 부산·일본·필리핀 현지 일정은 World Pass와 Korea Pass에서 확인할 수 있다."
+    "실용 정보: 부산–하네다 노선은 밤 10시 10분 김해 출발·이튿날 오전 7시 30분 김해 도착이라 부산과 도쿄를 반나절씩 나눠 묶기 좋다. 인천–나고야는 오전 8시, 인천–고베는 오후 2시 10분, 인천–클라크는 밤 10시 5분 출발한다. 국제선은 출발 2시간 전에 공항에 닿는 것이 안전하고, 심야 출발 편은 공항철도와 공항버스 막차 시간을 먼저 확인해 두어야 한다. 새 노선 운임과 일본·필리핀 현지 일정은 World Pass에서, 부산 일정은 Korea Pass에서 확인할 수 있다."
    ],
    "en": [
     "One more destination has joined the late-night departures from Busan. Trinity Airlines said it began flying once daily each way between Gimhae International Airport and Tokyo's Haneda on 18 December, TV Chosun reported on 19 December. The Haneda flight leaves Gimhae at 22:10 and lands at Haneda at 00:30 the next day local time; the return leaves Haneda at 05:00 and arrives at Gimhae at 07:30.",
@@ -1465,7 +1465,7 @@ window.HLT_ARTICLES = [
     "Two more routes opened at Incheon the same day. According to News Today, Trinity has flown Incheon–Nagoya and Incheon–Kobe daily since 18 December. The Nagoya flight leaves Incheon at 08:00 and arrives at Chubu Centrair at 09:55; the return leaves at 10:55 and lands in Incheon at 13:05. The Kobe flight leaves Incheon at 14:10 and reaches Kobe Airport at 15:55; the return leaves Kobe at 16:55 and arrives in Incheon at 18:55. The first Kobe flight went out full.",
     "Nagoya and Kobe are destinations in their own right and gates to what lies around them: from Nagoya, Gifu, Takayama and Shirakawa-go; from Kobe, Osaka and Kyoto, Kobe Harborland and Arima Onsen. Trinity said it would also offer flight-and-hotel packages with hotels in its group.",
     "The skies to the Philippines have widened as well. Korean Air began daily nonstop Incheon–Clark flights on 18 December. With the A321neo, KE605 leaves Incheon at 22:05 and reaches Clark at 01:00 the next day; KE606 leaves Clark at 02:05 and lands in Incheon at 07:05. Clark International Airport serves the Greater Manila area and central and northern Luzon, with onward connections to islands such as Boracay, El Nido, Coron and Siargao. Korean Air completed its integration with Asiana Airlines on 17 December and began flying as one carrier.",
-    "Practical notes: the Busan–Haneda service leaves Gimhae at 22:10 and returns at 07:30 the next morning, which makes it easy to split a trip between Busan and Tokyo in half-days. Incheon–Nagoya leaves at 08:00, Incheon–Kobe at 14:10 and Incheon–Clark at 22:05. For international flights, reach the airport two hours before departure, and for late-night departures check the last airport railway and limousine bus times first. Fares for the new routes and local itineraries in Busan, Japan and the Philippines are on World Pass and Korea Pass."
+    "Practical notes: the Busan–Haneda service leaves Gimhae at 22:10 and returns at 07:30 the next morning, which makes it easy to split a trip between Busan and Tokyo in half-days. Incheon–Nagoya leaves at 08:00, Incheon–Kobe at 14:10 and Incheon–Clark at 22:05. For international flights, reach the airport two hours before departure, and for late-night departures check the last airport railway and limousine bus times first. Fares for the new routes and local itineraries in Japan and the Philippines are on World Pass; Busan itineraries are on Korea Pass."
    ],
    "ja": [
     "釜山を夜に発つ飛行機の行き先が一つ増えた。トリニティ航空が18日から金海（キムヘ）国際空港と東京・羽田空港を結ぶ路線を毎日1往復運航すると、TV朝鮮が19日に伝えた。羽田行きは金海空港を午後10時10分に出発し、翌日午前0時30分に羽田空港に着く。釜山行きは羽田空港を午前5時に出発し、午前7時30分に金海空港に降りる。",
@@ -1473,7 +1473,7 @@ window.HLT_ARTICLES = [
     "同じ日、仁川でも新しい路線が二つ開かれた。ニューストゥデイの報道によれば、トリニティ航空は18日から仁川–名古屋と仁川–神戸を毎日運航する。仁川発名古屋行きは午前8時に出発し、午前9時55分に中部国際空港（セントレア）に到着。帰りは午前10時55分に出発し、午後1時5分に仁川に着く。仁川発神戸行きは午後2時10分に出発して午後3時55分に神戸空港に着き、午後4時55分に神戸を出て午後6時55分に仁川へ戻る。初便の神戸行きは満席で出発した。",
     "名古屋と神戸はそれ自体が目的地であり、周辺へ開いた玄関口でもある。名古屋からは岐阜や高山、白川郷へ、神戸からは大阪や京都、神戸ハーバーランドや有馬温泉へ動ける。トリニティ航空は系列ホテルと組み合わせた航空・宿泊パッケージも出すとしている。",
     "フィリピン方面の空路も広がった。大韓航空は18日から仁川–クラークの直行便を毎日運航する。A321neoで、仁川を午後10時5分に出て翌日午前1時にクラークへ着くKE605便と、クラークを午前2時5分に出て午前7時5分に仁川へ着くKE606便だ。クラーク国際空港はマニラ首都圏と中部・北部ルソンを合わせて担う玄関口で、ボラカイやエルニド、コロン、シアルガオなどの島へつながる。大韓航空は今月17日、アシアナ航空との統合を終え、一つの航空会社として運航を始めた。",
-    "実用情報：釜山–羽田線は午後10時10分金海発・翌日午前7時30分金海着なので、釜山と東京を半日ずつに分けて組むのに向く。仁川–名古屋は午前8時、仁川–神戸は午後2時10分、仁川–クラークは午後10時5分発。国際線は出発2時間前に空港へ着くのが安心で、深夜便は空港鉄道やリムジンバスの最終便の時刻を先に確認しておきたい。新路線の運賃と釜山・日本・フィリピンの現地日程はWorld PassとKorea Passで確認できる。"
+    "実用情報：釜山–羽田線は午後10時10分金海発・翌日午前7時30分金海着なので、釜山と東京を半日ずつに分けて組むのに向く。仁川–名古屋は午前8時、仁川–神戸は午後2時10分、仁川–クラークは午後10時5分発。国際線は出発2時間前に空港へ着くのが安心で、深夜便は空港鉄道やリムジンバスの最終便の時刻を先に確認しておきたい。新路線の運賃と日本・フィリピンの現地日程はWorld Pass、釜山の日程はKorea Passで確認できる。"
    ],
    "zh": [
     "从釜山夜里出发的航班多了一个目的地。据TV朝鲜19日报道，Trinity航空从18日起每天往返一班往返金海国际机场与东京羽田机场。飞羽田的航班晚上10点10分从金海机场出发，次日凌晨0点30分抵达羽田机场；飞釜山的航班凌晨5点从羽田出发，上午7点30分抵达金海机场。",
@@ -1481,7 +1481,7 @@ window.HLT_ARTICLES = [
     "同一天，仁川也开通了两条新航线。据News Today报道，Trinity航空从18日起每天运营仁川—名古屋和仁川—神户。仁川飞名古屋的航班上午8点出发，9点55分抵达中部国际机场（Centrair），回程航班10点55分出发，下午1点5分抵达仁川。仁川飞神户的航班下午2点10分出发，3点55分抵达神户机场，4点55分离开神户，下午6点55分回到仁川。首班神户航班满座起飞。",
     "名古屋与神户本身就是目的地，也是通往周边的门户。从名古屋可前往岐阜、高山、白川乡；从神户可前往大阪、京都、神户港乐园和有马温泉。Trinity航空还表示将推出与集团酒店搭配的机票加住宿套餐。",
     "飞往菲律宾的航线也在拓宽。大韩航空从18日起每天运营仁川—克拉克直飞。使用A321neo机型：KE605航班晚上10点5分离开仁川，次日凌晨1点抵达克拉克；KE606航班凌晨2点5分离开克拉克，上午7点5分抵达仁川。克拉克国际机场同时服务大马尼拉地区和吕宋中部、北部，并可衔接长滩岛、爱妮岛、科隆、锡亚高岛等岛屿。大韩航空本月17日完成与韩亚航空的合并，开始以一家航空公司运营。",
-    "实用信息：釜山—羽田航线晚上10点10分从金海出发、次日早晨7点30分回到金海，适合把釜山与东京各排半天行程。仁川—名古屋上午8点出发，仁川—神户下午2点10分出发，仁川—克拉克晚上10点5分出发。国际航班最好提前2小时到达机场，深夜航班需先查好机场铁路和机场大巴的末班时间。新航线票价与釜山、日本、菲律宾的当地行程可在World Pass和Korea Pass查看。"
+    "实用信息：釜山—羽田航线晚上10点10分从金海出发、次日早晨7点30分回到金海，适合把釜山与东京各排半天行程。仁川—名古屋上午8点出发，仁川—神户下午2点10分出发，仁川—克拉克晚上10点5分出发。国际航班最好提前2小时到达机场，深夜航班需先查好机场铁路和机场大巴的末班时间。新航线票价与日本、菲律宾的当地行程可在World Pass查看，釜山行程可在Korea Pass查看。"
    ]
   },
   "pass": {
@@ -1492,10 +1492,10 @@ window.HLT_ARTICLES = [
     "zh": "金海·仁川机场"
    },
    "note": {
-    "ko": "부산발 일본·동남아 노선과 현지 일정은 World Pass·Korea Pass에서 확인하세요.",
-    "en": "Routes from Busan to Japan and South-East Asia, and local itineraries, are on World Pass and Korea Pass.",
-    "ja": "釜山発の日本・東南アジア路線と現地日程はWorld Pass・Korea Passで。",
-    "zh": "从釜山出发的日本、东南亚航线与当地行程，可在World Pass、Korea Pass查看。"
+    "ko": "부산발 일본·동남아 노선과 현지 일정은 World Pass에서, 부산 현지 일정은 Korea Pass에서 확인하세요.",
+    "en": "Routes from Busan to Japan and South-East Asia, and local itineraries, are on World Pass; Busan itineraries are on Korea Pass.",
+    "ja": "釜山発の日本・東南アジア路線と現地日程はWorld Pass、釜山現地の日程はKorea Passで。",
+    "zh": "从釜山出发的日本、东南亚航线与当地行程可在World Pass查看，釜山当地行程可在Korea Pass查看。"
    }
   }
  },
@@ -1766,10 +1766,10 @@ window.HLT_ARTICLES = [
     "zh": "上海"
    },
    "note": {
-    "ko": "자딩 반나절 로컬 코스와 상하이 근교 일정을 Korea Pass에서 확인하세요.",
-    "en": "See the Jiading half-day local route and Shanghai day trips on Korea Pass.",
-    "ja": "嘉定の半日ローカルコースと上海近郊の日程はKorea Passで。",
-    "zh": "在Korea Pass查看嘉定半日本地路线与上海近郊行程。"
+    "ko": "자딩 반나절 로컬 코스와 상하이 근교 일정을 World Pass에서 확인하세요.",
+    "en": "See the Jiading half-day local route and Shanghai day trips on World Pass.",
+    "ja": "嘉定の半日ローカルコースと上海近郊の日程はWorld Passで。",
+    "zh": "在World Pass查看嘉定半日本地路线与上海近郊行程。"
    }
   }
  },
@@ -2031,10 +2031,10 @@ window.HLT_ARTICLES = [
     "zh": "富山"
    },
    "note": {
-    "ko": "도야마·히미 로컬 전차 코스와 일본 소도시 일정을 Korea Pass에서 확인하세요.",
-    "en": "Find the Toyama–Himi tram route and small-city Japan itineraries on Korea Pass.",
-    "ja": "富山・氷見のローカル電車コースと日本の小都市日程はKorea Passで。",
-    "zh": "在Korea Pass查看富山·冰见地方电车路线与日本小城行程。"
+    "ko": "도야마·히미 로컬 전차 코스와 일본 소도시 일정을 World Pass에서 확인하세요.",
+    "en": "Find the Toyama–Himi tram route and small-city Japan itineraries on World Pass.",
+    "ja": "富山・氷見のローカル電車コースと日本の小都市日程はWorld Passで。",
+    "zh": "在World Pass查看富山·冰见地方电车路线与日本小城行程。"
    }
   }
  },
@@ -2119,10 +2119,10 @@ window.HLT_ARTICLES = [
     "zh": "大叻"
    },
    "note": {
-    "ko": "달랏 커피 농장 체험과 베트남 고원 일정을 Korea Pass에서 확인하세요.",
-    "en": "See the Da Lat coffee farm experience and Vietnam highland itineraries on Korea Pass.",
-    "ja": "ダラットのコーヒー農園体験とベトナム高原日程はKorea Passで。",
-    "zh": "在大叻咖啡农场体验与越南高原行程，见Korea Pass。"
+    "ko": "달랏 커피 농장 체험과 베트남 고원 일정을 World Pass에서 확인하세요.",
+    "en": "See the Da Lat coffee farm experience and Vietnam highland itineraries on World Pass.",
+    "ja": "ダラットのコーヒー農園体験とベトナム高原日程はWorld Passで。",
+    "zh": "在大叻咖啡农场体验与越南高原行程，见World Pass。"
    }
   }
  },

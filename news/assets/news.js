@@ -99,6 +99,7 @@
     copyLink: { ko: '링크 복사', en: 'Copy link', ja: 'リンクをコピー', zh: '复制链接' },
     nativeShare: { ko: '공유하기', en: 'Share', ja: '共有する', zh: '分享' },
     passBanner: { ko: 'Korea Pass에서 이 지역 여행 보기', en: 'See this region on Korea Pass', ja: 'Korea Passでこの地域の旅を見る', zh: '在Korea Pass查看该地区旅行' },
+    passBannerWorld: { ko: 'World Pass에서 이 지역 여행 보기', en: 'See this region on World Pass', ja: 'World Passでこの地域の旅を見る', zh: '在World Pass查看该地区旅行' },
     passBannerSmall: { ko: '골목·시장·축제를 일정으로 묶어 예약까지 한 번에.', en: 'Alleys, markets and festivals bundled into one bookable itinerary.', ja: '路地・市場・祭りを日程にまとめ、予約まで一括で。', zh: '把小巷、市集与庆典排成可预订的行程。' },
     sampleNote: {
       ko: '※ 이 기사는 창간 준비호 샘플 콘텐츠입니다. 사진은 위키미디어 공용의 자유 라이선스 자료사진입니다.',
@@ -499,13 +500,22 @@
       }).join('') + '</div></div>';
   }
 
+  /* 2026-12-25 — 기사 권역에 따라 Korea Pass(국내) / World Pass(해외) 를 동적으로 표시 */
+  function passKind(a) {
+    if (a && a.pass && a.pass.kind) return a.pass.kind === 'world' ? 'world' : 'korea';
+    var place = String((a && a.place && (a.place.ko || a.place.en)) || '');
+    if (/중국|일본|말레이시아|베트남|대만|태국|필리핀|유럽|미국|캐나다|호주|뉴질랜드|도야마|달랏|상하이|구이저우|무이산|하이커우|쿠칭|베이징|하이난|장가계|황산/.test(place)) return 'world';
+    if (/China|Japan|Malaysia|Vietnam|Taiwan|Thailand|Philippines|Europe|USA|United States|Canada|Australia|New Zealand|Toyama|Da Lat|Shanghai|Guizhou|Wuyishan|Haikou|Kuching|Beijing|Hainan/.test(place)) return 'world';
+    return 'korea';
+  }
   function passHTML(a) {
     var pass = a.pass || {};
     var city = pick(pass.city, state.lang) || pick(a.place, state.lang);
     var note = pick(pass.note, state.lang) || t('passBannerSmall');
+    var isWorld = passKind(a) === 'world';
     return '<a class="pass" href="https://mantomankorea.com/" target="_blank" rel="noopener">' +
-      '<span class="pass-txt"><span class="pass-kicker">Korea Pass</span>' +
-      '<strong>' + esc(t('passBanner')) + '</strong>' +
+      '<span class="pass-txt"><span class="pass-kicker">' + (isWorld ? 'World Pass' : 'Korea Pass') + '</span>' +
+      '<strong>' + esc(t(isWorld ? 'passBannerWorld' : 'passBanner')) + '</strong>' +
       '<small>' + esc(city) + ' · ' + esc(note) + '</small></span>' +
       '<span class="pass-go">' + esc(t('railPassGo').replace(' →', '')) +
       '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span></a>';

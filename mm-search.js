@@ -148,7 +148,7 @@
     { id: 'sos', ic: '🆘', t: '24시간 긴급 SOS', te: '24h emergency SOS', d: '해외 현지 경찰·구급·대사관 · 국내 112·119·1330', kw: '긴급 응급 사고 대사관 sos emergency', run: function () { if (window.PPTOOLS && PPTOOLS.sos) PPTOOLS.sos({ mode: 'out' }); } },
     { id: 'spot', ic: '📍', t: '여긴 어디지?', te: 'Where is this?', d: '영상·사진 올리면 여행지 바로 찾기', kw: '여행지 사진 영상 찾기 spot', run: function () { var b = document.querySelector('[data-spot-open]'); if (b) b.click(); } },
     { id: 'mlive', ic: '📺', t: '엠라이브 (M-Live) · 엠튜브', te: 'M-Live · M-Tube', d: '라이브쇼핑 영상 보고 그 자리에서 바로 예약 · 장바구니', kw: '라이브 쇼핑 영상 엠튜브 mlive live', run: function () { goReveal('#mlive'); } },
-    { id: 'living', ic: '🏠', t: '외국인 생활관', te: 'Living hub for foreigners in Korea', d: '주거·통신·교육·의료·뷰티·교통·면세·일자리·창업·법률·세무·상조 13대 서비스', kw: '외국인 생활 정착 living', run: function () {
+    { id: 'living', ic: '🏠', t: '글로벌 라이프관', te: 'Global Life Hub for foreigners in Korea', d: '주거·통신·교육·의료·뷰티·교통·면세·일자리·창업·법률·세무·상조 13대 서비스', kw: '글로벌 라이프 외국인 생활 정착 living', run: function () {
         try { if (typeof window.lvhShow === 'function') window.lvhShow(); } catch (e) { }
         if (window.MM_NAV && MM_NAV.enter) MM_NAV.enter({ k: 'sec', id: 'living' });
       } },
@@ -157,7 +157,7 @@
         else { try { if (typeof window.sjShow === 'function') window.sjShow(); } catch (e) { } }
         if (window.MM_NAV && MM_NAV.enter) MM_NAV.enter({ k: 'sec', id: 'sangjo' });
       } },
-    { id: 'talk', ic: '💬', t: 'Mtalk (엠톡) — 여행 전용 메신저', te: 'Mtalk travel messenger', d: '투어 단체방 · 1:1 상담 · 외국인 생활관 · 코드로 입장', kw: '메신저 채팅 mtalk talk', url: '/talk.html' },
+    { id: 'talk', ic: '💬', t: 'Mtalk (엠톡) — 여행 전용 메신저', te: 'Mtalk travel messenger', d: '투어 단체방 · 1:1 상담 · 글로벌 라이프관 · 코드로 입장', kw: '메신저 채팅 mtalk talk', url: '/talk.html' },
     { id: 'mkmart', ic: '🛒', t: 'MK 쇼핑', te: 'MK Shopping', d: '멤버스코리아 마트 · 직구/유통', kw: '쇼핑 마트 쇼핑몰 mkmart', run: function () { if (window.MKMART && MKMART.open) MKMART.open(); } },
     { id: 'kfood', ic: '🍜', t: 'K-FOOD MALL', te: 'K-FOOD MALL', d: '라면·김치·김·홍삼·장류·전통차 — 국내 배달 · 해외 직구 EMS', kw: '한국음식 식품 라면 김치 kfood', run: function () { if (window.MKMART && MKMART.open) MKMART.open('kfood'); } },
     { id: 'fare', ic: '🔔', t: '항공 특가 알림', te: 'Fare alert', d: '관심 노선 가격이 떨어지면 알려드려요', kw: '특가 알림 fare alert 가격', run: function () { if (typeof window.faOpen === 'function') window.faOpen({}); } },

@@ -6,7 +6,7 @@
   https://mantomankorea.com/rights.html
 */
 /* 맨투맨코리아 PWA 서비스워커 — 셸은 캐시, HTML은 네트워크 우선 */
-var CACHE = 'mantoman-v124';   /* 2026-12-24 v124 — 히든로컬타임즈 12/24 여행뉴스 2편(지방공항 인바운드 37.4%·주문진 도깨비 불꽃축제) */
+var CACHE = 'mantoman-v125';   /* 2026-12-24 v125 — 히든로컬타임즈 12/24 대문 1번 쿠칭 팸투어 특집 + 해구·무이산·구이저우 특집 3편(4개 국어) */
 var SHELL = [
   './', './index.html', './zh.html', './lock-gate.js', './manifest.json',
   './images/logo-mark.png', './images/mantoman-logo.png', './images/logo-mark-96.png',

@@ -29,5 +29,26 @@
 | shanghai.jpg | Shanghai | Huangpu_Park_20124-Shanghai_(32208802494).jpg | https://commons.wikimedia.org/wiki/File:Huangpu_Park_20124-Shanghai_%2832208802494%29.jpg |
 | toyama_tram.jpg | Toyama Light Rail | MillionMemorialTLR0606.jpg | https://commons.wikimedia.org/wiki/File:MillionMemorialTLR0606.jpg |
 | yangyang.jpg | Yangyang County | Panoramic_view_of_Yangyang-eup.jpg | https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Yangyang-eup.jpg |
+| kuching.jpg | Kuching, Sarawak (Darul Hana Bridge & Sarawak State Legislative Assembly) | New_Sarawak_State_Legislative_Assembly_Building_from_Darul_Hana_Bridge,_Kuching,_Sarawak.jpg | https://commons.wikimedia.org/wiki/File:New_Sarawak_State_Legislative_Assembly_Building_from_Darul_Hana_Bridge,_Kuching,_Sarawak.jpg |
+| kuching_orangutan.jpg | Orangutan, Semenggoh Forest Reserve, Sarawak | Orang_Utan,_Semenggok_Forest_Reserve,_Sarawak,_Borneo,_Malaysia.JPG | https://commons.wikimedia.org/wiki/File:Orang_Utan,_Semenggok_Forest_Reserve,_Sarawak,_Borneo,_Malaysia.JPG |
+| haikou.jpg | Zhongshan Road (Qilou Old Street), Haikou | Zhongshan_Road_at_dusk.jpg | https://commons.wikimedia.org/wiki/File:Zhongshan_Road_at_dusk.jpg |
+| haikou_bridge.jpg | Haikou Century Bridge from Haidian Island | Haikou_Century_Bridge_viewed_from_Haidian_Island_-_01.jpg | https://commons.wikimedia.org/wiki/File:Haikou_Century_Bridge_viewed_from_Haidian_Island_-_01.jpg |
+| wuyishan.jpg | Wuyishan, Nine-Bend River | 武夷山九曲溪风光_-_panoramio.jpg | https://commons.wikimedia.org/wiki/File:%E6%AD%A6%E5%A4%B7%E5%B1%B1%E4%B9%9D%E6%9B%B2%E6%BA%AA%E9%A3%8E%E5%85%89_-_panoramio.jpg |
+| wuyishan_jiuqu.jpg | Wuyishan, Nine-Bend River | 武夷山九曲溪.jpg | https://commons.wikimedia.org/wiki/File:%E6%AD%A6%E5%A4%B7%E5%B1%B1%E4%B9%9D%E6%9B%B2%E6%BA%AA.jpg |
+| guizhou.jpg | Xijiang Qianhu Miao Village, Guizhou | Xijiang_Qianhu_Miaozhai.Skyline.jpg | https://commons.wikimedia.org/wiki/File:Xijiang_Qianhu_Miaozhai.Skyline.jpg |
+| guizhou_xiaoqikong.jpg | Xiaoqikong Bridge, Libo, Guizhou | 荔波-小七孔桥_-_panoramio.jpg | https://commons.wikimedia.org/wiki/File:%E8%8D%94%E6%B3%A2-%E5%B0%8F%E4%B8%83%E5%AD%94%E6%A1%A5_-_panoramio.jpg |
+
+## 2026-12-24 추가 사진 — 저작자·라이선스
+
+| 파일 | 저작자 | 라이선스 | 라이선스 문서 |
+|---|---|---|---|
+| kuching.jpg | Fabio Achilli (Milano, Italy) | CC BY 2.0 | https://creativecommons.org/licenses/by/2.0 |
+| kuching_orangutan.jpg | Eleifert | CC BY-SA 3.0 | http://creativecommons.org/licenses/by-sa/3.0/ |
+| haikou.jpg | Renek78 | CC0 (퍼블릭 도메인 기증) | http://creativecommons.org/publicdomain/zero/1.0/deed.en |
+| haikou_bridge.jpg | Anna Frodesiak | CC0 (퍼블릭 도메인 기증) | http://creativecommons.org/publicdomain/zero/1.0/deed.en |
+| wuyishan.jpg | 江上清风1961 | CC BY 3.0 | https://creativecommons.org/licenses/by/3.0 |
+| wuyishan_jiuqu.jpg | 梦之谜踪 | CC BY-SA 4.0 | https://creativecommons.org/licenses/by-sa/4.0 |
+| guizhou.jpg | Popolon | CC BY-SA 4.0 | https://creativecommons.org/licenses/by-sa/4.0 |
+| guizhou_xiaoqikong.jpg | Nyx Ning | CC BY-SA 3.0 | http://creativecommons.org/licenses/by-sa/3.0/ |
 
 사진은 창간 준비호 샘플 기사의 자료사진으로 사용되었습니다.

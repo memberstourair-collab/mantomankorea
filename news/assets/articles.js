@@ -1,6 +1,402 @@
 /* Hidden Local Times — sample articles (창간 준비호 샘플 콘텐츠) */
 window.HLT_ARTICLES = [
  {
+  "id": "kuching-famtour-2027-0222",
+  "cat": "global",
+  "featured": "hero",
+  "date": "2026-12-24T09:30:00+09:00",
+  "read": 8,
+  "byline": {
+   "ko": "취재·글 히든로컬타임즈 여행 취재팀 / 사진 자료사진",
+   "en": "Reporting by the Hidden Local Times travel desk / Photos: file",
+   "ja": "取材・文 ヒドゥンローカルタイムズ旅行取材班／写真＝資料",
+   "zh": "采访·文 隐藏本地时报旅游采访组／照片＝资料"
+  },
+  "place": {
+   "ko": "말레이시아 쿠칭·사라왁",
+   "en": "Kuching, Sarawak, Malaysia",
+   "ja": "マレーシア・クチン（サラワク）",
+   "zh": "马来西亚古晋·砂拉越"
+  },
+  "title": {
+   "ko": "멤버스투어, 말레이시아 정부 지원으로 떠나는 쿠칭 팸투어 — 2027년 2월 22~26일 3박 5일",
+   "en": "MEMBERS Tour readies a Kuching FAM tour backed by Malaysia’s government — 22–26 February 2027, five days",
+   "ja": "メンバースツアーが準備するマレーシア政府支援のクチン・ファムツアー——2027年2月22～26日、3泊5日",
+   "zh": "MEMBERS Tour筹备马来西亚政府支持的古晋考察团——2027年2月22日至26日，5天3晚"
+  },
+  "dek": {
+   "ko": "멤버스투어가 말레이시아 정부의 지원으로 보르네오섬 사라왁주 쿠칭 팸투어를 준비한다. 2027년 2월 22일(월)~26일(금) 3박 5일(현지 3박·기내 1박), 에어아시아 코타키나발루 경유 일정이다. 관광·휴양·골프를 한 번에 — 사라왁 문화마을과 세멩고 오랑우탄 보호구역, 다마이 해변 리조트, 18홀 라운딩 2회가 기다린다. 2027년 3월부터 정규 직항 노선 취항이 예정돼 있다. 문의는 멤버스투어 대표전화 070-7547-5947.",
+   "en": "MEMBERS Tour is preparing a Kuching FAM tour in Sarawak, Malaysian Borneo, with support from the Malaysian government. The five-day trip runs 22–26 February 2027 — three nights on the ground and one in the air — flying AirAsia via Kota Kinabalu from Incheon. Tourism, leisure and golf in one place: Sarawak Cultural Village, the Semenggoh orangutan centre, Damai beach resorts and two 18-hole rounds. A scheduled direct service is due to launch in March 2027. Enquiries: MEMBERS Tour on 070-7547-5947.",
+   "ja": "メンバースツアーは、マレーシア政府の支援を受けたボルネオ島サラワク州クチンのファムツアーを準備している。2027年2月22日（月）～26日（金）の3泊5日（現地3泊・機中1泊）、エアアジアでコタキナバル経由、仁川から出発する。観光・リゾート・ゴルフを一度に——サラワク文化村、セメンゴー・オランウータン保護区、ダマイのビーチリゾート、18ホール2ラウンド。2027年3月からは定期直行便の就航が予定されている。問い合わせはメンバースツアー代表電話 070-7547-5947。",
+   "zh": "MEMBERS Tour（成员旅行社）正在筹备由马来西亚政府支持的婆罗洲砂拉越州古晋考察团。行程为2027年2月22日（周一）至26日（周五），5天3晚（当地3晚、机上1晚），乘坐亚航经亚庇从仁川出发。观光、度假、高尔夫一站体验——砂拉越文化村、实蒙谷红毛猩猩保护区、达迈海滩度假村，以及两场18洞球局。2027年3月起预计开通定期直航。咨询：MEMBERS Tour 代表电话 070-7547-5947。"
+  },
+  "img": {
+   "src": "assets/img/kuching.jpg",
+   "cap": {
+    "ko": "쿠칭 다룰 하나 다리에서 바라본 사라왁 주의회 의사당. 다룰 하나 다리는 2017년 개통한 사라왁강 위 S자 모양의 보행 전용 다리다. (자료사진)",
+    "en": "The Sarawak State Legislative Assembly building seen from the Darul Hana Bridge in Kuching. The S-shaped pedestrian bridge over the Sarawak River opened in 2017. (File photo)",
+    "ja": "クチンのダルル・ハナ橋から望むサラワク州議会議事堂。ダルル・ハナ橋は2017年に開通したサラワク川に架かるS字型の歩行者専用橋。（資料写真）",
+    "zh": "从古晋达鲁哈纳桥远眺砂拉越州立法议会大厦。达鲁哈纳桥是2017年通车的横跨砂拉越河的S形步行桥。（资料照片）"
+   }
+  },
+  "inline": {
+   "src": "assets/img/kuching_orangutan.jpg",
+   "cap": {
+    "ko": "세멩고 야생동물센터의 오랑우탄. 쿠칭 시내에서 차로 30~40분 거리의 약 24km 지점에 있으며, 매일 오전 9시와 오후 3시 먹이 주기 시간에 반야생 오랑우탄을 만날 수 있다. (자료사진)",
+    "en": "An orangutan at the Semenggoh Wildlife Centre, about 24 km and 30–40 minutes by road from central Kuching. Feeding sessions are held daily at 9am and 3pm. (File photo)",
+    "ja": "セメンゴー野生動物センターのオランウータン。クチン市街から約24km、車で30～40分。毎日午前9時と午後3時の餌やり時間に半野生のオランウータンに会える。（資料写真）",
+    "zh": "实蒙谷野生动物中心的红毛猩猩。该中心距古晋市区约24公里，车程30—40分钟，每天上午9点和下午3点投喂，可近距离看到半野生红毛猩猩。（资料照片）"
+   }
+  },
+  "body": {
+   "ko": [
+    "멤버스투어가 말레이시아 정부의 지원으로 보르네오섬 사라왁주 쿠칭(Kuching) 팸투어를 준비한다. 일정은 2027년 2월 22일(월)부터 26일(금)까지 3박 5일로, 현지 3박에 귀국길 기내 1박이 더해진다. 에어아시아 편으로 인천을 떠나 코타키나발루를 거쳐 쿠칭에 들어가고, 25일(목) 쿠칭을 떠나 26일(금) 인천에 닿는다. 멤버스투어는 여행마트와 함께 이번 팸투어를 마련했으며, 2027년 3월부터 정규 직항 노선 취항이 예정돼 있다고 밝혔다.",
+    "쿠칭은 사라왁주의 주도이자 최대 도시다. 보르네오섬 남서쪽 사라왁강 하구에 자리한 인구 50만 명을 넘는 도시로, 말레이어로 고양이를 뜻하는 ‘쿠칭(kucing)’에서 이름이 왔다고 널리 알려져 ‘고양이의 도시(Cat City)’로 불린다. 시내 곳곳에 고양이 동상이 서 있고, 쿠칭노스시청에는 세계 최초의 고양이 박물관이 있다. 옛 시가지에는 19세기부터 이어진 상가와 사라왁강변 산책로가 남아 있어 걸어 다니기 좋다.",
+    "팸투어의 뼈대는 ‘관광·휴양·골프’다. 2일차(23일·화)에는 산투봉 산자락의 다마이 골프 & 컨트리클럽에서 18홀을 돈다. 1996년 문을 연 이 코스는 말레이시아에서 처음으로 아놀드 파머가 설계한 곳으로, 산투봉 산기슭을 따라 도는 마운틴 나인과 남중국해를 끼고 도는 오션 나인으로 나뉜다. 오후에는 같은 해안의 다마이 라군 리조트, 다마이 비치 리조트, 코브 55를 차례로 둘러본다. 해가 질 무렵에는 쿠칭 워터프런트와 다룰 하나 다리를 걷는다. 2017년 개통한 S자 모양의 보행 전용 다리로, 사라왁강을 건너 주의회 의사당 쪽으로 이어진다.",
+    "3일차(24일·수)는 시내 가까이에 있는 클랍 골프 사라왁에서 18홀을 돈다. 1985년 개장한 이 클럽은 사라왁에서 유일한 36홀 골프장으로, 쿠칭 시내에서 차로 20~25분 거리다. 오후에는 차로 30~40분 거리인 세멩고 야생동물센터로 향한다. 1975년 문을 연 이곳은 다치거나 불법으로 길러지다 구조된 오랑우탄을 숲으로 돌려보내는 반야생 보호구역으로, 매일 오전 9시와 오후 3시 먹이 주기 시간에 숲에서 내려온 오랑우탄을 볼 수 있다. 이어 말레이시아-중국 우호공원과 차지(CHAGEE) 티 브레이크를 거쳐, 사라왁강 선셋 리버 크루즈(현지 사정에 따라 석식으로 대체)로 하루를 마친다.",
+    "4일차(25일·목)에는 산투봉 기슭의 사라왁 문화마을을 찾는다. 이반·비다유·오랑울루·멜라나우 등 사라왁 7개 민족의 롱하우스를 옮겨 놓은 ‘살아 있는 박물관’으로, 전통 공연과 공예 체험을 함께 즐길 수 있다. 일정에 따라 보르네오 문화박물관(2022년 개관, 말레이시아 최대 규모)으로 바뀔 수 있다. 오전에는 쿠칭 시내 5성급 호텔 네 곳(쉐라톤 쿠칭, 더 워터프론트 호텔, 풀만 쿠칭, 힐튼 쿠칭)도 둘러본다. 중식 뒤 쿠칭 국제공항으로 이동해 코타키나발루를 거쳐 인천행 비행기에 오르고, 기내에서 하룻밤을 보낸 뒤 26일(금) 인천국제공항에 도착해 일정을 마친다.",
+    "이번 팸투어는 새로운 지역을 찾고 판매를 원하는 여행사 대표와 담당자를 대상으로 한다. 자세한 일정과 참가 문의는 멤버스투어 대표전화 070-7547-5947 또는 mantomankorea.com에서 받는다.",
+    "실용 정보: 쿠칭은 연중 낮 최고 30도 안팎, 밤 23도 안팎의 열대 기후다. 2월은 비가 잦은 우기여서 접이식 우산과 여분의 옷, 모기 기피제, 자외선 차단제를 챙기는 것이 좋다. 콘센트는 영국식 3핀(240V)이라 멀티어댑터를 준비하고, 여권은 귀국일 기준 6개월 이상 유효해야 한다. 이번 팸투어는 에어아시아 코타키나발루 경유 일정이며, 정규 직항 노선은 2027년 3월부터 취항할 예정이다. 쿠칭 팸투어와 여행 일정 상담은 멤버스투어 대표전화(070-7547-5947)와 mantomankorea.com에서 확인할 수 있다."
+   ],
+   "en": [
+    "MEMBERS Tour is preparing a familiarisation (FAM) tour to Kuching in Sarawak, Malaysian Borneo, with support from the Malaysian government. The trip runs five days, from Monday 22 to Friday 26 February 2027 — three nights on the ground plus one night in the air on the way home. The group leaves Incheon with AirAsia, transits Kota Kinabalu and lands in Kuching on the 22nd, departs Kuching on Thursday the 25th and reaches Incheon on Friday the 26th. MEMBERS Tour has arranged the tour together with Travel Mart and said a scheduled direct service is due to start in March 2027.",
+    "Kuching is the capital and largest city of Sarawak. It sits on the lower Sarawak River in south-western Borneo and has more than half a million residents. Its name is widely linked to the Malay word kucing, meaning cat, and the city is known as the City of Cats: feline statues stand across town, and the Kuching North City Hall houses the world’s first cat museum. The old town keeps 19th-century shophouses and a riverside promenade along the Sarawak River, easy to explore on foot.",
+    "The tour is built around tourism, leisure and golf. On day two (Tuesday the 23rd) the group plays 18 holes at Damai Golf & Country Club at the foot of Mount Santubong. Opened in 1996, it was the first course in Malaysia designed by Arnold Palmer, with a Mountain Nine through the foothills of Santubong and an Ocean Nine along the South China Sea. In the afternoon the group inspects three resorts on the same coast — Damai Lagoon Resort, Damai Beach Resort and Cove 55 — then walks the Kuching Waterfront and the Darul Hana Bridge at sunset. The S-shaped pedestrian bridge opened in 2017 and crosses the Sarawak River towards the State Legislative Assembly building.",
+    "On day three (Wednesday the 24th) the group plays 18 holes at Kelab Golf Sarawak, close to the city centre. Opened in 1985, it is Sarawak’s only 36-hole club, about 20–25 minutes by car from central Kuching. In the afternoon the group drives 30–40 minutes to the Semenggoh Wildlife Centre. Opened in 1975, the centre is a semi-wild sanctuary that returns rescued orangutans to the forest; feeding sessions at 9am and 3pm are when visitors most often see them come down from the trees. The day continues with the Malaysia–China Friendship Park and a CHAGEE tea break, and ends with a sunset river cruise on the Sarawak River (or dinner, depending on local conditions).",
+    "On day four (Thursday the 25th) the group visits the Sarawak Cultural Village at the foot of Mount Santubong — a living museum of longhouses from seven of Sarawak’s ethnic groups, including the Iban, Bidayuh, Orang Ulu and Melanau, with traditional performances and craft experiences. Depending on the schedule it may be replaced by the Borneo Cultures Museum (opened 2022, the largest museum in Malaysia). In the morning the group also inspects four five-star hotels in Kuching: Sheraton Kuching, The Waterfront Hotel, Pullman Kuching and Hilton Kuching. After lunch the group transfers to Kuching International Airport, flies via Kota Kinabalu towards Incheon with one night in the air, and finishes the tour on arrival at Incheon International Airport on Friday the 26th.",
+    "The FAM tour is aimed at travel agency owners and managers looking for a new destination to sell. For the full itinerary and enquiries, call MEMBERS Tour on 070-7547-5947 or visit mantomankorea.com.",
+    "Practical notes: Kuching is tropical all year, with daytime highs around 30°C and nights around 23°C. February falls in the rainy season, so a folding umbrella, a change of clothes, mosquito repellent and sunscreen are sensible. Plug sockets are British three-pin (240V), so bring an adapter, and your passport must be valid for at least six months beyond the return date. This FAM tour flies AirAsia via Kota Kinabalu; the scheduled direct service is due to begin in March 2027. Kuching tour and itinerary enquiries: MEMBERS Tour on 070-7547-5947 and mantomankorea.com."
+   ],
+   "ja": [
+    "メンバースツアーは、マレーシア政府の支援を受けてボルネオ島サラワク州クチン（Kuching）のファムツアーを準備している。日程は2027年2月22日（月）から26日（金）までの3泊5日で、現地3泊に帰国便の機中1泊が加わる。エアアジアで仁川を発ち、コタキナバルを経由してクチンに入り、25日（木）にクチンを出て26日（金）に仁川に着く。メンバースツアーは旅行マート（여행마트）とともにこのファムツアーを企画し、2027年3月から定期直行便の就航が予定されていると明らかにした。",
+    "クチンはサラワク州の州都で最大の都市だ。ボルネオ島南西部、サラワク川の下流に位置し、人口は50万人を超える。マレー語で猫を意味する「クチン（kucing）」が名の由来と広く言われ、「猫の街（Cat City）」と呼ばれる。市内各所に猫の像が立ち、クチン・ノース市庁舎には世界初の猫博物館がある。旧市街には19世紀から続く商家とサラワク川沿いの遊歩道が残り、歩いて巡りやすい。",
+    "今回のツアーの柱は「観光・リゾート・ゴルフ」だ。2日目（23日・火）はサントゥボン山のふもとにあるダマイ・ゴルフ＆カントリークラブで18ホールを回る。1996年に開場したこのコースはマレーシアで初めてアーノルド・パーマーが設計したもので、サントゥボン山の山裾を回るマウンテン・ナインと南シナ海沿いのオーシャン・ナインに分かれる。午後は同じ海岸のダマイ・ラグーン・リゾート、ダマイ・ビーチ・リゾート、コーブ55を順に視察する。日が暮れるころにはクチン・ウォーターフロントとダルル・ハナ橋を歩く。2017年に開通したS字型の歩行者専用橋で、サラワク川を渡って州議会議事堂側へ続く。",
+    "3日目（24日・水）は市街に近いクラブ・ゴルフ・サラワクで18ホールを回る。1985年開場のこのクラブはサラワク唯一の36ホールのゴルフ場で、クチン市街から車で20～25分ほどだ。午後は車で30～40分のセメンゴー野生動物センターへ向かう。1975年に開かれたここは、けがをしたり違法に飼われたりして保護されたオランウータンを森に返す半野生の保護区で、毎日午前9時と午後3時の餌やりの時間に森から下りてくるオランウータンを見ることができる。続いてマレーシア・中国友好公園とCHAGEEでのティーブレイクを経て、サラワク川のサンセット・リバークルーズ（現地事情により夕食に代わる場合あり）で一日を締めくくる。",
+    "4日目（25日・木）はサントゥボン山のふもとのサラワク文化村を訪ねる。イバン、ビダユ、オランウル、メラナウなどサラワクの7民族のロングハウスを移築した「生きた博物館」で、伝統芸能と工芸体験を楽しめる。日程により、2022年開館でマレーシア最大規模のボルネオ文化博物館に替わる場合がある。午前にはクチン市内の5つ星ホテル4軒（シェラトン・クチン、ザ・ウォーターフロント・ホテル、プルマン・クチン、ヒルトン・クチン）も視察する。昼食後はクチン国際空港へ移動し、コタキナバル経由で仁川行きの便に乗り、機中で一夜を過ごして26日（金）仁川国際空港に到着して日程を終える。",
+    "今回のファムツアーは、新しい地域を探して販売したい旅行会社の代表や担当者を対象とする。詳しい日程と参加の問い合わせはメンバースツアー代表電話 070-7547-5947 または mantomankorea.com で受け付ける。",
+    "実用情報：クチンは年間を通じて昼の最高気温が30度前後、夜は23度前後の熱帯気候だ。2月は雨の多い雨季なので、折りたたみ傘と着替え、虫よけ、日焼け止めを用意したい。コンセントは英国式3ピン（240V）のため変換プラグが必要で、パスポートは帰国日から6か月以上の残存期間が要る。今回のファムツアーはエアアジアのコタキナバル経由で、定期直行便は2027年3月から就航予定だ。クチンのファムツアーと旅程の相談はメンバースツアー代表電話（070-7547-5947）と mantomankorea.com で確認できる。"
+   ],
+   "zh": [
+    "MEMBERS Tour（成员旅行社）正在马来西亚政府支持下筹备婆罗洲砂拉越州古晋（Kuching）考察团。行程为2027年2月22日（周一）至26日（周五），5天3晚——当地3晚，回程机上1晚。团队乘亚航从仁川出发，经亚庇转机抵达古晋；25日（周四）离开古晋，26日（周五）抵达仁川。MEMBERS Tour与旅行超市（여행마트）共同筹办此次考察团，并表示2027年3月起将开通定期直航。",
+    "古晋是砂拉越州首府和最大城市，位于婆罗洲西南部砂拉越河下游，人口超过50万。城名普遍被认为源自马来语“kucing”（猫），因此被称为“猫城”（Cat City）：市内各处立着猫雕像，古晋北市市政局内还有世界第一座猫博物馆。老城区保留着19世纪延续至今的店屋和砂拉越河畔步道，很适合步行游览。",
+    "此次行程的主轴是“观光·度假·高尔夫”。第二天（23日·周二）在圣土邦山脚的达迈高尔夫乡村俱乐部打18洞。该球场1996年开业，是马来西亚首个由阿诺·帕默设计的球场，分为沿圣土邦山麓的“山景九洞”和临南中国海的“海景九洞”。下午依次考察同一海岸的达迈泻湖度假村、达迈海滩度假村和Cove 55。日落时分漫步古晋滨水长廊和达鲁哈纳桥——这是一座2017年通车的S形步行桥，横跨砂拉越河通往州立法议会大厦一侧。",
+    "第三天（24日·周三）在距市区不远的砂拉越高尔夫俱乐部（Kelab Golf Sarawak）打18洞。该俱乐部1985年开业，是砂拉越唯一的36洞球场，距古晋市中心车程约20—25分钟。下午前往车程30—40分钟的实蒙谷野生动物中心。该中心1975年成立，是让受伤或曾被非法饲养的红毛猩猩重返森林的半野生保护区，每天上午9点和下午3点投喂时段有望看到它们从林中下来。随后游览马中友谊公园，在CHAGEE（霸王茶姬）稍作茶歇，并以砂拉越河日落游船（视当地情况可能改为晚餐）结束一天。",
+    "第四天（25日·周四）前往圣土邦山脚的砂拉越文化村。这里集中复建了伊班、比达友、乌鲁族、马兰诺等砂拉越七大民族的长屋，是一座“活博物馆”，可欣赏传统表演并体验手工艺；视日程也可能改为2022年开馆、马来西亚规模最大的婆罗洲文化博物馆。上午还考察古晋市区的四家五星级酒店：古晋喜来登、The Waterfront Hotel、古晋铂尔曼和古晋希尔顿。午餐后前往古晋国际机场，经亚庇飞往仁川，在机上过夜，26日（周五）抵达仁川国际机场，结束行程。",
+    "此次考察团面向寻找新目的地、希望代理销售的旅行社负责人和业务人员。详细行程与报名咨询请致电MEMBERS Tour 070-7547-5947，或访问 mantomankorea.com。",
+    "实用信息：古晋全年为热带气候，白天最高约30℃，夜间约23℃。2月是雨水较多的雨季，建议携带折叠伞、换洗衣物、驱蚊液和防晒霜。插座为英式三脚（240V），需准备转换插头；护照有效期须超过回国日6个月以上。此次考察团乘亚航经亚庇，定期直航预计2027年3月开通。古晋考察团与行程咨询：MEMBERS Tour 电话 070-7547-5947，网站 mantomankorea.com。"
+   ]
+  },
+  "pass": {
+   "city": {
+    "ko": "말레이시아 쿠칭·사라왁",
+    "en": "Kuching, Sarawak, Malaysia",
+    "ja": "マレーシア・クチン（サラワク）",
+    "zh": "马来西亚古晋·砂拉越"
+   },
+   "note": {
+    "ko": "쿠칭 팸투어 일정과 보르네오 여행 상담은 Korea Pass에서 확인하세요.",
+    "en": "Find the Kuching FAM tour and Borneo travel enquiries on Korea Pass.",
+    "ja": "クチンのファムツアー日程とボルネオ旅行の相談は Korea Pass で。",
+    "zh": "古晋考察团行程及婆罗洲旅行咨询请在 Korea Pass 查看。"
+   }
+  }
+ },
+ {
+  "id": "haikou-airtel-hak23e-2027",
+  "cat": "global",
+  "featured": "top",
+  "date": "2026-12-24T09:20:00+09:00",
+  "read": 6,
+  "byline": {
+   "ko": "취재·글 히든로컬타임즈 중국 취재팀 / 사진 자료사진",
+   "en": "Reporting by the Hidden Local Times China desk / Photos: file",
+   "ja": "取材・文 ヒドゥンローカルタイムズ中国取材班／写真＝資料",
+   "zh": "采访·文 隐藏本地时报中国采访组／照片＝资料"
+  },
+  "place": {
+   "ko": "중국 하이난 하이커우",
+   "en": "Haikou, Hainan, China",
+   "ja": "中国・海南・海口",
+   "zh": "中国海南海口"
+  },
+  "title": {
+   "ko": "해구 에어텔 599,000원~ — 해남항공 직항에 준5성 호텔 2박, 노쇼핑·노옵션·노강요",
+   "en": "Haikou air-tel from KRW 599,000 — Hainan Airlines nonstop, two nights near 5-star, no shopping or options",
+   "ja": "海口エアテル59.9万ウォン～——海南航空直行便＋準5つ星2泊、ショッピング・オプション・強要なし",
+   "zh": "海口机+酒59.9万韩元起——海南航空直飞、准五星酒店2晚，无购物·无自费·无强迫"
+  },
+  "dek": {
+   "ko": "멤버스투어가 해남항공 직항편과 준5성 호텔을 묶은 하이커우 에어텔(2박 3일)을 1인 599,000원부터 내놨다. 2027년 3월 1·6·13·20·27일 출발, 2인 이상. 왕복 항공료와 세금·유류할증료, 해외여행자보험, 힐튼 햄프턴 바이 하이커우 동급 호텔 2박(조식 포함), 공항 미팅과 샌딩(편도 약 35분)이 포함되고 쇼핑·선택관광·강매는 없다.",
+   "en": "MEMBERS Tour has launched a Haikou air-and-hotel package (two nights, three days) pairing nonstop Hainan Airlines flights with a near-5-star hotel, from KRW 599,000 per person. Departures on 1, 6, 13, 20 and 27 March 2027, from two travellers. Return flights, taxes and fuel surcharges, travel insurance, two nights at Hampton by Hilton Haikou or equivalent with breakfast, and airport meeting and sending (about 35 minutes each way) are included, with no shopping, optional tours or pressure.",
+   "ja": "メンバースツアーは、海南航空の直行便と準5つ星ホテルを組み合わせた海口エアテル（2泊3日）を1人59万9000ウォンから販売する。2027年3月1・6・13・20・27日出発、2人以上。往復航空券と諸税・燃油サーチャージ、海外旅行保険、ヒルトン・ハンプトン・バイ・ハイコウ同等ホテル2泊（朝食付き）、空港ミート＆サンド（片道約35分）込みで、ショッピング・オプショナルツアー・強要はない。",
+   "zh": "MEMBERS Tour推出海口机+酒（2晚3天）产品，搭配海南航空直飞航班和准五星酒店，每人59.9万韩元起。2027年3月1、6、13、20、27日出发，2人成行。含往返机票及税费、燃油附加费、海外旅行保险、海口希尔顿欢朋或同级酒店2晚（含早餐）、机场接送（单程约35分钟），无购物、无自费、无强迫。"
+  },
+  "img": {
+   "src": "assets/img/haikou.jpg",
+   "cap": {
+    "ko": "해구 중산로(骑楼老街)의 해 질 무렵 풍경. 19세기 말부터 이어진 남양풍 아케이드 상가가 이어져 해구 구시가지 산책의 중심이 된다. (자료사진)",
+    "en": "Zhongshan Road in Haikou’s Qilou Old Street at dusk. The arcaded shophouses date back to the late 19th century and anchor a walk through Haikou’s old town. (File photo)",
+    "ja": "夕暮れの海口・中山路（騎楼老街）。19世紀末から続く南陽建築のアーケード商店街で、海口旧市街の散策の中心になる。（資料写真）",
+    "zh": "傍晚的海口中山路（骑楼老街）。这里保留着自19世纪末延续至今的南洋风格骑楼商铺，是漫步海口老城的中心。（资料照片）"
+   }
+  },
+  "inline": {
+   "src": "assets/img/haikou_bridge.jpg",
+   "cap": {
+    "ko": "하이뎬섬에서 바라본 하이커우 세기대교. 해구 에어텔은 하이커우 시내 준5성 호텔에서 2박을 머무르며 하루는 온전히 자유일정으로 남겨 둔다. (자료사진)",
+    "en": "The Century Bridge in Haikou seen from Haidian Island. The Haikou air-tel stays two nights at a near-5-star city hotel and leaves one full day free. (File photo)",
+    "ja": "海甸島から望む海口世紀大橋。海口エアテルは市内の準5つ星ホテルに2泊し、1日は終日フリーとする。（資料写真）",
+    "zh": "从海甸岛远望海口世纪大桥。海口机+酒产品在市区准五星酒店住2晚，并留出一天完整自由活动时间。（资料照片）"
+   }
+  },
+  "body": {
+   "ko": [
+    "멤버스투어가 중국 하이난성 하이커우로 떠나는 2박 3일 에어텔 상품 ‘MTA-OB-HAK23E’를 선보였다. 1인 판매가는 599,000원부터이며, 2027년 3월 1일·6일·13일·20일·27일 다섯 차례 출발한다. 2인 이상이면 예약할 수 있다. 상품은 쇼핑과 선택관광, 강매를 넣지 않은 ‘3無(노쇼핑·노옵션·노강요)’를 내세운다.",
+    "항공은 해남항공 직항편이다. 인천을 오후 9시 20분에 출발하는 HU450편이 다음 날 오전 1시 하이커우 메이란공항에 도착하고, 귀국은 하이커우를 오후 3시 30분에 출발하는 HU449편이 오후 8시 15분 인천에 닿는다. 왕복 항공료와 각종 세금, 유류할증료가 모두 포함된다.",
+    "호텔은 하이커우 시내 준5성 ‘힐튼 햄프턴 바이 하이커우’ 또는 동급이다. 2인 1실 기준 2박을 머무르며 조식이 포함된다. 공항 미팅 서비스와 호텔·공항 간 샌딩(편도 약 35분)이 함께 제공되고, 해외여행자보험도 포함된다.",
+    "도착 다음 날은 온전한 자유일정이다. 차량과 가이드는 제공되지 않는다. 하이커우 구시가지의 종루와 치러우(骑楼) 옛거리, 완뤼위안(万绿园) 일대를 걷는 코스를 추천한다.",
+    "불포함 사항은 전일정 중식·석식과 차량·관광·가이드, 음료·주류 등 개인 경비와 매너팁이다. 여권은 귀국일 기준 6개월 이상 유효해야 한다. 2박 3일 동안 쇼핑 장소를 들르지 않고, 선택 관광이나 강매도 없다.",
+    "실용 정보: 상품 코드는 MTA-OB-HAK23E다. 해구 에어텔의 상세 일정과 예약은 mantomankorea.com의 중국 탭에서 볼 수 있고, 전화 상담은 멤버스투어 대표전화 070-7547-5947로 하면 된다. 하이난을 포함한 중국 현지 일정은 World Pass에서 확인할 수 있다."
+   ],
+   "en": [
+    "MEMBERS Tour has launched MTA-OB-HAK23E, a two-night, three-day air-and-hotel package to Haikou in China’s Hainan province. The price starts at KRW 599,000 per person, with five departures on 1, 6, 13, 20 and 27 March 2027, for two or more travellers. The package promotes a ‘3-NO’ rule: no shopping, no optional tours and no pressure.",
+    "Flights are nonstop with Hainan Airlines. HU450 leaves Incheon at 21:20 and lands at Haikou Meilan Airport at 01:00 the next day; HU449 leaves Haikou at 15:30 and arrives at Incheon at 20:15. Return airfare, all taxes and fuel surcharges are included.",
+    "The hotel is the near-5-star Hampton by Hilton Haikou or equivalent, twin sharing for two nights with breakfast. Airport meeting service and hotel–airport transfers (about 35 minutes each way) are provided, and travel insurance is included.",
+    "The day after arrival is entirely at leisure, with no vehicle or guide. The suggested walk covers Haikou’s old town: the Bell Tower, Qilou Old Street and the Evergreen Park (Wanlüyuan) area.",
+    "Not included are all lunches and dinners, vehicle, tours and guide, personal expenses such as drinks and alcohol, and gratuities. Your passport must be valid for at least six months from the return date. There are no shopping stops, optional tours or hard selling during the three days.",
+    "Practical notes: the product code is MTA-OB-HAK23E. Full details and booking are on the China tab of mantomankorea.com; telephone enquiries go to MEMBERS Tour on 070-7547-5947. Itineraries in China, including Hainan, are on World Pass."
+   ],
+   "ja": [
+    "メンバースツアーは、中国海南省海口へ向かう2泊3日のエアテル商品「MTA-OB-HAK23E」を発売した。1人59万9000ウォンから、2027年3月1・6・13・20・27日の5回出発し、2人以上で予約できる。ショッピング・オプショナルツアー・強要を入れない「3無（ノーショッピング・ノーオプション・ノー強要）」を掲げる。",
+    "航空は海南航空の直行便。仁川を午後9時20分に出るHU450便が翌日午前1時に海口美蘭空港に着き、帰りは海口を午後3時30分に出るHU449便が午後8時15分に仁川に着く。往復航空券と諸税、燃油サーチャージがすべて含まれる。",
+    "ホテルは海口市内の準5つ星「ヒルトン・ハンプトン・バイ・ハイコウ」または同等で、2人1室・2泊、朝食付き。空港ミートサービスとホテル・空港間の送迎（片道約35分）が付き、海外旅行保険も含まれる。",
+    "到着の翌日は終日フリーで、車とガイドは付かない。海口旧市街の鐘楼、騎楼老街、万緑園一帯を歩くコースを案内している。",
+    "含まれないのは、全日程の昼食・夕食、車・観光・ガイド、飲み物や酒類などの個人的費用、チップ。パスポートは帰国日から6か月以上の残存期間が必要だ。3日間を通じてショッピング店に立ち寄らず、オプショナルツアーや強引な販売もない。",
+    "実用情報：商品コードはMTA-OB-HAK23E。海口エアテルの詳細と予約は mantomankorea.com の中国タブで、電話相談はメンバースツアー代表電話 070-7547-5947 で受け付ける。海南を含む中国各地の日程は World Pass で確認できる。"
+   ],
+   "zh": [
+    "MEMBERS Tour推出中国海南省海口2晚3天机+酒产品“MTA-OB-HAK23E”。每人59.9万韩元起，2027年3月1、6、13、20、27日共五个出发日，2人起订。产品主打不设购物、自费和强迫消费的“三无（无购物·无自费·无强迫）”。",
+    "航班为海南航空直飞。HU450航班晚9时20分从仁川起飞，次日凌晨1时抵达海口美兰机场；回程HU449航班下午3时30分从海口起飞，晚8时15分抵达仁川。含往返机票及各项税费、燃油附加费。",
+    "酒店为海口市区准五星“海口希尔顿欢朋”或同级，2人1间住2晚，含早餐。含机场接机服务和酒店—机场接送（单程约35分钟），并含海外旅行保险。",
+    "抵达次日全天自由活动，不提供车辆和导游。推荐线路为海口老城的钟楼、骑楼老街和万绿园一带。",
+    "不含全程午餐和晚餐、车辆·观光·导游、饮料酒水等个人消费以及小费。护照有效期须超过回国日6个月以上。三天行程不进购物店，没有自费项目和强迫消费。",
+    "实用信息：产品代码为MTA-OB-HAK23E。海口机+酒详情与预订见 mantomankorea.com 中国标签，电话咨询请拨 MEMBERS Tour 070-7547-5947。包括海南在内的中国各地行程见 World Pass。"
+   ]
+  },
+  "pass": {
+   "city": {
+    "ko": "중국 하이난 하이커우",
+    "en": "Haikou, Hainan, China",
+    "ja": "中国・海南・海口",
+    "zh": "中国海南海口"
+   },
+   "note": {
+    "ko": "해구 에어텔(2박 3일, 599,000원~)과 하이난 여행 일정은 Korea Pass의 중국 탭에서 확인하세요.",
+    "en": "Find the Haikou air-tel (2 nights, from KRW 599,000) and Hainan itineraries on the China tab of Korea Pass.",
+    "ja": "海口エアテル（2泊3日・59.9万ウォン～）と海南の日程は Korea Pass の中国タブで。",
+    "zh": "海口机+酒（2晚3天，59.9万韩元起）及海南行程请在 Korea Pass 中国标签查看。"
+   }
+  }
+ },
+ {
+  "id": "wuyishan-charter-wys4-2027",
+  "cat": "global",
+  "featured": "top",
+  "date": "2026-12-24T09:10:00+09:00",
+  "read": 6,
+  "byline": {
+   "ko": "취재·글 히든로컬타임즈 중국 취재팀 / 사진 자료사진",
+   "en": "Reporting by the Hidden Local Times China desk / Photos: file",
+   "ja": "取材・文 ヒドゥンローカルタイムズ中国取材班／写真＝資料",
+   "zh": "采访·文 隐藏本地时报中国采访组／照片＝资料"
+  },
+  "place": {
+   "ko": "중국 푸젠 무이산·장시 상요",
+   "en": "Wuyishan, Fujian & Shangrao, Jiangxi",
+   "ja": "中国・福建 武夷山・江西 上饒",
+   "zh": "中国福建武夷山·江西上饶"
+  },
+  "title": {
+   "ko": "무이산 직항 전세기 889,000원~ — 상요·영산(링산) 3박 4일, 인천서 1시간 50분",
+   "en": "Wuyishan charter from KRW 889,000 — Shangrao and Lingshan, four days, 1 hour 50 minutes from Incheon",
+   "ja": "武夷山直行チャーター88.9万ウォン～——上饒・霊山（リンシャン）3泊4日、仁川から1時間50分",
+   "zh": "武夷山直航包机88.9万韩元起——上饶·灵山4天3晚，仁川出发仅1小时50分"
+  },
+  "dek": {
+   "ko": "멤버스투어가 산동항공 직항 전세기로 다녀오는 ‘무이산 직항·상요·영산(링산) 3박 4일’(MTA-OB-WYS4)을 1인 889,000원에 내놨다. 인천에서 1시간 50분이면 닿는 무이산 풍경구의 천유봉과 대홍포, 장예모 감독의 ‘인상 대홍포쇼’, 영산의 8.5km 공중 원형 데크와 1,236m 산체 에스컬레이터, 전신 마사지 90분이 포함된다. 노쇼핑·노옵션이며 기사·가이드 팁은 전액 포함이다.",
+   "en": "MEMBERS Tour is offering a four-day Wuyishan, Shangrao and Lingshan charter package (MTA-OB-WYS4) with Shandong Airlines, at KRW 889,000 per person. Wuyishan is 1 hour 50 minutes from Incheon: the trip covers Tianyou Peak and the Dahongpao cliffs, Zhang Yimou’s Impression Dahongpao show, Lingshan’s 8.5 km circular sky deck and 1,236 m mountain escalator, and a 90-minute full-body massage. No shopping, no optional tours, with driver and guide tips fully included.",
+   "ja": "メンバースツアーは、山東航空の直行チャーターで巡る「武夷山直行・上饒・霊山（リンシャン）3泊4日」（MTA-OB-WYS4）を1人88万9000ウォンで販売する。仁川から1時間50分の武夷山風景区内の天游峰と大紅袍、張芸謀監督の「印象大紅袍」ショー、霊山の8.5km空中円形デッキと1,236mの山体エスカレーター、90分の全身マッサージが含まれる。ショッピングなし・オプションなしで、運転手・ガイドのチップは全額込み。",
+   "zh": "MEMBERS Tour推出山东航空直飞包机“武夷山直航·上饶·灵山4天3晚”（MTA-OB-WYS4），每人88.9万韩元。从仁川1小时50分即达的武夷山景区天游峰、大红袍，张艺谋导演的《印象大红袍》演出，灵山8.5公里空中环形栈道与1236米山体扶梯，以及90分钟全身按摩均含在内。无购物、无自费，司机导游小费全含。"
+  },
+  "img": {
+   "src": "assets/img/wuyishan.jpg",
+   "cap": {
+    "ko": "무이산 풍경구의 구곡계 계곡과 봉우리. 무이산은 유네스코 세계복합유산으로, 구곡계 대나무 뗏목과 천유봉이 대표 코스다. (자료사진)",
+    "en": "The Nine-Bend River valley and peaks of the Wuyi Mountain scenic area. Wuyi Mountain is a UNESCO mixed World Heritage site; the Nine-Bend River bamboo raft and Tianyou Peak are its signature stops. (File photo)",
+    "ja": "武夷山風景区の九曲渓と峰々。武夷山はユネスコ世界複合遺産で、九曲渓の竹筏と天游峰が代表コース。（資料写真）",
+    "zh": "武夷山景区的九曲溪与群峰。武夷山是联合国教科文组织世界文化与自然双遗产，九曲溪竹筏和天游峰是代表线路。（资料照片）"
+   }
+  },
+  "inline": {
+   "src": "assets/img/wuyishan_jiuqu.jpg",
+   "cap": {
+    "ko": "무이산 구곡계의 기암 절벽과 나룻배. 4일차에는 구곡계 대나무 뗏목을 타고 계곡을 내려온다. (자료사진)",
+    "en": "Cliffs and boats on the Nine-Bend River in Wuyishan. On day four the group rides a bamboo raft down the river. (File photo)",
+    "ja": "武夷山・九曲渓の奇岩と小舟。4日目に九曲渓の竹筏で川を下る。（資料写真）",
+    "zh": "武夷山九曲溪的崖壁与小船。第四天乘竹筏顺九曲溪而下。（资料照片）"
+   }
+  },
+  "body": {
+   "ko": [
+    "멤버스투어가 산동항공 직항 전세기로 다녀오는 ‘무이산 직항·상요·영산(링산) 3박 4일’(MTA-OB-WYS4)을 선보였다. 1인 판매가는 889,000원이며, 3박을 1인 1실로 쓰면 120,000원이 더해진다. 항공 시각은 인천 출발 12시 25분(SC7686), 무이산 출발 15시 15분(SC7685)으로, 인천에서 무이산까지 1시간 50분이면 닿는다.",
+    "첫날은 무이산에 내려 곧바로 영산(링산)으로 이동한다. 케이블카와 아시아 최장 산체 에스컬레이터(1,236m·88층)를 타고 천공지경과 신수영빈 등 전망대를 오른다. 저녁에는 숯불모듬구이를 먹고 무이산 풍경구 인근의 란우국제호텔(준5성)에 묵는다.",
+    "둘째 날은 무이산 풍경구를 제대로 걷는다. 오전에 천유봉에 올라 구곡계를 내려다보고, 오후에는 대홍포 풍경구의 차밭 절벽과 계곡을 거쳐 송대옛거리와 무이궁을 찾는다. 저녁에는 장예모 감독의 ‘인상 대홍포쇼’를 70분간 관람한 뒤 상요 힐튼호텔(5성)로 이동한다.",
+    "셋째 날은 상요의 지게노가(4A)와 수향 풍경을 둘러보고, 점심으로 버섯닭탕요리를 먹는다. 오후에는 영산의 8.5km 공중 원형 데크와 고공잔도를 걷고, 전신 마사지 90분으로 피로를 푼다. 숙소는 다시 무이산 란우국제호텔이다.",
+    "마지막 날은 수렴동 폭포를 본 뒤 구곡계 대나무 뗏목으로 계곡을 내려온다. 오후 3시 15분 비행기로 무이산을 떠나 오후 7시 5분 인천에 도착한다. 왕복 항공과 5성·준5성 3박, 전용차량, 한국어 가이드, 입장료, 특식, 쇼와 마사지, 1억 원 여행자보험이 포함되며, 노쇼핑·노옵션에 기사·가이드 팁도 전액 포함된다.",
+    "실용 정보: 무이산 전세기는 출발일이 한정돼 있어 좌석이 예약 순으로 마감된다. 상품 코드는 MTA-OB-WYS4다. 상세 일정과 예약은 mantomankorea.com의 중국 탭에서, 전화 상담은 멤버스투어 대표전화 070-7547-5947로 하면 된다. 중국 현지 일정은 World Pass에서 확인할 수 있다."
+   ],
+   "en": [
+    "MEMBERS Tour has introduced MTA-OB-WYS4, a four-day trip to Wuyishan and Shangrao with a direct Shandong Airlines charter. The price is KRW 889,000 per person, plus KRW 120,000 for single use of a room for the three nights. Flights leave Incheon at 12:25 (SC7686) and Wuyishan at 15:15 (SC7685) — 1 hour 50 minutes from Incheon to Wuyishan.",
+    "On day one the group lands in Wuyishan and drives straight to Lingshan. A cable car and Asia’s longest mountain escalator (1,236 m, 88 storeys) carry visitors up to viewpoints including Tiankong Zhijing and Xinshui Yingbin. Dinner is a charcoal grill platter, and the night is spent at the Lanwu International Hotel (near 5-star) by the Wuyishan scenic area.",
+    "Day two is spent walking the Wuyishan scenic area. In the morning the group climbs Tianyou Peak for views over the Nine-Bend River; in the afternoon it follows the tea cliffs and valley of the Dahongpao area to the Song-dynasty old street and Wuyi Palace. After dinner comes Zhang Yimou’s Impression Dahongpao show (70 minutes), then the Hilton Shangrao (5-star).",
+    "On day three the group tours Jigenoaga old street (4A) and the canal quarter in Shangrao, with mushroom chicken soup for lunch. In the afternoon it walks Lingshan’s 8.5 km circular sky deck and cliff walkways, then unwinds with a 90-minute full-body massage. The night returns to the Lanwu International Hotel.",
+    "On the last day the group visits Shuilandong waterfall, then rides a bamboo raft down the Nine-Bend River. The 15:15 flight leaves Wuyishan and reaches Incheon at 19:05. Return flights, three nights in 5-star and near-5-star hotels, private vehicle, Korean-speaking guide, admission, special meals, the show and massage, and KRW 100 million travel insurance are included, with no shopping, no optional tours and all driver and guide tips covered.",
+    "Practical notes: charter seats are limited to set departure dates and close in booking order. The product code is MTA-OB-WYS4. Full details and booking are on the China tab of mantomankorea.com; telephone enquiries go to MEMBERS Tour on 070-7547-5947. Itineraries in China are on World Pass."
+   ],
+   "ja": [
+    "メンバースツアーは、山東航空の直行チャーターで巡る「武夷山直行・上饒・霊山（リンシャン）3泊4日」（MTA-OB-WYS4）を発表した。1人88万9000ウォンで、3泊を1人1室で使う場合は12万ウォンが加わる。フライトは仁川発12時25分（SC7686）、武夷山発15時15分（SC7685）で、仁川から武夷山まで1時間50分だ。",
+    "初日は武夷山に着いてすぐ霊山へ向かう。ケーブルカーとアジア最長の山体エスカレーター（1,236m・88階）で天空之境や神水迎賓などの展望台へ上がる。夕食は炭火焼きの盛り合わせ、宿は武夷山風景区近くの蘭烏国際ホテル（準5つ星）。",
+    "2日目は武夷山風景区を歩く。午前は天游峰に登って九曲渓を見下ろし、午後は大紅袍景区の茶畑の崖と渓谷を通って宋代の古い街と武夷宮を訪ねる。夕食後は張芸謀監督の「印象大紅袍」ショーを70分観賞し、上饒ヒルトンホテル（5つ星）へ移動する。",
+    "3日目は上饒の地渓老街（4A）と水郷の風景を巡り、昼食はきのこ鍋の鶏スープ料理。午後は霊山の8.5km空中円形デッキと高空桟道を歩き、90分の全身マッサージで疲れを取る。宿は再び武夷山の蘭烏国際ホテル。",
+    "最終日は水簾洞の滝を見たあと、九曲渓の竹筏で川を下る。午後3時15分の便で武夷山を発ち、午後7時5分に仁川に着く。往復航空券、5つ星・準5つ星3泊、専用車、韓国語ガイド、入場料、特食、ショーとマッサージ、1億ウォンの旅行保険が含まれ、ショッピングなし・オプションなし、運転手・ガイドのチップも全額込みだ。",
+    "実用情報：チャーター便のため出発日は限定され、座席は予約順に埋まる。商品コードはMTA-OB-WYS4。詳細と予約は mantomankorea.com の中国タブで、電話相談はメンバースツアー代表電話 070-7547-5947 で受け付ける。中国現地の日程は World Pass で確認できる。"
+   ],
+   "zh": [
+    "MEMBERS Tour推出山东航空直飞包机“武夷山直航·上饶·灵山4天3晚”（MTA-OB-WYS4）。每人88.9万韩元，三晚单人独住需加12万韩元。航班为仁川中午12时25分起飞（SC7686）、武夷山下午3时15分起飞（SC7685），仁川至武夷山仅1小时50分。",
+    "第一天抵达武夷山后直接前往灵山。乘缆车和亚洲最长的山体扶梯（1236米、88层）登上天空之境、神水迎宾等观景台。晚餐为炭火烤肉拼盘，住宿武夷山景区附近的兰乌国际酒店（准五星）。",
+    "第二天游览武夷山景区。上午登天游峰俯瞰九曲溪，下午经大红袍景区的茶崖与溪谷，探访宋代古街和武夷宫。晚餐后观看张艺谋导演的《印象大红袍》演出70分钟，随后入住上饶希尔顿酒店（五星）。",
+    "第三天游览上饶地溪老街（4A）与水乡风光，午餐为蘑菇炖鸡汤。下午漫步灵山8.5公里空中环形栈道与高空栈道，再以90分钟全身按摩消除疲劳。当晚返回武夷山兰乌国际酒店。",
+    "最后一天观水帘洞瀑布后，乘竹筏顺九曲溪而下。下午3时15分从武夷山起飞，晚7时5分抵达仁川。含往返机票、五星及准五星酒店3晚、专车、韩语导游、门票、特色餐、演出与按摩，以及1亿韩元旅行保险；无购物、无自费，司机导游小费全含。",
+    "实用信息：包机航班出发日期有限，座位按预订顺序售完。产品代码为MTA-OB-WYS4。详情与预订见 mantomankorea.com 中国标签，电话咨询请拨 MEMBERS Tour 070-7547-5947。中国当地行程见 World Pass。"
+   ]
+  },
+  "pass": {
+   "city": {
+    "ko": "중국 푸젠 무이산·장시 상요",
+    "en": "Wuyishan, Fujian & Shangrao, Jiangxi",
+    "ja": "中国・福建 武夷山・江西 上饒",
+    "zh": "中国福建武夷山·江西上饶"
+   },
+   "note": {
+    "ko": "무이산 전세기(3박 4일, 889,000원~)와 상요·영산 일정은 Korea Pass의 중국 탭에서 확인하세요.",
+    "en": "Find the Wuyishan charter (four days, from KRW 889,000) and Shangrao–Lingshan itinerary on the China tab of Korea Pass.",
+    "ja": "武夷山チャーター（3泊4日・88.9万ウォン～）と上饒・霊山の日程は Korea Pass の中国タブで。",
+    "zh": "武夷山包机（4天3晚，88.9万韩元起）及上饶·灵山行程请在 Korea Pass 中国标签查看。"
+   }
+  }
+ },
+ {
+  "id": "guizhou-xiaoqikong-miao-2027",
+  "cat": "global",
+  "featured": "top",
+  "date": "2026-12-24T09:00:00+09:00",
+  "read": 7,
+  "byline": {
+   "ko": "취재·글 히든로컬타임즈 중국 취재팀 / 사진 자료사진",
+   "en": "Reporting by the Hidden Local Times China desk / Photos: file",
+   "ja": "取材・文 ヒドゥンローカルタイムズ中国取材班／写真＝資料",
+   "zh": "采访·文 隐藏本地时报中国采访组／照片＝资料"
+  },
+  "place": {
+   "ko": "중국 구이저우 리보·서강천호묘채",
+   "en": "Libo & Xijiang, Guizhou, China",
+   "ja": "中国・貴州 リボ・西江千戸苗寨",
+   "zh": "中国贵州荔波·西江千户苗寨"
+  },
+  "title": {
+   "ko": "구이저우 9H 직항 — 리보 소칠공·서강천호묘채·구이양 카페, 4박 5일·3박 4일",
+   "en": "Guizhou on a 9H nonstop — Libo Xiaoqikong, Xijiang Miao village and Guiyang cafés, five or four days",
+   "ja": "貴州へ9H直行便——リボ小七孔・西江千戸苗寨・貴陽カフェ、4泊5日・3泊4日",
+   "zh": "贵州9H直航——荔波小七孔·西江千户苗寨·贵阳咖啡馆，5天4晚·4天3晚"
+  },
+  "dek": {
+   "ko": "멤버스투어가 9H 직항편으로 다녀오는 구이저우 상품 두 가지(4박 5일 MTA-OB-GZ5D·3박 4일 MTA-OB-GZ4D)를 준비했다. 인천을 밤 10시 15분에 떠나 구이양에 새벽 1시 40분에 닿고, 고속철로 리보에 내려 세계자연유산 소칠공의 68단 폭포와 칠공교를 걷는다. 서강천호묘채에서는 환장과 야경, 천호묘연을, 구이양에서는 숲속 카페와 마사지를 즐긴다. 출발일과 요금은 상담으로 정한다.",
+   "en": "MEMBERS Tour has prepared two Guizhou packages with 9H nonstop flights — five days (MTA-OB-GZ5D) and four days (MTA-OB-GZ4D). The flight leaves Incheon at 22:15 and lands in Guiyang at 01:40; a high-speed train then drops the group in Libo for the 68-step waterfall and Seven-Arch Bridge of Xiaoqikong, a World Natural Heritage site. Xijiang Miao village brings costume photos, night views and a Miao banquet, and Guiyang a forest café and massage. Dates and fares are set by consultation.",
+   "ja": "メンバースツアーは、9Hの直行便で巡る貴州の2プラン（4泊5日 MTA-OB-GZ5D・3泊4日 MTA-OB-GZ4D）を用意した。仁川を午後10時15分に出て貴陽に午前1時40分に着き、高速鉄道でリボへ。世界自然遺産・小七孔の68段の滝と小七孔橋を歩く。西江千戸苗寨では民族衣装と夜景、長卓宴を、貴陽では森のカフェとマッサージを楽しむ。出発日と料金は相談で決める。",
+   "zh": "MEMBERS Tour准备了两款9H直航贵州产品（5天4晚 MTA-OB-GZ5D、4天3晚 MTA-OB-GZ4D）。航班晚10时15分从仁川起飞，凌晨1时40分抵达贵阳；再乘高铁前往荔波，漫步世界自然遗产小七孔的68级瀑布和小七孔桥。在西江千户苗寨换装拍照、赏夜景、品长桌宴，在贵阳打卡林中咖啡馆并享受按摩。出发日期与价格以咨询为准。"
+  },
+  "img": {
+   "src": "assets/img/guizhou.jpg",
+   "cap": {
+    "ko": "구이저우성 레이산현의 서강천호묘채. 1,000여 가구가 겹겹이 이어지는 묘족 마을로, 일정의 하이라이트인 환장 촬영과 야경이 이곳에서 이뤄진다. (자료사진)",
+    "en": "Xijiang Qianhu Miao Village in Leishan county, Guizhou — more than a thousand households stacked on the hillside, where the itinerary’s costume photos and night views take place. (File photo)",
+    "ja": "貴州省雷山県の西江千戸苗寨。1,000世帯余りが重なるミャオ族の村で、衣装撮影と夜景はここで行う。（資料写真）",
+    "zh": "贵州省雷山县西江千户苗寨。千余户苗族民居依山层叠，是行程中换装拍照和赏夜景的地方。（资料照片）"
+   }
+  },
+  "inline": {
+   "src": "assets/img/guizhou_xiaoqikong.jpg",
+   "cap": {
+    "ko": "리보 소칠공의 칠공교(小七孔桥). 청록빛 물 위로 7개의 아치가 놓여 세계자연유산 소칠공 풍경구의 상징이 됐다. (자료사진)",
+    "en": "The Seven-Arch Bridge (Xiaoqikong Bridge) in Libo over turquoise water — the emblem of the Xiaoqikong scenic area, a World Natural Heritage site. (File photo)",
+    "ja": "リボ小七孔の小七孔橋。エメラルド色の水面に7つのアーチが連なり、世界自然遺産・小七孔風景区の象徴となっている。（資料写真）",
+    "zh": "荔波小七孔的小七孔桥。七孔石桥横卧碧水之上，是世界自然遗产小七孔景区的标志。（资料照片）"
+   }
+  },
+  "body": {
+   "ko": [
+    "멤버스투어가 중국 구이저우성으로 떠나는 9H 직항 상품 두 가지를 내놨다. 4박 5일 ‘MTA-OB-GZ5D’와 3박 4일 ‘MTA-OB-GZ4D’로, 핵심 코스는 같고 일정을 하루 압축한 것이 3박 4일이다. 인천국제공항 제1터미널을 밤 10시 15분에 출발한 9H8382편이 다음 날 새벽 1시 40분 구이양 룽둥바오 공항에 도착하고, 귀국은 오후 4시 40분 9H8381편으로 인천에 오후 9시 15분 닿는다. 출발일과 요금은 상품 상세와 맞춤 상담으로 정한다.",
+    "4박 5일 일정은 구이양의 옛 골목 카페에서 시작한다. 첫날 새벽 도착해 호텔에서 쉬고, 2일차 오전 아윈둬창에서 세계 챔피언 바리스타의 핸드드립 커피를 마신 뒤 고속철로 리보에 내려간다. 세계자연유산이자 5A급 풍경구인 소칠공에서는 68단 폭포와 칠공교, 라야폭포, 수상림을 걷는다.",
+    "이어서 묘족의 마을 야오산 고채에서 환영식을 받고 야오왕연을 먹는다. 3일차에는 서강천호묘채로 옮겨 1,000여 가구가 겹겹이 이어지는 묘족 마을에서 환장을 하고 야경을 찍는다. 저녁에는 긴 상에 요리를 차리는 천호묘연을 먹고 전망대에서 마을의 불빛을 내려다본다.",
+    "4일차에는 하사고진과 천하담을 돈다. 천하담에서는 1,400m 길이의 수용동 보트와 은하궁, 와룡 폭포를 본 뒤 구이양으로 돌아가 마사지와 강양으로 피로를 푼다. 5일차에는 11층 프랑스식 궁전 외관으로 알려진 화과원 백궁과 숲속 4층 카페 수설커피, 은공예와 묘수, 차 시음을 할 수 있는 다채귀주성에 들른 뒤 공항으로 향한다.",
+    "왕복 항공료와 유류할증료·공항세, 5성 호텔 4박(2인 1실·조식 포함), 구이양~리보 고속철 지정석, 전일정 전용차량과 한국어 가이드, 일정표에 적힌 식사(야오왕연·천호묘연 포함), 관광지 입장료, 매일 커피 1잔, 마사지·강양 1회, 여행자보험이 포함된다. 개인 경비와 음료·주류, 기사·가이드 팁, 1인 1실 사용 시 싱글차지, 일정 외 선택 관광은 별도다.",
+    "3박 4일 ‘MTA-OB-GZ4D’는 같은 핵심 코스를 사흘 밤으로 압축했다. 첫날 새벽에 도착해 호텔에서 쉬고, 2일차에 챔피언 커피와 고속철로 리보 소칠공, 야오산 고채를 보고, 3일차에 서강천호묘채의 환장과 야경, 천호묘연을 즐긴다. 마지막 날 구이양으로 돌아와 수설커피와 다채귀주성에 들른 뒤 오후 4시 40분 편으로 돌아온다.",
+    "실용 정보: 구이저우 상품은 9H 직항편을 이용하며, 비자 발급 비용은 필요할 때 별도다. 출발일과 요금, 인원에 따른 조건은 상품 상세와 맞춤 상담으로 확인할 수 있다. 문의는 멤버스투어 대표전화 070-7547-5947 또는 mantomankorea.com이고, 중국 현지 일정은 World Pass에서 볼 수 있다."
+   ],
+   "en": [
+    "MEMBERS Tour has released two Guizhou packages using 9H nonstop flights: five days (MTA-OB-GZ5D) and four days (MTA-OB-GZ4D). The core route is the same, with the four-day version compressing it by one day. Flight 9H8382 leaves Incheon International Airport Terminal 1 at 22:15 and lands at Guiyang Longdongbao Airport at 01:40 the next day; the return 9H8381 departs at 16:40 and reaches Incheon at 21:15. Departure dates and fares are set by detailed product information and consultation.",
+    "The five-day trip starts in an old-town café in Guiyang. After an early-morning arrival and rest at the hotel, day two begins with hand-drip coffee from a world-champion barista at A Yunduo Cang, then a high-speed train down to Libo. Xiaoqikong — a World Natural Heritage site and a 5A scenic area — brings the 68-step waterfall, the Seven-Arch Bridge, Laya waterfall and the water forest.",
+    "Next comes the Miao village of Yaoshan, with a welcome ceremony and a Yao king’s banquet. On day three the group moves to Xijiang Qianhu Miao Village, where more than a thousand households stack up the hillside, to dress in Miao costume and photograph the night view. Dinner is a Miao long-table banquet, followed by the village lights from the viewing platform.",
+    "Day four takes in Xiasi old town and Tianhetan. At Tianhetan the group sees the 1,400 m water tunnel boat ride, Yinhe Palace and Wolong waterfall, then returns to Guiyang for a massage and foot bath. On day five it stops at Huaguoyuan’s white palace, known for its 11-storey French-château façade, the four-storey forest café Shushuo Coffee, and Duocai Guizhou city for silvercraft, Miao embroidery and tea tasting, before heading to the airport.",
+    "Included are return airfare, fuel surcharges and airport taxes, four nights in 5-star hotels (twin sharing with breakfast), a reserved seat on the Guiyang–Libo high-speed train, a private vehicle and Korean-speaking guide throughout, meals listed in the itinerary (including the Yao king’s banquet and Miao banquet), admission fees, one coffee a day, one massage and foot bath, and travel insurance. Personal expenses, drinks and alcohol, driver and guide tips, a single-room supplement and optional tours outside the itinerary are extra.",
+    "The four-day MTA-OB-GZ4D compresses the same core route into three nights. It arrives before dawn and rests on day one; day two pairs the champion coffee with the train to Libo for Xiaoqikong and Yaoshan; day three covers Xijiang’s costume photos, night views and Miao banquet; and the last day returns to Guiyang for Shushuo Coffee and Duocai Guizhou before the 16:40 flight.",
+    "Practical notes: the Guizhou packages use 9H nonstop flights, and visa fees are extra where a visa is required. Departure dates, fares and conditions by group size are confirmed through the product details and consultation. Enquiries: MEMBERS Tour on 070-7547-5947 or mantomankorea.com; itineraries in China are on World Pass."
+   ],
+   "ja": [
+    "メンバースツアーは、9Hの直行便を使う貴州の2プランを発表した。4泊5日の「MTA-OB-GZ5D」と3泊4日の「MTA-OB-GZ4D」で、中心のコースは同じ、3泊4日はそれを1日分圧縮したものだ。仁川国際空港第1ターミナルを午後10時15分に出る9H8382便が翌日午前1時40分に貴陽龍洞堡空港に着き、帰りは午後4時40分の9H8381便で午後9時15分に仁川へ戻る。出発日と料金は商品詳細と相談で決める。",
+    "4泊5日は貴陽の旧市街のカフェから始まる。早朝に着いてホテルで休み、2日目の午前は阿雲朶倉で世界チャンピオンのバリスタのハンドドリップを飲み、高速鉄道でリボへ下る。世界自然遺産・5A級の小七孔では、68段の滝と小七孔橋、拉雅瀑布、水上森林を歩く。",
+    "続いてミャオ族の村・瑶山古寨で歓迎式を受け、瑶王宴を食べる。3日目は西江千戸苗寨へ移り、1,000世帯余りが重なる村で民族衣装を着て夜景を撮る。夕食は長いテーブルに料理を並べる長卓宴で、展望台から村の灯りを見下ろす。",
+    "4日目は下司古鎮と天和潭を巡る。天和潭では1,400mの水溶洞ボートと銀河宮、臥竜瀑布を見たあと貴陽に戻り、マッサージと足浴で疲れを取る。5日目は11階建てのフランス風宮殿のような外観で知られる花果園白宮、森の中の4階建てカフェ「樹説咖啡」、銀細工・ミャオ刺繍・茶の試飲ができる多彩貴州城に立ち寄ってから空港へ向かう。",
+    "往復航空券と燃油サーチャージ・空港税、5つ星ホテル4泊（2人1室・朝食付き）、貴陽～リボ高速鉄道指定席、終日の専用車と韓国語ガイド、日程表の食事（瑶王宴・長卓宴を含む）、入場料、毎日1杯のコーヒー、マッサージ・足浴1回、旅行保険が含まれる。個人費用、飲み物・酒類、運転手・ガイドのチップ、1人1室使用時の追加料金、日程外のオプショナルツアーは別料金。",
+    "3泊4日の「MTA-OB-GZ4D」は同じ中心コースを3泊に圧縮した。初日は早朝着でホテル休憩、2日目にチャンピオンコーヒーと高速鉄道でリボ小七孔・瑶山古寨、3日目に西江千戸苗寨の衣装と夜景・長卓宴、最終日は貴陽に戻って樹説咖啡と多彩貴州城を見て午後4時40分の便で帰る。",
+    "実用情報：貴州プランは9Hの直行便を利用し、ビザ発給費用は必要な場合別途。出発日・料金・人数別の条件は商品詳細と相談で確認できる。問い合わせはメンバースツアー代表電話 070-7547-5947 または mantomankorea.com、中国現地の日程は World Pass で見られる。"
+   ],
+   "zh": [
+    "MEMBERS Tour推出两款搭乘9H直飞航班的贵州产品：5天4晚“MTA-OB-GZ5D”和4天3晚“MTA-OB-GZ4D”。核心线路相同，4天3晚为压缩一日的版本。9H8382航班晚10时15分从仁川国际机场1号航站楼起飞，次日凌晨1时40分抵达贵阳龙洞堡机场；回程9H8381航班下午4时40分起飞，晚9时15分抵达仁川。出发日期与价格以产品详情和咨询为准。",
+    "5天4晚从贵阳老城的一家咖啡馆开始。凌晨抵达后在酒店休息，第二天上午在阿云朵仓品尝世界冠军咖啡师的手冲咖啡，再乘高铁前往荔波。世界自然遗产、5A级景区小七孔有68级跌水瀑布、小七孔桥、拉雅瀑布和水上森林。",
+    "接着在瑶山古寨接受欢迎仪式、品尝瑶王宴。第三天转往西江千户苗寨——千余户苗族民居依山层叠，换装拍照、赏夜景。晚餐为长桌宴，再到观景台俯瞰万家灯火。",
+    "第四天游览下司古镇和天河潭。在天河潭坐1400米水溶洞游船，看银河宫和卧龙瀑布，然后回到贵阳做按摩和足浴。第五天打卡以11层法式宫殿外观闻名的花果园白宫、林中的四层咖啡馆“树说咖啡”，以及可看银饰、苗绣和品茶的多彩贵州城，随后前往机场。",
+    "含往返机票、燃油附加费和机场税，五星酒店4晚（2人1间，含早餐），贵阳—荔波高铁指定座，全程专车与韩语导游，行程表所列餐食（含瑶王宴、长桌宴），景点门票，每日1杯咖啡，按摩·足浴1次，以及旅行保险。个人消费、饮料酒水、司机导游小费、单人入住差价及行程外自费项目另计。",
+    "4天3晚“MTA-OB-GZ4D”将同一核心线路压缩为三晚：首日凌晨抵达、酒店休息；第二天冠军咖啡加高铁去荔波小七孔和瑶山古寨；第三天西江千户苗寨换装、夜景和长桌宴；最后一天回贵阳打卡树说咖啡与多彩贵州城，乘下午4时40分航班返程。",
+    "实用信息：贵州产品使用9H直飞航班，如需办理签证，签证费用另计。出发日期、价格及按人数的条件请见产品详情并咨询。咨询电话：MEMBERS Tour 070-7547-5947，网站 mantomankorea.com；中国当地行程见 World Pass。"
+   ]
+  },
+  "pass": {
+   "city": {
+    "ko": "중국 구이저우 리보·서강천호묘채",
+    "en": "Libo & Xijiang, Guizhou, China",
+    "ja": "中国・貴州 リボ・西江千戸苗寨",
+    "zh": "中国贵州荔波·西江千户苗寨"
+   },
+   "note": {
+    "ko": "구이저우 9H 직항(4박 5일·3박 4일) 일정과 맞춤 상담은 Korea Pass의 중국 탭에서 확인하세요.",
+    "en": "Find the Guizhou 9H nonstop trips (five days, four days) and custom enquiries on the China tab of Korea Pass.",
+    "ja": "貴州9H直行便（4泊5日・3泊4日）の日程と相談は Korea Pass の中国タブで。",
+    "zh": "贵州9H直航（5天4晚·4天3晚）行程与定制咨询请在 Korea Pass 中国标签查看。"
+   }
+  }
+ },
+ {
   "id": "regional-airports-inbound-374",
   "cat": "industry",
   "featured": "hero",

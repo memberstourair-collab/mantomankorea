@@ -107,10 +107,10 @@
     tickerTag: { ko: '현장', en: 'FIELD', ja: '現場', zh: '现场' },
     tickerNew: { ko: '오늘', en: 'TODAY', ja: '今日', zh: '今日' },
     tickerText: {
-      ko: '지방공항 외국인 입국 37.4% 급증 … 대한항공 인천~히로시마·에어로케이 청주~고베 취항, 주문진 도깨비 불꽃축제 첫선',
-      en: 'Foreign arrivals via regional airports up 37.4% … Korean Air Incheon–Hiroshima, Aero K Cheongju–Kobe launch; Jumunjin Dokkaebi fireworks debut',
-      ja: '地方空港の外国人入国37.4%増 … 大韓航空仁川～広島・エアロK清州～神戸が就航、注文津トッケビ花火祭り初登場',
-      zh: '地方机场外国旅客增长37.4%……大韩航空仁川—广岛、Aero K清州—神户开航，注文津鬼怪烟花节首秀'
+      ko: '멤버스투어 준비 · 말레이시아 정부 지원으로 떠나는 쿠칭 팸투어 — 2027년 2월 22~26일 3박 5일 … 해구 에어텔 599,000원~ · 무이산 전세기 889,000원~ · 구이저우 9H 직항',
+      en: 'MEMBERS Tour readies a Kuching FAM tour backed by Malaysia’s government — 22–26 February 2027, five days … Haikou air-tel from KRW 599,000 · Wuyishan charter from KRW 889,000 · Guizhou on 9H nonstop',
+      ja: 'メンバースツアーが準備するマレーシア政府支援のクチン・ファムツアー——2027年2月22～26日、3泊5日 … 海口エアテル59.9万ウォン～・武夷山チャーター88.9万ウォン～・貴州9H直行',
+      zh: 'MEMBERS Tour筹备马来西亚政府支持的古晋考察团——2027年2月22日至26日，5天3晚……海口机+酒59.9万韩元起、武夷山包机88.9万韩元起、贵州9H直航'
     }
   };
 

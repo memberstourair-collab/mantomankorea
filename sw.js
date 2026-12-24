@@ -6,7 +6,7 @@
   https://mantomankorea.com/rights.html
 */
 /* 맨투맨코리아 PWA 서비스워커 — 셸은 캐시, HTML은 네트워크 우선 */
-var CACHE = 'mantoman-v129';   /* 2026-12-24 v129 — ✈️ 항공 좌석 블록 36종(항공사별 시리즈 · 항공사 필터 · 15개 국어) + 📰 히든로컬타임즈 「← 뒤로」 */
+var CACHE = 'mantoman-v130';   /* 2026-12-24 v130 — 📰 히든로컬타임즈 쿠칭 팸투어 특집 4박 6일 · 골프 3회(54홀) 갱신(ko/en/ja/zh) · 속보 티커 */
 var SHELL = [
   './', './index.html', './zh.html', './lock-gate.js', './manifest.json',
   './images/logo-mark.png', './images/mantoman-logo.png', './images/logo-mark-96.png',

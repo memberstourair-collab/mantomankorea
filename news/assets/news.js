@@ -109,10 +109,10 @@
     tickerTag: { ko: '현장', en: 'FIELD', ja: '現場', zh: '现场' },
     tickerNew: { ko: '오늘', en: 'TODAY', ja: '今日', zh: '今日' },
     tickerText: {
-      ko: '멤버스투어 준비 · 말레이시아 정부 지원으로 떠나는 쿠칭 팸투어 — 2027년 2월 22~26일 3박 5일 … 해구 에어텔 599,000원~ · 무이산 전세기 889,000원~ · 구이저우 9H 직항',
-      en: 'MEMBERS Tour readies a Kuching FAM tour backed by Malaysia’s government — 22–26 February 2027, five days … Haikou air-tel from KRW 599,000 · Wuyishan charter from KRW 889,000 · Guizhou on 9H nonstop',
-      ja: 'メンバースツアーが準備するマレーシア政府支援のクチン・ファムツアー——2027年2月22～26日、3泊5日 … 海口エアテル59.9万ウォン～・武夷山チャーター88.9万ウォン～・貴州9H直行',
-      zh: 'MEMBERS Tour筹备马来西亚政府支持的古晋考察团——2027年2月22日至26日，5天3晚……海口机+酒59.9万韩元起、武夷山包机88.9万韩元起、贵州9H直航'
+      ko: '멤버스투어 준비 · 말레이시아 정부 지원으로 떠나는 쿠칭 팸투어 — 2027년 2월 22~27일 4박 6일 · 골프 3회 54홀 … 해구 에어텔 599,000원~ · 무이산 전세기 889,000원~ · 구이저우 9H 직항',
+      en: 'MEMBERS Tour readies a Kuching FAM tour backed by Malaysia’s government — 22–27 February 2027, six days, three rounds of golf … Haikou air-tel from KRW 599,000 · Wuyishan charter from KRW 889,000 · Guizhou on 9H nonstop',
+      ja: 'メンバースツアーが準備するマレーシア政府支援のクチン・ファムツアー——2027年2月22～27日、4泊6日・ゴルフ3回（54ホール） … 海口エアテル59.9万ウォン～・武夷山チャーター88.9万ウォン～・貴州9H直行',
+      zh: 'MEMBERS Tour筹备马来西亚政府支持的古晋考察团——2027年2月22日至27日，6天4晚·3场高尔夫（54洞）……海口机+酒59.9万韩元起、武夷山包机88.9万韩元起、贵州9H直航'
     }
   };
 

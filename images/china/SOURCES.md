@@ -146,3 +146,11 @@ Wikimedia Commons에서 내려받아 1200px WebP(품질 78)로 줄였고, 두 �
 | `china/rb01-a.webp` | China Science and Technology Museum (20210403155720).jpg | N509FZ | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:China_Science_and_Technology_Museum_(20210403155720).jpg |
 | `china/rb01-b.webp` | Humanoid Robot.webp | Wikideas1 | CC0 | https://commons.wikimedia.org/wiki/File:Humanoid_Robot.webp |
 | `china/rb01-c.webp` | Ameca Generation 1.jpg | Willy Jackson | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Ameca_Generation_1.jpg |
+
+## 부산 출발 10종 — 청도(qd01) (2026-12-24 추가)
+
+`china/qd01-a.webp` 는 부산 출발 청도 2박3일 상품의 대표 사진입니다. Wikimedia Commons 에서 1200px WebP 로 변환했고 `/credits.html` 에 표기했습니다.
+
+| 파일 | 원본 제목 | 저작자 | 라이선스 | 원본 |
+|---|---|---|---|---|
+| `china/qd01-a.webp` | 青岛栈桥 Ehemalige Landungsbrücke Qingdao.jpg | StefanTsingtauer | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:%E9%9D%92%E5%B2%9B%E6%A0%88%E6%A1%A5_Ehemalige_Landungsbr%C3%BCcke_Qingdao.jpg |

@@ -2737,6 +2737,8 @@ html.mm-sheet-open #mbkFab,html.mm-sheet-open .genie-fab,html.mm-sheet-open .pt-
 <script src="mm-china.js?v=20261224d"></script>
 <!-- ✈️ 항공사별 시리즈 항공 좌석 블록 36종 — 정적 대체 데이터 (2026-12-24) · window.MM_AB36 -->
 <script src="airblock-series.js?v=20261224a"></script>
+<!-- 🛫 부산 출발 10종 (상담 후 확정가) — 정적 대체 데이터 (2026-12-24) · window.MM_PUS10 -->
+<script src="pus-products.js?v=20261224a"></script>
 <script src="mm-inbound.js?v=20261215d"></script>
 <script src="mm-world.js?v=20261215d"></script>
 <script src="grand-tours.js?v=20261218d"></script>
@@ -3261,7 +3263,7 @@ var SEED = [
    meet:[{t:'12:00',ko:'샤를 드골 공항 T2E 도착층',en:'Charles de Gaulle T2E arrivals'}, {t:'15:00',ko:'오페라 지구 호텔 로비',en:'Opéra district hotel lobby'}]}
 ];
 
-var PRODUCTS = SEED.slice().concat(window.MM_MKT || []).concat(window.MM_AF || []).concat(window.MM_CN || []).concat(window.MM_IB || []).concat(window.MM_WD || []).concat(window.MM_GZ || []).concat(window.MM_GRT || []).concat(window.MM_CR || []).concat(window.MM_GF || []).concat(window.MM_PG || []).concat(window.MM_AB36 || []);   /* 전통시장 8종 · 아프리카 15종(2026-12-10) · 장시성 2종(2026-12-12) · 골프 6종·파크골프 데모 10종(2026-12-21) */
+var PRODUCTS = SEED.slice().concat(window.MM_MKT || []).concat(window.MM_AF || []).concat(window.MM_CN || []).concat(window.MM_IB || []).concat(window.MM_WD || []).concat(window.MM_GZ || []).concat(window.MM_GRT || []).concat(window.MM_CR || []).concat(window.MM_GF || []).concat(window.MM_PG || []).concat(window.MM_AB36 || []).concat(window.MM_PUS10 || []);   /* 전통시장 8종 · 아프리카 15종(2026-12-10) · 장시성 2종(2026-12-12) · 골프 6종·파크골프 데모 10종(2026-12-21) */
 /* 2026-12-16 — 국가 × 세부지역 2단계 분류 (mta-taxonomy.js 와 같은 체계)
    1차: 전체 · 국내 · 중국 · 일본 · 동남아 · 유럽 · 미주 · 대양주 · 러시아·중앙아 · 대만·홍콩 · 아프리카 · 골프 · 스키 · 전통시장
    2차: 1차를 고르면 아래 #subChips 에 세부지역 칩이 뜹니다. */
@@ -3815,7 +3817,7 @@ function loadProducts() {
       if (!Array.isArray(rows) || !rows.length) { sbState = 'empty'; return; }
       var byCode = {};
       /* 전통시장 8종은 SEED 가 아니라 window.MM_MKT 에, 아프리카 15종은 window.MM_AF 에, 장시성 2종은 window.MM_CN 에 있으므로 함께 색인한다 */
-      SEED.concat(window.MM_MKT || []).concat(window.MM_AF || []).concat(window.MM_CN || []).concat(window.MM_IB || []).concat(window.MM_WD || []).concat(window.MM_GZ || []).concat(window.MM_GRT || []).concat(window.MM_CR || []).concat(window.MM_GF || []).concat(window.MM_PG || []).concat(window.MM_AB36 || []).forEach(function (p) { byCode[p.code] = p; });
+      SEED.concat(window.MM_MKT || []).concat(window.MM_AF || []).concat(window.MM_CN || []).concat(window.MM_IB || []).concat(window.MM_WD || []).concat(window.MM_GZ || []).concat(window.MM_GRT || []).concat(window.MM_CR || []).concat(window.MM_GF || []).concat(window.MM_PG || []).concat(window.MM_AB36 || []).concat(window.MM_PUS10 || []).forEach(function (p) { byCode[p.code] = p; });
       var out = [], seen = {};
       rows.forEach(function (r) {
         var base = byCode[r.code] || { code: r.code, it: [], inc: [], exc: [] };
@@ -3857,7 +3859,7 @@ function loadProducts() {
         }));
       });
       /* Supabase 에 없는 내장 상품은 뒤에 붙입니다 */
-      SEED.concat(window.MM_MKT || []).concat(window.MM_AF || []).concat(window.MM_CN || []).concat(window.MM_IB || []).concat(window.MM_WD || []).concat(window.MM_GZ || []).concat(window.MM_GRT || []).concat(window.MM_CR || []).concat(window.MM_GF || []).concat(window.MM_PG || []).concat(window.MM_AB36 || []).forEach(function (p) { if (!seen[p.code]) out.push(p); });
+      SEED.concat(window.MM_MKT || []).concat(window.MM_AF || []).concat(window.MM_CN || []).concat(window.MM_IB || []).concat(window.MM_WD || []).concat(window.MM_GZ || []).concat(window.MM_GRT || []).concat(window.MM_CR || []).concat(window.MM_GF || []).concat(window.MM_PG || []).concat(window.MM_AB36 || []).concat(window.MM_PUS10 || []).forEach(function (p) { if (!seen[p.code]) out.push(p); });
       /* 표시 순서는 내장 상품(SEED) 순서를 기준으로 — DB 전용 상품은 뒤로 */
       var ord = {};
       SEED.forEach(function (p, i) { ord[p.code] = i; });
@@ -7257,7 +7259,7 @@ function startRealtime() {
 }
 
 function refreshProducts() {
-  PRODUCTS = SEED.slice().concat(window.MM_MKT || []).concat(window.MM_AF || []).concat(window.MM_CN || []).concat(window.MM_IB || []).concat(window.MM_WD || []).concat(window.MM_GZ || []).concat(window.MM_GRT || []).concat(window.MM_CR || []).concat(window.MM_GF || []).concat(window.MM_PG || []).concat(window.MM_AB36 || []);
+  PRODUCTS = SEED.slice().concat(window.MM_MKT || []).concat(window.MM_AF || []).concat(window.MM_CN || []).concat(window.MM_IB || []).concat(window.MM_WD || []).concat(window.MM_GZ || []).concat(window.MM_GRT || []).concat(window.MM_CR || []).concat(window.MM_GF || []).concat(window.MM_PG || []).concat(window.MM_AB36 || []).concat(window.MM_PUS10 || []);
   loadProducts().then(function () { renderAll(); });
 }
 

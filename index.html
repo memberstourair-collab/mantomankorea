@@ -2731,6 +2731,8 @@ html.mm-sheet-open #mbkFab,html.mm-sheet-open .genie-fab,html.mm-sheet-open .pt-
 <script src="mm-markets.js?v=20261210c"></script>
 <script src="mm-africa.js?v=20261210a"></script>
 <script src="mm-china.js?v=20261224d"></script>
+<!-- ✈️ 항공사별 시리즈 항공 좌석 블록 36종 — 정적 대체 데이터 (2026-12-24) · window.MM_AB36 -->
+<script src="airblock-series.js?v=20261224a"></script>
 <script src="mm-inbound.js?v=20261215d"></script>
 <script src="mm-world.js?v=20261215d"></script>
 <script src="grand-tours.js?v=20261218d"></script>
@@ -3255,7 +3257,7 @@ var SEED = [
    meet:[{t:'12:00',ko:'샤를 드골 공항 T2E 도착층',en:'Charles de Gaulle T2E arrivals'}, {t:'15:00',ko:'오페라 지구 호텔 로비',en:'Opéra district hotel lobby'}]}
 ];
 
-var PRODUCTS = SEED.slice().concat(window.MM_MKT || []).concat(window.MM_AF || []).concat(window.MM_CN || []).concat(window.MM_IB || []).concat(window.MM_WD || []).concat(window.MM_GZ || []).concat(window.MM_GRT || []).concat(window.MM_CR || []).concat(window.MM_GF || []).concat(window.MM_PG || []);   /* 전통시장 8종 · 아프리카 15종(2026-12-10) · 장시성 2종(2026-12-12) · 골프 6종·파크골프 데모 10종(2026-12-21) */
+var PRODUCTS = SEED.slice().concat(window.MM_MKT || []).concat(window.MM_AF || []).concat(window.MM_CN || []).concat(window.MM_IB || []).concat(window.MM_WD || []).concat(window.MM_GZ || []).concat(window.MM_GRT || []).concat(window.MM_CR || []).concat(window.MM_GF || []).concat(window.MM_PG || []).concat(window.MM_AB36 || []);   /* 전통시장 8종 · 아프리카 15종(2026-12-10) · 장시성 2종(2026-12-12) · 골프 6종·파크골프 데모 10종(2026-12-21) */
 /* 2026-12-16 — 국가 × 세부지역 2단계 분류 (mta-taxonomy.js 와 같은 체계)
    1차: 전체 · 국내 · 중국 · 일본 · 동남아 · 유럽 · 미주 · 대양주 · 러시아·중앙아 · 대만·홍콩 · 아프리카 · 골프 · 스키 · 전통시장
    2차: 1차를 고르면 아래 #subChips 에 세부지역 칩이 뜹니다. */
@@ -3543,6 +3545,8 @@ function mmAbTierBadgesHTML(p) {
 }
 function mmCurLang() { return (window.MM_I18N && window.MM_I18N.lang) ? window.MM_I18N.lang() : (typeof lang !== 'undefined' ? lang : 'ko'); }
 function mmAbL(key) { var r = MM_AB_L[key] || {}; var l = mmCurLang(); return r[l] || r.en || r.ko || ''; }
+/* 항공 좌석 블록 문구 15개 국어 — 한국어 원문을 mm-i18n-data 사전에서 찾아 바꿉니다 (없는 언어는 영어 폴백) */
+function mmAbT(s) { s = String(s == null ? '' : s); if (!s) return ''; var l = mmCurLang(); if (l === 'ko') return s; var row = (window.MM_I18N_DATA || {})[s]; return (row && (row[l] || row.en)) || s; }
 function mmPortName(code) {
   code = String(code || '').toUpperCase();
   var p = MM_PORTS[code]; if (!p) return code;
@@ -3623,10 +3627,10 @@ function mmAbBlockHTML(p) {
   var arr = mmArrName(a) || '—';
   var row = function (k, v) { return v ? '<div class="mdt-ab-row"><dt>' + esc(k) + '</dt><dd>' + v + '</dd></div>' : ''; };
   var typeNote = a.type === 'soft' ? mmAbL('tlSoft') : (a.type === 'hard' ? mmAbL('tlHard') : mmAbL('tlCharter'));
-  var tlTxt = a.tl ? (esc(a.tl) + (a.tlNote ? ' · ' + esc(a.tlNote) : '')) : '—';
+  var tlTxt = a.tl ? (esc(a.tl) + (a.tlNote ? ' · ' + esc(mmAbT(a.tlNote)) : '')) : (a.tlNote ? esc(mmAbT(a.tlNote)) : '—');
   var seats = (a.totalSeats != null || a.remainSeats != null)
     ? ('<b>' + (a.remainSeats != null ? esc(a.remainSeats) : '?') + '</b>' + (a.totalSeats != null ? ' / ' + esc(a.totalSeats) : '')) : '';
-  var opTxt = (a.opStart || a.opEnd) ? (esc(a.opStart || '?') + ' ~ ' + esc(a.opEnd || '?')) : '';
+  var opTxt = (a.opStart || a.opEnd) ? ((a.opStart ? esc(mmAbT(a.opStart)) : '?') + (a.opEnd ? ' ~ ' + esc(a.opEnd) : '')) : '';
   var patTxt = a.pattern ? esc(mmAbPatName(a.pattern)) : '';
   var paxTxt = (a.minPax != null || a.maxPax != null) ? esc(mmAbPaxTxt(a)) : '';
   var tiers = mmAbTierBadgesHTML(p);
@@ -3638,7 +3642,7 @@ function mmAbBlockHTML(p) {
       (patTxt ? row(mmAbL('pattern'), patTxt) : '') +
       (opTxt ? row(mmAbL('opPeriod'), opTxt) : '') +
       (paxTxt ? row(mmAbL('pax'), paxTxt) : '') +
-      row(mmAbL('airline'), esc(a.airline || '—')) +
+      row(mmAbL('airline'), esc(mmAbT(a.airline || '—'))) +
       row(mmAbL('out'), (a.fltOut ? '<b>' + esc(a.fltOut) + '</b>' + (a.fltOutTime ? ' · ' + esc(a.fltOutTime) : '') : '—')) +
       row(mmAbL('in'), (a.fltIn ? '<b>' + esc(a.fltIn) + '</b>' + (a.fltInTime ? ' · ' + esc(a.fltInTime) : '') : '—')) +
       row(mmAbL('seats'), seats || '—') +
@@ -3681,6 +3685,8 @@ function renderDepChips() {
    ========================================================================== */
 var FL_AB_DEP_CHIPS = [['all', 'depAll'], ['icn', 'grpIcn'], ['pus', 'grpPus'], ['tae', 'grpTae'], ['cjj', 'grpCjj'], ['mwx', 'grpMwx'], ['cju', 'grpCju'], ['other', 'grpOther']];
 var FL_AB_TYPE_CHIPS = [['all', 'depAll'], ['charter', 'tCharter'], ['hard', 'tHard'], ['soft', 'tSoft']];
+/* ✈️ 항공사별 필터 (2026-12-24) — 값이 항공사명(meta.airline)과 같습니다. 라벨은 mmAbT 다국어 */
+var FL_AB_AIR_CHIPS = [['all', 'depAll'], ['산동항공', '산동항공'], ['국제항공', '국제항공'], ['남방항공', '남방항공'], ['하문항공', '하문항공'], ['에어서울', '에어서울']];
 function flAbBlocks() {
   return (typeof PRODUCTS !== 'undefined' && PRODUCTS ? PRODUCTS : []).filter(function (p) { return p && p.kind === 'air_block' && p.ab; });
 }
@@ -3694,6 +3700,7 @@ function flAbFiltered() {
   var list = flAbBlocks();
   if (FL.abDep && FL.abDep !== 'all') list = list.filter(function (p) { return flAbDepGroup(p).indexOf(FL.abDep) >= 0; });
   if (FL.abType && FL.abType !== 'all') list = list.filter(function (p) { return (p.ab.type || 'charter') === FL.abType; });
+  if (FL.abAir && FL.abAir !== 'all') list = list.filter(function (p) { return String((p.ab && p.ab.airline) || '') === FL.abAir; });
   return list;
 }
 function flTabsHTML() {
@@ -3723,7 +3730,7 @@ function flAbCardHTML(p) {
   var flIn = a.fltIn ? ('<b>' + esc(a.fltIn) + '</b>' + (a.fltInTime ? ' ' + esc(a.fltInTime) : '')) : '—';
   var seats = (a.remainSeats != null || a.totalSeats != null)
     ? ('<b>' + (a.remainSeats != null ? esc(a.remainSeats) : '?') + '</b>' + (a.totalSeats != null ? ' / ' + esc(a.totalSeats) : '')) : '—';
-  var tlTxt = a.tl ? (esc(a.tl) + (a.tlNote ? ' · ' + esc(a.tlNote) : '')) : '—';
+  var tlTxt = a.tl ? (esc(a.tl) + (a.tlNote ? ' · ' + esc(mmAbT(a.tlNote)) : '')) : (a.tlNote ? esc(mmAbT(a.tlNote)) : '—');
   var price = Number(p.price) > 0
     ? '<small>' + t('from') + '</small> <b>' + money(p.price) + '</b><small>' + (mmCurLang() === 'ko' ? '원~' : 'KRW~') + '</small>'
     : (saleNoteText(p) ? '<b class="price-tbd" style="font-size:11.5px;color:#0c7c7b;font-weight:900">' + esc(saleNoteText(p)) + '</b>' : consultBadgeHTML(false));
@@ -3732,7 +3739,7 @@ function flAbCardHTML(p) {
     : '<button type="button" class="fl-ab-cta" data-act="consult" data-code="' + esc(p.code) + '">' + esc(mmAbL('consult')) + '</button>';
   var tiers = mmAbTierBadgesHTML(p);
   var patTxt = a.pattern ? mmAbPatName(a.pattern) : '';
-  var opTxt = (a.opStart || a.opEnd) ? (esc(a.opStart || '?') + ' ~ ' + esc(a.opEnd || '?')) : '';
+  var opTxt = (a.opStart || a.opEnd) ? ((a.opStart ? esc(mmAbT(a.opStart)) : '?') + (a.opEnd ? ' ~ ' + esc(a.opEnd) : '')) : '';
   var paxTxt = (a.minPax != null || a.maxPax != null) ? mmAbPaxTxt(a) : '';
   return '<article class="fl-ab-card ab-' + esc(type) + (sld ? ' is-soldout' : '') + '" data-code="' + esc(p.code) + '">' +
     '<div class="fl-ab-ch"><span class="fl-ab-badge ab-' + esc(type) + '">' + esc(mmAbTypeLab(type)) + '</span>' +
@@ -3743,7 +3750,7 @@ function flAbCardHTML(p) {
     (patTxt ? '<div class="fl-ab-pat">🎯 ' + esc(mmAbL('pattern')) + ' <b>' + esc(patTxt) + '</b></div>' : '') +
     (nm ? '<div class="fl-ab-nm">' + esc(nm) + '</div>' : '') +
     '<dl class="fl-ab-grid">' +
-      '<div><dt>' + esc(mmAbL('airline')) + '</dt><dd>' + esc(a.airline || '—') + '</dd></div>' +
+      '<div><dt>' + esc(mmAbL('airline')) + '</dt><dd>' + esc(mmAbT(a.airline || '—')) + '</dd></div>' +
       '<div><dt>' + esc(mmAbL('out')) + '</dt><dd>' + flOut + '</dd></div>' +
       '<div><dt>' + esc(mmAbL('in')) + '</dt><dd>' + flIn + '</dd></div>' +
       (patTxt ? '<div><dt>' + esc(mmAbL('pattern')) + '</dt><dd>' + esc(patTxt) + '</dd></div>' : '') +
@@ -3764,7 +3771,8 @@ function renderFlAirBlock() {
   var chipsHTML = function (attr, chips, curVal) {
     return chips.map(function (x) {
       var on = (curVal || 'all') === x[0];
-      return '<button type="button" data-' + attr + '="' + x[0] + '"' + (on ? ' class="on"' : '') + ' aria-pressed="' + (on ? 'true' : 'false') + '">' + esc(mmAbL(x[1])) + '</button>';
+      var lab = mmAbL(x[1]) || mmAbT(x[1]);
+      return '<button type="button" data-' + attr + '="' + x[0] + '"' + (on ? ' class="on"' : '') + ' aria-pressed="' + (on ? 'true' : 'false') + '">' + esc(lab) + '</button>';
     }).join('');
   };
   var body = '';
@@ -3782,6 +3790,7 @@ function renderFlAirBlock() {
   }
   mmHTML(host, '<h3 class="fl-ab-h3">✈️ ' + esc(mmAbL('abTitle')) + ' <small>(' + esc(mmAbL('tCharter')) + ' · ' + esc(mmAbL('tHard')) + ' · ' + esc(mmAbL('tSoft')) + ')</small></h3>' +
     '<p class="fl-ab-sub">' + esc(mmDict('파트너가 등록·승인한 전세기·하드블록·소프트블럭 좌석을 한눈에 확인하세요.')) + '</p>' +
+    '<div class="fl-ab-fl"><b>' + esc(mmAbL('airline')) + '</b><div class="fl-ab-chips" id="flAbAirChips" role="group" aria-label="' + esc(mmAbL('airline')) + '">' + chipsHTML('flabair', FL_AB_AIR_CHIPS, FL.abAir) + '</div></div>' +
     '<div class="fl-ab-fl"><b>' + esc(mmAbL('depTitle')) + '</b><div class="fl-ab-chips" id="flAbDepChips" role="group" aria-label="' + esc(mmAbL('depTitle')) + '">' + chipsHTML('flabdep', FL_AB_DEP_CHIPS, FL.abDep) + '</div></div>' +
     '<div class="fl-ab-fl"><b>' + esc(mmDict('블록 유형')) + '</b><div class="fl-ab-chips" id="flAbTypeChips" role="group" aria-label="' + esc(mmDict('블록 유형')) + '">' + chipsHTML('flabtype', FL_AB_TYPE_CHIPS, FL.abType) + '</div></div>' +
     body);
@@ -3802,7 +3811,7 @@ function loadProducts() {
       if (!Array.isArray(rows) || !rows.length) { sbState = 'empty'; return; }
       var byCode = {};
       /* 전통시장 8종은 SEED 가 아니라 window.MM_MKT 에, 아프리카 15종은 window.MM_AF 에, 장시성 2종은 window.MM_CN 에 있으므로 함께 색인한다 */
-      SEED.concat(window.MM_MKT || []).concat(window.MM_AF || []).concat(window.MM_CN || []).concat(window.MM_IB || []).concat(window.MM_WD || []).concat(window.MM_GZ || []).concat(window.MM_GRT || []).concat(window.MM_CR || []).concat(window.MM_GF || []).concat(window.MM_PG || []).forEach(function (p) { byCode[p.code] = p; });
+      SEED.concat(window.MM_MKT || []).concat(window.MM_AF || []).concat(window.MM_CN || []).concat(window.MM_IB || []).concat(window.MM_WD || []).concat(window.MM_GZ || []).concat(window.MM_GRT || []).concat(window.MM_CR || []).concat(window.MM_GF || []).concat(window.MM_PG || []).concat(window.MM_AB36 || []).forEach(function (p) { byCode[p.code] = p; });
       var out = [], seen = {};
       rows.forEach(function (r) {
         var base = byCode[r.code] || { code: r.code, it: [], inc: [], exc: [] };
@@ -3844,7 +3853,7 @@ function loadProducts() {
         }));
       });
       /* Supabase 에 없는 내장 상품은 뒤에 붙입니다 */
-      SEED.concat(window.MM_MKT || []).concat(window.MM_AF || []).concat(window.MM_CN || []).concat(window.MM_IB || []).concat(window.MM_WD || []).concat(window.MM_GZ || []).concat(window.MM_GRT || []).concat(window.MM_CR || []).concat(window.MM_GF || []).concat(window.MM_PG || []).forEach(function (p) { if (!seen[p.code]) out.push(p); });
+      SEED.concat(window.MM_MKT || []).concat(window.MM_AF || []).concat(window.MM_CN || []).concat(window.MM_IB || []).concat(window.MM_WD || []).concat(window.MM_GZ || []).concat(window.MM_GRT || []).concat(window.MM_CR || []).concat(window.MM_GF || []).concat(window.MM_PG || []).concat(window.MM_AB36 || []).forEach(function (p) { if (!seen[p.code]) out.push(p); });
       /* 표시 순서는 내장 상품(SEED) 순서를 기준으로 — DB 전용 상품은 뒤로 */
       var ord = {};
       SEED.forEach(function (p, i) { ord[p.code] = i; });
@@ -4265,6 +4274,8 @@ function filtered() {
 /* 해외 상품의 프라이빗 배지 — 카드·상세 공용 (2026-12-09) */
 function specHTML(p) {
   if (isDomestic(p)) return '';
+  /* ✈️ 항공 좌석 블록은 패키지가 아니므로 「노쇼핑·노옵션·노팁」 배지를 붙이지 않습니다 (2026-12-24) */
+  if (p && p.kind === 'air_block') return '';
   /* 신규 해외 10종 — 공급사 미정이라 「노쇼핑·노팁」을 약속하지 않고 케어 배지만 */
   if (p.res) return '';
   /* 아프리카 라인업 — 랜드 온리 · 현지 랜드 상품 (2026-12-10) */
@@ -4779,7 +4790,7 @@ function openProduct(code) {
     mmAbBlockHTML(p) +
     mmDepBadgesHTML(p) +
     '<div class="pill-row">' + (sld ? '<span class="pill pill-soldout">🚫 ' + esc(mmSoldLabel('sold')) + '</span>' : '') + ((p.kind === 'air_block' && p.ab) ? '<span class="pill pill-ab ab-' + esc(p.ab.type) + '">' + esc(mmAbTypeLab(p.ab.type)) + '</span>' : '') + '<span class="pill">' + durLabel(p) + '</span>' +
-    '<span class="pill">' + (lang === 'en' ? 'Min ' + (p.min || 4) + ' pax' : '최소 ' + (p.min || 4) + '명 출발') + '</span><span class="pill">' + (p.region === 'cruise' ? (lang === 'en' ? 'Cruise package' : '크루즈 상품') : (p.res ? (lang === 'en' ? 'Local guide' : '현지 가이드') : (p.region === 'africa' ? (lang === 'en' ? 'English-speaking local guide' : '현지 영어 가이드') : '한국어 가이드'))) + '</span>' + (p.badge ? '<span class="pill">' + esc(p.badge) + '</span>' : '') + '</div>' +
+    (p.kind === 'air_block' ? '' : '<span class="pill">' + (lang === 'en' ? 'Min ' + (p.min || 4) + ' pax' : '최소 ' + (p.min || 4) + '명 출발') + '</span><span class="pill">' + (p.region === 'cruise' ? (lang === 'en' ? 'Cruise package' : '크루즈 상품') : (p.res ? (lang === 'en' ? 'Local guide' : '현지 가이드') : (p.region === 'africa' ? (lang === 'en' ? 'English-speaking local guide' : '현지 영어 가이드') : '한국어 가이드'))) + '</span>') + (p.badge ? '<span class="pill">' + esc(p.badge) + '</span>' : '') + '</div>' +
     ovTzHTML(p) + ovCareMini(p) +
     '<div class="price-box"><div>' + (Number(p.price) > 0
       ? '<b>' + money(p.price) + '</b> <small style="display:inline">원</small><small>' + t('from') + '</small>'
@@ -7242,7 +7253,7 @@ function startRealtime() {
 }
 
 function refreshProducts() {
-  PRODUCTS = SEED.slice().concat(window.MM_MKT || []).concat(window.MM_AF || []).concat(window.MM_CN || []).concat(window.MM_IB || []).concat(window.MM_WD || []).concat(window.MM_GZ || []).concat(window.MM_GRT || []).concat(window.MM_CR || []).concat(window.MM_GF || []).concat(window.MM_PG || []);
+  PRODUCTS = SEED.slice().concat(window.MM_MKT || []).concat(window.MM_AF || []).concat(window.MM_CN || []).concat(window.MM_IB || []).concat(window.MM_WD || []).concat(window.MM_GZ || []).concat(window.MM_GRT || []).concat(window.MM_CR || []).concat(window.MM_GF || []).concat(window.MM_PG || []).concat(window.MM_AB36 || []);
   loadProducts().then(function () { renderAll(); });
 }
 
@@ -7912,7 +7923,7 @@ function krBoot() {
    타이핑하면 바로 걸러지고, 목록에 없어도 3자리 코드는 그대로 조회합니다.
    ---------------------------------------------------------------------- */
 var FL = { rows: null, busy: false, err: '', ggl: '', nonstop: false,
-  tab: 'air', abDep: 'all', abType: 'all',
+  tab: 'air', abDep: 'all', abType: 'all', abAir: 'all',
   trip: 'round', from: 'ICN', to: 'NRT', date: '', ret: '',
   adults: 2, children: 0, infants: 0, cabin: 'economy', sum: null,
   legs: [], legsOut: null, legsBusy: false, legsErr: '', legsStep: 0, legsN: 0 };
@@ -9947,7 +9958,7 @@ function mmOutEntryGo() {
 
 /* ---- events ------------------------------------------------------------- */
 document.addEventListener('click', function (e) {
-  var el = e.target.closest('[data-act],[data-r],[data-st],[data-tab],[data-code],[data-lang],[data-fr],[data-mk],[data-sub],[data-mksub],[data-scope],[data-dst],[data-dst-dot],[data-depchips],[data-fltab],[data-flabdep],[data-flabtype],[data-flabreset]');
+  var el = e.target.closest('[data-act],[data-r],[data-st],[data-tab],[data-code],[data-lang],[data-fr],[data-mk],[data-sub],[data-mksub],[data-scope],[data-dst],[data-dst-dot],[data-depchips],[data-fltab],[data-flabdep],[data-flabtype],[data-flabair],[data-flabreset]');
   if (!el) return;
   if (el.dataset.dst) { e.preventDefault(); heroStep(Number(el.dataset.dst) || 1); return; }
   if (el.dataset.dstDot !== undefined) { e.preventDefault(); heroGoDot(Number(el.dataset.dstDot) || 0); return; }
@@ -9973,7 +9984,12 @@ document.addEventListener('click', function (e) {
     FL.abType = (!fat || fat === 'all' || FL.abType === fat) ? 'all' : fat;
     renderFlAirBlock(); return;
   }
-  if (el.dataset.flabreset !== undefined) { FL.abDep = 'all'; FL.abType = 'all'; renderFlAirBlock(); return; }
+  if (el.dataset.flabair !== undefined) {
+    var faa = el.dataset.flabair;
+    FL.abAir = (!faa || faa === 'all' || FL.abAir === faa) ? 'all' : faa;
+    renderFlAirBlock(); return;
+  }
+  if (el.dataset.flabreset !== undefined) { FL.abDep = 'all'; FL.abType = 'all'; FL.abAir = 'all'; renderFlAirBlock(); return; }
   if (el.dataset.sub !== undefined) { state.sub = (state.sub === el.dataset.sub) ? 'all' : el.dataset.sub; renderAll(); return; }
   if (el.dataset.mk) { state.market = (state.market === el.dataset.mk) ? 'all' : el.dataset.mk; state.mktSub = 'all'; renderAll(); return; }
   if (el.dataset.st) { state.style = el.dataset.st; renderAll(); return; }
@@ -10662,7 +10678,7 @@ faInit();
   });
 })();
 </script>
-<script src="mm-i18n-data.js?v=20261224d"></script>
+<script src="mm-i18n-data.js?v=20261224e"></script>
 <script src="mm-pass-i18n.js?v=20261216a"></script>
 <script src="brand-i18n.js?v=20261224a"></script>
 <script src="mm-i18n.js?v=20261218b" defer></script>

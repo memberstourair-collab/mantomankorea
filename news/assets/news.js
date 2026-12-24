@@ -24,6 +24,8 @@
 
   var T = {
     skip: { ko: '본문으로 바로 가기', en: 'Skip to content', ja: '本文へ', zh: '跳到正文' },
+    back: { ko: '← 뒤로', en: '← Back', ja: '← 戻る', zh: '← 返回' },
+    backAria: { ko: '뒤로 가기', en: 'Go back', ja: '戻る', zh: '返回' },
     edition: { ko: '창간 준비호 · 로컬 트래블 매거진', en: 'Launch edition · Local Travel Magazine', ja: '創刊準備号 · ローカル・トラベルマガジン', zh: '创刊准备号 · 本地旅行杂志' },
     tagline: {
       ko: '아무도 알려 주지 않은 지역을 찾아다니는 로컬 트래블 매거진',
@@ -241,6 +243,7 @@
 
     $$('[data-i18n]').forEach(function (el) { el.textContent = t(el.getAttribute('data-i18n')); });
     $$('[data-i18n-ph]').forEach(function (el) { el.setAttribute('placeholder', t(el.getAttribute('data-i18n-ph'))); });
+    $$('#headBack,#artBack').forEach(function (b) { b.setAttribute('aria-label', t('backAria')); });
     $('#mastKo').textContent = BRAND[lang].name;
     $('#mastEn').textContent = BRAND[lang].alt;
     $('#issueDate').textContent = todayLine();
@@ -651,7 +654,17 @@
   }
 
   /* ---------------------------------------------------------------- events */
+  /* 2026-12-24 — 「← 뒤로」: 기사 상세에서는 매거진 홈으로(기사 시트 닫기),
+     매거진 홈에서는 맨투맨코리아에서 들어온 경우 history.back(), 아니면 맨투맨코리아 홈(/)으로 */
+  function goBack() {
+    var art = $('#articleSheet');
+    if (art && !art.hidden) { closeSheet('article'); return; }
+    if (window.history.length > 1 && String(document.referrer || '').indexOf('mantomankorea.com') >= 0) { window.history.back(); return; }
+    window.location.href = '/';
+  }
   function bind() {
+    var hb = $('#headBack'); if (hb) hb.addEventListener('click', goBack);
+    var ab = $('#artBack'); if (ab) ab.addEventListener('click', goBack);
     document.addEventListener('click', function (e) {
       var open = e.target.closest('[data-open]');
       if (open) {

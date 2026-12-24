@@ -6,6 +6,8 @@
 | 파일 | 설명(위키백과 문서) | Commons 파일 | 파일 문서 |
 |---|---|---|---|
 | cheongju.jpg | Cheongju International Airport | Cheongju_airport_20090404.jpg | https://commons.wikimedia.org/wiki/File:Cheongju_airport_20090404.jpg |
+| gwangalli.jpg | Gwangalli Beach and Gwangan Bridge, Busan | Gwangalli_Beach_and_Gwangan_Bridge_Busan.jpg | https://commons.wikimedia.org/wiki/File:Gwangalli_Beach_and_Gwangan_Bridge_Busan.jpg |
+| hiroshima.jpg | Hiroshima Peace Memorial (Genbaku Dome) | Hiroshima_Peace_Memorial_(Genbaku_Dome),_20240817_0823_4200.jpg | https://commons.wikimedia.org/wiki/File:Hiroshima_Peace_Memorial_(Genbaku_Dome),_20240817_0823_4200.jpg |
 | bukchon.jpg | Bukchon Hanok Village | Bukchon_Hanok_Village_01.jpg | https://commons.wikimedia.org/wiki/File:Bukchon_Hanok_Village_01.jpg |
 | busan.jpg | Gamcheon Culture Village | Gamcheon_Houses,_2024.jpg | https://commons.wikimedia.org/wiki/File:Gamcheon_Houses%2C_2024.jpg |
 | dalat.jpg | Da Lat | Xuan_Huong_Lake_11.jpg | https://commons.wikimedia.org/wiki/File:Xuan_Huong_Lake_11.jpg |

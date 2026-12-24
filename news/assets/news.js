@@ -107,10 +107,10 @@
     tickerTag: { ko: '현장', en: 'FIELD', ja: '現場', zh: '现场' },
     tickerNew: { ko: '오늘', en: 'TODAY', ja: '今日', zh: '今日' },
     tickerText: {
-      ko: '2027 코리아그랜드세일 오늘 개막 … 1,800여 개사·할인권 35만 장, 한국행 최대 97% 할인',
-      en: 'Korea Grand Sale 2027 opens today … 1,800 companies, 350,000 coupons, flights to Korea up to 97% off',
-      ja: 'コリアグランドセール2027が今日開幕 … 1800社超・割引券35万枚、韓国行き最大97%オフ',
-      zh: '2027韩国购物节今日开幕……1800余家企业、35万张优惠券，飞韩航班最高优惠97%'
+      ko: '지방공항 외국인 입국 37.4% 급증 … 대한항공 인천~히로시마·에어로케이 청주~고베 취항, 주문진 도깨비 불꽃축제 첫선',
+      en: 'Foreign arrivals via regional airports up 37.4% … Korean Air Incheon–Hiroshima, Aero K Cheongju–Kobe launch; Jumunjin Dokkaebi fireworks debut',
+      ja: '地方空港の外国人入国37.4%増 … 大韓航空仁川～広島・エアロK清州～神戸が就航、注文津トッケビ花火祭り初登場',
+      zh: '地方机场外国旅客增长37.4%……大韩航空仁川—广岛、Aero K清州—神户开航，注文津鬼怪烟花节首秀'
     }
   };
 

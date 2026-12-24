@@ -1,6 +1,208 @@
 /* Hidden Local Times — sample articles (창간 준비호 샘플 콘텐츠) */
 window.HLT_ARTICLES = [
  {
+  "id": "regional-airports-inbound-374",
+  "cat": "industry",
+  "featured": "hero",
+  "date": "2026-12-24T08:10:00+09:00",
+  "read": 8,
+  "byline": {
+   "ko": "취재·글 히든로컬타임즈 항공·관광 취재팀 / 사진 자료사진",
+   "en": "Reporting by the Hidden Local Times aviation and tourism desk / Photos: file",
+   "ja": "取材・文 ヒドゥンローカルタイムズ航空・観光取材班／写真＝資料",
+   "zh": "采访·文 隐藏本地时报航空·旅游采访组／照片＝资料"
+  },
+  "place": {
+   "ko": "김해·청주·양양공항",
+   "en": "Gimhae, Cheongju & Yangyang airports",
+   "ja": "金海・清州・襄陽空港",
+   "zh": "金海·清州·襄阳机场"
+  },
+  "title": {
+   "ko": "지방공항이 인바운드 관문으로 — 외국인 입국객 37.4% 급증, 12월에만 새 노선 8개",
+   "en": "Regional airports become Korea's inbound gateway: foreign arrivals up 37.4% as eight new routes open in December",
+   "ja": "地方空港がインバウンドの玄関口に——外国人入国者37.4%急増、12月だけで新路線8本",
+   "zh": "地方机场成入境门户——外国旅客增长37.4%，12月新增8条航线"
+  },
+  "dek": {
+   "ko": "한국공항공사에 따르면 올해 1~9월 지방공항 국제선 여객은 약 1,504만 명으로 전년 동기보다 22.9% 늘었고, 외국인 입국객은 약 324만 명으로 37.4% 급증했다. 수도권 공항 증가율(17.3%)의 두 배가 넘는다. 이달에만 국적 항공사 6곳이 지방공항에서 최소 8개 국제선을 열었다. 오늘(24일) 에어로케이 청주~고베 주 4회 운항이 시작되고, 전날에는 대한항공이 인천~히로시마 매일 편을 띄웠다.",
+   "en": "Korea Airports Corporation figures show about 15.04 million international passengers at regional airports from January to September, up 22.9 per cent, with foreign arrivals rising 37.4 per cent to about 3.24 million — more than double the 17.3 per cent growth at capital-region airports. Six Korean carriers opened at least eight international routes from regional airports this month alone. Aero K's four-weekly Cheongju–Kobe service starts today (the 24th), after Korean Air launched daily Incheon–Hiroshima flights the day before.",
+   "ja": "韓国空港公社によると、今年1～9月の地方空港の国際線旅客は約1504万人で前年同期比22.9%増、外国人入国者は約324万人で37.4%急増した。首都圏空港の増加率（17.3%）の2倍を上回る。今月だけで韓国の航空会社6社が地方空港から少なくとも8本の国際線を開設した。今日（24日）はエアロKの清州～神戸が週4便で始まり、前日には大韓航空が仁川～広島の毎日便を就航させた。",
+   "zh": "韩国机场公社数据显示，今年1—9月地方机场国际线旅客约1504万人次，同比增长22.9%；外国旅客入境约324万人次，猛增37.4%，是首都圈机场增幅（17.3%）的两倍以上。仅本月就有6家韩国航空公司在地方机场新开至少8条国际航线。今天（24日）Aero K清州—神户每周4班开航，前一天大韩航空开通仁川—广岛每日航班。"
+  },
+  "img": {
+   "src": "assets/img/gimhae.jpg",
+   "cap": {
+    "ko": "김해국제공항 국제선 출국장. 올해 1~9월 지방공항을 통한 외국인 입국객은 약 324만 명으로 지난해 같은 기간보다 37.4% 늘었다. (자료사진)",
+    "en": "The international departure hall at Gimhae International Airport. From January to September this year, about 3.24 million foreign arrivals came through regional airports, up 37.4 per cent on a year earlier. (File photo)",
+    "ja": "金海国際空港の国際線出発ロビー。今年1～9月、地方空港からの外国人入国者は約324万人で、前年同期比37.4%増えた。（資料写真）",
+    "zh": "金海国际机场国际出发大厅。今年1—9月经地方机场入境的外国旅客约324万人次，同比增长37.4%。（资料照片）"
+   }
+  },
+  "inline": {
+   "src": "assets/img/hiroshima.jpg",
+   "cap": {
+    "ko": "히로시마 평화기념공원의 원폭 돔. 대한항공은 23일부터 인천~히로시마 직항편을 매일 1회 운항한다. (자료사진)",
+    "en": "The Atomic Bomb Dome in Hiroshima Peace Memorial Park. Korean Air flies Incheon–Hiroshima daily from 23 December. (File photo)",
+    "ja": "広島平和記念公園の原爆ドーム。大韓航空は23日から仁川～広島の直行便を毎日1往復運航する。（資料写真）",
+    "zh": "广岛和平纪念公园内的原爆圆顶馆。大韩航空自23日起每日往返1班运营仁川—广岛直航航线。（资料照片）"
+   }
+  },
+  "body": {
+   "ko": [
+    "지방공항이 외국인이 한국에 들어오는 관문으로 자리 잡고 있다. 한국공항공사에 따르면 올해 1~9월 김해·제주·청주·대구공항 국제선으로 입국한 외국인은 약 324만 명으로 지난해 같은 기간보다 37.4% 늘었다. 같은 기간 수도권(김포·인천) 공항의 외국인 입국 증가율은 17.3%에 그쳐 지방공항 증가율이 두 배를 웃돌았다. 지방공항 국제선 여객은 약 1,504만 명으로 22.9% 증가했다. 공항별 증가율은 청주 59.5%, 김해 47.9%, 제주 27.9%, 대구 0.8%다.",
+    "국적별로는 중국이 약 130만 명으로 29.4% 늘어 가장 많았고, 대만이 약 96만 명으로 60.4% 급증했다. 부산을 찾는 대만 여행객이 몰리면서 김해공항으로 입국한 대만인만 약 65만 명으로 76.7% 늘었다. 일본인은 김해·청주공항의 일본 지방 도시 노선 확대에 힘입어 약 45만 명으로 43.5% 증가했다.",
+    "노선 개설도 이어지고 있다. 글로벌이코노믹에 따르면 이달에만 국적 항공사 6곳이 지방공항에서 부정기편을 포함해 최소 8개의 국제선 노선을 열었다. 제주항공은 17일 부산~마닐라 노선에 취항해 주 5회 운항하고, 트리니티항공은 18일부터 부산~도쿄 하네다 노선에 매일 1회 부정기편을 띄웠다. 에어부산은 2일 부산~광저우 정기편을 시작했고 부산~치앙마이는 22일부터 주 4회에서 6회로 늘렸다. 이스타항공은 2일 부산~항저우, 3일 청주~샤먼에 잇달아 취항해 중화권 노선을 21개로 넓혔다. 에어로케이는 22일 청주~구마모토에 이어 오늘(24일) 청주~고베 운항을 시작하고, 파라타항공은 21일 양양~상하이에 취항해 3년 7개월 만에 양양공항의 국제선 정기편을 재개했다.",
+    "전날에는 대한항공이 인천~히로시마 직항 노선을 열었다. 대한항공은 23일부터 매일 1왕복 운항한다. 인천발 KE2183편은 오전 10시 35분 출발해 낮 12시 15분 히로시마에 도착하고, 히로시마발 KE2184편은 오후 1시 25분 출발해 오후 3시 25분 인천에 돌아온다. 프레스티지 8석, 이코노미 174석 등 182석 규모의 에어버스 A321neo를 투입한다. 비행시간은 약 1시간 30분~2시간이다. 대한항공은 17일 아시아나항공을 흡수합병한 통합 항공사 출범 이후 이 노선을 첫 신규 노선으로 내놨다. 내년 2월 1일부터 3월 27일까지는 인천~기타큐슈 직항 전세기를 매일 운항할 예정이다.",
+    "오늘 문을 여는 노선은 에어로케이 청주~고베다. 오늘부터 내년 3월 27일까지 매주 화·목·토·일요일 주 4회 운항한다. 청주공항을 오후 2시 40분에 출발해 고베공항에 오후 4시 10분 도착하고, 고베에서는 오후 5시 15분 출발해 오후 6시 50분 청주에 내린다. 비행시간은 1시간 남짓이다. 에어로케이는 앞서 부정기편으로 이 노선을 운영하며 첫 편부터 90%를 웃도는 탑승률을 기록했다고 밝혔다. 고베공항은 고베 도심과 가까워 오사카·교토 등 간사이 주요 도시로 이어지기 쉽고, 하루 3회 운항하는 청주~오사카 노선과 묶어 고베로 들어가 오사카에서 나오는 일정도 짤 수 있다.",
+    "정부와 항공사들의 지원도 뒷받침된다. 정부는 이달 7일 발표한 지역관광 활성화 전략에서 지방공항 전용 운수권 확대와 신규 국제노선 공항시설 사용료의 3년간 최대 100% 감면을 담았다. 국토교통부는 내년 1분기 청주·김해공항의 주간 슬롯을 각각 17%, 7% 늘릴 계획이다. 한진그룹은 내년 3월 17일 통합 진에어 출범에 맞춰 본사를 부산에 두고 김해공항을 제2허브로 육성해 부산발 국제선을 28개에서 33개로, 주간 운항을 281회에서 339회로 늘린다. 이스타항공과 에어로케이는 한국관광공사와 손잡고 2028년까지 지방공항 노선과 청주공항의 외국인 여객 비중을 각각 55%, 35%로 높이기로 했다. 트리니티항공과 에어부산은 각각 대구·경북, 부산·울산·경남을 연계한 관광상품을 개발한다. 과제는 입국 이후의 이동과 체류다. 지방공항으로 들어온 외국인이 실제 여행은 수도권에서 보내는 경우도 적지 않아 공항과 관광지를 잇는 교통, 숙박, 체험 상품을 촘촘히 연결해야 한다는 지적이 나온다. 이휘영 인하공업전문대 항공경영학과 교수는 “내국인 출국 수요가 정점에 가까워진 만큼 항공사들도 외국인 방한 수요를 적극적으로 발굴하는 방향으로 여객 유치 전략을 바꿔야 한다”며 “내국인과 외국인의 성수기가 다른 점을 활용하면 계절별 수요 편차를 줄이고 수송량과 수익성을 함께 높일 수 있다”고 말했다. 한국공항공사는 김해·대구·청주·양양·무안을 관문으로 한 지방공항 중심 5대 관광권 정책과 연계해 공항별 국제선 활성화와 연계 관광상품 개발을 추진한다.",
+    "실용 정보: 지방공항 출발·도착 항공편과 노선별 항공 좌석 블록은 mantomankorea.com의 항공 탭(#flights)에서 지방 출발지 필터로 확인할 수 있다. 국내 지역 일정은 Korea Pass, 일본·중국 현지 일정은 World Pass에서 볼 수 있다."
+   ],
+   "en": [
+    "Regional airports are becoming the gateway for foreign visitors entering Korea. According to the Korea Airports Corporation, about 3.24 million foreigners entered through the international terminals of Gimhae, Jeju, Cheongju and Daegu airports between January and September, 37.4 per cent more than a year earlier. Foreign arrivals through the capital region's Gimpo and Incheon airports grew 17.3 per cent over the same period, less than half the regional rate. International passengers at regional airports totalled about 15.04 million, up 22.9 per cent. By airport, growth was 59.5 per cent at Cheongju, 47.9 per cent at Gimhae, 27.9 per cent at Jeju and 0.8 per cent at Daegu.",
+    "By nationality, Chinese arrivals were the largest group at about 1.30 million, up 29.4 per cent, while Taiwanese arrivals jumped 60.4 per cent to about 960,000. Demand for Busan pushed Taiwanese arrivals at Gimhae alone to about 650,000, up 76.7 per cent. Japanese arrivals rose 43.5 per cent to about 450,000, helped by more routes between Gimhae and Cheongju and regional Japanese cities.",
+    "New routes keep opening. According to Global Economic, six Korean carriers opened at least eight international routes from regional airports this month, including charter services. Jeju Air launched Busan–Manila on 17 December with five weekly flights, and Trinity Airways has flown Busan–Tokyo Haneda once daily as a charter since 18 December. Air Busan began scheduled Busan–Guangzhou on 2 December and raised Busan–Chiang Mai from four to six weekly flights from the 22nd. Eastar Jet launched Busan–Hangzhou on the 2nd and Cheongju–Xiamen on the 3rd, taking its Greater China network to 21 routes. Aero K followed its Cheongju–Kumamoto launch on the 22nd with Cheongju–Kobe today (the 24th), and Parata Air began Yangyang–Shanghai on the 21st, reopening scheduled international service at Yangyang Airport after three years and seven months.",
+    "On the 23rd Korean Air opened a direct Incheon–Hiroshima service, flying once round trip daily. KE2183 leaves Incheon at 10:35 and lands in Hiroshima at 12:15; KE2184 leaves Hiroshima at 13:25 and arrives in Incheon at 15:25. The airline uses an Airbus A321neo with 182 seats — eight in Prestige and 174 in economy — and flight time is about 1 hour 30 minutes to two hours. It is Korean Air's first new route since the merged carrier launched on 17 December after absorbing Asiana Airlines. From 1 February to 27 March it will also fly a daily direct charter between Incheon and Kitakyushu.",
+    "The route opening today is Aero K's Cheongju–Kobe. It operates four times a week — Tuesday, Thursday, Saturday and Sunday — until 27 March 2027. The flight leaves Cheongju at 14:40 and reaches Kobe at 16:10; the return leaves Kobe at 17:15 and arrives in Cheongju at 18:50, a flight of just over an hour. Aero K said its earlier charter on the route ran at more than 90 per cent load from the first flight. Kobe Airport is close to central Kobe and gives easy access to Osaka, Kyoto and the wider Kansai region; paired with Aero K's three-times-daily Cheongju–Osaka service, travellers can fly into Kobe and out of Osaka.",
+    "Government and airline support is following. In a regional tourism strategy announced on 7 December, the government included expanded traffic rights reserved for regional airports and up to a 100 per cent reduction in airport facility charges for new international routes for three years. The Ministry of Land, Infrastructure and Transport plans to raise weekly slot totals at Cheongju and Gimhae by 17 per cent and 7 per cent in the first quarter of next year. Hanjin Group will base the merged Jin Air, launching on 17 March, in Busan and build Gimhae into a second hub, raising Busan international routes from 28 to 33 and weekly flights from 281 to 339. Eastar Jet and Aero K, working with the Korea Tourism Organization, aim to lift the foreign share of passengers on regional routes and at Cheongju Airport to 55 per cent and 35 per cent respectively by 2028. Trinity Airways and Air Busan are developing packages linked to Daegu–Gyeongbuk and Busan–Ulsan–Gyeongnam. The challenge is what happens after arrival: not every visitor who lands at a regional airport stays in the region, so transport, lodging and experiences must connect the airport to nearby destinations. \"With domestic outbound demand close to its peak, airlines need to shift their passenger strategy toward actively developing incoming foreign demand,\" said Lee Hwi-young, a professor of aviation management at Inha Technical College. \"Using the fact that domestic and foreign peak seasons differ can narrow seasonal swings and raise both traffic and profitability.\" The Korea Airports Corporation is tying its route strategy to a five-regional-airport tourism plan built around Gimhae, Daegu, Cheongju, Yangyang and Muan.",
+    "Practical notes: departures and arrivals from regional airports and each route's seat blocks can be checked with the regional origin filter on the flights tab (#flights) at mantomankorea.com. Itineraries inside Korea are on Korea Pass; itineraries in Japan and China are on World Pass."
+   ],
+   "ja": [
+    "地方空港が外国人の韓国入国の玄関口になりつつある。韓国空港公社によると、今年1～9月に金海・済州・清州・大邱の各空港の国際線から入国した外国人は約324万人で、前年同期比37.4%増えた。同じ期間の首都圏（金浦・仁川）空港の外国人入国増加率は17.3%にとどまり、地方空港の伸びが2倍を上回った。地方空港の国際線旅客は約1504万人で22.9%増加。空港別の増加率は清州59.5%、金海47.9%、済州27.9%、大邱0.8%だった。",
+    "国籍別では、中国が約130万人で29.4%増と最も多く、台湾が約96万人で60.4%急増した。釜山を訪れる台湾客の増加により、金海空港からの台湾人入国者だけで約65万人、76.7%増となった。日本人は金海・清州空港と日本の地方都市を結ぶ路線の拡大に支えられ、約45万人で43.5%増えた。",
+    "路線の新設も続く。グローバルエコノミックによると、今月だけで韓国の航空会社6社が地方空港から不定期便を含め少なくとも8本の国際線を開設した。済州航空は17日に釜山～マニラ線に週5便で就航し、トリニティ航空は18日から釜山～東京・羽田線に毎日1便の不定期便を運航。エアプサンは2日に釜山～広州の定期便を始め、釜山～チェンマイ線は22日から週4便から6便に増やした。イースター航空は2日に釜山～杭州、3日に清州～厦門に相次いで就航し、中華圏路線を21本に広げた。エアロKは22日の清州～熊本に続き、24日の今日から清州～神戸の運航を始め、パラタ航空は21日に襄陽～上海に就航して襄陽空港の国際線定期便を3年7か月ぶりに再開した。",
+    "前日には大韓航空が仁川～広島の直行便を開設した。大韓航空は23日から毎日1往復運航する。仁川発KE2183便は午前10時35分に出発し正午12時15分に広島に到着、広島発KE2184便は午後1時25分に出発し午後3時25分に仁川に戻る。プレステージ8席、エコノミー174席の計182席のエアバスA321neoを投入し、飛行時間は約1時間30分～2時間。大韓航空は17日にアシアナ航空を吸収合併した統合航空会社の発足後、この路線を最初の新規路線として投入した。来年2月1日から3月27日までは仁川～北九州の直行チャーター便を毎日運航する予定だ。",
+    "今日開設される路線はエアロKの清州～神戸だ。今日から来年3月27日まで毎週火・木・土・日の週4便運航する。清州空港を午後2時40分に出発して神戸空港に午後4時10分に到着し、神戸からは午後5時15分に出発して午後6時50分に清州に着く。飛行時間は1時間余り。エアロKは、先行して不定期便で運航した際、初便から90%超の搭乗率を記録したと明らかにした。神戸空港は神戸の市街地に近く、大阪・京都など関西の主要都市へ移動しやすい。1日3便運航する清州～大阪線と組み合わせれば、神戸入り・大阪発の旅程も組める。エアロKは清州発の日本定期路線を11路線に広げている。",
+    "政府と航空会社の支援も続く。政府は今月7日に発表した地域観光活性化戦略で、地方空港専用の運送権拡大と、新規国際線の空港施設使用料の3年間最大100%減免を盛り込んだ。国土交通部は来年第1四半期に清州・金海空港の週間スロット総量をそれぞれ17%、7%拡大する計画だ。ハンジングループは来年3月17日の統合チェジュ航空発足に合わせて本社を釜山に置き、金海空港を第2ハブとして育成、釜山発国際線を28本から33本、週間運航を281回から339回に増やす。イースター航空とエアロKは韓国観光公社と協力し、2028年までに地方空港路線と清州空港の外国人旅客比率をそれぞれ55%、35%に高める目標を掲げた。トリニティ航空とエアプサンはそれぞれ大邱・慶北、釜山・蔚山・慶南と連携した観光商品を開発する。課題は入国後の移動と滞在だ。地方空港から入った外国人が実際の旅行は首都圏で過ごすことも少なくなく、空港と観光地を結ぶ交通・宿泊・体験を細かくつなぐ必要があると指摘される。イ・フィヨン仁荷工業専門大学航空経営学科教授は「内国人の出国需要がピークに近づいた分、航空会社も外国人訪韓需要を積極的に開拓する方向へ旅客誘致戦略を変えるべきだ」と述べ、「内国人と外国人の繁忙期が異なる点を生かせば、季節ごとの需要の格差を減らし、輸送量と収益性を同時に高められる」と話した。韓国空港公社は金海・大邱・清州・襄陽・務安を玄関口とする地方空港中心の5大観光圏政策と連携し、空港別の国際線活性化と連携観光商品の開発を進める。",
+    "実用情報：地方空港発着の航空便と路線別の航空座席ブロックは、mantomankorea.comの航空タブ（#flights）で地方出発地フィルターから確認できる。韓国内の日程はKorea Pass、日本・中国現地の日程はWorld Passで見られる。"
+   ],
+   "zh": [
+    "地方机场正成为外国旅客入境韩国的门户。据韩国机场公社统计，今年1—9月从金海、济州、清州、大邱机场国际线入境的外国旅客约324万人次，同比增长37.4%。同期首都圈（金浦、仁川）机场的外国旅客入境增幅仅为17.3%，地方机场增速是其两倍以上。地方机场国际线旅客约1504万人次，增长22.9%。各机场增幅为清州59.5%、金海47.9%、济州27.9%、大邱0.8%。",
+    "按国籍看，中国旅客约130万人次，增长29.4%，规模最大；台湾旅客约96万人次，猛增60.4%。受釜山旅游需求带动，仅经金海机场入境的台湾旅客就约65万人次，增长76.7%。日本旅客在金海、清州机场日本地方城市航线扩容的推动下约45万人次，增长43.5%。",
+    "新航线不断开通。据全球经济网报道，仅本月就有6家韩国航空公司在地方机场新开包括不定期航班在内的至少8条国际航线。济州航空17日开通釜山—马尼拉航线，每周5班；Trinity航空自18日起每天1班不定期执飞釜山—东京羽田航线。釜山航空2日开通釜山—广州定期航线，釜山—清迈航线自22日起由每周4班增至6班。易斯达航空2日、3日相继开通釜山—杭州、清州—厦门航线，将大中华区航线增至21条。Aero K在22日开通清州—熊本之后，今天（24日）起运营清州—神户航线；帕拉塔航空21日开通襄阳—上海航线，襄阳机场时隔3年7个月恢复国际定期航班。",
+    "前一天，大韩航空开通了仁川—广岛直航航线，自23日起每天往返1班。去程KE2183航班上午10点35分从仁川起飞，中午12点15分抵达广岛；回程KE2184航班下午1点25分从广岛起飞，下午3点25分抵达仁川。航线投入182座（商务舱8座、经济舱174座）的空客A321neo，飞行时间约1小时30分至2小时。这是大韩航空17日吸收合并韩亚航空、成立合并航空公司后推出的首条新航线。明年2月1日至3月27日还将每天执飞仁川—北九州直航包机。",
+    "今天开通的航线是Aero K清州—神户。自今天起至明年3月27日，每周二、四、六、日共4班。航班下午2点40分从清州机场起飞，下午4点10分抵达神户机场；回程下午5点15分从神户起飞，下午6点50分抵达清州，飞行约1小时出头。Aero K表示，此前以不定期航班运营时，首班起客座率就超过90%。神户机场邻近神户市中心，前往大阪、京都等关西主要城市便利；配合每天3班的清州—大阪航线，可安排从神户入境、大阪出境的行程。",
+    "政府和航空公司的支持也在跟进。政府在12月7日发布的区域旅游振兴战略中提出，扩大地方机场专用航权，并对新国际航线机场设施使用费3年内最多减免100%。国土交通部计划明年第一季度将清州、金海机场每周时刻总量分别扩大17%和7%。韩进集团将在明年3月17日合并真航空成立之际把总部设在釜山，将金海机场培育为第二枢纽，把釜山出发国际航线从28条增至33条、每周航班从281班增至339班。易斯达航空和Aero K与韩国观光公社合作，目标到2028年将地方机场航线及清州机场的外国旅客占比分别提升至55%和35%。Trinity航空和釜山航空将分别开发联动大邱·庆北、釜山·蔚山·庆南的旅游产品。难题在于入境后的出行与停留：从地方机场入境的旅客，实际行程也可能在首都圈度过，因此需要把机场与景区的交通、住宿、体验紧密衔接。仁荷工业专门大学航空经营学科教授李辉荣表示：“随着本国人出境需求接近顶点，航空公司也应转向积极开拓外国访韩需求”，“利用本国人与外国人旺季不同的特点，可以缩小季节性需求波动，同时提升运量与收益”。韩国机场公社正结合以金海、大邱、清州、襄阳、务安为门户的“地方机场五大观光圈”政策，推进各机场国际航线激活与联动旅游产品开发。",
+    "实用信息：从地方机场出发、抵达的航班及各航线座位区块，可在 mantomankorea.com 的航空标签（#flights）通过地方出发地筛选查看。韩国境内行程见 Korea Pass，日本、中国当地行程见 World Pass。"
+   ]
+  },
+  "pass": {
+   "city": {
+    "ko": "김해·청주·양양·무안",
+    "en": "Gimhae, Cheongju, Yangyang & Muan",
+    "ja": "金海・清州・襄陽・務安",
+    "zh": "金海·清州·襄阳·务安"
+   },
+   "note": {
+    "ko": "지방공항 출발 항공편과 노선별 항공 좌석 블록은 Korea Pass의 항공 탭에서 확인하세요.",
+    "en": "Check departures from regional airports and each route's seat blocks on the flights tab of Korea Pass.",
+    "ja": "地方空港発の航空便と路線別の座席ブロックはKorea Passの航空タブで。",
+    "zh": "地方机场出发航班及各航线座位区块请在 Korea Pass 航空标签查看。"
+   }
+  }
+ },
+ {
+  "id": "jumunjin-dokkaebi-fireworks-2027",
+  "cat": "food",
+  "featured": "top",
+  "date": "2026-12-24T07:35:00+09:00",
+  "read": 7,
+  "byline": {
+   "ko": "취재·글 히든로컬타임즈 문화·축제 취재팀 / 사진 자료사진",
+   "en": "Reporting by the Hidden Local Times culture and festivals desk / Photos: file",
+   "ja": "取材・文 ヒドゥンローカルタイムズ文化・祭り取材班／写真＝資料",
+   "zh": "采访·文 隐藏本地时报文化·庆典采访组／照片＝资料"
+  },
+  "place": {
+   "ko": "강릉 주문진·부산 광안리·울산 간절곶",
+   "en": "Jumunjin, Gangneung · Gwangalli, Busan · Ganjeolgot, Ulsan",
+   "ja": "江陵・注文津・釜山・広安里・蔚山・艮絶串",
+   "zh": "江陵注文津·釜山广安里·蔚山艮绝串"
+  },
+  "title": {
+   "ko": "주문진 '도깨비 불꽃축제' 첫선 — 강릉·부산·울산, 2027 해맞이 한자리",
+   "en": "Jumunjin's first Dokkaebi fireworks: Gangneung, Busan and Ulsan ring in 2027",
+   "ja": "注文津「トッケビ花火祭り」が初登場——江陵・釜山・蔚山、2027年の初日の出はここで",
+   "zh": "注文津“鬼怪烟花节”首次亮相——江陵、釜山、蔚山2027迎日出"
+  },
+  "dek": {
+   "ko": "강릉시가 31일부터 내년 1월 1일까지 주문진 도깨비 방파제·경포해변·정동진 모래시계공원에서 '2027 정미년 해맞이 행사'를 연다. 올해 처음 선보이는 '주문진 도깨비 불꽃축제'는 새해 0시 무렵부터 약 20분간 대규모 불꽃으로 밤바다를 수놓는다. 부산 광안리는 드론 3,000대, 울산 간절곶은 드론 1,800대와 떡국 1만 명분을 준비했다. 크리스마스 이브인 오늘 뚝섬 한강 마켓과 포천 동장군 축제도 문을 연다.",
+   "en": "From 31 December to 1 January, Gangneung City holds its 2027 sunrise festival at Jumunjin Dokkaebi Breakwater, Gyeongpo Beach and Jeongdongjin Sandglass Park. Making its debut this year, the Jumunjin Dokkaebi Fireworks Festival fills the night sea with a large fireworks display for about 20 minutes around midnight. Busan's Gwangalli has 3,000 drones ready, and Ulsan's Ganjeolgot 1,800 drones and 10,000 bowls of rice-cake soup. Ttukseom's riverside Christmas market and Pocheon's winter festival also open today, Christmas Eve.",
+   "ja": "江陵市は31日から来年1月1日まで、注文津トッケビ防波堤・鏡浦海水浴場・正東津砂時計公園で「2027丁未年日の出行事」を開く。今年初めて登場する「注文津トッケビ花火祭り」は、新年0時ごろから約20分間、夜空と夜の海を大規模な花火で彩る。釜山・広安里はドローン3000機、蔚山・艮絶串はドローン1800機と餅クッ1万人分を用意した。クリスマスイブの今日、トゥクソム漢江マーケットと抱川・東将軍祭りも開幕する。",
+   "zh": "江陵市将于31日至明年1月1日在注文津鬼怪防波堤、镜浦海滩、正东津沙漏公园举行“2027丁未年迎日出活动”。今年首次亮相的“注文津鬼怪烟花节”将在新年0时前后用约20分钟的大型烟花点亮夜海。釜山广安里准备3000架无人机，蔚山艮绝串准备1800架无人机和1万人份年糕汤。平安夜今天，纛岛汉江集市与抱川冬将军节也同时开幕。"
+  },
+  "img": {
+   "src": "assets/img/jumunjin.jpg",
+   "cap": {
+    "ko": "강원 강릉 주문진항. 강릉시는 31일부터 내년 1월 1일까지 주문진 도깨비 방파제·경포해변·정동진 모래시계공원에서 '2027 정미년 해맞이 행사'를 연다. (자료사진)",
+    "en": "Jumunjin harbour in Gangneung, Gangwon. From 31 December to 1 January, Gangneung City holds its 2027 sunrise festival at Jumunjin Dokkaebi Breakwater, Gyeongpo Beach and Jeongdongjin Sandglass Park. (File photo)",
+    "ja": "江原・江陵の注文津港。江陵市は31日から来年1月1日まで、注文津トッケビ防波堤・鏡浦海水浴場・正東津砂時計公園で「2027丁未年日の出行事」を開く。（資料写真）",
+    "zh": "江原江陵注文津港。江陵市将于31日至明年1月1日在注文津鬼怪防波堤、镜浦海滩、正东津沙漏公园举行“2027丁未年迎日出活动”。（资料照片）"
+   }
+  },
+  "inline": {
+   "src": "assets/img/gwangalli.jpg",
+   "cap": {
+    "ko": "부산 광안리해수욕장과 광안대교. 31일 밤 11시 50분부터 드론 3,000대와 레이저쇼가 30분간 펼쳐진다. (자료사진)",
+    "en": "Gwangalli Beach and Gwangan Bridge in Busan. From 11:50pm on 31 December, a show with 3,000 drones and lasers runs for 30 minutes. (File photo)",
+    "ja": "釜山・広安里海水浴場と広安大橋。31日午後11時50分からドローン3000機とレーザーショーが30分間繰り広げられる。（資料写真）",
+    "zh": "釜山广安里海水浴场与广安大桥。31日晚11点50分起，3000架无人机与激光秀将上演30分钟。（资料照片）"
+   }
+  },
+  "body": {
+   "ko": [
+    "강원 강릉시는 31일부터 2027년 1월 1일까지 주문진 도깨비 방파제, 경포해변 중앙광장, 정동진 모래시계공원 일원에서 '2027 정미년 해맞이 행사'를 연다. 연합뉴스에 따르면 강릉시는 기존 경포와 정동진을 중심으로 열던 해맞이 행사 권역을 올해 주문진까지 넓혔다. 행사는 31일 오후 9시부터 새해 1월 1일 새벽까지 이어지며 무료로 볼 수 있다.",
+    "올해 처음 선보이는 '주문진 도깨비 불꽃축제'가 새해의 하이라이트다. 드라마 '도깨비' 촬영지로 알려진 주문진 도깨비 방파제를 무대로 드론과 조명으로 신비로운 도깨비불을 연출하고, 특설무대 공연과 관람객 참여형 이벤트, 낙화놀이가 이어진다. 자정 카운트다운이 끝나면 2027년 1월 1일 0시 무렵부터 약 20분간 대형 불꽃이 밤바다를 수놓는다. 문화체육관광부는 행사 시간을 31일 오후 9시부터 새해 0시 30분까지, 1월 1일 오전 7시부터 8시까지로 안내하고 있다.",
+    "경포해변 중앙광장에서는 정미년 양(羊)의 해를 테마로 한 신년 조명 포토존과 소원터널이 운영되고, 정동진 모래시계공원에서는 모래시계 회전식과 축하공연, 가족 체험 행사가 열린다. 강릉시는 주문진·경포·정동진 3개 권역에 행사 관리본부를 두고 인파가 몰리는 시간대와 일출 시간대 주정차를 통제한다. 안전사고 위험이 큰 바다부채길, 정동진 다목적광장, 바다내음캠핑장, 사천 해중공원 전망대 등은 해돋이 시간대 출입이 통제된다. 배광식 강릉시 관광정책과장은 “한 해의 마지막 밤을 수놓는 화려한 불꽃부터 새해 첫 일출의 감동까지, 강릉에서 소중한 사람들과 특별한 추억을 만들어 가시길 바란다”고 말했다.",
+    "부산에서는 31일 오후 10시부터 새해 0시 20분까지 광안리해수욕장 일원에서 '2027 카운트다운 부산'이 열린다. 밤 11시 50분부터 30분간 드론 3,000대와 레이저, 광안대교 경관조명이 어우러진 '광안리 M 드론×레이저쇼' 카운트다운 특별공연이 펼쳐진다. 정미년을 상징하는 붉은 양이 밤하늘에 나타나 새해의 희망과 행운을 전한다. 행사장에는 관람객 6만 명이 몰릴 것으로 예상돼 안전 인력 500여 명이 배치된다. 귀가를 위해 부산도시철도 전 구간이 1시간 30분 연장 운행하고, 광안해변로 일부 구간은 밤 11시부터 새벽 1시까지 차량 통행이 제한된다. 밤 9시부터 새벽 1시까지는 드론 비행을 위해 해변 일대 공공·무료 와이파이가 멈추고, 공연 안내 방송은 6개 외국어로 제공된다.",
+    "울산 울주군 서생면 간절곶에서는 31일부터 '2027 간절곶 해맞이 행사'가 열린다. 31일 오후 9시 30분 송년 콘서트에 이어 새해 1월 1일 오전 5시 해맞이 공연이 열리고, 오전 5시 50분부터는 드론 1,800대와 불꽃이 '간절곶 명화전'을 주제로 새벽 하늘을 수놓는다. 잔디광장에서는 방문객 1만여 명에게 떡국을 무료로 나눠 준다. 대형 트리와 LED 조형물, 미디어아트를 결합한 야간경관전시 '포슬'도 선보인다. 임시주차장 운영 계획을 바꾼 만큼 방문 전 셔틀버스 운행과 교통 통제를 확인하는 것이 좋다.",
+    "크리스마스 이브인 오늘부터는 크리스마스 주간 축제도 잇달아 문을 연다. 서울 뚝섬한강공원 한강플플(자벌레)과 청담대교 하부에서는 24일부터 27일까지 '2026 로맨틱한강 크리스마스 마켓'이 열린다. 서울시 안내 기준 오후 1시부터 오후 9시까지 운영하며 마켓과 푸드트럭, 버스킹 공연, 포토존이 마련된다. 입장은 무료이고 7호선 자양역과 바로 연결된다. 12월 11일 시작한 광화문 마켓은 내년 1월 10일까지 광화문광장 남측과 세종로공원 일대에서 '크리스마스에 시간이 멈춘 산타마을'을 주제로 이어지며, 일~목요일 오후 5시 30분~10시, 금·토요일은 오후 10시 30분까지 문을 연다. 포천 백운계곡 동장군 축제도 오늘부터 2027년 2월 9일까지 48일간 제22회로 열려 눈썰매와 어린이 놀이시설 등을 운영하고, 허브아일랜드와 상호 입장료 35% 할인 혜택을 준다.",
+    "실용 정보: 해맞이 행사장 주변은 늦은 오후부터 교통이 통제되고 주차가 어렵기 때문에 도시철도와 셔틀버스를 이용하는 편이 좋다. 바닷가는 체감온도가 크게 떨어지는 만큼 핫팩, 방풍 외투, 장갑을 챙기고, 행사 시간은 현장 사정에 따라 바뀔 수 있어 방문 전 주최 측 공지를 확인해야 한다. 강릉·부산·울산 해맞이와 국내 인바운드 동선은 Korea Pass에서 확인할 수 있다."
+   ],
+   "en": [
+    "Gangneung in Gangwon Province holds its '2027 Jeongmi Year Sunrise Festival' from 31 December to 1 January at Jumunjin Dokkaebi Breakwater, Gyeongpo Beach central plaza and Jeongdongjin Sandglass Park. According to Yonhap News, the city has this year widened to Jumunjin a festival that had centred on Gyeongpo and Jeongdongjin. It runs from 9pm on the 31st into the early hours of 1 January and is free to watch.",
+    "The highlight is the Jumunjin Dokkaebi Fireworks Festival, held for the first time this year. Staged at Jumunjin Dokkaebi Breakwater, known as a filming location for the TV drama 'Goblin', it uses drones and lighting to conjure mysterious dokkaebi lights, followed by stage performances, visitor participation events and a nakwhanori fireworks display. When the midnight countdown ends, a large fireworks show lights the night sea for about 20 minutes from around midnight on 1 January. The Ministry of Culture, Sports and Tourism lists the festival hours as 9pm to 12:30am and 7am to 8am.",
+    "At Gyeongpo Beach central plaza, a New Year lighting photo zone and a wish tunnel themed on the sheep of the Jeongmi year are open, while Jeongdongjin Sandglass Park hosts the turning of the sandglass, celebratory performances and family activities. Gangneung City will set up festival management centres in the three areas of Jumunjin, Gyeongpo and Jeongdongjin and control parking and stopping during crowd peaks and sunrise. Some facilities with high risk — Badabuchaegil, the Jeongdongjin multipurpose plaza, Badanaeum campsite and the Sacheon undersea park observatory — will be closed at sunrise. \"From the fireworks that light the last night of the year to the first sunrise of the new one, I hope you make precious memories with the people you love here in Gangneung,\" said Bae Gwang-sik, head of the city's tourism policy division.",
+    "In Busan, '2027 Countdown Busan' runs from 10pm on the 31st to 12:20am on 1 January at Gwangalli Beach. From 11:50pm, a 30-minute 'Gwangalli M Drone x Laser Show' countdown special combines 3,000 drones, lasers and the Gwangan Bridge light display. A red sheep, the symbol of the Jeongmi year, appears in the night sky to carry wishes and good fortune for the new year. With some 60,000 spectators expected, about 500 safety staff will be deployed. All Busan metro lines run 1 hour 30 minutes later, part of Gwangallihaebyeon-ro is closed to vehicles from 11pm to 1am, and public and free Wi-Fi around the beach is suspended from 9pm to 1am for drone flights. Announcements will be given in six foreign languages.",
+    "At Ganjeolgot in Seosaeng-myeon, Ulju County, Ulsan, the '2027 Ganjeolgot Sunrise Festival' runs from the 31st. After the year-end concert at 9:30pm on the 31st, a sunrise performance begins at 5am on 1 January, and from 5:50am 1,800 drones and fireworks light the dawn sky under the theme 'Ganjeolgot Masterpieces'. Volunteers serve free rice-cake soup to about 10,000 visitors on the lawn. The night landscape exhibition 'Poseul', combining a large tree, LED sculptures and media art, is also on show. Temporary parking arrangements have changed, so visitors should check shuttle buses and traffic controls before setting out.",
+    "Christmas-week festivals open from today, Christmas Eve. The '2026 Romantic Hangang Christmas Market' runs from the 24th to the 27th at Hangang Park Ttukseom's Hangang Pleasure (Jabeolle) and under Cheongdam Bridge. Per the Seoul city listing it is open from 1pm to 9pm, with a market, food trucks, busking and photo zones; entry is free and it connects directly to Jayang Station on Line 7. The Gwanghwamun Market, which opened on 11 December, continues until 10 January around the south side of Gwanghwamun Square and Sejong-ro Park under the theme of a Santa village where time stops at Christmas, from 5:30pm to 10pm Sunday to Thursday and to 10:30pm on Fridays and Saturdays. Pocheon's Baegun Valley Dongjanggun Festival opens today for 48 days, until 9 February 2027, in its 22nd edition, with snow sledding and children's rides, and offers mutual 35 per cent admission discounts with Herb Island.",
+    "Practical notes: roads around the sunrise venues close from late afternoon and parking is difficult, so use metro and shuttle buses. Seaside wind chills are severe — bring hot packs, a windproof coat and gloves — and check organiser notices before setting out, as times may change. Gangneung, Busan and Ulsan sunrise itineraries and domestic inbound routes are on Korea Pass."
+   ],
+   "ja": [
+    "江原道江陵市は31日から2027年1月1日まで、注文津トッケビ防波堤、鏡浦海水浴場中央広場、正東津砂時計公園一帯で「2027丁未年日の出行事」を開く。聯合ニュースによると、江陵市はこれまで鏡浦と正東津を中心に開いてきた日の出行事の圏域を、今年は注文津まで広げた。行事は31日午後9時から新年1月1日の明け方まで続き、無料で観覧できる。",
+    "今年初めて登場する「注文津トッケビ花火祭り」が目玉だ。ドラマ「トッケビ」のロケ地として知られる注文津トッケビ防波堤を舞台に、ドローンと照明で神秘的なトッケビの火を演出し、特設ステージの公演、来場者参加型イベント、落花遊びが続く。年明けのカウントダウンが終わると、2027年1月1日0時ごろから約20分間、大規模な花火が夜の海を彩る。文化体育観光部は行事時間を31日午後9時～新年0時30分、1月1日午前7時～8時と案内している。",
+    "鏡浦海水浴場中央広場では丁未年の羊をテーマにした新年のイルミネーションフォトゾーンと願いトンネルが運営され、正東津砂時計公園では砂時計の回転式、祝賀公演、家族向け体験行事が開かれる。江陵市は注文津・鏡浦・正東津の3圏域に行事管理本部を置き、人が集中する時間帯と日の出の時間帯に駐停車を規制する。事故の危険が大きい海の散策路（パダブチェギル）、正東津多目的広場、海の香りキャンプ場、沙川海中公園展望台などは日の出の時間帯に立入りが禁止される。ペ・グァンシク江陵市観光政策課長は「一年の最後の夜を彩る華やかな花火から新年最初の日の出の感動まで、江陵で大切な人と特別な思い出を作ってほしい」と話した。",
+    "釜山では31日午後10時から新年0時20分まで、広安里海水浴場一帯で「2027カウントダウン釜山」が開かれる。午後11時50分から30分間、ドローン3000機とレーザー、広安大橋の景観照明が一体となった「広安里Mドローン×レーザーショー」カウントダウン特別公演が繰り広げられる。丁未年を象徴する赤い羊が夜空に現れ、新年の希望と幸運を伝える。観覧客約6万人が見込まれ、安全要員約500人が配置される。帰宅のため釜山都市鉄道全線が1時間30分延長運転され、広安海辺路の一部区間は午後11時から翌午前1時まで車両通行が制限される。午後9時から午前1時まではドローン飛行のため海辺一帯の公共・無料Wi-Fiが停止し、公演案内放送は6外国語で提供される。",
+    "蔚山広域市蔚州郡西生面の艮絶串では31日から「2027艮絶串日の出行事」が開かれる。31日午後9時30分の年末コンサートに続き、新年1月1日午前5時に日の出公演、午前5時50分からはドローン1800機と花火が「艮絶串名画展」をテーマに夜明けの空を彩る。芝生広場では来場者1万人余りに餅クッが無料で振る舞われる。大型ツリーとLED造形物、メディアアートを組み合わせた夜間景観展示「ポスル」も登場する。臨時駐車場の運用計画が変更されたため、訪問前にシャトルバスと交通規制を確認したい。",
+    "クリスマスイブの今日から、クリスマス週間の催しも相次いで開幕する。ソウル・トゥクソム漢江公園の漢江プレプレ（チャボルレ）と清潭大橋下では24日から27日まで「2026ロマンティック漢江クリスマスマーケット」が開かれる。ソウル市の案内では午後1時から午後9時までで、マーケット、フードトラック、バスキング、フォトゾーンが設けられる。入場は無料で、7号線チャヤン駅に直結する。12月11日に始まった光化門マーケットは来年1月10日まで光化門広場南側と世宗路公園一帯で「クリスマスに時間が止まったサンタ村」をテーマに続き、日～木曜は午後5時30分～10時、金・土曜は午後10時30分まで開く。抱川・白雲渓谷の東将軍祭りも今日から2027年2月9日まで48日間、第22回として開かれ、雪ぞりや子ども向け遊具などを運営、ハーブアイランドとの相互入場料35%割引もある。",
+    "実用情報：日の出行事場の周辺は午後遅くから交通規制があり駐車が難しいため、都市鉄道とシャトルバスを利用したい。海辺は体感温度が大きく下がるので、カイロ、防風の上着、手袋を用意し、行事時間は現場の事情で変わる場合があるため訪問前に主催者のお知らせを確認してほしい。江陵・釜山・蔚山の日の出と韓国内のインバウンド動線はKorea Passで確認できる。"
+   ],
+   "zh": [
+    "江原道江陵市将于31日至2027年1月1日在注文津鬼怪防波堤、镜浦海滩中央广场、正东津沙漏公园一带举行“2027丁未年迎日出活动”。据韩联社报道，江陵市今年把以往以镜浦、正东津为中心的迎日出活动范围扩大至注文津。活动从31日晚9时持续至新年1月1日凌晨，免费观看。",
+    "今年首次登场的“注文津鬼怪烟花节”是最大亮点。活动以电视剧《鬼怪》取景地注文津鬼怪防波堤为舞台，用无人机和灯光呈现神秘的鬼怪之火，并有特设舞台演出、游客参与活动和落火游戏。跨年倒计时结束后，2027年1月1日0时前后将上演约20分钟的大型烟花，点亮夜海。韩国文化体育观光部公布的活动时间为31日晚9时至新年0时30分、1月1日上午7时至8时。",
+    "镜浦海滩中央广场设有以丁未年“羊”为主题的新年灯光拍照区和许愿隧道；正东津沙漏公园则举行沙漏旋转仪式、庆祝演出和家庭体验活动。江陵市在注文津、镜浦、正东津三个区域设立活动管理本部，在人群集中时段和日出时段管制停车。海路散步道、正东津多功能广场、海香露营场、沙川海中公园观景台等风险较高的设施在日出时段禁止进入。江陵市观光政策课长裴光植表示：“从点亮一年最后一夜的华丽烟花，到新年第一缕日出的感动，希望人们在江陵与珍贵的人留下特别回忆。”",
+    "釜山将于31日晚10时至新年0时20分在广安里海水浴场一带举行“2027釜山倒计时”。晚11时50分起30分钟内，将上演由3000架无人机、激光与广安大桥景观照明联动的“广安里M无人机×激光秀”倒计时特别演出。象征丁未年的红羊将现身夜空，传递新年的希望与好运。预计观众约6万人，将部署约500名安保人员。为方便返程，釜山都市铁道全线延长运行1小时30分钟；广安海滨路部分路段晚11时至次日凌晨1时限制车辆通行；晚9时至凌晨1时，因无人机飞行，海滩一带公共及免费Wi-Fi暂停，演出广播以6种外语提供。",
+    "蔚山蔚州郡西生面艮绝串将从31日起举行“2027艮绝串迎日出活动”。31日晚9时30分举行跨年音乐会后，新年1月1日上午5时举行迎日出演出；上午5时50分起，1800架无人机与烟花以“艮绝串名画展”为主题点亮黎明天空。草坪广场将向约1万名游客免费提供年糕汤。大型圣诞树、LED造型物与媒体艺术结合的夜间景观展“Poseul”也将亮相。临时停车场运营方案有变，出行前应确认接驳巴士与交通管制信息。",
+    "平安夜今天起，圣诞周活动也陆续开幕。首尔纛岛汉江公园的汉江Playple（尺蠖）与清潭大桥下将于24日至27日举办“2026浪漫汉江圣诞集市”。按首尔市信息，开放时间为下午1时至晚9时，设有集市、餐车、街头表演和拍照区，入场免费，与地铁7号线紫阳站直接相连。12月11日开幕的光化门集市将持续至明年1月10日，在光化门广场南侧和世宗路公园一带以“圣诞节时间静止的圣诞老人村”为主题，周日至周四下午5时30分至晚10时、周五周六至晚10时30分开放。抱川白云溪谷冬将军节也从今天起至2027年2月9日举行48天（第22届），运营雪橇、儿童游乐设施等，并与香草岛乐园互享门票35%优惠。",
+    "实用信息：迎日出场地周边从傍晚起实行交通管制且停车困难，建议乘坐地铁和接驳巴士。海边体感温度很低，请备好暖宝宝、防风外套和手套；活动时间可能因现场情况调整，出行前请查看主办方公告。江陵、釜山、蔚山迎日出及韩国境内入境游路线可在 Korea Pass 查看。"
+   ]
+  },
+  "pass": {
+   "city": {
+    "ko": "강원 강릉 주문진·부산 광안리·울산 간절곶",
+    "en": "Jumunjin, Gangneung · Gwangalli, Busan · Ganjeolgot, Ulsan",
+    "ja": "江原・江陵注文津・釜山広安里・蔚山艮絶串",
+    "zh": "江原江陵注文津·釜山广安里·蔚山艮绝串"
+   },
+   "note": {
+    "ko": "강릉 해맞이·주문진 도깨비 불꽃축제와 부산·울산 해맞이 일정은 Korea Pass에서 확인하세요.",
+    "en": "Find Gangneung's sunrise festival and Jumunjin Dokkaebi fireworks, plus Busan and Ulsan sunrise events, on Korea Pass.",
+    "ja": "江陵の日の出行事・注文津トッケビ花火祭りと釜山・蔚山の日の出情報はKorea Passで。",
+    "zh": "江陵迎日出、注文津鬼怪烟花节及釜山、蔚山迎日出日程请在 Korea Pass 查看。"
+   }
+  }
+ },
+ {
   "id": "korea-grand-sale-2027-opening",
   "cat": "industry",
   "featured": "hero",

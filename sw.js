@@ -6,7 +6,7 @@
   https://mantomankorea.com/rights.html
 */
 /* 맨투맨코리아 PWA 서비스워커 — 셸은 캐시, HTML은 네트워크 우선 */
-var CACHE = 'mantoman-v123';   /* 2026-12-24 v123 — 푸터 멤버스투어(209-06-64087) 표기 + 390px 하단 겹침 정리 · 해구 에어텔 HAK23E 포함/불포함 엑셀 기준 통일 */
+var CACHE = 'mantoman-v124';   /* 2026-12-24 v124 — 히든로컬타임즈 12/24 여행뉴스 2편(지방공항 인바운드 37.4%·주문진 도깨비 불꽃축제) */
 var SHELL = [
   './', './index.html', './zh.html', './lock-gate.js', './manifest.json',
   './images/logo-mark.png', './images/mantoman-logo.png', './images/logo-mark-96.png',

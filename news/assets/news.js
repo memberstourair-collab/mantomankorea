@@ -503,6 +503,7 @@
   /* 2026-12-25 — 기사 권역에 따라 Korea Pass(국내) / World Pass(해외) 를 동적으로 표시 */
   function passKind(a) {
     if (a && a.pass && a.pass.kind) return a.pass.kind === 'world' ? 'world' : 'korea';
+    if (a && a.cat === 'korea') return 'korea';   /* 국내 중심 혼용 기사(청주~구마모토·양양~상하이 등)는 Korea Pass 배너 */
     var place = String((a && a.place && (a.place.ko || a.place.en)) || '');
     if (/중국|일본|말레이시아|베트남|대만|태국|필리핀|유럽|미국|캐나다|호주|뉴질랜드|도야마|달랏|상하이|구이저우|무이산|하이커우|쿠칭|베이징|하이난|장가계|황산/.test(place)) return 'world';
     if (/China|Japan|Malaysia|Vietnam|Taiwan|Thailand|Philippines|Europe|USA|United States|Canada|Australia|New Zealand|Toyama|Da Lat|Shanghai|Guizhou|Wuyishan|Haikou|Kuching|Beijing|Hainan/.test(place)) return 'world';

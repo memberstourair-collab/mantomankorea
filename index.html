@@ -6798,11 +6798,12 @@ function gaiSubmit(e) {
   var rr = gaiRRPayload();
   var rrRemark = '';
   try { if (rr.region_code && window.RRV2) { var rrObj = window.RRV2.remark({ code: rr.region_code, type: rr.request_type, lang: gaiDictLang() }); if (rrObj) rrRemark = rrObj.text; } } catch (eRR) { }
-  if (sbOn()) sbFetch('inquiries', { method: 'POST', body: payload, headers: { 'Prefer': 'return=representation' } })
-    .then(function (rows) {
+  if (sbOn()) sbFetch('inquiries', { method: 'POST', body: payload, headers: { 'Prefer': 'return=minimal' } })
+    .then(function () {
       try { if (window.MTA_NOTIFY) MTA_NOTIFY.send('inquiry', payload, { site: 'mantoman' }); } catch (e2) {}
-      var rowId = rows && rows[0] && rows[0].id;
-      if (rr.region_code) gaiRRSubmitRemote(rowId, rr, msg, payload);
+      /* anon 은 inquiries SELECT 권한이 없어 방금 넣은 행 id 를 돌려받지 못합니다(return=minimal 유지) →
+         notify_routing_v2 가 연락처+본문으로 방금 접수된 문의를 찾아 연결합니다. */
+      if (rr.region_code) gaiRRSubmitRemote(null, rr, msg, payload);
     })
     .catch(function () { });
   showSheet('<button class="close" data-act="close-sheet" aria-label="' + esc(gaiT('close')) + '">✕</button><div class="body" style="padding-top:22px">' +
@@ -7399,6 +7400,7 @@ function gaiRRSubmitRemote(rowId, rr, msg, payload) {
       inquiry_id: rowId || null, site: 'mantoman', kind: payload.kind, region_code: rr.region_code, request_type: rr.request_type,
       themes: rr.themes, pax: rr.pax, travel_date: rr.travel_date, budget: rr.budget,
       summary: msg.slice(0, 500), note: ($('#gaiMsg') ? String($('#gaiMsg').value || '') : '').slice(0, 1200),
+      inquiry_message: msg.slice(0, 200),
       customer_name: payload.name, customer_phone: payload.phone, customer_email: payload.email
     } } });
   }).catch(function () { });

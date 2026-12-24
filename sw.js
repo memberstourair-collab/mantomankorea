@@ -6,7 +6,7 @@
   https://mantomankorea.com/rights.html
 */
 /* 맨투맨코리아 PWA 서비스워커 — 셸은 캐시, HTML은 네트워크 우선 */
-var CACHE = 'mantoman-v130';   /* 2026-12-24 v130 — 📰 히든로컬타임즈 쿠칭 팸투어 특집 4박 6일 · 골프 3회(54홀) 갱신(ko/en/ja/zh) · 속보 티커 */
+var CACHE = 'mantoman-v131';   /* 2026-12-24 v131 — 📰 히든로컬타임즈 쿠칭 기사에 「관광·휴양·골프 쿠칭으로 초대합니다」·「법인·MICE·기업행사 맞춤 진행 가능」 4개 국어 반영 */
 var SHELL = [
   './', './index.html', './zh.html', './lock-gate.js', './manifest.json',
   './images/logo-mark.png', './images/mantoman-logo.png', './images/logo-mark-96.png',

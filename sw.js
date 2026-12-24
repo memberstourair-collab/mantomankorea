@@ -6,7 +6,7 @@
   https://mantomankorea.com/rights.html
 */
 /* 맨투맨코리아 PWA 서비스워커 — 셸은 캐시, HTML은 네트워크 우선 */
-var CACHE = 'mantoman-v141';   /* 2026-12-25 v141 — 🗺️ region_routing v2 Phase 1 (3단 지역 검색·칩 · 실시간 시차·리마크 · 유형/테마) · region-routing-v2.js?v=20261225b · 매거진 Korea Pass→World Pass 정리 · App Store/Google Play 출시 예정 문구 */
+var CACHE = 'mantoman-v142';   /* 2026-12-25 v142 — 🔐 네이버 소셜 로그인 custom:naver 연결 (mta-auth.js?v=20261225a · Supabase Custom Provider) */
 var SHELL = [
   './', './index.html', './zh.html', './lock-gate.js', './manifest.json',
   './images/logo-mark.png', './images/mantoman-logo.png', './images/logo-mark-96.png',

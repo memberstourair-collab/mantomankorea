@@ -7,7 +7,9 @@
 
   정식 오픈 전 관계자 전용 입장 잠금 (2026-12-15)
   - 입장 코드의 SHA-256 해시값만 이 파일에 둡니다(평문 없음).
-  - 한 번 풀면 localStorage 토큰으로 새로고침·이동에서도 유지됩니다.
+  - 2026-12-24 — 통과 토큰을 sessionStorage에만 둡니다. 같은 탭 안에서 새로고침·하위 페이지 이동(/news/ 등)
+    후 ← 뒤로 돌아올 때는 유지되고, 새 탭·브라우저/앱 재실행(재접속) 시에는 반드시 코드를 다시 입력합니다.
+    예전 기기의 localStorage 영구 토큰(mmGateToken)은 로드 즉시 삭제합니다.
   - 풋터의 「🔒 화면 다시 잠그기」로 언제든 다시 잠글 수 있습니다.
   - 잠금 중에는 뒤쪽 본문이 스크롤·클릭·포커스되지 않습니다.
 */
@@ -18,16 +20,23 @@
   var STORE_KEY = 'mmGateToken';
   var STORE_VAL = 'mm-open-v1-' + CODE_SHA256.slice(0, 16);
 
+  /* 2026-12-24 — 예전 localStorage에 남아 있는 영구 입장 토큰은 로드 즉시 지웁니다(기존 기기도 다음 방문부터 재입력). */
+  function purgeLegacyToken() {
+    try { window.localStorage.removeItem(STORE_KEY); } catch (e) { }
+  }
   function readToken() {
-    try { return window.localStorage.getItem(STORE_KEY); } catch (e) { return null; }
+    try { return window.sessionStorage.getItem(STORE_KEY); } catch (e) { return null; }
   }
   function writeToken() {
-    try { window.localStorage.setItem(STORE_KEY, STORE_VAL); } catch (e) { }
+    try { window.sessionStorage.setItem(STORE_KEY, STORE_VAL); } catch (e) { }
   }
   function clearToken() {
+    try { window.sessionStorage.removeItem(STORE_KEY); } catch (e) { }
     try { window.localStorage.removeItem(STORE_KEY); } catch (e) { }
   }
   function isOpen() { return readToken() === STORE_VAL; }
+
+  purgeLegacyToken();
 
   function whenReady(fn) {
     if (document.readyState === 'loading') {

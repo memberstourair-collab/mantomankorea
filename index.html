@@ -1814,6 +1814,8 @@ body:has(#mmGate) #mbkFab{opacity:0!important;pointer-events:none!important}
 #themeHall .lvh-promo .lvh-promo-ic{background:#FFF3E0}
 #themeHall .mlv-bar .mlv-bar-ic{background:#EAF2FB}
 #themeHall .th-sangjo .th-ic{background:#F3EEFB}
+#themeHall .th-news{border-color:#BFD3EE}
+#themeHall .th-news .th-ic{background:#E8EEF9}
 
 /* ── ③ 플로팅 버튼 — 폰(≤619px)에서는 탭바 위 한 줄, 겹침 0 ────────── */
 @media (max-width:619px){
@@ -1873,10 +1875,15 @@ html.gft-on #appBarHost,html.lvh-on #appBarHost,html.sj-on #appBarHost{display:n
       <div>
         <!-- 2026-12-12 · 첫 화면 상품 바로가기 : 국내 → 해외 → 항공 → 호텔 (renderChannels가 채움) -->
         <div class="qc" id="quickCats" role="group" aria-label="국내 · 해외 · 항공 · 호텔 바로 가기"></div>
-        <!-- 2026-12-24 · 테마관 한 줄 — 흩어져 있던 채널(골프·파크골프·M-Live·기업관·글로벌 라이프관·상조·여긴 어디지?·환율/주식)을 가로 스크롤 한 줄로 -->
+        <!-- 2026-12-24 · 테마관 한 줄 — 흩어져 있던 채널(히든로컬타임즈·골프·파크골프·M-Live·기업관·글로벌 라이프관·상조·여긴 어디지?·환율/주식)을 가로 스크롤 한 줄로 -->
         <section class="theme-sec" id="channels" aria-label="테마관">
           <div class="theme-hall" id="themeHall" role="group" aria-label="테마관">
             <span class="theme-hall-hd">테마관</span>
+            <!-- 📰 히든로컬타임즈 — 여행정보신문(로컬 트래블 매거진 /news/) 바로가기 (2026-12-24) -->
+            <a class="th-chip th-news" href="/news/" aria-label="히든로컬타임즈 열기">
+              <span class="th-ic" aria-hidden="true">📰</span>
+              <span class="th-tx"><b>히든로컬타임즈</b></span>
+            </a>
           <!-- ⛳ 골프 · 🏌️ 파크골프 — 테마 채널 바 (2026-12-21 · mm-golf.js) -->
           <div class="themebar" id="golfThemeBar" role="group" aria-label="테마 채널">
             <span class="themebar-hd">테마 채널</span>
@@ -10655,7 +10662,7 @@ faInit();
   });
 })();
 </script>
-<script src="mm-i18n-data.js?v=20261224c"></script>
+<script src="mm-i18n-data.js?v=20261224d"></script>
 <script src="mm-pass-i18n.js?v=20261216a"></script>
 <script src="brand-i18n.js?v=20261224a"></script>
 <script src="mm-i18n.js?v=20261218b" defer></script>

@@ -3070,3 +3070,12 @@ Object.assign(window.MM_I18N_DATA, {
   "he": "שם המוצר, האזור והתנאים הבסיסיים ממולאים אוטומטית — שנו רק את הנדרש ובקשו הצעת מחיר."
  }
 });
+
+
+/* 2026-12-24 — 📰 히든로컬타임즈 테마관 칩 + 매거진 메뉴 라벨 (15개 국어) [theme-news-20261224] */
+Object.assign(window.MM_I18N_DATA, {
+  "히든로컬타임즈": {"ko":"히든로컬타임즈","en":"Hidden Local Times","zh":"隐藏本地时报","zh-TW":"隱藏本地時報","ja":"ヒドゥンローカルタイムズ","ru":"Хидден Локал Таймс","es":"Hidden Local Times","vi":"Hidden Local Times","th":"ฮิดเดนโลคอลไทมส์","id":"Hidden Local Times","fr":"Hidden Local Times","ar":"هيدن لوكال تايمز","hi":"हिडन लोकल टाइम्स","el":"Χίντεν Λόκαλ Τάιμς","he":"הידן לוקאל טיימס"},
+  "히든로컬타임즈 열기": {"ko":"히든로컬타임즈 열기","en":"Open Hidden Local Times","zh":"打开隐藏本地时报","zh-TW":"開啟隱藏本地時報","ja":"ヒドゥンローカルタイムズを開く","ru":"Открыть «Хидден Локал Таймс»","es":"Abrir Hidden Local Times","vi":"Mở Hidden Local Times","th":"เปิดฮิดเดนโลคอลไทมส์","id":"Buka Hidden Local Times","fr":"Ouvrir Hidden Local Times","ar":"افتح هيدن لوكال تايمز","hi":"हिडन लोकल टाइम्स खोलें","el":"Άνοιγμα Χίντεν Λόκαλ Τάιμς","he":"פתיחת הידן לוקאל טיימס"},
+  "로컬 트래블 매거진": {"ko":"로컬 트래블 매거진","en":"Local Travel Magazine","zh":"本地旅行杂志","zh-TW":"本地旅行雜誌","ja":"ローカルトラベルマガジン","ru":"Локальный туристический журнал","es":"Revista de viajes locales","vi":"Tạp chí du lịch địa phương","th":"นิตยสารท่องเที่ยวท้องถิ่น","id":"Majalah Wisata Lokal","fr":"Magazine de voyage local","ar":"مجلة السفر المحلية","hi":"लोकल ट्रैवल मैगज़ीन","el":"Τοπικό ταξιδιωτικό περιοδικό","he":"מגזין טיולים מקומי"},
+  "히든로컬타임즈 · 로컬·여행 뉴스": {"ko":"히든로컬타임즈 · 로컬·여행 뉴스","en":"Hidden Local Times · local & travel news","zh":"隐藏本地时报 · 本地·旅游新闻","zh-TW":"隱藏本地時報 · 本地·旅遊新聞","ja":"ヒドゥンローカルタイムズ · ローカル・旅行ニュース","ru":"Хидден Локал Таймс · местные и туристические новости","es":"Hidden Local Times · noticias locales y de viaje","vi":"Hidden Local Times · tin tức địa phương & du lịch","th":"ฮิดเดนโลคอลไทมส์ · ข่าวท้องถิ่นและการท่องเที่ยว","id":"Hidden Local Times · berita lokal & wisata","fr":"Hidden Local Times · actualités locales et voyages","ar":"هيدن لوكال تايمز · أخبار محلية وسياحية","hi":"हिडन लोकल टाइम्स · स्थानीय व यात्रा समाचार","el":"Χίντεν Λόκαλ Τάιμς · τοπικά και ταξιδιωτικά νέα","he":"הידן לוקאל טיימס · חדשות מקומיות וטיולים"}
+});

@@ -20,6 +20,13 @@
     항상 표시하고(스크롤해도 고정 · /corp/ 에서 여는 모든 시트 상단 바에도 함께), 누르면 즉시 /(맨투맨코리아 본체)로
     나갑니다. 「← 뒤로가기」도 history 맨 처음이면 / 로 빠져나옵니다(MM_NAV.userBack 보정).
     데모 기업(CORP-DEMO)이면 상단 힌트·시트 배지·제목에 (데모) 를 함께 보여 줍니다.
+  · 🏛️ M·I·C·E 4축 + 30초 맞춤 견적(RFP) + 파트너 포트폴리오 (2026-12-24)
+    — 기업행사·MICE 전문 파트너는 고정 상품가가 아니라 「목적(M/I/C/E) → RFP(제안 요청) → 맞춤 견적」 구조로 응대합니다.
+    — 대시보드에 「🏛️ MICE · 기업행사 맞춤」 배너·타일을 추가하고, 전용 시트(miceSheet)에서
+      M·I·C·E 4축 목적 탭 · 30초 RFP 폼 · 파트너 포트폴리오 카드 슬롯(샘플 배지 · 금액 없음)을 제공합니다.
+    — RFP 접수: Supabase inquiries (kind='mice_rfp' · corp_meta.inquiry_type='mice_rfp' · [CORP_META])
+      → 실패 시 기기 저장 + 메일토(memberstourair@gmail.com) 폴백 안내 → 성공 시 「✅ 접수 완료」 배지.
+    — 기존 CORP-DEMO 로그인 · 출장 규정 · 쿠칭 4박6일 MICE · 베이징 로봇격투 Track B(MTA-OB-BJRB-B) · ← 나가기는 그대로 보존.
 */
 (function () {
   'use strict';
@@ -78,6 +85,17 @@
   }
   function readJson(key) { try { return JSON.parse(localStorage.getItem(key) || 'null'); } catch (e) { return null; } }
   function writeJson(key, v) { try { if (v == null) localStorage.removeItem(key); else localStorage.setItem(key, JSON.stringify(v)); } catch (e) { } }
+  function langNow() { try { return (window.MM_I18N && MM_I18N.lang) ? MM_I18N.lang() : 'ko'; } catch (e) { return 'ko'; } }
+  /* 동적으로 숫자·값이 섞이는 문구용 — 사전(mm-i18n-data.js)의 ko 키를 현재 언어로 (없으면 ko 그대로) */
+  function tl(ko) {
+    try {
+      var lg = langNow(); if (lg === 'ko') return ko;
+      var row = (window.MM_I18N_DATA || {})[ko];
+      if (row) return row[lg] || row.en || ko;
+    } catch (e) { }
+    return ko;
+  }
+  function cabinLabel(c) { return tl(CABIN_KO[c] || c); }
 
   /* ------------------------------------------------------------ color / logo */
   function hexRgb(hex) {
@@ -518,11 +536,116 @@
     + '@media (max-width:420px){.mm-sheet-nav .mm-corp-exit-btn{padding:0 12px;font-size:12.5px;margin-left:6px}.mm-sheet-nav .mm-corp-exit-btn .arr{font-size:14px}}'
     + '@media (max-width:360px){#mmCorpExitBar .mm-exit-in{gap:6px}.mm-corp-exit-btn{padding:0 11px;font-size:12px}.mm-exit-hint{font-size:10.5px}html.mm-corp-on .mm-sheet-nav .mm-corp-exit-btn{padding:0 9px;font-size:11.5px;margin-left:4px}html.mm-corp-on .mm-sheet-nav .mm-back-btn{padding:0 10px;font-size:12px}}';
 
+
+  /* 🏛️ MICE · 기업행사 — 4축 탭 · 30초 RFP · 포트폴리오 (2026-12-24) */
+  var CSS6 = ''
+    + '.cs-mice{display:flex;align-items:center;gap:10px;width:100%;min-width:0;margin:2px 0 12px;padding:12px 12px;border:1.5px solid #C9D8F4;border-radius:16px;background:linear-gradient(135deg,#F4F7FF 0%,#EEF8F7 100%);color:inherit;font:inherit;text-align:left;cursor:pointer;box-shadow:0 8px 18px -14px rgba(24,60,120,.5);transition:transform .15s,border-color .15s}'
+    + '.cs-mice:hover,.cs-mice:focus-visible{transform:translateY(-1px);border-color:#3E6FD8;outline:none}'
+    + '.cs-mice .cs-mice-ic{flex:0 0 38px;width:38px;height:38px;border-radius:12px;background:#E3EAFF;display:grid;place-items:center;font-size:19px;line-height:1}'
+    + '.cs-mice .cs-mice-tx{min-width:0;display:flex;flex-direction:column;line-height:1.3;text-align:left}'
+    + '.cs-mice .cs-mice-tx b{font-size:13.5px;font-weight:800;letter-spacing:-.03em;color:#17305F}'
+    + '.cs-mice .cs-mice-tx small{font-size:10.5px;font-weight:700;color:#54688F;word-break:keep-all;line-height:1.35;margin-top:2px}'
+    + '.cs-mice .cs-mice-go{flex:none;margin-left:auto;font-size:11px;font-weight:800;color:#2F5BC4;background:#E7EDFF;border-radius:999px;padding:5px 9px;white-space:nowrap}'
+    + '.cs-tile.mice{grid-column:1/-1;border-color:#C9D8F4;background:linear-gradient(180deg,#FAFBFF,#F0F5FF)}'
+    + '.cs-tile.mice .cs-ic{background:#E3EAFF}'
+    + '.cs-tile.mice .cs-go{color:#2F5BC4}'
+    + '.mice-sheet{padding-left:16px!important;padding-right:16px!important}'
+    + '.mc-hero{position:relative;overflow:hidden;border-radius:20px;padding:18px 16px 16px;margin:0 0 14px;color:#fff;background:linear-gradient(104deg,#0A2540 0%,#123A6B 48%,#1C5FA8 100%);box-shadow:0 18px 34px -24px rgba(8,30,70,.8)}'
+    + '.mc-hero::after{content:"";position:absolute;right:-60px;top:-60px;width:190px;height:190px;border-radius:50%;background:radial-gradient(circle,rgba(244,201,93,.32),rgba(244,201,93,0) 68%);pointer-events:none}'
+    + '.mc-kick{position:relative;z-index:1;display:inline-flex;align-items:center;gap:5px;font-size:10px;font-weight:800;letter-spacing:.1em;color:#F6D77A;border:1px solid rgba(246,215,122,.45);background:rgba(246,215,122,.12);border-radius:999px;padding:4px 10px}'
+    + '.mc-hero h3{position:relative;z-index:1;margin:10px 0 5px;font-size:21px;font-weight:800;letter-spacing:-.03em;line-height:1.25;color:#fff;word-break:keep-all}'
+    + '.mc-hero p{position:relative;z-index:1;margin:0;font-size:12px;line-height:1.6;color:rgba(235,244,255,.92);word-break:keep-all}'
+    + '.mc-hero p code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:11px;font-weight:800;color:#0B3A6B;background:#EAF2FF;border-radius:6px;padding:1px 6px;margin-left:3px}'
+    + '.mc-hchips{position:relative;z-index:1;display:flex;flex-wrap:wrap;gap:5px 6px;margin:10px 0 0}'
+    + '.mc-hchips span{font-size:11px;font-weight:700;color:#EAF2FF;background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:4px 9px;white-space:nowrap}'
+    + '.mc-hero-acts{position:relative;z-index:1;display:flex;gap:7px;flex-wrap:wrap;margin:14px 0 0}'
+    + '.mc-hcta,.mc-hghost{min-height:44px;padding:0 16px;border-radius:12px;font:inherit;font-size:13px;font-weight:800;font-family:inherit;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:5px;white-space:nowrap}'
+    + '.mc-hcta{border:0;background:linear-gradient(135deg,#FFD66B,#F2B33D);color:#12294F;box-shadow:0 12px 22px -14px rgba(0,0,0,.55)}'
+    + '.mc-hghost{background:rgba(255,255,255,.10);border:1.5px solid rgba(255,255,255,.38);color:#fff}'
+    + '.mc-sec-h{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap;margin:16px 0 8px;font-size:13px;font-weight:800;color:#0B2228;letter-spacing:-.02em}'
+    + '.mc-sec-h small{font-size:11px;font-weight:600;color:#6b7f7d}'
+    + '.mc-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin:0 0 8px}'
+    + '.mc-tab{display:flex;flex-direction:column;align-items:center;gap:2px;min-width:0;padding:9px 3px 8px;border:1.5px solid #D5E0F2;border-radius:14px;background:#fff;font:inherit;font-family:inherit;text-align:center;cursor:pointer;color:#1B335E;transition:transform .15s,border-color .15s,background .15s}'
+    + '.mc-tab:active{transform:scale(.98)}'
+    + '.mc-tab b{font-size:19px;font-weight:800;line-height:1;letter-spacing:-.02em;color:#2F5BC4}'
+    + '.mc-tab span{font-size:11px;font-weight:800;letter-spacing:-.01em}'
+    + '.mc-tab small{font-size:9px;font-weight:700;color:#6a7c98;line-height:1.25;word-break:keep-all}'
+    + '.mc-tab.on{background:linear-gradient(180deg,#2C63C8,#1C4A9E);border-color:transparent;box-shadow:0 10px 20px -14px rgba(20,55,120,.8)}'
+    + '.mc-tab.on b,.mc-tab.on span,.mc-tab.on small{color:#fff}'
+    + '.mc-panel{border:1.5px solid #D5E0F2;border-radius:16px;background:#fff;padding:13px 13px 12px;box-shadow:0 12px 28px -24px rgba(20,55,120,.6)}'
+    + '.mc-axis-h{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px}'
+    + '.mc-axis-h b{font-size:15px;font-weight:800;letter-spacing:-.03em;color:#17305F}'
+    + '.mc-axis-h span{font-size:11.5px;font-weight:800;color:#2F5BC4}'
+    + '.mc-axis-d{margin:5px 0 9px;font-size:12px;line-height:1.6;color:#48607c;word-break:keep-all}'
+    + '.mc-chips2{display:flex;flex-wrap:wrap;gap:5px;margin:0 0 10px}'
+    + '.mc-chip{font-size:10.5px;font-weight:800;color:#1E4A8C;background:#EDF3FF;border:1px solid #D3E1FA;border-radius:999px;padding:3px 9px;white-space:nowrap}'
+    + '.mc-links{display:grid;gap:6px;margin:0 0 10px}'
+    + '.mc-link{display:flex;align-items:center;gap:6px;width:100%;min-height:42px;padding:7px 11px;border:1.5px solid #E3D7B4;border-radius:12px;background:linear-gradient(180deg,#FFFDF5,#FFF8E6);color:#6A4E0E;font:inherit;font-family:inherit;font-size:12px;font-weight:800;text-decoration:none;text-align:left;line-height:1.35;cursor:pointer;box-sizing:border-box}'
+    + '.mc-axis-cta{width:100%;min-height:44px;padding:8px 12px;border-radius:12px;border:0;background:linear-gradient(135deg,#2C63C8,#1C4A9E);color:#fff;font:inherit;font-family:inherit;font-size:13px;font-weight:800;cursor:pointer;line-height:1.3}'
+    + '.mc-rfp-wrap,.mc-pf-wrap{scroll-margin-top:74px}'
+    + '.mc-rfp-form{background:#fff;border:1.5px solid #D5E0F2;border-radius:18px;padding:13px;box-shadow:0 12px 28px -22px rgba(20,55,120,.65)}'
+    + '.mc-rfp-form.mc-flash{animation:mcFlash 1.1s ease}'
+    + '@keyframes mcFlash{0%{box-shadow:0 0 0 0 rgba(60,110,220,.55)}100%{box-shadow:0 0 0 12px rgba(60,110,220,0)}}'
+    + '.mc-auto{display:flex;flex-wrap:wrap;gap:5px 7px;align-items:center;margin:0 0 10px;font-size:11px;font-weight:700;color:#45605f}'
+    + '.mc-auto span{display:inline-flex;align-items:center;gap:4px;background:#F1F5FD;border:1px solid #D5E0F2;border-radius:999px;padding:4px 9px}'
+    + '.mc-auto code{font-family:ui-monospace,Menlo,Consolas,monospace;font-weight:800;font-size:10.5px;color:#1B4A8C}'
+    + '.mc-row{margin:0 0 9px;min-width:0}'
+    + '.mc-rfp-form label{display:block;font-size:11px;font-weight:800;color:#45605f;margin:0 0 4px}'
+    + '.mc-rfp-form .opt{font-weight:600;color:#8DA3A0}'
+    + '.mc-rfp-form input,.mc-rfp-form select,.mc-rfp-form textarea{width:100%;box-sizing:border-box;height:42px;padding:0 10px;border:1.5px solid #D5E0F2;border-radius:11px;background:#fff;font:inherit;font-size:13px;color:#0D2E2C;font-family:inherit}'
+    + '.mc-rfp-form textarea{height:auto;min-height:82px;padding:9px 10px;resize:vertical;line-height:1.5}'
+    + '.mc-rfp-form input:focus,.mc-rfp-form select:focus,.mc-rfp-form textarea:focus{outline:none;border-color:#3E6FD8;box-shadow:0 0 0 3px rgba(62,111,216,.15)}'
+    + '.mc-seg{display:flex;gap:5px;flex-wrap:wrap}'
+    + '.mc-seg-b{flex:1 1 auto;min-width:0;height:40px;padding:0 6px;border-radius:11px;border:1.5px solid #D5E0F2;background:#F7F9FE;font:inherit;font-family:inherit;font-size:12px;font-weight:800;color:#2D4566;cursor:pointer;white-space:nowrap}'
+    + '.mc-seg-b.on{background:linear-gradient(135deg,#2C63C8,#1C4A9E);border-color:transparent;color:#fff}'
+    + '.mc-seg4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}'
+    + '.mc-seg4 .mc-seg-b{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;height:46px;padding:0 2px;font-size:10.5px;line-height:1.15}'
+    + '.mc-seg4 .mc-seg-b b{font-size:15px;line-height:1;font-weight:800}'
+    + '.mc-two{display:grid;grid-template-columns:1fr 1fr;gap:9px}'
+    + '.mc-err{color:#b4231f;font-size:11.5px;font-weight:800;min-height:16px;margin:2px 0 6px;line-height:1.45}'
+    + '.mc-sub{height:auto;min-height:48px;white-space:normal;line-height:1.3;font-size:14px}'
+    + '.mc-foot{margin:7px 0 0;font-size:10.5px;color:#7A8F8C;line-height:1.5;text-align:center}'
+    + '.mc-done{background:#fff;border:1.5px solid #BFE8DC;border-radius:18px;padding:20px 14px;text-align:center;box-shadow:0 12px 28px -22px rgba(8,120,116,.65)}'
+    + '.mc-done-badge{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:800;color:#0B7A47;background:#E7F8EF;border:1px solid #B9E8D0;border-radius:999px;padding:5px 12px;margin:0 0 8px}'
+    + '.mc-done h4{margin:0 0 4px;font-size:17px;font-weight:800;letter-spacing:-.03em;color:#0D2E2C}'
+    + '.mc-done p{margin:0;font-size:12px;color:#5E7C79;line-height:1.55}'
+    + '.mc-done p.ref b{color:#0B4A8C}'
+    + '.mc-done p.ref code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:11px;font-weight:800;color:#0B6B67;background:#F1FAF8;border:1px solid #BDE9E4;border-radius:6px;padding:1px 5px;margin-left:3px}'
+    + '.mc-recap{display:flex;flex-wrap:wrap;justify-content:center;gap:5px;margin:10px 0}'
+    + '.mc-recap span{font-size:11px;font-weight:800;color:#1E4A8C;background:#EDF3FF;border:1px solid #D3E1FA;border-radius:999px;padding:3px 9px;white-space:nowrap}'
+    + '.mc-done-acts{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin:10px 0 0}'
+    + '.mc-done-acts a,.mc-done-acts button{min-height:40px;padding:0 12px;border-radius:11px;font:inherit;font-family:inherit;font-size:12px;font-weight:800;display:inline-flex;align-items:center;justify-content:center;gap:4px;text-decoration:none;cursor:pointer;white-space:nowrap}'
+    + '.mc-done-acts a{border:1.5px solid #12B7B0;background:#fff;color:#0A7D78}'
+    + '.mc-done-acts button{border:1.5px solid #D5E0F2;background:#F7F9FE;color:#2D4566}'
+    + '.mc-fail{margin:0 0 10px;padding:12px;border-radius:14px;border:1.5px solid #F3D6A6;background:#FFF9EE}'
+    + '.mc-fail b{display:block;font-size:13px;font-weight:800;color:#8A4B10;margin-bottom:4px}'
+    + '.mc-fail p{margin:0 0 8px;font-size:11.5px;line-height:1.55;color:#6A4E20;word-break:keep-all}'
+    + '.mc-fail-acts{display:flex;flex-wrap:wrap;gap:6px}'
+    + '.mc-fail-acts a,.mc-fail-acts button{min-height:40px;padding:0 12px;border-radius:11px;font:inherit;font-family:inherit;font-size:12px;font-weight:800;display:inline-flex;align-items:center;justify-content:center;gap:4px;text-decoration:none;cursor:pointer;white-space:nowrap}'
+    + '.mc-fail-acts a:first-child{border:0;background:linear-gradient(135deg,#2C63C8,#1C4A9E);color:#fff}'
+    + '.mc-fail-acts a+a,.mc-fail-acts button{border:1.5px solid #E6CE9E;background:#fff;color:#6A4E0E}'
+    + '.mc-pf-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}'
+    + '.mc-pf{display:flex;flex-direction:column;min-width:0;padding:11px 11px 10px;border:1.5px solid #D5E0F2;border-radius:15px;background:#fff;box-shadow:0 8px 18px -16px rgba(20,55,120,.5)}'
+    + '.mc-pf-top{display:flex;align-items:center;justify-content:space-between;gap:5px;margin-bottom:5px}'
+    + '.mc-pf-axis{font-size:9.5px;font-weight:800;letter-spacing:.02em;color:#1E4A8C;background:#EDF3FF;border:1px solid #D3E1FA;border-radius:999px;padding:2px 7px;white-space:nowrap}'
+    + '.mc-pf-sample{font-size:9px;font-weight:800;color:#8A6414;background:#FBF0D2;border:1px solid #F0E0B4;border-radius:999px;padding:2px 7px;white-space:nowrap}'
+    + '.mc-pf h4{margin:0 0 4px;font-size:13px;font-weight:800;letter-spacing:-.03em;color:#12294F;line-height:1.3;word-break:keep-all}'
+    + '.mc-pf-kv{display:flex;flex-wrap:wrap;gap:2px 8px;font-size:10.5px;color:#5a708c;font-weight:700}'
+    + '.mc-pf-kv b{color:#17305F;font-weight:800}'
+    + '.mc-pf p{margin:5px 0 0;font-size:10.5px;line-height:1.5;color:#5a708c;word-break:keep-all}'
+    + '.mc-note{margin:8px 0 0;font-size:10.5px;color:#7A8F8C;line-height:1.5}'
+    + '.mc-slot{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:9px 0 0;padding:10px 11px;border:1.5px dashed #C9D8F4;border-radius:14px;background:#FAFCFF}'
+    + '.mc-slot-tx{flex:1 1 180px;min-width:0;font-size:11px;font-weight:700;color:#55698C;line-height:1.5;word-break:keep-all}'
+    + '.mc-slot-tx b{display:block;font-size:12px;font-weight:800;color:#17305F;margin-bottom:2px}'
+    + '.mc-slot-a{flex:none;min-height:38px;padding:0 12px;border-radius:10px;border:1.5px solid #3E6FD8;background:#fff;color:#1E4A8C;font:inherit;font-family:inherit;font-size:11.5px;font-weight:800;text-decoration:none;display:inline-flex;align-items:center;white-space:nowrap}'
+    + '@media (max-width:560px){.mc-tabs{gap:4px}.mc-tab{padding:8px 2px 7px;border-radius:12px}.mc-tab b{font-size:17px}.mc-tab span{font-size:10px}.mc-tab small{font-size:8.5px}.mc-two{grid-template-columns:1fr;gap:0}.mc-hero h3{font-size:19px}.mc-hero-acts .mc-hcta,.mc-hero-acts .mc-hghost{flex:1 1 100%}.mc-pf-grid{grid-template-columns:1fr}}'
+    + '@media (max-width:360px){.mc-seg4{grid-template-columns:repeat(2,minmax(0,1fr))}}';
+
   function injectCss() {
     if (document.getElementById('mmCorpCss')) return;
     var st = document.createElement('style');
     st.id = 'mmCorpCss';
-    st.textContent = CSS + CSS2 + CSS3 + CSS4 + CSS5;
+    st.textContent = CSS + CSS2 + CSS3 + CSS4 + CSS5 + CSS6;
     (document.head || document.documentElement).appendChild(st);
   }
 
@@ -595,6 +718,14 @@
     window.showSheet = function (html) {
       var r = orig.apply(this, arguments);
       try { paintSheetExit(); } catch (e) { }
+      /* 2026-12-24 — 새로 그려진 시트(대시보드·MICE·통역·견적·골프·로그인 …)를 현재 언어로 다시 입힙니다.
+         mm-i18n 자동 패스가 늦거나 건너뛴 경우를 대비한 직접 apply (한국어 모드에서는 아무 일도 하지 않음) */
+      try {
+        if (window.MM_I18N && typeof MM_I18N.apply === 'function' && MM_I18N.lang() !== 'ko') {
+          setTimeout(function () { try { MM_I18N.apply(); } catch (e0) { } }, 40);
+          setTimeout(function () { try { MM_I18N.apply(); } catch (e1) { } }, 420);
+        }
+      } catch (e) { }
       return r;
     };
   }
@@ -606,6 +737,7 @@
        「🏢 기업 전용관」 대시보드 시트를 깔끔하게 열어 줍니다 — 6대 기능 · 출장 규정 · 월말 정산.
      · 시트를 닫아도 메인 화면은 깨끗하고, 폴더 카드를 다시 누르면 대시보드가 열립니다. */
   var CORP_TILES = [
+    { act: 'mice',     ic: '🏛️', t: 'MICE · 기업행사',      s: 'M·I·C·E 4축 목적별 제안 · 30초 맞춤 견적(RFP) · 파트너 포트폴리오', cls: 'mice' },
     { act: 'travel',   ic: '✈️', t: '항공 · 호텔 조회',      s: '실시간 항공·호텔 · 출장 규정·한도 확인' },
     { act: 'interp',   ic: '🗣️', t: '기업 실시간 통역관',    s: 'QR 동시 통역방 · 회의록 내보내기' },
     { act: 'quote',    ic: '📋', t: '국내 · 해외 맞춤 견적',  s: '출장 · 워크숍 · 바이어 의전 견적' },
@@ -620,13 +752,13 @@
     var code = cfg.corp_code;
     var pol = cfg.policy || normPolicy({});
     var adminUrl = (ag && ag.corp && ag.corp.adminUrl) || 'https://memberstourkorea.com/#corp';
-    var cabinTxt = (pol.cabins || ['economy']).map(function (c) { return CABIN_KO[c] || c; }).join('·');
+    var cabinTxt = (pol.cabins || ['economy']).map(function (c) { return cabinLabel(c); }).join('·');
     var polChips = ''
-      + '<span>✈️ 허용 캐빈 ' + esc(cabinTxt) + (pol.businessExecOnly ? ' · 비즈니스는 임원실만' : '') + '</span>'
-      + (pol.hotelCap ? '<span>🏨 1박 상한 ' + won(pol.hotelCap) + '원</span>' : '')
-      + (pol.approvalThreshold ? '<span>🧾 ' + won(pol.approvalThreshold) + '원 초과 시 팀장 승인</span>' : '')
-      + '<span>💳 법인 후불 · 복지포인트 ' + esc(pol.welfarePct) + '%</span>'
-      + '<span>📅 매월 ' + esc(pol.settleDay) + '일 월말 통합 정산</span>';
+      + '<span>✈️ ' + esc(tl('허용 캐빈')) + ' ' + esc(cabinTxt) + (pol.businessExecOnly ? ' · ' + esc(tl('비즈니스는 임원실만')) : '') + '</span>'
+      + (pol.hotelCap ? '<span>🏨 ' + esc(tl('1박 상한 {n}원').replace('{n}', won(pol.hotelCap))) + '</span>' : '')
+      + (pol.approvalThreshold ? '<span>🧾 ' + esc(tl('{n}원 초과 시 팀장 승인').replace('{n}', won(pol.approvalThreshold))) + '</span>' : '')
+      + '<span>💳 ' + esc(tl('법인 후불 · 복지포인트 {n}%').replace('{n}', String(pol.welfarePct))) + '</span>'
+      + '<span>📅 ' + esc(tl('매월 {n}일 월말 통합 정산').replace('{n}', String(pol.settleDay))) + '</span>';
     var tiles = CORP_TILES.map(function (x) {
       var attr = x.actAttr ? x.actAttr : ('data-corp-act="' + x.act + '"');
       return '<button type="button" class="cs-tile' + (x.cls ? ' ' + x.cls : '') + '" ' + attr + '>' +
@@ -644,6 +776,12 @@
             '<p>기업 코드 <code>' + esc(code) + '</code> — 출장·복지 여행을 한 곳에서</p>' +
           '</div>' +
         '</div>' +
+        /* 🏛️ 2026-12-24 — MICE · 기업행사 맞춤 배너 (누르면 MICE 시트) */
+        '<button type="button" class="cs-mice" data-corp-act="mice" aria-label="MICE · 기업행사 맞춤 — M I C E 4축 · 30초 맞춤 견적(RFP)">' +
+          '<span class="cs-mice-ic" aria-hidden="true">🏛️</span>' +
+          '<span class="cs-mice-tx"><b>MICE · 기업행사 맞춤</b><small>M · I · C · E 4축 목적별 제안 · 30초 맞춤 견적(RFP) · 파트너 포트폴리오</small></span>' +
+          '<span class="cs-mice-go" aria-hidden="true">RFP ›</span>' +
+        '</button>' +
         '<div class="cs-sec-h">📌 우리 회사 출장 규정</div>' +
         '<div class="cs-pol">' + polChips + '</div>' +
         '<div class="cs-sec-h">🧭 기업 전용관 메뉴 <small>누르면 바로 열립니다</small></div>' +
@@ -657,7 +795,7 @@
         '<span class="cs-go" aria-hidden="true">›</span></button>' +
         '</div>' +
         '<div class="cs-admin">' +
-          '<div>📊 <b>월말 통합 정산</b> — <code>' + esc(code) + '</code> 코드로 접수된 예약·문의는 멤버스투어 <b>기업 전용관(B2E)</b> 승인 큐 · 매월 ' + esc(pol.settleDay) + '일 월말 통합 정산에 자동으로 모입니다.</div>' +
+          '<div>📊 <b>' + esc(tl('월말 통합 정산')) + '</b> — <code>' + esc(code) + '</code>' + esc(' ' + tl('코드로 접수된 예약·문의는 멤버스투어') + ' ') + '<b>' + esc(tl('기업 전용관(B2E)')) + '</b>' + esc(' ' + tl('승인 큐 · 매월 {n}일 월말 통합 정산에 자동으로 모입니다.').replace('{n}', esc(pol.settleDay))) + '</div>' +
           '<div class="cs-admin-acts">' +
             '<button type="button" data-corp-act="login">🔐 기업 로그인</button>' +
             (CORP.source !== 'agency' ? '<button type="button" data-corp-act="logout">↩ 기본 기업관으로</button>' : '') +
@@ -749,6 +887,7 @@
       else if (a === 'quote') { e.preventDefault(); quoteSheet(); }
       else if (a === 'products') { e.preventDefault(); productsSheet(); }
       else if (a === 'golf') { e.preventDefault(); golfSheet(); }
+      else if (a === 'mice') { e.preventDefault(); miceSheet(); }
       else if (a === 'open-product') {
         e.preventDefault();
         var cd = b.getAttribute('data-code');
@@ -1294,6 +1433,7 @@
     main.insertBefore(sec, main.firstChild);
     bindTravel(sec);
     paintTravel();
+    try { if (window.MM_I18N && typeof MM_I18N.apply === 'function' && MM_I18N.lang() !== 'ko') setTimeout(function () { try { MM_I18N.apply(); } catch (e) { } }, 40); } catch (e0) { }
     return sec;
   }
   function travelShellHTML() {
@@ -2041,10 +2181,437 @@
     });
   }
 
+
+  /* ============================================================================
+     🏛️ 2026-12-24 — M·I·C·E 4축 + 30초 맞춤 견적(RFP) + 파트너 포트폴리오
+       「고정 상품가 없이, 목적(M·I·C·E) · 인원 · 시기 · 지역 · 예산대에 맞춘 RFP」
+     ========================================================================== */
+  var MICE_AXES = [
+    { k: 'M', en: 'Meeting', t: '워크숍 · 세미나 · 임원 전략회의',
+      d: '회의실 · 숙소 · 식사 · 이동을 한 동선으로 묶어, 회의에 집중할 수 있는 기업 워크숍과 세미나를 설계합니다.',
+      chips: ['워크숍', '세미나', '임원 전략회의', '교육 · 연수', '회의실 · 장비'] },
+    { k: 'I', en: 'Incentive', t: '해외 포상여행 · 우수사원 연수',
+      d: '우수사원 포상 · 팀빌딩 · 시상 만찬까지, 인원과 시즌에 맞는 인센티브 연수를 제안합니다.',
+      chips: ['해외 포상여행', '우수사원 연수', '팀빌딩', '시상 만찬'] },
+    { k: 'C', en: 'Conference', t: '국제학회 · 심포지엄 · 총회 · 전시/박람회',
+      d: '국제학회 · 심포지엄 · 총회 · 전시 참가부터 현장 운영 · 의전 · 차량까지 전문 파트너가 함께합니다.',
+      chips: ['국제학회', '심포지엄', '총회', '전시 · 박람회', '바이어 의전'] },
+    { k: 'E', en: 'Event', t: '사내행사 · 창립기념식 · 갈라디너 · 연출',
+      d: '창립기념식 · 갈라디너 · 사내 행사까지, 기획 · 무대 연출 · 식사 · 진행을 한 팀처럼 준비합니다.',
+      chips: ['창립기념식', '갈라디너', '사내행사', '시상식', '무대 연출'] }
+  ];
+  var MICE_PAX = ['10~30', '30~100', '100+'];
+  var MICE_PAX_LABEL = { '10~30': '10~30명', '30~100': '30~100명', '100+': '100명+' };
+  var MICE_REGIONS = [{ k: 'dom', t: '🇰🇷 국내', en: 'Domestic' }, { k: 'ovs', t: '✈️ 해외', en: 'Overseas' }, { k: 'any', t: '🗺️ 미정', en: 'Undecided' }];
+  var MICE_BUDGETS = ['협의', '1인 100만 이하', '1인 100~200만', '1인 200만+'];
+  var MICE_PORTFOLIO = [
+    { axis: 'C', t: '제약사 해외 학회', pax: '120명', c: '미국 · 유럽', s: '국제학회 등록 · 항공 · 호텔 · 의전 차량 · 현장 운영' },
+    { axis: 'I', t: 'IT기업 포상연수', pax: '80명', c: '동남아 · 일본', s: '우수사원 포상연수 · 팀빌딩 · 시상 만찬' },
+    { axis: 'M', t: '금융사 워크숍', pax: '50명', c: '국내 · 제주', s: '2박 3일 워크숍 · 회의실 · 임원 전략회의' },
+    { axis: 'E', t: '협회 창립기념 갈라', pax: '200명', c: '서울', s: '창립기념식 · 갈라디너 · 무대 연출 · 영상' }
+  ];
+  var MICE = { axis: 'M', purpose: 'M', pax: '', timing: '', region: 'any', budget: '협의', company: '', name: '', email: '', phone: '', memo: '', busy: false, done: null, fail: null };
+
+  function miceAxisOf(k) { for (var i = 0; i < MICE_AXES.length; i++) if (MICE_AXES[i].k === k) return MICE_AXES[i]; return MICE_AXES[0]; }
+  function miceRegOf(k) { for (var i = 0; i < MICE_REGIONS.length; i++) if (MICE_REGIONS[i].k === k) return MICE_REGIONS[i]; return MICE_REGIONS[2]; }
+  function miceMonthLabel(y, m) {
+    if (langNow() === 'ko') return y + '년 ' + m + '월';
+    var MN = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+    return MN[m - 1] + ' ' + y;
+  }
+  function miceTimingText(v) {
+    if (!v) return '';
+    if (v === 'asap') return tl('빠른 시일 내 (1개월 이내)');
+    if (v === '협의') return tl('일정 협의');
+    var p = String(v).split('-');
+    return miceMonthLabel(parseInt(p[0], 10), parseInt(p[1], 10));
+  }
+  function miceReset(keep) {
+    var cfg = CORP.cfg || {};
+    var sess = readJson(LS_SESSION) || {};
+    var prev = keep ? MICE : null;
+    MICE = {
+      axis: prev ? prev.axis : 'M', purpose: prev ? prev.purpose : 'M', pax: prev ? prev.pax : '', timing: prev ? prev.timing : '',
+      region: prev ? prev.region : 'any', budget: prev ? prev.budget : '협의',
+      company: (prev && prev.company) || cfg.company_name || '',
+      name: prev ? prev.name : '', email: (prev && prev.email) || sess.email || '', phone: prev ? prev.phone : '', memo: prev ? prev.memo : '',
+      busy: false, done: prev ? prev.done : null, fail: prev ? prev.fail : null
+    };
+  }
+  function miceTabsHTML() {
+    return MICE_AXES.map(function (a) {
+      var on = a.k === MICE.axis;
+      return '<button type="button" class="mc-tab' + (on ? ' on' : '') + '" data-mc-axis="' + a.k + '" role="tab" aria-selected="' + (on ? 'true' : 'false') + '">' +
+        '<b>' + a.k + '</b><span>' + esc(a.en) + '</span><small>' + esc(a.t) + '</small></button>';
+    }).join('');
+  }
+  function miceAxisHTML(k) {
+    var a = miceAxisOf(k);
+    var chips = a.chips.map(function (c) { return '<span class="mc-chip">' + esc(c) + '</span>'; }).join('');
+    var links = '';
+    if (a.k === 'I') {
+      links = '<div class="mc-links">' +
+        '<a class="mc-link" href="/news/#/article/kuching-famtour-2027-0222" target="_blank" rel="noopener">📰 쿠칭 4박 6일 법인·MICE 보기 ↗</a>' +
+        '<button type="button" class="mc-link" data-corp-act="open-product" data-code="MTA-OB-BJRB-B">🤖 2027 베이징 로봇 위크 기업 기술 시찰 (Track B) →</button>' +
+        '</div>';
+    }
+    return '<div class="mc-axis-h"><b>' + esc(a.k) + ' · ' + esc(a.en) + '</b><span>' + esc(a.t) + '</span></div>' +
+      '<p class="mc-axis-d">' + esc(a.d) + '</p>' +
+      '<div class="mc-chips2">' + chips + '</div>' + links +
+      '<button type="button" class="mc-axis-cta" data-mc-axis-cta="' + a.k + '">🏛️ 이 목적으로 30초 RFP 보내기 →</button>';
+  }
+  function micePortfolioHTML() {
+    return '<div class="mc-pf-grid">' + MICE_PORTFOLIO.map(function (p) {
+      var ax = miceAxisOf(p.axis);
+      return '<article class="mc-pf">' +
+        '<div class="mc-pf-top"><span class="mc-pf-axis">' + esc(p.axis) + ' · ' + esc(ax.en) + '</span><span class="mc-pf-sample">샘플</span></div>' +
+        '<h4>' + esc(p.t) + '</h4>' +
+        '<div class="mc-pf-kv"><span>인원 <b>' + esc(p.pax) + '</b></span><span>강점 국가 <b>' + esc(p.c) + '</b></span></div>' +
+        '<p>' + esc(p.s) + '</p>' +
+        '</article>';
+    }).join('') + '</div>';
+  }
+  function miceTimingOptions() {
+    var out = '<option value="">' + esc(tl('선택해 주세요')) + '</option>' +
+      '<option value="asap"' + (MICE.timing === 'asap' ? ' selected' : '') + '>' + esc(tl('빠른 시일 내 (1개월 이내)')) + '</option>';
+    var d = new Date(); d.setDate(1); d.setMonth(d.getMonth() + 1);
+    for (var i = 0; i < 12; i++) {
+      var y = d.getFullYear(), m = d.getMonth() + 1, val = y + '-' + ('0' + m).slice(-2);
+      out += '<option value="' + val + '"' + (MICE.timing === val ? ' selected' : '') + '>' + esc(miceMonthLabel(y, m)) + '</option>';
+      d.setMonth(d.getMonth() + 1);
+    }
+    out += '<option value="협의"' + (MICE.timing === '협의' ? ' selected' : '') + '>' + esc(tl('일정 협의')) + '</option>';
+    return out;
+  }
+  function miceRfpFormHTML() {
+    var cfg = CORP.cfg; if (!cfg) return '';
+    var company = MICE.company || cfg.company_name;
+    var purp = MICE.purpose || MICE.axis || 'M';
+    var segP = MICE_AXES.map(function (a) {
+      return '<button type="button" class="mc-seg-b' + (purp === a.k ? ' on' : '') + '" data-mc-purpose="' + a.k + '" aria-pressed="' + (purp === a.k ? 'true' : 'false') + '"><b>' + a.k + '</b> ' + esc(a.en) + '</button>';
+    }).join('');
+    var segPax = MICE_PAX.map(function (p) {
+      return '<button type="button" class="mc-seg-b' + (MICE.pax === p ? ' on' : '') + '" data-mc-pax="' + p + '" aria-pressed="' + (MICE.pax === p ? 'true' : 'false') + '">' + esc(tl(MICE_PAX_LABEL[p])) + '</button>';
+    }).join('');
+    var segReg = MICE_REGIONS.map(function (r) {
+      return '<button type="button" class="mc-seg-b' + (MICE.region === r.k ? ' on' : '') + '" data-mc-region="' + r.k + '" aria-pressed="' + (MICE.region === r.k ? 'true' : 'false') + '">' + esc(tl(r.t)) + '</button>';
+    }).join('');
+    var segBudget = MICE_BUDGETS.map(function (b) {
+      return '<option value="' + esc(b) + '"' + (MICE.budget === b ? ' selected' : '') + '>' + esc(tl(b)) + '</option>';
+    }).join('');
+    return '<form id="mcRfpForm" class="mc-rfp-form" autocomplete="off" novalidate>' +
+      '<div class="mc-auto"><span>🏢 <b>' + esc(company) + '</b></span><span>' + esc(tl('기업코드')) + ' <code>' + esc(cfg.corp_code) + '</code></span></div>' +
+      '<div class="mc-row"><label>' + esc(tl('목적')) + ' <span class="opt">*</span></label>' +
+        '<div class="mc-seg mc-seg4" role="group" aria-label="M·I·C·E 목적">' + segP + '</div></div>' +
+      '<div class="mc-row"><label>' + esc(tl('예상 인원')) + ' <span class="opt">*</span></label>' +
+        '<div class="mc-seg" role="group" aria-label="예상 인원">' + segPax + '</div></div>' +
+      '<div class="mc-two">' +
+        '<div class="mc-row"><label for="mcTiming">' + esc(tl('희망 시기')) + ' <span class="opt">*</span></label>' +
+          '<select id="mcTiming" name="timing">' + miceTimingOptions() + '</select></div>' +
+        '<div class="mc-row"><label>' + esc(tl('지역')) + ' <span class="opt">*</span></label>' +
+          '<div class="mc-seg" role="group" aria-label="지역">' + segReg + '</div></div>' +
+      '</div>' +
+      '<div class="mc-row"><label for="mcBudget">' + esc(tl('예산대')) + '</label>' +
+        '<select id="mcBudget" name="budget">' + segBudget + '</select></div>' +
+      '<div class="mc-two">' +
+        '<div class="mc-row"><label for="mcCompany">' + esc(tl('회사/기관명')) + ' <span class="opt">*</span></label>' +
+          '<input id="mcCompany" name="company" maxlength="60" value="' + esc(company) + '" placeholder="' + esc(tl('예: (주)한빛제약')) + '"></div>' +
+        '<div class="mc-row"><label for="mcName">' + esc(tl('담당자명')) + ' <span class="opt">*</span></label>' +
+          '<input id="mcName" name="name" maxlength="40" value="' + esc(MICE.name) + '" placeholder="' + esc(tl('예: 김민수 과장')) + '"></div>' +
+      '</div>' +
+      '<div class="mc-two">' +
+        '<div class="mc-row"><label for="mcEmail">' + esc(tl('이메일')) + '</label>' +
+          '<input id="mcEmail" type="email" name="email" maxlength="80" value="' + esc(MICE.email) + '" placeholder="name@company.com"></div>' +
+        '<div class="mc-row"><label for="mcPhone">' + esc(tl('연락처')) + '</label>' +
+          '<input id="mcPhone" type="tel" name="phone" maxlength="30" value="' + esc(MICE.phone) + '" placeholder="010-0000-0000"></div>' +
+      '</div>' +
+      '<div class="mc-row"><label for="mcMemo">' + esc(tl('요청 메모')) + ' <span class="opt">(' + esc(tl('선택')) + ')</span></label>' +
+        '<textarea id="mcMemo" name="memo" rows="3" maxlength="600" placeholder="' + esc(tl('예: 3월 해외 학회 100명, 학회 등록·항공·호텔·의전 차량 포함 견적 부탁드립니다.')) + '">' + esc(MICE.memo) + '</textarea></div>' +
+      '<p class="mc-err" id="mcErr" role="alert"></p>' +
+      '<button type="submit" class="btn btn-primary btn-full mc-sub" id="mcSubmit">' + (MICE.busy ? '⏳ ' + esc(tl('접수 중…')) : '🏛️ ' + esc(tl('30초 맞춤 견적(RFP) 접수하기'))) + '</button>' +
+      '<p class="mc-foot">' + esc(tl('접수는')) + ' <b>' + esc(cfg.corp_code) + '</b> ' + esc(tl('코드로 멤버스 올인원에 등록되며, 담당자가 확인 후 맞춤 제안(RFP)을 회신합니다.')) + '</p>' +
+      '</form>';
+  }
+  function miceRfpDoneHTML() {
+    var cfg = CORP.cfg; var d = MICE.done || {};
+    return '<div class="mc-done" id="mcRfpDone" role="status">' +
+      '<div class="mc-done-badge">✅ ' + esc(tl('접수 완료')) + '</div>' +
+      '<h4>' + esc(tl('MICE 맞춤 견적 요청(RFP)이 접수되었습니다')) + '</h4>' +
+      '<p class="ref">' + esc(tl('접수번호')) + ' <b>' + esc(d.ref || '') + '</b> · ' + esc(tl('기업코드')) + ' <code>' + esc(cfg.corp_code) + '</code></p>' +
+      '<div class="mc-recap">' + (d.recap || []).map(function (x) { return '<span>' + esc(x) + '</span>'; }).join('') + '</div>' +
+      '<p>' + esc(tl('담당자가 확인 후 맞춤 제안(RFP)으로 회신드립니다. 영업시간 30분 안에 연락드립니다.')) + '</p>' +
+      '<div class="mc-done-acts">' +
+        '<a href="tel:+827075475947">📞 070-7547-5947</a>' +
+        '<a href="https://pf.kakao.com/_Uxjjen" target="_blank" rel="noopener">💬 ' + esc(tl('카카오톡 채널')) + '</a>' +
+        '<button type="button" data-mc-reset>' + esc(tl('새 RFP 작성')) + '</button>' +
+      '</div></div>';
+  }
+  function miceRfpFailHTML() {
+    var f = MICE.fail || {};
+    return '<div class="mc-fail" id="mcRfpFail" role="alert">' +
+      '<b>⚠️ ' + esc(tl('접수 연결이 잠시 지연되고 있어요')) + '</b>' +
+      '<p>' + esc(tl('적은 내용은 이 기기에 저장했습니다. 아래 메일 보내기를 누르면 같은 내용이 메일로 열립니다.')) + ' (<b>memberstourair@gmail.com</b>)</p>' +
+      '<div class="mc-fail-acts">' +
+        '<a id="mcMailto" href="' + esc(f.mailto || 'mailto:memberstourair@gmail.com') + '">✉️ ' + esc(tl('메일로 보내기')) + '</a>' +
+        '<button type="button" data-mc-copy="1">📋 ' + esc(tl('요청 내용 복사')) + '</button>' +
+        '<a href="tel:+827075475947">📞 070-7547-5947</a>' +
+      '</div>' +
+      '<p style="margin-top:8px">' + esc(tl('잠시 후 다시 접수하거나 위 메일·전화로 보내 주세요.')) + '</p>' +
+      '</div>';
+  }
+  function miceRfpHostHTML() {
+    if (MICE.done) return miceRfpDoneHTML();
+    return (MICE.fail ? miceRfpFailHTML() : '') + miceRfpFormHTML();
+  }
+  function miceSheetHTML() {
+    var cfg = CORP.cfg; if (!cfg) return '';
+    return '<button class="close" data-act="close-sheet" aria-label="닫기">✕</button>' +
+      '<div class="body cfl-sheet mice-sheet" style="padding-top:20px">' +
+      '<div class="mc-hero">' +
+        '<span class="mc-kick">🏛️ MICE · CORPORATE EVENTS · B2E</span>' +
+        '<h3>🏛️ MICE · 기업행사 맞춤</h3>' +
+        '<p><b>' + esc(cfg.company_name) + '</b> <code>' + esc(cfg.corp_code) + '</code> — ' + esc(tl('고정 상품가 대신 목적·인원·시기·예산에 맞춰 전문 파트너가 맞춤 제안(RFP)합니다.')) + '</p>' +
+        '<div class="mc-hchips"><span>✓ M · I · C · E 4축 맞춤</span><span>✓ 30초 맞춤 견적(RFP)</span><span>✓ 파트너 포트폴리오</span><span>✓ 법인 후불 · 세금계산서</span></div>' +
+        '<div class="mc-hero-acts">' +
+          '<button type="button" class="mc-hcta" data-mc-go="rfp">🏛️ ' + esc(tl('30초 맞춤 견적(RFP) 시작')) + '</button>' +
+          '<button type="button" class="mc-hghost" data-mc-go="portfolio">' + esc(tl('파트너 포트폴리오 보기 →')) + '</button>' +
+        '</div>' +
+      '</div>' +
+      '<div class="mc-sec-h">' + esc(tl('목적별 맞춤')) + ' <small>' + esc(tl('M · I · C · E — 누르면 목적에 맞는 제안 내용이 바뀝니다')) + '</small></div>' +
+      '<div class="mc-tabs" role="tablist" aria-label="M·I·C·E 4축 목적">' + miceTabsHTML() + '</div>' +
+      '<div class="mc-panel" id="mcAxisPanel">' + miceAxisHTML(MICE.axis) + '</div>' +
+      '<div class="mc-rfp-wrap" id="mcRfpWrap">' +
+        '<div class="mc-sec-h">' + esc(tl('30초 맞춤 견적(RFP) 접수')) + ' <small>' + esc(tl('고정 가격표 없이 · 선택만 하면 접수됩니다')) + '</small></div>' +
+        '<div id="mcRfpHost">' + miceRfpHostHTML() + '</div>' +
+      '</div>' +
+      '<div class="mc-pf-wrap" id="mcPortWrap">' +
+        '<div class="mc-sec-h">' + esc(tl('파트너 포트폴리오')) + ' <small>' + esc(tl('가격 대신 수행 분야 · 가능 인원 · 강점 국가 · 익명 실적')) + '</small></div>' +
+        micePortfolioHTML() +
+        '<p class="mc-note">' + esc(tl('※ 위 실적은 샘플이며, 입점 파트너가 등록하면 실제 수행 실적으로 교체됩니다. 금액·상품가는 표시하지 않습니다.')) + '</p>' +
+        '<div class="mc-slot"><span class="mc-slot-tx"><b>🤝 ' + esc(tl('파트너 포트폴리오 슬롯')) + '</b>' + esc(tl('입점 파트너가 수행 분야(M/I/C/E) · 가능 인원 · 강점 국가 · 익명 실적 카드를 등록하는 자리입니다.')) + '</span>' +
+          '<a class="mc-slot-a" href="mailto:memberstourair@gmail.com?subject=' + encodeURIComponent('[MICE 파트너 입점 문의]') + '">' + esc(tl('파트너 입점 문의 ✉️')) + '</a></div>' +
+      '</div>' +
+      '<p class="mc-foot">' + esc(tl('※ 금액은 목적·인원·시기·지역·예산대에 따라 담당자가 맞춤 제안(RFP)으로 회신합니다 · 대표전화 070-7547-5947')) + '</p>' +
+      '</div>';
+  }
+  function miceSheet(keepState) {
+    var cfg = CORP.cfg; if (!cfg) return;
+    if (!keepState || !MICE.company) miceReset(!!keepState);
+    if (window.MM_NAV && MM_NAV.enter) MM_NAV.enter({ k: 'corp-mice' });
+    if (typeof window.showSheet === 'function') window.showSheet(miceSheetHTML());
+    miceBind();
+  }
+  function micePaintAxis() {
+    var panel = document.getElementById('mcAxisPanel'); if (panel) panel.innerHTML = miceAxisHTML(MICE.axis);
+    try { if (window.MM_I18N && typeof MM_I18N.apply === 'function' && MM_I18N.lang() !== 'ko') setTimeout(function () { try { MM_I18N.apply(); } catch (e) { } }, 30); } catch (e0) { }
+    var tabs = document.querySelectorAll('.mice-sheet [data-mc-axis]');
+    Array.prototype.forEach.call(tabs, function (b) {
+      var on = b.getAttribute('data-mc-axis') === MICE.axis;
+      b.classList.toggle('on', on); b.setAttribute('aria-selected', on ? 'true' : 'false');
+    });
+    var segs = document.querySelectorAll('#mcRfpForm [data-mc-purpose]');
+    Array.prototype.forEach.call(segs, function (b) {
+      var on = b.getAttribute('data-mc-purpose') === MICE.purpose;
+      b.classList.toggle('on', on); b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+  }
+  function miceRefreshHost() {
+    var host = document.getElementById('mcRfpHost'); if (host) host.innerHTML = miceRfpHostHTML();
+    try { if (window.MM_I18N && typeof MM_I18N.apply === 'function' && MM_I18N.lang() !== 'ko') setTimeout(function () { try { MM_I18N.apply(); } catch (e) { } }, 40); } catch (e0) { }
+  }
+  function miceScrollTo(sel) {
+    var el = document.querySelector(sel); if (!el) return;
+    try { el.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) { try { el.scrollIntoView(); } catch (e2) { } }
+  }
+  function miceFlashForm() {
+    var f = document.querySelector('#mcRfpForm');
+    if (f) { f.classList.remove('mc-flash'); void f.offsetWidth; f.classList.add('mc-flash'); }
+  }
+  function miceReadDom() {
+    var v = function (id) { var el = document.getElementById(id); return el ? String(el.value || '').trim() : ''; };
+    if (document.getElementById('mcCompany')) MICE.company = v('mcCompany');
+    if (document.getElementById('mcName')) MICE.name = v('mcName');
+    if (document.getElementById('mcEmail')) MICE.email = v('mcEmail');
+    if (document.getElementById('mcPhone')) MICE.phone = v('mcPhone');
+    if (document.getElementById('mcMemo')) MICE.memo = v('mcMemo');
+    if (document.getElementById('mcTiming')) MICE.timing = v('mcTiming');
+    if (document.getElementById('mcBudget')) MICE.budget = v('mcBudget');
+  }
+  function miceErr(msg) {
+    var e = document.getElementById('mcErr'); if (e) e.textContent = msg || '';
+    try { if (msg && typeof window.toast === 'function') window.toast(msg); } catch (x) { }
+  }
+  function miceRfpCode() {
+    var d = new Date(), p = function (n) { return String(n).padStart(2, '0'); };
+    var s = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789', r = '';
+    for (var i = 0; i < 4; i++) r += s.charAt(Math.floor(Math.random() * s.length));
+    return 'MR-' + String(d.getFullYear()).slice(2) + p(d.getMonth() + 1) + p(d.getDate()) + '-' + r;
+  }
+  function miceSubmit() {
+    var cfg = CORP.cfg; if (!cfg || MICE.busy) return;
+    miceReadDom();
+    miceErr('');
+    if (!MICE.pax) { miceErr(tl('예상 인원을 선택해 주세요.')); return; }
+    if (!MICE.timing) { miceErr(tl('희망 시기를 선택해 주세요.')); return; }
+    if (!MICE.company) { miceErr(tl('회사/기관명을 입력해 주세요.')); return; }
+    if (!MICE.name) { miceErr(tl('담당자명을 입력해 주세요.')); return; }
+    if (!MICE.email && !MICE.phone) { miceErr(tl('이메일 또는 연락처를 하나 이상 입력해 주세요.')); return; }
+    if (MICE.email && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(MICE.email)) { miceErr(tl('이메일 주소를 확인해 주세요.')); return; }
+    if (MICE.phone && !/^[0-9+\-\s()]{8,20}$/.test(MICE.phone)) { miceErr(tl('연락처 번호를 확인해 주세요.')); return; }
+    var axis = miceAxisOf(MICE.purpose || MICE.axis);
+    var paxLabel = MICE_PAX_LABEL[MICE.pax] || MICE.pax;
+    var timText = miceTimingText(MICE.timing);
+    var reg = miceRegOf(MICE.region);
+    var regText = tl(reg.t);
+    var ref = miceRfpCode();
+    var meta = {
+      inquiry_type: 'mice_rfp', kind: 'mice_rfp', corp_code: cfg.corp_code, company_name: cfg.company_name,
+      purpose: axis.k, purpose_label: axis.k + ' · ' + axis.en, purpose_name: axis.t,
+      pax_band: MICE.pax, pax_label: paxLabel, timing: MICE.timing, timing_label: timText,
+      region: MICE.region, region_label: regText, budget_band: MICE.budget,
+      requester: MICE.name, email: MICE.email, phone: MICE.phone, memo: MICE.memo,
+      ref: ref, source: 'corp_mice_rfp', at: new Date().toISOString()
+    };
+    var lines = [];
+    lines.push('[MICE RFP] ' + ref);
+    lines.push('회사: ' + MICE.company + ' (' + cfg.corp_code + ')');
+    lines.push('목적: ' + axis.k + ' · ' + axis.en + ' — ' + axis.t);
+    lines.push('예상 인원: ' + paxLabel);
+    lines.push('희망 시기: ' + MICE.timing + ' (' + timText + ')');
+    lines.push('지역: ' + regText);
+    lines.push('예산대: ' + MICE.budget);
+    lines.push('담당자: ' + MICE.name + (MICE.email ? ' · 이메일: ' + MICE.email : '') + (MICE.phone ? ' · 연락처: ' + MICE.phone : ''));
+    if (MICE.memo) lines.push('요청 메모: ' + MICE.memo.replace(/\n/g, ' '));
+    lines.push('[CORP_META] ' + JSON.stringify(meta));
+    lines.push('[기업: ' + cfg.corp_code + ' · ' + cfg.company_name + ']');
+    var message = lines.join('\n');
+    var mailSubject = '[MICE RFP] ' + ref + ' · ' + MICE.company;
+    var mailto = 'mailto:memberstourair@gmail.com?subject=' + encodeURIComponent(mailSubject) + '&body=' + encodeURIComponent(message);
+    var payload = {
+      kind: 'mice_rfp', name: MICE.name, phone: MICE.phone, email: MICE.email, message: message,
+      lang: 'ko', status: 'new', site: 'mantoman', agent_code: cfg.corp_code, corp_meta: meta
+    };
+    function localSave() {
+      try {
+        var arr = JSON.parse(localStorage.getItem('mm_mice_rfp_local') || '[]');
+        arr.unshift({ ref: ref, payload: payload, at: new Date().toISOString() });
+        localStorage.setItem('mm_mice_rfp_local', JSON.stringify(arr.slice(0, 20)));
+      } catch (e) { }
+    }
+    var recap = [axis.k + ' · ' + axis.en, tl(paxLabel), timText, regText, tl(MICE.budget)].filter(Boolean);
+    function ok() {
+      MICE.busy = false; MICE.fail = null;
+      MICE.done = { ref: ref, recap: recap };
+      localSave();
+      miceRefreshHost();
+      try { if (typeof window.toast === 'function') window.toast('✅ MICE RFP 접수 완료 · ' + ref); } catch (e) { }
+      setTimeout(function () { try { var dEl = document.getElementById('mcRfpDone'); if (dEl) dEl.scrollIntoView({ behavior: 'smooth', block: 'center' }); } catch (e2) { } }, 60);
+    }
+    function fail() {
+      MICE.busy = false;
+      MICE.fail = { ref: ref, mailto: mailto, text: message };
+      localSave();
+      miceRefreshHost();
+      setTimeout(function () { miceScrollTo('#mcRfpFail'); }, 60);
+    }
+    if (typeof window.sbFetch !== 'function' || typeof window.sbOn !== 'function' || !window.sbOn()) { fail(); return; }
+    MICE.busy = true;
+    var btn = document.getElementById('mcSubmit');
+    if (btn) { btn.disabled = true; btn.textContent = '⏳ ' + tl('접수 중…'); }
+    function send(body) {
+      return window.sbFetch('inquiries', { method: 'POST', body: body, headers: { 'Prefer': 'return=minimal' } });
+    }
+    send(payload).catch(function (e) {
+      var m = String((e && e.message) || e || '');
+      if (/corp_meta|PGRST204|column/i.test(m)) {
+        var fb = JSON.parse(JSON.stringify(payload)); delete fb.corp_meta;
+        return send(fb);
+      }
+      throw e;
+    }).then(function () { ok(); }).catch(function () { fail(); });
+  }
+  function miceBind() {
+    if (window.__MM_CORP_MICE_BOUND__) return;
+    window.__MM_CORP_MICE_BOUND__ = true;
+    function inMice(t) { return !!(t && t.closest && t.closest('.mice-sheet')); }
+    document.addEventListener('click', function (e) {
+      var t = e.target; if (!t || !t.closest || !inMice(t) || !CORP.cfg) return;
+      var sheet = document.getElementById('sheet'); if (!sheet || !sheet.classList.contains('open')) return;
+      var b = t.closest('[data-mc-axis],[data-mc-purpose],[data-mc-pax],[data-mc-region],[data-mc-axis-cta],[data-mc-go],[data-mc-reset],[data-mc-copy]');
+      if (!b) return;
+      if (b.hasAttribute('data-mc-axis')) {
+        MICE.axis = b.getAttribute('data-mc-axis') || 'M'; MICE.purpose = MICE.axis;
+        micePaintAxis(); return;
+      }
+      if (b.hasAttribute('data-mc-purpose')) {
+        MICE.purpose = b.getAttribute('data-mc-purpose') || 'M'; MICE.axis = MICE.purpose;
+        micePaintAxis(); return;
+      }
+      if (b.hasAttribute('data-mc-pax')) { MICE.pax = b.getAttribute('data-mc-pax') || ''; miceReadDom(); miceRefreshHost(); return; }
+      if (b.hasAttribute('data-mc-region')) { MICE.region = b.getAttribute('data-mc-region') || 'any'; miceReadDom(); miceRefreshHost(); return; }
+      if (b.hasAttribute('data-mc-axis-cta')) {
+        MICE.purpose = b.getAttribute('data-mc-axis-cta') || MICE.axis; MICE.axis = MICE.purpose;
+        micePaintAxis(); miceScrollTo('#mcRfpWrap'); miceFlashForm();
+        setTimeout(function () { var n = document.getElementById('mcName'); if (n && !MICE.name) { try { n.focus({ preventScroll: true }); } catch (er) { } } }, 360);
+        return;
+      }
+      if (b.hasAttribute('data-mc-go')) {
+        var g = b.getAttribute('data-mc-go');
+        if (g === 'rfp') { miceScrollTo('#mcRfpWrap'); miceFlashForm(); }
+        else if (g === 'portfolio') miceScrollTo('#mcPortWrap');
+        return;
+      }
+      if (b.hasAttribute('data-mc-reset')) { MICE.done = null; MICE.fail = null; MICE.busy = false; miceRefreshHost(); miceScrollTo('#mcRfpWrap'); miceFlashForm(); return; }
+      if (b.hasAttribute('data-mc-copy')) {
+        var txt = (MICE.fail && MICE.fail.text) || '';
+        try {
+          if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(function () { try { window.toast('📋 요청 내용을 복사했습니다'); } catch (e0) { } });
+          else { window.toast('📋 길게 눌러 복사해 주세요'); }
+        } catch (e1) { }
+        return;
+      }
+    });
+    document.addEventListener('input', function (e) {
+      var t = e.target; if (!t || !t.closest || !inMice(t) || !t.id) return;
+      if (t.id === 'mcCompany') MICE.company = t.value;
+      else if (t.id === 'mcName') MICE.name = t.value;
+      else if (t.id === 'mcEmail') MICE.email = t.value;
+      else if (t.id === 'mcPhone') MICE.phone = t.value;
+      else if (t.id === 'mcMemo') MICE.memo = t.value;
+    });
+    document.addEventListener('change', function (e) {
+      var t = e.target; if (!t || !t.closest || !inMice(t) || !t.id) return;
+      if (t.id === 'mcTiming') MICE.timing = t.value;
+      else if (t.id === 'mcBudget') MICE.budget = t.value;
+    });
+    document.addEventListener('submit', function (e) {
+      var f = e.target; if (f && f.id === 'mcRfpForm') { e.preventDefault(); miceSubmit(); }
+    });
+  }
+
   /* ------------------------------------------------------------ boot */
+  /* 언어가 바뀌면(mm-i18n → MM_I18N_RERENDER) 열려 있는 전용관 대시보드·MICE 시트를 그 언어로 다시 그립니다 */
+  function hookI18nRerender() {
+    if (window.__MM_CORP_I18N_HOOK__) return;
+    window.__MM_CORP_I18N_HOOK__ = true;
+    var prev = window.MM_I18N_RERENDER;
+    window.MM_I18N_RERENDER = function () {
+      try { if (typeof prev === 'function') prev.apply(this, arguments); } catch (e) { }
+      try {
+        if (!CORP.cfg) return;
+        var sh = document.getElementById('sheet');
+        if (!sh || !sh.classList.contains('open')) return;
+        var k = (window.MM_NAV && MM_NAV.currentKind) ? MM_NAV.currentKind() : '';
+        if (k === 'corp-dash') openCorpSheet();
+        else if (k === 'corp-mice') miceSheet(true);
+      } catch (e2) { }
+    };
+  }
+
   function boot() {
     var ag = window.__MM_AGENCY__;
     if (!isCorp(ag)) return;
+    hookI18nRerender();
 
     var qc = qs('c').toUpperCase();
     var qd = qs('d');
@@ -2112,6 +2679,8 @@
     source: function () { return CORP.source; }, state: CORP,
     /* 2026-12-21 — 기업 전용관 확장 */
     interp: interpSheet, openRoom: openCorpRoom, quote: quoteSheet, products: productsSheet, golf: golfSheet,
-    travel: travelShow, travelState: TR, dashboard: openCorpSheet, sheetHTML: corpSheetHTML
+    travel: travelShow, travelState: TR, dashboard: openCorpSheet, sheetHTML: corpSheetHTML,
+    /* 2026-12-24 — 🏛️ M·I·C·E 4축 + 30초 맞춤 견적(RFP) + 파트너 포트폴리오 */
+    mice: miceSheet, miceSheetHTML: miceSheetHTML, miceState: function () { return MICE; }
   };
 })();

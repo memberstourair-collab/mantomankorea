@@ -6,7 +6,7 @@
   https://mantomankorea.com/rights.html
 */
 /* 맨투맨코리아 PWA 서비스워커 — 셸은 캐시, HTML은 네트워크 우선 */
-var CACHE = 'mantoman-v137';   /* 2026-12-24 v137 — 🕊️ 성지순례 테마관 (기독교·가톨릭·불교 12종 · 상담 후 확정가) · #pilgrimage · 테마관 칩 · 15개 국어 · pilgrimage-products.js?v=20261224a · mm-i18n-data.js?v=20261224h */
+var CACHE = 'mantoman-v138';   /* 2026-12-24 v138 — 🏛️ /corp/ M·I·C·E 4축 + 30초 맞춤 견적(RFP) + 파트너 포트폴리오 · mm-corp.js?v=20261224b · mm-i18n-data.js?v=20261224i */
 var SHELL = [
   './', './index.html', './zh.html', './lock-gate.js', './manifest.json',
   './images/logo-mark.png', './images/mantoman-logo.png', './images/logo-mark-96.png',

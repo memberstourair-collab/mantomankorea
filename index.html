@@ -9726,7 +9726,7 @@ function closeSheet() {
    사용자 지시: 「뒤로 가기 버튼 만들기 · 모든 상품에 뒤로가기가 없어서 불편함
      상품도 보고 항공도 보고 호텔도 보다가 뒤로 가기가 없어서 첨부터 다시 봐야함」
    · 화면을 view 객체({k:'home'|'products'|'product'|'flight'|'golf'|'sec'|'hotel'|
-     'sheet'|'corp-dash'|'corp-golf'|'corp-interp'|'corp-quote'|'corp-products'|
+     'sheet'|'corp-dash'|'corp-mice'|'corp-golf'|'corp-interp'|'corp-quote'|'corp-products'|
      'corp-login'|'corp-travel'})로 기록하고 history.pushState(depth)와 동기화한다.
    · 화면 안 「← 뒤로가기」 버튼([data-mm-back]) · 시트의 × · 브라우저/모바일 뒤로가기가
      모두 직전 화면으로 한 단계씩 돌아간다.
@@ -9838,7 +9838,7 @@ var MM_NAV = (function () {
       if (k === 'corp-travel') {
         try { var tr = (window.MM_CORP && MM_CORP.travelState) ? MM_CORP.travelState() : null; if (tr && tr.tab) cur.tab = tr.tab; } catch (e2) { }
       }
-    } else if (k === 'product' || k === 'flight' || k === 'sheet' || k === 'corp-dash' || k === 'corp-golf' || k === 'corp-interp' || k === 'corp-quote' || k === 'corp-products' || k === 'corp-login') {
+    } else if (k === 'product' || k === 'flight' || k === 'sheet' || k === 'corp-dash' || k === 'corp-mice' || k === 'corp-golf' || k === 'corp-interp' || k === 'corp-quote' || k === 'corp-products' || k === 'corp-login') {
       var pn = document.getElementById('panel');
       if (pn && SHEET_LOCK.on) cur.sy = pn.scrollTop || 0;
     }
@@ -10023,6 +10023,7 @@ var MM_NAV = (function () {
     try { if (window.MM_CORP && typeof MM_CORP[name] === 'function') MM_CORP[name].apply(null, args || []); } catch (e) { }
   }
   function restoreCorpDash() { closeHotelModal(); removeCorpTravel(); hideGolf(); hideLiving(); corpCall('dashboard'); }
+  function restoreCorpMice() { closeHotelModal(); removeCorpTravel(); hideGolf(); hideLiving(); corpCall('mice', [true]); }
   function restoreCorpGolf() { closeHotelModal(); removeCorpTravel(); hideGolf(); corpCall('golf'); }
   function restoreCorpInterp() { closeHotelModal(); removeCorpTravel(); hideGolf(); corpCall('interp'); }
   function restoreCorpQuote(v) { closeHotelModal(); removeCorpTravel(); hideGolf(); corpCall('quote', [v.opt || {}]); }
@@ -10043,6 +10044,7 @@ var MM_NAV = (function () {
         case 'product': restoreProduct(v); break;
         case 'flight': restoreFlight(v); break;
         case 'corp-dash': restoreCorpDash(v); break;
+        case 'corp-mice': restoreCorpMice(v); break;
         case 'corp-golf': restoreCorpGolf(v); break;
         case 'corp-interp': restoreCorpInterp(v); break;
         case 'corp-quote': restoreCorpQuote(v); break;
@@ -10967,7 +10969,7 @@ faInit();
   });
 })();
 </script>
-<script src="mm-i18n-data.js?v=20261224h"></script>
+<script src="mm-i18n-data.js?v=20261224i"></script>
 <script src="mm-pass-i18n.js?v=20261216a"></script>
 <script src="brand-i18n.js?v=20261224a"></script>
 <script src="mm-i18n.js?v=20261218b" defer></script>
@@ -11647,7 +11649,7 @@ faInit();
 </script>
 <!-- 🏢 화이트라벨 (2026-12-18) — /amen/ 등 여행사 주소·?agency=AGT-XXX 로 들어오면 로고·회사명·연락처 브랜딩 + 판매사 코드 자동 태깅 -->
 <script src="mm-whitelabel.js?v=20261223a" defer></script>
-<script src="mm-corp.js?v=20261224a" defer></script>
+<script src="mm-corp.js?v=20261224b" defer></script>
 <!-- 🧺 「내 예약」 통합 장바구니 · 지니 AI 추천 카드 (2026-12-16) -->
 <script>window.MTA_BOOK_SITE = 'mm';</script>
 <!-- 👤 회원가입·소셜 로그인 · ⭐ 상품 후기/별점 · 🤝 판매사 코드 추적 (2026-12-16) -->

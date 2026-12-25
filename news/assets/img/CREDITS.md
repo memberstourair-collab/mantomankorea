@@ -70,3 +70,15 @@ SL 글로벌 매거진(SL Global Magazine) 프로토타입의 사진은 위키�
 ## 2026-12-25 — HX 브랜드 칼럼 사진 재사용
 
 - 새 사진을 추가하지 않고 기존 사진을 재사용했습니다 — haenyeo.jpg(대표 사진) · gwangjang.jpg(본문 사진), 두 장 모두 위 표의 Wikimedia Commons 자유 라이선스 자료사진입니다.
+
+## 2026-12-26 — SL 글로벌 타임즈 코리아 12/26 기사 2편 신규 사진 4장
+
+| 파일 | 설명 | Commons 파일 문서 | 저작자 | 라이선스 |
+|---|---|---|---|---|
+| parkgolf_ishikari.jpg | シーサイドみなくるパークゴルフ場 (北海道・石狩) | https://commons.wikimedia.org/wiki/File:%E3%82%B7%E3%83%BC%E3%82%B5%E3%82%A4%E3%83%89%E3%81%BF%E3%81%AA%E3%81%8F%E3%82%8B%E3%83%91%E3%83%BC%E3%82%AF%E3%82%B4%E3%83%AB%E3%83%95%E5%A0%B4_-_panoramio.jpg | t-konno | CC BY-SA 3.0 |
+| parkgolf_course.jpg | パークゴルフ場 (日本パークゴルフ協会公認 36ホール) | https://commons.wikimedia.org/wiki/File:%E3%83%91%E3%83%BC%E3%82%AF%E3%82%B4%E3%83%AB%E3%83%95%E5%A0%B4.jpg | Monakou | CC BY-SA 4.0 |
+| fira_barcelona_granvia.jpg | Fira de Barcelona, Gran Via venue | https://commons.wikimedia.org/wiki/File:Fira_de_Barcelona_(Gran_Via).jpg | Kent Wang | CC BY 4.0 |
+| washington_convention_center.jpg | Walter E. Washington Convention Center, Washington, D.C. | https://commons.wikimedia.org/wiki/File:Walter_E._Washington_Convention_Center_-_November_2023.jpg | APK | CC BY 4.0 |
+
+- 라이선스 문서: CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0 · CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 · CC BY 4.0 https://creativecommons.org/licenses/by/4.0
+- 위키미디어 공용 원본을 880px JPEG로 다시 저장해 사이트 안에 넣었습니다. (parkgolf_ishikari · parkgolf_course: 대한노인회 파크골프 기사 / fira_barcelona_granvia · washington_convention_center: 2027 로타리·라이온스 국제대회 기사)

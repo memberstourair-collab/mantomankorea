@@ -166,10 +166,10 @@
     tickerTag: { ko: '현장', en: 'FIELD', ja: '現場', zh: '现场' },
     tickerNew: { ko: '오늘', en: 'TODAY', ja: '今日', zh: '今日' },
     tickerText: {
-      ko: '2027 코리아그랜드세일 개막 — K-미식 130곳·지역 체험·한국행 항공 최대 97% … 한일 하늘길 3,000만 명 눈앞, 대한항공·LCC 일본 지방 소도시 직항 확대',
-      en: 'Korea Grand Sale 2027 opens — 130 K-Tasting restaurants, regional experiences, flights to Korea up to 97% off … Korea–Japan skies near 30 million as Korean Air and LCCs widen Japan regional routes',
-      ja: 'コリアグランドセール2027開幕——K-ミシク130店・地域体験・韓国行き航空券最大97%オフ … 日韓の空路3000万人目前、大韓航空・LCCが日本の地方都市直行便を拡大',
-      zh: '2027韩国购物节开幕——K-美食130家餐厅、地方体验、飞韩机票最高97%优惠……韩日航线逼近3000万人次，大韩航空与廉航扩大日本地方城市直航'
+      ko: '여주 대통령기 파크골프 종합우승·2027 인천 개최 — 대한노인회 시니어 생활체육 … 2027 국제로타리 바르셀로나(6/26~30)·국제라이온스 워싱턴 D.C.(7/2~6) 일정 확정',
+      en: 'Yeoju wins President\'s Cup park golf, Incheon hosts 2027 — senior sport … 2027 Rotary Convention in Barcelona (26–30 June) and LionsCon in Washington, D.C. (2–6 July) confirmed',
+      ja: '大統領旗パークゴルフは驪州が総合優勝、2027年は仁川——大韓老人会のシニア生涯スポーツ … 2027年国際ロータリー＝バルセロナ（6/26～30）・国際ライオンズ＝ワシントンD.C.（7/2～6）の日程確定',
+      zh: '总统旗公园高尔夫丽州综合夺冠、2027年移师仁川——大韩老人会银发体育……2027国际扶轮巴塞罗那（6/26—30）·国际狮子会华盛顿特区（7/2—6）日程敲定'
     }
   };
 

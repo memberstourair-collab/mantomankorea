@@ -1,6 +1,202 @@
 /* SL Global Magazine — sample articles (창간 준비호 샘플 콘텐츠) */
 window.HLT_ARTICLES = [
  {
+  "id": "senior-parkgolf-2027-incheon",
+  "cat": "korea",
+  "featured": "hero",
+  "date": "2026-12-26T08:20:00+09:00",
+  "read": 8,
+  "byline": {
+   "ko": "SL 글로벌 타임즈 코리아 시니어·로컬 취재팀 / 사진 자료사진",
+   "en": "Reporting by SL Global Times Korea Senior & Local desk / Photos: file",
+   "ja": "取材・文 SL グローバル・タイムズ・コリア シニア・ローカル取材班／写真＝資料",
+   "zh": "采访·文 SL 全球时报 韩国 银发与本地采访组／照片＝资料"
+  },
+  "place": {
+   "ko": "경기 여주·인천·전남 영광",
+   "en": "Yeoju, Incheon & Yeonggwang, Korea",
+   "ja": "京畿・驪州／仁川／全南・霊光",
+   "zh": "京畿骊州·仁川·全南灵光"
+  },
+  "title": {
+   "ko": "‘1,000명의 남한강 가을’ — 여주 대통령기 파크골프 종합우승, 2027년 무대는 인천",
+   "en": "A thousand senior golfers on the Namhan River — Yeoju takes the President's Cup, Incheon hosts in 2027",
+   "ja": "「1000人の南漢江の秋」——大統領旗パークゴルフは驪州（ヨジュ）市支会が総合優勝、2027年は仁川へ",
+   "zh": "“千名银发球手的南汉江之秋”——总统旗老年公园高尔夫丽州分会综合夺冠，2027年移师仁川"
+  },
+  "dek": {
+   "ko": "대한노인회가 주최한 제4회 대통령기 전국 노인파크골프대회가 9월 16~17일 경기 여주 오학파크골프장에서 열려 전국 17개 시·도 선수와 회장단 등 1,000여 명이 남한강변에서 기량을 겨뤘다. 개최지 여주시지회가 종합우승을 차지했고, 남자 개인전은 오병선(강원), 여자 개인전은 정금자(전북)가 우승했다. 2027년 대회는 인천연합회가 주관한다. 11월 4~5일에는 전남 영광에서 제13회 전국 노인건강대축제가 열려 5개 종목에 2,000여 명이 참가했다.",
+   "en": "The fourth President's Cup National Senior Park Golf Tournament, hosted by the Korean Senior Citizens Association, took place on 16–17 September at Ohak Park Golf Course in Yeoju, Gyeonggi Province, drawing about 1,000 players, district chairpersons and officials from 17 cities and provinces to the banks of the Namhan River. The host district, Yeoju, won the overall title; Oh Byeong-seon (Gangwon) won the men's individual event and Jeong Geum-ja (Jeonbuk) the women's. The 2027 edition will be hosted by the Incheon federation. On 4–5 November, Yeonggwang, South Jeolla, staged the 13th National Senior Health Festival, with some 2,000 participants in five sports.",
+   "ja": "大韓老人会が主催する第4回大統領旗全国老人パークゴルフ大会が9月16～17日、京畿道驪州（ヨジュ）の五鶴パークゴルフ場で開かれ、全国17市区道の選手と会長団ら約1000人が南漢江のほとりで技を競った。地元の驪州市支会が総合優勝し、男子個人戦はオ・ビョンソン（江原）、女子個人戦はチョン・グムジャ（全北）が制した。2027年大会は仁川連合会が主管する。11月4～5日には全南・霊光で第13回全国老人健康大祝祭が開かれ、5種目に約2000人が参加した。",
+   "zh": "大韩老人会主办的第四届总统旗全国老年公园高尔夫大赛于9月16日至17日在京畿道骊州五鹤公园高尔夫球场举行，全国17个市·道的选手与会长团等约1000人齐聚南汉江畔竞技。主办地骊州市分会夺得综合冠军，男子个人赛由吴炳善（江原）夺冠，女子个人赛由郑金子（全北）夺冠。2027年大会将由仁川联合会主办。11月4日至5日，全南灵光举行第13届全国老人健康大祝祭，五个项目共有约2000人参加。"
+  },
+  "img": {
+   "src": "assets/img/parkgolf_ishikari.jpg",
+   "cap": {
+    "ko": "홋카이도 이시카리(石狩)의 해안가 파크골프장. 공원과 유휴지의 잔디 코스에서 나무 클럽과 공으로 즐기는 파크골프는 1983년 일본 홋카이도에서 시작돼 한국에서도 어르신들의 생활체육으로 자리 잡았다. (자료사진)",
+    "en": "A seaside park golf course in Ishikari, Hokkaido. Played with wooden clubs and a ball on grass courses in parks and open land, park golf began in Hokkaido, Japan, in 1983 and has taken root in Korea as a senior sport. (File photo)",
+    "ja": "北海道・石狩の海岸沿いにあるパークゴルフ場。公園や遊休地の芝生コースで木製クラブとボールを使って楽しむパークゴルフは、1983年に日本の北海道で生まれ、韓国でもシニアの生涯スポーツとして定着しつつある。（資料写真）",
+    "zh": "北海道石狩的海滨公园高尔夫球场。在公园与闲置地的草坪球道上用木杆与球进行的公园高尔夫1983年起源于日本北海道，在韩国也正成为银发族的日常体育项目。（资料照片）"
+   }
+  },
+  "inline": {
+   "src": "assets/img/parkgolf_course.jpg",
+   "cap": {
+    "ko": "일본파크골프협회가 공인한 36홀 파크골프 코스. 대한노인회는 2023년 제1회 대통령기 대회를 시작으로 해마다 가을 전국 노인파크골프대회를 열고 있다. (자료사진)",
+    "en": "A 36-hole park golf course certified by the Japan Park Golf Association. The Korean Senior Citizens Association has held the national senior park golf tournament every autumn since the first President's Cup in 2023. (File photo)",
+    "ja": "日本パークゴルフ協会が公認した36ホールのパークゴルフコース。大韓老人会は2023年の第1回大統領旗大会を皮切りに、毎年秋に全国老人パークゴルフ大会を開いている。（資料写真）",
+    "zh": "日本公园高尔夫协会认证的36洞球场。大韩老人会自2023年首届总统旗大会起，每年秋天举办全国老年公园高尔夫大赛。（资料照片）"
+   }
+  },
+  "body": {
+   "ko": [
+    "대한노인회(회장 이중근)가 주최한 제4회 대통령기 전국 노인파크골프대회가 9월 16~17일 이틀간 경기도 여주시 오학파크골프장에서 열렸다. 대한노인회 경기도연합회(회장 임헌우)와 여주시지회(지회장 김병옥)가 주관하고 보건복지부와 여주시가 후원했다. 전국 17개 시·도를 대표하는 선수와 회장단, 관계자 등 1,000여 명이 참가했다. 무대인 오학파크골프장은 남한강변에 63홀을 갖춘 수도권 최대 규모의 파크골프장이다. 여주시는 오학 63홀, 대신 36홀, 점동 18홀을 합쳐 모두 117홀을 운영한다.",
+    "경기는 남녀 개인전 각 27홀 스트로크 플레이(첫날 18홀, 둘째 날 9홀)와 회장단 9홀로 치러졌고, 선수들은 샷건 방식으로 각 홀에서 동시에 출발했다. 남자부와 여자부에 각각 144명, 회장단 경기에는 120명이 출전했으며 총상금은 1,160만 원 규모였다. 종합우승은 개인전 각 10위까지의 순위를 점수로 환산해 합산하는 방식으로 정해졌고, 회장단 경기 성적은 종합 점수에 포함되지 않았다.",
+    "종합우승은 개최지 여주시지회가 차지했다. 여주는 남자 개인전에서 최성학(2위)·김충현(3위)·조성운(7위), 여자 개인전에서 장희정(4위)이 상위권에 오르며 종합점수 68점을 기록했다. 남자 개인전에서는 오병선(강원 화천)이 85타로 우승했고, 여자 개인전에서는 정금자(전북 완주)가 88타로 우승했다. 정금자는 강연수(충남 천안·88타)와 동타를 이룬 뒤 첫날 18홀 성적을 우선하는 규정에 따라 정상에 올랐다. 회장단 경기에서는 장종복(여주)이 28타로 우승하며 여주 선수들이 1~3위를 휩쓸었다.",
+    "종합우승의 주인공은 대회 직후 한 번 바뀌었다. 대회 당일 실무 직원의 착오로 강원연합회가 종합우승으로 잘못 발표됐지만, 대한노인회 중앙회는 진상조사위원회를 구성해 확인한 뒤 9월 23일 종합우승은 여주시지회라고 정정 발표하고 우승기를 여주시지회에 넘겼다. 이석현 상임부회장은 일부 실무자의 실수로 혼선을 빚은 데 대해 경기 참가자 모두에게 유감의 뜻을 표했다.",
+    "대회는 내년에도 이어진다. 대한노인회는 2027년 대회를 인천연합회 주관으로 치르기로 했다. 4회째를 맞은 대회의 역대 개최지는 2023년 양평(제1회), 2024년 양양(제2회), 2025년 문경(제3회), 2026년 여주(제4회)다. 생활체육의 무대는 파크골프 한 종목에 머물지 않는다. 11월 4~5일 전남광주통합특별시 영광군 영광스포티움과 한빛원자력파크골프장 일원에서는 제13회 전국 노인건강대축제가 열려 전국에서 2,000여 명이 참가했다. 게이트볼·그라운드골프·한궁·파크골프·민속윷놀이 5개 종목과 함께 핀란드에서 온 핀 던지기 종목 '몰키(Mölkky)'가 시범종목으로 소개됐다. 종합우승은 게이트볼 영광군지회, 파크골프 충북연합회, 그라운드골프 광주연합회, 한궁 충남연합회가 차지했다.",
+    "실용 정보: 대한노인회 대통령기 전국 노인파크골프대회는 2023년 첫 대회 이후 해마다 9월에, 전국 노인건강대축제는 11월에 열린다. 일정과 결과는 대한노인회중앙회(koreapeople.or.kr)와 대한노인신문(seniorpeople.co.kr)에서 확인할 수 있다. 파크골프는 1983년 일본 홋카이도에서 시작돼 공원과 유휴지의 짧은 잔디 코스에서 나무 클럽과 공으로 즐기는 생활체육으로, 장비가 단순해 어르신들의 새 취미로 자리 잡았다. 노인회·시니어 단체·협회가 파크골프 대회나 단체 이동·숙박·현장 답사를 계획한다면 멤버스투어 기업·단체 전용관(/corp/)의 협회·단체·시니어 맞춤 문의에서 상담할 수 있다. 여주·인천·영광의 지역 일정은 Korea Pass에서 이어 볼 수 있다."
+   ],
+   "en": [
+    "The fourth President's Cup National Senior Park Golf Tournament, hosted by the Korean Senior Citizens Association (president Lee Joong-keun), was held on 16–17 September at Ohak Park Golf Course in Yeoju, Gyeonggi Province. The Gyeonggi provincial federation (president Lim Heon-u) and the Yeoju district branch (chair Kim Byeong-ok) organised it, with support from the Ministry of Health and Welfare and Yeoju City. About 1,000 people took part, including players representing 17 cities and provinces, district chairpersons and officials. Ohak Park Golf Course has 63 holes on the banks of the Namhan River — the largest park golf facility in the capital region. Yeoju operates 117 holes in all: Ohak (63), Daesin (36) and Jeomdong (18).",
+    "Play ran over 27 holes of stroke play in each individual event (18 holes on day one, nine on day two) plus a nine-hole round for chairpersons, with players starting simultaneously on a shotgun basis. Each individual event drew 144 players and 120 took part in the chairpersons' round; total prize money was KRW 11.6 million. The overall title was decided by converting individual placings down to tenth place into points and adding them up. Chairpersons' scores were not counted.",
+    "The overall title went to the host district, Yeoju. Choi Seong-hak (2nd), Kim Chung-hyeon (3rd) and Jo Seong-un (7th) placed high in the men's event and Jang Hui-jeong came fourth in the women's, giving Yeoju 68 points. Oh Byeong-seon of Hwacheon, Gangwon, won the men's individual event with 85 strokes, and Jeong Geum-ja of Wanju, Jeonbuk, took the women's with 88. Tied on 88 with Kang Yeon-su of Cheonan, Chungnam, Jeong won under a rule that gives priority to the first day's 18-hole score. In the chairpersons' round, Jang Jong-bok of Yeoju won with 28 strokes as Yeoju players swept the top three places.",
+    "The overall champion changed once after the tournament. On the day, an error by a staff member led to Gangwon being named overall champion, but the association's central office set up a fact-finding committee, confirmed the result and announced on 23 September that the overall title belonged to Yeoju, handing the trophy to the district branch. Senior vice-president Lee Seok-hyeon expressed regret to all participants over the confusion caused by the staff error.",
+    "The tournament continues next year, with the 2027 edition to be organised by the Incheon federation. Previous hosts are Yangpyeong (2023, first), Yangyang (2024, second), Mungyeong (2025, third) and Yeoju (2026, fourth). Senior sport goes beyond park golf. On 4–5 November, Yeonggwang County in the Jeonnam–Gwangju Integrated Special City hosted the 13th National Senior Health Festival at Yeonggwang Sportium and the nearby Hanbit Nuclear Power Park Golf Course, with about 2,000 people from around the country taking part. Alongside gateball, ground golf, hangung, park golf and folk yutnori, Mölkky — a Finnish skittle-throwing game — appeared as a demonstration sport. The overall titles went to the Yeonggwang branch in gateball, the Chungbuk federation in park golf, the Gwangju federation in ground golf and the Chungnam federation in hangung.",
+    "Practical notes: the President's Cup national senior park golf tournament has been held every September since its first edition in 2023, and the National Senior Health Festival every November. Schedules and results are published by the Korean Senior Citizens Association (koreapeople.or.kr) and the Senior People newspaper (seniorpeople.co.kr). Park golf, which began in Hokkaido, Japan, in 1983, is played with wooden clubs and a ball on short grass courses in parks and open land; its simple equipment has made it a popular new pastime for older people. Senior clubs, associations and welfare groups planning a park golf event, group transport, accommodation or a site visit can ask for a tailored association and senior proposal through the corporate and group desk (B2E) at /corp/. Local itineraries in Yeoju, Incheon and Yeonggwang are on Korea Pass."
+   ],
+   "ja": [
+    "大韓老人会（会長イ・ジュングン）が主催する第4回大統領旗全国老人パークゴルフ大会が9月16～17日の2日間、京畿道驪州市の五鶴パークゴルフ場で開かれた。大韓老人会京畿道連合会（会長イム・ホヌ）と驪州市支会（支会長キム・ビョンオク）が主管し、保健福祉部と驪州市が後援した。全国17市区道を代表する選手と会長団、関係者ら約1000人が参加した。会場の五鶴パークゴルフ場は南漢江のほとりに63ホールを構える首都圏最大規模のパークゴルフ場だ。驪州市は五鶴63ホール、大新36ホール、占東18ホールを合わせ、計117ホールを運営している。",
+    "試合は男女個人戦それぞれ27ホールのストロークプレー（初日18ホール、2日目9ホール）と会長団9ホールで行われ、選手たちはショットガン方式で各ホールから同時にスタートした。男子・女子それぞれ144人、会長団の部には120人が出場し、賞金総額は1160万ウォン規模だった。総合優勝は個人戦の各10位までの順位を点数に換算して合計する方式で決まり、会長団の成績は総合点に含まれない。",
+    "総合優勝は地元の驪州市支会が手にした。驪州は男子個人戦でチェ・ソンハク（2位）・キム・チュンヒョン（3位）・チョ・ソンウン（7位）、女子個人戦でチャン・ヒジョン（4位）が上位に入り、総合点68点を記録した。男子個人戦はオ・ビョンソン（江原・華川）が85打で優勝、女子個人戦はチョン・グムジャ（全北・完州）が88打で優勝した。チョン・グムジャはカン・ヨンス（忠南・天安、88打）と同打となり、初日の18ホールの成績を優先する規定により頂点に立った。会長団の部ではチャン・ジョンボク（驪州）が28打で優勝し、驪州の選手が1～3位を独占した。",
+    "総合優勝の主役は大会直後に一度変わった。大会当日、実務職員の手違いで江原連合会が総合優勝と誤って発表されたが、大韓老人会中央会は真相調査委員会を設けて確認したうえ、9月23日に総合優勝は驪州市支会だと訂正発表し、優勝旗を驪州市支会に渡した。イ・ソクヒョン常任副会長は、一部実務者のミスで混同を招いたとして、大会参加者全員に遺憾の意を表した。",
+    "大会は来年も続く。大韓老人会は2027年大会を仁川連合会の主管で開くと決めた。4回目を迎えた大会の歴代開催地は、2023年の楊平（第1回）、2024年の襄陽（第2回）、2025年の聞慶（第3回）、2026年の驪州（第4回）だ。生涯スポーツの舞台はパークゴルフだけにとどまらない。11月4～5日、全南光州統合特別市・霊光郡の霊光スポーティウムとハンビッ原子力パークゴルフ場一帯で第13回全国老人健康大祝祭が開かれ、全国から約2000人が参加した。ゲートボール・グラウンドゴルフ・ハンクン・パークゴルフ・民俗ユンノリの5種目に加え、フィンランド生まれのピン倒し競技「モルック（Mölkky）」が模範種目として紹介された。総合優勝はゲートボールが霊光郡支会、パークゴルフが忠北連合会、グラウンドゴルフが光州連合会、ハンクンが忠南連合会だった。",
+    "実用情報：大韓老人会の大統領旗全国老人パークゴルフ大会は2023年の第1回以来、毎年9月に、全国老人健康大祝祭は11月に開かれる。日程と結果は大韓老人会中央会（koreapeople.or.kr）と大韓老人新聞（seniorpeople.co.kr）で確認できる。パークゴルフは1983年に日本の北海道で生まれ、公園や遊休地の短い芝生コースで木製クラブとボールを使って楽しむ生涯スポーツで、用具が簡単なことから高齢者の新しい趣味として定着した。老人会・シニア団体・協会がパークゴルフ大会や団体移動・宿泊・現地視察を計画する場合は、メンバースツアーの企業・団体専用館（/corp/）の「協会・団体・シニア向け相談」で相談できる。驪州・仁川・霊光の地域日程はKorea Passで続けて見られる。"
+   ],
+   "zh": [
+    "大韩老人会（会长李重根）主办的第四届总统旗全国老年公园高尔夫大赛于9月16日至17日两天在京畿道骊州市五鹤公园高尔夫球场举行。大韩老人会京畿道联合会（会长林宪佑）与骊州市分会（分会长金炳玉）主办，保健福祉部与骊州市赞助。来自全国17个市·道的选手、会长团及相关人士等约1000人参加。赛场五鹤公园高尔夫球场位于南汉江畔，拥有63洞，是首都圈规模最大的公园高尔夫球场。骊州市共运营117洞，包括五鹤63洞、大新36洞、占东18洞。",
+    "比赛设男女个人赛各27洞杆数赛（首日18洞、次日9洞）以及会长团9洞赛，选手按霰弹式出发方式在各洞同时开球。男子组和女子组各有144人参加，会长团比赛有120人参赛，奖金总额为1160万韩元。综合冠军按个人赛前10名的名次换算积分相加决出，会长团成绩不计入综合分。",
+    "综合冠军由主办地骊州市分会获得。骊州选手在男子个人赛中崔成学（第2）、金忠贤（第3）、赵成云（第7）名列前茅，女子个人赛张希贞获第4名，综合积分为68分。男子个人赛吴炳善（江原华川）以85杆夺冠，女子个人赛郑金子（全北完州）以88杆夺冠。郑金子与姜妍秀（忠南天安，88杆）同杆，依“首日18洞成绩优先”的规定夺冠。会长团比赛中，张钟福（骊州）以28杆夺冠，骊州选手包揽前三名。",
+    "综合冠军在赛后一度易主。比赛当日因工作人员失误，曾误报江原联合会为综合冠军；大韩老人会中央会成立真相调查委员会核实后，于9月23日更正宣布综合冠军为骊州市分会，并将优胜旗交给骊州市分会。常任副会长李锡贤就部分工作人员失误造成的混乱，向全体参赛者表示遗憾。",
+    "大会明年继续。大韩老人会决定2027年大会由仁川联合会主办。第四届大会的历届举办地为2023年杨平（第1届）、2024年襄阳（第2届）、2025年闻庆（第3届）、2026年骊州（第4届）。老年体育的舞台并不止于公园高尔夫。11月4日至5日，全南光州统合特别市灵光郡灵光Sportium及韩光核电公园高尔夫球场一带举行第13届全国老人健康大祝祭，全国约2000人参加。门球、地面高尔夫、韩弓、公园高尔夫、民俗柶戏五个项目之外，源于芬兰的掷柱游戏“莫尔基（Mölkky）”作为示范项目亮相。综合冠军分别为：门球灵光郡分会、公园高尔夫忠北联合会、地面高尔夫光州联合会、韩弓忠南联合会。",
+    "实用信息：大韩老人会总统旗全国老年公园高尔夫大赛自2023年首届起每年9月举行，全国老人健康大祝祭每年11月举行。日程与结果可在大韩老人会中央会（koreapeople.or.kr）和大韩老人新闻（seniorpeople.co.kr）查询。公园高尔夫1983年起源于日本北海道，在公园与闲置地的短草坪球道上用木杆与球进行，装备简单，已成为长者的新爱好。老人会、银发团体、协会若计划举办公园高尔夫大赛或团体出行、住宿、实地考察，可通过 MEMBERS Tour 企业·团体专用馆（/corp/）的“协会·团体·银发定制咨询”洽谈。骊州·仁川·灵光的地方行程可在Korea Pass继续查看。"
+   ]
+  },
+  "pass": {
+   "city": {
+    "ko": "경기 여주·인천·전남 영광",
+    "en": "Yeoju, Incheon & Yeonggwang, Korea",
+    "ja": "京畿・驪州／仁川／全南・霊光",
+    "zh": "京畿骊州·仁川·全南灵光"
+   },
+   "kind": "korea",
+   "note": {
+    "ko": "여주·인천·영광의 파크골프장과 지역 일정은 Korea Pass에서 확인하세요. 협회·단체·시니어 단체 일정 상담은 /corp/ 기업·단체 전용관에서.",
+    "en": "Find park golf courses and local itineraries in Yeoju, Incheon and Yeonggwang on Korea Pass. Association, group and senior club enquiries are at the corporate desk, /corp/.",
+    "ja": "驪州・仁川・霊光のパークゴルフ場と地域日程はKorea Passで。協会・団体・シニア団体の日程相談は/corp/企業・団体専用館で。",
+    "zh": "骊州·仁川·灵光的公园高尔夫球场与地方行程请在Korea Pass查看。协会·团体·银发团体行程咨询请在/corp/企业·团体专用馆。"
+   }
+  }
+ },
+ {
+  "id": "rotary-2027-barcelona-lions-2027-washington",
+  "cat": "global",
+  "featured": "top",
+  "date": "2026-12-26T07:45:00+09:00",
+  "read": 8,
+  "byline": {
+   "ko": "SL 글로벌 타임즈 코리아 글로벌 MICE 취재팀 / 사진 자료사진",
+   "en": "Reporting by SL Global Times Korea Global MICE desk / Photos: file",
+   "ja": "取材・文 SL グローバル・タイムズ・コリア グローバルMICE取材班／写真＝資料",
+   "zh": "采访·文 SL 全球时报 韩国 全球会奖采访组／照片＝资料"
+  },
+  "place": {
+   "ko": "스페인 바르셀로나·미국 워싱턴 D.C.",
+   "en": "Barcelona, Spain & Washington, D.C., USA",
+   "ja": "スペイン・バルセロナ／米国・ワシントンD.C.",
+   "zh": "西班牙巴塞罗那·美国华盛顿特区"
+  },
+  "title": {
+   "ko": "바르셀로나 6월, 워싱턴 7월 — 2027 국제로타리·국제라이온스 대회 일정 확정",
+   "en": "Barcelona in June, Washington in July — 2027 Rotary and Lions international conventions set",
+   "ja": "2027年6月バルセロナ、7月ワシントンD.C.——ロータリー・ライオンズ国際大会の日程が確定",
+   "zh": "2027年6月巴塞罗那、7月华盛顿特区——国际扶轮社与狮子会大会日程敲定"
+  },
+  "dek": {
+   "ko": "국제로타리(Rotary International)의 2027 국제대회가 2027년 6월 26~30일 스페인 바르셀로나의 Fira Barcelona Gran Via(그란 비아 전시장)에서 열린다. 개회식은 6월 27일, 총회는 27~30일, 우정의 집은 26~30일이며 청년지도자 프리컨벤션은 26일에 열린다. 국제라이온스 제109차 국제대회(LionsCon 2027)는 7월 2~6일 미국 워싱턴 D.C.의 월터 E. 워싱턴 컨벤션 센터에서 열린다. 전 세계 회원들이 모이는 두 대회를 앞두고 한국 클럽·지구도 항공·호텔 조기 예약, 미국 ESTA·유럽 입국 규정 확인, 공항 단체 이동 준비를 서두를 때다.",
+   "en": "The 2027 Rotary International Convention will be held on 26–30 June 2027 at Fira Barcelona Gran Via (Fira 2) in L'Hospitalet de Llobregat, Barcelona, Spain. The opening ceremony is on 27 June, general sessions run 27–30 June, the House of Friendship is open 26–30 June and the Young Leaders preconvention is on 26 June. The 109th Lions International Convention (LionsCon 2027) follows on 2–6 July at the Walter E. Washington Convention Center in Washington, D.C. With members from around the world gathering at both events, Korean clubs and districts are advised to book flights and hotels early, check U.S. ESTA and European entry rules, and plan group airport transfers.",
+   "ja": "国際ロータリーの2027年国際大会が2027年6月26～30日、スペイン・バルセロナのFira Barcelona Gran Via（グラン・ビア展示場）で開かれる。開会式は6月27日、本会議は27～30日、友情の家は26～30日、青少年リーダー・プレコンベンションは26日に開催。国際ライオンズ第109回国際大会（LionsCon 2027）は7月2～6日、米国ワシントンD.C.のウォルター・E・ワシントン・コンベンションセンターで開かれる。世界各地から会員が集まる二大会を前に、韓国のクラブ・地区は航空券・ホテルの早期予約、米国ESTA・欧州入国規則の確認、空港からの団体送迎の準備を急ぐ時期だ。",
+   "zh": "国际扶轮（Rotary International）2027年国际大会将于2027年6月26日至30日在西班牙巴塞罗那Fira Barcelona Gran Via（格兰比亚会展中心）举行。开幕式为6月27日，全体会议27日至30日，友谊之家26日至30日，青年领袖会前会26日。国际狮子会第109届国际大会（LionsCon 2027）随后于7月2日至6日在美国华盛顿特区沃尔特·E·华盛顿会议中心举行。世界各地会员将齐聚两场大会，韩国各俱乐部与服务区正需抓紧提前预订机票与酒店、核对美国ESTA与欧洲入境规定并安排机场团体接送。"
+  },
+  "img": {
+   "src": "assets/img/fira_barcelona_granvia.jpg",
+   "cap": {
+    "ko": "스페인 바르셀로나의 Fira Barcelona Gran Via 전시장. 2027 국제로타리 국제대회가 2027년 6월 26~30일 이곳에서 열린다. (자료사진)",
+    "en": "The Fira Barcelona Gran Via exhibition centre in Barcelona, Spain. The 2027 Rotary International Convention takes place here from 26 to 30 June 2027. (File photo)",
+    "ja": "スペイン・バルセロナのFira Barcelona Gran Via展示場。2027年国際ロータリー国際大会は2027年6月26～30日、ここで開かれる。（資料写真）",
+    "zh": "西班牙巴塞罗那Fira Barcelona Gran Via会展中心。2027年国际扶轮国际大会将于2027年6月26日至30日在此举行。（资料照片）"
+   }
+  },
+  "inline": {
+   "src": "assets/img/washington_convention_center.jpg",
+   "cap": {
+    "ko": "미국 워싱턴 D.C.의 월터 E. 워싱턴 컨벤션 센터. 제109차 국제라이온스 국제대회가 2027년 7월 2~6일 이곳에서 열린다. (자료사진)",
+    "en": "The Walter E. Washington Convention Center in Washington, D.C. The 109th Lions International Convention runs here from 2 to 6 July 2027. (File photo)",
+    "ja": "米国ワシントンD.C.のウォルター・E・ワシントン・コンベンションセンター。第109回国際ライオンズ国際大会が2027年7月2～6日、ここで開かれる。（資料写真）",
+    "zh": "美国华盛顿特区沃尔特·E·华盛顿会议中心。第109届国际狮子会国际大会将于2027年7月2日至6日在此举行。（资料照片）"
+   }
+  },
+  "body": {
+   "ko": [
+    "국제로타리(Rotary International)는 2027년 6월 26~30일 스페인 바르셀로나의 Fira Barcelona Gran Via에서 2027 국제대회를 연다. 공식 안내에 따르면 개회식은 6월 27일, 총회는 27~30일, 분과 세션은 28~30일, 폐회식은 30일이다. 우정의 집(House of Friendship)은 26~30일 내내 열리며, 청년 프로그램 참가자를 위한 프리컨벤션은 26일 같은 장소에서 열린다. 회장은 'Fira 2'로도 불리는 Fira de Barcelona Gran Via로, 바르셀로나 바로 옆인 L'Hospitalet de Llobregat에 있다. 총회와 우정의 집이 같은 건물에서 열려 행사장 사이를 오가는 이동이 없다는 점도 주최 측이 내세우는 장점이다.",
+    "등록은 로타리와 관련된 사람이면 누구나 할 수 있다. 전체 등록자에게는 호텔과 행사장을 오가는 바르셀로나 대중교통(버스·트램·지하철) 이용권이 제공되고, 일부 지정 호텔에서는 로타리 셔틀도 운행한다. 현지 조직위원회(rotarybarcelona2027.org)는 카탈루냐와 스페인 곳곳을 도는 큐레이션 투어와 호스트 환대의 밤 등 주변 프로그램을 안내한다. 세부 일정과 등록은 공식 홈페이지 convention.rotary.org에서 확인할 수 있다.",
+    "한 달도 지나지 않아 다음 대회가 미국에서 이어진다. 국제라이온스의 제109차 국제대회(LionsCon 2027)는 2027년 7월 2~6일(금~화) 미국 워싱턴 D.C.의 월터 E. 워싱턴 컨벤션 센터에서 열린다. 7월 3일 토요일 '퍼레이드 오브 네이션스(Parade of Nations)'로 축제의 막이 오르고, 4일 일요일 개회 총회에서는 회장 연설과 기 전달식이 진행된다. 5일 월요일에는 추모식과 LCIF 세션, 기조 연설이 있는 두 번째 총회가 열리고, 6일 화요일 폐회 총회에서는 차기 국제회장과 차기 지구총재 취임식이 진행된다. 주최 측은 120여 개국에서 2만 명 이상이 참가할 것으로 보고 있다.",
+    "한국 클럽과 지구가 서둘러야 할 것은 출국 준비다. 라이온스 대회 기간에는 7월 4일 미국 독립기념일이 들어 있다. 라이온스 국제 본부는 공식 안내에서 '미국 입국 비자가 필요한 참가자는 비자 발급 지연이 심각하므로 가능한 한 빨리 신청을 시작해야 한다'고 밝혔다. 한국 국민은 비자 면제 프로그램(VWP)에 따라 전자여행허가(ESTA)를 승인받으면 최대 90일 동안 상용·관광 목적으로 비자 없이 입국할 수 있다. ESTA는 일반적으로 2년 또는 여권 만료일까지 유효하고 수수료는 약 40달러, 결과는 최대 72시간 안에 나온다. 미 국토안보부는 여행을 계획하는 즉시 신청하라고 권한다. 라이온스 대회 조기 등록 할인은 2027년 1월 27일까지다.",
+    "유럽 입국 규정도 확인해야 할 변수다. 한국 국민은 180일 가운데 90일 이내의 쇼트 스테이로 스페인을 포함한 솅겐 지역을 비자 없이 방문할 수 있다. 유럽연합의 전자 입국 허가 시스템 ETIAS는 2026년 12월 현재 아직 시행 전이며 신청도 받지 않는다. 유럽연합 집행위원회는 2027년 2분기(4~6월) 시행을 목표로 한다고 밝혔고, 시행되면 한동안은 신청이 자발적인 단계와 유예 기간이 이어진다. 정확한 시행 시점과 공식 신청처는 EU 공식 채널에서 확인해야 하며, 아직 신청을 받지 않는 시점에 수수료를 요구하는 비공식 사이트는 주의가 필요하다.",
+    "실용 정보: 2027 국제로타리 국제대회는 2027년 6월 26~30일(개회식 27일) 스페인 바르셀로나 Fira Barcelona Gran Via에서, 국제라이온스 제109차 국제대회는 7월 2~6일 미국 워싱턴 D.C. 월터 E. 워싱턴 컨벤션 센터에서 열린다. 두 대회의 일정과 등록은 convention.rotary.org, rotarybarcelona2027.org, lionscon.lionsclubs.org, lionscon27.com에서 확인할 수 있다. 로타리 대회가 끝나는 6월 30일과 라이온스 대회 개회(7월 2일) 사이는 이틀뿐이어서, 두 대회를 함께 참가하려면 대서양 횡단 항공편과 환승 일정을 따로 잡아야 한다. 클럽·지구 단체의 항공·호텔·공항 단체 이동·현장 투어 등 봉사단체 MICE·출장 일정은 멤버스투어 기업·단체 전용관(/corp/)의 협회·봉사단체 MICE·출장 맞춤 문의에서 상담할 수 있다. 스페인·미국 현지 일정은 World Pass에서 이어 볼 수 있다."
+   ],
+   "en": [
+    "Rotary International holds its 2027 convention from 26 to 30 June at Fira Barcelona Gran Via in Barcelona, Spain. According to the official guide, the opening ceremony is on 27 June, general sessions run 27–30 June, breakout sessions 28–30 June and the closing ceremony is on 30 June. The House of Friendship is open throughout 26–30 June, and a preconvention for participants of Rotary's youth programmes takes place at the same venue on 26 June. The venue, also known as Fira 2, is Fira de Barcelona Gran Via in L'Hospitalet de Llobregat, next to Barcelona. Organisers highlight that general sessions and the House of Friendship are held in the same building, so attendees do not need to travel between venues.",
+    "Registration is open to anyone interested in Rotary. Full registrants receive access to Barcelona's public transport — buses, trams and metro — between hotels and venues, and select hotels run a Rotary-provided shuttle. The host organisation committee (rotarybarcelona2027.org) lists supporting programmes including curated tours across Catalonia and Spain and a Host Hospitality Night. Details and registration are at convention.rotary.org.",
+    "Less than a month later the next convention follows in the United States. The 109th Lions International Convention (LionsCon 2027) runs from 2 to 6 July 2027 (Friday to Tuesday) at the Walter E. Washington Convention Center in Washington, D.C. The Parade of Nations opens the festivities on Saturday 3 July, and the opening plenary session on Sunday 4 July features the presidential address and flag ceremony. A second plenary session on Monday 5 July includes the memorial service, an LCIF session and a keynote address, and the closing plenary on Tuesday 6 July installs the next international president and district governors. Organisers expect more than 20,000 attendees from over 120 countries.",
+    "For Korean clubs and districts, the priority is departure planning. The Lions convention includes 4 July, U.S. Independence Day. Lions International warns in its official guidance that “due to significant delays in obtaining travel visas to enter the United States, it is important that those needing a travel visa start the application process as soon as possible.” Korean citizens may enter the United States visa-free for business or tourism for up to 90 days under the Visa Waiver Program with an approved ESTA (Electronic System for Travel Authorization). An ESTA is generally valid for two years or until the passport expires; the fee is about US$40 and a result can take up to 72 hours. U.S. Customs and Border Protection advises applying as soon as travel is planned. Early-bird registration savings for LionsCon 2027 end on 27 January 2027.",
+    "European entry rules are another point to check. Korean citizens can visit Spain and the rest of the Schengen area without a visa for short stays of up to 90 days in any 180. The EU's ETIAS travel authorisation system is not yet in operation as of December 2026 and no applications are being accepted. The European Commission has said it aims to launch ETIAS in the second quarter of 2027 (April–June); once it starts, applications will be voluntary for an initial stage followed by a grace period. The exact start date and official application channel should be checked through official EU sources, and travellers should beware of unofficial websites charging fees while no applications are being accepted.",
+    "Practical notes: the 2027 Rotary International Convention runs 26–30 June 2027 (opening ceremony 27 June) at Fira Barcelona Gran Via, Barcelona, Spain; the 109th Lions International Convention runs 2–6 July at the Walter E. Washington Convention Center, Washington, D.C. Schedules and registration are at convention.rotary.org, rotarybarcelona2027.org, lionscon.lionsclubs.org and lionscon27.com. Only two days separate the end of the Rotary convention on 30 June from the start of the Lions convention on 2 July, so a club attending both should plan transatlantic flights and transit separately. Service clubs, districts and associations planning flights, hotels, group airport transfers or local tours can ask for a tailored association and service-club MICE and business-trip proposal through the corporate and group desk (B2E) at /corp/. Itineraries in Spain and the United States are on World Pass."
+   ],
+   "ja": [
+    "国際ロータリー（Rotary International）は2027年6月26～30日、スペイン・バルセロナのFira Barcelona Gran Viaで2027年国際大会を開く。公式案内によると、開会式は6月27日、本会議は27～30日、分科会は28～30日、閉会式は30日。友情の家（House of Friendship）は26～30日まで常設され、青少年プログラム参加者向けのプレコンベンションは26日に同じ会場で開かれる。会場は「Fira 2」とも呼ばれるFira de Barcelona Gran Viaで、バルセロナに隣接するルスピタレット・デ・リョブレガットにある。本会議と友情の家が同じ建物で行われるため、会場間の移動がないことも主催者が挙げる利点だ。",
+    "登録はロータリーに関心のある人なら誰でもできる。全体登録者にはホテルと会場を結ぶバルセロナの公共交通（バス・トラム・地下鉄）の利用権が付き、指定ホテルではロータリーのシャトルも運行する。現地組織委員会（rotarybarcelona2027.org）はカタルーニャとスペイン各地を巡るキュレーション・ツアーやホスト・ホスピタリティ・ナイトなどの関連プログラムを案内している。詳細と登録は公式サイト convention.rotary.org で確認できる。",
+    "1か月も経たないうちに、次の大会が米国で続く。国際ライオンズの第109回国際大会（LionsCon 2027）は2027年7月2～6日（金～火）、米国ワシントンD.C.のウォルター・E・ワシントン・コンベンションセンターで開かれる。7月3日（土）に「パレード・オブ・ネーションズ（Parade of Nations）」で祭典の幕が上がり、4日（日）の開会本会議では会長演説と旗の授受が行われる。5日（月）の第2本会議では追悼式とLCIFセッション、基調講演が、6日（火）の閉会本会議では次期国際会長と次期地区ガバナーの就任式が行われる。主催者は120か国以上から2万人超の参加を見込んでいる。",
+    "韓国のクラブ・地区が急ぐべきは出国準備だ。ライオンズ大会の期間には7月4日の米国独立記念日が含まれる。ライオンズ国際本部は公式案内で「米国入国ビザが必要な参加者はビザ取得の遅延が深刻なため、可能な限り早く申請を始めることが重要だ」としている。韓国籍者はビザ免除プログラム（VWP）に基づき、電子渡航認証（ESTA）の承認を受ければ最大90日間、商用・観光で無ビザ入国できる。ESTAは通常2年間、または旅券の有効期限まで有効で、手数料は約40ドル、結果は最大72時間で出る。米国土安全保障省は旅行を計画した時点ですぐに申請するよう勧めている。ライオンズ大会の早期登録割引は2027年1月27日までだ。",
+    "欧州の入国規則も確認すべき変数だ。韓国籍者は180日間のうち90日以内の短期滞在であれば、スペインを含むシェンゲン圏をビザなしで訪問できる。EUの電子渡航認証システムETIASは2026年12月現在まだ稼働しておらず、申請も受け付けていない。欧州委員会は2027年第2四半期（4～6月）の稼働開始を目標にしているとしている。開始後しばらくは申請が任意の段階と猶予期間が続く。正確な開始時期と公式の申請窓口はEUの公式チャネルで確認すべきで、まだ申請を受け付けていない時期に手数料を求める非公式サイトには注意が必要だ。",
+    "実用情報：2027年国際ロータリー国際大会は2027年6月26～30日（開会式27日）、スペイン・バルセロナのFira Barcelona Gran Viaで、国際ライオンズ第109回国際大会は7月2～6日、米国ワシントンD.C.のウォルター・E・ワシントン・コンベンションセンターで開かれる。両大会の日程と登録は convention.rotary.org、rotarybarcelona2027.org、lionscon.lionsclubs.org、lionscon27.com で確認できる。ロータリー大会が終わる6月30日からライオンズ大会の開幕（7月2日）までは2日しかなく、両方に参加するには大西洋横断便と乗り継ぎを別に組む必要がある。クラブ・地区団体の航空券・ホテル・空港からの団体送迎・現地ツアーなどボランティア団体のMICE・出張日程は、メンバースツアーの企業・団体専用館（/corp/）の「協会・ボランティア団体MICE・出張向け相談」で相談できる。スペイン・米国の現地日程はWorld Passで続けて見られる。"
+   ],
+   "zh": [
+    "国际扶轮（Rotary International）将于2027年6月26日至30日在西班牙巴塞罗那Fira Barcelona Gran Via举办2027年国际大会。据官方指南，开幕式为6月27日，全体会议27日至30日，分组会议28日至30日，闭幕式30日。友谊之家（House of Friendship）26日至30日全程开放，面向青年项目参与者的会前会于26日在同一场馆举行。会场即又称“Fira 2”的Fira de Barcelona Gran Via，位于紧邻巴塞罗那的奥斯皮塔莱特-德略夫雷加特。主办方还强调，全体会议与友谊之家同在一栋建筑内，参会者无需在会场之间奔波。",
+    "凡对扶轮社感兴趣者均可注册。全体注册者可获得往返酒店与会场的巴塞罗那公共交通（公交、有轨电车、地铁）通行权限，部分指定酒店还提供扶轮社穿梭巴士。当地组委会（rotarybarcelona2027.org）介绍了环游加泰罗尼亚与西班牙各地的精选行程以及“东道主款待之夜”等周边活动。详细日程与注册请见官网 convention.rotary.org。",
+    "不到一个月，下一场大会将在美国接力举行。国际狮子会第109届国际大会（LionsCon 2027）于2027年7月2日至6日（周五至周二）在美国华盛顿特区沃尔特·E·华盛顿会议中心举行。7月3日（周六）“万国巡游（Parade of Nations）”拉开庆典序幕，4日（周日）开幕式全体大会将举行会长致辞与授旗仪式；5日（周一）第二次全体大会包括追思仪式、LCIF专场与主旨演讲；6日（周二）闭幕全体大会将举行下一任国际会长与地区总监就职典礼。主办方预计将有来自120多个国家的两万余人参加。",
+    "对韩国各俱乐部与服务区而言，当务之急是出行准备。狮子会大会期间恰逢7月4日美国独立日。国际狮子会总部在官方指引中提醒：“需要办理美国入境签证的参会者，由于签证办理延误严重，务必尽早开始申请。”韩国公民依据免签计划（VWP）获得电子旅行授权（ESTA）后，可以商务或旅游目的免签入境并停留最多90天。ESTA通常有效期为两年或至护照到期，费用约40美元，最长72小时内出结果。美国国土安全部建议一确定行程就立即申请。LionsCon 2027早鸟注册优惠截至2027年1月27日。",
+    "欧洲入境规则也是需要核对的变数。韩国公民可在180天内停留不超过90天的短期访问中免签前往包括西班牙在内的申根区。截至2026年12月，欧盟电子旅行授权系统ETIAS尚未投入运行，也不接受申请。欧盟委员会表示，目标是在2027年第二季度（4至6月）启动。启动后一段时间内申请为自愿，随后还有宽限过渡期。确切启动时间与官方申请渠道应以欧盟官方发布为准；在尚未开放申请时索要费用的非官方网站需提高警惕。",
+    "实用信息：2027年国际扶轮国际大会于2027年6月26日至30日（开幕式27日）在西班牙巴塞罗那Fira Barcelona Gran Via举行；国际狮子会第109届国际大会于7月2日至6日在美国华盛顿特区沃尔特·E·华盛顿会议中心举行。两场大会的日程与注册可查询 convention.rotary.org、rotarybarcelona2027.org、lionscon.lionsclubs.org、lionscon27.com。扶轮社大会6月30日闭幕，距离狮子会大会7月2日开幕只有两天，若两个大会都参加，需另行安排跨大西洋航班与中转。俱乐部、服务区等团体的机票、酒店、机场团体接送与当地游览等志愿服务团体MICE及出访行程，可通过MEMBERS Tour企业·团体专用馆（/corp/）的“协会·志愿服务团体MICE·出访定制咨询”洽谈。西班牙与美国当地行程可在World Pass继续查看。"
+   ]
+  },
+  "pass": {
+   "city": {
+    "ko": "스페인 바르셀로나·미국 워싱턴 D.C.",
+    "en": "Barcelona, Spain & Washington, D.C., USA",
+    "ja": "スペイン・バルセロナ／米国・ワシントンD.C.",
+    "zh": "西班牙巴塞罗那·美国华盛顿特区"
+   },
+   "kind": "world",
+   "note": {
+    "ko": "2027 국제로타리 바르셀로나 대회와 국제라이온스 워싱턴 D.C. 대회의 항공·호텔·현지 일정은 World Pass에서 확인하세요.",
+    "en": "Find flights, hotels and local itineraries for the 2027 Rotary convention in Barcelona and the Lions convention in Washington, D.C. on World Pass.",
+    "ja": "2027年国際ロータリー・バルセロナ大会と国際ライオンズ・ワシントンD.C.大会の航空券・ホテル・現地日程はWorld Passで。",
+    "zh": "2027国际扶轮巴塞罗那大会与国际狮子会华盛顿特区大会的机票、酒店及当地行程请在World Pass查看。"
+   }
+  }
+ },
+ {
   "id": "hx-human-fusion-platform-mantoman",
   "cat": "industry",
   "featured": "top",

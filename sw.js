@@ -6,7 +6,7 @@
   https://mantomankorea.com/rights.html
 */
 /* 맨투맨코리아 PWA 서비스워커 — 셸은 캐시, HTML은 네트워크 우선 */
-var CACHE = 'mantoman-v151';   /* 2026-12-26 v151 — 🎤 Mtalk Phase ④ 음성 1단계: 마이크 말→글자 입력(SpeechRecognition) · 말풍선 🔊 읽어주기 TTS(speechSynthesis, 번역문 우선) — talk.html(13개 국어) + mm 홈 Mtalk 위젯 */
+var CACHE = 'mantoman-v152';   /* 2026-12-26 v152 — 🏢 /corp/ 기업 전용관 리디자인 (현대드림투어 벤치마킹 · 딥틸 #004D45 · 비자 대행 · Global Fare · 멤버스 여행 바우처) + mm-corp.js v20261226a */
 var SHELL = [
   './', './index.html', './zh.html', './lock-gate.js', './manifest.json',
   './images/logo-mark.png', './images/mantoman-logo.png', './images/logo-mark-96.png',

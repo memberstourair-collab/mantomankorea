@@ -283,7 +283,11 @@
   }
   function refreshCorpSheetIfOpen() {
     var panel = document.getElementById('panel');
-    if (panel && panel.querySelector('.corp-sheet') && typeof window.showSheet === 'function') { try { window.showSheet(corpSheetHTML()); } catch (e) { } }
+    if (panel && panel.querySelector('.corp-sheet') && typeof window.showSheet === 'function') {
+      var keep = 0; try { keep = panel.scrollTop || 0; } catch (e0) { }
+      try { window.showSheet(corpSheetHTML()); } catch (e) { }
+      try { panel.scrollTop = keep; } catch (e1) { }   /* 데이터 도착으로 다시 그릴 때는 보던 위치 유지 */
+    }
   }
   function corpEmpSummaryText() {
     var st = CORP.extra.empStats;
@@ -782,11 +786,173 @@
     + '@media (max-width:560px){.mc-tabs{gap:4px}.mc-tab{padding:8px 2px 7px;border-radius:12px}.mc-tab b{font-size:17px}.mc-tab span{font-size:10px}.mc-tab small{font-size:8.5px}.mc-two{grid-template-columns:1fr;gap:0}.mc-hero h3{font-size:19px}.mc-hero-acts .mc-hcta,.mc-hero-acts .mc-hghost{flex:1 1 100%}.mc-pf-grid{grid-template-columns:1fr}}'
     + '@media (max-width:360px){.mc-seg4{grid-template-columns:repeat(2,minmax(0,1fr))}}';
 
+  /* 🏢 2026-12-26 — /corp/ 기업 전용관 리디자인 (현대드림투어 벤치마킹 · 딥틸 #004D45 × #019882 × 골드) */
+  var CSS7 = ''
+    + '@media (min-width:760px){#panel:has(.corp-sheet.cx){width:min(1240px,96vw);max-width:1240px;border-radius:26px}}'
+    + '#panel:has(.corp-sheet.cx){background:#F3F8F7}'
+    + '.sheet .body.corp-sheet.cx{max-width:1180px;margin:0 auto;padding:18px 26px 30px;background:transparent}'
+    + '.corp-sheet.cx{--cx-deep:#004D45;--cx-teal:#019882;--cx-gold:#B8860B;--cx-ink:#0B2228;--cx-mut:#5d7078;--cx-line:#D9EAE6;--cx-soft:#F1F8F6}'
+    + '.corp-sheet.cx *{box-sizing:border-box}'
+    + '.corp-sheet.cx .cx-hero{position:relative;overflow:hidden;border-radius:24px;padding:28px 30px 26px;color:#fff;background:linear-gradient(135deg,#003832 0%,#004D45 44%,#00655C 74%,#019882 100%);box-shadow:0 26px 48px -32px rgba(0,77,69,.85)}'
+    + '.corp-sheet.cx .cx-hero::before{content:"";position:absolute;right:-140px;top:-160px;width:440px;height:440px;border-radius:50%;background:radial-gradient(circle,rgba(232,200,112,.24),rgba(232,200,112,0) 66%);pointer-events:none}'
+    + '.corp-sheet.cx .cx-hero::after{content:"";position:absolute;left:-90px;bottom:-190px;width:400px;height:400px;border-radius:50%;background:radial-gradient(circle,rgba(1,152,130,.42),rgba(1,152,130,0) 68%);pointer-events:none}'
+    + '.corp-sheet.cx .cx-hero>*{position:relative;z-index:1}'
+    + '.corp-sheet.cx .cx-hero-bar{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:16px}'
+    + '.corp-sheet.cx .cx-eyebrow{font-size:11px;font-weight:800;letter-spacing:.16em;color:rgba(226,246,242,.82)}'
+    + '.corp-sheet.cx .cx-demo{display:inline-flex;align-items:center;font-size:10.5px;font-weight:800;letter-spacing:.04em;color:#F4DB96;background:rgba(232,200,112,.14);border:1px solid rgba(232,200,112,.5);border-radius:999px;padding:3px 10px;white-space:nowrap}'
+    + '.corp-sheet.cx .cx-cat{display:inline-flex;align-items:center;gap:4px;margin-left:auto;padding:4px 11px;border-radius:999px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);color:#EAFBF8;font-size:11px;font-weight:800;white-space:nowrap}'
+    + '.corp-sheet.cx .cx-hero-id{display:flex;align-items:center;gap:14px}'
+    + '.corp-sheet.cx .cx-hero-mark{flex:none;width:58px;height:58px;border-radius:18px;display:grid;place-items:center;font-size:29px;line-height:1;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2)}'
+    + '.corp-sheet.cx .cx-hero-tx{min-width:0}'
+    + '.corp-sheet.cx .cx-h1{margin:0;font-size:clamp(22px,2.7vw,36px);font-weight:800;letter-spacing:-.04em;line-height:1.2;color:#fff;word-break:keep-all}'
+    + '.corp-sheet.cx .cx-h1 em{font-style:normal;color:#8FE9D8;font-weight:800}'
+    + '.corp-sheet.cx .cx-code{margin:7px 0 0;font-size:12.5px;font-weight:700;color:rgba(226,246,242,.82)}'
+    + '.corp-sheet.cx .cx-code code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px;font-weight:800;color:#0B4A44;background:#EAFBF8;border-radius:6px;padding:2px 7px;margin-left:2px}'
+    + '.corp-sheet.cx .cx-pos{margin:16px 0 0;font-size:15.5px;font-weight:700;line-height:1.55;color:rgba(236,251,248,.95);letter-spacing:-.02em;word-break:keep-all}'
+    + '.corp-sheet.cx .cx-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:20px 0 0}'
+    + '.corp-sheet.cx .cx-stat{display:flex;flex-direction:column;gap:2px;min-width:0;padding:14px 16px;border-radius:18px;background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.2);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}'
+    + '.corp-sheet.cx .cx-stat b{font-size:24px;font-weight:800;letter-spacing:-.03em;line-height:1.15;color:#fff;font-variant-numeric:tabular-nums}'
+    + '.corp-sheet.cx .cx-stat span{font-size:11.5px;font-weight:700;color:rgba(226,246,242,.86);letter-spacing:-.01em}'
+    + '.corp-sheet.cx .cx-hero-cta{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}'
+    + '.corp-sheet.cx .cx-cta{min-height:44px;padding:0 18px;border-radius:999px;border:0;background:#fff;color:#004D45;font:inherit;font-family:inherit;font-size:13.5px;font-weight:800;letter-spacing:-.01em;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:6px}'
+    + '.corp-sheet.cx .cx-cta:hover,.corp-sheet.cx .cx-cta:focus-visible{background:#E8F7F3;outline:none}'
+    + '.corp-sheet.cx .cx-cta.ghost{background:rgba(255,255,255,.08);border:1.5px solid rgba(255,255,255,.42);color:#fff}'
+    + '.corp-sheet.cx .cx-cta.ghost:hover{background:rgba(255,255,255,.16)}'
+    + '.corp-sheet.cx .cx-tabs{position:sticky;top:56px;z-index:5;display:flex;gap:6px;margin:14px -4px 0;padding:8px 4px;background:rgba(243,248,247,.975);border-bottom:1px solid rgba(0,77,69,.05);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}'
+    + '.corp-sheet.cx .cx-tabs::-webkit-scrollbar{display:none}'
+    + '.corp-sheet.cx .cx-tab{flex:0 0 auto;min-height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--cx-line);background:#fff;color:#28504B;font:inherit;font-family:inherit;font-size:13px;font-weight:800;letter-spacing:-.01em;white-space:nowrap;cursor:pointer;transition:background .15s,color .15s,border-color .15s}'
+    + '.corp-sheet.cx .cx-tab:hover,.corp-sheet.cx .cx-tab:focus-visible{border-color:#019882;outline:none}'
+    + '.corp-sheet.cx .cx-tab.on{background:#004D45;border-color:#004D45;color:#fff}'
+    + '.corp-sheet.cx .cx-flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:10px 0 0}'
+    + '.corp-sheet.cx .cx-step{padding:18px 18px 14px;border-radius:20px;border:1px solid var(--cx-line);background:linear-gradient(180deg,#FBFEFD,#FFFFFF)}'
+    + '.corp-sheet.cx .cx-step-k{display:block;font-size:10.5px;font-weight:800;letter-spacing:.12em;color:var(--cx-teal)}'
+    + '.corp-sheet.cx .cx-step b{display:block;margin:5px 0 8px;font-size:16px;font-weight:800;letter-spacing:-.03em;color:#004D45;line-height:1.3}'
+    + '.corp-sheet.cx .cx-step ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:5px}'
+    + '.corp-sheet.cx .cx-step li{position:relative;padding-left:16px;font-size:12px;line-height:1.5;color:#455F5C;font-weight:600;word-break:keep-all}'
+    + '.corp-sheet.cx .cx-step li::before{content:"";position:absolute;left:2px;top:7px;width:5px;height:5px;border-radius:50%;background:var(--cx-teal)}'
+    + '.corp-sheet.cx .cx-sec{margin:14px 0 0;padding:24px 26px 22px;border-radius:24px;border:1px solid var(--cx-line);background:#fff;box-shadow:0 18px 36px -30px rgba(0,77,69,.35);scroll-margin-top:122px}'
+    + '.corp-sheet.cx .cx-sec-h{display:flex;gap:12px;align-items:flex-start;margin:0 0 16px}'
+    + '.corp-sheet.cx .cx-sec-n{flex:none;width:36px;height:36px;border-radius:12px;background:#E7F4F1;color:#004D45;font-size:12px;font-weight:800;display:grid;place-items:center;letter-spacing:.02em}'
+    + '.corp-sheet.cx .cx-sec-h h3{margin:0;font-size:21px;font-weight:800;letter-spacing:-.035em;color:#0B2228;line-height:1.25}'
+    + '.corp-sheet.cx .cx-sec-h p{margin:4px 0 0;font-size:12.5px;line-height:1.55;color:var(--cx-mut);font-weight:600;word-break:keep-all}'
+    + '.corp-sheet.cx .cx-sub-h{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap;margin:18px 0 8px;font-size:13px;font-weight:800;color:#0B2228;letter-spacing:-.02em}'
+    + '.corp-sheet.cx .cx-sub-h small{font-size:11px;font-weight:600;color:var(--cx-mut)}'
+    + '.corp-sheet.cx .cs-grid.cx-tools{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}'
+    + '.corp-sheet.cx .cs-tile{min-height:64px}'
+    + '.corp-sheet.cx .cx-card{margin:12px 0 0;padding:16px 18px;border-radius:20px;border:1px solid var(--cx-line);background:var(--cx-soft)}'
+    + '.corp-sheet.cx .cx-card-h{display:flex;gap:10px;align-items:flex-start}'
+    + '.corp-sheet.cx .cx-card-ic{flex:none;width:38px;height:38px;border-radius:12px;background:#fff;border:1px solid var(--cx-line);display:grid;place-items:center;font-size:19px;line-height:1}'
+    + '.corp-sheet.cx .cx-card-h b{display:block;font-size:14.5px;font-weight:800;letter-spacing:-.03em;color:#0B2228;line-height:1.3}'
+    + '.corp-sheet.cx .cx-card-h small{display:block;margin-top:3px;font-size:11.5px;line-height:1.5;color:var(--cx-mut);font-weight:700;word-break:keep-all}'
+    + '.corp-sheet.cx .cx-note{margin:8px 0 0;font-size:11.5px;line-height:1.55;color:#677D7A;font-weight:600;word-break:keep-all}'
+    + '.corp-sheet.cx .cx-check{display:inline-flex;align-items:center;gap:7px;margin:12px 0 0;font-size:12.5px;font-weight:800;color:#1E4A44;cursor:pointer}'
+    + '.corp-sheet.cx .cx-check input{width:18px;height:18px;accent-color:#019882;margin:0}'
+    + '.corp-sheet.cx .cx-gf-row{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr) auto;gap:8px;align-items:end;margin:10px 0 0}'
+    + '.corp-sheet.cx .cx-gf-row label{display:flex;flex-direction:column;gap:4px;min-width:0;font-size:11px;font-weight:800;color:#45605f}'
+    + '.corp-sheet.cx .cx-gf-row input{width:100%;height:44px;padding:0 11px;border:1.5px solid var(--cx-line);border-radius:12px;background:#fff;font:inherit;font-size:14px;color:#0D2E2C}'
+    + '.corp-sheet.cx .cx-gf-row input:focus{outline:none;border-color:#019882;box-shadow:0 0 0 3px rgba(1,152,130,.14)}'
+    + '.corp-sheet.cx .cx-arrow{align-self:end;padding:0 2px 12px;color:#019882;font-weight:800;font-size:16px}'
+    + '.corp-sheet.cx .cx-chips{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 0}'
+    + '.corp-sheet.cx .cx-chip{display:inline-flex;align-items:center;min-height:36px;padding:0 13px;border-radius:999px;border:1px solid var(--cx-line);background:#fff;color:#1E4A44;font:inherit;font-family:inherit;font-size:12px;font-weight:800;text-decoration:none;cursor:pointer;white-space:nowrap}'
+    + '.corp-sheet.cx .cx-chip:hover,.corp-sheet.cx .cx-chip:focus-visible{border-color:#019882;background:#EAF7F4;outline:none}'
+    + '.corp-sheet.cx .cx-btn{display:inline-flex;align-items:center;justify-content:center;gap:5px;min-height:44px;padding:0 16px;border-radius:12px;border:0;background:#004D45;color:#fff;font:inherit;font-family:inherit;font-size:13px;font-weight:800;letter-spacing:-.01em;cursor:pointer;text-decoration:none;white-space:nowrap}'
+    + '.corp-sheet.cx .cx-btn:hover,.corp-sheet.cx .cx-btn:focus-visible{background:#006A5F;outline:none}'
+    + '.corp-sheet.cx .cx-btn.gold{background:linear-gradient(135deg,#C79A2E,#A97813);box-shadow:0 10px 20px -14px rgba(120,86,10,.8)}'
+    + '.corp-sheet.cx .cx-btn.ghost{background:#fff;border:1.5px solid #004D45;color:#004D45}'
+    + '.corp-sheet.cx .cx-btn.ghost:hover{background:#EAF7F4}'
+    + '.corp-sheet.cx .cx-2col{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}'
+    + '.corp-sheet.cx .cx-2col .cx-card{margin:0}'
+    + '.corp-sheet.cx .cx-pol-wrap{margin:16px 0 0;padding:14px 16px;border-radius:18px;border:1px solid var(--cx-line);background:var(--cx-soft)}'
+    + '.corp-sheet.cx .cx-pol-wrap .cx-sub-h{margin:0 0 8px}'
+    + '.corp-sheet.cx .cx-pol-wrap .cs-pol span{background:#fff}'
+    + '.corp-sheet.cx #corpEmpSummary{margin-top:10px}'
+    + '.corp-sheet.cx .cs-mice{background:linear-gradient(120deg,#0C3F5F 0%,#0B5C63 52%,#019882 100%);border-color:transparent;box-shadow:0 20px 36px -26px rgba(6,60,62,.85)}'
+    + '.corp-sheet.cx .cs-mice .cs-mice-ic{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.2)}'
+    + '.corp-sheet.cx .cs-mice .cs-mice-tx b{color:#fff}'
+    + '.corp-sheet.cx .cs-mice .cs-mice-tx small{color:rgba(226,246,242,.88)}'
+    + '.corp-sheet.cx .cs-mice .cs-mice-go{color:#004D45;background:#fff}'
+    + '.corp-sheet.cx .cx-3pill{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 0}'
+    + '.corp-sheet.cx .cx-3pill span{font-size:11px;font-weight:800;color:#004D45;background:#EAF6F3;border:1px solid #D3EBE6;border-radius:999px;padding:5px 11px;white-space:nowrap}'
+    + '.corp-sheet.cx .cx-voucher{margin:12px 0 0;padding:20px 22px 18px;border-radius:22px;border:1.5px solid #EAD9A8;background:linear-gradient(140deg,#FFFDF6 0%,#FFF8E6 55%,#F4FBF8 100%);box-shadow:0 20px 40px -32px rgba(140,104,20,.55)}'
+    + '.corp-sheet.cx .cx-voucher-top{display:flex;align-items:center;justify-content:space-between;gap:8px}'
+    + '.corp-sheet.cx .cx-voucher-kick{font-size:10px;font-weight:800;letter-spacing:.16em;color:#8A6414}'
+    + '.corp-sheet.cx .cx-voucher-tag{font-size:10.5px;font-weight:800;color:#8A6414;background:#FBF0D2;border:1px solid #F0E0B4;border-radius:999px;padding:3px 9px;white-space:nowrap}'
+    + '.corp-sheet.cx .cx-voucher h4{margin:8px 0 4px;font-size:19px;font-weight:800;letter-spacing:-.035em;color:#2B3A22;line-height:1.3}'
+    + '.corp-sheet.cx .cx-voucher-sub{margin:0;font-size:12.5px;font-weight:800;color:#6A5720;line-height:1.5;word-break:keep-all}'
+    + '.corp-sheet.cx .cx-voucher-list{list-style:none;margin:12px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 14px}'
+    + '.corp-sheet.cx .cx-voucher-list li{position:relative;padding-left:18px;font-size:12px;line-height:1.5;font-weight:700;color:#3A4433;word-break:keep-all}'
+    + '.corp-sheet.cx .cx-voucher-list li::before{content:"✓";position:absolute;left:0;top:0;font-size:11px;font-weight:800;color:#B8860B}'
+    + '.corp-sheet.cx .cx-voucher-acts{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:14px 0 0}'
+    + '.corp-sheet.cx .cx-voucher-acts .cx-note{margin:0}'
+    + '.corp-sheet.cx .cx-live-act{margin:12px 0 0}'
+    + '.corp-sheet.cx .cx-sos-tile{margin:0}'
+    + '.corp-sheet.cx .cx-cmp{margin:14px 0 0;padding:24px 26px 20px;border-radius:24px;border:1px solid var(--cx-line);background:#fff;box-shadow:0 18px 36px -30px rgba(0,77,69,.35)}'
+    + '.corp-sheet.cx .cx-cmp-h{margin:0 0 14px}'
+    + '.corp-sheet.cx .cx-eyebrow2{display:block;font-size:10.5px;font-weight:800;letter-spacing:.16em;color:var(--cx-teal)}'
+    + '.corp-sheet.cx .cx-cmp-h h3{margin:4px 0 0;font-size:21px;font-weight:800;letter-spacing:-.035em;color:#0B2228;line-height:1.25}'
+    + '.corp-sheet.cx .cx-cmp-head,.corp-sheet.cx .cx-cmp-r{display:grid;grid-template-columns:1.05fr 1fr 1.25fr;gap:8px;align-items:center}'
+    + '.corp-sheet.cx .cx-cmp-head{padding:0 12px 8px;font-size:11px;font-weight:800;color:#6b7f7d}'
+    + '.corp-sheet.cx .cx-cmp-head span:last-child{color:#004D45}'
+    + '.corp-sheet.cx .cx-cmp-r{padding:11px 12px;border-top:1px solid #E6F1EE;font-size:12px;line-height:1.45;word-break:keep-all}'
+    + '.corp-sheet.cx .cx-cmp-k{font-weight:800;color:#0B2228}'
+    + '.corp-sheet.cx .cx-cmp-a{color:#7B8F8C;font-weight:600}'
+    + '.corp-sheet.cx .cx-cmp-b{font-weight:800;color:#004D45}'
+    + '.corp-sheet.cx .cx-cmp-b i{font-style:normal;color:#019882;margin-right:3px}'
+    + '.corp-sheet.cx .cx-band{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;margin:14px 0 0;padding:26px 30px;border-radius:24px;color:#fff;background:linear-gradient(120deg,#003B36 0%,#004D45 52%,#017A6E 100%);box-shadow:0 22px 42px -30px rgba(0,77,69,.9)}'
+    + '.corp-sheet.cx .cx-band-l{min-width:0}'
+    + '.corp-sheet.cx .cx-band-k{display:block;font-size:10.5px;font-weight:800;letter-spacing:.16em;color:rgba(226,246,242,.75)}'
+    + '.corp-sheet.cx .cx-band-title{display:block;margin:6px 0 4px;font-size:19px;font-weight:800;letter-spacing:-.03em;line-height:1.3}'
+    + '.corp-sheet.cx .cx-band-tel{display:inline-block;font-size:28px;font-weight:800;letter-spacing:-.02em;color:#fff;text-decoration:none;font-variant-numeric:tabular-nums}'
+    + '.corp-sheet.cx .cx-band-l p{margin:4px 0 0;font-size:12px;line-height:1.5;color:rgba(226,246,242,.85);font-weight:600;word-break:keep-all}'
+    + '.corp-sheet.cx .cx-band-r{display:flex;flex-wrap:wrap;gap:8px}'
+    + '.corp-sheet.cx .cx-band-btn{display:inline-flex;align-items:center;justify-content:center;gap:5px;min-height:46px;padding:0 18px;border-radius:999px;border:0;background:#fff;color:#004D45;font:inherit;font-family:inherit;font-size:13px;font-weight:800;text-decoration:none;cursor:pointer;white-space:nowrap}'
+    + '.corp-sheet.cx .cx-band-btn.ghost{background:rgba(255,255,255,.1);border:1.5px solid rgba(255,255,255,.42);color:#fff}'
+    + '.corp-sheet.cx .cx-foot{margin:16px 0 0;padding:6px 4px 0;background:transparent;border-top:0;font-size:11px;color:#607774}'
+    + '.corp-sheet.cx .cx-foot-links{display:flex;flex-wrap:wrap;gap:6px 16px;margin:0 0 10px}'
+    + '.corp-sheet.cx .cx-foot-links a{font-size:11.5px;font-weight:800;color:#375A56;text-decoration:none}'
+    + '.corp-sheet.cx .cx-foot-links a:hover{text-decoration:underline}'
+    + '.corp-sheet.cx .cx-foot-biz{display:flex;flex-direction:column;gap:4px;font-size:11px;line-height:1.6;color:#607774;font-weight:600;word-break:keep-all}'
+    + '.corp-sheet.cx .cx-foot-biz span{font-weight:800;color:#375A56}'
+    + '.corp-sheet.cx .cx-foot-biz a{color:#375A56;font-weight:700;text-decoration:none}'
+    + '.corp-sheet.cx .cx-foot-note{margin:10px 0 0;font-size:11px;line-height:1.55;color:#6b7f7d;font-weight:600;word-break:keep-all}'
+    + '.corp-sheet.cx .cx-foot-copy{margin:8px 0 0;font-size:10.5px;font-weight:800;letter-spacing:.08em;color:#8aa09c}'
+    + '@media (max-width:700px){.corp-sheet.cx .cs-grid.cx-tools{grid-template-columns:repeat(2,minmax(0,1fr))}.corp-sheet.cx .cs-grid.cx-tools .cs-tile:last-child:nth-child(odd){grid-column:1/-1}}'
+    + '@media (max-width:760px){'
+    + '.sheet .body.corp-sheet.cx{padding:12px 12px 22px}'
+    + '.corp-sheet.cx .cx-hero{padding:20px 18px 18px;border-radius:20px}'
+    + '.corp-sheet.cx .cx-hero-mark{width:46px;height:46px;border-radius:14px;font-size:23px}'
+    + '.corp-sheet.cx .cx-cat{margin-left:0}'
+    + '.corp-sheet.cx .cx-pos{font-size:13.5px;margin-top:12px}'
+    + '.corp-sheet.cx .cx-stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:14px}'
+    + '.corp-sheet.cx .cx-stat{padding:11px 12px;border-radius:15px}'
+    + '.corp-sheet.cx .cx-stat b{font-size:20px}'
+    + '.corp-sheet.cx .cx-hero-cta .cx-cta{flex:1 1 100%}'
+    + '.corp-sheet.cx .cx-flow{grid-template-columns:minmax(0,1fr);gap:8px}'
+    + '.corp-sheet.cx .cx-sec{padding:18px 16px 16px;border-radius:20px}'
+    + '.corp-sheet.cx .cx-sec-h h3{font-size:18px}'
+    + '.corp-sheet.cx .cx-gf-row{grid-template-columns:minmax(0,1fr);gap:8px}'
+    + '.corp-sheet.cx .cx-arrow{display:none}'
+    + '.corp-sheet.cx .cx-2col{grid-template-columns:minmax(0,1fr)}'
+    + '.corp-sheet.cx .cx-voucher{padding:16px 15px 15px;border-radius:18px}'
+    + '.corp-sheet.cx .cx-voucher h4{font-size:17px}'
+    + '.corp-sheet.cx .cx-voucher-list{grid-template-columns:minmax(0,1fr)}'
+    + '.corp-sheet.cx .cx-cmp{padding:18px 14px 14px;border-radius:20px}'
+    + '.corp-sheet.cx .cx-cmp-head,.corp-sheet.cx .cx-cmp-r{grid-template-columns:0.95fr 0.95fr 1.25fr;gap:6px}'
+    + '.corp-sheet.cx .cx-cmp-head{padding:0 8px 6px;font-size:10px}'
+    + '.corp-sheet.cx .cx-cmp-r{padding:9px 8px;font-size:10.5px;line-height:1.42}'
+    + '.corp-sheet.cx .cx-cmp-h h3{font-size:18px}'
+    + '.corp-sheet.cx .cx-band{padding:20px 18px;border-radius:20px;gap:12px}'
+    + '.corp-sheet.cx .cx-band-tel{font-size:24px}'
+    + '.corp-sheet.cx .cx-band-r{width:100%}'
+    + '.corp-sheet.cx .cx-band-btn{flex:1 1 100%}'
+    + '}'
+    + '@media (max-width:360px){.corp-sheet.cx .cs-grid.cx-tools{grid-template-columns:minmax(0,1fr)}}';
+
   function injectCss() {
     if (document.getElementById('mmCorpCss')) return;
     var st = document.createElement('style');
     st.id = 'mmCorpCss';
-    st.textContent = CSS + CSS2 + CSS3 + CSS4 + CSS5 + CSS6;
+    st.textContent = CSS + CSS2 + CSS3 + CSS4 + CSS5 + CSS6 + CSS7;
     (document.head || document.documentElement).appendChild(st);
   }
 
@@ -828,9 +994,9 @@
     bar = document.createElement('div');
     bar.id = 'mmCorpExitBar';
     bar.setAttribute('role', 'region');
-    bar.setAttribute('aria-label', '기업 전용관 — 맨투맨코리아 홈으로 나가기');
+    bar.setAttribute('aria-label', tl('기업 전용관 — 맨투맨코리아 홈으로 나가기'));
     bar.innerHTML = '<div class="mm-exit-in">' +
-      '<a class="mm-corp-exit-btn" id="mmCorpHomeBtn" href="/" aria-label="맨투맨코리아 홈으로 나가기">' + EXIT_HTML + '</a>' +
+      '<a class="mm-corp-exit-btn" id="mmCorpHomeBtn" href="/" aria-label="' + esc(tl('맨투맨코리아 홈으로 나가기')) + '">' + EXIT_HTML + '</a>' +
       '<span class="mm-exit-hint" id="mmCorpExitHint"></span>' +
       '</div>';
     document.body.insertBefore(bar, document.body.firstChild);
@@ -847,7 +1013,7 @@
     var a = document.createElement('a');
     a.className = 'mm-corp-exit-btn';
     a.setAttribute('href', '/');
-    a.setAttribute('aria-label', '맨투맨코리아 홈으로 나가기');
+    a.setAttribute('aria-label', tl('맨투맨코리아 홈으로 나가기'));
     a.innerHTML = EXIT_HTML;
     nav.appendChild(a);
   }
@@ -858,6 +1024,8 @@
     var orig = window.showSheet;
     window.showSheet = function (html) {
       var r = orig.apply(this, arguments);
+      /* 2026-12-26 — 새 시트는 맨 위부터 (대시보드를 스크롤한 채 하위 시트를 열면 중간부터 보이던 문제) */
+      try { var pn = document.getElementById('panel'); if (pn) pn.scrollTop = 0; } catch (eS) { }
       try { paintSheetExit(); } catch (e) { }
       /* 2026-12-24 — 새로 그려진 시트(대시보드·MICE·통역·견적·골프·로그인 …)를 현재 언어로 다시 입힙니다.
          mm-i18n 자동 패스가 늦거나 건너뛴 경우를 대비한 직접 apply (한국어 모드에서는 아무 일도 하지 않음) */
@@ -878,15 +1046,27 @@
        「🏢 기업 전용관」 대시보드 시트를 깔끔하게 열어 줍니다 — 6대 기능 · 출장 규정 · 월말 정산.
      · 시트를 닫아도 메인 화면은 깨끗하고, 폴더 카드를 다시 누르면 대시보드가 열립니다. */
   var CORP_TILES = [
-    { act: 'mice',     ic: '🏛️', t: 'MICE · 기업행사',      s: 'M·I·C·E 4축 목적별 제안 · 30초 맞춤 견적(RFP) · 파트너 포트폴리오', cls: 'mice' },
     { act: 'travel',   ic: '✈️', t: '항공 · 호텔 조회',      s: '실시간 항공·호텔 · 출장 규정·한도 확인' },
-    { act: 'interp',   ic: '🗣️', t: '기업 실시간 통역관',    s: 'QR 동시 통역방 · 회의록 내보내기' },
     { act: 'quote',    ic: '📋', t: '국내 · 해외 맞춤 견적',  s: '출장 · 워크숍 · 바이어 의전 견적' },
     { act: 'products', ic: '🧳', t: '전체 상품 고르기',      s: '국내·해외 상품 → 기업 코드 신청' },
-    { act: 'golf',     ic: '⛳', t: '기업 골프 · 비즈니스 라운딩', s: '비즈니스 · 임원 라운딩 · 사내 대회', cls: 'golf' },
-    { act: 'sos',      ic: '🆘', t: '24시간 SOS',            s: '현지 경찰 · 구급 · 대사관', cls: 'sos', actAttr: 'data-act="sos-out"' }
+    { act: 'interp',   ic: '🗣️', t: '기업 실시간 통역관',    s: 'QR 동시 통역방 · 회의록 내보내기' },
+    { act: 'golf',     ic: '⛳', t: '기업 골프 · 비즈니스 라운딩', s: '비즈니스 · 임원 라운딩 · 사내 대회', cls: 'golf' }
   ];
+  var CX_TAB_SEC = { travel: 'corpSecTravel', mice: 'corpSecMice', welfare: 'corpSecWelfare', living: 'corpSecLiving', sos: 'corpSecSos' };
 
+  function cxStat(num, label) {
+    return '<div class="cx-stat"><b>' + esc(num) + '</b><span>' + esc(tl(label)) + '</span></div>';
+  }
+  function cxItem(txt, n) {
+    var t = tl(txt);
+    if (n != null) t = t.replace('{n}', String(n));
+    return '<li>' + esc(t) + '</li>';
+  }
+
+  /* 🏢 2026-12-26 — /corp/ 기업 전용관 리디자인 (현대드림투어 벤치마킹 · 딥틸 #004D45 × #019882 × 골드)
+     · 히어로(1문장 포지셔닝 + 증거 4카드) · 5탭 서브내비 · Pre/On/Post 3단 흐름 · 비교표 8행 · 24시간 지원 밴드 · 실정보 푸터
+     · 신규: 🛂 전 세계 비자 대행 요청 · ✈️ 해외 출발 항공권(Global Fare) · 🎁 멤버스 여행 바우처 · 선택적 복지
+     · 기존 기능(기업 로그인 · 임직원 명단/CSV · 법인카드 빌링 · MICE 4축 RFP · 견적 · 통역 · 골프 · SOS · 월말 정산)은 그대로 보존합니다. */
   function corpSheetHTML() {
     var cfg = CORP.cfg; if (!cfg) return '';
     var ag = window.__MM_AGENCY__;
@@ -903,52 +1083,255 @@
     var cardOne = pickCorpCard('');
     if (cardOne) polChips += '<span class="cs-pol-card">💳 ' + esc(cardLineText(cardOne)) + '</span>';
     var tiles = CORP_TILES.map(function (x) {
-      var attr = x.actAttr ? x.actAttr : ('data-corp-act="' + x.act + '"');
-      return '<button type="button" class="cs-tile' + (x.cls ? ' ' + x.cls : '') + '" ' + attr + '>' +
+      return '<button type="button" class="cs-tile cx-tool' + (x.cls ? ' ' + x.cls : '') + '" data-corp-act="' + x.act + '">' +
         '<span class="cs-ic" aria-hidden="true">' + x.ic + '</span>' +
-        '<span class="cs-tx"><b>' + esc(x.t) + '</b><small>' + esc(x.s) + '</small></span>' +
+        '<span class="cs-tx"><b>' + esc(tl(x.t)) + '</b><small>' + esc(tl(x.s)) + '</small></span>' +
         '<span class="cs-go" aria-hidden="true">›</span></button>';
     }).join('');
+    var ct = corpTypeOf(cfg);
+    var flowSteps = [
+      { k: 'STEP 1 · PRE-TRIP', h: '견적 · 승인', items: ['출장 규정·한도 자동 확인', '국내·해외 맞춤 견적 · Global Fare · 비자', '30초 MICE RFP · 기업 코드 자동 태깅'] },
+      { k: 'STEP 2 · ON-TRIP', h: '항공 · 호텔 · 비자 · 지원', items: ['실시간 항공·호텔 · 법인카드 빌링', '비자·전자입국 대행 (K-ETA · ESTA · 중국·일본·동남아·유럽)', 'QR 동시 통역 16개 국어 · 엠톡 · 위치 SOS'] },
+      { k: 'STEP 3 · POST-TRIP', h: '월말 통합 정산 · 리포트', items: ['매월 {n}일 통합 정산 · 세금계산서', '법인카드 빌링키 · 복지포인트 정산', '기업 승인 큐 · 출장 리포트'] }
+    ];
+    var flowHtml = flowSteps.map(function (st) {
+      return '<div class="cx-step"><span class="cx-step-k">' + esc(st.k) + '</span><b>' + esc(tl(st.h)) + '</b><ul>' +
+        st.items.map(function (it) { return cxItem(it, pol.settleDay); }).join('') + '</ul></div>';
+    }).join('');
+    var cmpRows = [
+      ['기업 구분', '일반 고객 단일 서비스', '기업 7대 구분 전용관'],
+      ['임직원 관리', '수기 입력', '임직원 명단 · CSV · 도메인 자동 승인'],
+      ['법인카드', '카드 실물 결제', '빌링키 (카드사 · 끝 4자리 · 한도)'],
+      ['MICE · 행사', '일반 문의 접수', '30초 RFP · M·I·C·E 4축'],
+      ['비자 대행', '안내만 가능', '전 세계 비자 대행 요청'],
+      ['해외 출발 항공', '국내 출발만', 'Global Fare · 해외 지사 출발'],
+      ['AI 통역 · SOS', '별도 앱 필요', 'QR 동시 통역 16개 국어 · 위치 SOS'],
+      ['기명식 바우처', '종이 상품권', '멤버스 여행 바우처 · 수수료 0%']
+    ];
+    var cmpHtml = cmpRows.map(function (r) {
+      return '<div class="cx-cmp-r"><span class="cx-cmp-k">' + esc(tl(r[0])) + '</span><span class="cx-cmp-a">' + esc(tl(r[1])) + '</span><span class="cx-cmp-b"><i aria-hidden="true">✓</i>' + esc(tl(r[2])) + '</span></div>';
+    }).join('');
+    var visaChips = ['K-ETA', 'ESTA', '중국 비자', '일본 비자', '동남아 비자', '유럽 비자'].map(function (v) {
+      return '<button type="button" class="cx-chip" data-corp-act="quote-visa" data-visa="' + esc(v) + '">' + esc(tl(v)) + '</button>';
+    }).join('');
+    var liveParts = ['주거·임대', '유학·어학당', '취업·비자', '의료·건강검진', '금융·통신·생활', '쇼핑·K-컬처', '차량·이동', '법무·행정·번역'].map(function (v) {
+      return '<a class="cx-chip" href="/#living">' + esc(tl(v)) + '</a>';
+    }).join('');
+    var cfgName = esc(cfg.company_name);
     return '<button class="close" data-act="close-sheet" aria-label="닫기">✕</button>' +
-      '<div class="body corp-sheet">' +
-        '<div class="cs-hero">' +
-          '<span class="cs-hero-ic" aria-hidden="true">🏢</span>' +
-          '<div class="cs-hero-tx">' +
-            '<span class="cs-kick">기업 전용관 · B2E CORPORATE</span>' + (isCorpDemo() ? '<span class="cs-kick cs-demo">데모 · DEMO</span>' : '') +
-            '<span class="cs-cat" id="corpTypeBadge">' + corpTypeOf(cfg).ic + ' ' + esc(tl(corpTypeOf(cfg).label)) + '</span>' +
-            '<h3>' + esc(cfg.company_name) + ' <em>임직원 전용관</em></h3>' +
-            '<p>기업 코드 <code>' + esc(code) + '</code> — 출장·복지 여행을 한 곳에서</p>' +
+      '<div class="body corp-sheet cx">' +
+        /* ── HERO ───────────────────────────────────────────── */
+        '<section class="cx-hero" aria-label="' + esc(tl('기업 전용관')) + '">' +
+          '<div class="cx-hero-bar">' +
+            '<span class="cx-eyebrow">B2E CORPORATE · MEMBERS TOUR</span>' +
+            (isCorpDemo() ? '<span class="cx-demo">' + esc(tl('데모 · DEMO')) + '</span>' : '') +
+            '<span class="cx-cat" id="corpTypeBadge">' + ct.ic + ' ' + esc(tl(ct.label)) + '</span>' +
           '</div>' +
-        '</div>' +
-        corpEmpSummaryHtml() +
-        /* 🏛️ 2026-12-24 — MICE · 기업행사 맞춤 배너 (누르면 MICE 시트) */
-        '<button type="button" class="cs-mice" data-corp-act="mice" aria-label="MICE · 기업행사 맞춤 — M I C E 4축 · 30초 맞춤 견적(RFP)">' +
-          '<span class="cs-mice-ic" aria-hidden="true">🏛️</span>' +
-          '<span class="cs-mice-tx"><b>MICE · 기업행사 맞춤</b><small>M · I · C · E 4축 목적별 제안 · 30초 맞춤 견적(RFP) · 파트너 포트폴리오</small></span>' +
-          '<span class="cs-mice-go" aria-hidden="true">RFP ›</span>' +
-        '</button>' +
-        '<div class="cs-sec-h">📌 우리 회사 출장 규정</div>' +
-        '<div class="cs-pol">' + polChips + '</div>' +
-        '<div class="cs-sec-h">🧭 기업 전용관 메뉴 <small>누르면 바로 열립니다</small></div>' +
-        '<div class="cs-grid">' + tiles + '</div>' +
-        /* 🤖 2026-12-24 — 2027 베이징 로봇 위크 기업 기술 시찰(Track B · B2E) 추천 상품 1건 — 살짝 노출 */
-        '<div class="cs-rec-wrap">' +
-        '<div class="cs-sec-h">🤖 2027 기업 연수 추천 <small>베이징 로봇 위크 · WRC 2027</small></div>' +
-        '<button type="button" class="cs-tile cs-rec" data-corp-act="open-product" data-code="MTA-OB-BJRB-B" aria-label="2027 베이징 로봇 위크 기업 기술 시찰 상품 보기">' +
-        '<span class="cs-ic" aria-hidden="true">🤖</span>' +
-        '<span class="cs-tx"><b>2027 베이징 로봇 위크 기업 기술 시찰 (3박4일 · B2E)</b><small>WRC 2027 8.18~22 확정 참관 · 이좡 로봇산업원·구심지능로봇혁신센터 견학 · 산업 특강·네트워킹 만찬 · 상담 후 확정가</small></span>' +
-        '<span class="cs-go" aria-hidden="true">›</span></button>' +
-        '</div>' +
+          '<div class="cx-hero-id">' +
+            '<span class="cx-hero-mark" aria-hidden="true">🏢</span>' +
+            '<div class="cx-hero-tx">' +
+              '<h2 class="cx-h1">' + cfgName + ' <em>' + esc(tl('임직원 전용관')) + '</em></h2>' +
+              '<p class="cx-code">' + esc(tl('기업 코드')) + ' <code>' + esc(code) + '</code></p>' +
+            '</div>' +
+          '</div>' +
+          '<p class="cx-pos">' + esc(tl('기업 출장·MICE·임직원 복지를 한 곳에서 — HX (사람이 사람을 만든다)')) + '</p>' +
+          '<div class="cx-stats">' +
+            cxStat('209', '개 상품') + cxStat('710', '개 지역') + cxStat('15', '개 국어') + cxStat(tl('24시간'), 'SOS') +
+          '</div>' +
+          '<div class="cx-hero-cta">' +
+            '<button type="button" class="cx-cta" data-corp-act="quote">📋 ' + esc(tl('출장 견적 요청')) + '</button>' +
+            '<button type="button" class="cx-cta ghost" data-corp-act="mice">🏛️ ' + esc(tl('MICE 30초 RFP')) + '</button>' +
+          '</div>' +
+        '</section>' +
+        /* ── 5-TAB SUB NAV (sticky) ─────────────────────────── */
+        '<nav class="cx-tabs" aria-label="' + esc(tl('기업 전용관 바로가기')) + '">' +
+          '<button type="button" class="cx-tab on" data-cx-tab="travel" aria-selected="true">' + esc(tl('기업출장')) + '</button>' +
+          '<button type="button" class="cx-tab" data-cx-tab="mice">' + esc(tl('MICE · 행사')) + '</button>' +
+          '<button type="button" class="cx-tab" data-cx-tab="welfare">' + esc(tl('복지 · 법인카드 · 바우처')) + '</button>' +
+          '<button type="button" class="cx-tab" data-cx-tab="living">' + esc(tl('주재원 · 라이프관')) + '</button>' +
+          '<button type="button" class="cx-tab" data-cx-tab="sos">' + esc(tl('안전 · SOS')) + '</button>' +
+        '</nav>' +
+        /* ── PRE / ON / POST-TRIP 3단 흐름 ──────────────────── */
+        '<section class="cx-flow" aria-label="' + esc(tl('출장 3단계 프로세스')) + '">' + flowHtml + '</section>' +
+        /* ── 01 기업출장 ────────────────────────────────────── */
+        '<section class="cx-sec" id="corpSecTravel" aria-labelledby="cxHTravel">' +
+          '<div class="cx-sec-h"><span class="cx-sec-n" aria-hidden="true">01</span><div><h3 id="cxHTravel">' + esc(tl('기업출장')) + '</h3>' +
+            '<p>' + esc(tl('출장 규정·한도에 맞춰 실시간 항공·호텔 조회부터 견적·승인·정산까지 한 곳에서.')) + '</p></div></div>' +
+          '<div class="cs-grid cx-tools">' + tiles + '</div>' +
+          /* ✈️ NEW — 해외 출발 항공권 (Global Fare) */
+          '<div class="cx-card cx-gf" id="cxGlobalFare">' +
+            '<div class="cx-card-h"><span class="cx-card-ic" aria-hidden="true">✈️</span><div><b>' + esc(tl('해외 출발 항공권 (Global Fare)')) + '</b>' +
+              '<small>' + esc(tl('해외 지사·현장 근무자의 출발 도시 → 도착 도시를 적으면 Global Fare 견적으로 접수됩니다.')) + '</small></div></div>' +
+            '<label class="cx-check"><input type="checkbox" id="cxGfOn" checked><span>' + esc(tl('해외 지사 · 현장 근무자 출발')) + '</span></label>' +
+            '<div class="cx-gf-row" id="cxGfRow">' +
+              '<label>' + esc(tl('출발 도시 (해외)')) + '<input type="text" id="cxGfFrom" maxlength="40" placeholder="' + esc(tl('예: 로스앤젤레스')) + '" aria-label="' + esc(tl('출발 도시 (해외)')) + '"></label>' +
+              '<span class="cx-arrow" aria-hidden="true">→</span>' +
+              '<label>' + esc(tl('도착 도시')) + '<input type="text" id="cxGfTo" maxlength="40" placeholder="' + esc(tl('예: 서울 · 인천')) + '" aria-label="' + esc(tl('도착 도시')) + '"></label>' +
+              '<button type="button" class="cx-btn" data-corp-act="quote-gf">' + esc(tl('해외 출발 견적 요청')) + '</button>' +
+            '</div>' +
+          '</div>' +
+          /* 🛂 NEW — 전 세계 비자 대행 요청 */
+          '<div class="cx-card cx-visa" id="cxVisa">' +
+            '<div class="cx-card-h"><span class="cx-card-ic" aria-hidden="true">🛂</span><div><b>' + esc(tl('전 세계 비자 대행 요청')) + '</b>' +
+              '<small>' + esc(tl('K-ETA / ESTA / 중국·일본·동남아·유럽 비자')) + '</small></div></div>' +
+            '<div class="cx-chips">' + visaChips + '</div>' +
+            '<p class="cx-note">' + esc(tl('접수 후 담당자가 필요 서류와 처리 일정을 안내합니다. 여권 사본·사진은 상담 후 안전하게 전달받습니다.')) + '</p>' +
+          '</div>' +
+          '<div class="cx-pol-wrap">' +
+            '<div class="cx-sub-h">📌 ' + esc(tl('우리 회사 출장 규정')) + '</div>' +
+            '<div class="cs-pol">' + polChips + '</div>' +
+          '</div>' +
+          corpEmpSummaryHtml() +
+        '</section>' +
+        /* ── 02 MICE · 행사 ─────────────────────────────────── */
+        '<section class="cx-sec" id="corpSecMice" aria-labelledby="cxHMice">' +
+          '<div class="cx-sec-h"><span class="cx-sec-n" aria-hidden="true">02</span><div><h3 id="cxHMice">' + esc(tl('MICE · 행사')) + '</h3>' +
+            '<p>' + esc(tl('M·I·C·E 4축 목적별 제안 — 30초 RFP로 목적·인원·시기·예산에 맞춘 맞춤 견적을 받아보세요.')) + '</p></div></div>' +
+          '<button type="button" class="cs-mice" data-corp-act="mice" aria-label="' + esc(tl('MICE · 기업행사 맞춤 — M I C E 4축 · 30초 맞춤 견적(RFP)')) + '">' +
+            '<span class="cs-mice-ic" aria-hidden="true">🏛️</span>' +
+            '<span class="cs-mice-tx"><b>' + esc(tl('MICE · 기업행사 맞춤')) + '</b><small>' + esc(tl('M · I · C · E 4축 목적별 제안 · 30초 맞춤 견적(RFP) · 파트너 포트폴리오')) + '</small></span>' +
+            '<span class="cs-mice-go" aria-hidden="true">RFP ›</span>' +
+          '</button>' +
+          '<div class="cx-3pill"><span>M · Meeting</span><span>I · Incentive</span><span>C · Convention</span><span>E · Exhibition</span></div>' +
+          '<div class="cs-rec-wrap">' +
+            '<div class="cx-sub-h">' + esc(tl('🤖 2027 기업 연수 추천')) + ' <small>' + esc(tl('베이징 로봇 위크 · WRC 2027')) + '</small></div>' +
+            '<button type="button" class="cs-tile cs-rec" data-corp-act="open-product" data-code="MTA-OB-BJRB-B" aria-label="' + esc(tl('2027 베이징 로봇 위크 기업 기술 시찰 상품 보기')) + '">' +
+            '<span class="cs-ic" aria-hidden="true">🤖</span>' +
+            '<span class="cs-tx"><b>' + esc(tl('2027 베이징 로봇 위크 기업 기술 시찰 (3박4일 · B2E)')) + '</b><small>' + esc(tl('WRC 2027 8.18~22 확정 참관 · 이좡 로봇산업원·구심지능로봇혁신센터 견학 · 산업 특강·네트워킹 만찬 · 상담 후 확정가')) + '</small></span>' +
+            '<span class="cs-go" aria-hidden="true">›</span></button>' +
+          '</div>' +
+        '</section>' +
+        /* ── 03 복지 · 법인카드 · 바우처 ────────────────────── */
+        '<section class="cx-sec" id="corpSecWelfare" aria-labelledby="cxHWelfare">' +
+          '<div class="cx-sec-h"><span class="cx-sec-n" aria-hidden="true">03</span><div><h3 id="cxHWelfare">' + esc(tl('복지 · 법인카드 · 바우처')) + '</h3>' +
+            '<p>' + esc(tl('임직원 복지포인트와 법인카드 빌링, 기업 선구매 기명식 여행 바우처까지.')) + '</p></div></div>' +
+          '<div class="cx-2col">' +
+            '<div class="cx-card"><div class="cx-card-h"><span class="cx-card-ic" aria-hidden="true">💳</span><div><b>' + esc(tl('법인카드 빌링 (PG 빌링키)')) + '</b>' +
+              '<small>' + esc(cardOne ? cardLineText(cardOne) : tl('등록된 법인카드가 없습니다')) + '</small></div></div>' +
+              '<p class="cx-note">' + esc(tl('카드번호·CVC는 저장하지 않고 카드사·끝 4자리·한도만 관리합니다.')) + '</p></div>' +
+            '<div class="cx-card"><div class="cx-card-h"><span class="cx-card-ic" aria-hidden="true">🎟️</span><div><b>' + esc(tl('임직원 복지포인트')) + '</b>' +
+              '<small>' + esc(tl('회사 지원 {n}% · 법인 후불과 함께 월말 통합 정산됩니다.').replace('{n}', String(pol.welfarePct))) + '</small></div></div>' +
+              '<p class="cx-note">' + esc(tl('예약 폼에서 결제수단을 복지포인트로 선택하면 회사 지원분이 자동 계산됩니다.')) + '</p></div>' +
+          '</div>' +
+          /* 🎁 NEW — 멤버스 여행 바우처 · 선택적 복지 */
+          '<div class="cx-voucher" id="cxVoucher">' +
+            '<div class="cx-voucher-top"><span class="cx-voucher-kick">MEMBERS TRAVEL VOUCHER</span><span class="cx-voucher-tag">' + esc(tl('선택적 복지')) + '</span></div>' +
+            '<h4>' + esc(tl('멤버스 여행 바우처 · 선택적 복지')) + '</h4>' +
+            '<p class="cx-voucher-sub">' + esc(tl('기업 선구매 기명식 여행 바우처 — 수수료 0% · 복지몰 제휴 가능')) + '</p>' +
+            '<ul class="cx-voucher-list">' +
+              cxItem('기명식 바우처 — 임직원 이름으로 안전하게 발행') +
+              cxItem('수수료 0% — 기업 선구매 금액 그대로 사용') +
+              cxItem('복지몰 제휴 — 사내 복지몰·포인트 연동 상담 가능') +
+              cxItem('발행 · 잔액 · 사용 이력 관리') +
+            '</ul>' +
+            '<div class="cx-voucher-acts">' +
+              '<button type="button" class="cx-btn gold" data-corp-act="quote-voucher">🎁 ' + esc(tl('바우처 도입 상담')) + '</button>' +
+              '<span class="cx-note">' + esc(tl('※ 실제 발행 조건·정산은 상담 후 확정됩니다.')) + '</span>' +
+            '</div>' +
+          '</div>' +
+        '</section>' +
+        /* ── 04 주재원 · 라이프관 ──────────────────────────── */
+        '<section class="cx-sec" id="corpSecLiving" aria-labelledby="cxHLiving">' +
+          '<div class="cx-sec-h"><span class="cx-sec-n" aria-hidden="true">04</span><div><h3 id="cxHLiving">' + esc(tl('주재원 · 라이프관')) + '</h3>' +
+            '<p>' + esc(tl('해외 주재원·현장 근무자의 정착을 돕는 글로벌 라이프관 8대 파트로 연결합니다.')) + '</p></div></div>' +
+          '<div class="cx-chips">' + liveParts + '</div>' +
+          '<p class="cx-note">' + esc(tl('주재원 서비스(비자·출입국 / 해외 주택 / 학교 / 세무·법률 / 정착 / 귀임) 상담은 글로벌 라이프관에서.')) + '</p>' +
+          '<div class="cx-live-act"><a class="cx-btn ghost" href="/#living">🏠 ' + esc(tl('글로벌 라이프관 열기')) + ' ↗</a></div>' +
+        '</section>' +
+        /* ── 05 안전 · SOS ──────────────────────────────────── */
+        '<section class="cx-sec" id="corpSecSos" aria-labelledby="cxHSos">' +
+          '<div class="cx-sec-h"><span class="cx-sec-n" aria-hidden="true">05</span><div><h3 id="cxHSos">' + esc(tl('안전 · SOS')) + '</h3>' +
+            '<p>' + esc(tl('24시간 긴급 상황 대응 — 현지 경찰·구급·대사관 번호와 위치 SOS를 바로 연결합니다.')) + '</p></div></div>' +
+          '<div class="cx-2col">' +
+            '<button type="button" class="cs-tile sos cx-sos-tile" data-act="sos-out">' +
+              '<span class="cs-ic" aria-hidden="true">🆘</span>' +
+              '<span class="cs-tx"><b>' + esc(tl('24시간 SOS')) + '</b><small>' + esc(tl('현지 경찰 · 구급 · 대사관')) + '</small></span>' +
+              '<span class="cs-go" aria-hidden="true">›</span></button>' +
+            '<div class="cx-card"><div class="cx-card-h"><span class="cx-card-ic" aria-hidden="true">📍</span><div><b>' + esc(tl('실시간 위치 SOS')) + '</b>' +
+              '<small>' + esc(tl('48개국 응급번호 · 위치 공유')) + '</small></div></div>' +
+              '<p class="cx-note">' + esc(tl('출장 중 긴급 상황이 생기면 24시간 대표번호 070-7547-5947로 바로 연결됩니다.')) + '</p></div>' +
+          '</div>' +
+        '</section>' +
+        /* ── 비교표 — 일반 여행사 vs 멤버스 기업 전용관 ─────── */
+        '<section class="cx-cmp" aria-labelledby="cxHCmp">' +
+          '<div class="cx-cmp-h"><span class="cx-eyebrow2">WHY MEMBERS</span><h3 id="cxHCmp">' + esc(tl('일반 여행사 vs 멤버스 기업 전용관')) + '</h3></div>' +
+          '<div class="cx-cmp-head"><span>' + esc(tl('구분')) + '</span><span>' + esc(tl('일반 여행사')) + '</span><span>' + esc(tl('멤버스 기업 전용관')) + '</span></div>' +
+          cmpHtml +
+        '</section>' +
+        /* ── 24H CORPORATE SUPPORT BAND ─────────────────────── */
+        '<section class="cx-band" aria-label="' + esc(tl('24시간 기업 지원')) + '">' +
+          '<div class="cx-band-l">' +
+            '<span class="cx-band-k">24H CORPORATE SUPPORT</span>' +
+            '<b class="cx-band-title">' + esc(tl('24시간 365일 기업 지원')) + '</b>' +
+            '<a class="cx-band-tel" href="tel:+827075475947">070-7547-5947</a>' +
+            '<p>' + esc(tl('평일 09:00–18:00 전담 매니저 · 야간·주말 24시간 긴급 SOS')) + '</p>' +
+          '</div>' +
+          '<div class="cx-band-r">' +
+            '<a class="cx-band-btn" href="/talk.html">💬 ' + esc(tl('알림톡 · 엠톡 상담')) + '</a>' +
+            '<button type="button" class="cx-band-btn ghost" data-act="sos-out">🆘 ' + esc(tl('위치 SOS')) + '</button>' +
+          '</div>' +
+        '</section>' +
+        /* ── 기업 관리(로그인 · 정산 리포트) — 기존 그대로 ──── */
         '<div class="cs-admin">' +
           '<div>📊 <b>' + esc(tl('월말 통합 정산')) + '</b> — <code>' + esc(code) + '</code>' + esc(' ' + tl('코드로 접수된 예약·문의는 멤버스투어') + ' ') + '<b>' + esc(tl('기업 전용관(B2E)')) + '</b>' + esc(' ' + tl('승인 큐 · 매월 {n}일 월말 통합 정산에 자동으로 모입니다.').replace('{n}', esc(pol.settleDay))) + '</div>' +
           '<div class="cs-admin-acts">' +
-            '<button type="button" data-corp-act="login">🔐 기업 로그인</button>' +
-            (CORP.source !== 'agency' ? '<button type="button" data-corp-act="logout">↩ 기본 기업관으로</button>' : '') +
-            '<a href="' + esc(adminUrl) + '" target="_blank" rel="noopener">기업 정산 리포트 열기 ↗</a>' +
+            '<button type="button" data-corp-act="login">🔐 ' + esc(tl('기업 로그인')) + '</button>' +
+            (CORP.source !== 'agency' ? '<button type="button" data-corp-act="logout">↩ ' + esc(tl('기본 기업관으로')) + '</button>' : '') +
+            '<a href="' + esc(adminUrl) + '" target="_blank" rel="noopener">' + esc(tl('기업 정산 리포트 열기 ↗')) + '</a>' +
           '</div>' +
         '</div>' +
-        '<p class="cs-foot">💡 이 전용관은 <b>' + esc(cfg.company_name) + '</b> 임직원만을 위한 페이지입니다 · 다른 회사는 <b>기업 로그인</b>에서 기업 코드로 입장하세요.</p>' +
+        /* ── REAL BUSINESS FOOTER ───────────────────────────── */
+        '<footer class="cx-foot">' +
+          '<div class="cx-foot-links">' +
+            '<a href="/terms.html">' + esc(tl('이용약관')) + '</a>' +
+            '<a href="/privacy.html">' + esc(tl('개인정보처리방침')) + '</a>' +
+            '<a href="/rights.html">' + esc(tl('저작권 정책')) + '</a>' +
+          '</div>' +
+          '<div class="cx-foot-biz">' +
+            '<div><span>' + esc(tl('운영')) + '</span> ' + esc(tl('㈜에이맨컴퍼니')) + ' · ' + esc(tl('대표전화')) + ' <a href="tel:+827075475947">070-7547-5947</a> · <a href="mailto:memberstourair@gmail.com">memberstourair@gmail.com</a> · <a href="mailto:memberstour@kakao.com">memberstour@kakao.com</a></div>' +
+            '<div><span>' + esc(tl('사업자등록번호')) + '</span> 890-86-03758 · <span>' + esc(tl('통신판매업')) + '</span> ' + esc(tl('제2026-서울중구-1797호')) + ' · <span>' + esc(tl('관광사업자')) + '</span> ' + esc(tl('제2019-000075호')) + ' · ' + esc(tl('제2024-000075호')) + '</div>' +
+          '</div>' +
+          '<p class="cx-foot-note">💡 ' + esc(tl('이 전용관은 {n} 임직원만을 위한 페이지입니다 · 다른 회사는 기업 로그인에서 기업 코드로 입장하세요.').replace('{n}', tl(cfg.company_name))) + '</p>' +
+          '<p class="cx-foot-copy">© 2026 MEMBERS TOUR · AMEN COMPANY · HX (Human Experience)</p>' +
+        '</footer>' +
       '</div>';
+  }
+
+  /* 5탭 서브내비 — 섹션으로 부드럽게 이동 + 스크롤 위치에 맞춰 활성 탭 표시 */
+  var CX_TAB_UNTIL = 0;
+  function cxGoTab(key, btn) {
+    var id = CX_TAB_SEC[key]; if (!id) return;
+    CX_TAB_UNTIL = Date.now() + 1000;   /* 부드러운 스크롤 중에는 스크롤 추적이 탭을 덮어쓰지 않게 */
+    var sec = document.getElementById(id);
+    if (sec && sec.scrollIntoView) { try { sec.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) { try { sec.scrollIntoView(); } catch (e2) { } } }
+    Array.prototype.forEach.call(document.querySelectorAll('.cx-tabs [data-cx-tab]'), function (t) {
+      var on = btn ? (t === btn) : (t.getAttribute('data-cx-tab') === key);
+      t.classList.toggle('on', on);
+      if (on) t.setAttribute('aria-selected', 'true'); else t.removeAttribute('aria-selected');
+    });
+  }
+  function cxWireTabs() {
+    var panel = document.getElementById('panel');
+    if (!panel || !panel.querySelector || !panel.querySelector('.corp-sheet.cx')) return;
+    if (panel.__cxSpy) { try { panel.removeEventListener('scroll', panel.__cxSpy); } catch (e0) { } panel.__cxSpy = null; }
+    var tick = 0;
+    panel.__cxSpy = function () {
+      if (tick) return;
+      tick = window.requestAnimationFrame(function () {
+        tick = 0;
+        if (Date.now() < CX_TAB_UNTIL) return;
+        var keys = ['travel', 'mice', 'welfare', 'living', 'sos'], cur = 'travel';
+        for (var i = 0; i < keys.length; i++) {
+          var el = document.getElementById(CX_TAB_SEC[keys[i]]);
+          if (el && el.getBoundingClientRect().top <= 205) cur = keys[i];
+        }
+        Array.prototype.forEach.call(panel.querySelectorAll('.cx-tabs [data-cx-tab]'), function (t) {
+          var on = t.getAttribute('data-cx-tab') === cur;
+          if (t.classList.contains('on') !== on) { t.classList.toggle('on', on); if (on) t.setAttribute('aria-selected', 'true'); else t.removeAttribute('aria-selected'); }
+        });
+      });
+    };
+    panel.addEventListener('scroll', panel.__cxSpy, { passive: true });
   }
 
   function openCorpSheet() {
@@ -956,6 +1339,7 @@
     if (window.MM_NAV && MM_NAV.enter) MM_NAV.enter({ k: 'corp-dash' });
     if (typeof window.showSheet !== 'function') return;
     window.showSheet(corpSheetHTML());
+    try { cxWireTabs(); } catch (e) { }
   }
 
   function buildBar() {
@@ -1018,6 +1402,8 @@
     if (window.__MM_CORP_ACT_BOUND__) return;
     window.__MM_CORP_ACT_BOUND__ = true;
     document.addEventListener('click', function (e) {
+      var tb = e.target && e.target.closest ? e.target.closest('[data-cx-tab]') : null;
+      if (tb && CORP.cfg) { e.preventDefault(); cxGoTab(tb.getAttribute('data-cx-tab'), tb); return; }
       var b = e.target && e.target.closest ? e.target.closest('[data-corp-act]') : null;
       if (!b || !CORP.cfg) return;
       var a = b.getAttribute('data-corp-act');
@@ -1033,6 +1419,25 @@
       else if (a === 'products') { e.preventDefault(); productsSheet(); }
       else if (a === 'golf') { e.preventDefault(); golfSheet(); }
       else if (a === 'mice') { e.preventDefault(); miceSheet(); }
+      else if (a === 'quote-visa') {
+        e.preventDefault();
+        var vt = b.getAttribute('data-visa') || 'K-ETA';
+        quoteSheet({ kind: '비자 · 전자입국 대행', visa: true, visaType: vt, msg: tl('비자 대행 문의 — ') + vt });
+      }
+      else if (a === 'quote-gf') {
+        e.preventDefault();
+        var gfOn = document.getElementById('cxGfOn');
+        var fromEl = document.getElementById('cxGfFrom'), toEl = document.getElementById('cxGfTo');
+        var gfFrom = fromEl ? String(fromEl.value || '').trim() : '';
+        var gfTo = toEl ? String(toEl.value || '').trim() : '';
+        if (gfOn && !gfOn.checked) { try { if (typeof window.toast === 'function') window.toast(tl('해외 지사 · 현장 근무자 출발을 먼저 선택해 주세요.')); } catch (e0) { } try { gfOn.focus(); } catch (e1) { } return; }
+        if (!gfFrom || !gfTo) { try { if (typeof window.toast === 'function') window.toast(tl('출발 도시(해외)와 도착 도시를 입력해 주세요.')); } catch (e2) { } try { (gfFrom ? toEl : fromEl).focus(); } catch (e3) { } return; }
+        quoteSheet({ mode: 'out', kind: '출장 (비즈니스 출장)', globalFare: true, gfFrom: gfFrom, gfTo: gfTo });
+      }
+      else if (a === 'quote-voucher') {
+        e.preventDefault();
+        quoteSheet({ kind: '여행 바우처 · 선택적 복지', voucher: true, msg: tl('「멤버스 여행 바우처」 도입 상담 문의드립니다.\n· 대상 인원: \n· 1인 지급 예정 금액: \n· 도입 희망 시기: \n· 복지몰 제휴 여부: ') });
+      }
       else if (a === 'open-product') {
         e.preventDefault();
         var cd = b.getAttribute('data-code');
@@ -1456,6 +1861,14 @@
     + '.cfq-seg{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:0 0 10px}'
     + '.cfq-seg-b{height:46px;border-radius:13px;border:1.5px solid #CFE9E6;background:#F7FBFA;font:800 13px/1 inherit;font-family:inherit;color:#2d5552;cursor:pointer}'
     + '.cfq-seg-b.on{background:linear-gradient(180deg,#12A89B,var(--corp,#0D9488));border-color:transparent;color:#fff;box-shadow:0 8px 18px -12px rgba(10,107,105,.8)}'
+    + '.cfq-opt{margin:0 0 12px;padding:10px 11px;border:1px solid #CFE9E6;border-radius:13px;background:#F7FBFA}'
+    + '.cfq-ck{display:flex;align-items:flex-start;gap:7px;font-size:12px;font-weight:800;color:#234E4A;line-height:1.45;cursor:pointer;margin:2px 0}'
+    + '.cfq-ck input{flex:none;width:17px;height:17px;margin:1px 0 0;accent-color:var(--corp,#0D9488)}'
+    + '.cfq-ck span{min-width:0;word-break:keep-all}'
+    + '.cfq-sub{margin:6px 0 4px 24px}'
+    + '.cfq-sub .cfl-row{margin-bottom:6px}'
+    + '.cfq-sub .cf-two{gap:6px}'
+    + '.cfl-sheet .cfq-opt select{height:40px;font-size:13px}'
     + '.cf-recap{margin:10px 0 12px;padding:10px 12px;border-radius:12px;background:#F5FAF9;border:1px solid #CFE9E6}'
     + '.cf-recap small{display:block;font-size:11.5px;font-weight:700;color:#45605f;line-height:1.6}'
     + '.cfp-btns{display:grid;gap:8px;margin:4px 0 0}'
@@ -1900,7 +2313,7 @@
     var pol = cfPolicy();
     var sess = readJson(LS_SESSION) || null;
     var mode = opt.mode === 'out' ? 'out' : 'in';
-    var kinds = ['출장 (비즈니스 출장)', '워크숍 · 연수', '바이어 의전 · 방문', '인센티브 · 포상', '단체 교육 · 견학', '골프 · 레저', '기타'];
+    var kinds = ['출장 (비즈니스 출장)', '워크숍 · 연수', '바이어 의전 · 방문', '인센티브 · 포상', '단체 교육 · 견학', '골프 · 레저', '비자 · 전자입국 대행', '여행 바우처 · 선택적 복지', '기타'];
     var kind = '출장 (비즈니스 출장)';
     if (opt.kind) { for (var i = 0; i < kinds.length; i++) if (kinds[i].indexOf(String(opt.kind).slice(0, 2)) === 0) { kind = kinds[i]; break; } }
     var deps = (cfg.departments || []).map(function (d) { return '<option value="' + esc(d) + '">' + esc(d) + '</option>'; }).join('');
@@ -1916,12 +2329,28 @@
       '<form id="cfqForm" autocomplete="off">' +
       '<input type="hidden" name="mode" id="cfqModeV" value="' + mode + '">' +
       '<input type="hidden" name="event" id="cfqEvent" value="' + esc(opt.event || '') + '">' +
-      '<div class="cfq-seg" role="group" aria-label="국내 · 해외">' +
+      '<div class="cfq-seg" role="group" aria-label="' + esc(tl('국내 · 해외')) + '">' +
         '<button type="button" class="cfq-seg-b' + (mode === 'in' ? ' on' : '') + '" data-cfq-mode="in">🇰🇷 국내 (인바운드)</button>' +
         '<button type="button" class="cfq-seg-b' + (mode === 'out' ? ' on' : '') + '" data-cfq-mode="out">✈️ 해외 (아웃바운드)</button>' +
       '</div>' +
+      /* ✈️ Global Fare · 🛂 비자 대행 — 2026-12-26 */
+      '<div class="cfq-opt" role="group" aria-label="' + esc(tl('특별 요청')) + '">' +
+        '<label class="cfq-ck"><input type="checkbox" id="cfqVisa" name="visa"' + (opt.visa ? ' checked' : '') + '><span>' + esc(tl('🛂 비자 대행 요청 (전자입국 · 비자 포함)')) + '</span></label>' +
+        '<div class="cfq-sub" id="cfqVisaRow"' + (opt.visa ? '' : ' hidden') + '>' +
+          '<div class="cfl-row"><label for="cfqVisaType">' + esc(tl('비자 종류')) + '</label><select id="cfqVisaType" name="visa_type">' +
+            ['K-ETA', 'ESTA', '중국 비자', '일본 비자', '동남아 비자', '유럽 비자', '기타'].map(function (v) { return '<option value="' + esc(v) + '"' + (String(opt.visaType || '') === v ? ' selected' : '') + '>' + esc(tl(v)) + '</option>'; }).join('') +
+          '</select></div>' +
+        '</div>' +
+        '<label class="cfq-ck"><input type="checkbox" id="cfqGf" name="global_fare"' + (opt.globalFare ? ' checked' : '') + '><span>' + esc(tl('✈️ 해외 출발 항공권 (Global Fare · 해외 지사·현장 근무자 출발)')) + '</span></label>' +
+        '<div class="cfq-sub" id="cfqGfRow"' + (opt.globalFare ? '' : ' hidden') + '>' +
+          '<div class="cf-two">' +
+            '<div class="cfl-row"><label for="cfqGfFrom">' + esc(tl('출발 도시 (해외)')) + '</label><input id="cfqGfFrom" name="gf_from" maxlength="40" placeholder="' + esc(tl('예: 로스앤젤레스')) + '" value="' + esc(opt.gfFrom || '') + '"></div>' +
+            '<div class="cfl-row"><label for="cfqGfTo">' + esc(tl('도착 도시')) + '</label><input id="cfqGfTo" name="gf_to" maxlength="40" placeholder="' + esc(tl('예: 서울 · 인천')) + '" value="' + esc(opt.gfTo || '') + '"></div>' +
+          '</div>' +
+        '</div>' +
+      '</div>' +
       '<div class="cfl-row"><label for="cfqKind">견적 유형</label><select id="cfqKind" name="kind">' + kinds.map(function (k) { return '<option value="' + esc(k) + '"' + (k === kind ? ' selected' : '') + '>' + esc(k) + '</option>'; }).join('') + '</select></div>' +
-      '<div class="cfl-row"><label for="cfqDest">여행지 · 도시</label><input id="cfqDest" name="dest" maxlength="60" placeholder="예: 서울 · 제주 / 다낭 · 도쿄" value="' + esc(opt.dest || '') + '"></div>' +
+      '<div class="cfl-row"><label for="cfqDest">여행지 · 도시</label><input id="cfqDest" name="dest" maxlength="60" placeholder="' + esc(tl('예: 서울 · 제주 / 다낭 · 도쿄')) + '" value="' + esc(opt.dest || '') + '"></div>' +
       '<div class="cfl-chips" id="cfqDestChips">' + chips(mode === 'in' ? domChips : ovsChips) + '</div>' +
       '<div class="cf-two">' +
         '<div class="cfl-row"><label for="cfqDate">출발일 <span class="opt">(선택)</span></label><input id="cfqDate" name="date" type="date" min="' + cfToday(0) + '"></div>' +
@@ -1929,9 +2358,9 @@
       '</div>' +
       '<div class="cf-two">' +
         '<div class="cfl-row"><label for="cfqPax">인원</label><input id="cfqPax" name="pax" type="number" inputmode="numeric" min="1" max="2000" value="' + esc(String(opt.pax || 10)) + '"></div>' +
-        '<div class="cfl-row"><label for="cfqBudget">1인 예산 <span class="opt">(선택)</span></label><input id="cfqBudget" name="budget" maxlength="30" placeholder="예: 1인 150만원"></div>' +
+        '<div class="cfl-row"><label for="cfqBudget">1인 예산 <span class="opt">(선택)</span></label><input id="cfqBudget" name="budget" maxlength="30" placeholder="' + esc(tl('예: 1인 150만원')) + '"></div>' +
       '</div>' +
-      '<div class="cfl-row"><label for="cfqMsg">요청 내용</label><textarea id="cfqMsg" name="msg" rows="3" maxlength="900" placeholder="예: 3월 워크숍 40명, 5성급 2박 3일, 회의실·골프 포함 견적 부탁드립니다.">' + esc(opt.msg || '') + '</textarea></div>' +
+      '<div class="cfl-row"><label for="cfqMsg">요청 내용</label><textarea id="cfqMsg" name="msg" rows="3" maxlength="900" placeholder="' + esc(tl('예: 3월 워크숍 40명, 5성급 2박 3일, 회의실·골프 포함 견적 부탁드립니다.')) + '">' + esc(opt.msg || '') + '</textarea></div>' +
       '<div class="cf-two">' +
         '<div class="cfl-row"><label for="cfqDept">부서</label><select id="cfqDept" name="dept">' + deps + '</select></div>' +
         '<div class="cfl-row"><label for="cfqName">담당자 이름</label><input id="cfqName" name="name" maxlength="40" placeholder="예: 김민수 과장" required></div>' +
@@ -1967,6 +2396,11 @@
         if (di) di.value = b.getAttribute('data-cfq-dest');
       }
     });
+    f.addEventListener('change', function (e) {
+      var t = e.target; if (!t || !t.id) return;
+      if (t.id === 'cfqVisa') { var vr = document.getElementById('cfqVisaRow'); if (vr) vr.hidden = !t.checked; }
+      if (t.id === 'cfqGf') { var gr = document.getElementById('cfqGfRow'); if (gr) gr.hidden = !t.checked; }
+    });
     f.addEventListener('submit', function (e) { e.preventDefault(); submitQuote(f); });
   }
 
@@ -1978,8 +2412,12 @@
     var mode = g('cfqModeV') === 'out' ? 'out' : 'in';
     var kind = g('cfqKind'), dest = g('cfqDest'), date = g('cfqDate'), dur = g('cfqDur') || '일정 협의', pax = g('cfqPax') || '1', budget = g('cfqBudget'), msg = g('cfqMsg');
     var dept = g('cfqDept'), name = g('cfqName'), phone = g('cfqPhone'), email = g('cfqEmail'), pay = g('cfqPay') || 'corp', evt = g('cfqEvent');
-    if (!name) { if (err) err.textContent = '담당자 이름을 입력해 주세요.'; return; }
-    if (!dest && !msg) { if (err) err.textContent = '여행지나 요청 내용을 적어 주세요.'; return; }
+    var vEl = document.getElementById('cfqVisa'), gEl = document.getElementById('cfqGf');
+    var visa = !!(vEl && vEl.checked), globalFare = !!(gEl && gEl.checked);
+    var visaType = g('cfqVisaType') || 'K-ETA', gfFrom = g('cfqGfFrom'), gfTo = g('cfqGfTo');
+    if (!name) { if (err) err.textContent = tl('담당자 이름을 입력해 주세요.'); return; }
+    if (!dest && !msg && !globalFare) { if (err) err.textContent = tl('여행지나 요청 내용을 적어 주세요.'); return; }
+    if (globalFare && (!gfFrom || !gfTo)) { if (err) err.textContent = tl('해외 출발 도시와 도착 도시를 입력해 주세요.'); return; }
     var agq = f.querySelector('input[name=privacy_agree]');
     if (!agq || !agq.checked) { if (err) err.textContent = tl('개인정보 수집·이용 동의를 확인해 주세요.'); if (agq) try { agq.focus(); } catch (e0) { } return; }
     var pol = cfPolicy();
@@ -1988,13 +2426,16 @@
     var meta = {
       corp_code: cfg.corp_code, company_name: cfg.company_name, dept: dept, requester: name, email: email,
       kind: 'corp_quote', mode: mode, quote_type: kind, dest: dest, date: date, dur: dur, pax: Number(pax) || 1,
-      budget: budget, pay: pay, golf_event: evt || '', client_request_id: crid, at: new Date().toISOString()
+      budget: budget, pay: pay, golf_event: evt || '', client_request_id: crid, at: new Date().toISOString(),
+      visa: visa, visa_type: visa ? visaType : '', global_fare: globalFare, gf_from: globalFare ? gfFrom : '', gf_to: globalFare ? gfTo : ''
     };
     var lines = [];
     lines.push('[' + (mode === 'in' ? '국내' : '해외') + ' 기업 맞춤 견적] ' + kind);
     lines.push('회사: ' + cfg.company_name + ' (' + cfg.corp_code + ')');
     lines.push('구분: ' + (mode === 'in' ? '국내(인바운드)' : '해외(아웃바운드)') + ' · 유형: ' + kind + (evt ? ' · 행사: ' + evt : ''));
     if (dest) lines.push('여행지: ' + dest);
+    if (visa) lines.push('비자 대행: ' + visaType);
+    if (globalFare) lines.push('해외 출발 항공권(Global Fare): ' + gfFrom + ' → ' + gfTo);
     if (date) lines.push('출발일: ' + date);
     lines.push('기간: ' + dur + ' · 인원: ' + (Number(pax) || 1) + '명' + (budget ? ' · 1인 예산: ' + budget : ''));
     lines.push('결제 희망: ' + payLabel);
@@ -2015,7 +2456,7 @@
       var html = '<button class="close" data-act="close-sheet" aria-label="닫기">✕</button>' +
         '<div class="body" style="padding-top:22px">' +
         '<div class="ok-box"><b>📋 기업 맞춤 견적 요청이 접수되었습니다</b><p class="note" style="color:var(--ink2);margin-top:6px">' + esc(cfg.company_name) + ' · ' + esc(cfg.corp_code) + ' 코드로 담당자에게 전달됩니다. 영업시간 30분 안에 연락드립니다.</p></div>' +
-        '<div class="cf-recap"><small>' + esc((mode === 'in' ? '🇰🇷 국내' : '✈️ 해외') + ' · ' + kind + ' · ' + (dest || '여행지 미정') + ' · ' + dur + ' · ' + (Number(pax) || 1) + '명') + '</small>' +
+        '<div class="cf-recap"><small>' + esc((mode === 'in' ? '🇰🇷 국내' : '✈️ 해외') + ' · ' + kind + ' · ' + (dest || (globalFare ? (gfFrom + ' → ' + gfTo) : '여행지 미정')) + ' · ' + dur + ' · ' + (Number(pax) || 1) + '명' + (visa ? ' · 🛂 ' + visaType : '') + (globalFare ? ' · ✈️ Global Fare' : '')) + '</small>' +
         '<small>💳 ' + esc(payLabel) + (pay === 'corp' ? ' — 담당자 확정 후 월말 통합 정산에 자동 합산됩니다.' : '') + '</small></div>' +
         '<a class="btn btn-line btn-full" href="/talk.html">💬 Mtalk으로 상담</a>' +
         '<a class="btn btn-line btn-full" href="https://pf.kakao.com/_Uxjjen" target="_blank" rel="noopener">💛 카카오톡 채널로 상담</a></div>';
@@ -2926,6 +3367,8 @@
     interp: interpSheet, openRoom: openCorpRoom, quote: quoteSheet, products: productsSheet, golf: golfSheet,
     travel: travelShow, travelState: TR, dashboard: openCorpSheet, sheetHTML: corpSheetHTML,
     /* 2026-12-24 — 🏛️ M·I·C·E 4축 + 30초 맞춤 견적(RFP) + 파트너 포트폴리오 */
-    mice: miceSheet, miceSheetHTML: miceSheetHTML, miceState: function () { return MICE; }
+    mice: miceSheet, miceSheetHTML: miceSheetHTML, miceState: function () { return MICE; },
+    /* 2026-12-26 — /corp/ 리디자인 검증용 */
+    sheetHTML2: corpSheetHTML, cxGoTab: cxGoTab
   };
 })();

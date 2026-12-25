@@ -6,7 +6,7 @@
   https://mantomankorea.com/rights.html
 */
 /* 맨투맨코리아 PWA 서비스워커 — 셸은 캐시, HTML은 네트워크 우선 */
-var CACHE = 'mantoman-v149';   /* 2026-12-25 v149 — 💳 Phase ② 폼·DB 고객 결제라인·동의·스냅샷 정비 (필수 동의: 개인정보 수집·이용 + 해외 여권·비자 확인 · 결제 예정 수단/현금영수증/세금계산서 · [스냅샷] 구조화 · EN 약관 링크 누수 수정) (mm-corp.js?v=20261225d, mta-book.js?v=20261225b, mm-i18n-data.js?v=20261225f) */
+var CACHE = 'mantoman-v150';   /* 2026-12-25 v150 — 📄 Phase ③ 고객용 확정서·호텔 바우처 열람(/confirm.html) · 시니어 3중 안전망(A+/A- 큰글씨 · A4 큰글씨 인쇄 · 🔊 소리로 듣기 · ✅ 안내 확인했어요) · 4개 국어(ko/en/ja/zh) */
 var SHELL = [
   './', './index.html', './zh.html', './lock-gate.js', './manifest.json',
   './images/logo-mark.png', './images/mantoman-logo.png', './images/logo-mark-96.png',
@@ -16,6 +16,7 @@ var SHELL = [
   './pp-tools.css', './pp-tools.js', './pp-tools-data.js',
   './mta-taxonomy.js', './region-routing-v2.js', './grand-tours.js', './mm-cruise.js', './mm-detail-data.js', './mta-auth.js', './mta-reviews.js', './mta-notify.js', './mta-seller.js', './mm-whitelabel.js', './mm-corp.js', './mm-live.js', './mm-spot-finder.js', './mm-finance.js', './mm-golf-data.js', './mm-golf.js', './mm-search.css', './mm-search.js',
   './map.html', './map.css', './map.js', './map-data.js', './map-i18n.js', './map-parse.js',
+  './confirm.html', './confirm.css', './confirm.js?v=20261225a',
   './interpreter.html', './interpreter.css', './interpreter.js', './qrcode.js'
 ];
 

@@ -66,3 +66,7 @@ SL 글로벌 매거진(SL Global Magazine) 프로토타입의 사진은 위키�
 ## 2026-12-25 — 12/25 여행뉴스 2편 사진 재사용
 
 - 새 기사 2편은 새 사진을 추가하지 않고 기존 사진을 재사용했습니다 — gwangjang.jpg · myeongdong.jpg (코리아그랜드세일 2027) / hiroshima.jpg · kumamoto.jpg (한일 하늘길·일본 지방 노선)
+
+## 2026-12-25 — HX 브랜드 칼럼 사진 재사용
+
+- 새 사진을 추가하지 않고 기존 사진을 재사용했습니다 — haenyeo.jpg(대표 사진) · gwangjang.jpg(본문 사진), 두 장 모두 위 표의 Wikimedia Commons 자유 라이선스 자료사진입니다.

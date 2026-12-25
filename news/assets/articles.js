@@ -1,6 +1,108 @@
 /* SL Global Magazine — sample articles (창간 준비호 샘플 콘텐츠) */
 window.HLT_ARTICLES = [
  {
+  "id": "hx-human-fusion-platform-mantoman",
+  "cat": "industry",
+  "featured": "top",
+  "date": "2026-12-25T10:05:00+09:00",
+  "read": 6,
+  "byline": {
+   "ko": "SL 글로벌 매거진 편집국 / 사진 자료사진",
+   "en": "Editorial by SL Global Magazine / Photos: file",
+   "ja": "文 SL グローバルマガジン編集部／写真＝資料",
+   "zh": "文 SL 环球杂志编辑部／照片＝资料"
+  },
+  "place": {
+   "ko": "서울 · 전 세계",
+   "en": "Seoul · Worldwide",
+   "ja": "ソウル・全世界",
+   "zh": "首尔·全球"
+  },
+  "title": {
+   "ko": "AX가 아니라 HX — 휴먼 융합 플랫폼 ‘맨투맨’, 사람이 사람을 만든다",
+   "en": "Not AX, but HX — Human Fusion Platform ‘ManToMan’: People Build People",
+   "ja": "AXではなくHX——ヒューマン融合プラットフォーム「マントゥマン」、人が人をつくる",
+   "zh": "不是AX，而是HX——人文融合平台“ManToMan”：人与人互相成就"
+  },
+  "dek": {
+   "ko": "모두가 인공지능(AI)과 AX(AI 전환)를 이야기할 때, 맨투맨코리아는 다른 방향을 골랐다. AX가 아니라 HX(Human Experience), 사람의 경험이다. ‘사람이 사람을 만든다 — AI가 귀찮은 일은 덜어 주고, 사람은 진짜 중요한 인맥과 진심에 집중하는 것.’ 여행자와 지역 파트너, 기업·단체(B2E), 해외 생활을 돕는 글로벌 라이프관을 잇는 ‘휴먼 융합 플랫폼 맨투맨’이 그 답이다.",
+   "en": "When everyone is talking about artificial intelligence and AX (AI transformation), ManToMan Korea has chosen a different direction: not AX, but HX — Human Experience. “People Build People — HX (Human Experience)”: AI handles the busywork so people can focus on real connections and genuine care. The answer is “ManToMan, the Human Fusion Platform”, linking travellers, local partners, corporate teams on B2E, and the Global Life Hub for life abroad.",
+   "ja": "あらゆる業界で人工知能（AI）とAX（AIトランスフォーメーション）が語られるなか、マントゥマンコリアは別の方向を選んだ。AXではなくHX（Human Experience）、人の経験である。「人が人をつくる——煩雑なことはAIが引き受け、人は大切なつながりと真心に集中する。」旅行者、地域パートナー、企業・団体（B2E）、海外生活を支えるグローバルライフ館をつなぐ「ヒューマン融合プラットフォーム マントゥマン」がその答えだ。",
+   "zh": "当所有人都在谈论人工智能（AI）与AX（AI转型）时，ManToMan Korea选择了另一条路：不是AX，而是HX——Human Experience（人的体验）。“人与人互相成就 — HX（Human Experience）”：繁琐交给AI，让人专注于真正重要的人脉与真心。连接旅行者、当地合作伙伴、企业团体（B2E）以及海外生活服务的全球生活馆的“人文融合平台ManToMan”，就是我们的答案。"
+  },
+  "img": {
+   "src": "assets/img/haenyeo.jpg",
+   "cap": {
+    "ko": "제주 바다에서 물질을 마치고 웃음으로 답하는 해녀들과 곁을 지킨 사람들. 기술이 돌려준 시간은 사람 곁에 서는 시간이다. (자료사진)",
+    "en": "Jeju haenyeo (women divers) share a laugh with visitors after a dive. The time technology gives back is time to stand beside another person. (File photo)",
+    "ja": "済州の海で潜りを終え、笑顔で応える海女とそばに寄り添う人々。技術が取り戻してくれた時間は、人のそばに立つ時間だ。（資料写真）",
+    "zh": "在济州海边结束潜水、以笑容回应的海女与陪伴在旁的人们。技术换回的时间，是站在他人身边的时间。（资料照片）"
+   }
+  },
+  "inline": {
+   "src": "assets/img/gwangjang.jpg",
+   "cap": {
+    "ko": "서울 광장시장. 세계 각국의 국기가 걸린 지붕 아래에서 손님과 상인이 얼굴을 맞댄다. (자료사진)",
+    "en": "Gwangjang Market in Seoul: under a roof strung with flags from around the world, visitors and vendors meet face to face. (File photo)",
+    "ja": "ソウル・広蔵市場。世界各国の国旗が並ぶ屋根の下で、客と商人が顔を合わせる。（資料写真）",
+    "zh": "首尔广藏市场。在世界各国国旗悬挂的屋顶下，客人与摊主面对面交流。（资料照片）"
+   }
+  },
+  "body": {
+   "ko": [
+    "요즘 어느 업계에 가나 AI 이야기가 먼저 나온다. 그런데 여행은 AI가 대신 가질 수 없는 경험이다. AI가 대신 해 줄 수는 있어도 대신 여행할 수는 없다. 사람이 사람에게 밥 한 끼를 권하고, 사람이 사람에게 낯선 길을 안내하고, 사람이 사람에게 ‘다녀와서 좋았어요’라는 말을 듣는 것이 여행이다. AI와 AX가 일하는 방식을 빠르게 바꾸는 시대에 맨투맨코리아는 HX(Human Experience)를 택했다. 사람이 사람을 만든다 — AI가 귀찮은 일은 덜어 주고, 사람은 진짜 중요한 인맥과 진심에 집중하는 것.",
+    "HX는 AI를 멀리하자는 말이 아니다. 오히려 반대다. 예약 확인, 일정 정리, 반복되는 문의 응대, 서류와 안내문 — 귀찮지만 꼭 필요한 일을 기술이 맡아 주면 사람은 시간을 되찾는다. 그 시간에 상담사는 손님의 취향과 사정을 듣고, 파트너는 현장에서 정성껏 손님을 맞이하고, 기업 담당자는 임직원 한 사람 한 사람의 출장을 살핀다. 기술이 줄여 준 시간만큼 사람은 사람 곁에 설 수 있다.",
+    "여행은 원래 사람 대 사람의 사업이다. 화면이 아무리 빠르고 똑똑해져도, 새벽에 출발한 단체팀을 공항에서 맞이하는 한 사람의 얼굴과, 일정이 갑자기 바뀌었을 때 전화 한 통으로 답해 주는 파트너의 목소리까지 기계가 대신할 수는 없다. 좋은 여행의 기억은 결국 ‘누가 나를 챙겨 주었는가’로 남는다. 그래서 맨투맨이 말하는 융합은 기술과 사람의 융합이다. 기술은 바탕이 되고, 사람은 중심에 선다.",
+    "‘휴먼 융합 플랫폼 맨투맨’은 그 마음을 한 줄로 묶은 이름이다. 여행자에게는 예약과 일정을 한곳에서 챙기는 플랫폼이고, 지역 파트너에게는 상품과 손님이 만나는 자리이며, 기업과 단체에게는 /corp/ 기업 전용 B2E로 출장·행사·팀 여행을 함께 챙기는 파트너이다. 해외에 머무는 이에게는 주거·임대, 유학·어학당, 취업·비자, 의료·건강검진, 금융·통신·생활, 쇼핑·K-컬처, 차량·이동, 법무·행정·번역의 8대 파트를 잇는 글로벌 라이프관이 된다. 티켓 한 장을 넘어 여행과 생활이 이어지도록, 사람과 사람을, 사업과 지역을 잇겠다는 것이다.",
+    "‘맨투맨’이라는 이름은 사람 대 사람, 한 사람이 다른 한 사람 앞에 선다는 뜻이다. 예약 하나, 상담 한 통, 공항 픽업 한 번이 쌓여 ‘다음에도 이 사람에게 맡기자’는 신뢰가 된다. 우리는 성공을 거래 건수보다, 다시 찾아오고 주변에 권해 주는 사람의 수로 재려 한다. 그 신뢰를 만드는 것은 결국 사람이다.",
+    "AI는 갈수록 빨라질 것이다. 그러나 기계가 빨라질수록 진심은 더 귀해진다. 맨투맨코리아는 그 귀한 시간을 사람에게 쓰기로 했다. ‘사람이 사람을 만든다’는 말은 거창한 구호가 아니다. 오늘 한 사람에게 진심으로 응대하는 일이 내일의 우리를 만들고, 그 사람의 여행을 만든다. AX의 시대에, 우리는 HX로 간다.",
+    "실용 정보: 휴먼 융합 플랫폼 맨투맨은 mantomankorea.com에서 만날 수 있다. 해외 여행 상품은 World Pass에서, 기업·단체 임직원 출장과 행사는 기업 전용 B2E(/corp/)에서, 해외 정착과 생활에 필요한 글로벌 라이프관 8대 파트는 홈페이지의 글로벌 라이프관 메뉴에서 확인하면 된다. 상품 가격과 일정은 상담 후 확정된다."
+   ],
+   "en": [
+    "Walk into any industry today and the conversation starts with AI. Travel, though, is an experience AI cannot have in our place. AI can do things for us; it cannot travel for us. Travel is one person recommending a meal to another, one person showing another the way down an unfamiliar street, one person hearing a traveller say, “I went — and it was good.” In an age when AI and AX are rapidly changing how work is done, ManToMan Korea has chosen HX (Human Experience): People Build People — AI handles the busywork so people can focus on real connections and genuine care.",
+    "HX is not a rejection of AI. Quite the opposite. Confirmations, schedules, repetitive enquiries, paperwork and notices — the tedious but necessary tasks — can be carried by technology, and people get their time back. With that time, a consultant listens to a guest's tastes and circumstances, a local partner welcomes visitors with care on the ground, and a company manager looks after each employee's business trip as a person, not a booking. The time technology gives back is time to stand beside another person.",
+    "Travel has always been a person-to-person business. However fast and clever a screen becomes, a machine cannot stand in for the face of the person who meets a group at the airport before dawn, or the voice of a partner who answers in one phone call when plans suddenly change. In the end, the memory of a good trip is kept as “who looked after me”. So the fusion ManToMan speaks of is the fusion of technology and people. Technology is the foundation; people stand at the centre.",
+    "ManToMan, the Human Fusion Platform, is the name that gathers this spirit into a single line. For travellers, it is a platform that keeps bookings and itineraries in one place; for local partners, a place where products and guests meet; for companies and groups, a partner that looks after business trips, events and team travel through the corporate B2E at /corp/. For those living abroad, it opens the Global Life Hub, linking eight parts of life: housing and leasing, study and language schools, work and visas, medical care and health checks, finance, telecom and daily life, shopping and K-culture, vehicles and transport, and legal, administrative and translation services. Beyond a single ticket, the promise is to connect people with people, and business with regions, so that travel and life run on together.",
+    "The name “ManToMan” means one person standing before another. One booking, one call, one airport pickup builds into the trust that says, “Next time, I'll leave it to this person again.” We try to measure success not by the number of transactions but by the number of people who come back and recommend us to those around them. What builds that trust, in the end, is people.",
+    "AI will keep getting faster. Yet the faster machines become, the rarer sincerity grows. ManToMan Korea has decided to spend that precious time on people. “People build people” is not a lofty slogan. Treating one person with sincerity today shapes our tomorrow — and that person's journey. In the age of AX, we go with HX.",
+    "Practical notes: ManToMan, the Human Fusion Platform, is at mantomankorea.com. Overseas trips are on World Pass, staff business trips and events for companies and groups are on the corporate B2E at /corp/, and the eight parts of the Global Life Hub for settling and living abroad are on the Global Life Hub menu of the homepage. Prices and schedules are confirmed after consultation."
+   ],
+   "ja": [
+    "いまどの業界に行っても、話はまずAIから始まる。だが旅は、AIが代わりに体験できないものだ。AIは代わりに何かをしてくれるが、代わりに旅をすることはできない。人が人に一食を勧め、人が人に知らない道を案内し、人が人から「行ってよかった」という言葉を聞く——それが旅だ。AIとAXが仕事のあり方を速く変える時代に、マントゥマンコリアはHX（Human Experience）を選んだ。人が人をつくる——煩雑なことはAIが引き受け、人は大切なつながりと真心に集中する。",
+    "HXはAIを遠ざけようという話ではない。むしろ逆だ。予約確認、日程の整理、繰り返しの問い合わせ対応、書類や案内文——面倒だが欠かせない仕事を技術が引き受ければ、人は時間を取り戻す。その時間に、担当者はお客様の好みと事情に耳を傾け、パートナーは現場で心を込めて迎え、企業の担当者は社員一人ひとりの出張に目を配る。技術が取り戻してくれた時間の分だけ、人は人のそばに立てる。",
+    "旅はもともと人と人の仕事だ。画面がどれほど速く賢くなっても、夜明け前に出発する団体を空港で迎える人の顔も、予定が急に変わったとき電話一本で答えるパートナーの声も、機械には代われない。よい旅の記憶は、結局「誰が自分を気にかけてくれたか」として残る。だからマントゥマンが言う融合は、技術と人の融合である。技術は土台となり、人は中心に立つ。",
+    "「ヒューマン融合プラットフォーム マントゥマン」は、その思いを一行にまとめた名前だ。旅行者には予約と日程を一か所でまとめるプラットフォーム、地域パートナーには商品とお客様が出会う場、企業・団体には/corp/の企業専用B2Eで出張・行事・チーム旅行をともに支えるパートナーとなる。海外で暮らす人には、住まい・賃貸、留学・語学堂、就職・ビザ、医療・健康診断、金融・通信・生活、ショッピング・K-カルチャー、車両・移動、法務・行政・翻訳の8分野をつなぐグローバルライフ館になる。一枚のチケットを超えて、旅と暮らしが続くように、人と人を、事業と地域をつなぐということだ。",
+    "「マントゥマン」という名は、人と人、一人がもう一人の前に立つという意味だ。予約一つ、電話一本、空港送迎一回が積み重なって、「次もこの人に任せよう」という信頼になる。私たちは成功を取引の件数よりも、また訪れ、周りに勧めてくれる人の数で測ろうと思う。その信頼をつくるのは、結局人だ。",
+    "AIはこれからも速くなるだろう。だが機械が速くなるほど、真心はもっと貴重になる。マントゥマンコリアは、その貴重な時間を人に使うことにした。「人が人をつくる」という言葉は、大げさな標語ではない。今日、一人に真心で向き合うことが、明日の私たちをつくり、その人の旅をつくる。AXの時代に、私たちはHXで行く。",
+    "実用情報：ヒューマン融合プラットフォーム マントゥマンはmantomankorea.comで会える。海外旅行商品はWorld Passで、企業・団体の社員出張と行事は企業専用B2E（/corp/）で、海外定住と生活に必要なグローバルライフ館の8分野はホームページのグローバルライフ館メニューで確認できる。商品の価格と日程は相談後に確定する。"
+   ],
+   "zh": [
+    "如今走进任何行业，话题总是从AI说起。但旅行，是AI无法代替我们去体验的。AI可以替我们做事，却不能替我们去旅行。一个人向另一个人推荐一顿饭，一个人给另一个人指陌生的路，一个人听到另一个人说“去了真好”——这就是旅行。在AI与AX迅速改变工作方式的时代，ManToMan Korea选择了HX（Human Experience）：人与人互相成就——繁琐交给AI，让人专注于真正重要的人脉与真心。",
+    "HX不是要疏远AI，恰恰相反。确认预订、整理日程、反复回复咨询、文件与通知——这些麻烦却必不可少的事交给技术，人就能把时间找回来。用这些时间，顾问倾听客人的喜好与情况，合作伙伴在现场用心迎接客人，企业负责人把每一位员工的出差当作一个人的旅程来照顾。技术省下多少时间，人就能在人的身边多站多久。",
+    "旅行本来就是人与人的事业。屏幕再快再聪明，也代替不了清晨在机场迎接出发团队的那张笑脸，代替不了计划突然改变时一个电话就回应的合作伙伴的声音。一段好旅行的记忆，最终留下的总是“谁曾用心照顾过我”。所以ManToMan所说的融合，是技术与人的融合。技术作底，人居中央。",
+    "“人文融合平台ManToMan”就是把这份心意凝聚成一行的名字。对旅行者，它是把预订与日程集中在一处的平台；对当地合作伙伴，它是产品与客人相遇的地方；对企业与团体，它是通过/corp/企业专用B2E一同照顾出差、活动与团队旅行的伙伴；对在海外生活的人，它是连接居住·租赁、留学·语学堂、就业·签证、医疗·健康体检、金融·通信·生活、购物·K-文化、车辆·出行、法务·行政·翻译八大板块的全球生活馆。超越一张机票，让旅行与生活相连，让人与人、事业与地区相连。",
+    "“ManToMan”这个名字的意思是人对人，一个人站在另一个人面前。一次预订、一通电话、一次机场接送，积攒成“下次还交给这个人”的信任。我们衡量成功，不看成交多少笔，而看有多少人再次回来、并把你推荐给身边的人。造就这份信任的，终究是人。",
+    "AI会越来越快。但机器越快，真心越珍贵。ManToMan Korea决定把这份珍贵的时间花在人身上。“人与人互相成就”不是一句响亮的口号。今天用心对待一个人，就塑造了明天的我们，也塑造了他的旅程。在AX的时代，我们选择HX。",
+    "实用信息：人文融合平台ManToMan可在mantomankorea.com找到。海外旅行产品在World Pass，企业·团体的员工出差与活动在企业专用B2E（/corp/），海外定居与生活所需的全球生活馆八大板块在首页的全球生活馆菜单中查看。产品价格与日程在咨询后确定。"
+   ]
+  },
+  "pass": {
+   "city": {
+    "ko": "전 세계",
+    "en": "Worldwide",
+    "ja": "全世界",
+    "zh": "全球"
+   },
+   "kind": "world",
+   "note": {
+    "ko": "휴먼 융합 플랫폼 맨투맨의 여행 상품은 World Pass에서, 기업·단체 일정은 /corp/ 기업 전용 B2E에서, 글로벌 라이프관 8대 파트는 홈페이지의 글로벌 라이프관 메뉴에서 확인하세요.",
+    "en": "See ManToMan's trips on World Pass, corporate and group itineraries on the corporate B2E at /corp/, and the eight parts of the Global Life Hub on the homepage's Global Life Hub menu.",
+    "ja": "ヒューマン融合プラットフォーム マントゥマンの旅行商品はWorld Passで、企業・団体の日程は/corp/の企業専用B2Eで、グローバルライフ館の8分野はホームページのグローバルライフ館メニューで。",
+    "zh": "人文融合平台ManToMan的旅行产品请在World Pass查看，企业·团体日程请在/corp/企业专用B2E查看，全球生活馆八大板块请在首页的全球生活馆菜单查看。"
+   }
+  }
+ },
+ {
   "id": "korea-grand-sale-2027-ktasting",
   "cat": "korea",
   "featured": "hero",

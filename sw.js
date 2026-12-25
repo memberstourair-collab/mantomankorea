@@ -6,7 +6,7 @@
   https://mantomankorea.com/rights.html
 */
 /* 맨투맨코리아 PWA 서비스워커 — 셸은 캐시, HTML은 네트워크 우선 */
-var CACHE = 'mantoman-v145';   /* 2026-12-25 v145 — 🏢 기업 7대 구분 · 👥 임직원 명단 · 💳 법인카드(PG 준비) · 🌍 글로벌 라이프관 8대 파트 + /corp/ 예약 폼 EN 라벨 (mm-corp.js?v=20261225b · mm-i18n-data.js?v=20261225c) */
+var CACHE = 'mantoman-v146';   /* 2026-12-25 v146 — 📰 SL 글로벌 매거진 HX 칼럼 「AX가 아니라 HX — 휴먼 융합 플랫폼 ‘맨투맨’, 사람이 사람을 만든다」 (articles.js?v=20261225c) */
 var SHELL = [
   './', './index.html', './zh.html', './lock-gate.js', './manifest.json',
   './images/logo-mark.png', './images/mantoman-logo.png', './images/logo-mark-96.png',

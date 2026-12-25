@@ -6,7 +6,7 @@
   https://mantomankorea.com/rights.html
 */
 /* 맨투맨코리아 PWA 서비스워커 — 셸은 캐시, HTML은 네트워크 우선 */
-var CACHE = 'mantoman-v153';   /* 2026-12-26 v153 — 🗞️ /news/ SL 글로벌 타임즈 코리아 마스터 로고·언론사 마스터헤드 개편 (딥틸 #004D45 × 샴페인 골드 #C9A227) + news.css/news.js v20261226a */
+var CACHE = 'mantoman-v154';   /* 2026-12-26 v154 — 🏢 /corp/ 오리지널 Sky·Heart·Land 리디자인 (Sky #1E5AA8 × Heart #D62828 × Land #004D45·#019882) + 홈 모바일 기업 전용관 첫 화면 진입 버튼 + mm-corp.js v20261226b/mm-i18n-data.js v20261226c */
 var SHELL = [
   './', './index.html', './zh.html', './lock-gate.js', './manifest.json',
   './images/logo-mark.png', './images/mantoman-logo.png', './images/logo-mark-96.png',

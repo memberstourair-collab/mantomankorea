@@ -786,148 +786,220 @@
     + '@media (max-width:560px){.mc-tabs{gap:4px}.mc-tab{padding:8px 2px 7px;border-radius:12px}.mc-tab b{font-size:17px}.mc-tab span{font-size:10px}.mc-tab small{font-size:8.5px}.mc-two{grid-template-columns:1fr;gap:0}.mc-hero h3{font-size:19px}.mc-hero-acts .mc-hcta,.mc-hero-acts .mc-hghost{flex:1 1 100%}.mc-pf-grid{grid-template-columns:1fr}}'
     + '@media (max-width:360px){.mc-seg4{grid-template-columns:repeat(2,minmax(0,1fr))}}';
 
-  /* 🏢 2026-12-26 — /corp/ 기업 전용관 리디자인 (현대드림투어 벤치마킹 · 딥틸 #004D45 × #019882 × 골드) */
+  /* 🏢 2026-12-26 — /corp/ 기업 전용관 오리지널 리디자인 — Sky(하늘 #1E5AA8) × Heart(HX #D62828) × Land(땅 #004D45·#019882)
+     · 순백 #FFFFFF × 스카이 미스트 #F4F8FC 캔버스 · 비대칭 2단 히어로(좌: HX 배지·헤드라인·증거 스트립·CTA / 우: 흰색 바로가기 카드 6타일)
+     · 섹션 내비: 좌측 보더 + 밑줄 스카이 스텝퍼(01 출장·비자 · 02 MICE · 03 복지·바우처 · 04 라이프관 · 05 안전·SOS)
+     · Pre/On/Post 3단계는 스카이 타임라인 · 비교표 · 24H 밴드 · 실정보 푸터 — 자사 오리지널 아이덴티티(타사 유사점 0) */
   var CSS7 = ''
     + '@media (min-width:760px){#panel:has(.corp-sheet.cx){width:min(1240px,96vw);max-width:1240px;border-radius:26px}}'
-    + '#panel:has(.corp-sheet.cx){background:#F3F8F7}'
+    + '#panel:has(.corp-sheet.cx){background:#F4F8FC}'
     + '.sheet .body.corp-sheet.cx{max-width:1180px;margin:0 auto;padding:18px 26px 30px;background:transparent}'
-    + '.corp-sheet.cx{--cx-deep:#004D45;--cx-teal:#019882;--cx-gold:#B8860B;--cx-ink:#0B2228;--cx-mut:#5d7078;--cx-line:#D9EAE6;--cx-soft:#F1F8F6}'
+    + '.corp-sheet.cx{--cx-sky:#1E5AA8;--cx-sky-deep:#154785;--cx-sky-soft:#E9F1FB;--cx-sky-line:#CFE0F5;--cx-mist:#F4F8FC;--cx-land:#004D45;--cx-teal:#019882;--cx-teal-soft:#E5F5F1;--cx-heart:#D62828;--cx-gold:#C9A227;--cx-gold-soft:#FBF3D9;--cx-ink:#10233B;--cx-mut:#5A6B82;--cx-line:#DCE6F2;--cx-soft:#F4F8FC}'
     + '.corp-sheet.cx *{box-sizing:border-box}'
-    + '.corp-sheet.cx .cx-hero{position:relative;overflow:hidden;border-radius:24px;padding:28px 30px 26px;color:#fff;background:linear-gradient(135deg,#003832 0%,#004D45 44%,#00655C 74%,#019882 100%);box-shadow:0 26px 48px -32px rgba(0,77,69,.85)}'
-    + '.corp-sheet.cx .cx-hero::before{content:"";position:absolute;right:-140px;top:-160px;width:440px;height:440px;border-radius:50%;background:radial-gradient(circle,rgba(232,200,112,.24),rgba(232,200,112,0) 66%);pointer-events:none}'
-    + '.corp-sheet.cx .cx-hero::after{content:"";position:absolute;left:-90px;bottom:-190px;width:400px;height:400px;border-radius:50%;background:radial-gradient(circle,rgba(1,152,130,.42),rgba(1,152,130,0) 68%);pointer-events:none}'
-    + '.corp-sheet.cx .cx-hero>*{position:relative;z-index:1}'
-    + '.corp-sheet.cx .cx-hero-bar{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:16px}'
-    + '.corp-sheet.cx .cx-eyebrow{font-size:11px;font-weight:800;letter-spacing:.16em;color:rgba(226,246,242,.82)}'
-    + '.corp-sheet.cx .cx-demo{display:inline-flex;align-items:center;font-size:10.5px;font-weight:800;letter-spacing:.04em;color:#F4DB96;background:rgba(232,200,112,.14);border:1px solid rgba(232,200,112,.5);border-radius:999px;padding:3px 10px;white-space:nowrap}'
-    + '.corp-sheet.cx .cx-cat{display:inline-flex;align-items:center;gap:4px;margin-left:auto;padding:4px 11px;border-radius:999px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);color:#EAFBF8;font-size:11px;font-weight:800;white-space:nowrap}'
-    + '.corp-sheet.cx .cx-hero-id{display:flex;align-items:center;gap:14px}'
-    + '.corp-sheet.cx .cx-hero-mark{flex:none;width:58px;height:58px;border-radius:18px;display:grid;place-items:center;font-size:29px;line-height:1;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2)}'
-    + '.corp-sheet.cx .cx-hero-tx{min-width:0}'
-    + '.corp-sheet.cx .cx-h1{margin:0;font-size:clamp(22px,2.7vw,36px);font-weight:800;letter-spacing:-.04em;line-height:1.2;color:#fff;word-break:keep-all}'
-    + '.corp-sheet.cx .cx-h1 em{font-style:normal;color:#8FE9D8;font-weight:800}'
-    + '.corp-sheet.cx .cx-code{margin:7px 0 0;font-size:12.5px;font-weight:700;color:rgba(226,246,242,.82)}'
-    + '.corp-sheet.cx .cx-code code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px;font-weight:800;color:#0B4A44;background:#EAFBF8;border-radius:6px;padding:2px 7px;margin-left:2px}'
-    + '.corp-sheet.cx .cx-pos{margin:16px 0 0;font-size:15.5px;font-weight:700;line-height:1.55;color:rgba(236,251,248,.95);letter-spacing:-.02em;word-break:keep-all}'
-    + '.corp-sheet.cx .cx-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:20px 0 0}'
-    + '.corp-sheet.cx .cx-stat{display:flex;flex-direction:column;gap:2px;min-width:0;padding:14px 16px;border-radius:18px;background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.2);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}'
-    + '.corp-sheet.cx .cx-stat b{font-size:24px;font-weight:800;letter-spacing:-.03em;line-height:1.15;color:#fff;font-variant-numeric:tabular-nums}'
-    + '.corp-sheet.cx .cx-stat span{font-size:11.5px;font-weight:700;color:rgba(226,246,242,.86);letter-spacing:-.01em}'
-    + '.corp-sheet.cx .cx-hero-cta{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}'
-    + '.corp-sheet.cx .cx-cta{min-height:44px;padding:0 18px;border-radius:999px;border:0;background:#fff;color:#004D45;font:inherit;font-family:inherit;font-size:13.5px;font-weight:800;letter-spacing:-.01em;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:6px}'
-    + '.corp-sheet.cx .cx-cta:hover,.corp-sheet.cx .cx-cta:focus-visible{background:#E8F7F3;outline:none}'
-    + '.corp-sheet.cx .cx-cta.ghost{background:rgba(255,255,255,.08);border:1.5px solid rgba(255,255,255,.42);color:#fff}'
-    + '.corp-sheet.cx .cx-cta.ghost:hover{background:rgba(255,255,255,.16)}'
-    + '.corp-sheet.cx .cx-tabs{position:sticky;top:56px;z-index:5;display:flex;gap:6px;margin:14px -4px 0;padding:8px 4px;background:rgba(243,248,247,.975);border-bottom:1px solid rgba(0,77,69,.05);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}'
+    /* ── HERO: 비대칭 2단 분할 (좌: 브랜드·헤드라인 / 우: 바로가기 카드) ── */
+    + '.corp-sheet.cx .cx-hero{position:relative;display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:24px;align-items:stretch;overflow:hidden;border-radius:26px;padding:30px 30px 28px;background:linear-gradient(118deg,#FFFFFF 0%,#FFFFFF 56%,#F1F6FD 100%);border:1px solid var(--cx-line);box-shadow:0 26px 50px -38px rgba(30,90,168,.55)}'
+    + '.corp-sheet.cx .cx-hero::before{content:"";position:absolute;left:0;top:0;right:0;height:5px;background:linear-gradient(90deg,#1E5AA8 0%,#2E72C4 46%,#019882 78%,#C9A227 100%);pointer-events:none}'
+    + '.corp-sheet.cx .cx-hero::after{content:"";position:absolute;right:-120px;top:-140px;width:380px;height:380px;border-radius:50%;background:radial-gradient(circle,rgba(30,90,168,.10),rgba(30,90,168,0) 68%);pointer-events:none}'
+    + '.corp-sheet.cx .cx-hero-l{position:relative;z-index:1;min-width:0;display:flex;flex-direction:column}'
+    + '.corp-sheet.cx .cx-hero-top{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:0 0 14px}'
+    + '.corp-sheet.cx .cx-hx-badge{display:inline-flex;align-items:center;gap:4px;padding:5px 11px 5px 9px;border-radius:999px;border:1px solid var(--cx-sky-line);background:#fff;font-size:11.5px;font-weight:800;letter-spacing:.02em;color:var(--cx-ink);white-space:nowrap;box-shadow:0 6px 14px -12px rgba(30,90,168,.55)}'
+    + '.corp-sheet.cx .cx-hx-badge .cx-hx-s{color:var(--cx-sky);font-size:13px;font-weight:800}'
+    + '.corp-sheet.cx .cx-hx-badge .cx-hx-h{color:var(--cx-heart);font-size:12px;line-height:1}'
+    + '.corp-sheet.cx .cx-hx-badge .cx-hx-l{color:var(--cx-land);font-size:13px;font-weight:800}'
+    + '.corp-sheet.cx .cx-hx-badge .cx-hx-dot{color:#9FB4CE;font-weight:700}'
+    + '.corp-sheet.cx .cx-hx-badge .cx-hx-bar{width:1px;height:12px;background:var(--cx-sky-line);margin:0 4px 0 5px}'
+    + '.corp-sheet.cx .cx-hx-badge .cx-hx-tx{color:var(--cx-ink);font-size:11.5px;letter-spacing:-.01em}'
+    + '.corp-sheet.cx .cx-eyebrow{font-size:10.5px;font-weight:800;letter-spacing:.16em;color:#6E88A8}'
+    + '.corp-sheet.cx .cx-demo{display:inline-flex;align-items:center;font-size:10.5px;font-weight:800;letter-spacing:.03em;color:#8A6A12;background:var(--cx-gold-soft);border:1px solid #EAD9A8;border-radius:999px;padding:3px 9px;white-space:nowrap}'
+    + '.corp-sheet.cx .cx-cat{display:inline-flex;align-items:center;gap:4px;margin-left:auto;padding:4px 10px;border-radius:999px;background:var(--cx-teal-soft);border:1px solid #C7E8E0;color:#0B5A52;font-size:11px;font-weight:800;white-space:nowrap}'
+    + '.corp-sheet.cx .cx-company{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin:0 0 12px;font-size:12.5px;color:var(--cx-mut);font-weight:700}'
+    + '.corp-sheet.cx .cx-co-ic{flex:none;width:30px;height:30px;border-radius:10px;display:grid;place-items:center;font-size:16px;line-height:1;background:var(--cx-sky-soft);border:1px solid var(--cx-sky-line)}'
+    + '.corp-sheet.cx .cx-company b{font-size:14px;font-weight:800;letter-spacing:-.02em;color:var(--cx-ink)}'
+    + '.corp-sheet.cx .cx-co-sub{font-size:12px;font-weight:800;color:var(--cx-land)}'
+    + '.corp-sheet.cx .cx-co-sep{color:#A9B9CC}'
+    + '.corp-sheet.cx .cx-code{margin:0 0 0 6px;font-size:11.5px;font-weight:700;color:var(--cx-mut)}'
+    + '.corp-sheet.cx .cx-code code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:11.5px;font-weight:800;color:var(--cx-sky-deep);background:var(--cx-sky-soft);border:1px solid var(--cx-sky-line);border-radius:6px;padding:2px 7px;margin-left:3px}'
+    + '.corp-sheet.cx .cx-headline{margin:0;font-size:clamp(24px,2.9vw,40px);font-weight:800;letter-spacing:-.045em;line-height:1.2;color:var(--cx-ink);word-break:keep-all}'
+    + '.corp-sheet.cx .cx-headline em{font-style:normal;color:var(--cx-sky)}'
+    + '.corp-sheet.cx .cx-sub{margin:12px 0 0;font-size:15px;font-weight:600;line-height:1.6;letter-spacing:-.02em;color:#40536B;word-break:keep-all;max-width:46ch}'
+    + '.corp-sheet.cx .cx-hxline{display:inline-flex;align-items:center;gap:6px;margin:12px 0 0;font-size:12.5px;font-weight:800;letter-spacing:-.01em;color:var(--cx-land)}'
+    + '.corp-sheet.cx .cx-heart{display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;background:#FDECEC;color:var(--cx-heart);font-size:10px;line-height:1}'
+    + '.corp-sheet.cx .cx-proof{display:inline-flex;flex-wrap:wrap;align-items:center;gap:0;align-self:flex-start;list-style:none;margin:14px 0 0;padding:7px 6px;border-radius:999px;background:#fff;border:1px solid var(--cx-sky-line);box-shadow:0 10px 22px -20px rgba(30,90,168,.6)}'
+    + '.corp-sheet.cx .cx-proof li{display:inline-flex;align-items:baseline;gap:3px;padding:0 11px;font-size:12px;font-weight:700;color:#40536B;white-space:nowrap;line-height:1.4}'
+    + '.corp-sheet.cx .cx-proof li+li{border-left:1px solid var(--cx-sky-line)}'
+    + '.corp-sheet.cx .cx-proof li b{font-size:13px;font-weight:800;color:var(--cx-sky);font-variant-numeric:tabular-nums}'
+    + '.corp-sheet.cx .cx-hero-cta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0}'
+    + '.corp-sheet.cx .cx-cta{min-height:46px;padding:0 20px;border-radius:12px;border:0;background:linear-gradient(135deg,#1E5AA8,#154785);color:#fff;font:inherit;font-family:inherit;font-size:14px;font-weight:800;letter-spacing:-.01em;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:6px;box-shadow:0 12px 22px -14px rgba(30,90,168,.75)}'
+    + '.corp-sheet.cx .cx-cta:hover,.corp-sheet.cx .cx-cta:focus-visible{background:linear-gradient(135deg,#2468BE,#1A55A0);outline:none}'
+    + '.corp-sheet.cx .cx-cta.ghost{background:#fff;border:1.5px solid var(--cx-sky);color:var(--cx-sky);box-shadow:none}'
+    + '.corp-sheet.cx .cx-cta.ghost:hover{background:var(--cx-sky-soft)}'
+    /* ── 우측: 흰색 바로가기 카드 (6타일) ── */
+    + '.corp-sheet.cx .cx-quick{position:relative;z-index:1;display:flex;flex-direction:column;min-width:0;padding:18px 18px 16px;border-radius:22px;background:#fff;border:1px solid var(--cx-line);box-shadow:0 24px 44px -30px rgba(30,90,168,.55)}'
+    + '.corp-sheet.cx .cx-quick-h{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin:0 2px 12px}'
+    + '.corp-sheet.cx .cx-quick-h b{font-size:15.5px;font-weight:800;letter-spacing:-.03em;color:var(--cx-ink)}'
+    + '.corp-sheet.cx .cx-quick-h span{font-size:9.5px;font-weight:800;letter-spacing:.16em;color:#7C95B5}'
+    + '.corp-sheet.cx .cx-quick-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;flex:1 1 auto}'
+    + '.corp-sheet.cx .cx-q{display:flex;align-items:center;gap:9px;width:100%;min-width:0;min-height:56px;padding:9px 10px;border-radius:15px;border:1px solid var(--cx-line);background:#FBFDFF;color:inherit;font:inherit;font-family:inherit;text-align:left;cursor:pointer;transition:border-color .15s,background .15s,transform .15s}'
+    + '.corp-sheet.cx .cx-q:hover,.corp-sheet.cx .cx-q:focus-visible{border-color:var(--cx-sky);background:var(--cx-sky-soft);outline:none;transform:translateY(-1px)}'
+    + '.corp-sheet.cx .cx-q:active{transform:scale(.98)}'
+    + '.corp-sheet.cx .cx-q-ic{flex:0 0 34px;width:34px;height:34px;border-radius:11px;display:grid;place-items:center;font-size:17px;line-height:1;background:#fff;border:1px solid var(--cx-sky-line)}'
+    + '.corp-sheet.cx .cx-q-tx{min-width:0;font-size:12.5px;font-weight:800;letter-spacing:-.02em;color:var(--cx-ink);line-height:1.25;word-break:keep-all}'
+    + '.corp-sheet.cx .cx-q-go{margin-left:auto;flex:none;color:var(--cx-sky);font-size:15px;font-weight:800;line-height:1}'
+    /* ── 섹션 내비: 좌측 보더 + 밑줄 스카이 스텝퍼 ── */
+    + '.corp-sheet.cx .cx-tabs{position:sticky;top:56px;z-index:5;display:flex;gap:0;margin:14px -6px 0;padding:0 6px;background:rgba(244,248,252,.97);border-bottom:1.5px solid var(--cx-sky-line);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}'
     + '.corp-sheet.cx .cx-tabs::-webkit-scrollbar{display:none}'
-    + '.corp-sheet.cx .cx-tab{flex:0 0 auto;min-height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--cx-line);background:#fff;color:#28504B;font:inherit;font-family:inherit;font-size:13px;font-weight:800;letter-spacing:-.01em;white-space:nowrap;cursor:pointer;transition:background .15s,color .15s,border-color .15s}'
-    + '.corp-sheet.cx .cx-tab:hover,.corp-sheet.cx .cx-tab:focus-visible{border-color:#019882;outline:none}'
-    + '.corp-sheet.cx .cx-tab.on{background:#004D45;border-color:#004D45;color:#fff}'
-    + '.corp-sheet.cx .cx-flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:10px 0 0}'
-    + '.corp-sheet.cx .cx-step{padding:18px 18px 14px;border-radius:20px;border:1px solid var(--cx-line);background:linear-gradient(180deg,#FBFEFD,#FFFFFF)}'
-    + '.corp-sheet.cx .cx-step-k{display:block;font-size:10.5px;font-weight:800;letter-spacing:.12em;color:var(--cx-teal)}'
-    + '.corp-sheet.cx .cx-step b{display:block;margin:5px 0 8px;font-size:16px;font-weight:800;letter-spacing:-.03em;color:#004D45;line-height:1.3}'
+    + '.corp-sheet.cx .cx-tab{flex:0 0 auto;display:inline-flex;align-items:center;gap:6px;min-height:46px;padding:0 14px;margin:0 0 -1.5px;border:0;border-left:2.5px solid transparent;border-bottom:3px solid transparent;background:transparent;color:#4A5D76;font:inherit;font-family:inherit;font-size:13px;font-weight:800;letter-spacing:-.01em;white-space:nowrap;cursor:pointer;transition:color .15s,border-color .15s,background .15s}'
+    + '.corp-sheet.cx .cx-tab:hover,.corp-sheet.cx .cx-tab:focus-visible{color:var(--cx-sky);background:rgba(30,90,168,.05);outline:none}'
+    + '.corp-sheet.cx .cx-tab-n{font-size:11px;font-weight:800;letter-spacing:.05em;color:#8FA9CA;font-variant-numeric:tabular-nums}'
+    + '.corp-sheet.cx .cx-tab.on{color:var(--cx-sky);border-left-color:var(--cx-sky);border-bottom-color:var(--cx-sky);background:linear-gradient(180deg,rgba(30,90,168,.06),rgba(30,90,168,0))}'
+    + '.corp-sheet.cx .cx-tab.on .cx-tab-n{color:var(--cx-sky)}'
+    /* ── Pre / On / Post 3단계 — 스카이 타임라인 ── */
+    + '.corp-sheet.cx .cx-flow{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:16px 0 0}'
+    + '.corp-sheet.cx .cx-flow::before{content:"";position:absolute;left:26px;right:26px;top:20px;height:2px;border-radius:2px;background:linear-gradient(90deg,#1E5AA8,#5E95D8 55%,#019882);opacity:.38;pointer-events:none}'
+    + '.corp-sheet.cx .cx-step{position:relative;min-width:0;padding:44px 16px 14px;border-radius:18px;border:1px solid var(--cx-line);background:#fff;box-shadow:0 14px 30px -28px rgba(30,90,168,.45)}'
+    + '.corp-sheet.cx .cx-step-n{position:absolute;left:16px;top:8px;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:var(--cx-sky);color:#fff;font-size:12px;font-weight:800;box-shadow:0 0 0 4px #fff;font-variant-numeric:tabular-nums}'
+    + '.corp-sheet.cx .cx-step-k{display:block;font-size:10.5px;font-weight:800;letter-spacing:.13em;color:var(--cx-sky)}'
+    + '.corp-sheet.cx .cx-step b{display:block;margin:4px 0 8px;font-size:16px;font-weight:800;letter-spacing:-.03em;color:var(--cx-land);line-height:1.3}'
     + '.corp-sheet.cx .cx-step ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:5px}'
-    + '.corp-sheet.cx .cx-step li{position:relative;padding-left:16px;font-size:12px;line-height:1.5;color:#455F5C;font-weight:600;word-break:keep-all}'
+    + '.corp-sheet.cx .cx-step li{position:relative;padding-left:14px;font-size:12px;line-height:1.5;color:#45596F;font-weight:600;word-break:keep-all}'
     + '.corp-sheet.cx .cx-step li::before{content:"";position:absolute;left:2px;top:7px;width:5px;height:5px;border-radius:50%;background:var(--cx-teal)}'
-    + '.corp-sheet.cx .cx-sec{margin:14px 0 0;padding:24px 26px 22px;border-radius:24px;border:1px solid var(--cx-line);background:#fff;box-shadow:0 18px 36px -30px rgba(0,77,69,.35);scroll-margin-top:122px}'
+    /* ── 섹션 공통 ── */
+    + '.corp-sheet.cx .cx-sec{margin:14px 0 0;padding:24px 26px 22px;border-radius:24px;border:1px solid var(--cx-line);background:#fff;box-shadow:0 18px 36px -32px rgba(30,90,168,.4);scroll-margin-top:118px}'
     + '.corp-sheet.cx .cx-sec-h{display:flex;gap:12px;align-items:flex-start;margin:0 0 16px}'
-    + '.corp-sheet.cx .cx-sec-n{flex:none;width:36px;height:36px;border-radius:12px;background:#E7F4F1;color:#004D45;font-size:12px;font-weight:800;display:grid;place-items:center;letter-spacing:.02em}'
-    + '.corp-sheet.cx .cx-sec-h h3{margin:0;font-size:21px;font-weight:800;letter-spacing:-.035em;color:#0B2228;line-height:1.25}'
+    + '.corp-sheet.cx .cx-sec-n{flex:none;width:38px;height:38px;border-radius:12px;background:var(--cx-sky);color:#fff;font-size:12.5px;font-weight:800;display:grid;place-items:center;letter-spacing:.02em;box-shadow:0 10px 18px -12px rgba(30,90,168,.8)}'
+    + '.corp-sheet.cx .cx-sec-h h3{margin:0;font-size:21px;font-weight:800;letter-spacing:-.035em;color:var(--cx-land);line-height:1.25}'
     + '.corp-sheet.cx .cx-sec-h p{margin:4px 0 0;font-size:12.5px;line-height:1.55;color:var(--cx-mut);font-weight:600;word-break:keep-all}'
-    + '.corp-sheet.cx .cx-sub-h{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap;margin:18px 0 8px;font-size:13px;font-weight:800;color:#0B2228;letter-spacing:-.02em}'
+    + '.corp-sheet.cx .cx-sub-h{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap;margin:18px 0 8px;font-size:13px;font-weight:800;color:var(--cx-ink);letter-spacing:-.02em}'
     + '.corp-sheet.cx .cx-sub-h small{font-size:11px;font-weight:600;color:var(--cx-mut)}'
     + '.corp-sheet.cx .cs-grid.cx-tools{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}'
-    + '.corp-sheet.cx .cs-tile{min-height:64px}'
-    + '.corp-sheet.cx .cx-card{margin:12px 0 0;padding:16px 18px;border-radius:20px;border:1px solid var(--cx-line);background:var(--cx-soft)}'
+    + '.corp-sheet.cx .cs-tile{min-height:64px;border:1px solid var(--cx-line);border-radius:15px;background:#fff;box-shadow:0 10px 20px -18px rgba(30,90,168,.5)}'
+    + '.corp-sheet.cx .cs-tile:hover,.corp-sheet.cx .cs-tile:focus-visible{border-color:var(--cx-sky);box-shadow:0 14px 24px -18px rgba(30,90,168,.6)}'
+    + '.corp-sheet.cx .cs-tile .cs-ic{background:var(--cx-sky-soft)}'
+    + '.corp-sheet.cx .cs-tile .cs-tx b{color:var(--cx-ink)}'
+    + '.corp-sheet.cx .cs-tile .cs-tx small{color:var(--cx-mut)}'
+    + '.corp-sheet.cx .cs-tile .cs-go{color:var(--cx-sky)}'
+    + '.corp-sheet.cx .cs-tile.golf{border-color:#C7E8E0;background:linear-gradient(180deg,#F7FCFA,#EFF8F5)}'
+    + '.corp-sheet.cx .cs-tile.golf .cs-ic{background:var(--cx-teal-soft)}'
+    + '.corp-sheet.cx .cs-tile.golf .cs-go{color:var(--cx-land)}'
+    + '.corp-sheet.cx .cs-tile.sos{border-color:#F4CFCF;background:linear-gradient(180deg,#FFF8F8,#FDEFEF)}'
+    + '.corp-sheet.cx .cs-tile.sos .cs-ic{background:#FBE3E3}'
+    + '.corp-sheet.cx .cs-tile.sos .cs-go{color:var(--cx-heart)}'
+    + '.corp-sheet.cx .cs-tile.cs-rec{border-color:#D5E3F5;background:linear-gradient(180deg,#F8FBFF,#EEF4FD)}'
+    + '.corp-sheet.cx .cs-tile.cs-rec .cs-ic{background:var(--cx-sky-soft)}'
+    + '.corp-sheet.cx .cs-tile.cs-rec .cs-go{color:var(--cx-sky)}'
+    + '.corp-sheet.cx .cx-card{margin:12px 0 0;padding:16px 18px;border-radius:20px;border:1px solid var(--cx-line);background:var(--cx-mist);scroll-margin-top:118px}'
     + '.corp-sheet.cx .cx-card-h{display:flex;gap:10px;align-items:flex-start}'
-    + '.corp-sheet.cx .cx-card-ic{flex:none;width:38px;height:38px;border-radius:12px;background:#fff;border:1px solid var(--cx-line);display:grid;place-items:center;font-size:19px;line-height:1}'
-    + '.corp-sheet.cx .cx-card-h b{display:block;font-size:14.5px;font-weight:800;letter-spacing:-.03em;color:#0B2228;line-height:1.3}'
+    + '.corp-sheet.cx .cx-card-ic{flex:none;width:38px;height:38px;border-radius:12px;background:#fff;border:1px solid var(--cx-sky-line);display:grid;place-items:center;font-size:19px;line-height:1}'
+    + '.corp-sheet.cx .cx-card-h b{display:block;font-size:14.5px;font-weight:800;letter-spacing:-.03em;color:var(--cx-ink);line-height:1.3}'
     + '.corp-sheet.cx .cx-card-h small{display:block;margin-top:3px;font-size:11.5px;line-height:1.5;color:var(--cx-mut);font-weight:700;word-break:keep-all}'
-    + '.corp-sheet.cx .cx-note{margin:8px 0 0;font-size:11.5px;line-height:1.55;color:#677D7A;font-weight:600;word-break:keep-all}'
-    + '.corp-sheet.cx .cx-check{display:inline-flex;align-items:center;gap:7px;margin:12px 0 0;font-size:12.5px;font-weight:800;color:#1E4A44;cursor:pointer}'
-    + '.corp-sheet.cx .cx-check input{width:18px;height:18px;accent-color:#019882;margin:0}'
+    + '.corp-sheet.cx .cx-note{margin:8px 0 0;font-size:11.5px;line-height:1.55;color:#67788C;font-weight:600;word-break:keep-all}'
+    + '.corp-sheet.cx .cx-check{display:inline-flex;align-items:center;gap:7px;margin:12px 0 0;font-size:12.5px;font-weight:800;color:var(--cx-ink);cursor:pointer}'
+    + '.corp-sheet.cx .cx-check input{width:18px;height:18px;accent-color:var(--cx-sky);margin:0}'
     + '.corp-sheet.cx .cx-gf-row{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr) auto;gap:8px;align-items:end;margin:10px 0 0}'
-    + '.corp-sheet.cx .cx-gf-row label{display:flex;flex-direction:column;gap:4px;min-width:0;font-size:11px;font-weight:800;color:#45605f}'
-    + '.corp-sheet.cx .cx-gf-row input{width:100%;height:44px;padding:0 11px;border:1.5px solid var(--cx-line);border-radius:12px;background:#fff;font:inherit;font-size:14px;color:#0D2E2C}'
-    + '.corp-sheet.cx .cx-gf-row input:focus{outline:none;border-color:#019882;box-shadow:0 0 0 3px rgba(1,152,130,.14)}'
-    + '.corp-sheet.cx .cx-arrow{align-self:end;padding:0 2px 12px;color:#019882;font-weight:800;font-size:16px}'
+    + '.corp-sheet.cx .cx-gf-row label{display:flex;flex-direction:column;gap:4px;min-width:0;font-size:11px;font-weight:800;color:#4A5F78}'
+    + '.corp-sheet.cx .cx-gf-row input{width:100%;height:44px;padding:0 11px;border:1.5px solid var(--cx-line);border-radius:12px;background:#fff;font:inherit;font-size:14px;color:var(--cx-ink)}'
+    + '.corp-sheet.cx .cx-gf-row input:focus{outline:none;border-color:var(--cx-sky);box-shadow:0 0 0 3px rgba(30,90,168,.14)}'
+    + '.corp-sheet.cx .cx-arrow{align-self:end;padding:0 2px 12px;color:var(--cx-sky);font-weight:800;font-size:16px}'
     + '.corp-sheet.cx .cx-chips{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 0}'
-    + '.corp-sheet.cx .cx-chip{display:inline-flex;align-items:center;min-height:36px;padding:0 13px;border-radius:999px;border:1px solid var(--cx-line);background:#fff;color:#1E4A44;font:inherit;font-family:inherit;font-size:12px;font-weight:800;text-decoration:none;cursor:pointer;white-space:nowrap}'
-    + '.corp-sheet.cx .cx-chip:hover,.corp-sheet.cx .cx-chip:focus-visible{border-color:#019882;background:#EAF7F4;outline:none}'
-    + '.corp-sheet.cx .cx-btn{display:inline-flex;align-items:center;justify-content:center;gap:5px;min-height:44px;padding:0 16px;border-radius:12px;border:0;background:#004D45;color:#fff;font:inherit;font-family:inherit;font-size:13px;font-weight:800;letter-spacing:-.01em;cursor:pointer;text-decoration:none;white-space:nowrap}'
-    + '.corp-sheet.cx .cx-btn:hover,.corp-sheet.cx .cx-btn:focus-visible{background:#006A5F;outline:none}'
-    + '.corp-sheet.cx .cx-btn.gold{background:linear-gradient(135deg,#C79A2E,#A97813);box-shadow:0 10px 20px -14px rgba(120,86,10,.8)}'
-    + '.corp-sheet.cx .cx-btn.ghost{background:#fff;border:1.5px solid #004D45;color:#004D45}'
-    + '.corp-sheet.cx .cx-btn.ghost:hover{background:#EAF7F4}'
+    + '.corp-sheet.cx .cx-chip{display:inline-flex;align-items:center;min-height:36px;padding:0 13px;border-radius:999px;border:1px solid var(--cx-sky-line);background:#fff;color:var(--cx-land);font:inherit;font-family:inherit;font-size:12px;font-weight:800;text-decoration:none;cursor:pointer;white-space:nowrap}'
+    + '.corp-sheet.cx .cx-chip:hover,.corp-sheet.cx .cx-chip:focus-visible{border-color:var(--cx-sky);background:var(--cx-sky-soft);color:var(--cx-sky-deep);outline:none}'
+    + '.corp-sheet.cx .cx-btn{display:inline-flex;align-items:center;justify-content:center;gap:5px;min-height:44px;padding:0 16px;border-radius:12px;border:0;background:linear-gradient(135deg,#1E5AA8,#154785);color:#fff;font:inherit;font-family:inherit;font-size:13px;font-weight:800;letter-spacing:-.01em;cursor:pointer;text-decoration:none;white-space:nowrap}'
+    + '.corp-sheet.cx .cx-btn:hover,.corp-sheet.cx .cx-btn:focus-visible{background:linear-gradient(135deg,#2468BE,#1A55A0);outline:none}'
+    + '.corp-sheet.cx .cx-btn.gold{background:linear-gradient(135deg,#D6B243,#B08C1D);color:#2B2200;box-shadow:0 10px 20px -14px rgba(150,120,30,.8)}'
+    + '.corp-sheet.cx .cx-btn.ghost{background:#fff;border:1.5px solid var(--cx-sky);color:var(--cx-sky)}'
+    + '.corp-sheet.cx .cx-btn.ghost:hover{background:var(--cx-sky-soft)}'
     + '.corp-sheet.cx .cx-2col{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}'
     + '.corp-sheet.cx .cx-2col .cx-card{margin:0}'
-    + '.corp-sheet.cx .cx-pol-wrap{margin:16px 0 0;padding:14px 16px;border-radius:18px;border:1px solid var(--cx-line);background:var(--cx-soft)}'
+    + '.corp-sheet.cx .cx-pol-wrap{margin:16px 0 0;padding:14px 16px;border-radius:18px;border:1px solid var(--cx-sky-line);background:var(--cx-mist)}'
     + '.corp-sheet.cx .cx-pol-wrap .cx-sub-h{margin:0 0 8px}'
     + '.corp-sheet.cx .cx-pol-wrap .cs-pol span{background:#fff}'
-    + '.corp-sheet.cx #corpEmpSummary{margin-top:10px}'
-    + '.corp-sheet.cx .cs-mice{background:linear-gradient(120deg,#0C3F5F 0%,#0B5C63 52%,#019882 100%);border-color:transparent;box-shadow:0 20px 36px -26px rgba(6,60,62,.85)}'
-    + '.corp-sheet.cx .cs-mice .cs-mice-ic{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.2)}'
+    + '.corp-sheet.cx #corpEmpSummary{margin-top:10px;scroll-margin-top:118px}'
+    /* ── MICE · 바우처(샴페인 골드 배지) ── */
+    + '.corp-sheet.cx .cs-mice{background:linear-gradient(120deg,#154785 0%,#1E5AA8 58%,#2B73C9 100%);border-color:transparent;box-shadow:0 20px 36px -26px rgba(21,71,133,.85)}'
+    + '.corp-sheet.cx .cs-mice:hover,.corp-sheet.cx .cs-mice:focus-visible{border-color:transparent;box-shadow:0 24px 40px -24px rgba(21,71,133,.9)}'
+    + '.corp-sheet.cx .cs-mice .cs-mice-ic{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.24)}'
     + '.corp-sheet.cx .cs-mice .cs-mice-tx b{color:#fff}'
-    + '.corp-sheet.cx .cs-mice .cs-mice-tx small{color:rgba(226,246,242,.88)}'
-    + '.corp-sheet.cx .cs-mice .cs-mice-go{color:#004D45;background:#fff}'
+    + '.corp-sheet.cx .cs-mice .cs-mice-tx small{color:rgba(233,241,251,.92)}'
+    + '.corp-sheet.cx .cs-mice .cs-mice-go{color:var(--cx-sky);background:#fff}'
     + '.corp-sheet.cx .cx-3pill{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 0}'
-    + '.corp-sheet.cx .cx-3pill span{font-size:11px;font-weight:800;color:#004D45;background:#EAF6F3;border:1px solid #D3EBE6;border-radius:999px;padding:5px 11px;white-space:nowrap}'
-    + '.corp-sheet.cx .cx-voucher{margin:12px 0 0;padding:20px 22px 18px;border-radius:22px;border:1.5px solid #EAD9A8;background:linear-gradient(140deg,#FFFDF6 0%,#FFF8E6 55%,#F4FBF8 100%);box-shadow:0 20px 40px -32px rgba(140,104,20,.55)}'
+    + '.corp-sheet.cx .cx-3pill span{font-size:11px;font-weight:800;color:var(--cx-sky-deep);background:var(--cx-sky-soft);border:1px solid var(--cx-sky-line);border-radius:999px;padding:5px 11px;white-space:nowrap}'
+    + '.corp-sheet.cx .cx-voucher{margin:12px 0 0;padding:20px 22px 18px;border-radius:22px;border:1.5px solid #EAD9A8;background:linear-gradient(140deg,#FFFDF6 0%,#FFF8E6 55%,#F4F8FC 100%);box-shadow:0 20px 40px -32px rgba(150,120,30,.5);scroll-margin-top:118px}'
     + '.corp-sheet.cx .cx-voucher-top{display:flex;align-items:center;justify-content:space-between;gap:8px}'
-    + '.corp-sheet.cx .cx-voucher-kick{font-size:10px;font-weight:800;letter-spacing:.16em;color:#8A6414}'
-    + '.corp-sheet.cx .cx-voucher-tag{font-size:10.5px;font-weight:800;color:#8A6414;background:#FBF0D2;border:1px solid #F0E0B4;border-radius:999px;padding:3px 9px;white-space:nowrap}'
-    + '.corp-sheet.cx .cx-voucher h4{margin:8px 0 4px;font-size:19px;font-weight:800;letter-spacing:-.035em;color:#2B3A22;line-height:1.3}'
+    + '.corp-sheet.cx .cx-voucher-kick{font-size:10px;font-weight:800;letter-spacing:.16em;color:#8A6A12}'
+    + '.corp-sheet.cx .cx-voucher-tag{font-size:10.5px;font-weight:800;color:#8A6A12;background:var(--cx-gold-soft);border:1px solid #EAD9A8;border-radius:999px;padding:3px 9px;white-space:nowrap}'
+    + '.corp-sheet.cx .cx-voucher h4{margin:8px 0 4px;font-size:19px;font-weight:800;letter-spacing:-.035em;color:var(--cx-ink);line-height:1.3}'
     + '.corp-sheet.cx .cx-voucher-sub{margin:0;font-size:12.5px;font-weight:800;color:#6A5720;line-height:1.5;word-break:keep-all}'
     + '.corp-sheet.cx .cx-voucher-list{list-style:none;margin:12px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 14px}'
-    + '.corp-sheet.cx .cx-voucher-list li{position:relative;padding-left:18px;font-size:12px;line-height:1.5;font-weight:700;color:#3A4433;word-break:keep-all}'
-    + '.corp-sheet.cx .cx-voucher-list li::before{content:"✓";position:absolute;left:0;top:0;font-size:11px;font-weight:800;color:#B8860B}'
+    + '.corp-sheet.cx .cx-voucher-list li{position:relative;padding-left:18px;font-size:12px;line-height:1.5;font-weight:700;color:#3B4552;word-break:keep-all}'
+    + '.corp-sheet.cx .cx-voucher-list li::before{content:"✓";position:absolute;left:0;top:0;font-size:11px;font-weight:800;color:var(--cx-gold)}'
     + '.corp-sheet.cx .cx-voucher-acts{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:14px 0 0}'
     + '.corp-sheet.cx .cx-voucher-acts .cx-note{margin:0}'
     + '.corp-sheet.cx .cx-live-act{margin:12px 0 0}'
     + '.corp-sheet.cx .cx-sos-tile{margin:0}'
-    + '.corp-sheet.cx .cx-cmp{margin:14px 0 0;padding:24px 26px 20px;border-radius:24px;border:1px solid var(--cx-line);background:#fff;box-shadow:0 18px 36px -30px rgba(0,77,69,.35)}'
+    /* ── 비교표 · 24H 밴드 · 관리 · 푸터 ── */
+    + '.corp-sheet.cx .cx-cmp{margin:14px 0 0;padding:24px 26px 20px;border-radius:24px;border:1px solid var(--cx-line);background:#fff;box-shadow:0 18px 36px -32px rgba(30,90,168,.4)}'
     + '.corp-sheet.cx .cx-cmp-h{margin:0 0 14px}'
-    + '.corp-sheet.cx .cx-eyebrow2{display:block;font-size:10.5px;font-weight:800;letter-spacing:.16em;color:var(--cx-teal)}'
-    + '.corp-sheet.cx .cx-cmp-h h3{margin:4px 0 0;font-size:21px;font-weight:800;letter-spacing:-.035em;color:#0B2228;line-height:1.25}'
+    + '.corp-sheet.cx .cx-eyebrow2{display:block;font-size:10.5px;font-weight:800;letter-spacing:.16em;color:var(--cx-sky)}'
+    + '.corp-sheet.cx .cx-cmp-h h3{margin:4px 0 0;font-size:21px;font-weight:800;letter-spacing:-.035em;color:var(--cx-land);line-height:1.25}'
     + '.corp-sheet.cx .cx-cmp-head,.corp-sheet.cx .cx-cmp-r{display:grid;grid-template-columns:1.05fr 1fr 1.25fr;gap:8px;align-items:center}'
-    + '.corp-sheet.cx .cx-cmp-head{padding:0 12px 8px;font-size:11px;font-weight:800;color:#6b7f7d}'
-    + '.corp-sheet.cx .cx-cmp-head span:last-child{color:#004D45}'
-    + '.corp-sheet.cx .cx-cmp-r{padding:11px 12px;border-top:1px solid #E6F1EE;font-size:12px;line-height:1.45;word-break:keep-all}'
-    + '.corp-sheet.cx .cx-cmp-k{font-weight:800;color:#0B2228}'
-    + '.corp-sheet.cx .cx-cmp-a{color:#7B8F8C;font-weight:600}'
-    + '.corp-sheet.cx .cx-cmp-b{font-weight:800;color:#004D45}'
-    + '.corp-sheet.cx .cx-cmp-b i{font-style:normal;color:#019882;margin-right:3px}'
-    + '.corp-sheet.cx .cx-band{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;margin:14px 0 0;padding:26px 30px;border-radius:24px;color:#fff;background:linear-gradient(120deg,#003B36 0%,#004D45 52%,#017A6E 100%);box-shadow:0 22px 42px -30px rgba(0,77,69,.9)}'
+    + '.corp-sheet.cx .cx-cmp-head{padding:0 12px 8px;font-size:11px;font-weight:800;color:#7B8CA2}'
+    + '.corp-sheet.cx .cx-cmp-head span:last-child{color:var(--cx-sky)}'
+    + '.corp-sheet.cx .cx-cmp-r{padding:11px 12px;border-top:1px solid #E6EEF8;font-size:12px;line-height:1.45;word-break:keep-all}'
+    + '.corp-sheet.cx .cx-cmp-k{font-weight:800;color:var(--cx-ink)}'
+    + '.corp-sheet.cx .cx-cmp-a{color:#8395AA;font-weight:600}'
+    + '.corp-sheet.cx .cx-cmp-b{font-weight:800;color:var(--cx-sky-deep)}'
+    + '.corp-sheet.cx .cx-cmp-b i{font-style:normal;color:var(--cx-teal);margin-right:3px}'
+    + '.corp-sheet.cx .cx-band{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;margin:14px 0 0;padding:26px 30px;border-radius:24px;color:#fff;background:linear-gradient(120deg,#154785 0%,#1E5AA8 55%,#2B73C9 100%);box-shadow:0 22px 42px -30px rgba(21,71,133,.9)}'
     + '.corp-sheet.cx .cx-band-l{min-width:0}'
-    + '.corp-sheet.cx .cx-band-k{display:block;font-size:10.5px;font-weight:800;letter-spacing:.16em;color:rgba(226,246,242,.75)}'
+    + '.corp-sheet.cx .cx-band-k{display:block;font-size:10.5px;font-weight:800;letter-spacing:.16em;color:rgba(225,236,250,.8)}'
     + '.corp-sheet.cx .cx-band-title{display:block;margin:6px 0 4px;font-size:19px;font-weight:800;letter-spacing:-.03em;line-height:1.3}'
     + '.corp-sheet.cx .cx-band-tel{display:inline-block;font-size:28px;font-weight:800;letter-spacing:-.02em;color:#fff;text-decoration:none;font-variant-numeric:tabular-nums}'
-    + '.corp-sheet.cx .cx-band-l p{margin:4px 0 0;font-size:12px;line-height:1.5;color:rgba(226,246,242,.85);font-weight:600;word-break:keep-all}'
+    + '.corp-sheet.cx .cx-band-l p{margin:4px 0 0;font-size:12px;line-height:1.5;color:rgba(225,236,250,.88);font-weight:600;word-break:keep-all}'
     + '.corp-sheet.cx .cx-band-r{display:flex;flex-wrap:wrap;gap:8px}'
-    + '.corp-sheet.cx .cx-band-btn{display:inline-flex;align-items:center;justify-content:center;gap:5px;min-height:46px;padding:0 18px;border-radius:999px;border:0;background:#fff;color:#004D45;font:inherit;font-family:inherit;font-size:13px;font-weight:800;text-decoration:none;cursor:pointer;white-space:nowrap}'
-    + '.corp-sheet.cx .cx-band-btn.ghost{background:rgba(255,255,255,.1);border:1.5px solid rgba(255,255,255,.42);color:#fff}'
-    + '.corp-sheet.cx .cx-foot{margin:16px 0 0;padding:6px 4px 0;background:transparent;border-top:0;font-size:11px;color:#607774}'
+    + '.corp-sheet.cx .cx-band-btn{display:inline-flex;align-items:center;justify-content:center;gap:5px;min-height:46px;padding:0 18px;border-radius:999px;border:0;background:#fff;color:var(--cx-sky-deep);font:inherit;font-family:inherit;font-size:13px;font-weight:800;text-decoration:none;cursor:pointer;white-space:nowrap}'
+    + '.corp-sheet.cx .cx-band-btn.ghost{background:rgba(255,255,255,.12);border:1.5px solid rgba(255,255,255,.45);color:#fff}'
+    + '.corp-sheet.cx .cs-admin{margin:14px 0 0;padding:12px 14px;border:1px dashed var(--cx-sky-line);border-radius:14px;background:#fff;font-size:11.5px;line-height:1.55;color:#4A5F78}'
+    + '.corp-sheet.cx .cs-admin code{font-family:ui-monospace,Menlo,Consolas,monospace;font-weight:800;color:var(--cx-sky-deep)}'
+    + '.corp-sheet.cx .cs-admin-acts{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin-top:6px}'
+    + '.corp-sheet.cx .cs-admin-acts button,.corp-sheet.cx .cs-admin-acts a{font:inherit;font-weight:800;color:var(--cx-sky);text-decoration:none;white-space:nowrap;background:none;border:0;padding:0;cursor:pointer}'
+    + '.corp-sheet.cx .cs-admin-acts button:hover,.corp-sheet.cx .cs-admin-acts a:hover{text-decoration:underline}'
+    + '.corp-sheet.cx .cx-foot{margin:16px 0 0;padding:6px 4px 0;background:transparent;border-top:0;font-size:11px;color:#61748A}'
     + '.corp-sheet.cx .cx-foot-links{display:flex;flex-wrap:wrap;gap:6px 16px;margin:0 0 10px}'
-    + '.corp-sheet.cx .cx-foot-links a{font-size:11.5px;font-weight:800;color:#375A56;text-decoration:none}'
+    + '.corp-sheet.cx .cx-foot-links a{font-size:11.5px;font-weight:800;color:var(--cx-land);text-decoration:none}'
     + '.corp-sheet.cx .cx-foot-links a:hover{text-decoration:underline}'
-    + '.corp-sheet.cx .cx-foot-biz{display:flex;flex-direction:column;gap:4px;font-size:11px;line-height:1.6;color:#607774;font-weight:600;word-break:keep-all}'
-    + '.corp-sheet.cx .cx-foot-biz span{font-weight:800;color:#375A56}'
-    + '.corp-sheet.cx .cx-foot-biz a{color:#375A56;font-weight:700;text-decoration:none}'
-    + '.corp-sheet.cx .cx-foot-note{margin:10px 0 0;font-size:11px;line-height:1.55;color:#6b7f7d;font-weight:600;word-break:keep-all}'
-    + '.corp-sheet.cx .cx-foot-copy{margin:8px 0 0;font-size:10.5px;font-weight:800;letter-spacing:.08em;color:#8aa09c}'
+    + '.corp-sheet.cx .cx-foot-biz{display:flex;flex-direction:column;gap:4px;font-size:11px;line-height:1.6;color:#61748A;font-weight:600;word-break:keep-all}'
+    + '.corp-sheet.cx .cx-foot-biz span{font-weight:800;color:var(--cx-land)}'
+    + '.corp-sheet.cx .cx-foot-biz a{color:var(--cx-land);font-weight:700;text-decoration:none}'
+    + '.corp-sheet.cx .cx-foot-note{margin:10px 0 0;font-size:11px;line-height:1.55;color:#7B8CA2;font-weight:600;word-break:keep-all}'
+    + '.corp-sheet.cx .cx-foot-copy{margin:8px 0 0;font-size:10.5px;font-weight:800;letter-spacing:.08em;color:#8FA3BA}'
+    /* ── 반응형 ── */
+    + '@media (max-width:900px){.corp-sheet.cx .cx-hero{grid-template-columns:minmax(0,1fr);gap:16px}}'
     + '@media (max-width:700px){.corp-sheet.cx .cs-grid.cx-tools{grid-template-columns:repeat(2,minmax(0,1fr))}.corp-sheet.cx .cs-grid.cx-tools .cs-tile:last-child:nth-child(odd){grid-column:1/-1}}'
     + '@media (max-width:760px){'
     + '.sheet .body.corp-sheet.cx{padding:12px 12px 22px}'
-    + '.corp-sheet.cx .cx-hero{padding:20px 18px 18px;border-radius:20px}'
-    + '.corp-sheet.cx .cx-hero-mark{width:46px;height:46px;border-radius:14px;font-size:23px}'
+    + '.corp-sheet.cx .cx-hero{padding:20px 16px 16px;border-radius:20px}'
+    + '.corp-sheet.cx .cx-hero-top{margin-bottom:10px}'
     + '.corp-sheet.cx .cx-cat{margin-left:0}'
-    + '.corp-sheet.cx .cx-pos{font-size:13.5px;margin-top:12px}'
-    + '.corp-sheet.cx .cx-stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:14px}'
-    + '.corp-sheet.cx .cx-stat{padding:11px 12px;border-radius:15px}'
-    + '.corp-sheet.cx .cx-stat b{font-size:20px}'
+    + '.corp-sheet.cx .cx-company{margin-bottom:10px}'
+    + '.corp-sheet.cx .cx-headline{font-size:23px}'
+    + '.corp-sheet.cx .cx-sub{font-size:13.5px;margin-top:10px}'
+    + '.corp-sheet.cx .cx-hxline{font-size:12px;margin-top:10px}'
+    + '.corp-sheet.cx .cx-proof{margin-top:12px;padding:6px 4px;border-radius:16px}'
+    + '.corp-sheet.cx .cx-proof li{padding:0 8px;font-size:11px}'
+    + '.corp-sheet.cx .cx-proof li b{font-size:12px}'
     + '.corp-sheet.cx .cx-hero-cta .cx-cta{flex:1 1 100%}'
-    + '.corp-sheet.cx .cx-flow{grid-template-columns:minmax(0,1fr);gap:8px}'
+    + '.corp-sheet.cx .cx-quick{padding:14px 12px 12px;border-radius:18px}'
+    + '.corp-sheet.cx .cx-quick-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}'
+    + '.corp-sheet.cx .cx-q{flex-direction:column;justify-content:center;gap:5px;min-height:74px;padding:8px 4px;text-align:center}'
+    + '.corp-sheet.cx .cx-q-ic{flex:none;width:32px;height:32px;font-size:16px}'
+    + '.corp-sheet.cx .cx-q-tx{font-size:11px;line-height:1.2;text-align:center}'
+    + '.corp-sheet.cx .cx-q-go{display:none}'
+    + '.corp-sheet.cx .cx-tab{padding:0 10px;min-height:44px;font-size:12px}'
+    + '.corp-sheet.cx .cx-flow{grid-template-columns:minmax(0,1fr);gap:8px;margin-top:12px}'
+    + '.corp-sheet.cx .cx-flow::before{left:20px;right:auto;top:16px;bottom:16px;width:2px;height:auto;background:linear-gradient(180deg,#1E5AA8,#5E95D8 55%,#019882)}'
+    + '.corp-sheet.cx .cx-step{padding:12px 14px 12px 48px}'
+    + '.corp-sheet.cx .cx-step-n{left:7px;top:12px;width:26px;height:26px}'
+    + '.corp-sheet.cx .cx-step b{font-size:15px}'
     + '.corp-sheet.cx .cx-sec{padding:18px 16px 16px;border-radius:20px}'
     + '.corp-sheet.cx .cx-sec-h h3{font-size:18px}'
     + '.corp-sheet.cx .cx-gf-row{grid-template-columns:minmax(0,1fr);gap:8px}'
@@ -1063,10 +1135,21 @@
     return '<li>' + esc(t) + '</li>';
   }
 
-  /* 🏢 2026-12-26 — /corp/ 기업 전용관 리디자인 (현대드림투어 벤치마킹 · 딥틸 #004D45 × #019882 × 골드)
-     · 히어로(1문장 포지셔닝 + 증거 4카드) · 5탭 서브내비 · Pre/On/Post 3단 흐름 · 비교표 8행 · 24시간 지원 밴드 · 실정보 푸터
-     · 신규: 🛂 전 세계 비자 대행 요청 · ✈️ 해외 출발 항공권(Global Fare) · 🎁 멤버스 여행 바우처 · 선택적 복지
-     · 기존 기능(기업 로그인 · 임직원 명단/CSV · 법인카드 빌링 · MICE 4축 RFP · 견적 · 통역 · 골프 · SOS · 월말 정산)은 그대로 보존합니다. */
+  /* 🏢 2026-12-26 — /corp/ 기업 전용관 오리지널 리디자인 — Sky(하늘 #1E5AA8) × Heart(HX #D62828) × Land(땅 #004D45·#019882)
+     · 순백 #FFFFFF × 스카이 미스트 #F4F8FC 캔버스 · 비대칭 2단 히어로(좌: HX 배지·헤드라인·증거 스트립·CTA / 우: 흰색 바로가기 카드 6타일)
+     · 섹션 내비: 좌측 보더 + 밑줄 스카이 스텝퍼(01 출장·비자 · 02 MICE · 03 복지·바우처 · 04 라이프관 · 05 안전·SOS)
+     · Pre/On/Post 3단계는 스카이 타임라인 · 비교표 · 24H 밴드 · 실정보 푸터
+     · 기존 기능(기업 로그인 · 7대 구분 · 임직원 명단/CSV 요약 · 법인카드 빌링 · MICE 4축 RFP · 비자 · Global Fare · 바우처 · 통역 · 골프 · SOS · 월말 정산)은 그대로 보존합니다. */
+  function cxProof(num, label) {
+    return '<li><b>' + esc(num) + '</b> ' + esc(tl(label)) + '</li>';
+  }
+  function cxQuick(ic, label, act, go) {
+    var inner = '<span class="cx-q-ic" aria-hidden="true">' + ic + '</span>' +
+      '<span class="cx-q-tx">' + esc(tl(label)) + '</span>' +
+      '<span class="cx-q-go" aria-hidden="true">›</span>';
+    if (go) return '<button type="button" class="cx-q" data-cx-go="' + esc(go) + '">' + inner + '</button>';
+    return '<button type="button" class="cx-q" data-corp-act="' + esc(act) + '">' + inner + '</button>';
+  }
   function corpSheetHTML() {
     var cfg = CORP.cfg; if (!cfg) return '';
     var ag = window.__MM_AGENCY__;
@@ -1088,15 +1171,23 @@
         '<span class="cs-tx"><b>' + esc(tl(x.t)) + '</b><small>' + esc(tl(x.s)) + '</small></span>' +
         '<span class="cs-go" aria-hidden="true">›</span></button>';
     }).join('');
+    var quickHtml = ''
+      + cxQuick('✈️', '기업 출장', 'travel', '')
+      + cxQuick('🛂', '비자 대행', '', '#cxVisa')
+      + cxQuick('🌐', 'Global Fare', '', '#cxGlobalFare')
+      + cxQuick('🎁', '여행 바우처', '', '#cxVoucher')
+      + cxQuick('👥', '임직원 CSV', '', '#corpEmpSummary')
+      + cxQuick('💳', '법인카드', '', '#cxCard');
     var ct = corpTypeOf(cfg);
     var flowSteps = [
       { k: 'STEP 1 · PRE-TRIP', h: '견적 · 승인', items: ['출장 규정·한도 자동 확인', '국내·해외 맞춤 견적 · Global Fare · 비자', '30초 MICE RFP · 기업 코드 자동 태깅'] },
       { k: 'STEP 2 · ON-TRIP', h: '항공 · 호텔 · 비자 · 지원', items: ['실시간 항공·호텔 · 법인카드 빌링', '비자·전자입국 대행 (K-ETA · ESTA · 중국·일본·동남아·유럽)', 'QR 동시 통역 16개 국어 · 엠톡 · 위치 SOS'] },
       { k: 'STEP 3 · POST-TRIP', h: '월말 통합 정산 · 리포트', items: ['매월 {n}일 통합 정산 · 세금계산서', '법인카드 빌링키 · 복지포인트 정산', '기업 승인 큐 · 출장 리포트'] }
     ];
-    var flowHtml = flowSteps.map(function (st) {
-      return '<div class="cx-step"><span class="cx-step-k">' + esc(st.k) + '</span><b>' + esc(tl(st.h)) + '</b><ul>' +
-        st.items.map(function (it) { return cxItem(it, pol.settleDay); }).join('') + '</ul></div>';
+    var flowHtml = flowSteps.map(function (st, i) {
+      return '<div class="cx-step"><span class="cx-step-n" aria-hidden="true">' + (i + 1) + '</span>' +
+        '<div class="cx-step-bd"><span class="cx-step-k">' + esc(st.k) + '</span><b>' + esc(tl(st.h)) + '</b><ul>' +
+        st.items.map(function (it) { return cxItem(it, pol.settleDay); }).join('') + '</ul></div></div>';
     }).join('');
     var cmpRows = [
       ['기업 구분', '일반 고객 단일 서비스', '기업 7대 구분 전용관'],
@@ -1120,40 +1211,47 @@
     var cfgName = esc(cfg.company_name);
     return '<button class="close" data-act="close-sheet" aria-label="닫기">✕</button>' +
       '<div class="body corp-sheet cx">' +
-        /* ── HERO ───────────────────────────────────────────── */
+        /* ── HERO: 비대칭 2단 (좌: 브랜드·헤드라인 / 우: 바로가기 카드) ──── */
         '<section class="cx-hero" aria-label="' + esc(tl('기업 전용관')) + '">' +
-          '<div class="cx-hero-bar">' +
-            '<span class="cx-eyebrow">B2E CORPORATE · MEMBERS TOUR</span>' +
-            (isCorpDemo() ? '<span class="cx-demo">' + esc(tl('데모 · DEMO')) + '</span>' : '') +
-            '<span class="cx-cat" id="corpTypeBadge">' + ct.ic + ' ' + esc(tl(ct.label)) + '</span>' +
-          '</div>' +
-          '<div class="cx-hero-id">' +
-            '<span class="cx-hero-mark" aria-hidden="true">🏢</span>' +
-            '<div class="cx-hero-tx">' +
-              '<h2 class="cx-h1">' + cfgName + ' <em>' + esc(tl('임직원 전용관')) + '</em></h2>' +
-              '<p class="cx-code">' + esc(tl('기업 코드')) + ' <code>' + esc(code) + '</code></p>' +
+          '<div class="cx-hero-l">' +
+            '<div class="cx-hero-top">' +
+              '<span class="cx-hx-badge"><span class="cx-hx-s">S</span><span class="cx-hx-dot" aria-hidden="true">·</span><span class="cx-hx-h" aria-hidden="true">♥</span><span class="cx-hx-dot" aria-hidden="true">·</span><span class="cx-hx-l">L</span><span class="cx-hx-bar" aria-hidden="true"></span><span class="cx-hx-tx">' + esc(tl('기업 전용관')) + '</span></span>' +
+              '<span class="cx-eyebrow">B2E CORPORATE · MEMBERS TOUR</span>' +
+              (isCorpDemo() ? '<span class="cx-demo">' + esc(tl('데모 · DEMO')) + '</span>' : '') +
+            '</div>' +
+            '<div class="cx-company">' +
+              '<span class="cx-co-ic" aria-hidden="true">🏢</span>' +
+              '<b>' + cfgName + '</b>' +
+              '<span class="cx-co-sep" aria-hidden="true">·</span>' +
+              '<span class="cx-co-sub">' + esc(tl('임직원 전용관')) + '</span>' +
+              '<span class="cx-code">' + esc(tl('기업 코드')) + '<code>' + esc(code) + '</code></span>' +
+              '<span class="cx-cat" id="corpTypeBadge">' + ct.ic + ' ' + esc(tl(ct.label)) + '</span>' +
+            '</div>' +
+            '<h2 class="cx-headline">' + esc(tl('기업 출장·MICE·복지, 사람이 중심인 비즈니스 여행')) + '</h2>' +
+            '<p class="cx-sub">' + esc(tl('AI가 귀찮은 일은 덜어 주고, 사람은 진짜 중요한 세계의 중심 심장입니다.')) + '</p>' +
+            '<p class="cx-hxline"><span class="cx-heart" aria-hidden="true">♥</span><span>' + esc(tl('사람이 사람을 만든다 — HX')) + '</span></p>' +
+            '<ul class="cx-proof">' + cxProof('209', '개 상품') + cxProof('710', '개 지역') + cxProof('15', '개 국어') + cxProof(tl('24시간'), 'SOS') + '</ul>' +
+            '<div class="cx-hero-cta">' +
+              '<button type="button" class="cx-cta" data-corp-act="quote">📋 ' + esc(tl('출장 견적 요청')) + '</button>' +
+              '<button type="button" class="cx-cta ghost" data-corp-act="mice">🏛️ ' + esc(tl('MICE 30초 RFP')) + '</button>' +
             '</div>' +
           '</div>' +
-          '<p class="cx-pos">' + esc(tl('기업 출장·MICE·임직원 복지를 한 곳에서 — HX (사람이 사람을 만든다)')) + '</p>' +
-          '<div class="cx-stats">' +
-            cxStat('209', '개 상품') + cxStat('710', '개 지역') + cxStat('15', '개 국어') + cxStat(tl('24시간'), 'SOS') +
-          '</div>' +
-          '<div class="cx-hero-cta">' +
-            '<button type="button" class="cx-cta" data-corp-act="quote">📋 ' + esc(tl('출장 견적 요청')) + '</button>' +
-            '<button type="button" class="cx-cta ghost" data-corp-act="mice">🏛️ ' + esc(tl('MICE 30초 RFP')) + '</button>' +
-          '</div>' +
+          '<aside class="cx-quick" aria-labelledby="cxQuickH">' +
+            '<div class="cx-quick-h"><b id="cxQuickH">' + esc(tl('바로 시작하기')) + '</b><span>QUICK ACCESS</span></div>' +
+            '<div class="cx-quick-grid">' + quickHtml + '</div>' +
+          '</aside>' +
         '</section>' +
-        /* ── 5-TAB SUB NAV (sticky) ─────────────────────────── */
+        /* ── 섹션 내비: 좌측 보더 + 밑줄 스카이 스텝퍼 (sticky) ───────── */
         '<nav class="cx-tabs" aria-label="' + esc(tl('기업 전용관 바로가기')) + '">' +
-          '<button type="button" class="cx-tab on" data-cx-tab="travel" aria-selected="true">' + esc(tl('기업출장')) + '</button>' +
-          '<button type="button" class="cx-tab" data-cx-tab="mice">' + esc(tl('MICE · 행사')) + '</button>' +
-          '<button type="button" class="cx-tab" data-cx-tab="welfare">' + esc(tl('복지 · 법인카드 · 바우처')) + '</button>' +
-          '<button type="button" class="cx-tab" data-cx-tab="living">' + esc(tl('주재원 · 라이프관')) + '</button>' +
-          '<button type="button" class="cx-tab" data-cx-tab="sos">' + esc(tl('안전 · SOS')) + '</button>' +
+          '<button type="button" class="cx-tab on" data-cx-tab="travel" aria-selected="true"><span class="cx-tab-n" aria-hidden="true">01</span><span class="cx-tab-t">' + esc(tl('출장·비자')) + '</span></button>' +
+          '<button type="button" class="cx-tab" data-cx-tab="mice"><span class="cx-tab-n" aria-hidden="true">02</span><span class="cx-tab-t">MICE</span></button>' +
+          '<button type="button" class="cx-tab" data-cx-tab="welfare"><span class="cx-tab-n" aria-hidden="true">03</span><span class="cx-tab-t">' + esc(tl('복지·바우처')) + '</span></button>' +
+          '<button type="button" class="cx-tab" data-cx-tab="living"><span class="cx-tab-n" aria-hidden="true">04</span><span class="cx-tab-t">' + esc(tl('라이프관')) + '</span></button>' +
+          '<button type="button" class="cx-tab" data-cx-tab="sos"><span class="cx-tab-n" aria-hidden="true">05</span><span class="cx-tab-t">' + esc(tl('안전·SOS')) + '</span></button>' +
         '</nav>' +
-        /* ── PRE / ON / POST-TRIP 3단 흐름 ──────────────────── */
+        /* ── PRE / ON / POST-TRIP — 스카이 타임라인 ─────────────────── */
         '<section class="cx-flow" aria-label="' + esc(tl('출장 3단계 프로세스')) + '">' + flowHtml + '</section>' +
-        /* ── 01 기업출장 ────────────────────────────────────── */
+        /* ── 01 기업출장 · 비자 ────────────────────────────────────── */
         '<section class="cx-sec" id="corpSecTravel" aria-labelledby="cxHTravel">' +
           '<div class="cx-sec-h"><span class="cx-sec-n" aria-hidden="true">01</span><div><h3 id="cxHTravel">' + esc(tl('기업출장')) + '</h3>' +
             '<p>' + esc(tl('출장 규정·한도에 맞춰 실시간 항공·호텔 조회부터 견적·승인·정산까지 한 곳에서.')) + '</p></div></div>' +
@@ -1183,7 +1281,7 @@
           '</div>' +
           corpEmpSummaryHtml() +
         '</section>' +
-        /* ── 02 MICE · 행사 ─────────────────────────────────── */
+        /* ── 02 MICE · 행사 ─────────────────────────────────────── */
         '<section class="cx-sec" id="corpSecMice" aria-labelledby="cxHMice">' +
           '<div class="cx-sec-h"><span class="cx-sec-n" aria-hidden="true">02</span><div><h3 id="cxHMice">' + esc(tl('MICE · 행사')) + '</h3>' +
             '<p>' + esc(tl('M·I·C·E 4축 목적별 제안 — 30초 RFP로 목적·인원·시기·예산에 맞춘 맞춤 견적을 받아보세요.')) + '</p></div></div>' +
@@ -1206,7 +1304,7 @@
           '<div class="cx-sec-h"><span class="cx-sec-n" aria-hidden="true">03</span><div><h3 id="cxHWelfare">' + esc(tl('복지 · 법인카드 · 바우처')) + '</h3>' +
             '<p>' + esc(tl('임직원 복지포인트와 법인카드 빌링, 기업 선구매 기명식 여행 바우처까지.')) + '</p></div></div>' +
           '<div class="cx-2col">' +
-            '<div class="cx-card"><div class="cx-card-h"><span class="cx-card-ic" aria-hidden="true">💳</span><div><b>' + esc(tl('법인카드 빌링 (PG 빌링키)')) + '</b>' +
+            '<div class="cx-card" id="cxCard"><div class="cx-card-h"><span class="cx-card-ic" aria-hidden="true">💳</span><div><b>' + esc(tl('법인카드 빌링 (PG 빌링키)')) + '</b>' +
               '<small>' + esc(cardOne ? cardLineText(cardOne) : tl('등록된 법인카드가 없습니다')) + '</small></div></div>' +
               '<p class="cx-note">' + esc(tl('카드번호·CVC는 저장하지 않고 카드사·끝 4자리·한도만 관리합니다.')) + '</p></div>' +
             '<div class="cx-card"><div class="cx-card-h"><span class="cx-card-ic" aria-hidden="true">🎟️</span><div><b>' + esc(tl('임직원 복지포인트')) + '</b>' +
@@ -1299,6 +1397,23 @@
 
   /* 5탭 서브내비 — 섹션으로 부드럽게 이동 + 스크롤 위치에 맞춰 활성 탭 표시 */
   var CX_TAB_UNTIL = 0;
+  /* 🧭 2026-12-26 — 바로가기 카드 타일 → 해당 카드/섹션으로 이동 + 탭 표시 동기화 */
+  function cxJump(sel) {
+    var el = null;
+    try { el = document.querySelector(sel); } catch (e0) { el = null; }
+    if (!el) return;
+    CX_TAB_UNTIL = Date.now() + 1200;
+    try { el.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e1) { try { el.scrollIntoView(); } catch (e2) { } }
+    var sec = el.closest ? el.closest('.cx-sec') : null;
+    var mapId = { corpSecTravel: 'travel', corpSecMice: 'mice', corpSecWelfare: 'welfare', corpSecLiving: 'living', corpSecSos: 'sos' };
+    var key = sec ? mapId[sec.id] : null;
+    if (!key) return;
+    Array.prototype.forEach.call(document.querySelectorAll('.cx-tabs [data-cx-tab]'), function (t) {
+      var on = t.getAttribute('data-cx-tab') === key;
+      t.classList.toggle('on', on);
+      if (on) t.setAttribute('aria-selected', 'true'); else t.removeAttribute('aria-selected');
+    });
+  }
   function cxGoTab(key, btn) {
     var id = CX_TAB_SEC[key]; if (!id) return;
     CX_TAB_UNTIL = Date.now() + 1000;   /* 부드러운 스크롤 중에는 스크롤 추적이 탭을 덮어쓰지 않게 */
@@ -1404,6 +1519,8 @@
     document.addEventListener('click', function (e) {
       var tb = e.target && e.target.closest ? e.target.closest('[data-cx-tab]') : null;
       if (tb && CORP.cfg) { e.preventDefault(); cxGoTab(tb.getAttribute('data-cx-tab'), tb); return; }
+      var gb = e.target && e.target.closest ? e.target.closest('[data-cx-go]') : null;
+      if (gb && CORP.cfg) { e.preventDefault(); cxJump(gb.getAttribute('data-cx-go')); return; }
       var b = e.target && e.target.closest ? e.target.closest('[data-corp-act]') : null;
       if (!b || !CORP.cfg) return;
       var a = b.getAttribute('data-corp-act');

@@ -1971,6 +1971,7 @@
 
   function submitQuote(f) {
     var cfg = CORP.cfg; if (!cfg) return;
+    if (f._mmBusy) return;   /* 🛡️ 중복 제출 잠금 (2026-12-25) */
     var err = document.getElementById('cfqErr'); if (err) err.textContent = '';
     var g = function (id) { var el = document.getElementById(id); return el ? String(el.value || '').trim() : ''; };
     var mode = g('cfqModeV') === 'out' ? 'out' : 'in';
@@ -1980,10 +1981,11 @@
     if (!dest && !msg) { if (err) err.textContent = '여행지나 요청 내용을 적어 주세요.'; return; }
     var pol = cfPolicy();
     var payLabel = pay === 'corp' ? ('법인 후불 (매월 ' + pol.settleDay + '일 월말 통합 정산)') : pay === 'points' ? ('임직원 복지포인트 (회사 ' + pol.welfarePct + '% 지원)') : pay === 'card' ? '법인카드' : '협의';
+    var crid = f.dataset.crid || (f.dataset.crid = (typeof window.MM_UUID === 'function' ? window.MM_UUID() : ('cq-' + Date.now() + '-' + Math.random().toString(16).slice(2, 10))));
     var meta = {
       corp_code: cfg.corp_code, company_name: cfg.company_name, dept: dept, requester: name, email: email,
       kind: 'corp_quote', mode: mode, quote_type: kind, dest: dest, date: date, dur: dur, pax: Number(pax) || 1,
-      budget: budget, pay: pay, golf_event: evt || '', at: new Date().toISOString()
+      budget: budget, pay: pay, golf_event: evt || '', client_request_id: crid, at: new Date().toISOString()
     };
     var lines = [];
     lines.push('[' + (mode === 'in' ? '국내' : '해외') + ' 기업 맞춤 견적] ' + kind);
@@ -1995,6 +1997,7 @@
     lines.push('결제 희망: ' + payLabel);
     if (dept) lines.push('부서: ' + dept + ' · 담당자: ' + name + (phone ? ' · ' + phone : '') + (email ? ' · ' + email : ''));
     if (msg) lines.push('요청 내용:\n' + msg);
+    lines.push('[요청ID] ' + crid);
     lines.push('[CORP_META] ' + JSON.stringify(meta));
     var message = lines.join('\n');
     var payload = { kind: 'general', name: name, phone: phone, email: email, message: message, lang: 'ko', status: 'new', site: 'mantoman' };
@@ -2004,23 +2007,44 @@
         arr.unshift(payload); localStorage.setItem('mm_inquiries_local', JSON.stringify(arr.slice(0, 30)));
       } catch (e) { }
     }
-    function done(ok) {
+    function done() {
       var html = '<button class="close" data-act="close-sheet" aria-label="닫기">✕</button>' +
         '<div class="body" style="padding-top:22px">' +
-        '<div class="ok-box"><b>📋 기업 맞춤 견적 요청이 접수되었습니다</b><p class="note" style="color:var(--ink2);margin-top:6px">' + esc(cfg.company_name) + ' · ' + esc(cfg.corp_code) + ' 코드로 담당자에게 전달됩니다. 영업시간 30분 안에 연락드립니다.' + (ok ? '' : ' (서버 연결 지연 — 기기에 먼저 저장했습니다)') + '</p></div>' +
+        '<div class="ok-box"><b>📋 기업 맞춤 견적 요청이 접수되었습니다</b><p class="note" style="color:var(--ink2);margin-top:6px">' + esc(cfg.company_name) + ' · ' + esc(cfg.corp_code) + ' 코드로 담당자에게 전달됩니다. 영업시간 30분 안에 연락드립니다.</p></div>' +
         '<div class="cf-recap"><small>' + esc((mode === 'in' ? '🇰🇷 국내' : '✈️ 해외') + ' · ' + kind + ' · ' + (dest || '여행지 미정') + ' · ' + dur + ' · ' + (Number(pax) || 1) + '명') + '</small>' +
         '<small>💳 ' + esc(payLabel) + (pay === 'corp' ? ' — 담당자 확정 후 월말 통합 정산에 자동 합산됩니다.' : '') + '</small></div>' +
         '<a class="btn btn-line btn-full" href="/talk.html">💬 Mtalk으로 상담</a>' +
         '<a class="btn btn-line btn-full" href="https://pf.kakao.com/_Uxjjen" target="_blank" rel="noopener">💛 카카오톡 채널로 상담</a></div>';
       if (typeof window.showSheet === 'function') window.showSheet(html);
     }
+    var btn = f.querySelector('button[type=submit]');
+    function qBusy(on) {
+      f._mmBusy = on;
+      if (!btn) return;
+      if (on) {
+        if (!btn.dataset.mmLabel) btn.dataset.mmLabel = btn.innerHTML;
+        btn.disabled = true; btn.setAttribute('aria-busy', 'true');
+        btn.innerHTML = '<span class="mm-spin" aria-hidden="true"></span> 접수 중…';
+      } else {
+        btn.disabled = false; btn.removeAttribute('aria-busy');
+        if (btn.dataset.mmLabel) { btn.innerHTML = btn.dataset.mmLabel; delete btn.dataset.mmLabel; }
+      }
+    }
+    function fail(e) {
+      qBusy(false);
+      localSave();   /* 실패해도 적은 내용은 이 기기에 보관 */
+      if (err) err.textContent = '접수하지 못했습니다. 통신 오류로 서버에 저장되지 않았습니다. 입력하신 내용은 그대로 남아 있으니 다시 시도해 주세요. 계속 문제가 있으면 070-7547-5947 · memberstourair@gmail.com 으로 연락해 주세요.';
+      try { if (window.MM_LOG_ERROR) window.MM_LOG_ERROR('corp_quote_submit_fail', { message: (e && e.message) || String(e || 'network error'), client_request_id: crid, corp_code: cfg.corp_code, step: 'inquiries.insert' }); } catch (eL) { }
+      try { if (err && err.scrollIntoView) err.scrollIntoView({ block: 'center' }); } catch (eS) { }
+    }
+    qBusy(true);
     try {
       if (typeof window.sbFetch === 'function' && typeof window.sbOn === 'function' && window.sbOn()) {
         window.sbFetch('inquiries', { method: 'POST', body: payload, headers: { 'Prefer': 'return=minimal' } })
-          .then(function () { try { if (window.MTA_NOTIFY && window.MTA_NOTIFY.send) window.MTA_NOTIFY.send('inquiry', payload, { site: 'mantoman' }); } catch (e2) { } done(true); })
-          .catch(function () { localSave(); done(false); });
-      } else { localSave(); done(false); }
-    } catch (e) { localSave(); done(false); }
+          .then(function () { try { if (window.MTA_NOTIFY && window.MTA_NOTIFY.send) window.MTA_NOTIFY.send('inquiry', payload, { site: 'mantoman' }); } catch (e2) { } f._mmBusy = false; done(); })
+          .catch(fail);
+      } else { fail(new Error('supabase not configured')); }
+    } catch (e) { fail(e); }
   }
 
   /* ------------------------------------------------------------ ④ 🧳 전체 상품 고르기 */
@@ -2666,13 +2690,14 @@
     var reg = miceRegOf(MICE.region);
     var regText = tl(reg.t);
     var ref = miceRfpCode();
+    var crid = MICE.crid || (MICE.crid = (typeof window.MM_UUID === 'function' ? window.MM_UUID() : ('mice-' + Date.now() + '-' + Math.random().toString(16).slice(2, 10))));
     var meta = {
       inquiry_type: 'mice_rfp', kind: 'mice_rfp', corp_code: cfg.corp_code, company_name: cfg.company_name,
       purpose: axis.k, purpose_label: axis.k + ' · ' + axis.en, purpose_name: axis.t,
       pax_band: MICE.pax, pax_label: paxLabel, timing: MICE.timing, timing_label: timText,
       region: MICE.region, region_label: regText, budget_band: MICE.budget,
       requester: MICE.name, email: MICE.email, phone: MICE.phone, memo: MICE.memo,
-      ref: ref, source: 'corp_mice_rfp', at: new Date().toISOString()
+      ref: ref, client_request_id: crid, source: 'corp_mice_rfp', at: new Date().toISOString()
     };
     var lines = [];
     lines.push('[MICE RFP] ' + ref);
@@ -2684,6 +2709,7 @@
     lines.push('예산대: ' + MICE.budget);
     lines.push('담당자: ' + MICE.name + (MICE.email ? ' · 이메일: ' + MICE.email : '') + (MICE.phone ? ' · 연락처: ' + MICE.phone : ''));
     if (MICE.memo) lines.push('요청 메모: ' + MICE.memo.replace(/\n/g, ' '));
+    lines.push('[요청ID] ' + crid);
     lines.push('[CORP_META] ' + JSON.stringify(meta));
     lines.push('[기업: ' + cfg.corp_code + ' · ' + cfg.company_name + ']');
     var message = lines.join('\n');
@@ -2702,17 +2728,18 @@
     }
     var recap = [axis.k + ' · ' + axis.en, tl(paxLabel), timText, regText, tl(MICE.budget)].filter(Boolean);
     function ok() {
-      MICE.busy = false; MICE.fail = null;
+      MICE.busy = false; MICE.fail = null; MICE.crid = '';
       MICE.done = { ref: ref, recap: recap };
       localSave();
       miceRefreshHost();
       try { if (typeof window.toast === 'function') window.toast('✅ MICE RFP 접수 완료 · ' + ref); } catch (e) { }
       setTimeout(function () { try { var dEl = document.getElementById('mcRfpDone'); if (dEl) dEl.scrollIntoView({ behavior: 'smooth', block: 'center' }); } catch (e2) { } }, 60);
     }
-    function fail() {
+    function fail(e) {
       MICE.busy = false;
       MICE.fail = { ref: ref, mailto: mailto, text: message };
       localSave();
+      try { if (window.MM_LOG_ERROR) window.MM_LOG_ERROR('mice_rfp_submit_fail', { message: (e && e.message) || 'inquiries.insert failed', client_request_id: crid, ref: ref, corp_code: cfg.corp_code }); } catch (eL) { }
       miceRefreshHost();
       setTimeout(function () { miceScrollTo('#mcRfpFail'); }, 60);
     }
@@ -2730,7 +2757,7 @@
         return send(fb);
       }
       throw e;
-    }).then(function () { ok(); }).catch(function () { fail(); });
+    }).then(function () { ok(); }).catch(function (e) { fail(e); });
   }
   function miceBind() {
     if (window.__MM_CORP_MICE_BOUND__) return;

@@ -6,7 +6,7 @@
   https://mantomankorea.com/rights.html
 */
 /* 맨투맨코리아 PWA 서비스워커 — 셸은 캐시, HTML은 네트워크 우선 */
-var CACHE = 'mantoman-v147';   /* 2026-12-25 v147 — 🗓️ 「2027년 1월 말 오픈 예정」 안내 필 (입장 잠금 화면 · 히어로 · 풋터 · /app) 4개 국어 (lock-gate.js?v=41, mm-i18n-data.js?v=20261225d) */
+var CACHE = 'mantoman-v148';   /* 2026-12-25 v148 — 🛡️ 오픈 전 안전장치 ① (접수 실패 정직 표시·입력 유지·다시 시도·대표 연락처 · 중복 제출 잠금 · 요청 ID · error_logs) (mm-corp.js?v=20261225c, mta-book.js?v=20261225a, mm-golf.js?v=20261225a, mm-i18n-data.js?v=20261225e) */
 var SHELL = [
   './', './index.html', './zh.html', './lock-gate.js', './manifest.json',
   './images/logo-mark.png', './images/mantoman-logo.png', './images/logo-mark-96.png',

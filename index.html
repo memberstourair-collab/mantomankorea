@@ -349,6 +349,14 @@ ul.list li:before{content:"";position:absolute;left:2px;top:8px;width:5px;height
 .note{font-size:11px;color:var(--muted);line-height:1.6;margin:8px 0 0}
 .ok-box{background:var(--teal-soft);border:1px solid var(--teal-line);border-radius:14px;padding:14px;margin:12px 0}
 .ok-box b{font-size:15px;color:var(--teal-deep)}
+/* 🛡️ 2026-12-25 — 접수 실패 안내 상자 · 전송 중 스피너 (거짓 완료 화면 대신) */
+.mm-submit-err{margin:12px 0 0;padding:12px 13px;border-radius:14px;background:#FDECEC;border:1px solid #F3C4C1;color:#7A1F1C}
+.mm-submit-err b{display:block;font-size:13.5px;color:#9A2420;margin-bottom:4px}
+.mm-submit-err p{margin:0 0 6px;font-size:12px;line-height:1.55;color:#7A2E2A}
+.mm-submit-err p.mm-submit-err-c{font-weight:700;color:#5F2320}
+.mm-submit-err .btn{margin-top:8px}
+.mm-spin{display:inline-block;width:13px;height:13px;border:2px solid currentColor;border-right-color:transparent;border-radius:50%;vertical-align:-2px;animation:mmspin .7s linear infinite}
+@keyframes mmspin{to{transform:rotate(360deg)}}
 .code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:17px;font-weight:800;letter-spacing:.06em;background:#fff;border-radius:10px;padding:8px 12px;display:inline-block;margin-top:6px;border:1px solid var(--teal-line)}
 .tabs{display:flex;gap:6px;padding:14px 18px 0}
 .tabs button{flex:1;height:38px;border-radius:11px;background:var(--sand);font-size:12.5px;font-weight:800;color:var(--ink2)}
@@ -3683,6 +3691,95 @@ function sbFetch(path, opt) {
   });
 }
 
+/* ============================================================================
+   🛡️ 오픈 전 안전장치 ① (2026-12-25)
+   · 서버 저장(Supabase insert)이 확인된 뒤에만 「접수 완료」 화면을 보여 줍니다.
+   · 실패하면 입력값을 그대로 두고, 버튼을 다시 살리고, 「다시 시도」 + 대표 연락처를 안내합니다.
+   · 중복 제출 잠금 + 요청 ID(UUID v4) — 같은 요청의 재시도는 같은 ID 를 씁니다(메시지 본문에 [요청ID]).
+   · 실패 기록은 error_logs 표(anon INSERT)에 남깁니다 — 표가 아직 없어도 조용히 넘어갑니다.
+   ========================================================================== */
+function mmUuid() {
+  try { if (window.crypto && typeof crypto.randomUUID === 'function') return crypto.randomUUID(); } catch (e) { }
+  var b = new Uint8Array(16), h = '0123456789abcdef', s = '', i;
+  try { crypto.getRandomValues(b); } catch (e2) { for (i = 0; i < 16; i++) b[i] = Math.floor(Math.random() * 256); }
+  b[6] = (b[6] & 0x0f) | 0x40; b[8] = (b[8] & 0x3f) | 0x80;
+  for (i = 0; i < 16; i++) { s += h.charAt(b[i] >> 4) + h.charAt(b[i] & 15); if (i === 3 || i === 5 || i === 7 || i === 9) s += '-'; }
+  return s;
+}
+function mmLogError(kind, detail) {
+  var d = detail || {};
+  try { console.warn('[mm] ' + kind + ':', d.message || ''); } catch (e0) { }
+  try {
+    if (!sbOn() || !window.fetch) return;
+    var row = {
+      kind: String(kind || 'submit_error').slice(0, 60),
+      page: String(location.pathname || '/').slice(0, 120),
+      message: String(d.message || '').slice(0, 500),
+      detail: d,
+      lang: (typeof lang !== 'undefined' ? lang : 'ko'),
+      site: 'mantoman',
+      client_request_id: String(d.client_request_id || '').slice(0, 64),
+      user_agent: String(navigator.userAgent || '').slice(0, 200)
+    };
+    fetch(DB.url.replace(/\/$/, '') + '/rest/v1/error_logs', {
+      method: 'POST', keepalive: true,
+      headers: { 'apikey': DB.key, 'Authorization': 'Bearer ' + DB.key, 'Content-Type': 'application/json', 'Prefer': 'return=minimal' },
+      body: JSON.stringify(row)
+    }).catch(function () { });
+  } catch (e1) { }
+}
+window.MM_LOG_ERROR = mmLogError;
+window.MM_UUID = mmUuid;
+
+/* 제출 버튼 잠금 + 스피너 (busyText 는 mm-i18n 사전에서 번역됨) */
+function mmBtnBusy(btn, on, busyText) {
+  if (!btn) return;
+  if (on) {
+    if (!btn.dataset.mmLabel) btn.dataset.mmLabel = btn.innerHTML;
+    btn.disabled = true;
+    btn.setAttribute('aria-busy', 'true');
+    btn.innerHTML = '<span class="mm-spin" aria-hidden="true"></span> ' + esc(busyText || '전송 중…');
+  } else {
+    btn.disabled = false;
+    btn.removeAttribute('aria-busy');
+    if (btn.dataset.mmLabel) { btn.innerHTML = btn.dataset.mmLabel; delete btn.dataset.mmLabel; }
+  }
+}
+/* 제출 실패 안내 — 폼 안에 그대로 남기고 「다시 시도」 버튼을 닫는다 (입력값 유지) */
+function mmSubmitErrHTML(form, opts) {
+  opts = opts || {};
+  var box = form.querySelector('.mm-submit-err');
+  if (!box) {
+    box = document.createElement('div');
+    box.className = 'mm-submit-err';
+    box.setAttribute('role', 'alert');
+    box.setAttribute('aria-live', 'assertive');
+    var btn = form.querySelector('button[type=submit]');
+    if (btn && btn.parentNode === form) form.insertBefore(box, btn); else form.appendChild(box);
+  }
+  box.innerHTML = '<b>' + esc(opts.title || '접수하지 못했습니다') + '</b>' +
+    '<p>' + esc('통신 오류로 서버에 저장되지 않았습니다. 입력하신 내용은 그대로 남아 있으니 잠시 후 다시 시도해 주세요.') + '</p>' +
+    '<p class="mm-submit-err-c">' + esc('계속 문제가 있으면 070-7547-5947 · memberstourair@gmail.com 으로 연락해 주세요.') + '</p>' +
+    '<button type="button" class="btn btn-primary btn-full" data-mm-retry="1">' + esc('다시 시도') + '</button>';
+  box.hidden = false;
+  if (!box._mmBound) {
+    box._mmBound = true;
+    box.addEventListener('click', function (e) {
+      var b = e.target && e.target.closest ? e.target.closest('[data-mm-retry]') : null;
+      if (!b) return;
+      box.hidden = true;
+      try { if (form.requestSubmit) form.requestSubmit(); } catch (err) { }
+    });
+  }
+  try { box.scrollIntoView({ behavior: 'smooth', block: 'center' }); } catch (e2) { }
+  return box;
+}
+/* 같은 요청 ID 의 재시도가 서버에서 중복(23505)으로 거절되면 — 앞선 시도가 이미 저장된 것 */
+function mmIsDupErr(e) {
+  var m = String((e && e.message) || e || '');
+  return /23505|duplicate key|client_request_id/i.test(m);
+}
+
 /* 2026-12-19 — 📺 엠라이브(M-Live) 상품 영상: products 테이블에 video_url 컬럼이 없어
    멤버스투어 상품 올리기(live 사업부)가 summary_ko 끝에 [[mlive:URL]] 표식으로 저장합니다.
    맨투맨에서는 읽을 때 표식을 떼어 내고 영상 주소만 videoUrl 에 담습니다. */
@@ -5498,6 +5595,7 @@ function bookingForm(code, preset) {
 }
 
 function submitBooking(form) {
+  if (form._mmBusy) return;   /* 🛡️ 중복 제출 잠금 */
   var code = form.dataset.code;
   var p = findProduct(code) || {};
   var d = new FormData(form);
@@ -5518,17 +5616,20 @@ function submitBooking(form) {
   var airNames = { none: '불필요', icn: '인천공항 픽업', gmp: '김포공항 픽업', both: '픽업 + 샌딩' };
   /* 예약 DB(bookings)에는 정해진 컬럼만 넣습니다 — code·product_code·product_title·
      customer_name·phone·email·tour_date·pax·note·lang·amount·status·site.
-     인원 구분·룸·공항 픽업·여권명·식이는 note 안에 구조화해 함께 남깁니다. */
+     인원 구분·룸·공항 픽업·여권명·식이·요청 ID 는 note 안에 구조화해 함께 남깁니다. */
+  var crid = form.dataset.crid || (form.dataset.crid = mmUuid());
+  var bcode = form.dataset.bcode || (form.dataset.bcode = bookingCode());   /* 재시도는 같은 예약번호·요청 ID */
   var noteBody = [
     '[인원] 성인 ' + adult + ' · 아동 ' + child + ' · 유아 ' + infant + ' (총 ' + pax + '명)',
     '[룸타입] ' + (roomNames[room] || room),
     '[공항 픽업] ' + (airNames[airport] || airport),
     '[여권 영문명] ' + (passport || '-'),
     '[식이·특이사항] ' + (dietText || '-'),
-    '[취소·환불 규정 동의] 예'
+    '[취소·환불 규정 동의] 예',
+    '[요청ID] ' + crid
   ].join('\n') + (guestNote ? '\n\n' + guestNote : '');
   var payload = {
-    code: bookingCode(),
+    code: bcode,
     product_code: code,
     product_title: p.ko || code,
     customer_name: String(d.get('customer_name') || '').trim(),
@@ -5549,20 +5650,37 @@ function submitBooking(form) {
      quoted 는 이 기기 기록(rec)에만 두고 서버 payload 에는 넣지 않습니다(컬럼 없음). */
   var rec = Object.assign({}, payload, { adult: adult, child: child, infant: infant,
     room: room, airport: airport, passport: passport, quoted: !(Number(p.price) > 0) });
-  var local = load('bookings', []);
-  local.unshift(rec); save('bookings', local.slice(0, 30));
-  finishBooking(rec);
-  form.querySelector('button[type=submit]').disabled = true;
+  var btn = form.querySelector('button[type=submit]');
+  var ebox = form.querySelector('.mm-submit-err'); if (ebox) ebox.hidden = true;
 
-  if (sbOn()) {
-    sbFetch('bookings', { method: 'POST', body: payload, headers: { 'Prefer': 'return=minimal' } })
-      .then(function () {
-        sbState = 'on';
-        /* 🔔 실예약 알림 — 고객(이메일·문자) · 지역 파트너 · 판매사(AGT-)·기업(CORP-) · 본사 (2026-12-20) */
-        try { if (window.MTA_NOTIFY) MTA_NOTIFY.send('booking', payload, { code: payload.code, ref: payload.code, region: normRegion(p.region || ''), site: 'mantoman' }); } catch (e2) { /* 알림 실패가 예약을 막지 않음 */ }
-      })
-      .catch(function (e) { console.warn('[mm] booking not synced:', e.message); });
+  /* 🛡️ 서버 저장이 확인되기 전에는 「접수 완료」를 보여 주지 않습니다 (2026-12-25).
+     실패하면 입력값을 그대로 둔 채 버튼을 다시 살리고, 다시 시도 + 대표 연락처를 안내합니다. */
+  function bookFail(e) {
+    form._mmBusy = false;
+    mmBtnBusy(btn, false);
+    mmSubmitErrHTML(form, { title: '예약 문의를 접수하지 못했습니다' });
+    mmLogError('booking_submit_fail', { message: (e && e.message) || String(e || 'network error'), code: bcode, client_request_id: crid, product_code: code, step: 'bookings.insert' });
   }
+  function bookDone() {
+    form._mmBusy = false;
+    sbState = 'on';
+    var local = load('bookings', []);
+    local.unshift(rec); save('bookings', local.slice(0, 30));
+    finishBooking(rec);
+  }
+  form._mmBusy = true;
+  mmBtnBusy(btn, true, '전송 중…');
+  if (!sbOn()) { bookFail(new Error('supabase not configured')); return; }
+  sbFetch('bookings', { method: 'POST', body: payload, headers: { 'Prefer': 'return=minimal' } })
+    .then(function () {
+      /* 🔔 실예약 알림 — 고객(이메일·문자) · 지역 파트너 · 판매사(AGT-)·기업(CORP-) · 본사 (2026-12-20) */
+      try { if (window.MTA_NOTIFY) MTA_NOTIFY.send('booking', payload, { code: payload.code, ref: payload.code, region: normRegion(p.region || ''), site: 'mantoman' }); } catch (e2) { /* 알림 실패가 예약을 막지 않음 */ }
+      bookDone();
+    })
+    .catch(function (e) {
+      if (mmIsDupErr(e)) { bookDone(); return; }   /* 같은 요청 ID 가 이미 저장되어 있음 */
+      bookFail(e);
+    });
 }
 
 function finishBooking(b) {
@@ -6834,32 +6952,51 @@ function gaiRunAI() {
 function gaiSubmit(e) {
   e.preventDefault();
   var form = e.target;
+  if (form._mmBusy) return;   /* 🛡️ 중복 제출 잠금 */
   var d = new FormData(form);
   var name = String(d.get('name') || '').trim();
   if (!name) { toast(gaiT('need.name')); var n = $('#gaiName'); if (n) n.focus(); return; }
   var msg = gaiBuildMessage();
   if (!msg) { toast(gaiT('need.cond')); var t = $('#gaiText'); if (t) t.focus(); return; }
+  var crid = form.dataset.crid || (form.dataset.crid = mmUuid());   /* 재시도는 같은 요청 ID */
+  var fullMsg = msg + '\n\n[요청ID] ' + crid;
   var payload = {
     kind: 'general', name: name,
     phone: String(d.get('phone') || '').trim(), email: String(d.get('email') || '').trim(),
-    message: msg, lang: lang, status: 'new', site: 'mantoman'
+    message: fullMsg, lang: lang, status: 'new', site: 'mantoman'
   };
-  var local = load('inquiries', []); local.unshift(payload); save('inquiries', local.slice(0, 30));
   var rr = gaiRRPayload();
   var rrRemark = '';
   try { if (rr.region_code && window.RRV2) { var rrObj = window.RRV2.remark({ code: rr.region_code, type: rr.request_type, lang: gaiDictLang() }); if (rrObj) rrRemark = rrObj.text; } } catch (eRR) { }
-  if (sbOn()) sbFetch('inquiries', { method: 'POST', body: payload, headers: { 'Prefer': 'return=minimal' } })
-    .then(function () {
-      try { if (window.MTA_NOTIFY) MTA_NOTIFY.send('inquiry', payload, { site: 'mantoman' }); } catch (e2) {}
-      /* anon 은 inquiries SELECT 권한이 없어 방금 넣은 행 id 를 돌려받지 못합니다(return=minimal 유지) →
-         notify_routing_v2 가 연락처+본문으로 방금 접수된 문의를 찾아 연결합니다. */
-      if (rr.region_code) gaiRRSubmitRemote(null, rr, msg, payload);
-    })
-    .catch(function () { });
-  showSheet('<button class="close" data-act="close-sheet" aria-label="' + esc(gaiT('close')) + '">✕</button><div class="body" style="padding-top:22px">' +
-    '<div class="ok-box"><b>' + esc(gaiT('sent.t')) + '</b><p class="note" style="color:var(--ink2);margin-top:6px">' + esc(gaiT('sent.s')) + '</p></div>' +
-    (rrRemark ? '<div class="gai-rr-remark"><span class="gai-rr-rh">' + esc(gaiT('rr.remark')) + '</span><p>' + esc(rrRemark) + '</p></div>' : '') +
-    '<a class="btn btn-line btn-full" href="mailto:memberstour@kakao.com">' + esc(gaiT('sent.mail')) + '</a></div>');
+  var btn = form.querySelector('button[type=submit]');
+  var ebox = form.querySelector('.mm-submit-err'); if (ebox) ebox.hidden = true;
+  function gaiFail(err) {
+    form._mmBusy = false;
+    mmBtnBusy(btn, false);
+    mmSubmitErrHTML(form, { title: '문의를 접수하지 못했습니다' });
+    mmLogError('inquiry_gai_submit_fail', { message: (err && err.message) || String(err || 'network error'), client_request_id: crid, step: 'inquiries.insert' });
+  }
+  function gaiDone() {
+    form._mmBusy = false;
+    try { if (window.MTA_NOTIFY) MTA_NOTIFY.send('inquiry', payload, { site: 'mantoman' }); } catch (e2) { }
+    /* anon 은 inquiries SELECT 권한이 없어 방금 넣은 행 id 를 돌려받지 못합니다(return=minimal 유지) →
+       notify_routing_v2 가 연락처+본문으로 방금 접수된 문의를 찾아 연결합니다. */
+    if (rr.region_code) gaiRRSubmitRemote(null, rr, fullMsg, payload);
+    var local = load('inquiries', []); local.unshift(payload); save('inquiries', local.slice(0, 30));
+    showSheet('<button class="close" data-act="close-sheet" aria-label="' + esc(gaiT('close')) + '">✕</button><div class="body" style="padding-top:22px">' +
+      '<div class="ok-box"><b>' + esc(gaiT('sent.t')) + '</b><p class="note" style="color:var(--ink2);margin-top:6px">' + esc(gaiT('sent.s')) + '</p></div>' +
+      (rrRemark ? '<div class="gai-rr-remark"><span class="gai-rr-rh">' + esc(gaiT('rr.remark')) + '</span><p>' + esc(rrRemark) + '</p></div>' : '') +
+      '<a class="btn btn-line btn-full" href="mailto:memberstour@kakao.com">' + esc(gaiT('sent.mail')) + '</a></div>');
+  }
+  form._mmBusy = true;
+  mmBtnBusy(btn, true, '전송 중…');
+  if (!sbOn()) { gaiFail(new Error('supabase not configured')); return; }
+  sbFetch('inquiries', { method: 'POST', body: payload, headers: { 'Prefer': 'return=minimal' } })
+    .then(gaiDone)
+    .catch(function (err) {
+      if (mmIsDupErr(err)) { gaiDone(); return; }   /* 같은 요청 ID 가 이미 저장되어 있음 */
+      gaiFail(err);
+    });
 }
 /* ============================================================================
    📎 단체·맞춤 문의 — 일정표·견적 파일 올리기 + 본문 추출 (2026-12-19)
@@ -11544,7 +11681,7 @@ faInit();
   });
 })();
 </script>
-<script src="mm-i18n-data.js?v=20261225d"></script>
+<script src="mm-i18n-data.js?v=20261225e"></script>
 <script src="mm-pass-i18n.js?v=20261216a"></script>
 <script src="brand-i18n.js?v=20261224a"></script>
 <script src="mm-i18n.js?v=20261218b" defer></script>
@@ -12224,7 +12361,7 @@ faInit();
 </script>
 <!-- 🏢 화이트라벨 (2026-12-18) — /amen/ 등 여행사 주소·?agency=AGT-XXX 로 들어오면 로고·회사명·연락처 브랜딩 + 판매사 코드 자동 태깅 -->
 <script src="mm-whitelabel.js?v=20261223a" defer></script>
-<script src="mm-corp.js?v=20261225b" defer></script>
+<script src="mm-corp.js?v=20261225c" defer></script>
 <!-- 🧺 「내 예약」 통합 장바구니 · 지니 AI 추천 카드 (2026-12-16) -->
 <script>window.MTA_BOOK_SITE = 'mm';</script>
 <!-- 👤 회원가입·소셜 로그인 · ⭐ 상품 후기/별점 · 🤝 판매사 코드 추적 (2026-12-16) -->
@@ -12232,7 +12369,7 @@ faInit();
 <script src="mta-reviews.js?v=20261217a" defer></script>
 <script src="mta-notify.js?v=20261221a" defer></script>
 <script src="mta-seller.js?v=20261220a" defer></script>
-<script src="mta-book.js?v=20261224a" defer></script>
+<script src="mta-book.js?v=20261225a" defer></script>
 <script src="mm-book-hooks.js?v=20261216a" defer></script>
 <!-- 📺 엠라이브 (M-Live) · 엠튜브 쇼핑관 — 라이브쇼핑 영상 + 바로 예약 / 장바구니 (2026-12-19) -->
 <script src="mm-live.js?v=20261219c" defer></script>
@@ -12240,7 +12377,7 @@ faInit();
 <script src="mm-spot-finder.js?v=20261219b" defer></script>
 <script src="mm-finance.js?v=20261223a" defer></script>
 <!-- ⛳ 골프 · 🏌️ 파크골프 채널 (2026-12-21) — 채널 탭 · 카드 · 견적 프리필 -->
-<script src="mm-golf.js?v=20261222b" defer></script>
+<script src="mm-golf.js?v=20261225a" defer></script>
 <!-- 🔎 통합 검색 — 상품·골프·파크골프·채널·여행사 + 한글 초성 (2026-12-22) -->
 <script src="mm-search.js?v=20261224b" defer></script>
 <script id="ui-tidy-js-20261216">

@@ -542,6 +542,7 @@
     var codeRaw = G.qCode;
     var mCode = /(AGT-[A-Za-z0-9-]+)/.exec(codeRaw);
     var ref = genRef('GQ');
+    var crid = G.qCrid || (G.qCrid = (window.MM_UUID ? window.MM_UUID() : ('gq-' + Date.now() + '-' + Math.random().toString(16).slice(2, 10))));
     var name = G.qName || ('골프 1분 견적 · ' + typeKo);
     var lines = [];
     lines.push('[골프 1분 간편 견적] ' + ref);
@@ -551,6 +552,7 @@
     lines.push('연락처: ' + G.qContact + ' (' + chKo + ')');
     if (codeRaw) lines.push('유입 채널·전용 코드: ' + codeRaw);
     lines.push('접수: ' + new Date().toISOString() + ' · 화면언어: ' + curLang());
+    lines.push('[요청ID] ' + crid);
     var payload = {
       kind: 'golf_quote', site: 'mantoman', name: name,
       phone: G.qCh === 'phone' ? G.qContact : (G.qCh === 'kakao' ? ('카톡 ' + G.qContact) : ''),
@@ -571,7 +573,7 @@
     post.then(function () {
       quickBusy(false);
       G.qDone = { ref: ref, typeKo: typeKo, regKo: regKo, pax: paxNum, monthKo: monthKo, chKo: chKo };
-      G.qErr = '';
+      G.qErr = ''; G.qCrid = '';
       var host = document.getElementById('golfQuick');
       if (host) host.innerHTML = quickHTML();
       var doneEl = document.getElementById('gqDone');
@@ -579,6 +581,7 @@
     }).catch(function () {
       quickBusy(false);
       quickErr(T('접수 연결이 잠시 지연되고 있어요. 잠시 후 다시 시도하거나 070-7547-5947 · 카카오톡 채널로 문의해 주세요.'));
+      try { if (window.MM_LOG_ERROR) window.MM_LOG_ERROR('golf_quick_submit_fail', { message: 'inquiries.insert failed', client_request_id: crid, ref: ref }); } catch (eL) { }
     });
   }
 

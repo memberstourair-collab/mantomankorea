@@ -14,7 +14,7 @@
 */
 (function () {
   'use strict';
-  var V = '20261220a';
+  var V = '20261225a';
   if (window.MTA_BOOK && window.MTA_BOOK.v === V) return;
 
   var DS = document.documentElement.getAttribute('data-site') ||
@@ -101,7 +101,12 @@
 
     backCart: ['← 내 예약으로', '← Back to my bookings', '← 返回我的预订', '← 予約一覧へ', '← К моим броням', '← Volver', '← Quay lại', '← กลับ', '← Kembali', '← 返回我的預訂', '← Retour', '← رجوع', '← वापस'],
     statusNew: ['접수 완료 · 담당자 확인 중', 'Received · staff checking', '已受理 · 负责人确认中', '受付済 · 担当確認中', 'Принято · проверяем', 'Recibido · en revisión', 'Đã nhận · đang kiểm tra', 'รับแล้ว · กำลังตรวจสอบ', 'Diterima · ditinjau', '已受理 · 負責人確認中', 'Reçu · en cours', 'تم الاستلام · قيد المراجعة', 'प्राप्त · जाँच जारी'],
-    langLabel: ['언어', 'Language', '语言', '言語', 'Язык', 'Idioma', 'Ngôn ngữ', 'ภาษา', 'Bahasa', '語言', 'Langue', 'اللغة', 'भाषा']
+    langLabel: ['언어', 'Language', '语言', '言語', 'Язык', 'Idioma', 'Ngôn ngữ', 'ภาษา', 'Bahasa', '語言', 'Langue', 'اللغة', 'भाषा'],
+    /* 🛡️ 2026-12-25 — 접수 실패를 숨김없이 알리고 다시 시도하게 합니다 */
+    sending: ['전송 중…', 'Sending…', '发送中…', '送信中…', 'Отправка…', 'Enviando…', 'Đang gửi…', 'กำลังส่ง…', 'Mengirim…', '傳送中…', 'Envoi…', 'جارٍ الإرسال…', 'भेजा जा रहा है…'],
+    sendFailT: ['접수하지 못했습니다', 'We could not send your request', '未能提交', '送信できませんでした', 'Не удалось отправить', 'No se pudo enviar', 'Không gửi được yêu cầu', 'ส่งคำขอไม่สำเร็จ', 'Gagal mengirim', '未能傳送', 'Envoi impossible', 'تعذّر الإرسال', 'अनुरोध नहीं भेजा जा सका'],
+    sendFailB: ['통신 오류로 서버에 저장되지 않았습니다. 장바구니와 입력하신 내용은 그대로 남아 있으니 잠시 후 다시 시도해 주세요.', 'A network error stopped your request from reaching our server. Your basket and details are still here — please try again in a moment.', '网络错误，未能保存到服务器。购物车和填写的内容仍然保留，请稍后重试。', '通信エラーでサーバーに保存されませんでした。バスケットと入力内容はそのままです。しばらくしてからもう一度お試しください。', 'Ошибка сети — заявка не сохранена на сервере. Корзина и введённые данные остались. Попробуйте ещё раз чуть позже.', 'Error de red: no se guardó en el servidor. Tu cesta y tus datos siguen ahí; inténtalo de nuevo en unos momentos.', 'Lỗi mạng nên chưa lưu được lên máy chủ. Giỏ và thông tin bạn nhập vẫn còn — vui lòng thử lại sau giây lát.', 'เครือข่ายขัดข้องจึงยังบันทึกที่เซิร์ฟเวอร์ไม่ได้ ตะกร้าและข้อมูลยังอยู่ครบ โปรดลองอีกครั้งในภายหลัง', 'Kesalahan jaringan membuat permintaan belum tersimpan di server. Keranjang dan data Anda masih ada — coba lagi sebentar lagi.', '網路錯誤，未能儲存到伺服器。購物車和填寫的內容仍然保留，請稍後重試。', "Erreur réseau : la demande n'a pas été enregistrée sur le serveur. Panier et saisie conservés — réessayez dans un instant.", 'خطأ في الشبكة فلم يُحفظ الطلب على الخادم. سلتك وبياناتك ما زالت هنا — أعد المحاولة بعد قليل.', 'नेटवर्क गड़बड़ी से सर्वर पर सहेजा नहीं जा सका। बास्केट और भरी जानकारी वैसी ही है — कुछ पल बाद फिर कोशिश करें।'],
+    sendFailC: ['계속 문제가 있으면 070-7547-5947 · memberstourair@gmail.com 으로 연락해 주세요.', 'If it keeps failing, call 070-7547-5947 or email memberstourair@gmail.com.', '如持续失败，请致电 070-7547-5947 或发邮件至 memberstourair@gmail.com。', '解決しない場合は 070-7547-5947 または memberstourair@gmail.com までご連絡ください。', 'Если не получается, позвоните 070-7547-5947 или напишите на memberstourair@gmail.com.', 'Si sigue fallando, llama al 070-7547-5947 o escribe a memberstourair@gmail.com.', 'Nếu vẫn lỗi, hãy gọi 070-7547-5947 hoặc email memberstourair@gmail.com.', 'หากยังไม่สำเร็จ โทร 070-7547-5947 หรืออีเมล memberstourair@gmail.com', 'Jika terus gagal, hubungi 070-7547-5947 atau email memberstourair@gmail.com.', '如持續失敗，請致電 070-7547-5947 或寄信至 memberstourair@gmail.com。', 'Si le problème persiste : 070-7547-5947 ou memberstourair@gmail.com.', 'إن استمرت المشكلة: اتصل بـ 070-7547-5947 أو راسل memberstourair@gmail.com.', 'बार-बार समस्या हो तो 070-7547-5947 पर कॉल करें या memberstourair@gmail.com पर लिखें।']
   };
   var LANG = 'ko';
   function pickLang() {
@@ -208,7 +213,7 @@
 
   /* --------------------------------------------------------------- store */
   var K = { cart: 'mta_mybook_v1', hist: 'mta_mybook_hist_v1', who: 'mta_mybook_who_v1' };
-  var S = { cart: [], hist: [], who: {}, busy: false, view: 'cart', code: '', talkOk: false, lastText: '' };
+  var S = { cart: [], hist: [], who: {}, busy: false, view: 'cart', code: '', talkOk: false, lastText: '', err: '', pendCode: '', pendCrid: '' };
 
   function load() {
     var c = lsGet(K.cart, []);
@@ -417,12 +422,20 @@
     if (!S.cart.length) return;
     S.who = { name: who.name, phone: who.phone, email: who.email };
     saveWho();
-    var code = 'MTA-' + dayCode() + '-' + rand4();
-    var text = summaryText(code, who);
+    /* 🛡️ 2026-12-25 — 재시도는 같은 예약번호·요청 ID (요청 본문 끝 [요청ID]) */
+    var code = S.pendCode || (S.pendCode = 'MTA-' + dayCode() + '-' + rand4());
+    var crid = S.pendCrid || (S.pendCrid = (function () {
+      try { if (window.crypto && typeof crypto.randomUUID === 'function') return crypto.randomUUID(); } catch (eC) { }
+      return 'crid-' + Date.now().toString(36) + '-' + Math.random().toString(36).slice(2, 10) + Math.random().toString(36).slice(2, 10);
+    })());
+    var text = summaryText(code, who) + '\n[요청ID] ' + crid;
     S.busy = true;
+    S.err = '';
     S.lastText = text;
     var btn = document.getElementById('mbkSubmit');
-    if (btn) { btn.disabled = true; btn.textContent = '…'; }
+    var form = document.getElementById('mbkForm');
+    var oldBox = form && form.querySelector('.mbk-fail'); if (oldBox) oldBox.hidden = true;
+    if (btn) { btn.disabled = true; btn.setAttribute('aria-busy', 'true'); btn.innerHTML = '<span class="mbk-spin" aria-hidden="true"></span> ' + esc(T('sending')); }
 
     var payload = {
       kind: 'cart_booking', name: who.name, phone: who.phone, email: who.email || '',
@@ -430,25 +443,45 @@
     };
     var ag = agentCode();
     if (ag) payload.agent_code = ag;
-    sbReq('POST', 'inquiries', payload, 'return=minimal')
+    var errMsg = '';
+    var post = sbReq('POST', 'inquiries', payload, 'return=minimal')
       .then(function () { return true; })
-      .catch(function () {
-        /* agent_code 열이 아직 없으면(SQL 전) 코드 없이 다시 — 예약은 절대 막지지 않습니다 */
+      .catch(function (e1) {
+        errMsg = (e1 && e1.message) || String(e1 || 'insert failed');
+        /* agent_code 열이 아직 없으면(SQL 전) 코드 없이 다시 */
         if (!payload.agent_code) return false;
         delete payload.agent_code;
         return sbReq('POST', 'inquiries', payload, 'return=minimal')
           .then(function () { return true; })
-          .catch(function () { return false; });
-      })
-      .then(function (saved) {
-        /* 🔔 실예약 알림 — 고객 이메일·문자, 지역 파트너, 판매사·기업, 본사 (실패해도 예약 화면에는 영향 없음) */
-        if (saved && window.MTA_NOTIFY) {
-          try { window.MTA_NOTIFY.send('inquiry', payload, { code: code, ref: code, agent_code: ag || '' }); } catch (e) { /* ignore */ }
+          .catch(function (e2) { errMsg = (e2 && e2.message) || errMsg; return false; });
+      });
+    function fail() {
+      S.busy = false;
+      S.err = '1';
+      if (btn) { btn.disabled = false; btn.removeAttribute('aria-busy'); btn.textContent = T('bulk'); }
+      /* 입력값은 그대로 두고 실패 안내 + 대표 연락처를 폼 안에 보여 줍니다 (거짓 완료 화면 금지) */
+      if (form) {
+        var box = form.querySelector('.mbk-fail');
+        if (!box) {
+          box = document.createElement('div');
+          box.className = 'mbk-fail'; box.setAttribute('role', 'alert');
+          var sb = document.getElementById('mbkSubmit');
+          if (sb && sb.parentNode === form) form.insertBefore(box, sb); else form.appendChild(box);
         }
-        return deliverToTalk(code, who, text).then(function () { return saved; })
-          .catch(function () { return saved; });
-      })
-      .then(function () {
+        box.innerHTML = '<b>' + esc(T('sendFailT')) + '</b><p>' + esc(T('sendFailB')) + '</p><p>' + esc(T('sendFailC')) + '</p>';
+        box.hidden = false;
+        try { box.scrollIntoView({ block: 'nearest' }); } catch (eS) { }
+      }
+      toast(T('sendFailT'));
+      try { if (window.MM_LOG_ERROR) window.MM_LOG_ERROR('cart_booking_submit_fail', { message: errMsg || 'inquiries.insert failed', client_request_id: crid, code: code, site: SITE }); } catch (eL) { }
+    }
+    function finish(saved) {
+      if (!saved) { fail(); return; }
+      /* 🔔 실예약 알림 — 고객 이메일·문자, 지역 파트너, 판매사·기업, 본사 (실패해도 예약 화면에는 영향 없음) */
+      if (window.MTA_NOTIFY) {
+        try { window.MTA_NOTIFY.send('inquiry', payload, { code: code, ref: code, agent_code: ag || '' }); } catch (e) { /* ignore */ }
+      }
+      deliverToTalk(code, who, text).catch(function () { return null; }).then(function () {
         var hist = {
           code: code, at: nowISO(), n: S.cart.length, total: total(),
           names: S.cart.map(function (x) { return x.title; }).slice(0, 6),
@@ -456,14 +489,15 @@
         };
         S.hist.unshift(hist); saveHist();
         S.cart = []; saveCart(); badge();
-        S.code = code; S.view = 'done'; S.busy = false;
+        S.code = code; S.view = 'done'; S.busy = false; S.err = ''; S.pendCode = ''; S.pendCrid = '';
         render();
-      })
-      .catch(function () {
-        S.busy = false;
-        if (btn) { btn.disabled = false; btn.textContent = T('bulk'); }
-        toast(LANG === 'ko' ? '접수 중 문제가 있었습니다. 잠시 후 다시 시도해 주세요.' : 'Could not send. Please try again.');
       });
+    }
+    post.then(function (saved) {
+      /* 같은 요청 ID 가 이미 저장되어 있음(23505)이라 거절돼도 앞선 시도가 저장된 것 */
+      if (!saved && /23505|duplicate key|client_request_id/i.test(errMsg)) saved = true;
+      finish(saved);
+    }).catch(function () { fail(); });
   }
 
   /* ----------------------------------------------------------------- render */
@@ -502,6 +536,7 @@
         '<label><span>' + esc(T('email')) + '</span><input id="mbkEmail" name="email" type="email" inputmode="email" autocomplete="email" maxlength="80" placeholder="' + esc(T('emailHint')) + '" value="' + esc(S.who.email || '') + '"></label>' +
         '<div class="mbk-two"><label><span>' + esc(T('date')) + '</span><input id="mbkDate" name="date" type="date"></label>' +
         '<label><span>' + esc(T('memo')) + '</span><input id="mbkMemo" name="memo" maxlength="120" placeholder=""></label></div>' +
+        (S.err ? '<div class="mbk-fail" role="alert"><b>' + esc(T('sendFailT')) + '</b><p>' + esc(T('sendFailB')) + '</p><p>' + esc(T('sendFailC')) + '</p></div>' : '') +
         '<button type="submit" class="mbk-go" id="mbkSubmit">' + esc(T('bulk')) + '</button>' +
         '<p class="mbk-note">' + esc(T('talkLine')) + '</p>' +
         '</form>' +
@@ -570,6 +605,12 @@
       '.mbk-go{width:100%;border:0;border-radius:12px;background:linear-gradient(135deg,#12B7B0,#06807D);color:#fff;font-weight:900;font-size:13.5px;padding:12px;cursor:pointer;letter-spacing:-.01em}',
       '.mbk-go.big{font-size:13px;margin-top:10px}.mbk-go.kakao{background:#FEE500;color:#3C1E1E;margin-top:7px}',
       '.mbk-go[disabled]{opacity:.6}',
+      '.mbk-fail{margin:8px 0 2px;padding:10px 11px;border-radius:12px;background:#FDECEC;border:1px solid #F3C4C1;color:#7A1F1C;text-align:left}',
+      '.mbk-fail b{display:block;font-size:12.5px;color:#9A2420;margin-bottom:3px}',
+      '.mbk-fail p{margin:0 0 3px;font-size:11px;line-height:1.5;color:#7A2E2A}',
+      '.mbk-fail p:last-child{font-weight:800;color:#5F2320;margin:0}',
+      '.mbk-spin{display:inline-block;width:12px;height:12px;border:2px solid currentColor;border-right-color:transparent;border-radius:50%;vertical-align:-2px;animation:mbkspin .7s linear infinite}',
+      '@keyframes mbkspin{to{transform:rotate(360deg)}}',
       '.mbk-note{font-size:10.5px;color:#6B7E8A;margin:2px 0 0;line-height:1.45}',
       '.mbk-foot{display:flex;justify-content:center;margin-top:6px}',
       '.mbk-clear{border:1px solid var(--mbk-line);background:#fff;color:#6B7E8A;border-radius:999px;font-size:11px;font-weight:800;padding:6px 12px;cursor:pointer}',
@@ -637,6 +678,7 @@
     var w = document.getElementById('mbkWrap');
     if (!w) return;
     if (S.view === 'done') S.view = 'cart';
+    S.err = '';
     render();
     w.classList.add('on');
     document.body.style.overflow = 'hidden';

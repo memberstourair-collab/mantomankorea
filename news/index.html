@@ -3,21 +3,28 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#0b3b5b">
-<title>SL 글로벌 매거진 · SKY · LAND 글로벌 여행 매거진 | SL Global Magazine</title>
-<meta name="description" content="SL 글로벌 매거진(SL Global Magazine) — 푸른 하늘(Sky)과 골드 땅(Land)을 잇는 글로벌 여행 매거진. 한국 로컬, 글로벌 로컬, 축제·미식, 관광 산업, 현장 포토·영상.">
+<meta name="theme-color" content="#004D45">
+<title>SL 글로벌 타임즈 코리아 · SL Global Times Korea</title>
+<meta name="description" content="SL 글로벌 타임즈 코리아(SL Global Times Korea) — 푸른 하늘(Sky)과 골드 땅(Land)을 잇는 글로벌 여행 신문. 한국 로컬, 글로벌 로컬, 축제·미식, 관광 산업, 현장 포토·영상.">
 <meta name="robots" content="index,follow">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="SL 글로벌 매거진 · SKY · LAND 글로벌 여행 매거진 | SL Global Magazine">
-<meta property="og:title" content="SL 글로벌 매거진 · SKY · LAND 글로벌 여행 매거진 | SL Global Magazine">
-<meta property="og:description" content="푸른 하늘과 골드 땅, SKY · LAND로 세계를 잇는 글로벌 여행 매거진.">
+<meta property="og:site_name" content="SL 글로벌 타임즈 코리아 · SL Global Times Korea">
+<meta property="og:title" content="SL 글로벌 타임즈 코리아 · SL Global Times Korea">
+<meta property="og:description" content="푸른 하늘과 골드 땅, SKY · LAND로 세계를 잇는 글로벌 여행 신문.">
 <meta property="og:url" content="https://mantomankorea.com/news/">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://mantomankorea.com/news/assets/sl-og-1200x630.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="SL 글로벌 타임즈 코리아 — SL Global Times Korea">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="SL 글로벌 매거진 · SKY · LAND 글로벌 여행 매거진 | SL Global Magazine">
-<meta name="twitter:description" content="푸른 하늘과 골드 땅, SKY · LAND로 세계를 잇는 글로벌 여행 매거진.">
+<meta name="twitter:title" content="SL 글로벌 타임즈 코리아 · SL Global Times Korea">
+<meta name="twitter:description" content="푸른 하늘과 골드 땅, SKY · LAND로 세계를 잇는 글로벌 여행 신문.">
+<meta name="twitter:image" content="https://mantomankorea.com/news/assets/sl-og-1200x630.png">
 <link rel="canonical" href="https://mantomankorea.com/news/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230B3B5B'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='15.5' font-weight='700' text-anchor='middle'%3E%3Ctspan fill='%2338BDF8'%3ES%3C/tspan%3E%3Ctspan fill='%23D4A853'%3EL%3C/tspan%3E%3C/text%3E%3C/svg%3E">
-<link rel="stylesheet" href="assets/news.css?v=20261224b">
+<link rel="icon" type="image/png" sizes="64x64" href="assets/sl-favicon-64.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/sl-apple-touch-180.png">
+<link rel="stylesheet" href="assets/news.css?v=20261226a">
 <link rel="preload" href="assets/fonts/hlt-serif-ko.woff2" as="font" type="font/woff2" crossorigin>
 </head>
 <body>
@@ -28,7 +35,7 @@
     <div class="head-top">
       <button type="button" class="head-back" id="headBack" aria-label="뒤로 가기"><span data-i18n="back">← 뒤로</span></button>
       <p class="head-meta">
-        <span class="edition" data-i18n="edition">창간 준비호 · 글로벌 여행 매거진</span>
+        <span class="edition" data-i18n="edition">창간 준비호 · 글로벌 여행 신문</span>
         <span class="meta-sep" aria-hidden="true"></span>
         <span id="issueDate">2026년 12월 17일 목요일</span>
       </p>
@@ -37,12 +44,12 @@
           <label class="sr-only" for="searchInput" data-i18n="searchLabel">기사 검색</label>
           <svg class="search-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.6"/><path d="M16.2 16.2 21 21"/></svg>
           <input id="searchInput" type="search" name="q" placeholder="기사 검색" data-i18n-ph="searchPh" enterkeyhint="search">
-          <button type="button" class="search-clear" id="searchClear" aria-label="검색어 지우기" hidden>
+          <button type="button" class="search-clear" id="searchClear" aria-label="검색어 지우기" data-i18n-aria="searchClearAria" hidden>
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
           </button>
         </form>
-        <div class="lang" id="langSwitch" role="group" aria-label="언어 전환 / Language">
-          <button type="button" data-lang="ko" aria-pressed="true">한국어</button>
+        <div class="lang" id="langSwitch" role="group" aria-label="언어 전환 / Language" data-i18n-aria="langGroupAria">
+          <button type="button" data-lang="ko" aria-pressed="true">KO</button>
           <button type="button" data-lang="en" aria-pressed="false">EN</button>
           <button type="button" data-lang="ja" aria-pressed="false">日本語</button>
           <button type="button" data-lang="zh" aria-pressed="false">中文</button>
@@ -54,26 +61,24 @@
       </div>
     </div>
 
-    <a class="masthead" href="./" aria-label="SL 글로벌 매거진 홈">
+    <a class="masthead" href="./" aria-label="SL 글로벌 타임즈 코리아 홈">
+      <img class="mast-logo" id="mastLogo" src="assets/sl-logo-horizontal.png" alt="SL 글로벌 타임즈 코리아 — SL Global Times Korea" width="955" height="251" decoding="async">
+      <h1 class="mast-title"><span id="mastName">SL 글로벌 타임즈 코리아</span></h1>
+      <p class="mast-tag" data-i18n="tagline">SKY · LAND — 하늘과 땅을 잇는 글로벌 여행 신문</p>
       <span class="mast-rule" aria-hidden="true"></span>
-      <h1 class="mast-title">
-        <span class="mast-ko" id="mastKo"><span class="sl-s">S</span><span class="sl-l">L</span> 글로벌 매거진</span>
-      </h1>
-      <p class="mast-en" id="mastEn">SL Global Magazine</p>
-      <p class="mast-tag" data-i18n="tagline">SKY · LAND — 하늘과 땅을 잇는 글로벌 여행 매거진</p>
     </a>
 
-    <nav class="catnav" id="catNav" aria-label="기사 카테고리"></nav>
+    <nav class="catnav" id="catNav" aria-label="기사 카테고리" data-i18n-aria="catNavAria"></nav>
   </div>
 </header>
 
-<div class="ticker" id="ticker" aria-label="속보">
+<div class="ticker" id="ticker" aria-label="속보" data-i18n-aria="tickerAria">
   <div class="ticker-inner">
     <span class="ticker-label" data-i18n="breaking">속보</span>
     <div class="ticker-viewport">
       <div class="ticker-track" id="tickerTrack"></div>
     </div>
-    <button type="button" class="ticker-pause" id="tickerPause" aria-label="속보 멈춤" aria-pressed="false">
+    <button type="button" class="ticker-pause" id="tickerPause" aria-label="속보 멈춤" data-i18n-aria="tickerPauseAria" aria-pressed="false">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14"/></svg>
     </button>
   </div>
@@ -90,7 +95,7 @@
     <span class="partner-go"><span data-i18n="partnerGo">구경하기</span> <span aria-hidden="true">↗</span></span>
   </a>
 
-  <section class="lead" id="lead" aria-label="주요 기사"></section>
+  <section class="lead" id="lead" aria-label="주요 기사" data-i18n-aria="leadAria"></section>
 
   <div class="content-row">
     <section class="stream" id="stream" aria-labelledby="streamTitle" tabindex="-1">
@@ -105,7 +110,7 @@
       </p>
     </section>
 
-    <aside class="rail" aria-label="부가 정보">
+    <aside class="rail" aria-label="부가 정보" data-i18n-aria="railAria">
       <section class="rail-box">
         <h3 class="rail-h" data-i18n="railRank">많이 읽은 기사</h3>
         <ol class="rank" id="rankList"></ol>
@@ -135,19 +140,19 @@
 <footer class="site-foot">
   <div class="foot-inner">
     <div class="foot-top">
-      <p class="foot-logo">SL 글로벌 매거진 <span>SKY · LAND · SL Global Magazine</span></p>
-      <p class="foot-slogan" data-i18n="tagline">SKY · LAND — 하늘과 땅을 잇는 글로벌 여행 매거진</p>
+      <p class="foot-logo"><span class="foot-logo-name" id="footBrand">SL 글로벌 타임즈 코리아</span> <span class="foot-logo-sub" data-i18n="footSub">SKY · LAND · SL Global Times Korea</span></p>
+      <p class="foot-slogan" data-i18n="tagline">SKY · LAND — 하늘과 땅을 잇는 글로벌 여행 신문</p>
     </div>
 
     <dl class="foot-legal">
-      <div><dt>제호</dt><dd>SL 글로벌 매거진 — 하늘과 땅을 잇는 글로벌 여행 매거진 (SL Global Magazine)</dd></div>
-      <div><dt>발행·운영</dt><dd>멤버스투어 (MEMBERS Tour)</dd></div>
-      <div><dt>대표 · 편집</dt><dd>이승우</dd></div>
-      <div><dt>발행소</dt><dd>서울특별시 중구 세종대로21길 49, 오양수산빌딩 별관 317호</dd></div>
-      <div><dt>문의 · 제보</dt><dd>070-7547-5947 · memberstour@kakao.com — 상단 ‘기사 송고(편집국)’에서도 보내실 수 있습니다</dd></div>
+      <div><dt data-i18n="legalMasthead">제호</dt><dd data-i18n="legalMastheadV">SL 글로벌 타임즈 코리아 — 하늘과 땅을 잇는 글로벌 여행 신문 (SL Global Times Korea)</dd></div>
+      <div><dt data-i18n="legalPublisher">발행·운영</dt><dd data-i18n="legalPublisherV">멤버스투어 (MEMBERS Tour)</dd></div>
+      <div><dt data-i18n="legalEditor">대표 · 편집</dt><dd data-i18n="legalEditorV">이승우</dd></div>
+      <div><dt data-i18n="legalOffice">발행소</dt><dd data-i18n="legalOfficeV">서울특별시 중구 세종대로21길 49, 오양수산빌딩 별관 317호</dd></div>
+      <div><dt data-i18n="legalContact">문의 · 제보</dt><dd data-i18n="legalContactV">070-7547-5947 · memberstour@kakao.com — 상단 ‘기사 송고(편집국)’에서도 보내실 수 있습니다</dd></div>
     </dl>
 
-    <p class="foot-law" data-i18n="footLaw">SL 글로벌 매거진(SL Global Magazine)은 멤버스투어(MEMBERS Tour)가 발행·운영하는 글로벌 여행 매거진입니다. 푸른 하늘(Sky)과 골드 땅(Land)을 잇는 시선으로 취재와 제보로 만든 기사를 싣고, 창간 준비호에는 지역을 소개하는 샘플 콘텐츠와 자료사진이 함께 들어 있습니다.</p>
+    <p class="foot-law" data-i18n="footLaw">SL 글로벌 타임즈 코리아(SL Global Times Korea)는 멤버스투어(MEMBERS Tour)가 발행·운영하는 글로벌 여행 신문입니다. 푸른 하늘(Sky)과 골드 땅(Land)을 잇는 시선으로 취재와 제보로 만든 기사를 싣고, 창간 준비호에는 지역을 소개하는 샘플 콘텐츠와 자료사진이 함께 들어 있습니다.</p>
 
     <div class="foot-links">
       <button type="button" class="link-btn" data-info="youth" data-i18n="footYouth">청소년보호정책</button>
@@ -160,7 +165,7 @@
       <span class="foot-net-hd" data-i18n="footNet">파트너 · 네트워크</span>
       <a class="foot-net-a" href="https://www.happyceo.or.kr/" target="_blank" rel="noopener"><span data-i18n="partnerName">행복한경영대학</span> <span data-i18n="partnerFoot">공식 홈페이지 ↗</span></a>
     </div>
-    <p class="foot-copy">© 2026 SL 글로벌 매거진 · SL Global Magazine · SKY · LAND. Published by MEMBERS Tour. All rights reserved.</p>
+    <p class="foot-copy" data-i18n="footCopy">© 2026 SL 글로벌 타임즈 코리아 · SL Global Times Korea · SKY · LAND. Published by MEMBERS Tour. All rights reserved.</p>
   </div>
 </footer>
 
@@ -173,7 +178,7 @@
         <button type="button" class="sheet-back" id="artBack" aria-label="뒤로 가기"><span data-i18n="back">← 뒤로</span></button>
         <span class="sheet-kicker" id="aKicker"></span>
       </div>
-      <button type="button" class="sheet-close" data-close="article" aria-label="기사 닫기">
+      <button type="button" class="sheet-close" data-close="article" aria-label="기사 닫기" data-i18n-aria="closeArticleAria">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
       </button>
     </div>
@@ -187,7 +192,7 @@
   <div class="sheet-panel sheet-panel--editor" tabindex="-1" role="dialog" aria-modal="true" aria-labelledby="edTitle">
     <div class="sheet-bar">
       <span class="sheet-kicker" data-i18n="edDesk">편집국</span>
-      <button type="button" class="sheet-close" data-close="editor" aria-label="편집국 닫기">
+      <button type="button" class="sheet-close" data-close="editor" aria-label="편집국 닫기" data-i18n-aria="closeEditorAria">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
       </button>
     </div>
@@ -198,7 +203,7 @@
       <form class="ed-form" id="submitForm" novalidate>
         <div class="field">
           <label for="edHeadline" data-i18n="edHeadline">제목</label>
-          <input id="edHeadline" name="headline" type="text" maxlength="90" required placeholder="예: 은평 골목의 40년 철물점">
+          <input id="edHeadline" name="headline" type="text" maxlength="90" required placeholder="예: 은평 골목의 40년 철물점" data-i18n-ph="edPhHeadline">
         </div>
         <div class="field-row">
           <div class="field">
@@ -207,16 +212,16 @@
           </div>
           <div class="field">
             <label for="edAuthor" data-i18n="edAuthor">작성자</label>
-            <input id="edAuthor" name="author" type="text" maxlength="30" required placeholder="예: 이승우">
+            <input id="edAuthor" name="author" type="text" maxlength="30" required placeholder="예: 이승우" data-i18n-ph="edPhAuthor">
           </div>
         </div>
         <div class="field">
           <label for="edDek" data-i18n="edDek">요약</label>
-          <textarea id="edDek" name="dek" rows="2" maxlength="220" required placeholder="한두 문장으로 요약"></textarea>
+          <textarea id="edDek" name="dek" rows="2" maxlength="220" required placeholder="한두 문장으로 요약" data-i18n-ph="edPhDek"></textarea>
         </div>
         <div class="field">
           <label for="edBody" data-i18n="edBody">본문</label>
-          <textarea id="edBody" name="body" rows="7" required placeholder="현장에서 본 것, 들은 것을 그대로 적어 주세요. 문단은 빈 줄로 나눕니다."></textarea>
+          <textarea id="edBody" name="body" rows="7" required placeholder="현장에서 본 것, 들은 것을 그대로 적어 주세요. 문단은 빈 줄로 나눕니다." data-i18n-ph="edPhBody"></textarea>
         </div>
         <p class="ed-error" id="edError" role="alert" hidden></p>
         <div class="ed-actions">
@@ -243,7 +248,7 @@
   <div class="sheet-panel sheet-panel--info" tabindex="-1" role="dialog" aria-modal="true" aria-labelledby="infoTitle">
     <div class="sheet-bar">
       <span class="sheet-kicker" data-i18n="infoKicker">안내</span>
-      <button type="button" class="sheet-close" data-close="info" aria-label="닫기">
+      <button type="button" class="sheet-close" data-close="info" aria-label="닫기" data-i18n-aria="closeAria">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
       </button>
     </div>
@@ -257,6 +262,6 @@
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script src="assets/articles.js?v=20261225c"></script>
-<script src="assets/news.js?v=20261225c"></script>
+<script src="assets/news.js?v=20261226a"></script>
 </body>
 </html>

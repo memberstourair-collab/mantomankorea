@@ -1,8 +1,11 @@
-# SL 글로벌 매거진 · SL Global Magazine (news/)
+# SL 글로벌 타임즈 코리아 · SL Global Times Korea (news/)
 
 `https://mantomankorea.com/news/` — 멤버스투어(MEMBERS Tour)가 발행·운영하는
-글로벌 여행 매거진(SKY · LAND — 하늘과 땅을 잇는 글로벌 여행 매거진)입니다.
+글로벌 여행 신문(SKY · LAND — 하늘과 땅을 잇는 글로벌 여행 신문)입니다.
 2026-12-24 리브랜딩: 푸른 하늘(Sky) × 골드 땅(Land) 팔레트 · SL 모노그램.
+2026-12-26 제호·마스터헤드 개편: **SL 글로벌 타임즈 코리아** — 가로 마스터 로고(`assets/sl-logo-horizontal.png`),
+세로 마스터(`assets/sl-logo-vertical.png`), 파비콘·앱 아이콘(`sl-favicon-64.png`, `sl-apple-touch-180.png`),
+OG 이미지(`sl-og-1200x630.png`) 적용. 딥틸 `#004D45` · 틸 `#019882` × 샴페인 골드 `#C9A227` 언론사 디자인.
 이 폴더는 서브페이지로 배포되며, 원본 시안은
 `memberstour/king-language-apps` 의 `gh-pages` `news/` 였습니다.
 

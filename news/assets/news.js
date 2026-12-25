@@ -1,15 +1,16 @@
 /* =========================================================================
-   SL 글로벌 매거진 · SL Global Magazine (SKY × LAND) — app logic
+   SL 글로벌 타임즈 코리아 · SL Global Times Korea (SKY × LAND) — app logic
    2026-12-24 리브랜딩: 푸른 하늘(Sky) × 골드 땅(Land)
+   2026-12-26 제호·마스터헤드 개편: SL 글로벌 타임즈 코리아 (딥틸 #004D45 × 샴페인 골드 #C9A227)
    ========================================================================= */
 (function () {
   'use strict';
 
   var BRAND = {
-    ko: { name: 'SL 글로벌 매거진', alt: 'SL Global Magazine' },
-    en: { name: 'SL Global Magazine', alt: 'Sky & Land' },
-    ja: { name: 'SL グローバルマガジン', alt: 'SL Global Magazine' },
-    zh: { name: 'SL 环球杂志', alt: 'SL Global Magazine' }
+    ko: { name: 'SL 글로벌 타임즈 코리아', alt: 'SL 글로벌 타임즈 코리아 — SL Global Times Korea' },
+    en: { name: 'SL Global Times Korea', alt: 'SL Global Times Korea' },
+    ja: { name: 'SL グローバル・タイムズ・コリア', alt: 'SL グローバル・タイムズ・コリア — SL Global Times Korea' },
+    zh: { name: 'SL 全球时报 韩国', alt: 'SL 全球时报 韩国 — SL Global Times Korea' }
   };
   var LOCALE = { ko: 'ko-KR', en: 'en-GB', ja: 'ja-JP', zh: 'zh-CN' };
 
@@ -27,13 +28,60 @@
     skip: { ko: '본문으로 바로 가기', en: 'Skip to content', ja: '本文へ', zh: '跳到正文' },
     back: { ko: '← 뒤로', en: '← Back', ja: '← 戻る', zh: '← 返回' },
     backAria: { ko: '뒤로 가기', en: 'Go back', ja: '戻る', zh: '返回' },
-    edition: { ko: '창간 준비호 · 글로벌 여행 매거진', en: 'Launch edition · Global Travel Magazine', ja: '創刊準備号 · グローバルトラベルマガジン', zh: '创刊准备号 · 全球旅行杂志' },
+    edition: { ko: '창간 준비호 · 글로벌 여행 신문', en: 'Launch edition · Global Travel Newspaper', ja: '創刊準備号 · グローバル旅行新聞', zh: '创刊准备号 · 全球旅行报' },
     tagline: {
-      ko: 'SKY · LAND — 하늘과 땅을 잇는 글로벌 여행 매거진',
-      en: 'Sky & Land — Connecting Sky and Land in Travel',
-      ja: '空と大地をつなぐグローバルトラベルマガジン',
-      zh: 'Sky · Land — 连接天空与大地的全球旅行杂志'
+      ko: 'SKY · LAND — 하늘과 땅을 잇는 글로벌 여행 신문',
+      en: 'Sky & Land — Connecting Sky and Land in Global Travel',
+      ja: '空と大地をつなぐグローバル旅行新聞',
+      zh: 'Sky · Land — 连接天空与大地的全球旅行报'
     },
+    /* 2026-12-26 — 푸터 발행 정보·저작권·편집국 입력 예시 (EN/JA/ZH 한국어 누수 방지) */
+    legalMasthead: { ko: '제호', en: 'Masthead', ja: '紙名', zh: '报头' },
+    legalMastheadV: {
+      ko: 'SL 글로벌 타임즈 코리아 — 하늘과 땅을 잇는 글로벌 여행 신문 (SL Global Times Korea)',
+      en: 'SL Global Times Korea — Global travel newspaper',
+      ja: 'SL グローバル・タイムズ・コリア — 空と大地をつなぐグローバル旅行新聞',
+      zh: 'SL 全球时报 韩国 — 连接天空与大地的全球旅行报'
+    },
+    legalPublisher: { ko: '발행·운영', en: 'Publisher', ja: '発行・運営', zh: '发行·运营' },
+    legalPublisherV: { ko: '멤버스투어 (MEMBERS Tour)', en: 'MEMBERS Tour', ja: 'MEMBERS Tour', zh: 'MEMBERS Tour' },
+    legalEditor: { ko: '대표 · 편집', en: 'Editor-in-chief', ja: '代表・編集', zh: '代表·编辑' },
+    legalEditorV: { ko: '이승우', en: 'Lee Seung-woo', ja: 'イ・スンウ', zh: '李承佑' },
+    legalOffice: { ko: '발행소', en: 'Address', ja: '発行所', zh: '报社地址' },
+    legalOfficeV: {
+      ko: '서울특별시 중구 세종대로21길 49, 오양수산빌딩 별관 317호',
+      en: '317, Oyang Fisheries Bldg. Annex, 49 Sejong-daero 21-gil, Jung-gu, Seoul, Republic of Korea',
+      ja: 'ソウル特別市 中区 世宗大路21ギル 49 オヤン水産ビル別館 317号',
+      zh: '大韩民国 首尔特别市中区 世宗大路21街 49号 317室'
+    },
+    legalContact: { ko: '문의 · 제보', en: 'Contact', ja: 'お問い合わせ・情報提供', zh: '咨询·爆料' },
+    legalContactV: {
+      ko: '070-7547-5947 · memberstour@kakao.com — 상단 ‘기사 송고(편집국)’에서도 보내실 수 있습니다',
+      en: '070-7547-5947 · memberstour@kakao.com — or use “Submit a story” at the top',
+      ja: '070-7547-5947 · memberstour@kakao.com — 上部の「記事投稿」からも送れます',
+      zh: '070-7547-5947 · memberstour@kakao.com — 也可通过顶部“投稿”发送'
+    },
+    searchClearAria: { ko: '검색어 지우기', en: 'Clear search', ja: '検索語を消す', zh: '清除搜索词' },
+    langGroupAria: { ko: '언어 전환 / Language', en: 'Language', ja: '言語切替 / Language', zh: '语言切换 / Language' },
+    catNavAria: { ko: '기사 카테고리', en: 'Story categories', ja: '記事カテゴリ', zh: '报道分类' },
+    tickerAria: { ko: '속보', en: 'Breaking news', ja: '速報', zh: '快讯' },
+    tickerPauseAria: { ko: '속보 멈춤', en: 'Pause breaking news', ja: '速報を止める', zh: '暂停快讯' },
+    leadAria: { ko: '주요 기사', en: 'Top stories', ja: '主要記事', zh: '头条' },
+    railAria: { ko: '부가 정보', en: 'More information', ja: '関連情報', zh: '附加信息' },
+    closeArticleAria: { ko: '기사 닫기', en: 'Close story', ja: '記事を閉じる', zh: '关闭报道' },
+    closeEditorAria: { ko: '편집국 닫기', en: 'Close the newsroom desk', ja: '編集局を閉じる', zh: '关闭编辑部' },
+    closeAria: { ko: '닫기', en: 'Close', ja: '閉じる', zh: '关闭' },
+    footSub: { ko: 'SKY · LAND · SL Global Times Korea', en: 'SKY · LAND · SL Global Times Korea', ja: 'SKY · LAND · SL Global Times Korea', zh: 'SKY · LAND · SL Global Times Korea' },
+    footCopy: {
+      ko: '© 2026 SL 글로벌 타임즈 코리아 · SL Global Times Korea · SKY · LAND. Published by MEMBERS Tour. All rights reserved.',
+      en: '© 2026 SL Global Times Korea · SKY · LAND. Published by MEMBERS Tour. All rights reserved.',
+      ja: '© 2026 SL グローバル・タイムズ・コリア · SL Global Times Korea · SKY · LAND. Published by MEMBERS Tour. All rights reserved.',
+      zh: '© 2026 SL 全球时报 韩国 · SL Global Times Korea · SKY · LAND. Published by MEMBERS Tour. All rights reserved.'
+    },
+    edPhHeadline: { ko: '예: 은평 골목의 40년 철물점', en: 'e.g. A 40-year hardware shop in an Eunpyeong alley', ja: '例：恩平（ウンピョン）の路地の40年の金物屋', zh: '例如：恩平小巷里经营40年的五金店' },
+    edPhAuthor: { ko: '예: 이승우', en: 'e.g. Lee Seung-woo', ja: '例：イ・スンウ', zh: '例如：李承佑' },
+    edPhDek: { ko: '한두 문장으로 요약', en: 'Summarise in one or two sentences', ja: '1〜2文で要約', zh: '用一两句话概括' },
+    edPhBody: { ko: '현장에서 본 것, 들은 것을 그대로 적어 주세요. 문단은 빈 줄로 나눕니다.', en: 'Write what you saw and heard on the ground. Separate paragraphs with a blank line.', ja: '現場で見たこと、聞いたことをそのままお書きください。段落は空行で区切ります。', zh: '请把现场所见所闻原样写下来。段落之间空一行。' },
     /* 2026-12-24 — 파트너 네트워크: 행복한경영대학 공식 홈페이지 ↗ (새 탭) */
     partnerKicker: { ko: '파트너 네트워크', en: 'Partner network', ja: 'パートナーネットワーク', zh: '合作伙伴网络' },
     partnerName: { ko: '행복한경영대학', en: 'Happy CEO University', ja: '幸福な経営大学', zh: '幸福经营大学' },
@@ -63,10 +111,10 @@
     emptyTitle: { ko: '조건에 맞는 기사가 없습니다.', en: 'No stories match this filter.', ja: '条件に合う記事がありません。', zh: '没有符合条件的报道。' },
     emptyReset: { ko: '전체 기사 보기', en: 'Show all stories', ja: 'すべての記事を見る', zh: '查看全部报道' },
     footLaw: {
-      ko: 'SL 글로벌 매거진(SL Global Magazine)은 멤버스투어(MEMBERS Tour)가 발행·운영하는 글로벌 여행 매거진입니다. 푸른 하늘(Sky)과 골드 땅(Land)을 잇는 시선으로 취재와 제보로 만든 기사를 싣고, 창간 준비호에는 지역을 소개하는 샘플 콘텐츠와 자료사진이 함께 들어 있습니다.',
-      en: 'SL Global Magazine is a global travel magazine published and run by MEMBERS Tour, connecting Sky and Land. It runs stories made from reporting and reader tips; this launch edition also carries sample features and reference photographs.',
-      ja: 'SL グローバルマガジンは、空と大地をつなぐ視点でメンバースツアー（MEMBERS Tour）が発行・運営するグローバル旅行マガジンです。取材と情報提供から作った記事を掲載し、創刊準備号には地域紹介のサンプルと資料写真も含まれます。',
-      zh: 'SL 环球杂志是由 MEMBERS Tour（成员旅行社）发行运营的全球旅行杂志，连接天空与大地。刊登取材与读者提供的报道，创刊准备号还包含地区介绍的样例内容与资料照片。'
+      ko: 'SL 글로벌 타임즈 코리아(SL Global Times Korea)는 멤버스투어(MEMBERS Tour)가 발행·운영하는 글로벌 여행 신문입니다. 푸른 하늘(Sky)과 골드 땅(Land)을 잇는 시선으로 취재와 제보로 만든 기사를 싣고, 창간 준비호에는 지역을 소개하는 샘플 콘텐츠와 자료사진이 함께 들어 있습니다.',
+      en: 'SL Global Times Korea is a global travel newspaper published and run by MEMBERS Tour, connecting Sky and Land. It runs stories made from reporting and reader tips; this launch edition also carries sample features and reference photographs.',
+      ja: 'SL グローバル・タイムズ・コリアは、空と大地をつなぐ視点でメンバースツアー（MEMBERS Tour）が発行・運営するグローバル旅行新聞です。取材と情報提供から作った記事を掲載し、創刊準備号には地域紹介のサンプルと資料写真も含まれます。',
+      zh: 'SL 全球时报 韩国是由 MEMBERS Tour（成员旅行社）发行运营的全球旅行报，连接天空与大地。刊登取材与读者提供的报道，创刊准备号还包含地区介绍的样例内容与资料照片。'
     },
     footYouth: { ko: '청소년보호정책', en: 'Youth protection policy', ja: '青少年保護方針', zh: '青少年保护政策' },
     footEthics: { ko: '기사 윤리·정정 보도', en: 'Ethics & corrections', ja: '記事倫理・訂正方針', zh: '报道伦理·更正' },
@@ -129,19 +177,19 @@
     youth: {
       title: { ko: '청소년보호정책', en: 'Youth protection policy', ja: '青少年保護方針', zh: '青少年保护政策' },
       body: {
-        ko: ['SL 글로벌 매거진은 청소년이 유해한 정보에 노출되지 않도록 다음과 같이 운영합니다.', '청소년 유해 매체물은 게재하지 않으며, 제보·송고된 기사도 게재 전 같은 기준으로 확인합니다.', '청소년보호책임자는 이승우이며, 관련 신고는 편집국 메일로 접수합니다.'],
-        en: ['SL Global Magazine operates so that young readers are not exposed to harmful material.', 'We publish no material harmful to youth, and stories submitted through the desk are checked against the same standard before publication.', 'The youth protection officer is Lee Seung-woo; reports go to the newsroom mailbox.'],
-        ja: ['SL グローバルマガジンは青少年が有害情報に触れないよう運営します。', '青少年に有害な資料は掲載せず、投稿記事も掲載前に同じ基準で確認します。', '青少年保護責任者はイ・スンウで、通報は編集局のメールで受け付けます。'],
-        zh: ['SL 环球杂志确保青少年不接触有害信息。', '不刊载对青少年有害的内容，投稿也会按同一标准在刊发前审核。', '青少年保护负责人为李承佑，举报请发送至编辑部邮箱。']
+        ko: ['SL 글로벌 타임즈 코리아는 청소년이 유해한 정보에 노출되지 않도록 다음과 같이 운영합니다.', '청소년 유해 매체물은 게재하지 않으며, 제보·송고된 기사도 게재 전 같은 기준으로 확인합니다.', '청소년보호책임자는 이승우이며, 관련 신고는 편집국 메일로 접수합니다.'],
+        en: ['SL Global Times Korea operates so that young readers are not exposed to harmful material.', 'We publish no material harmful to youth, and stories submitted through the desk are checked against the same standard before publication.', 'The youth protection officer is Lee Seung-woo; reports go to the newsroom mailbox.'],
+        ja: ['SL グローバル・タイムズ・コリアは青少年が有害情報に触れないよう運営します。', '青少年に有害な資料は掲載せず、投稿記事も掲載前に同じ基準で確認します。', '青少年保護責任者はイ・スンウで、通報は編集局のメールで受け付けます。'],
+        zh: ['SL 全球时报 韩国确保青少年不接触有害信息。', '不刊载对青少年有害的内容，投稿也会按同一标准在刊发前审核。', '青少年保护负责人为李承佑，举报请发送至编辑部邮箱。']
       }
     },
     ethics: {
       title: { ko: '기사 윤리·정정 보도', en: 'Ethics & corrections', ja: '記事倫理・訂正方針', zh: '报道伦理·更正' },
       body: {
-        ko: ['SL 글로벌 매거진은 취재원 보호와 사실 확인을 우선합니다.', '오보가 확인되면 해당 기사에 정정 사실과 시각을 명시하고, 같은 내용을 다시 게재하지 않습니다.', '정정 요청은 편집국 메일로 보내 주시면 접수 순서대로 확인합니다.'],
-        en: ['SL Global Magazine puts source protection and verification first.', 'When an error is confirmed, the correction and its time are marked on the story, and the same error is not repeated.', 'Correction requests go to the newsroom mailbox and are checked in order of receipt.'],
-        ja: ['SL グローバルマガジンは取材源の保護と事実確認を優先します。', '誤報が確認された場合、該当記事に訂正内容と時刻を明記し、同じ内容を再掲しません。', '訂正の要請は編集局のメールで受け付け、順次確認します。'],
-        zh: ['SL 环球杂志以保护消息来源和核实事实为先。', '确认误报后，将在该报道中注明更正内容与时间，并不再重复同一错误。', '更正请求请发送至编辑部邮箱，按收到顺序核实。']
+        ko: ['SL 글로벌 타임즈 코리아는 취재원 보호와 사실 확인을 우선합니다.', '오보가 확인되면 해당 기사에 정정 사실과 시각을 명시하고, 같은 내용을 다시 게재하지 않습니다.', '정정 요청은 편집국 메일로 보내 주시면 접수 순서대로 확인합니다.'],
+        en: ['SL Global Times Korea puts source protection and verification first.', 'When an error is confirmed, the correction and its time are marked on the story, and the same error is not repeated.', 'Correction requests go to the newsroom mailbox and are checked in order of receipt.'],
+        ja: ['SL グローバル・タイムズ・コリアは取材源の保護と事実確認を優先します。', '誤報が確認された場合、該当記事に訂正内容と時刻を明記し、同じ内容を再掲しません。', '訂正の要請は編集局のメールで受け付け、順次確認します。'],
+        zh: ['SL 全球时报 韩国以保护消息来源和核实事实为先。', '确认误报后，将在该报道中注明更正内容与时间，并不再重复同一错误。', '更正请求请发送至编辑部邮箱，按收到顺序核实。']
       }
     },
     privacy: {
@@ -242,29 +290,27 @@
   }
 
   /* ------------------------------------------------------------ rendering */
-  /* SL 모노그램 — 하늘 S는 스카이 블루, 땅 L은 골드 */
-  function brandTitleHTML(name) {
-    return esc(name).replace(/^SL\s+/, '<span class="sl-s">S</span><span class="sl-l">L</span> ');
-  }
-
   function setLang(lang, silent) {
     state.lang = lang;
     try { localStorage.setItem(LANG_KEY, lang); } catch (e) { /* ignore */ }
     document.documentElement.lang = lang === 'zh' ? 'zh-Hans' : lang;
-    /* 2026-12-24 — 제호(SL 글로벌 매거진) + 푸른 하늘 · 골드 땅 부제 */
+    /* 2026-12-26 — 제호(SL 글로벌 타임즈 코리아) 마스터 로고 + 발행일 */
     var TITLES = {
-      ko: 'SL 글로벌 매거진 · SKY · LAND 글로벌 여행 매거진 · SL Global Magazine',
-      en: 'SL Global Magazine · Sky & Land — Connecting Sky and Land in Travel',
-      ja: 'SL グローバルマガジン · 空と大地をつなぐグローバルトラベルマガジン · SL Global Magazine',
-      zh: 'SL 环球杂志 · Sky · Land — 连接天空与大地的全球旅行杂志'
+      ko: 'SL 글로벌 타임즈 코리아 · SL Global Times Korea',
+      en: 'SL Global Times Korea · Global travel newspaper',
+      ja: 'SL グローバル・タイムズ・コリア · グローバル旅行新聞',
+      zh: 'SL 全球时报 韩国 · 全球旅行报'
     };
     document.title = TITLES[lang] || TITLES.ko;
 
     $$('[data-i18n]').forEach(function (el) { el.textContent = t(el.getAttribute('data-i18n')); });
     $$('[data-i18n-ph]').forEach(function (el) { el.setAttribute('placeholder', t(el.getAttribute('data-i18n-ph'))); });
     $$('#headBack,#artBack').forEach(function (b) { b.setAttribute('aria-label', t('backAria')); });
-    $('#mastKo').innerHTML = brandTitleHTML(BRAND[lang].name);
-    $('#mastEn').textContent = BRAND[lang].alt;
+    $$('[data-i18n-aria]').forEach(function (el) { el.setAttribute('aria-label', t(el.getAttribute('data-i18n-aria'))); });
+    var mastName = $('#mastName'); if (mastName) mastName.textContent = BRAND[lang].name;
+    var mastLogo = $('#mastLogo'); if (mastLogo) mastLogo.alt = BRAND[lang].alt;
+    var footBrand = $('#footBrand'); if (footBrand) footBrand.textContent = BRAND[lang].name;
+    var mastHead = $('.masthead'); if (mastHead) mastHead.setAttribute('aria-label', BRAND[lang].name);
     $('#issueDate').textContent = todayLine();
 
     $$('#langSwitch button').forEach(function (b) {

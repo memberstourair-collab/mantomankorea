@@ -6,7 +6,7 @@
   https://mantomankorea.com/rights.html
 */
 /* 맨투맨코리아 PWA 서비스워커 — 셸은 캐시, HTML은 네트워크 우선 */
-var CACHE = 'mantoman-v150';   /* 2026-12-25 v150 — 📄 Phase ③ 고객용 확정서·호텔 바우처 열람(/confirm.html) · 시니어 3중 안전망(A+/A- 큰글씨 · A4 큰글씨 인쇄 · 🔊 소리로 듣기 · ✅ 안내 확인했어요) · 4개 국어(ko/en/ja/zh) */
+var CACHE = 'mantoman-v151';   /* 2026-12-26 v151 — 🎤 Mtalk Phase ④ 음성 1단계: 마이크 말→글자 입력(SpeechRecognition) · 말풍선 🔊 읽어주기 TTS(speechSynthesis, 번역문 우선) — talk.html(13개 국어) + mm 홈 Mtalk 위젯 */
 var SHELL = [
   './', './index.html', './zh.html', './lock-gate.js', './manifest.json',
   './images/logo-mark.png', './images/mantoman-logo.png', './images/logo-mark-96.png',

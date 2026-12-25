@@ -280,6 +280,14 @@ html[dir="rtl"] .price-consult,html[dir="rtl"] .cta-consult,html[dir="rtl"] .btn
 .talk-form{display:flex;gap:6px;margin-top:10px}
 .talk-form input{flex:1;height:42px;border:1px solid var(--line);border-radius:12px;padding:0 12px;font-size:13.5px;min-width:0}
 .talk-form button{width:44px;height:42px;border-radius:12px;background:var(--teal);color:#fff;font-size:17px}
+/* 2026-12-26 — 🎤 Mtalk 음성 입력 · 🔊 읽어주기 (TTS) */
+.talk-form .talk-mic{background:var(--teal-soft);color:var(--teal-deep);border:1px solid var(--teal-line)}
+.talk-form #talkName{flex:0 0 68px}
+.talk-form .talk-mic.on{background:#FDE8E7;border-color:#F3B5B1;color:#C2332C;animation:talkMicPulse 1.15s ease-out infinite}
+@keyframes talkMicPulse{0%{box-shadow:0 0 0 0 rgba(226,74,62,.45)}70%{box-shadow:0 0 0 8px rgba(226,74,62,0)}100%{box-shadow:0 0 0 8px rgba(226,74,62,0)}}
+.msg .ttsbtn{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;margin:1px 0 -3px 5px;border-radius:7px;background:#fff;border:1px solid var(--teal-line);font-size:11.5px;line-height:1;vertical-align:middle;opacity:.85}
+.msg .ttsbtn.on{background:#FDE8E7;border-color:#F3B5B1;opacity:1}
+@media(prefers-reduced-motion:reduce){.talk-form .talk-mic.on{animation:none}}
 
 /* ---------- partner / promise ---------- */
 .partner{background:linear-gradient(160deg,#0B3B3A,#0A2A29);color:#fff;border-radius:26px;padding:26px 22px;position:relative;overflow:hidden}
@@ -2307,6 +2315,7 @@ html[dir="rtl"] .ed-stops,html[dir="rtl"] .ed-bd h3{text-align:right}
         <form class="talk-form" id="talkForm">
           <input id="talkName" placeholder="이름" aria-label="이름" maxlength="20" autocomplete="nickname">
           <input id="talkBody" placeholder="궁금한 것을 남겨 주세요" aria-label="메시지" maxlength="300" autocomplete="off">
+          <button type="button" class="talk-mic" id="talkMic" aria-label="음성 입력" title="음성 입력" aria-pressed="false">🎤</button>
           <button type="submit" aria-label="보내기">↑</button>
         </form>
       </div>
@@ -7907,18 +7916,25 @@ function openGroupInquiry(preset) {
 
 /* ---- travel talk -------------------------------------------------------- */
 var TALK_KEY = 'mm_talk';
+var TALK_LIST = [];
 function renderTalk(list, src) {
   var box = $('#msgs');
   var items = list.length ? list : [
     { name: '지니', lang: 'ko', body: '안녕하세요! Mtalk입니다. 일정·요금 무엇이든 물어보세요.', created_at: new Date().toISOString() },
     { name: 'Mika', lang: 'ja', body: 'こんにちは！釜山ツアーは毎日出発ですか？', created_at: new Date().toISOString() }
   ];
-  box.innerHTML = items.slice(-40).map(function (m) {
+  TALK_LIST = items.slice(-40);
+  box.innerHTML = TALK_LIST.map(function (m, i) {
     var nm = m.name || '여행자';
-    return '<div class="msg"><div class="av">' + esc(nm.slice(0, 1)) + '</div><div class="t"><b>' + esc(nm) + ' · ' + esc((m.lang || 'ko').toUpperCase()) + '</b>' + esc(m.body) + '</div></div>';
+    return '<div class="msg"><div class="av">' + esc(nm.slice(0, 1)) + '</div><div class="t"><b>' + esc(nm) + ' · ' + esc((m.lang || 'ko').toUpperCase()) + '</b>' + esc(m.body) +
+      '<button type="button" class="ttsbtn" data-i="' + i + '" aria-pressed="false" aria-label="' + esc(mmDict('읽어주기')) + '" title="' + esc(mmDict('읽어주기')) + '">🔊</button></div></div>';
   }).join('');
   box.scrollTop = box.scrollHeight;
-  $('#talkState').textContent = src === 'db' ? '실시간 연결' : '기본 대화';
+  $('#talkState').textContent = src === 'db' ? mmDict('실시간 연결') : mmDict('기본 대화');
+  $$('.ttsbtn', box).forEach(function (b) {
+    b.addEventListener('click', function () { talkSpeak(Number(b.getAttribute('data-i'))); });
+  });
+  talkTtsPaint();
 }
 
 function loadTalk() {
@@ -7945,6 +7961,135 @@ function postTalk(body) {
   if (sbOn()) sbFetch('multitalk_messages', { method: 'POST', body: item, headers: { 'Prefer': 'return=minimal' } })
     .then(function () { loadTalk(); }).catch(function () {});
 }
+
+/* ---- 🎤 Mtalk 음성 입력 · 🔊 읽어주기 (2026-12-26) -------------------------------
+   · 마이크: 한 번 누르면 듣고 다시 누르면 멈춤 — 듣는 동안 #talkBody 에 말한 내용이 바로 찍힘
+   · 읽어주기: 말풍선 🔊 — 다시 누르면 멈춤, 페이지를 떠나면 자동 정지 */
+var TALK_VLOC = { ko: 'ko-KR', en: 'en-US', zh: 'zh-CN', 'zh-TW': 'zh-TW', ja: 'ja-JP', ru: 'ru-RU', es: 'es-ES', vi: 'vi-VN', th: 'th-TH', id: 'id-ID', fr: 'fr-FR', ar: 'ar-SA', hi: 'hi-IN', el: 'el-GR', he: 'he-IL' };
+function talkLang() { try { return (window.MM_I18N && window.MM_I18N.lang) ? window.MM_I18N.lang() : (typeof lang !== 'undefined' ? lang : 'ko'); } catch (e) { return 'ko'; } }
+var TALK_MIC = { rec: null, on: false, timer: null };
+function talkMicPaint() {
+  var b = $('#talkMic'); if (!b) return;
+  b.classList.toggle('on', !!TALK_MIC.on);
+  b.setAttribute('aria-pressed', TALK_MIC.on ? 'true' : 'false');
+  b.setAttribute('aria-label', mmDict(TALK_MIC.on ? '듣는 중 · 다시 눌러 멈춤' : '음성 입력'));
+  b.setAttribute('title', mmDict(TALK_MIC.on ? '듣는 중 · 다시 눌러 멈춤' : '음성 입력'));
+  b.textContent = TALK_MIC.on ? '⏹' : '🎤';
+}
+function talkMicStop() {
+  var r = TALK_MIC.rec;
+  if (TALK_MIC.timer) { clearTimeout(TALK_MIC.timer); TALK_MIC.timer = null; }
+  if (!r) { TALK_MIC.on = false; talkMicPaint(); return; }
+  try { r.stop(); } catch (e) { }
+  TALK_MIC.timer = setTimeout(function () {
+    TALK_MIC.timer = null;
+    if (TALK_MIC.rec === r) { try { r.abort && r.abort(); } catch (e) { } TALK_MIC.rec = null; TALK_MIC.on = false; talkMicPaint(); }
+  }, 900);
+}
+function talkMicStart() {
+  var SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+  if (!SR) { toast(mmDict('이 브라우저는 음성 입력을 지원하지 않아요. 키보드 마이크 또는 텍스트를 이용해 주세요.')); return; }
+  if (TALK_MIC.rec) return;
+  var inp = $('#talkBody');
+  var base = inp ? String(inp.value || '') : '';
+  try {
+    var r = new SR();
+    r.lang = TALK_VLOC[talkLang()] || 'en-US';
+    r.interimResults = true; r.continuous = false; r.maxAlternatives = 1;
+    var st = { handled: 0, text: '' };
+    TALK_MIC.rec = r; TALK_MIC.on = true;
+    r.onstart = function () { if (TALK_MIC.rec !== r) return; TALK_MIC.on = true; talkMicPaint(); };
+    r.onresult = function (ev) {
+      if (TALK_MIC.rec !== r) return;
+      var res = (ev && ev.results) || [], fin = '', interim = '', i;
+      for (i = st.handled; i < res.length; i++) {
+        var row = res[i], tr = (row && row[0] && row[0].transcript || '').trim();
+        if (!tr) continue;
+        if (row.isFinal) { fin += (fin ? ' ' : '') + tr; st.handled = i + 1; } else interim += (interim ? ' ' : '') + tr;
+      }
+      if (fin) st.text = (st.text ? st.text + ' ' : '') + fin;
+      var show = (st.text + (interim ? (st.text ? ' ' : '') + interim : '')).trim();
+      if (show && inp) inp.value = ((base ? base + ' ' : '') + show).slice(0, 300);
+    };
+    r.onerror = function (ev) {
+      if (TALK_MIC.rec !== r) return;
+      var code = String(ev && ev.error || '');
+      if (code === 'aborted') return;
+      var key = (code === 'not-allowed' || code === 'permission-denied') ? '마이크 권한이 필요합니다 — 브라우저의 사이트 설정에서 마이크를 「허용」으로 바꿔 주세요'
+        : (code === 'no-speech') ? '음성이 들리지 않았어요 — 다시 눌러 말해 주세요'
+        : (code === 'audio-capture') ? '마이크를 찾을 수 없습니다 — 마이크가 연결되어 있는지 확인해 주세요'
+        : (code === 'network') ? '네트워크 상태가 불안정해 음성 인식을 할 수 없어요 — 연결을 확인한 뒤 다시 시도해 주세요'
+        : '음성 인식 중 오류가 났습니다 — 다시 시도하거나 직접 입력해 주세요';
+      toast(mmDict(key));
+    };
+    r.onend = function () {
+      if (TALK_MIC.rec === r) TALK_MIC.rec = null;
+      if (TALK_MIC.timer) { clearTimeout(TALK_MIC.timer); TALK_MIC.timer = null; }
+      TALK_MIC.on = false; talkMicPaint();
+    };
+    r.start(); talkMicPaint();
+  } catch (e) {
+    TALK_MIC.rec = null; TALK_MIC.on = false; talkMicPaint();
+    toast(mmDict('음성 인식 중 오류가 났습니다 — 다시 시도하거나 직접 입력해 주세요'));
+  }
+}
+function talkMicToggle() { if (TALK_MIC.rec) talkMicStop(); else talkMicStart(); }
+
+var TALK_TTS = { i: null, utter: null };
+var talkVoiceCache = null;
+try {
+  if ('speechSynthesis' in window && window.speechSynthesis.addEventListener) {
+    window.speechSynthesis.addEventListener('voiceschanged', function () { try { talkVoiceCache = window.speechSynthesis.getVoices() || []; } catch (e) { } });
+  }
+} catch (e) { }
+function talkTtsPaint() {
+  $$('#msgs .ttsbtn').forEach(function (b) {
+    var on = TALK_TTS.i != null && Number(b.getAttribute('data-i')) === TALK_TTS.i;
+    b.classList.toggle('on', on);
+    b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    b.setAttribute('aria-label', mmDict(on ? '멈추기' : '읽어주기'));
+    b.setAttribute('title', mmDict(on ? '멈추기' : '읽어주기'));
+    b.textContent = on ? '⏹' : '🔊';
+  });
+}
+function talkTtsStop() {
+  var was = TALK_TTS.i;
+  TALK_TTS.i = null; TALK_TTS.utter = null;
+  try { var ss = window.speechSynthesis; if (ss && ss.cancel) ss.cancel(); } catch (e) { }
+  if (was != null) talkTtsPaint();
+}
+function talkSpeak(i) {
+  var m = TALK_LIST[i]; if (!m) return;
+  var text = String(m.body || '').trim(); if (!text) return;
+  var ss = ('speechSynthesis' in window) ? window.speechSynthesis : null;
+  if (!ss || typeof ss.speak !== 'function' || typeof SpeechSynthesisUtterance !== 'function') { toast(mmDict('이 브라우저는 읽어주기를 지원하지 않아요.')); return; }
+  if (TALK_TTS.i === i && TALK_TTS.utter) { talkTtsStop(); return; }
+  var lg = m.lang || 'ko';
+  try {
+    if (ss.cancel) ss.cancel();
+    var u = new SpeechSynthesisUtterance(text);
+    u.lang = TALK_VLOC[lg] || 'en-US';
+    u.rate = 0.94;
+    if (!talkVoiceCache || !talkVoiceCache.length) { try { talkVoiceCache = ss.getVoices ? (ss.getVoices() || []) : []; } catch (e) { talkVoiceCache = []; } }
+    var list = talkVoiceCache || [], want = u.lang.toLowerCase(), base = want.split('-')[0], hit = null;
+    for (var k = 0; k < list.length; k++) {
+      var vl = String(list[k].lang || '').replace('_', '-').toLowerCase();
+      if (vl === want) { hit = list[k]; break; }
+      if (!hit && vl.split('-')[0] === base) hit = list[k];
+    }
+    if (hit) { try { u.voice = hit; } catch (e) { } }
+    u.onend = function () { if (TALK_TTS.utter === u) { TALK_TTS.i = null; TALK_TTS.utter = null; talkTtsPaint(); } };
+    u.onerror = function () { if (TALK_TTS.utter === u) { TALK_TTS.i = null; TALK_TTS.utter = null; talkTtsPaint(); } };
+    TALK_TTS.i = i; TALK_TTS.utter = u;
+    ss.speak(u);
+    talkTtsPaint();
+  } catch (e) { TALK_TTS.i = null; TALK_TTS.utter = null; talkTtsPaint(); toast(mmDict('이 기기에서는 소리가 나오지 않아요 — 화면으로 봐 주세요.')); }
+}
+(function () {
+  var mb = document.getElementById('talkMic');
+  if (mb) mb.addEventListener('click', talkMicToggle);
+  window.addEventListener('pagehide', function () { talkTtsStop(); talkMicStop(); });
+})();
 
 /* ---- realtime (Supabase Realtime v1 · 실패하면 30초 폴링) -------------- */
 var pollTimer = null;
@@ -11254,6 +11399,7 @@ function setLang(l) {
   appBarText();
   renderDailyHero();
   renderAll(); loadTalk();
+  try { talkMicPaint(); } catch (e) { }
   renderSvcRow();
 }
 
@@ -11822,7 +11968,7 @@ faInit();
   });
 })();
 </script>
-<script src="mm-i18n-data.js?v=20261225f"></script>
+<script src="mm-i18n-data.js?v=20261226a"></script>
 <script src="mm-pass-i18n.js?v=20261216a"></script>
 <script src="brand-i18n.js?v=20261224a"></script>
 <script src="mm-i18n.js?v=20261218b" defer></script>

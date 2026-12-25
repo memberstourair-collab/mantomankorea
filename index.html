@@ -1255,6 +1255,18 @@ html[dir="rtl"] .hx-slogan{border-left:1px solid rgba(15,163,160,.22);border-rig
   .hx-slogan .hx-title{font-size:13px}
   .hx-slogan .hx-sub{font-size:11px;line-height:1.45}
 }
+/* 2026-12-25 — 「2027년 1월 말 오픈 예정」 안내 필 (히어로 · 풋터) */
+.open-hero{margin:0}
+.open-pill{display:inline-flex;align-items:center;gap:7px;margin:12px 0 0;padding:5px 12px 5px 10px;border-radius:999px;
+  background:linear-gradient(180deg,#FFFDF5,#FBF4DD);border:1px solid #E6D08A;color:#0B3B44;
+  font-size:12px;line-height:1.35;font-weight:800;letter-spacing:-.01em;max-width:100%}
+.open-pill .op-dot{flex:0 0 auto;width:7px;height:7px;border-radius:50%;background:#12A89B;box-shadow:0 0 0 3px rgba(18,168,155,.16)}
+.open-pill .op-tx{word-break:keep-all;overflow-wrap:anywhere}
+html[dir="rtl"] .open-pill{flex-direction:row-reverse}
+.foot-open{margin:0 0 10px}
+.foot-open .open-pill{margin:0;font-size:11.5px;padding:4px 11px 4px 9px;background:#F4FBFA;border-color:#BFE6E0;color:#0B6F6C}
+.foot-open .open-pill .op-dot{background:#C39B3C;box-shadow:0 0 0 3px rgba(195,155,60,.16)}
+@media (max-width:619px){.open-pill{margin:10px 0 0;font-size:11.5px;padding:4px 11px 4px 9px}}
 
 .mbg{display:grid;gap:11px}
 #brand,#about,#bohun{scroll-margin-top:76px}
@@ -1973,7 +1985,7 @@ html[dir="rtl"] .ed-stops,html[dir="rtl"] .ed-bd h3{text-align:right}
 </head>
 <body>
 <!-- 정식 오픈 전 관계자 전용 입장 잠금 (2026-12-15) · lock-gate.js -->
-<script src="lock-gate.js?v=40"></script>
+<script src="lock-gate.js?v=41"></script>
 
 <header class="topbar">
   <div class="wrap">
@@ -2099,6 +2111,10 @@ html[dir="rtl"] .ed-stops,html[dir="rtl"] .ed-bd h3{text-align:right}
         <span class="kicker"><i></i> 사람과 사람을 이어주는 매칭 여행</span>
         <h1>여행은<br><em>여기 다 있다!</em></h1>
         <p class="lead">새로운 만남, 설레는 만남. <b>맨투맨</b>이 항공·호텔·입장권부터 단체 맞춤 일정까지 한 번에 준비합니다.</p>
+        <!-- 2026-12-25 — 「2027년 1월 말 오픈 예정」 안내 필 (히어로 · HX 슬로건 위) -->
+        <div class="open-hero" id="openNotice" role="note">
+          <span class="open-pill"><i class="op-dot" aria-hidden="true"></i><span class="op-tx">2027년 1월 말 오픈 예정</span></span>
+        </div>
         <!-- 2026-12-25 — 브랜드 모토 HX (Human Experience) · 하늘×골드 슬로건 (모바일 390px 에서도 컴팩트하게 표시) -->
         <div class="hx-slogan" id="hxSlogan" role="note" aria-label="HX (Human Experience)">
           <span class="hx-badge" aria-hidden="true">HX</span>
@@ -2493,6 +2509,8 @@ html[dir="rtl"] .tf-pax span,html[dir="rtl"] .cx-g b,html[dir="rtl"] .cx-g span{
       <img src="images/mantoman-logo.png" alt="MAN TO MAN">
       <div><b>맨투맨코리아 · MAN TO MAN</b><span>여행은 여기 다 있다 · 사람과 사람을 잇는 여행</span></div>
     </div>
+    <!-- 2026-12-25 — 「2027년 1월 말 오픈 예정」 안내 필 (풋터) -->
+    <p class="foot-open" id="footOpen"><span class="open-pill"><i class="op-dot" aria-hidden="true"></i><span class="op-tx">2027년 1월 말 오픈 예정</span></span></p>
     <div class="foot-links">
       <a href="#" data-act="inquiry">문의하기</a>
       <a href="#" data-act="mybookings">내 예약</a>
@@ -11526,7 +11544,7 @@ faInit();
   });
 })();
 </script>
-<script src="mm-i18n-data.js?v=20261225c"></script>
+<script src="mm-i18n-data.js?v=20261225d"></script>
 <script src="mm-pass-i18n.js?v=20261216a"></script>
 <script src="brand-i18n.js?v=20261224a"></script>
 <script src="mm-i18n.js?v=20261218b" defer></script>

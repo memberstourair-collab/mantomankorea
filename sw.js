@@ -6,7 +6,7 @@
   https://mantomankorea.com/rights.html
 */
 /* 맨투맨코리아 PWA 서비스워커 — 셸은 캐시, HTML은 네트워크 우선 */
-var CACHE = 'mantoman-v146';   /* 2026-12-25 v146 — 📰 SL 글로벌 매거진 HX 칼럼 「AX가 아니라 HX — 휴먼 융합 플랫폼 ‘맨투맨’, 사람이 사람을 만든다」 (articles.js?v=20261225c) */
+var CACHE = 'mantoman-v147';   /* 2026-12-25 v147 — 🗓️ 「2027년 1월 말 오픈 예정」 안내 필 (입장 잠금 화면 · 히어로 · 풋터 · /app) 4개 국어 (lock-gate.js?v=41, mm-i18n-data.js?v=20261225d) */
 var SHELL = [
   './', './index.html', './zh.html', './lock-gate.js', './manifest.json',
   './images/logo-mark.png', './images/mantoman-logo.png', './images/logo-mark-96.png',

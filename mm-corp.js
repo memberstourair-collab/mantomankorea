@@ -48,8 +48,30 @@
   var PAY_SHORT = { corp: '법인후불', points: '복지포인트', card: '법인카드' };
   var DEFAULT_POLICY = { cabins: ['economy'], hotelCap: 200000, approvalThreshold: 500000, welfarePct: 50, settleDay: 25, businessExecOnly: true };
   var DEFAULT_DEPTS = ['임원실', '경영지원팀', '영업팀', '기술팀'];
+  /* 🏢 기업 7대 구분 (2026-12-25) — 일반기업 · 대기업·상장사 · 협회·동문사 · 학교·교육기관 · 상조·라이프케어 · 종교·성지순례 · 공공·기타 */
+  var CORP_TYPES = [
+    { id: 'general', label: '일반기업 (중소·중견)', ic: '🏢' },
+    { id: 'enterprise', label: '대기업·상장사', ic: '🏛️' },
+    { id: 'association', label: '협회·동문사', ic: '🤝' },
+    { id: 'school', label: '학교·교육기관', ic: '🎓' },
+    { id: 'sangjo', label: '상조·라이프케어', ic: '🕊️' },
+    { id: 'religion', label: '종교·성지순례', ic: '⛪' },
+    { id: 'public', label: '공공·기타', ic: '🏛' }
+  ];
+  var CORP_TYPE_MAP = {}; CORP_TYPES.forEach(function (x) { CORP_TYPE_MAP[x.id] = x; });
+  function corpTypeOf(c) { var k = String((c && c.corp_type) || 'general'); return CORP_TYPE_MAP[k] || CORP_TYPE_MAP.general; }
+  /* 👥 [샘플] CORP-DEMO 임직원 3명 — 실DB RPC 가 없을 때만 쓰는 데모 값 (실제 개인정보 아님) */
+  var DEMO_EMPLOYEES = [
+    { emp_no: 'DEMO-001', name: '[샘플] 김샘플', dept: '임원실', title: '부장', email_masked: 'd***@samplecorp.example', verified: true },
+    { emp_no: 'DEMO-002', name: '[샘플] 박샘플', dept: '영업팀', title: '대리', email_masked: 'd***@samplecorp.example', verified: true },
+    { emp_no: 'DEMO-003', name: '[샘플] 이샘플', dept: '기술팀', title: '사원', email_masked: 'd***@samplecorp.example', verified: true }
+  ];
+  /* 💳 [샘플] CORP-DEMO 법인카드 — 실DB corp_billing_cards_public 이 없을 때 표시 (카드번호·CVC 없음 · 끝 4자리만) */
+  var DEMO_CARDS = [
+    { card_label: '[샘플] 영업부 법인카드', issuer: '신한카드', last4: '1234', dept_scope: 'ALL', per_tx_limit_krw: 1000000, monthly_limit_krw: 5000000, is_default: true, status: 'pending_pg', sample: true }
+  ];
 
-  var CORP = { cfg: null, source: '', dbReady: false, pending: null, bar: null, sheets: {} };
+  var CORP = { cfg: null, source: '', dbReady: false, extReady: false, pending: null, bar: null, sheets: {}, extra: { cards: null, cardSrc: '', empStats: null, empList: null, empSrc: '', fetchedCode: '', dbLoaded: false } };
 
   /* ------------------------------------------------------------ helpers */
   function isCorp(ag) { return !!(ag && (ag.kind === 'corp' || /^CORP-/.test(String(ag.code || '')))); }
@@ -156,6 +178,8 @@
       company_name: String(row.company_name || row.name || '').trim() || '우리 회사',
       brand_color: normColor(row.brand_color || row.brandColor || '#0F5B5A'),
       email_domain: String(row.email_domain || row.emailDomain || '').replace(/^@/, '').trim().toLowerCase(),
+      corp_type: CORP_TYPE_MAP[String(row.corp_type || 'general')] ? String(row.corp_type || 'general') : 'general',
+      auto_approve_domain: !!row.auto_approve_domain,
       departments: deps,
       policy: normPolicy(row.policy),
       logo: row.logo || '',
@@ -177,7 +201,7 @@
   }
   function payloadCfg(cfg) {
     var c = normCfg(cfg);
-    return { v: 1, corp_code: c.corp_code, company_name: c.company_name, brand_color: c.brand_color, email_domain: c.email_domain, departments: c.departments, policy: c.policy };
+    return { v: 1, corp_code: c.corp_code, company_name: c.company_name, brand_color: c.brand_color, email_domain: c.email_domain, departments: c.departments, policy: c.policy, corp_type: c.corp_type };
   }
 
   /* ------------------------------------------------------------ Supabase (corp_clients_public · corp_login) */
@@ -207,6 +231,111 @@
       dbSet('ok');
       return (Array.isArray(rows) && rows[0]) ? rows[0] : null;
     });
+  }
+  /* 선택 기능(임직원 명단 · 법인카드 · 라이프 파트) — 테이블이 아직 없어도 dbState 를 down 시키지 않는 별도 fetch */
+  function dbTry(path, opt) {
+    opt = opt || {};
+    return fetch(DB_URL.replace(/\/$/, '') + '/rest/v1/' + path, {
+      method: opt.method || 'GET',
+      headers: { 'apikey': DB_KEY, 'Authorization': 'Bearer ' + DB_KEY, 'Content-Type': 'application/json' },
+      body: opt.body ? JSON.stringify(opt.body) : undefined, cache: 'no-store'
+    }).then(function (r) {
+      if (!r.ok) throw new Error('opt db ' + r.status);
+      return r.text().then(function (x) { try { return x ? JSON.parse(x) : null; } catch (e2) { return null; } });
+    });
+  }
+
+  /* ---------- 🏢 기업 7대 구분 · 👥 임직원 명단 · 💳 법인카드 (PG 준비) (2026-12-25) ---------- */
+  function loadCorpExtra() {
+    var cfg = CORP.cfg; if (!cfg) return;
+    var code = cfg.corp_code || '';
+    var demo = isCorpDemo();
+    if (CORP.extra.fetchedCode === code && CORP.extra.dbLoaded) return;
+    CORP.extra = { cards: null, cardSrc: '', empStats: null, empList: null, empSrc: '', fetchedCode: code, dbLoaded: false };
+    if (!CORP.extReady) {
+      /* 실DB 마이그레이션(corp_type 열) 확인 전 · 링크 전용 기업 — 데모 기업(CORP-DEMO)만 [샘플] 데이터로 표시 (404 요청 없음) */
+      if (demo) {
+        CORP.extra.empStats = { total: DEMO_EMPLOYEES.length, active: DEMO_EMPLOYEES.length, verified: DEMO_EMPLOYEES.length, auto_domain: !!cfg.auto_approve_domain, sample: true };
+        CORP.extra.empSrc = 'sample'; CORP.extra.empList = DEMO_EMPLOYEES.slice();
+        CORP.extra.cards = DEMO_CARDS.slice(); CORP.extra.cardSrc = 'sample';
+      }
+      try { refreshCorpSheetIfOpen(); } catch (e) { }
+      try { paintCardLine(); } catch (e0) { }
+      return;
+    }
+    var j1 = dbTry('rpc/corp_employee_stats', { method: 'POST', body: { p_corp_code: code } }).then(function (rows) {
+      var r = (Array.isArray(rows) && rows[0]) || null;
+      if (r) { CORP.extra.empStats = { total: Number(r.total_count) || 0, active: Number(r.active_count) || 0, verified: Number(r.verified_count) || 0, auto_domain: !!r.auto_approve_domain }; CORP.extra.empSrc = 'db'; }
+    }).catch(function () { }).then(function () {
+      if (!CORP.extra.empStats && demo) {
+        CORP.extra.empStats = { total: DEMO_EMPLOYEES.length, active: DEMO_EMPLOYEES.length, verified: DEMO_EMPLOYEES.length, auto_domain: !!cfg.auto_approve_domain, sample: true };
+        CORP.extra.empSrc = 'sample'; CORP.extra.empList = DEMO_EMPLOYEES.slice();
+      }
+    });
+    var j2 = dbTry('corp_billing_cards_public?corp_code=eq.' + encodeURIComponent(code) + '&status=neq.deleted&select=corp_code,card_label,issuer,last4,pg_provider,dept_scope,per_tx_limit_krw,monthly_limit_krw,is_default,status&order=is_default.desc,created_at.asc&limit=20')
+      .then(function (rows) { if (Array.isArray(rows)) { CORP.extra.cards = rows; CORP.extra.cardSrc = 'db'; } }).catch(function () { })
+      .then(function () { if (!CORP.extra.cards && demo) { CORP.extra.cards = DEMO_CARDS.slice(); CORP.extra.cardSrc = 'sample'; } });
+    Promise.all([j1, j2]).then(function () {
+      CORP.extra.dbLoaded = true;
+      try { refreshCorpSheetIfOpen(); } catch (e) { }
+      try { paintCardLine(); } catch (e0) { }
+    });
+  }
+  function refreshCorpSheetIfOpen() {
+    var panel = document.getElementById('panel');
+    if (panel && panel.querySelector('.corp-sheet') && typeof window.showSheet === 'function') { try { window.showSheet(corpSheetHTML()); } catch (e) { } }
+  }
+  function corpEmpSummaryText() {
+    var st = CORP.extra.empStats;
+    if (!st) return tl('임직원 명단 연결 대기');
+    var s = tl('등록 {n}명').replace('{n}', String(st.total)) + ' · ' + tl('재직 {n}명').replace('{n}', String(st.active)) + ' · ' + tl('인증 {n}명').replace('{n}', String(st.verified));
+    if (st.sample) s = tl('[샘플]') + ' ' + s;
+    return s;
+  }
+  function corpEmpSummaryHtml() {
+    var st = CORP.extra.empStats || {};
+    return '<div class="cs-hr" id="corpEmpSummary" role="status">' +
+      '<span class="cs-hr-ic" aria-hidden="true">👥</span>' +
+      '<span class="cs-hr-tx"><b>' + esc(tl('임직원 명단')) + '</b>' + (st.auto_domain ? ' <span class="cs-hr-on">' + esc(tl('사내 도메인 자동 승인')) + '</span>' : '') +
+      '<small>' + esc(corpEmpSummaryText()) + ' · ' + esc(tl('휴대폰·이메일 원문은 비공개')) + '</small></span>' +
+      '</div>';
+  }
+  function issuerLabel(x) {
+    var s = String(x || '');
+    if (langNow() === 'ko') return s;
+    var row = (window.MM_I18N_DATA || {})[s];
+    return (row && (row[langNow()] || row.en)) ? (row[langNow()] || row.en) : s;
+  }
+  function pickCorpCard(dept) {
+    var list = CORP.extra.cards || [];
+    var ok = list.filter(function (c) { return c.status !== 'suspended'; });
+    if (!ok.length) ok = list;
+    if (!ok.length) return null;
+    for (var i = 0; i < ok.length; i++) { var c = ok[i]; if ((c.dept_scope === 'ALL' || c.dept_scope === dept || !dept) && c.is_default) return c; }
+    for (var j = 0; j < ok.length; j++) { if (ok[j].dept_scope === 'ALL' || ok[j].dept_scope === dept || !dept) return ok[j]; }
+    return ok[0];
+  }
+  function cardLineText(c) {
+    if (!c) return '';
+    var bits = [];
+    if (c.per_tx_limit_krw != null) bits.push(tl('건당 {n}원 한도').replace('{n}', won(Number(c.per_tx_limit_krw))));
+    if (c.monthly_limit_krw != null) bits.push(tl('월 {n}원 한도').replace('{n}', won(Number(c.monthly_limit_krw))));
+    var st = c.status === 'active' ? tl('빌링키 연결됨') : (c.status === 'suspended' ? tl('정지됨') : tl('PG 빌링키 심사 후 실결제'));
+    return (c.sample ? tl('[샘플]') + ' ' : '') + issuerLabel(c.issuer) + ' · **** ' + esc(String(c.last4 || '')) + (bits.length ? ' · ' + bits.join(' · ') : '') + ' (' + st + ')';
+  }
+  function cardLineHtml(c) {
+    return '<span class="cf-cardline-ic" aria-hidden="true">💳</span>' + esc(tl('법인카드')) + ' ' + esc(cardLineText(c));
+  }
+  function paintCardLine() {
+    var form = document.getElementById('bookForm'); if (!form) return;
+    var el = form.querySelector('#bookCorpCardLine'); if (!el) return;
+    var pay = form.querySelector('[name="corp_pay"]');
+    if (!pay || pay.value !== 'card') { el.hidden = true; return; }
+    var dept = form.querySelector('[name="corp_dept"]');
+    var card = pickCorpCard(dept ? dept.value : '');
+    el.hidden = false;
+    if (card) el.innerHTML = cardLineHtml(card);
+    else el.textContent = '💳 ' + tl('등록된 법인카드가 없습니다 — 법인 후불 또는 복지포인트로 결제해 주세요.');
   }
 
   /* ------------------------------------------------------------ local registry (links opened on this device + agencies.json) */
@@ -313,6 +442,7 @@
     buildBar();
     buildExitBar();
     decorate();
+    try { loadCorpExtra(); } catch (e) { }
   }
 
   /* ------------------------------------------------------------ CSS */
@@ -351,6 +481,16 @@
     + '.cf-cardbadge{display:inline-flex;align-items:center;gap:4px;margin:5px 0 2px;padding:4px 8px;border-radius:8px;font-size:10.5px;font-weight:800;line-height:1.25;letter-spacing:-.01em}'
     + '.cf-cardbadge.ok{background:#E7F8EF;color:#0B7A47;border:1px solid #B9E8D0}'
     + '.cf-cardbadge.warn{background:#FFF4E5;color:#A4530B;border:1px solid #F3D6A6}'
+    + '.cs-cat{display:inline-flex;align-items:center;gap:4px;margin:0 0 4px;padding:3px 9px;border-radius:999px;background:#EEF4FF;border:1px solid #C9D9FA;color:#2A4E9E;font-size:10.5px;font-weight:800;white-space:nowrap}'
+    + '.cs-hr{display:flex;align-items:center;gap:8px;margin:8px 0 2px;padding:8px 10px;border:1px solid #CFE9E6;border-radius:12px;background:#F7FBFA}'
+    + '.cs-hr-ic{flex:none;width:28px;height:28px;border-radius:9px;background:#EAF7F5;display:grid;place-items:center;font-size:15px;line-height:1}'
+    + '.cs-hr-tx{min-width:0;display:flex;flex-direction:column;line-height:1.25}'
+    + '.cs-hr-tx b{font-size:12px;font-weight:800;color:#0B2228}'
+    + '.cs-hr-tx small{font-size:10.5px;font-weight:700;color:#5d7472;word-break:keep-all}'
+    + '.cs-hr-on{display:inline-block;margin-left:4px;font-size:9.5px;font-weight:800;color:#0B6B67;background:#E7F6F4;border-radius:999px;padding:1px 6px}'
+    + '.cf-cardline{margin-top:6px;padding:8px 10px;border-radius:10px;border:1px solid #C9D9FA;background:#F4F7FF;color:#1E3A8A;font-size:11.5px;font-weight:800;line-height:1.5}'
+    + '.cf-cardline-ic{margin-right:2px}'
+    + '.cf-emp-hint{min-height:0;margin-top:4px;font-size:11px;font-weight:800;color:#0B6B67}'
     + '.cf-box{margin:10px 0 2px;padding:10px 12px;border-radius:12px;border:1px solid var(--corp-line,#CFE9E6);background:var(--corp-soft,#F4FBFA)}'
     + '.cf-box .cf-h{font-size:12.5px;font-weight:800;letter-spacing:-.02em;color:var(--corp-deep,#0B6B67);margin-bottom:8px;display:flex;align-items:center;gap:6px}'
     + '.cf-box .cf-two{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:8px}'
@@ -400,6 +540,7 @@
     + '.cs-sec-h small{font-size:11px;font-weight:600;color:#6b7f7d}'
     + '.cs-pol{display:flex;flex-wrap:wrap;gap:5px 6px}'
     + '.cs-pol span{display:inline-flex;align-items:center;gap:4px;background:#F7FBFA;border:1px solid #CFE9E6;border-radius:999px;padding:4px 10px;font-size:11px;font-weight:800;color:#0B6B67;white-space:nowrap}'
+    + '.cs-pol span.cs-pol-card{white-space:normal;word-break:keep-all;line-height:1.45;border-radius:12px;max-width:100%;box-sizing:border-box}'
     + '.cs-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}'
     + '.cs-tile{display:flex;align-items:center;gap:9px;width:100%;min-width:0;padding:11px 11px;border:1px solid #CFE9E6;border-radius:15px;background:#fff;color:inherit;font:inherit;text-align:left;cursor:pointer;box-shadow:0 6px 14px -12px rgba(10,120,116,.5);transition:transform .15s,border-color .15s,box-shadow .15s}'
     + '.cs-tile:hover,.cs-tile:focus-visible{transform:translateY(-1px);border-color:#0D9488;box-shadow:0 12px 22px -16px rgba(10,120,116,.7)}'
@@ -759,6 +900,8 @@
       + (pol.approvalThreshold ? '<span>🧾 ' + esc(tl('{n}원 초과 시 팀장 승인').replace('{n}', won(pol.approvalThreshold))) + '</span>' : '')
       + '<span>💳 ' + esc(tl('법인 후불 · 복지포인트 {n}%').replace('{n}', String(pol.welfarePct))) + '</span>'
       + '<span>📅 ' + esc(tl('매월 {n}일 월말 통합 정산').replace('{n}', String(pol.settleDay))) + '</span>';
+    var cardOne = pickCorpCard('');
+    if (cardOne) polChips += '<span class="cs-pol-card">💳 ' + esc(cardLineText(cardOne)) + '</span>';
     var tiles = CORP_TILES.map(function (x) {
       var attr = x.actAttr ? x.actAttr : ('data-corp-act="' + x.act + '"');
       return '<button type="button" class="cs-tile' + (x.cls ? ' ' + x.cls : '') + '" ' + attr + '>' +
@@ -772,10 +915,12 @@
           '<span class="cs-hero-ic" aria-hidden="true">🏢</span>' +
           '<div class="cs-hero-tx">' +
             '<span class="cs-kick">기업 전용관 · B2E CORPORATE</span>' + (isCorpDemo() ? '<span class="cs-kick cs-demo">데모 · DEMO</span>' : '') +
+            '<span class="cs-cat" id="corpTypeBadge">' + corpTypeOf(cfg).ic + ' ' + esc(tl(corpTypeOf(cfg).label)) + '</span>' +
             '<h3>' + esc(cfg.company_name) + ' <em>임직원 전용관</em></h3>' +
             '<p>기업 코드 <code>' + esc(code) + '</code> — 출장·복지 여행을 한 곳에서</p>' +
           '</div>' +
         '</div>' +
+        corpEmpSummaryHtml() +
         /* 🏛️ 2026-12-24 — MICE · 기업행사 맞춤 배너 (누르면 MICE 시트) */
         '<button type="button" class="cs-mice" data-corp-act="mice" aria-label="MICE · 기업행사 맞춤 — M I C E 4축 · 30초 맞춤 견적(RFP)">' +
           '<span class="cs-mice-ic" aria-hidden="true">🏛️</span>' +
@@ -989,6 +1134,8 @@
           PAY.map(function (x) { return '<option value="' + x.id + '">' + esc(payLabel(x.id)) + '</option>'; }).join('') +
         '</select></label>' +
       '</div>' +
+      '<div class="cf-cardline" id="bookCorpCardLine" hidden role="status"></div>' +
+      '<div class="cf-emp-hint" id="bookCorpEmpHint" role="status"></div>' +
       '<label style="display:flex;flex-direction:column;gap:3px;font-size:11px;font-weight:800;color:#45605f">항공 캐빈 (출장 항공)<select name="corp_cabin" aria-label="항공 캐빈">' +
         '<option value="economy">이코노미 (기본)</option><option value="business">비즈니스</option><option value="first">퍼스트</option>' +
       '</select></label>' +
@@ -999,6 +1146,10 @@
     form.insertBefore(box, first);
     form.addEventListener('change', paintLive);
     form.addEventListener('input', paintLive);
+    form.addEventListener('input', function (e) {
+      var t = e.target; if (!t || !t.name) return;
+      if (t.name === 'corp_empno' || t.name === 'corp_emp') { try { onCorpEmpInput(t); } catch (e0) { } }
+    });
     paintLive();
   }
   function computeMeta(form) {
@@ -1053,8 +1204,58 @@
         wel.textContent = '임직원 복지포인트 — 회사 지원 ' + meta.welfare_pct + '% (' + won(meta.welfare_amount) + '원) · 본인 부담 ' + won(Math.max(0, meta.total - meta.welfare_amount)) + '원';
       } else if (meta.payment === 'corp') {
         wel.textContent = '법인 후불 — ' + meta.month.replace('-', '년 ') + '월 월말 통합 정산(매월 ' + ((CORP.cfg.policy || {}).settleDay || 25) + '일)에 자동 합산됩니다.';
-      } else { wel.textContent = '법인카드 — 결제 후 법인카드 전표로 정산합니다.'; }
+      } else { wel.textContent = tl('법인카드 — PG 빌링키 심사 승인 후 실결제 자동 연결 · 카드번호·CVC 미저장'); }
     }
+    try { paintCardLine(); } catch (e0) { }
+  }
+  /* 👥 임직원 명단 자동완성 힌트 — 사번/이름을 입력하면 부서·직원명을 채워 줍니다 (휴대폰·이메일 원문 비노출) */
+  var empLookupTimer = 0;
+  function onCorpEmpInput(t) {
+    if (!CORP.cfg) return;
+    var form = document.getElementById('bookForm'); if (!form) return;
+    var q = String(t.value || '').trim();
+    var hint = form.querySelector('#bookCorpEmpHint');
+    if (hint) hint.textContent = '';
+    if (q.length < 2) return;
+    var demo = isCorpDemo();
+    var list = CORP.extra.empList || (demo ? DEMO_EMPLOYEES : []);
+    var hit = null;
+    for (var i = 0; i < list.length; i++) {
+      var e = list[i];
+      if ((e.emp_no && e.emp_no.toUpperCase() === q.toUpperCase()) || (e.name && e.name === q)) { hit = e; break; }
+    }
+    if (!hit && demo) {
+      for (var j = 0; j < DEMO_EMPLOYEES.length; j++) {
+        var d = DEMO_EMPLOYEES[j];
+        if ((d.emp_no && d.emp_no.toUpperCase().indexOf(q.toUpperCase()) === 0) || (d.name && d.name.indexOf(q) >= 0)) { hit = d; break; }
+      }
+    }
+    if (hit) { applyEmpHit(form, hit, t); return; }
+    if (CORP.dbReady) {
+      clearTimeout(empLookupTimer);
+      empLookupTimer = setTimeout(function () {
+        dbTry('rpc/corp_employee_hint', { method: 'POST', body: { p_corp_code: CORP.cfg.corp_code, p_query: q } }).then(function (rows) {
+          if (Array.isArray(rows) && rows[0]) {
+            var r = rows[0];
+            applyEmpHit(form, { emp_no: r.emp_no, name: r.emp_name, dept: r.dept, title: r.title, verified: r.verified }, t);
+          }
+        }).catch(function () { });
+      }, 260);
+    }
+  }
+  function applyEmpHit(form, hit, t) {
+    var hint = form.querySelector('#bookCorpEmpHint');
+    var deptSel = form.querySelector('[name="corp_dept"]');
+    var empIn = form.querySelector('[name="corp_emp"]');
+    if (deptSel && hit.dept) {
+      var found = false;
+      for (var i = 0; i < deptSel.options.length; i++) if (deptSel.options[i].value === hit.dept) { found = true; break; }
+      if (!found) { var o = document.createElement('option'); o.value = hit.dept; o.textContent = hit.dept; deptSel.appendChild(o); }
+      deptSel.value = hit.dept;
+    }
+    if (empIn && hit.name && (!empIn.value || t.name === 'corp_empno')) empIn.value = hit.name;
+    if (hint) hint.textContent = tl('✓ 임직원 명단 확인 · 부서·직원명 자동 입력') + ' (' + (hit.emp_no || hit.name || '') + ')';
+    try { paintLive(); } catch (e) { }
   }
 
   /* ------------------------------------------------------------ 예약 저장 가로채기 — [CORP_META] · corp_meta */
@@ -1212,6 +1413,7 @@
   }
   function loginOk(row) {
     var cfg = normCfg(row);
+    if (row && Object.prototype.hasOwnProperty.call(row, 'corp_type')) CORP.extReady = true;
     writeJson(LS_SESSION, payloadCfg(cfg));
     applyCorp(cfg, { source: row.auth_ok != null || row.email_ok != null ? 'db' : 'session' });
     if (typeof window.closeSheet === 'function') window.closeSheet();
@@ -2636,7 +2838,10 @@
 
     /* 실DB(corp_clients_public)가 있으면 더 최신 설정으로 덮어씁니다 */
     dbLookupByCode(firstCode).then(function (row) {
-      if (row) applyCorp(normCfg(Object.assign({}, row, { from: 'db' })), { source: 'db' });
+      if (row) {
+        CORP.extReady = Object.prototype.hasOwnProperty.call(row, 'corp_type');
+        applyCorp(normCfg(Object.assign({}, row, { from: 'db' })), { source: 'db' });
+      }
     }).catch(function () { });
 
     /* 화면이 다시 그려질 때마다 카드 배지 · 예약 폼 주입 */

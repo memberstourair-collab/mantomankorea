@@ -1066,6 +1066,14 @@ html[dir="rtl"] .lvh-back::before{content:'→'}
 .lvh-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
 @media (min-width:560px){ .lvh-grid{gap:12px} }
 @media (min-width:900px){ .lvh-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px} }
+/* 🌍 8대 파트 필터 + 파트너 매칭 표시 (2026-12-25) */
+.lvh-parts{display:flex;flex-wrap:wrap;gap:5px;margin:0 0 12px}
+.lvh-pchip{display:inline-flex;align-items:center;gap:4px;height:30px;padding:0 10px;border-radius:999px;border:1px solid #CFE9E6;background:#fff;font-size:11px;font-weight:800;color:#4A6664;cursor:pointer;white-space:nowrap;font-family:inherit}
+.lvh-pchip.on{background:#0D9488;border-color:#0D9488;color:#fff}
+.lvh-card.lvh-part-off{display:none}
+.lvh-card .lvh-partb{display:inline-flex;align-self:flex-start;align-items:center;font-size:9.5px;font-weight:800;letter-spacing:-.01em;color:#0B6B67;background:#EEF8F6;border:1px solid #CFE9E6;border-radius:999px;padding:1px 7px;white-space:nowrap}
+.lvh-card .lvh-match{display:inline-flex;align-self:flex-start;align-items:center;font-size:10px;font-weight:800;color:#5E7C79;background:#F4F8F8;border:1px solid #E2EDEA;border-radius:8px;padding:2px 7px;line-height:1.35;word-break:keep-all}
+.lvh-card .lvh-match.on{color:#0B7A47;background:#E7F8EF;border-color:#B9E8D0}
 .lvh-card{position:relative;display:flex;flex-direction:column;gap:7px;min-width:0;
   padding:13px 12px 12px;border-radius:16px;border:1px solid #D9EDE8;background:#FFFFFF;
   box-shadow:0 10px 24px -22px rgba(8,90,86,.8);transition:border-color .16s,transform .16s,box-shadow .16s}
@@ -8996,6 +9004,21 @@ document.addEventListener('click', function (e) {
      + localStorage(mm_living_inq_v1) 백업, 실패분은 다음 방문 때 재전송.
    ===================================================================== */
 var LV_KO = {"living.ask": "상담 신청", "living.b2b.body": "글로벌 라이프관에 입점해 15개 국어로 고객을 만나세요. 상품과 요금은 파트너가 정하고, MTA는 상담·통역·연결과 일정 조정을 맡습니다.", "living.b2b.cta": "입점·제휴 신청", "living.b2b.kicker": "B2B 파트너 모집", "living.b2b.link": "B2B 파트너 센터", "living.b2b.title": "부동산·통신사·어학원·병원·뷰티샵·택시·면세점·구인처를 찾습니다", "living.banner.cta": "글로벌 라이프관 열기", "living.banner.sub": "한국에 사는 외국인·다문화 가정을 위한 13가지 생활 서비스 · 주거·통신·교육·쇼핑·의료·뷰티·교통·면세·문화·일자리·창업·법률·세무·상조·장례·본국 송환", "living.banner.title": "글로벌 라이프관", "living.c1.desc": "원룸부터 레지던스·장기숙소까지, 체류 기간과 예산에 맞는 집을 찾아 드립니다. 소형 이사와 해외 화물까지 한 번에 연결합니다.", "living.c1.list": "원룸·오피스텔 · 레지던스·셰어하우스 · 보증금·계약 상담 · 단기/장기 임대 · 소형 이사 · 해외 화물", "living.c1.name": "주거 · 숙소 · 이사", "living.c2.desc": "도착하자마자 쓸 수 있는 유심부터 외국인등록증 후불 개통까지.", "living.c2.list": "선불 USIM·eSIM · 외국인등록증 후불 개통 · 요금제·데이터 상담 · 통신사 제휴", "living.c2.name": "모바일 · 통신 · 금융", "living.c3.desc": "생활 한국어부터 대학 어학당, 다문화 가정 자녀 학습까지 함께 설계합니다.", "living.c3.list": "대학 부설 한국어 어학당 · 생활 한국어·회화 · 다문화 자녀 학습 지원 · 학원·튜터 연결", "living.c3.name": "단기 어학 · 교육", "living.c4.desc": "생필품과 K-푸드, 한국 생활에 필요한 물건을 편하게 주문하세요.", "living.c4.list": "생필품·생활용품 · K-푸드·식료품 배달 · MK 쇼핑 연동 · 숙소까지 배달", "living.c4.name": "쇼핑 · 생활", "living.c5.desc": "외국인 진료가 가능한 병원과 의료 통역, 체류 기간 보험을 한 번에 안내합니다.", "living.c5.list": "외국인 진료 가능 병원 · 진료 예약·의료 통역 · 체류·여행자 보험 · 건강검진 안내", "living.c5.name": "의료 · 병원 동행 · 뷰티", "living.c6.desc": "한지를 만지고, 한식을 배우고, 동네 시장을 걷는 로컬 체험을 연결합니다.", "living.c6.list": "원데이 클래스 · 전통문화 체험 · 로컬 투어·시장 · 단체·기업 프로그램", "living.c6.name": "문화 · K-컬처 체험", "living.c7.desc": "구인처와 구직자를 잇고, 이력서·면접·비자 조건까지 상담합니다.", "living.c7.list": "외국인 구인·구직 상담 · 다문화 가정 취업 지원 · 이력서·면접 코칭 · 기업 채용 제휴", "living.c7.name": "일자리 · 다문화 취업", "living.c8.desc": "한국에서 창업을 꿈꾸는 외국인과 다문화 가정을 위해 창업 교육과 사업 기초를 안내합니다.", "living.c8.list": "창업 교육·멘토링 · 사업자등록·세무 기초 · 비자·체류 자격 안내 · 파트너·셀러 창업 상담", "living.c8.name": "창업 · 비즈니스 교육", "living.disc": "생활 서비스는 제휴 파트너가 제공하며, MTA는 상담 접수·통역·연결과 일정 조정을 지원합니다. 화면의 안내는 참고용이며 실제 조건은 파트너와 확정됩니다.", "living.form.catOther": "기타 · 상담 후 결정", "living.form.consent": "개인정보 수집·이용에 동의합니다 (상담 목적, 상담 완료 후 파기).", "living.form.contact": "연락처 (전화 · 이메일 · 메신저 ID)", "living.form.contactPh": "예: +82 10-1234-5678 · WhatsApp: abc", "living.form.errConsent": "개인정보 수집·이용에 동의해 주세요.", "living.form.errContact": "연락처를 입력해 주세요.", "living.form.errMsg": "문의 내용을 간단히 적어 주세요.", "living.form.errName": "이름을 입력해 주세요.", "living.form.msg": "문의 내용", "living.form.msgPh": "예: 3월부터 6개월간 서울에 머뭅니다. 보증금이 적은 원룸을 찾고 있어요.", "living.form.name": "이름", "living.form.namePh": "예: NGUYEN VAN AN", "living.form.sending": "접수 중…", "living.form.sent": "상담이 접수되었습니다.", "living.form.stay": "체류 기간", "living.form.stay1": "1개월 미만", "living.form.stay2": "1~3개월", "living.form.stay3": "3~6개월", "living.form.stay4": "6~12개월", "living.form.stay5": "1년 이상", "living.form.stay6": "이미 거주 중", "living.form.stayPh": "선택해 주세요", "living.form.sub": "아래 내용을 남겨 주시면 담당자가 확인 후 연락드립니다.", "living.form.submit": "상담 접수하기", "living.form.title": "상담 · 제휴 신청", "living.form.type": "구분", "living.form.typePartner": "파트너 입점·제휴", "living.form.typeService": "이용 문의", "living.hero.kicker": "외국인 · 다문화 가정 생활 지원", "living.hero.note": "상담은 15개 국어로 접수하며, 담당자가 영업일 기준 1일 안에 연락드립니다.", "living.hero.sub": "주거·통신·교육·쇼핑·의료·법률·세무에 뷰티·웰니스, 교통·택시, 면세·할인, 상조·장례·본국 송환까지. 한국에 머무는 외국인과 다문화 가정을 위해 13가지 생활 서비스를 제휴 파트너와 함께 연결합니다.", "living.hero.title": "한국 생활의 시작, 여기서 한 번에", "living.hours": "평일 09:00–18:00 (KST) · 15개 국어 상담", "living.how.sub": "접수부터 파트너 연결까지, 담당자가 끝까지 함께합니다.", "living.how.title": "이렇게 진행됩니다", "living.how1s": "카테고리를 고르고 이름·연락처·체류 기간을 남겨 주세요. 15개 국어로 접수됩니다.", "living.how1t": "상담 접수", "living.how2s": "담당자가 내용을 확인하고, 조건에 맞는 제휴 파트너를 찾아 연락드립니다.", "living.how2t": "담당자 확인", "living.how3s": "파트너와 일정·비용을 확정하고, 통역과 조정은 MTA가 함께합니다.", "living.how3t": "진행 · 정산", "living.menu": "글로벌 라이프관", "living.menuSub": "주거·통신·교육·의료·뷰티·교통·면세·일자리·창업·법률·세무·상조 — 13가지 생활 서비스", "living.ok.call": "급하시면 070-7547-5947로 전화 주세요.", "living.ok.close": "닫기", "living.ok.local": "서버 연결이 지연되어 이 기기에 먼저 저장했습니다. 이메일로도 보내 두시면 더 빠릅니다.", "living.ok.mail": "이메일로도 보내기", "living.ok.ref": "접수번호", "living.ok.sub": "담당자가 내용을 확인하고 영업일 1일 안에 연락드립니다.", "living.ok.title": "접수되었습니다", "living.sec.sub": "필요한 서비스를 고르면, 담당자가 조건에 맞는 제휴 파트너와 연결해 드립니다.", "living.sec.title": "13가지 생활 서비스", "living.shop.cta": "K-FOOD MALL 바로가기", "living.stat1": "생활 서비스", "living.stat2": "상담 언어", "living.stat3": "1:1 담당자", "living.tag": "글로벌 라이프관 · B2B 특별 전용관", "living.back": "홈으로", "living.c2.list5": "금융 · 계좌 개설·해외송금 안내", "living.c5.list5": "병원 동행 · 뷰티 클리닉", "living.c6.list5": "K-컬처 · K-POP 체험", "living.form.catLabel": "서비스 분야", "living.hero.scroll": "13가지 서비스 둘러보기", "living.hub.tag": "글로벌 라이프관 · 외국인 생활 지원 데스크", "living.menuGroup": "생활 · 정착", "living.startupSub": "사업자등록·세무·비자 기초 상담", "living.c9.name": "법률 · 세무", "living.c9.desc": "비자·체류 자격 변경과 연장, 임대차·근로계약·생활 분쟁 상담, 종합소득세·부가세·연말정산 세무 안내, 외국인 사업자·법인 설립까지 법률·세무 전문 파트너와 연결합니다.", "living.c9.list": "비자·체류 자격 변경·연장 · 임대차·근로계약·생활 분쟁 상담 · 종합소득세·부가세·연말정산 안내 · 외국인 사업자·법인 설립 세무·법률 연계", "living.c10.name": "뷰티 · 웰니스 · K-Beauty", "living.c10.desc": "강남·청담·신사 제휴 클리닉에서 성형·피부 시술을 상담하고, 청담·홍대·명동의 헤어·메이크업·네일과 필라테스·요가 클래스를 통역 예약으로 이용하세요.", "living.c10.list": "성형·피부 클리닉 상담/예약 · 헤어·메이크업·네일 · 퍼스널컬러 진단 · 필라테스·요가 클래스", "living.c11.name": "교통 · 택시 · 렌터카", "living.c11.desc": "외국인 전용 교통카드부터 카카오T/K-ride 택시 호출, 공항픽업·단기 렌트·기사 포함 차량·장기 렌트, KTX·공항철도 예매와 짐 배송까지 한 번에 안내합니다.", "living.c11.list": "외국인 교통카드(기후동행/티머니/와우패스) · 카카오T/K-ride 택시 호출 · 공항픽업 · 단기 렌트 · 기사 포함 차량 · 장기 렌트 · KTX/공항철도 예매 · 짐 배송", "living.c12.name": "면세 · 할인 · Tax Refund", "living.c12.desc": "시내·공항 면세점 VIP 할인 쿠폰과 즉시환급(Tax Free) 매장, 외국인 전용 관광패스와 K-패스 할인 혜택을 모아 안내합니다.", "living.c12.list": "시내/공항 면세점 할인 쿠폰 · 즉시환급(Tax Free) 매장 안내 · 외국인 전용 관광패스 · K-패스/제휴 할인", "living.c13.name": "상조 · 장례 · 본국 송환", "living.c13.desc": "장례·후불제 상조부터 외국인 본국 송환·유해 운구·대사관 서류·다국어 장례 통역까지, 검증된 제휴 상조회사 연결로 안내합니다. 플랫폼은 상담 접수만 하며 선불 납입금을 직접 받지 않습니다.", "living.c13.list": "장례·후불제 상조 상담 · 외국인 본국 송환·유해 운구 · 대사관 서류·다국어 장례 통역 · 크루즈·여행 전환 · 웨딩·칠순·라이프케어", "living.c13.cta": "🕊️ 상조 · 라이프케어 상담 열기"};
+Object.assign(LV_KO, {
+  "living.part.title": "글로벌 라이프관 8대 파트",
+  "living.part.all": "전체",
+  "living.part.housing": "주거·임대",
+  "living.part.study": "유학·어학당",
+  "living.part.job": "취업·비자",
+  "living.part.medical": "의료·건강검진",
+  "living.part.finance": "금융·통신·생활",
+  "living.part.shopping": "쇼핑·K-컬처",
+  "living.part.mobility": "차량·이동",
+  "living.part.legal": "법무·행정·번역",
+  "living.match.fallback": "파트너 상담 연결 · 접수 가능",
+  "living.match.verified": "검증 파트너 {n}곳 연결 · 접수 가능",
+  "living.part.filterAria": "글로벌 라이프관 8대 파트 필터"
+});
 /* 화면 문구는 이 표(한국어)에서 꺼내고, 한국어가 아니면 mm-i18n 사전
    (window.MM_I18N_DATA: 한국어 원문 → 12개 언어)에서 바로 찾아 쓴다.
    → 목록 문장을 ' · ' 로 나눠 카드에 넣어도 조각마다 번역이 어긋나지 않는다. */
@@ -9011,23 +9034,35 @@ function lvT(k) {
 }
 
 var LV_CATS = [
-  { id: 'housing',   ic: '🏠', k: 'c1' },
-  { id: 'mobile',    ic: '📱', k: 'c2' },
-  { id: 'education', ic: '🎓', k: 'c3' },
-  { id: 'shopping',  ic: '🛍️', k: 'c4', mk: true },
-  { id: 'medical',   ic: '🏥', k: 'c5' },
-  { id: 'culture',   ic: '🎭', k: 'c6' },
-  { id: 'jobs',      ic: '💼', k: 'c7' },
-  { id: 'startup',   ic: '🚀', k: 'c8' },
-  { id: 'legal',     ic: '⚖️', k: 'c9' },
-  { id: 'beauty',    ic: '💄', k: 'c10' },
-  { id: 'transport', ic: '🚕', k: 'c11' },
-  { id: 'taxfree',   ic: '💳', k: 'c12' },
-  { id: 'sangjo',    ic: '🕊️', k: 'c13' }
+  { id: 'housing',   ic: '🏠', k: 'c1', part: 'housing' },
+  { id: 'mobile',    ic: '📱', k: 'c2', part: 'finance' },
+  { id: 'education', ic: '🎓', k: 'c3', part: 'study' },
+  { id: 'shopping',  ic: '🛍️', k: 'c4', mk: true, part: 'shopping' },
+  { id: 'medical',   ic: '🏥', k: 'c5', part: 'medical' },
+  { id: 'culture',   ic: '🎭', k: 'c6', part: 'shopping' },
+  { id: 'jobs',      ic: '💼', k: 'c7', part: 'job' },
+  { id: 'startup',   ic: '🚀', k: 'c8', part: 'job' },
+  { id: 'legal',     ic: '⚖️', k: 'c9', part: 'legal' },
+  { id: 'beauty',    ic: '💄', k: 'c10', part: 'medical' },
+  { id: 'transport', ic: '🚕', k: 'c11', part: 'mobility' },
+  { id: 'taxfree',   ic: '💳', k: 'c12', part: 'shopping' },
+  { id: 'sangjo',    ic: '🕊️', k: 'c13', part: 'legal' }
+];
+/* 🌍 글로벌 라이프관 8대 파트 (2026-12-25) — 13대 서비스 카드를 8대 파트에 호환 매핑 (기존 id·링크 그대로 유지) */
+var LV_PARTS = [
+  { id: 'housing',  ic: '🏠', key: 'living.part.housing' },
+  { id: 'study',    ic: '🎓', key: 'living.part.study' },
+  { id: 'job',      ic: '💼', key: 'living.part.job' },
+  { id: 'medical',  ic: '🏥', key: 'living.part.medical' },
+  { id: 'finance',  ic: '📱', key: 'living.part.finance' },
+  { id: 'shopping', ic: '🛍️', key: 'living.part.shopping' },
+  { id: 'mobility', ic: '🚕', key: 'living.part.mobility' },
+  { id: 'legal',    ic: '⚖️', key: 'living.part.legal' }
 ];
 var LV_STAY = ['1m', '3m', '6m', '12m', '1y', 'living'];
 var LV_KEY = 'mm_living_inq_v1';
-var lvhState = { type: 'service', cat: 'housing', rendered: false };
+var lvhState = { type: 'service', cat: 'housing', rendered: false, part: 'all' };
+var lvhPartMatch = { loaded: false, counts: {}, verified: true };
 
 function lvCat(id) {
   for (var i = 0; i < LV_CATS.length; i++) if (LV_CATS[i].id === id) return LV_CATS[i];
@@ -9036,6 +9071,61 @@ function lvCat(id) {
 function lvSplit(s) {
   return String(s || '').split(/\s·\s/).map(function (x) { return x.trim(); })
     .filter(function (x) { return x; });
+}
+function lvhPartCountOf(part) {
+  var n = 0; LV_CATS.forEach(function (c) { if (c.part === part) n++; }); return n;
+}
+function lvhMatchText(part) {
+  var n = Number((lvhPartMatch.counts || {})[part] || 0);
+  if (n > 0) return lvT('living.match.verified').replace('{n}', String(n));
+  return lvT('living.match.fallback');
+}
+function lvhPartChipsHtml() {
+  var chips = [{ id: 'all', ic: '🌍', key: 'living.part.all' }].concat(LV_PARTS);
+  return chips.map(function (p) {
+    var on = (lvhState.part || 'all') === p.id;
+    return '<button type="button" class="lvh-pchip' + (on ? ' on' : '') + '" data-lvh-part="' + p.id + '" aria-pressed="' + (on ? 'true' : 'false') + '">' + p.ic + ' ' + esc(lvT(p.key)) + '</button>';
+  }).join('');
+}
+function lvhApplyPart() {
+  var part = lvhState.part || 'all';
+  Array.prototype.forEach.call(document.querySelectorAll('#lvhParts [data-lvh-part]'), function (b) {
+    var on = b.getAttribute('data-lvh-part') === part;
+    b.classList.toggle('on', on); b.setAttribute('aria-pressed', on ? 'true' : 'false');
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('#livingHub .lvh-card[data-part]'), function (c) {
+    c.classList.toggle('lvh-part-off', part !== 'all' && c.getAttribute('data-part') !== part);
+  });
+}
+function lvhLoadParts() {
+  if (lvhPartMatch.loaded || !(window.fetch && typeof DB !== 'undefined' && DB.url && DB.key)) return;
+  lvhPartMatch.loaded = true;
+  var base = String(DB.url).replace(/\/+$/, '') + '/rest/v1/';
+  var H = { 'apikey': DB.key, 'Authorization': 'Bearer ' + DB.key };
+  fetch(base + 'corp_clients_public?select=*&limit=1', { headers: H, cache: 'no-store' })
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (rows) {
+      /* corp_type 열(2026-12-25 SQL)이 아직 없으면 새 테이블을 조회하지 않습니다 (404 방지 · 표시는 기본 문구로) */
+      if (!(Array.isArray(rows) && rows[0] && Object.prototype.hasOwnProperty.call(rows[0], 'corp_type'))) return null;
+      return fetch(base + 'partner_living_parts_public?select=part,partner_code&status=eq.active&verified=eq.true&limit=1000', { headers: H, cache: 'no-store' })
+        .then(function (r) { return r.ok ? r.json() : null; });
+    })
+    .then(function (rows) {
+      if (!Array.isArray(rows)) return;
+      var counts = {};
+      rows.forEach(function (x) { if (x && x.part) counts[x.part] = (counts[x.part] || 0) + 1; });
+      lvhPartMatch.counts = counts; lvhPartMatch.verified = true;
+      lvhUpdateMatchTags();
+    }).catch(function () { lvhPartMatch.loaded = false; });
+}
+function lvhUpdateMatchTags() {
+  Array.prototype.forEach.call(document.querySelectorAll('#livingHub .lvh-card[data-part]'), function (card) {
+    var part = card.getAttribute('data-part');
+    var tag = card.querySelector('[data-lvh-match]');
+    var n = Number((lvhPartMatch.counts || {})[part] || 0);
+    if (tag) { tag.textContent = (n ? '✓ ' : '') + lvhMatchText(part); tag.classList.toggle('on', n > 0); }
+    card.classList.toggle('lvh-verified', n > 0);
+  });
 }
 function lvCards() {
   return LV_CATS.map(function (c) {
@@ -9050,9 +9140,12 @@ function lvCards() {
       : ((window.MTA_BOOK ? MTA_BOOK.addBtn({ cat: 'living', code: c.id, title: lvT('living.' + c.k + '.name'), sub: '', price: null, pax: 1, qty: 1 }) : '') +
          '<button type="button" class="lvh-ask" data-lvh="apply" data-cat="' + c.id + '">' + esc(lvT('living.ask')) + '</button>' +
          (c.mk ? '<button type="button" class="lvh-ask lvh-ask-2" data-lvh="mkmart">' + esc(lvT('living.shop.cta')) + '</button>' : ''));
-    return '<article class="lvh-card" id="lvh-' + c.id + '">' +
+    var n = Number((lvhPartMatch.counts || {})[c.part] || 0);
+    return '<article class="lvh-card' + (n ? ' lvh-verified' : '') + '" id="lvh-' + c.id + '" data-part="' + esc(c.part || '') + '">' +
       '<span class="lvh-ic" aria-hidden="true">' + c.ic + '</span>' +
       '<h3>' + esc(lvT('living.' + c.k + '.name')) + '</h3>' +
+      '<span class="lvh-partb">' + esc(lvT('living.part.' + (c.part || 'housing'))) + '</span>' +
+      '<span class="lvh-match' + (n ? ' on' : '') + '" data-lvh-match="' + esc(c.part || '') + '">' + (n ? '✓ ' : '') + esc(lvhMatchText(c.part)) + '</span>' +
       '<p>' + esc(lvT('living.' + c.k + '.desc')) + '</p>' +
       '<ul>' + li + '</ul>' +
       '<div class="lvh-acts">' + acts + '</div></article>';
@@ -9115,7 +9208,8 @@ function lvViewHTML() {
     '<div class="lvh-wrap">' +
     '<section id="lvServices">' +
     '<div class="lvh-head"><div><h2>' + esc(lvT('living.sec.title')) + '</h2><p>' + esc(lvT('living.sec.sub')) + '</p></div></div>' +
-    '<div class="lvh-grid">' + lvCards() + '</div>' +
+    '<div class="lvh-parts" id="lvhParts" role="group" aria-label="' + esc(lvT('living.part.filterAria')) + '">' + lvhPartChipsHtml() + '</div>' +
+    '<div class="lvh-grid" id="lvhGrid">' + lvCards() + '</div>' +
     '</section>' +
     '<section class="lvh-how">' +
     '<div class="lvh-head"><div><h2>' + esc(lvT('living.how.title')) + '</h2><p>' + esc(lvT('living.how.sub')) + '</p></div></div>' +
@@ -9143,6 +9237,7 @@ function lvhRender() {
   if (!host) return;
   host.innerHTML = lvViewHTML();
   lvhState.rendered = true;
+  try { lvhApplyPart(); lvhLoadParts(); } catch (e) { }
 }
 /* 언어를 바꾸면 글로벌 라이프관 화면도 그 언어로 다시 그린다 (사전은 mm-i18n-data.js) */
 function lvhRefresh() {
@@ -9157,6 +9252,7 @@ function lvhShow() {
   try { if (typeof sjHide === 'function') sjHide(); } catch (e0) { }
   lvhRender();
   document.documentElement.classList.add('lvh-on');
+  try { lvhLoadParts(); } catch (e1) { }
   var host = document.getElementById('livingHub');
   if (host) { host.hidden = false; host.removeAttribute('hidden'); host.setAttribute('aria-hidden', 'false'); }
   document.body.classList.remove('lvh-lock');
@@ -9330,6 +9426,11 @@ function lvhFlush() {
 }
 function lvhBoot() {
   document.addEventListener('click', function (e) {
+    var pbtn = e.target.closest ? e.target.closest('[data-lvh-part]') : null;
+    if (pbtn) {
+      var ph = document.getElementById('livingHub');
+      if (ph && ph.contains(pbtn)) { e.preventDefault(); lvhState.part = pbtn.getAttribute('data-lvh-part') || 'all'; lvhApplyPart(); return; }
+    }
     var el = e.target.closest ? e.target.closest('[data-lvh]') : null;
     if (el) {
       var host = document.getElementById('livingHub');
@@ -11401,7 +11502,7 @@ faInit();
   });
 })();
 </script>
-<script src="mm-i18n-data.js?v=20261225a"></script>
+<script src="mm-i18n-data.js?v=20261225b"></script>
 <script src="mm-pass-i18n.js?v=20261216a"></script>
 <script src="brand-i18n.js?v=20261224a"></script>
 <script src="mm-i18n.js?v=20261218b" defer></script>
@@ -12081,7 +12182,7 @@ faInit();
 </script>
 <!-- 🏢 화이트라벨 (2026-12-18) — /amen/ 등 여행사 주소·?agency=AGT-XXX 로 들어오면 로고·회사명·연락처 브랜딩 + 판매사 코드 자동 태깅 -->
 <script src="mm-whitelabel.js?v=20261223a" defer></script>
-<script src="mm-corp.js?v=20261224b" defer></script>
+<script src="mm-corp.js?v=20261225a" defer></script>
 <!-- 🧺 「내 예약」 통합 장바구니 · 지니 AI 추천 카드 (2026-12-16) -->
 <script>window.MTA_BOOK_SITE = 'mm';</script>
 <!-- 👤 회원가입·소셜 로그인 · ⭐ 상품 후기/별점 · 🤝 판매사 코드 추적 (2026-12-16) -->

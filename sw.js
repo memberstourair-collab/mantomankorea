@@ -6,7 +6,7 @@
   https://mantomankorea.com/rights.html
 */
 /* 맨투맨코리아 PWA 서비스워커 — 셸은 캐시, HTML은 네트워크 우선 */
-var CACHE = 'mantoman-v143';   /* 2026-12-25 v143 — 📰 SL 글로벌 매거진 12/25 여행뉴스 2편 (articles.js?v=20261225b · news.js?v=20261225c) */
+var CACHE = 'mantoman-v144';   /* 2026-12-25 v144 — 🏢 기업 7대 구분 · 👥 임직원 명단 · 💳 법인카드(PG 준비) · 🌍 글로벌 라이프관 8대 파트 (mm-corp.js?v=20261225a · mm-i18n-data.js?v=20261225b) */
 var SHELL = [
   './', './index.html', './zh.html', './lock-gate.js', './manifest.json',
   './images/logo-mark.png', './images/mantoman-logo.png', './images/logo-mark-96.png',

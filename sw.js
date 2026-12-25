@@ -16,7 +16,7 @@ var SHELL = [
   './pp-tools.css', './pp-tools.js', './pp-tools-data.js',
   './mta-taxonomy.js', './region-routing-v2.js', './grand-tours.js', './mm-cruise.js', './mm-detail-data.js', './mta-auth.js', './mta-reviews.js', './mta-notify.js', './mta-seller.js', './mm-whitelabel.js', './mm-corp.js', './mm-live.js', './mm-spot-finder.js', './mm-finance.js', './mm-golf-data.js', './mm-golf.js', './mm-search.css', './mm-search.js',
   './map.html', './map.css', './map.js', './map-data.js', './map-i18n.js', './map-parse.js',
-  './confirm.html', './confirm.css', './confirm.js?v=20261225a',
+  './confirm.html', './confirm.css?v=20261225a', './confirm.js?v=20261225a',
   './interpreter.html', './interpreter.css', './interpreter.js', './qrcode.js'
 ];
 

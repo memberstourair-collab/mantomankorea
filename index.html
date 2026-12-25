@@ -2479,6 +2479,36 @@ html[dir="rtl"] #bohun .bhn-cta .t{text-align:right}
 #bookForm .cx-agree input{flex:0 0 18px;width:18px;height:18px;margin:1px 0 0;accent-color:var(--teal-deep)}
 html[dir="rtl"] .cx-agree{text-align:right}
 html[dir="rtl"] .tf-pax span,html[dir="rtl"] .cx-g b,html[dir="rtl"] .cx-g span{text-align:right}
+/* ===== 💳 2026-12-25 Phase ② — 결제 예정 수단 · 현금영수증/세금계산서 · 제출 전 동의 (필수) ===== */
+.pay-box{margin-top:6px;border:1px solid var(--teal-line,#CFE9E4);background:#F5FBFA;border-radius:16px;padding:13px 14px}
+.pay-h{font-size:13px;font-weight:800;color:#0B5B58;line-height:1.35;word-break:keep-all;overflow-wrap:anywhere}
+.pay-opts{display:grid;gap:6px;margin-top:9px}
+.pay-opt{position:relative;display:flex;gap:8px;align-items:flex-start;border:1px solid #D8ECE9;border-radius:12px;background:#fff;padding:9px 11px;cursor:pointer;min-height:44px;margin:0}
+.pay-opt input{flex:0 0 18px;width:18px;height:18px;margin:1px 0 0;accent-color:var(--teal-deep)}
+.pay-opt span{display:block;min-width:0}
+.pay-opt b{display:block;font-size:12.5px;font-weight:800;color:var(--ink);line-height:1.35;word-break:keep-all;overflow-wrap:anywhere}
+.pay-opt small{display:block;margin-top:1px;font-size:10.5px;line-height:1.4;color:var(--muted);word-break:keep-all;overflow-wrap:anywhere}
+.pay-opt.on{border-color:var(--teal);background:var(--teal-soft,#EAF8F6)}
+.pay-opt.pay-off{background:#F7F9F9;border-style:dashed;cursor:default}
+.pay-opt.pay-off b{color:#7C8B94}
+.pay-opt.pay-off small{color:#9AA7AE}
+.pay-badge{flex:none;margin-left:auto;font-style:normal;font-size:9.5px;font-weight:900;color:#5C7089;background:#EDF2F4;border-radius:999px;padding:2px 7px;white-space:nowrap;align-self:center}
+.pay-sub{margin-top:2px;padding:9px 11px;border-top:1px dashed #CFE3DF;background:#fff;border-radius:12px}
+.pay-sub[hidden]{display:none}
+.pay-lb{display:block;font-size:11px;font-weight:800;color:#3E5C63;margin-bottom:3px}
+.pay-sub select,.pay-sub input{width:100%;height:40px;border:1px solid var(--line);border-radius:12px;padding:0 10px;font-size:13px;background:#fff;color:var(--ink);margin-top:5px}
+.pay-sub select{margin-top:0}
+.pay-sub input[hidden]{display:none}
+.pay-note{margin:8px 0 0;font-size:10.5px;line-height:1.5;color:#5C7E82;word-break:keep-all;overflow-wrap:anywhere}
+.pay-fx{margin:6px 0 0;padding:7px 9px;border-radius:10px;background:#FFF8EA;border:1px solid #F2E2C2;font-size:10.5px;line-height:1.45;color:#7A5A1C;word-break:keep-all;overflow-wrap:anywhere}
+.ag-box{margin-top:6px;border:1px solid #D7E7EF;background:#F7FBFD;border-radius:16px;padding:12px 14px}
+.ag-h{font-size:12.5px;font-weight:800;color:#28506B;line-height:1.35}
+.ag-ck{display:flex;gap:8px;align-items:flex-start;margin-top:9px;padding-top:9px;border-top:1px dashed #D3E2EB;font-size:12px;font-weight:700;line-height:1.45;color:#2E4657;cursor:pointer;word-break:keep-all;overflow-wrap:anywhere}
+.ag-ck input{flex:0 0 18px;width:18px;height:18px;margin:1px 0 0;accent-color:var(--teal-deep)}
+.ag-ck .ag-tx{display:block;min-width:0}
+.ag-ck b{display:block;font-weight:800}
+.ag-ck a{display:inline-block;margin-top:2px;font-size:11px;font-weight:800;color:#0B7C79;text-decoration:underline}
+html[dir="rtl"] .pay-opt,html[dir="rtl"] .ag-ck{text-align:right}
 </style>
 
   <!-- 🎖️ 국가유공자·보훈대상자 우대 안내 (2026-12-09) -->
@@ -5536,6 +5566,7 @@ function bookingForm(code, preset) {
   if (preAdult > 9) preAdult = 9;
   if (preAdult < 1) preAdult = 1;
   var name = pName(p);
+  var isOverseas = !isDomestic(p || {});   /* 해외 상품만 여권·비자 확인 동의를 표시 (2026-12-25 Phase ②) */
   var numOpts = function (from, to, sel) {
     var o = '';
     for (var i = from; i <= to; i++) o += '<option value="' + i + '"' + (i === sel ? ' selected' : '') + '>' + i + '</option>';
@@ -5572,6 +5603,29 @@ function bookingForm(code, preset) {
     '<div><span class="tf-lb">식이 · 특이사항</span><div class="tf-chips" role="group" aria-label="식이 · 특이사항">' + dietChips + '</div>' +
     '<input class="tf-memo" name="allergy" maxlength="120" placeholder="알레르기·요청 사항 메모 (선택)" aria-label="알레르기·요청 사항 메모 (선택)"></div>' +
     '<div><label>요청 사항</label><textarea name="note" placeholder="예: 채식 식사, 6세 아동 1명, 항공 좌석 희망" maxlength="500">' + (pre.notes ? esc(pre.notes) : '') + '</textarea></div>' +
+    '<div class="pay-box" id="payBox">' +
+    '<div class="pay-h">결제 예정 수단</div>' +
+    '<div class="pay-opts" role="radiogroup" aria-label="결제 예정 수단">' +
+    '<label class="pay-opt on"><input type="radio" name="pay_method" value="card" checked><span><b>신용·체크카드</b><small>토스 PG 심사 승인 후 실결제 자동 연결 — 현재 접수 후 안내</small></span></label>' +
+    '<label class="pay-opt"><input type="radio" name="pay_method" value="bank"><span><b>계좌이체 / 현금</b><small>현금영수증 · 지출증빙 발행 가능</small></span></label>' +
+    '<div class="pay-sub" id="payReceiptBox" hidden>' +
+      '<label class="pay-lb" for="payReceipt">현금영수증 신청</label>' +
+      '<select id="payReceipt" name="receipt_type" aria-label="현금영수증 신청">' +
+        '<option value="">미신청</option><option value="phone">소득공제 (휴대폰)</option><option value="biz">지출증빙 (사업자번호)</option></select>' +
+      '<input id="payReceiptNo" name="receipt_no" inputmode="numeric" maxlength="20" placeholder="휴대폰번호 또는 사업자번호" aria-label="휴대폰번호 또는 사업자번호" hidden>' +
+    '</div>' +
+    '<label class="pay-opt"><input type="radio" name="pay_method" value="tax"><span><b>세금계산서 발행 요청</b><small>기업·단체 B2E/사업자용 — 사업자번호 · 상호 · 이메일</small></span></label>' +
+    '<div class="pay-sub" id="payTaxBox" hidden>' +
+      '<div class="pay-lb">세금계산서 정보</div>' +
+      '<input name="tax_biz" id="payTaxBiz" inputmode="numeric" maxlength="12" placeholder="사업자번호 (10자리)" aria-label="사업자번호 (10자리)">' +
+      '<input name="tax_name" id="payTaxName" maxlength="60" placeholder="상호 (법인명)" aria-label="상호 (법인명)">' +
+      '<input name="tax_email" id="payTaxEmail" type="email" maxlength="80" placeholder="세금계산서 받을 이메일" aria-label="세금계산서 받을 이메일">' +
+    '</div>' +
+    '<div class="pay-opt pay-off" aria-disabled="true"><span><b>멤버스 여행 바우처</b><small>연동 예정</small></span><em class="pay-badge">준비 중</em></div>' +
+    '</div>' +
+    '<p class="pay-note">결제는 접수 후 담당자 확인을 거쳐 확정되며, 토스 PG 심사 승인 후 카드·계좌 자동 결제로 전환됩니다.</p>' +
+    (isOverseas ? '<p class="pay-fx">해외·외화 연동 상품은 적용 환율 기준 및 유류할증료·택스 변동 가능</p>' : '') +
+    '</div>' +
     '<div class="cx-box">' +
     '<div class="cx-h">취소 · 환불 규정</div>' +
     '<div class="cx-rows">' +
@@ -5581,6 +5635,11 @@ function bookingForm(code, preset) {
     '<p class="cx-note">항공 발권 후에는 항공사 규정의 취소 수수료가 별도로 발생할 수 있습니다. 상품별 특별약관이 우선하며 최종 수수료는 담당자가 확정 안내합니다.</p>' +
     '<p class="cx-note"><a href="/terms.html" target="_blank" rel="noopener">전체 취소·환불 기준표 · 이용약관 보기 →</a></p>' +
     '<label class="cx-agree"><input type="checkbox" name="cancel_agree" required><span>위 취소·환불 규정을 확인했으며 이에 동의합니다. (필수)</span></label>' +
+    '</div>' +
+    '<div class="ag-box" id="agBox">' +
+    '<div class="ag-h">제출 전 확인 (필수)</div>' +
+    '<label class="ag-ck"><input type="checkbox" name="privacy_agree" required><span class="ag-tx"><b>[필수] 개인정보 수집·이용에 동의합니다</b><a href="/privacy.html" target="_blank" rel="noopener">개인정보처리방침 보기 →</a></span></label>' +
+    (isOverseas ? '<label class="ag-ck"><input type="checkbox" name="passport_agree" required><span class="ag-tx"><b>[필수] 여권 영문명·잔여 유효기간(6개월 이상)·비자/전자입국 요건을 본인이 확인했습니다</b></span></label>' : '') +
     '</div>' +
     '<button class="btn btn-primary btn-full" type="submit">예약 문의 보내기</button>' +
     '<p class="note">보내 주시면 담당자가 확인 후 24시간 안에 확정 여부와 최종 요금을 안내합니다. 영업시간 외 접수는 다음 영업일 오전에 연락드리고, 급한 건은 카카오톡 채널(멤버스투어)이나 Mtalk으로 연락 주세요. 결제는 확정 후 안내합니다.</p>' +
@@ -5592,6 +5651,32 @@ function bookingForm(code, preset) {
   Array.prototype.forEach.call(document.querySelectorAll('#bookForm .tf-chip input'), function (cb) {
     cb.addEventListener('change', function () { cb.parentNode.classList.toggle('on', cb.checked); });
   });
+  mmBindPayBox(document.querySelector('#bookForm'));
+}
+
+/* 💳 결제 예정 수단 — 계좌이체/현금(현금영수증) · 세금계산서 입력칸을 골라 보여 줍니다 (2026-12-25 Phase ②) */
+function mmPaySync(form) {
+  if (!form) return;
+  var sel = form.querySelector('input[name=pay_method]:checked');
+  var v = sel ? sel.value : 'card';
+  var rb = form.querySelector('#payReceiptBox'), tb = form.querySelector('#payTaxBox');
+  if (rb) rb.hidden = (v !== 'bank');
+  if (tb) tb.hidden = (v !== 'tax');
+  Array.prototype.forEach.call(form.querySelectorAll('.pay-opt'), function (l) {
+    var inp = l.querySelector('input');
+    if (inp) l.classList.toggle('on', !!inp.checked);
+  });
+  var rs = form.querySelector('#payReceipt'), rn = form.querySelector('#payReceiptNo');
+  if (rs && rn) rn.hidden = !rs.value;
+}
+function mmBindPayBox(form) {
+  if (!form) return;
+  if (form.dataset.payBound) { mmPaySync(form); return; }
+  form.dataset.payBound = '1';
+  form.addEventListener('change', function (e) {
+    if (e.target && (e.target.name === 'pay_method' || e.target.id === 'payReceipt')) mmPaySync(form);
+  });
+  mmPaySync(form);
 }
 
 function submitBooking(form) {
@@ -5617,6 +5702,34 @@ function submitBooking(form) {
   /* 예약 DB(bookings)에는 정해진 컬럼만 넣습니다 — code·product_code·product_title·
      customer_name·phone·email·tour_date·pax·note·lang·amount·status·site.
      인원 구분·룸·공항 픽업·여권명·식이·요청 ID 는 note 안에 구조화해 함께 남깁니다. */
+  /* 💳 결제 예정 수단 · 증빙 · 요금/약관 스냅샷 (2026-12-25 Phase ②) — DB 새 열 없이도 안전하게 note 안에 구조화 */
+  var isOverseas = !isDomestic(p);
+  var paySel = form.querySelector('input[name=pay_method]:checked');
+  var payCode = paySel ? paySel.value : 'card';
+  var payNames = { card: '신용·체크카드', bank: '계좌이체 / 현금', tax: '세금계산서 발행 요청' };
+  var payLabel = payNames[payCode] || payNames.card;
+  var receiptType = String(d.get('receipt_type') || '');
+  var receiptNo = String(d.get('receipt_no') || '').trim();
+  var taxBiz = String(d.get('tax_biz') || '').trim();
+  var taxName = String(d.get('tax_name') || '').trim();
+  var taxEmail = String(d.get('tax_email') || '').trim();
+  var receiptLine = payCode === 'bank'
+    ? (receiptType === 'phone' ? ('현금영수증 · 소득공제(휴대폰) · 번호 ' + (receiptNo || '-'))
+      : receiptType === 'biz' ? ('현금영수증 · 지출증빙(사업자번호) · 번호 ' + (receiptNo || '-'))
+      : '현금영수증 미신청')
+    : payCode === 'tax'
+      ? ('세금계산서 발행 요청 · 사업자번호 ' + (taxBiz || '-') + ' · 상호 ' + (taxName || '-') + ' · 이메일 ' + (taxEmail || '-'))
+      : '카드 결제 예정 — 카드사 매출전표';
+  var TERMS_VERSION = '2026-12-12';
+  var unitPrice = Number(p.price) || 0;
+  var totalAmt = unitPrice * adult;
+  var snapLine = '[스냅샷] 단가 ' + (unitPrice > 0 ? money(unitPrice) + '원' : '미정') +
+    ' · 인원 성인 ' + adult + '·아동 ' + child + '·유아 ' + infant + ' (총 ' + pax + '명)' +
+    ' · 총액 ' + (totalAmt > 0 ? money(totalAmt) + '원' : '견적 후 안내') +
+    ' · 약관버전 ' + TERMS_VERSION +
+    ' · 환율기준 ' + (isOverseas ? '적용 환율 기준(결제일 고시환율)' : '해당 없음') +
+    ' · 유류세안내포함 ' + (isOverseas ? '예' : '해당 없음') +
+    ' · 스냅샷시각 ' + new Date().toISOString();
   var crid = form.dataset.crid || (form.dataset.crid = mmUuid());
   var bcode = form.dataset.bcode || (form.dataset.bcode = bookingCode());   /* 재시도는 같은 예약번호·요청 ID */
   var noteBody = [
@@ -5625,7 +5738,12 @@ function submitBooking(form) {
     '[공항 픽업] ' + (airNames[airport] || airport),
     '[여권 영문명] ' + (passport || '-'),
     '[식이·특이사항] ' + (dietText || '-'),
+    '[결제수단] ' + payLabel + ' (' + payCode + ')',
+    '[증빙] ' + receiptLine,
     '[취소·환불 규정 동의] 예',
+    '[개인정보 수집·이용 동의] 예',
+    '[여권·비자 요건 확인] ' + (isOverseas ? '예' : '국내 상품 — 해당 없음'),
+    snapLine,
     '[요청ID] ' + crid
   ].join('\n') + (guestNote ? '\n\n' + guestNote : '');
   var payload = {
@@ -5645,11 +5763,26 @@ function submitBooking(form) {
   };
   if (!payload.customer_name || !payload.phone) { toast('이름과 연락처를 적어 주세요.'); return; }
   if (!passport) { toast('대표 여행자 여권 영문명을 적어 주세요.'); return; }
+  /* 필수 동의 · 확인 — HTML required 에만 맡기지 않고 JS 에서도 막습니다 (2026-12-25 Phase ②) */
+  if (!d.get('cancel_agree')) { toast('취소·환불 규정 동의를 확인해 주세요.'); var cka = form.querySelector('input[name=cancel_agree]'); if (cka) cka.focus(); return; }
+  if (!d.get('privacy_agree')) { toast('개인정보 수집·이용 동의를 확인해 주세요.'); var pva = form.querySelector('input[name=privacy_agree]'); if (pva) pva.focus(); return; }
+  var pga = form.querySelector('input[name=passport_agree]');
+  if (pga && !d.get('passport_agree')) { toast('여권·비자 요건 확인에 동의해 주세요.'); pga.focus(); return; }
+  if (payCode === 'bank' && (receiptType === 'phone' || receiptType === 'biz') && !receiptNo) {
+    toast(receiptType === 'biz' ? '사업자번호를 입력해 주세요.' : '휴대폰번호를 입력해 주세요.');
+    var rno = form.querySelector('#payReceiptNo'); if (rno) rno.focus(); return;
+  }
+  if (payCode === 'tax') {
+    if (!taxBiz) { toast('사업자번호를 입력해 주세요.'); var tb1 = form.querySelector('#payTaxBiz'); if (tb1) tb1.focus(); return; }
+    if (!taxName) { toast('상호를 입력해 주세요.'); var tn1 = form.querySelector('#payTaxName'); if (tn1) tn1.focus(); return; }
+    if (!taxEmail || !/^[^@\s]+@[^@\s]+\.[^@\s]{2,}$/.test(taxEmail)) { toast('세금계산서 받을 이메일을 확인해 주세요.'); var te1 = form.querySelector('#payTaxEmail'); if (te1) te1.focus(); return; }
+  }
 
   /* 요금이 아직 없는 상품(파트너 입력 전)은 0원 대신 「견적 후 안내」로 보여 줍니다.
      quoted 는 이 기기 기록(rec)에만 두고 서버 payload 에는 넣지 않습니다(컬럼 없음). */
   var rec = Object.assign({}, payload, { adult: adult, child: child, infant: infant,
-    room: room, airport: airport, passport: passport, quoted: !(Number(p.price) > 0) });
+    room: room, airport: airport, passport: passport, quoted: !(Number(p.price) > 0),
+    pay_method: payCode, receipt: receiptLine });
   var btn = form.querySelector('button[type=submit]');
   var ebox = form.querySelector('.mm-submit-err'); if (ebox) ebox.hidden = true;
 
@@ -5837,15 +5970,19 @@ function openInquiry(kind) {
     '<div class="two"><div><label>연락처</label><input name="phone" placeholder="010-0000-0000" maxlength="30" inputmode="tel"></div>' +
     '<div><label>이메일</label><input name="email" type="email" placeholder="you@example.com" maxlength="80"></div></div>' +
     '<div><label>내용</label><textarea name="message" placeholder="' + msgPh + '" maxlength="800">' + msgPre + '</textarea></div>' +
+    '<label class="ag-ck"><input type="checkbox" name="privacy_agree" required><span class="ag-tx"><b>[필수] 개인정보 수집·이용에 동의합니다</b><a href="/privacy.html" target="_blank" rel="noopener">개인정보처리방침 보기 →</a></span></label>' +
     '<button class="btn btn-primary btn-full" type="submit">보내기</button>' +
     '<p class="note">또는 <a href="https://pf.kakao.com/_Uxjjen" target="_blank" rel="noopener">카카오톡 채널</a> · <a href="/talk.html">Mtalk</a> · memberstour@kakao.com</p></form></div>');
   $('#inqForm').addEventListener('submit', function (e) {
     e.preventDefault();
+    var agQ = e.target.querySelector('input[name=privacy_agree]');
+    if (!agQ || !agQ.checked) { toast('개인정보 수집·이용 동의를 확인해 주세요.'); if (agQ) agQ.focus(); return; }
     var d = new FormData(e.target);
     var kd = e.target.dataset.kind;
     var msg = String(d.get('message') || '').trim();
     /* 보훈 우대 상담은 접두어가 반드시 붙는다 (손님이 지워도 다시 붙임) */
     if (kd === 'bohun' && msg.indexOf(BOHUN_TAG) !== 0) msg = msg ? BOHUN_TAG + ' ' + msg : BOHUN_TAG;
+    if (msg) msg += '\n\n[개인정보 수집·이용 동의] 예';
     var payload = {
       kind: kd, name: String(d.get('name') || '').trim(),
       phone: String(d.get('phone') || '').trim(), email: String(d.get('email') || '').trim(),
@@ -6956,10 +7093,13 @@ function gaiSubmit(e) {
   var d = new FormData(form);
   var name = String(d.get('name') || '').trim();
   if (!name) { toast(gaiT('need.name')); var n = $('#gaiName'); if (n) n.focus(); return; }
+  /* [필수] 개인정보 수집·이용 동의 (2026-12-25 Phase ②) */
+  var agEl = form.querySelector('input[name=privacy_agree]');
+  if (!agEl || !agEl.checked) { toast('개인정보 수집·이용 동의를 확인해 주세요.'); if (agEl) agEl.focus(); return; }
   var msg = gaiBuildMessage();
   if (!msg) { toast(gaiT('need.cond')); var t = $('#gaiText'); if (t) t.focus(); return; }
   var crid = form.dataset.crid || (form.dataset.crid = mmUuid());   /* 재시도는 같은 요청 ID */
-  var fullMsg = msg + '\n\n[요청ID] ' + crid;
+  var fullMsg = msg + '\n\n[개인정보 수집·이용 동의] 예\n[요청ID] ' + crid;
   var payload = {
     kind: 'general', name: name,
     phone: String(d.get('phone') || '').trim(), email: String(d.get('email') || '').trim(),
@@ -7725,6 +7865,7 @@ function openGroupInquiry(preset) {
       '<div><label for="gaiName">' + esc(gaiT('lb.name')) + '</label><input id="gaiName" name="name" placeholder="' + esc(gaiT('ph.name')) + '" required maxlength="40"></div>' +
       '<div class="two"><div><label for="gaiPhone">' + esc(gaiT('lb.phone')) + '</label><input id="gaiPhone" name="phone" placeholder="010-0000-0000" maxlength="30" inputmode="tel"></div>' +
       '<div><label for="gaiEmail">' + esc(gaiT('lb.email')) + '</label><input id="gaiEmail" name="email" type="email" placeholder="you@example.com" maxlength="80"></div></div>' +
+      '<label class="ag-ck gai-agree"><input type="checkbox" id="gaiAgree" name="privacy_agree" required><span class="ag-tx"><b>[필수] 개인정보 수집·이용에 동의합니다</b><a href="/privacy.html" target="_blank" rel="noopener">개인정보처리방침 보기 →</a></span></label>' +
       '<button class="btn btn-primary btn-full" type="submit">' + esc(gaiT('send')) + '</button>' +
       '<p class="note">' + esc(gaiT('or')) + ' <a href="https://pf.kakao.com/_Uxjjen" target="_blank" rel="noopener">카카오톡 채널</a> · <a href="/talk.html">Mtalk</a> · memberstour@kakao.com</p>' +
     '</form></div>';
@@ -11681,7 +11822,7 @@ faInit();
   });
 })();
 </script>
-<script src="mm-i18n-data.js?v=20261225e"></script>
+<script src="mm-i18n-data.js?v=20261225f"></script>
 <script src="mm-pass-i18n.js?v=20261216a"></script>
 <script src="brand-i18n.js?v=20261224a"></script>
 <script src="mm-i18n.js?v=20261218b" defer></script>
@@ -12361,7 +12502,7 @@ faInit();
 </script>
 <!-- 🏢 화이트라벨 (2026-12-18) — /amen/ 등 여행사 주소·?agency=AGT-XXX 로 들어오면 로고·회사명·연락처 브랜딩 + 판매사 코드 자동 태깅 -->
 <script src="mm-whitelabel.js?v=20261223a" defer></script>
-<script src="mm-corp.js?v=20261225c" defer></script>
+<script src="mm-corp.js?v=20261225d" defer></script>
 <!-- 🧺 「내 예약」 통합 장바구니 · 지니 AI 추천 카드 (2026-12-16) -->
 <script>window.MTA_BOOK_SITE = 'mm';</script>
 <!-- 👤 회원가입·소셜 로그인 · ⭐ 상품 후기/별점 · 🤝 판매사 코드 추적 (2026-12-16) -->
@@ -12369,7 +12510,7 @@ faInit();
 <script src="mta-reviews.js?v=20261217a" defer></script>
 <script src="mta-notify.js?v=20261221a" defer></script>
 <script src="mta-seller.js?v=20261220a" defer></script>
-<script src="mta-book.js?v=20261225a" defer></script>
+<script src="mta-book.js?v=20261225b" defer></script>
 <script src="mm-book-hooks.js?v=20261216a" defer></script>
 <!-- 📺 엠라이브 (M-Live) · 엠튜브 쇼핑관 — 라이브쇼핑 영상 + 바로 예약 / 장바구니 (2026-12-19) -->
 <script src="mm-live.js?v=20261219c" defer></script>

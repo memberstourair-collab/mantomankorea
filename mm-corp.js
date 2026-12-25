@@ -1945,6 +1945,7 @@
         '<option value="points">임직원 복지포인트 (회사 ' + esc(pol.welfarePct) + '% 지원)</option>' +
         '<option value="card">법인카드</option>' +
         '<option value="talk">협의</option></select></div>' +
+      '<label class="ag-ck cfq-agree"><input type="checkbox" id="cfqAgree" name="privacy_agree"><span class="ag-tx"><b>[필수] 개인정보 수집·이용에 동의합니다</b><a href="/privacy.html" target="_blank" rel="noopener">개인정보처리방침 보기 →</a></span></label>' +
       '<p class="cfl-err" id="cfqErr" role="alert"></p>' +
       '<button class="btn btn-primary btn-full" type="submit">📋 견적 요청 보내기</button>' +
       '<p class="note" style="margin-top:6px">접수된 요청은 <b>' + esc(cfg.corp_code) + '</b> 코드로 멤버스투어 담당자에게 전달되고, 법인 후불은 월말 통합 정산에 합산됩니다.</p>' +
@@ -1979,6 +1980,8 @@
     var dept = g('cfqDept'), name = g('cfqName'), phone = g('cfqPhone'), email = g('cfqEmail'), pay = g('cfqPay') || 'corp', evt = g('cfqEvent');
     if (!name) { if (err) err.textContent = '담당자 이름을 입력해 주세요.'; return; }
     if (!dest && !msg) { if (err) err.textContent = '여행지나 요청 내용을 적어 주세요.'; return; }
+    var agq = f.querySelector('input[name=privacy_agree]');
+    if (!agq || !agq.checked) { if (err) err.textContent = tl('개인정보 수집·이용 동의를 확인해 주세요.'); if (agq) try { agq.focus(); } catch (e0) { } return; }
     var pol = cfPolicy();
     var payLabel = pay === 'corp' ? ('법인 후불 (매월 ' + pol.settleDay + '일 월말 통합 정산)') : pay === 'points' ? ('임직원 복지포인트 (회사 ' + pol.welfarePct + '% 지원)') : pay === 'card' ? '법인카드' : '협의';
     var crid = f.dataset.crid || (f.dataset.crid = (typeof window.MM_UUID === 'function' ? window.MM_UUID() : ('cq-' + Date.now() + '-' + Math.random().toString(16).slice(2, 10))));
@@ -1995,6 +1998,7 @@
     if (date) lines.push('출발일: ' + date);
     lines.push('기간: ' + dur + ' · 인원: ' + (Number(pax) || 1) + '명' + (budget ? ' · 1인 예산: ' + budget : ''));
     lines.push('결제 희망: ' + payLabel);
+    lines.push('[개인정보 수집·이용 동의] 예');
     if (dept) lines.push('부서: ' + dept + ' · 담당자: ' + name + (phone ? ' · ' + phone : '') + (email ? ' · ' + email : ''));
     if (msg) lines.push('요청 내용:\n' + msg);
     lines.push('[요청ID] ' + crid);
@@ -2158,6 +2162,7 @@
         '</div><input id="cgfContact" name="contact" type="' + (CG.ch === 'email' ? 'email' : (CG.ch === 'phone' ? 'tel' : 'text')) + '" maxlength="80" value="' + esc(CG.contact) + '" placeholder="' + esc(ph) + '"></div></div>' +
       '</div>' +
       '<div class="cgf-row"><label for="cgfMemo">요청 메모 <span class="opt">(선택)</span></label><input id="cgfMemo" name="memo" type="text" maxlength="200" value="' + esc(CG.memo) + '" placeholder="예: 3월 워크숍, 5성급 2박 3일, 세금계산서 발행"></div>' +
+      '<label class="ag-ck cgf-agree"><input type="checkbox" id="cgfAgree" name="privacy_agree"><span class="ag-tx"><b>[필수] 개인정보 수집·이용에 동의합니다</b><a href="/privacy.html" target="_blank" rel="noopener">개인정보처리방침 보기 →</a></span></label>' +
       '<p class="cgf-err" id="cgfErr" role="alert"></p>' +
       '<button type="submit" class="btn btn-primary btn-full cgf-sub" id="cgfSubmit">⛳ 기업 골프 1분 견적 보내기</button>' +
       '<p class="cgf-foot">접수된 견적은 <b>' + esc(cfg.corp_code) + '</b> 코드로 기업 승인 큐·월말 통합 정산에 자동으로 모입니다.</p>' +
@@ -2302,6 +2307,8 @@
     if (CG.ch === 'email' && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(CG.contact)) { cgErr('사내 이메일 주소를 확인해 주세요.'); return; }
     if (CG.ch === 'phone' && !/^[0-9+\-\s()]{8,20}$/.test(CG.contact)) { cgErr('전화번호를 확인해 주세요.'); return; }
     if (CG.ch === 'kakao' && CG.contact.length < 2) { cgErr('카카오톡 ID를 확인해 주세요.'); return; }
+    var agc = document.querySelector('#cgfFormHost #cgfAgree');
+    if (!agc || !agc.checked) { cgErr(tl('개인정보 수집·이용 동의를 확인해 주세요.')); if (agc) try { agc.focus(); } catch (e0) { } return; }
     var typeKo = cgTypeLabel(CG.type), regKo = cgRegLabel(CG.region), chKo = cgChLabel(CG.ch);
     var monthKo = CG.month === 'asap' ? '빠른 시일 내 (1개월 이내)' : CG.month;
     var dp = new Date(), p2 = function (n) { return String(n).padStart(2, '0'); };
@@ -2318,6 +2325,7 @@
     lines.push('인원: ' + paxNum + '명 · 출발 희망월: ' + monthKo);
     lines.push('부서: ' + (CG.dept || '-') + ' · 담당자: ' + CG.name + ' · 연락처(' + chKo + '): ' + CG.contact);
     if (CG.memo) lines.push('요청 메모: ' + CG.memo);
+    lines.push('[개인정보 수집·이용 동의] 예');
     lines.push('[CORP_META] ' + JSON.stringify(meta));
     lines.push('[기업: ' + cfg.corp_code + ' · ' + cfg.company_name + ']');
     var payload = { kind: 'general', name: CG.name, phone: CG.ch === 'email' ? '' : (CG.ch === 'kakao' ? ('카톡 ' + CG.contact) : CG.contact),
@@ -2436,7 +2444,7 @@
     { axis: 'M', t: '금융사 워크숍', pax: '50명', c: '국내 · 제주', s: '2박 3일 워크숍 · 회의실 · 임원 전략회의' },
     { axis: 'E', t: '협회 창립기념 갈라', pax: '200명', c: '서울', s: '창립기념식 · 갈라디너 · 무대 연출 · 영상' }
   ];
-  var MICE = { axis: 'M', purpose: 'M', pax: '', timing: '', region: 'any', budget: '협의', company: '', name: '', email: '', phone: '', memo: '', busy: false, done: null, fail: null };
+  var MICE = { axis: 'M', purpose: 'M', pax: '', timing: '', region: 'any', budget: '협의', company: '', name: '', email: '', phone: '', memo: '', agree: false, busy: false, done: null, fail: null };
 
   function miceAxisOf(k) { for (var i = 0; i < MICE_AXES.length; i++) if (MICE_AXES[i].k === k) return MICE_AXES[i]; return MICE_AXES[0]; }
   function miceRegOf(k) { for (var i = 0; i < MICE_REGIONS.length; i++) if (MICE_REGIONS[i].k === k) return MICE_REGIONS[i]; return MICE_REGIONS[2]; }
@@ -2460,7 +2468,7 @@
       axis: prev ? prev.axis : 'M', purpose: prev ? prev.purpose : 'M', pax: prev ? prev.pax : '', timing: prev ? prev.timing : '',
       region: prev ? prev.region : 'any', budget: prev ? prev.budget : '협의',
       company: (prev && prev.company) || cfg.company_name || '',
-      name: prev ? prev.name : '', email: (prev && prev.email) || sess.email || '', phone: prev ? prev.phone : '', memo: prev ? prev.memo : '',
+      name: prev ? prev.name : '', email: (prev && prev.email) || sess.email || '', phone: prev ? prev.phone : '', memo: prev ? prev.memo : '', agree: prev ? !!prev.agree : false,
       busy: false, done: prev ? prev.done : null, fail: prev ? prev.fail : null
     };
   }
@@ -2553,6 +2561,7 @@
       '</div>' +
       '<div class="mc-row"><label for="mcMemo">' + esc(tl('요청 메모')) + ' <span class="opt">(' + esc(tl('선택')) + ')</span></label>' +
         '<textarea id="mcMemo" name="memo" rows="3" maxlength="600" placeholder="' + esc(tl('예: 3월 해외 학회 100명, 학회 등록·항공·호텔·의전 차량 포함 견적 부탁드립니다.')) + '">' + esc(MICE.memo) + '</textarea></div>' +
+      '<label class="ag-ck mc-agree"><input type="checkbox" id="mcAgree" name="privacy_agree"' + (MICE.agree ? ' checked' : '') + '><span class="ag-tx"><b>[필수] 개인정보 수집·이용에 동의합니다</b><a href="/privacy.html" target="_blank" rel="noopener">개인정보처리방침 보기 →</a></span></label>' +
       '<p class="mc-err" id="mcErr" role="alert"></p>' +
       '<button type="submit" class="btn btn-primary btn-full mc-sub" id="mcSubmit">' + (MICE.busy ? '⏳ ' + esc(tl('접수 중…')) : '🏛️ ' + esc(tl('30초 맞춤 견적(RFP) 접수하기'))) + '</button>' +
       '<p class="mc-foot">' + esc(tl('접수는')) + ' <b>' + esc(cfg.corp_code) + '</b> ' + esc(tl('코드로 멤버스 올인원에 등록되며, 담당자가 확인 후 맞춤 제안(RFP)을 회신합니다.')) + '</p>' +
@@ -2662,6 +2671,7 @@
     if (document.getElementById('mcMemo')) MICE.memo = v('mcMemo');
     if (document.getElementById('mcTiming')) MICE.timing = v('mcTiming');
     if (document.getElementById('mcBudget')) MICE.budget = v('mcBudget');
+    var agElM = document.getElementById('mcAgree'); if (agElM) MICE.agree = !!agElM.checked;
   }
   function miceErr(msg) {
     var e = document.getElementById('mcErr'); if (e) e.textContent = msg || '';
@@ -2684,6 +2694,7 @@
     if (!MICE.email && !MICE.phone) { miceErr(tl('이메일 또는 연락처를 하나 이상 입력해 주세요.')); return; }
     if (MICE.email && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(MICE.email)) { miceErr(tl('이메일 주소를 확인해 주세요.')); return; }
     if (MICE.phone && !/^[0-9+\-\s()]{8,20}$/.test(MICE.phone)) { miceErr(tl('연락처 번호를 확인해 주세요.')); return; }
+    if (!MICE.agree) { miceErr(tl('개인정보 수집·이용 동의를 확인해 주세요.')); var mag = document.getElementById('mcAgree'); if (mag) try { mag.focus(); } catch (e0) { } return; }
     var axis = miceAxisOf(MICE.purpose || MICE.axis);
     var paxLabel = MICE_PAX_LABEL[MICE.pax] || MICE.pax;
     var timText = miceTimingText(MICE.timing);
@@ -2709,6 +2720,7 @@
     lines.push('예산대: ' + MICE.budget);
     lines.push('담당자: ' + MICE.name + (MICE.email ? ' · 이메일: ' + MICE.email : '') + (MICE.phone ? ' · 연락처: ' + MICE.phone : ''));
     if (MICE.memo) lines.push('요청 메모: ' + MICE.memo.replace(/\n/g, ' '));
+    lines.push('[개인정보 수집·이용 동의] 예');
     lines.push('[요청ID] ' + crid);
     lines.push('[CORP_META] ' + JSON.stringify(meta));
     lines.push('[기업: ' + cfg.corp_code + ' · ' + cfg.company_name + ']');
@@ -2812,6 +2824,7 @@
       var t = e.target; if (!t || !t.closest || !inMice(t) || !t.id) return;
       if (t.id === 'mcTiming') MICE.timing = t.value;
       else if (t.id === 'mcBudget') MICE.budget = t.value;
+      else if (t.id === 'mcAgree') MICE.agree = !!t.checked;
     });
     document.addEventListener('submit', function (e) {
       var f = e.target; if (f && f.id === 'mcRfpForm') { e.preventDefault(); miceSubmit(); }

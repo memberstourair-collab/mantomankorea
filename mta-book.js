@@ -14,7 +14,7 @@
 */
 (function () {
   'use strict';
-  var V = '20261225a';
+  var V = '20261225b';
   if (window.MTA_BOOK && window.MTA_BOOK.v === V) return;
 
   var DS = document.documentElement.getAttribute('data-site') ||
@@ -102,6 +102,35 @@
     backCart: ['← 내 예약으로', '← Back to my bookings', '← 返回我的预订', '← 予約一覧へ', '← К моим броням', '← Volver', '← Quay lại', '← กลับ', '← Kembali', '← 返回我的預訂', '← Retour', '← رجوع', '← वापस'],
     statusNew: ['접수 완료 · 담당자 확인 중', 'Received · staff checking', '已受理 · 负责人确认中', '受付済 · 担当確認中', 'Принято · проверяем', 'Recibido · en revisión', 'Đã nhận · đang kiểm tra', 'รับแล้ว · กำลังตรวจสอบ', 'Diterima · ditinjau', '已受理 · 負責人確認中', 'Reçu · en cours', 'تم الاستلام · قيد المراجعة', 'प्राप्त · जाँच जारी'],
     langLabel: ['언어', 'Language', '语言', '言語', 'Язык', 'Idioma', 'Ngôn ngữ', 'ภาษา', 'Bahasa', '語言', 'Langue', 'اللغة', 'भाषा'],
+    /* 💳 2026-12-25 Phase ② — 결제 예정 수단 · 현금영수증/세금계산서 · 개인정보 동의 (13개 국어) */
+    payTitle: ['결제 예정 수단', 'Planned payment method', '预计支付方式', 'お支払い予定方法', 'Планируемый способ оплаты', 'Método de pago previsto', 'Phương thức thanh toán dự kiến', 'วิธีชำระเงินที่คาดไว้', 'Metode pembayaran yang direncanakan', '預計付款方式', 'Mode de paiement prévu', 'طريقة الدفع المخطط لها', 'भुगतान का नियोजित तरीका'],
+    payCard: ['신용·체크카드', 'Credit / debit card', '信用卡·借记卡', 'クレジット・デビットカード', 'Кредитная / дебетовая карта', 'Tarjeta de crédito / débito', 'Thẻ tín dụng / ghi nợ', 'บัตรเครดิต·เดบิต', 'Kartu kredit / debit', '信用卡·簽帳金融卡', 'Carte de crédit / débit', 'بطاقة ائتمان / خصم', 'क्रेडिट / डेबिट कार्ड'],
+    payCardSub: ['토스 PG 심사 승인 후 실결제 자동 연결 — 현재 접수 후 안내', 'Auto payment after Toss PG approval — guidance provided after booking for now', 'Toss PG审核通过后自动连接支付 — 目前接单后通知', 'Toss PG審査承認後に自動決済を連携 — 現在は受付後にご案内', 'Автоподключение оплаты после одобрения Toss PG — пока инструкция после заявки', 'Pago automático tras aprobar Toss PG — por ahora aviso tras la solicitud', 'Tự động kết nối thanh toán sau khi Toss PG duyệt — hiện hướng dẫn sau khi tiếp nhận', 'เชื่อมต่อชำระเงินอัตโนมัติหลังอนุมัติ Toss PG — ตอนนี้แจ้งหลังรับเรื่อง', 'Pembayaran otomatis setelah persetujuan Toss PG — untuk saat ini info setelah permintaan', 'Toss PG審核通過後自動連接付款 — 目前接單後通知', "Paiement automatique après validation Toss PG — actuellement info après la demande", 'ربط الدفع تلقائياً بعد اعتماد Toss PG — حالياً إرشاد بعد الطلب', 'Toss PG मंजूरी के बाद स्वतः भुगतान — अभी अनुरोध के बाद जानकारी'],
+    payBank: ['계좌이체 / 현금', 'Bank transfer / cash', '银行转账 / 现金', '銀行振込 / 現金', 'Банковский перевод / наличные', 'Transferencia / efectivo', 'Chuyển khoản / tiền mặt', 'โอนธนาคาร / เงินสด', 'Transfer bank / tunai', '銀行轉帳 / 現金', 'Virement / espèces', 'تحويل بنكي / نقداً', 'बैंक ट्रांसफ़र / नकद'],
+    payBankSub: ['현금영수증 · 지출증빙 발행 가능', 'Cash receipt / expense proof available', '可开现金收据·支出凭证', '現金領収書・経費証明の発行可', 'Кассовый чек / подтверждение расходов', 'Recibo de efectivo / comprobante de gasto', 'Biên lai tiền mặt / chứng từ chi phí', 'ออกใบเสร็จเงินสด·หลักฐานค่าใช้จ่าย', 'Kuitansi tunai / bukti pengeluaran', '可開現金收據·支出證明', 'Reçu espèces / justificatif de dépense', 'إيصال نقدي / إثبات مصروف', 'नकद रसीद / व्यय प्रमाण'],
+    payTax: ['세금계산서 발행 요청', 'Request tax invoice', '申请开具发票', '税金計算書の発行依頼', 'Запрос счёта-фактуры', 'Solicitar factura fiscal', 'Yêu cầu xuất hóa đơn thuế', 'ขอออกใบกำกับภาษี', 'Minta faktur pajak', '申請開立發票', 'Demande de facture fiscale', 'طلب فاتورة ضريبية', 'टैक्स इनवॉइस अनुरोध'],
+    payTaxSub: ['기업·단체 B2E/사업자용 — 사업자번호 · 상호 · 이메일', 'Companies & groups B2E/business — business no. · company · email', '企业·团体B2E/营业者用 — 执照号·商号·邮箱', '企業・団体B2E/事業者向け — 番号・商号・メール', 'Компании и группы B2E/бизнес — ИНН · название · email', 'Empresas y grupos B2E/negocio — n.º · razón social · email', 'Doanh nghiệp·đoàn thể B2E — MST · tên · email', 'องค์กร·กลุ่ม B2E — เลขทะเบียน·ชื่อ·อีเมล', 'Perusahaan & grup B2E — nomor · nama · email', '企業·團體B2E/營業人 — 統編·公司名·信箱', 'Entreprises & groupes B2E — n° · raison sociale · e-mail', 'شركات ومجموعات B2E — رقم · اسم · بريد', 'कंपनी·समूह B2E — नंबर · नाम · ईमेल'],
+    payVoucher: ['멤버스 여행 바우처', 'MEMBERS Travel Voucher', 'MEMBERS 旅行代金券', 'MEMBERS 旅行バウチャー', 'Туристический ваучер MEMBERS', 'Bono de viaje MEMBERS', 'Phiếu quà tặng du lịch MEMBERS', 'บัตรกำนัลท่องเที่ยว MEMBERS', 'Voucher Perjalanan MEMBERS', 'MEMBERS 旅遊禮券', 'Bon voyage MEMBERS', 'قسيمة سفر MEMBERS', 'MEMBERS यात्रा वाउचर'],
+    payVoucherSub: ['연동 예정', 'Coming soon', '即将接入', '連携予定', 'Скоро будет подключено', 'Próximamente', 'Sắp kết nối', 'เร็ว ๆ นี้', 'Segera terhubung', '即將串接', 'Bientôt disponible', 'قريباً', 'जल्द उपलब्ध'],
+    paySoon: ['준비 중', 'Preparing', '准备中', '準備中', 'В разработке', 'En preparación', 'Đang chuẩn bị', 'กำลังเตรียม', 'Dalam persiapan', '準備中', 'En préparation', 'قيد الإعداد', 'तैयारी में'],
+    receiptLb: ['현금영수증 신청', 'Cash receipt request', '申请现金收据', '現金領収書の申請', 'Запрос кассового чека', 'Solicitud de recibo', 'Yêu cầu biên lai tiền mặt', 'ขอใบเสร็จเงินสด', 'Permintaan kuitansi tunai', '申請現金收據', 'Demande de reçu espèces', 'طلب إيصال نقدي', 'नकद रसीद अनुरोध'],
+    receiptNone: ['미신청', 'Not requested', '不申请', '申請しない', 'Не требуется', 'No solicitado', 'Không yêu cầu', 'ไม่ขอ', 'Tidak diminta', '不申請', 'Non demandé', 'بدون طلب', 'अनुरोध नहीं'],
+    receiptPhone: ['소득공제 (휴대폰)', 'Income deduction (mobile)', '所得税扣除（手机号）', '所得控除（携帯）', 'Вычет (телефон)', 'Deducción (móvil)', 'Giảm trừ thuế (điện thoại)', 'ลดหย่อนภาษี (มือถือ)', 'Pengurangan pajak (ponsel)', '所得稅扣除（手機）', 'Déduction fiscale (mobile)', 'خصم ضريبي (جوال)', 'कर कटौती (मोबाइल)'],
+    receiptBiz: ['지출증빙 (사업자번호)', 'Expense proof (business no.)', '支出凭证（执照号）', '経費証明（事業者番号）', 'Подтверждение расходов (ИНН)', 'Comprobante de gasto (n.º empresa)', 'Chứng từ chi phí (MST)', 'หลักฐานค่าใช้จ่าย (เลขทะเบียน)', 'Bukti pengeluaran (nomor usaha)', '支出證明（統編）', 'Justificatif de dépense (n° entreprise)', 'إثبات مصروف (الرقم الضريبي)', 'व्यय प्रमाण (व्यवसाय नंबर)'],
+    receiptNoPh: ['휴대폰번호 또는 사업자번호', 'Mobile phone or business number', '手机号或执照号', '携帯番号または事業者番号', 'Телефон или ИНН', 'Teléfono móvil o n.º de empresa', 'Số điện thoại hoặc mã số thuế', 'เบอร์โทรหรือเลขทะเบียนธุรกิจ', 'Nomor ponsel atau nomor usaha', '手機號碼或統編', 'Téléphone ou n° entreprise', 'رقم الجوال أو الرقم الضريبي', 'मोबाइल नंबर या व्यवसाय नंबर'],
+    taxInfo: ['세금계산서 정보', 'Tax invoice details', '发票信息', '税金計算書情報', 'Данные для счёта-фактуры', 'Datos de la factura fiscal', 'Thông tin hóa đơn thuế', 'ข้อมูลใบกำกับภาษี', 'Informasi faktur pajak', '發票資訊', 'Informations de facture fiscale', 'بيانات الفاتورة الضريبية', 'टैक्स इनवॉइस विवरण'],
+    taxBizPh: ['사업자번호 (10자리)', 'Business number (10 digits)', '执照号（10位）', '事業者番号（10桁）', 'Номер бизнеса (10 цифр)', 'N.º de empresa (10 dígitos)', 'Mã số thuế (10 số)', 'เลขทะเบียนธุรกิจ (10 หลัก)', 'Nomor usaha (10 digit)', '統編（10碼）', 'N° entreprise (10 chiffres)', 'الرقم الضريبي (10 أرقام)', 'व्यवसाय नंबर (10 अंक)'],
+    taxNamePh: ['상호 (법인명)', 'Company name', '商号（法人名）', '商号（法人名）', 'Название компании', 'Razón social', 'Tên công ty', 'ชื่อบริษัท (นิติบุคคล)', 'Nama perusahaan', '公司名稱（法人）', 'Raison sociale', 'اسم المنشأة (الشركة)', 'कंपनी का नाम'],
+    taxEmailPh: ['세금계산서 받을 이메일', 'Email for tax invoice', '接收发票的邮箱', '税金計算書を受け取るメール', 'Email для счёта-фактуры', 'Email para la factura fiscal', 'Email nhận hóa đơn thuế', 'อีเมลรับใบกำกับภาษี', 'Email penerima faktur pajak', '接收發票的信箱', 'E-mail pour la facture fiscale', 'البريد الإلكتروني للفاتورة الضريبية', 'टैक्स इनवॉइस हेतु ईमेल'],
+    payNote: ['결제는 접수 후 담당자 확인을 거쳐 확정되며, 토스 PG 심사 승인 후 자동 결제로 전환됩니다.', 'Payment is confirmed after our staff review. Once Toss PG review is approved, payment will switch to automatic checkout.', '付款在接单并经负责人确认后确定；Toss PG审核通过后转为自动支付。', 'お支払いは受付後、担当者の確認を経て確定します。Toss PG審査承認後、自動決済に切り替わります。', 'Оплата подтверждается после проверки менеджером. После одобрения Toss PG перейдёт на автосписание.', 'El pago se confirma tras la revisión de nuestro equipo. Tras aprobar Toss PG pasará a pago automático.', 'Thanh toán được xác nhận sau khi nhân viên kiểm tra. Sau khi Toss PG được duyệt sẽ chuyển sang thanh toán tự động.', 'การชำระเงินยืนยันหลังเจ้าหน้าที่ตรวจสอบ เมื่ออนุมัติ Toss PG จะเปลี่ยนเป็นการชำระอัตโนมัติ', 'Pembayaran dikonfirmasi setelah ditinjau staf. Setelah persetujuan Toss PG beralih ke pembayaran otomatis.', '付款在接單並經專員確認後確定；Toss PG審核通過後轉為自動付款。', 'Le paiement est confirmé après vérification. Après validation Toss PG, passage au paiement automatique.', 'يتم تأكيد الدفع بعد مراجعة فريقنا. بعد اعتماد Toss PG يتحول إلى دفع تلقائي.', 'भुगतान स्टाफ़ समीक्षा के बाद पुष्टि होता है। Toss PG मंजूरी के बाद स्वतः भुगतान हो जाएगा।'],
+    fxNote: ['해외·외화 연동 상품은 적용 환율 기준 및 유류할증료·택스 변동 가능', 'For overseas / foreign-currency products, the applicable exchange rate, fuel surcharges and taxes may vary.', '海外·外币联动商品适用汇率基准，燃油附加费·税费可能变动。', '海外・外貨連動商品は適用為替基準および燃油サーチャージ・税が変動する場合があります。', 'Для зарубежных продуктов курс, топливные сборы и налоги могут меняться.', 'En productos internacionales, el tipo de cambio, recargos de combustible e impuestos pueden variar.', 'Sản phẩm quốc tế có thể thay đổi theo tỷ giá, phụ phí nhiên liệu và thuế.', 'สินค้าต่างประเทศอาจเปลี่ยนแปลงตามอัตราแลกเปลี่ยน ค่าน้ำมัน·ภาษี', 'Produk luar negeri dapat berubah sesuai kurs, biaya bahan bakar & pajak.', '海外·外幣聯動商品適用匯率基準，燃油附加費·稅費可能變動。', 'Produits internationaux : taux de change, surcharges carburant et taxes peuvent varier.', 'المنتجات الخارجية: سعر الصرف ورسوم الوقود والضرائب قد تتغير.', 'विदेशी उत्पादों में विनिमय दर, ईंधन अधिभार व कर बदल सकते हैं।'],
+    agreeLb: ['[필수] 개인정보 수집·이용에 동의합니다', '[Required] I agree to the collection and use of personal information', '[必填] 我同意收集·使用个人信息', '[必須] 個人情報の収集・利用に同意します', '[Обязательно] Согласен на сбор и использование персональных данных', '[Obligatorio] Acepto la recogida y uso de datos personales', '[Bắt buộc] Tôi đồng ý thu thập·sử dụng thông tin cá nhân', '[จำเป็น] ยินยอมให้เก็บ·ใช้ข้อมูลส่วนบุคคล', '[Wajib] Saya setuju pengumpulan & penggunaan data pribadi', '[必填] 我同意蒐集·使用個人資料', "[Obligatoire] J'accepte la collecte et l'utilisation de mes données personnelles", '[إلزامي] أوافق على جمع واستخدام المعلومات الشخصية', '[आवश्यक] मैं व्यक्तिगत जानकारी के संग्रह·उपयोग से सहमत हूँ'],
+    privacyLink: ['개인정보처리방침 보기 →', 'View Privacy Policy →', '查看隐私政策 →', 'プライバシーポリシーを見る →', 'Политика конфиденциальности →', 'Ver Política de privacidad →', 'Xem chính sách quyền riêng tư →', 'ดูนโยบายความเป็นส่วนตัว →', 'Lihat Kebijakan Privasi →', '查看隱私權政策 →', 'Voir la politique de confidentialité →', 'عرض سياسة الخصوصية →', 'गोपनीयता नीति देखें →'],
+    needAgree: ['개인정보 수집·이용 동의를 확인해 주세요.', 'Please agree to the collection and use of personal information.', '请确认同意收集·使用个人信息。', '個人情報の収集・利用への同意をご確認ください。', 'Подтвердите согласие на сбор и использование персональных данных.', 'Confirma tu consentimiento para la recogida y uso de datos personales.', 'Vui lòng đồng ý thu thập & sử dụng thông tin cá nhân.', 'กรุณายินยอมให้เก็บ·ใช้ข้อมูลส่วนบุคคล', 'Mohon setujui pengumpulan & penggunaan data pribadi.', '請確認同意蒐集·使用個人資料。', "Veuillez accepter la collecte et l'utilisation de vos données personnelles.", 'يرجى الموافقة على جمع واستخدام المعلومات الشخصية.', 'कृपया व्यक्तिगत जानकारी के संग्रह·उपयोग से सहमति दें।'],
+    needReceiptNo: ['휴대폰번호 또는 사업자번호를 입력해 주세요.', 'Please enter the mobile phone or business number.', '请输入手机号或执照号。', '携帯番号または事業者番号を入力してください。', 'Введите телефон или ИНН.', 'Introduce el teléfono móvil o n.º de empresa.', 'Vui lòng nhập số điện thoại hoặc mã số thuế.', 'กรุณากรอกเบอร์โทรหรือเลขทะเบียนธุรกิจ', 'Masukkan nomor ponsel atau nomor usaha.', '請輸入手機號碼或統編。', "Veuillez saisir le téléphone ou le n° d'entreprise.", 'يرجى إدخال رقم الجوال أو الرقم الضريبي.', 'कृपया मोबाइल नंबर या व्यवसाय नंबर दर्ज करें।'],
+    needTaxBiz: ['사업자번호를 입력해 주세요.', 'Please enter the business number.', '请输入执照号。', '事業者番号を入力してください。', 'Введите номер бизнеса.', 'Introduce el n.º de empresa.', 'Vui lòng nhập mã số thuế.', 'กรุณากรอกเลขทะเบียนธุรกิจ', 'Masukkan nomor usaha.', '請輸入統編。', "Veuillez saisir le n° d'entreprise.", 'يرجى إدخال الرقم الضريبي.', 'कृपया व्यवसाय नंबर दर्ज करें।'],
+    needTaxName: ['상호를 입력해 주세요.', 'Please enter the company name.', '请输入商号。', '商号を入力してください。', 'Введите название компании.', 'Introduce la razón social.', 'Vui lòng nhập tên công ty.', 'กรุณากรอกชื่อบริษัท', 'Masukkan nama perusahaan.', '請輸入公司名稱。', 'Veuillez saisir la raison sociale.', 'يرجى إدخال اسم المنشأة.', 'कृपया कंपनी का नाम दर्ज करें।'],
+    needTaxEmail: ['세금계산서 받을 이메일을 확인해 주세요.', 'Please check the email for the tax invoice.', '请确认接收发票的邮箱。', '税金計算書を受け取るメールをご確認ください。', 'Проверьте email для счёта-фактуры.', 'Revisa el email para la factura fiscal.', 'Vui lòng kiểm tra email nhận hóa đơn thuế.', 'กรุณาตรวจสอบอีเมลรับใบกำกับภาษี', 'Periksa email penerima faktur pajak.', '請確認接收發票的信箱。', "Veuillez vérifier l'e-mail pour la facture fiscale.", 'يرجى التحقق من البريد الإلكتروني للفاتورة الضريبية.', 'कृपया टैक्स इनवॉइस हेतु ईमेल जाँचें।'],
     /* 🛡️ 2026-12-25 — 접수 실패를 숨김없이 알리고 다시 시도하게 합니다 */
     sending: ['전송 중…', 'Sending…', '发送中…', '送信中…', 'Отправка…', 'Enviando…', 'Đang gửi…', 'กำลังส่ง…', 'Mengirim…', '傳送中…', 'Envoi…', 'جارٍ الإرسال…', 'भेजा जा रहा है…'],
     sendFailT: ['접수하지 못했습니다', 'We could not send your request', '未能提交', '送信できませんでした', 'Не удалось отправить', 'No se pudo enviar', 'Không gửi được yêu cầu', 'ส่งคำขอไม่สำเร็จ', 'Gagal mengirim', '未能傳送', 'Envoi impossible', 'تعذّر الإرسال', 'अनुरोध नहीं भेजा जा सका'],
@@ -336,7 +365,7 @@
       return String(v.code).toUpperCase();
     } catch (e) { return ''; }
   }
-  function summaryText(code, who) {
+  function summaryText(code, who, extra) {
     var lines = [];
     lines.push('[' + (IS_MM ? '맨투맨코리아' : '멤버스투어') + ' · ' + T('myBook') + '] ' + code);
     if (who.name || who.phone) lines.push(who.name + (who.phone ? ' · ' + who.phone : ''));
@@ -354,6 +383,13 @@
     var sum = total();
     if (sum > 0) lines.push('', T('total') + ': ' + money(sum) + '원');
     if (who.memo) lines.push('', T('memo') + ': ' + who.memo);
+    if (extra) {
+      if (extra.payLine) lines.push('', extra.payLine);
+      if (extra.receiptLine) lines.push(extra.receiptLine);
+      if (extra.agreeLine) lines.push(extra.agreeLine);
+      if (extra.snapLine) lines.push(extra.snapLine);
+      if (extra.fxLine) lines.push(extra.fxLine);
+    }
     var ag = agentCode();
     if (ag) lines.push('', (/^CORP-/.test(ag) ? '기업 코드: ' : '판매사 코드: ') + ag + ' https://mantomankorea.com/?agent=' + ag);
     lines.push('', TEL + ' · ' + MAIL + ' · KakaoTalk ' + KAKAO);
@@ -363,6 +399,55 @@
     var n = 0;
     S.cart.forEach(function (it) { n += (Number(it.price) || 0) * (Number(it.qty) || 1); });
     return n;
+  }
+  /* 장바구니에 해외·외화 연동 상품(항공·호텔·해외 투어)이 하나라도 있으면 환율·유류세 안내를 붙입니다 (2026-12-25 Phase ②) */
+  function cartHasOverseas() {
+    for (var i = 0; i < S.cart.length; i++) {
+      var it = S.cart[i];
+      if (it.cat === 'flight' || it.cat === 'hotel') return true;
+      if (/^MTA-OB/i.test(String(it.code || ''))) return true;
+      var s = String((it.title || '') + ' ' + (it.sub || ''));
+      if (/해외|일본|중국|베트남|태국|대만|홍콩|유럽|미국|미주|대양주|호주|괌|하와이|러시아|아프리카|크루즈|오사카|도쿄|교토|후쿠오카|다낭|하노이|방콕|파리|뉴욕|시드니|상하이|베이징|타이베이|오키나와|삿포로|Osaka|Tokyo|Kyoto|Fukuoka|Kyushu|Nara|Okinawa|Sapporo|Hokkaido|Da Nang|Hanoi|Bangkok|Chiang|Phuket|Paris|Prague|Rome|London|Barcelona|New York|Hawaii|Guam|Saipan|Sydney|Melbourne|Beijing|Shanghai|Taipei|Hong Kong|Taiwan|Japan|China|Vietnam|Thailand|Europe|America|Uzbek|Almaty|Africa|Cruise/i.test(s)) return true;
+    }
+    return false;
+  }
+  /* 💳 결제 예정 수단 — 계좌이체/현금(현금영수증) · 세금계산서 입력칸을 골라 보여 줍니다 */
+  function syncPay() {
+    var form = document.getElementById('mbkForm');
+    if (!form) return;
+    var sel = form.querySelector('input[name="mbkPayMethod"]:checked');
+    var v = sel ? sel.value : 'card';
+    var rb = document.getElementById('mbkReceiptBox'), tb = document.getElementById('mbkTaxBox');
+    if (rb) rb.hidden = (v !== 'bank');
+    if (tb) tb.hidden = (v !== 'tax');
+    var los = form.querySelectorAll('.mbk-po');
+    for (var i = 0; i < los.length; i++) {
+      var inp = los[i].querySelector('input');
+      if (inp) los[i].classList.toggle('on', !!inp.checked);
+    }
+    var rs = document.getElementById('mbkReceipt'), rn = document.getElementById('mbkReceiptNo');
+    if (rs && rn) rn.hidden = !rs.value;
+  }
+  function payBoxHTML() {
+    return '<div class="mbk-pay" id="mbkPay">' +
+      '<div class="mbk-pay-h">' + esc(T('payTitle')) + '</div>' +
+      '<label class="mbk-po on"><input type="radio" name="mbkPayMethod" value="card" checked><span><b>' + esc(T('payCard')) + '</b><small>' + esc(T('payCardSub')) + '</small></span></label>' +
+      '<label class="mbk-po"><input type="radio" name="mbkPayMethod" value="bank"><span><b>' + esc(T('payBank')) + '</b><small>' + esc(T('payBankSub')) + '</small></span></label>' +
+      '<div class="mbk-paysub" id="mbkReceiptBox" hidden>' +
+        '<label><span>' + esc(T('receiptLb')) + '</span><select id="mbkReceipt"><option value="">' + esc(T('receiptNone')) + '</option><option value="phone">' + esc(T('receiptPhone')) + '</option><option value="biz">' + esc(T('receiptBiz')) + '</option></select></label>' +
+        '<input id="mbkReceiptNo" maxlength="20" inputmode="numeric" placeholder="' + esc(T('receiptNoPh')) + '" hidden>' +
+      '</div>' +
+      '<label class="mbk-po"><input type="radio" name="mbkPayMethod" value="tax"><span><b>' + esc(T('payTax')) + '</b><small>' + esc(T('payTaxSub')) + '</small></span></label>' +
+      '<div class="mbk-paysub" id="mbkTaxBox" hidden>' +
+        '<div class="mbk-pay-lb">' + esc(T('taxInfo')) + '</div>' +
+        '<input id="mbkTaxBiz" maxlength="12" inputmode="numeric" placeholder="' + esc(T('taxBizPh')) + '">' +
+        '<input id="mbkTaxName" maxlength="60" placeholder="' + esc(T('taxNamePh')) + '">' +
+        '<input id="mbkTaxEmail" type="email" maxlength="80" placeholder="' + esc(T('taxEmailPh')) + '">' +
+      '</div>' +
+      '<div class="mbk-po off" aria-disabled="true"><span><b>' + esc(T('payVoucher')) + '</b><small>' + esc(T('payVoucherSub')) + '</small></span><em class="mbk-badge">' + esc(T('paySoon')) + '</em></div>' +
+      '<p class="mbk-pay-note">' + esc(T('payNote')) + '</p>' +
+      '</div>' +
+      '<label class="mbk-agree"><input type="checkbox" id="mbkAgree" name="mbk_agree"><span><b>' + esc(T('agreeLb')) + '</b><a href="/privacy.html" target="_blank" rel="noopener">' + esc(T('privacyLink')) + '</a></span></label>';
   }
 
   /* ------------------------------------------------------------- Mtalk 전달 */
@@ -419,6 +504,41 @@
     };
     if (!who.name || !who.phone) { toast(T('needWho')); if (nameEl && !who.name) nameEl.focus(); else if (phoneEl) phoneEl.focus(); return; }
     if (who.email && !/^[^@\s]+@[^@\s]+\.[^@\s]{2,}$/.test(who.email)) { toast(T('needEmail')); if (emailEl) emailEl.focus(); return; }
+    /* [필수] 개인정보 수집·이용 동의 (2026-12-25 Phase ②) */
+    var agEl = document.getElementById('mbkAgree');
+    if (!agEl || !agEl.checked) { toast(T('needAgree')); if (agEl) agEl.focus(); return; }
+    /* 💳 결제 예정 수단 · 증빙 (2026-12-25 Phase ②) — DB 새 열 없이도 안전하게 message 안에 구조화 */
+    var paySel = document.querySelector('#mbkForm input[name="mbkPayMethod"]:checked');
+    var payCode = paySel ? paySel.value : 'card';
+    var payNames = { card: '신용·체크카드', bank: '계좌이체 / 현금', tax: '세금계산서 발행 요청' };
+    var payLabel = payNames[payCode] || payNames.card;
+    var rType = ''; var rNo = ''; var tBiz = ''; var tName = ''; var tEmail = '';
+    if (payCode === 'bank') {
+      var rEl = document.getElementById('mbkReceipt'); rType = rEl ? String(rEl.value || '') : '';
+      var rnEl = document.getElementById('mbkReceiptNo'); rNo = rnEl ? String(rnEl.value || '').trim() : '';
+      if ((rType === 'phone' || rType === 'biz') && !rNo) { toast(T('needReceiptNo')); if (rnEl) rnEl.focus(); return; }
+    } else if (payCode === 'tax') {
+      var tbEl = document.getElementById('mbkTaxBiz'), tnEl = document.getElementById('mbkTaxName'), teEl = document.getElementById('mbkTaxEmail');
+      tBiz = tbEl ? String(tbEl.value || '').trim() : ''; tName = tnEl ? String(tnEl.value || '').trim() : ''; tEmail = teEl ? String(teEl.value || '').trim() : '';
+      if (!tBiz) { toast(T('needTaxBiz')); if (tbEl) tbEl.focus(); return; }
+      if (!tName) { toast(T('needTaxName')); if (tnEl) tnEl.focus(); return; }
+      if (!tEmail || !/^[^@\s]+@[^@\s]+\.[^@\s]{2,}$/.test(tEmail)) { toast(T('needTaxEmail')); if (teEl) teEl.focus(); return; }
+    }
+    var receiptLine = payCode === 'bank'
+      ? (rType === 'phone' ? ('현금영수증 · 소득공제(휴대폰) · 번호 ' + rNo)
+        : rType === 'biz' ? ('현금영수증 · 지출증빙(사업자번호) · 번호 ' + rNo)
+        : '현금영수증 미신청')
+      : payCode === 'tax'
+        ? ('세금계산서 발행 요청 · 사업자번호 ' + tBiz + ' · 상호 ' + tName + ' · 이메일 ' + tEmail)
+        : '카드 결제 예정 — 카드사 매출전표';
+    var TERMS_VERSION = '2026-12-12';
+    var sum = total();
+    var hasFx = cartHasOverseas();
+    var snapLine = '[스냅샷] 상품 ' + S.cart.length + '종 · 합계 ' + (sum > 0 ? money(sum) + '원' : '가격 미정·상담 안내') +
+      ' · 약관버전 ' + TERMS_VERSION +
+      ' · 환율기준 ' + (hasFx ? '적용 환율 기준(결제일 고시환율)' : '해당 없음') +
+      ' · 유류세안내포함 ' + (hasFx ? '예' : '해당 없음') +
+      ' · 스냅샷시각 ' + new Date().toISOString();
     if (!S.cart.length) return;
     S.who = { name: who.name, phone: who.phone, email: who.email };
     saveWho();
@@ -428,7 +548,13 @@
       try { if (window.crypto && typeof crypto.randomUUID === 'function') return crypto.randomUUID(); } catch (eC) { }
       return 'crid-' + Date.now().toString(36) + '-' + Math.random().toString(36).slice(2, 10) + Math.random().toString(36).slice(2, 10);
     })());
-    var text = summaryText(code, who) + '\n[요청ID] ' + crid;
+    var text = summaryText(code, who, {
+      payLine: '[결제수단] ' + payLabel + ' (' + payCode + ')',
+      receiptLine: '[증빙] ' + receiptLine,
+      agreeLine: '[개인정보 수집·이용 동의] 예',
+      snapLine: snapLine,
+      fxLine: hasFx ? ('[안내] ' + T('fxNote')) : ''
+    }) + '\n[요청ID] ' + crid;
     S.busy = true;
     S.err = '';
     S.lastText = text;
@@ -536,6 +662,7 @@
         '<label><span>' + esc(T('email')) + '</span><input id="mbkEmail" name="email" type="email" inputmode="email" autocomplete="email" maxlength="80" placeholder="' + esc(T('emailHint')) + '" value="' + esc(S.who.email || '') + '"></label>' +
         '<div class="mbk-two"><label><span>' + esc(T('date')) + '</span><input id="mbkDate" name="date" type="date"></label>' +
         '<label><span>' + esc(T('memo')) + '</span><input id="mbkMemo" name="memo" maxlength="120" placeholder=""></label></div>' +
+        payBoxHTML() +
         (S.err ? '<div class="mbk-fail" role="alert"><b>' + esc(T('sendFailT')) + '</b><p>' + esc(T('sendFailB')) + '</p><p>' + esc(T('sendFailC')) + '</p></div>' : '') +
         '<button type="submit" class="mbk-go" id="mbkSubmit">' + esc(T('bulk')) + '</button>' +
         '<p class="mbk-note">' + esc(T('talkLine')) + '</p>' +
@@ -605,6 +732,26 @@
       '.mbk-go{width:100%;border:0;border-radius:12px;background:linear-gradient(135deg,#12B7B0,#06807D);color:#fff;font-weight:900;font-size:13.5px;padding:12px;cursor:pointer;letter-spacing:-.01em}',
       '.mbk-go.big{font-size:13px;margin-top:10px}.mbk-go.kakao{background:#FEE500;color:#3C1E1E;margin-top:7px}',
       '.mbk-go[disabled]{opacity:.6}',
+      '.mbk-pay{margin-top:8px;padding:9px 10px;border:1px solid var(--mbk-line);background:var(--mbk-soft);border-radius:12px}',
+      '.mbk-pay-h{font-size:11.5px;font-weight:900;color:#0B5B58;margin-bottom:5px}',
+      '.mbk-po{position:relative;display:flex;gap:6px;align-items:flex-start;border:1px solid #D8ECE9;border-radius:10px;background:#fff;padding:7px 9px;cursor:pointer;min-height:40px;margin:0 0 5px}',
+      '.mbk-po input{flex:0 0 16px;width:16px;height:16px;margin:1px 0 0;accent-color:var(--mbk-deep)}',
+      '.mbk-po span{display:block;min-width:0}.mbk-po b{display:block;font-size:12px;font-weight:800;line-height:1.35;color:var(--mbk-ink)}',
+      '.mbk-po small{display:block;margin-top:1px;font-size:10px;line-height:1.4;color:#6B7E8A;word-break:keep-all;overflow-wrap:anywhere}',
+      '.mbk-po.on{border-color:var(--mbk-teal);background:#EAF8F6}',
+      '.mbk-po.off{background:#F7F9F9;border-style:dashed;cursor:default}.mbk-po.off b{color:#7C8B94}.mbk-po.off small{color:#9AA7AE}',
+      '.mbk-badge{flex:none;margin-left:auto;align-self:center;font-style:normal;font-size:9px;font-weight:900;color:#5C7089;background:#EDF2F4;border-radius:999px;padding:2px 6px;white-space:nowrap}',
+      '.mbk-paysub{margin:0 0 6px;padding:7px 9px;border:1px dashed #CFE3DF;border-radius:10px;background:#fff}',
+      '.mbk-paysub[hidden]{display:none}',
+      '.mbk-paysub label span{display:block;font-size:10px;font-weight:800;color:#3E5C63;margin-bottom:2px}',
+      '.mbk-paysub select,.mbk-paysub input{width:100%;border:1px solid var(--mbk-line);border-radius:9px;padding:7px 8px;font-size:12px;background:#fff;color:var(--mbk-ink);margin-top:4px}',
+      '.mbk-paysub input[hidden]{display:none}',
+      '.mbk-pay-lb{font-size:10px;font-weight:800;color:#3E5C63}',
+      '.mbk-pay-note{margin:2px 0 0;font-size:10px;line-height:1.45;color:#5C7E82;word-break:keep-all;overflow-wrap:anywhere}',
+      '.mbk-agree{display:flex;gap:6px;align-items:flex-start;margin:2px 0 4px;padding:8px 9px;border:1px solid #D7E7EF;background:#F7FBFD;border-radius:10px;font-size:11.5px;font-weight:700;line-height:1.4;color:#2E4657;cursor:pointer;word-break:keep-all;overflow-wrap:anywhere}',
+      '.mbk-agree input{flex:0 0 16px;width:16px;height:16px;margin:1px 0 0;accent-color:var(--mbk-deep)}',
+      '.mbk-agree span{display:block;min-width:0}.mbk-agree b{display:block;font-weight:800}',
+      '.mbk-agree a{display:inline-block;margin-top:1px;font-size:10.5px;font-weight:800;color:#0B7C79;text-decoration:underline}',
       '.mbk-fail{margin:8px 0 2px;padding:10px 11px;border-radius:12px;background:#FDECEC;border:1px solid #F3C4C1;color:#7A1F1C;text-align:left}',
       '.mbk-fail b{display:block;font-size:12.5px;color:#9A2420;margin-bottom:3px}',
       '.mbk-fail p{margin:0 0 3px;font-size:11px;line-height:1.5;color:#7A2E2A}',
@@ -656,6 +803,7 @@
     root.addEventListener('click', onClick);
     root.addEventListener('change', function (e) {
       if (e.target && e.target.id === 'mbkLang') setLang(e.target.value);
+      if (e.target && (e.target.name === 'mbkPayMethod' || e.target.id === 'mbkReceipt')) syncPay();
     });
     root.addEventListener('submit', function (e) {
       if (e.target && e.target.id === 'mbkForm') { e.preventDefault(); submit(); }
@@ -669,6 +817,7 @@
     if (!sheet) return;
     sheet.setAttribute('dir', LANG === 'ar' ? 'rtl' : 'ltr');
     sheet.innerHTML = panelHTML();
+    syncPay();
     badge();
   }
   function open() {

@@ -1108,8 +1108,8 @@
   /* ------------------------------------------------------------ 예약 폼 — 부서·사번·결제수단·캐빈 + 실시간 배지 */
   function payLabel(id) {
     var pol = (CORP.cfg && CORP.cfg.policy) || normPolicy({});
-    if (id === 'points') return '임직원 복지포인트 (회사 ' + pol.welfarePct + '% 지원)';
-    return PAY_KO[id] || PAY_KO.corp;
+    if (id === 'points') return tl('임직원 복지포인트') + ' (' + tl('회사 지원 {n}%').replace('{n}', String(pol.welfarePct)) + ')';
+    return tl(PAY_KO[id] || PAY_KO.corp);
   }
   function injectForm() {
     var form = document.getElementById('bookForm');
@@ -1118,26 +1118,26 @@
     var code = form.getAttribute('data-code') || '';
     var p = window.findProduct ? window.findProduct(code) : null;
     if (!p) return;
-    var depsOpts = (cfg.departments || []).map(function (d) { return '<option value="' + esc(d) + '">' + esc(d) + '</option>'; }).join('');
+    var depsOpts = (cfg.departments || []).map(function (d) { return '<option value="' + esc(d) + '">' + esc(tl(d)) + '</option>'; }).join('');
     var box = document.createElement('div');
     box.className = 'cf-box';
     box.id = 'bookCorpBox';
     box.innerHTML =
-      '<div class="cf-h">🏢 ' + esc(cfg.company_name) + ' 출장·복지 예약 정보</div>' +
+      '<div class="cf-h">🏢 ' + esc(tl(cfg.company_name)) + ' ' + esc(tl('출장·복지 예약 정보')) + '</div>' +
       '<div class="cf-two">' +
-        '<label>부서<select name="corp_dept" aria-label="부서">' + depsOpts + '</select></label>' +
-        '<label>사번<input name="corp_empno" maxlength="20" placeholder="예: A-1024" aria-label="사번"></label>' +
+        '<label>' + esc(tl('부서')) + '<select name="corp_dept" aria-label="' + esc(tl('부서')) + '">' + depsOpts + '</select></label>' +
+        '<label>' + esc(tl('사번')) + '<input name="corp_empno" maxlength="20" placeholder="' + esc(tl('예: A-1024')) + '" aria-label="' + esc(tl('사번')) + '"></label>' +
       '</div>' +
       '<div class="cf-two">' +
-        '<label>직원명<input name="corp_emp" maxlength="40" placeholder="예약자와 같으면 비워 두세요" aria-label="직원명"></label>' +
-        '<label>결제수단<select name="corp_pay" aria-label="결제수단">' +
+        '<label>' + esc(tl('직원명')) + '<input name="corp_emp" maxlength="40" placeholder="' + esc(tl('예약자와 같으면 비워 두세요')) + '" aria-label="' + esc(tl('직원명')) + '"></label>' +
+        '<label>' + esc(tl('결제수단')) + '<select name="corp_pay" aria-label="' + esc(tl('결제수단')) + '">' +
           PAY.map(function (x) { return '<option value="' + x.id + '">' + esc(payLabel(x.id)) + '</option>'; }).join('') +
         '</select></label>' +
       '</div>' +
       '<div class="cf-cardline" id="bookCorpCardLine" hidden role="status"></div>' +
       '<div class="cf-emp-hint" id="bookCorpEmpHint" role="status"></div>' +
-      '<label style="display:flex;flex-direction:column;gap:3px;font-size:11px;font-weight:800;color:#45605f">항공 캐빈 (출장 항공)<select name="corp_cabin" aria-label="항공 캐빈">' +
-        '<option value="economy">이코노미 (기본)</option><option value="business">비즈니스</option><option value="first">퍼스트</option>' +
+      '<label style="display:flex;flex-direction:column;gap:3px;font-size:11px;font-weight:800;color:#45605f">' + esc(tl('항공 캐빈 (출장 항공)')) + '<select name="corp_cabin" aria-label="' + esc(tl('항공 캐빈')) + '">' +
+        '<option value="economy">' + esc(cabinLabel('economy')) + ' (' + esc(tl('기본')) + ')</option><option value="business">' + esc(cabinLabel('business')) + '</option><option value="first">' + esc(cabinLabel('first')) + '</option>' +
       '</select></label>' +
       '<div class="cf-live ok" id="bookCorpBadge" role="status" aria-live="polite"></div>' +
       '<ul class="cf-flags" id="bookCorpFlags"></ul>' +
@@ -1193,9 +1193,9 @@
     if (bdg) {
       bdg.className = 'cf-live ' + (meta.policy_ok ? 'ok' : 'warn');
       if (meta.policy_ok) {
-        bdg.innerHTML = '✓ 출장 규정 이내 · 자동 승인<small>' + esc(meta.dept) + ' · 합계 ' + won(meta.total) + '원 · ' + esc(PAY_SHORT[meta.payment] || meta.payment) + '</small>';
+        bdg.innerHTML = tl('✓ 출장 규정 이내 · 자동 승인') + '<small>' + esc(tl(meta.dept)) + ' · ' + esc(tl('합계 {n}원').replace('{n}', won(meta.total))) + ' · ' + esc(tl(PAY_SHORT[meta.payment] || meta.payment)) + '</small>';
       } else {
-        bdg.innerHTML = '⚠️ ' + esc(meta.flags[0].short) + '<small>' + esc(meta.dept) + ' · 합계 ' + won(meta.total) + '원 · 승인 전에는 확정·후불 정산에 반영되지 않습니다</small>';
+        bdg.innerHTML = '⚠️ ' + esc(meta.flags[0].short) + '<small>' + esc(tl(meta.dept)) + ' · ' + esc(tl('합계 {n}원').replace('{n}', won(meta.total))) + ' · ' + esc(tl('승인 전에는 확정·후불 정산에 반영되지 않습니다')) + '</small>';
       }
     }
     if (fl) fl.innerHTML = meta.policy_ok ? '' : meta.flags.map(function (f) { return '<li>' + esc(f.msg) + '</li>'; }).join('');

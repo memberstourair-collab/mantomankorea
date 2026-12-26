@@ -2,6 +2,7 @@
    SL 휴먼타임즈 · SL Human Times (SKY × LAND) — executive newspaper
    2026-12-26 개편: 딥틸(#004D45) · 틸(#019882) × 샴페인 골드(#C9A227) 언론사 마스터헤드
    2026-12-27 SL 휴먼타임즈(SL Human Times) 마스터 로고 개편
+   2026-12-27 부제 변경 — SKY · ♥ · LAND — 하늘과 땅을 잇는 사람 중심의 트래블 타임즈 (.tag-heart 브랜드 레드)
    ========================================================================= */
 :root{
   --paper:#f6f5f0;
@@ -130,6 +131,9 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .mast-title{margin:10px 0 0;font-family:var(--serif);font-weight:700;letter-spacing:.14em;line-height:1.2;
   font-size:clamp(14px,1.55vw,19px);color:var(--teal)}
 .mast-tag{margin:6px 0 0;font-size:12.5px;color:var(--muted);letter-spacing:.01em;text-wrap:balance;padding:0 8px}
+/* 2026-12-27 — 부제 ‘SKY · ♥ · LAND’ 하트 포인트 (브랜드 레드 #D62828) */
+.tag-heart{color:#D62828;font-style:normal;font-weight:700;padding:0 .04em}
+.foot-slogan .tag-heart{color:#ff7a7a}
 .mast-rule{display:block;height:2px;margin:14px auto 0;width:100%;
   background:linear-gradient(90deg,var(--teal) 0%,var(--teal) 42%,var(--teal-2) 68%,var(--gold) 100%)}
 .site-head.is-compact .masthead{padding:7px 0 8px}

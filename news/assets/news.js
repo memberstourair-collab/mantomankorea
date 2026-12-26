@@ -3,6 +3,7 @@
    2026-12-24 리브랜딩: 푸른 하늘(Sky) × 골드 땅(Land)
    2026-12-26 제호·마스터헤드 개편: 딥틸 #004D45 × 샴페인 골드 #C9A227
    2026-12-27 제호 전면 리브랜딩: SL 휴먼타임즈 (SL Human Times) — 새 가로·세로 마스터 로고 적용
+   2026-12-27 부제 변경: SKY · ♥ · LAND — 하늘과 땅을 잇는 사람 중심의 트래블 타임즈 (KO/EN/JA/ZH)
    ========================================================================= */
 (function () {
   'use strict';
@@ -31,18 +32,18 @@
     backAria: { ko: '뒤로 가기', en: 'Go back', ja: '戻る', zh: '返回' },
     edition: { ko: '창간 준비호 · 글로벌 여행 신문', en: 'Launch edition · Global Travel Newspaper', ja: '創刊準備号 · グローバル旅行新聞', zh: '创刊准备号 · 全球旅行报' },
     tagline: {
-      ko: 'SKY · LAND — 하늘과 땅을 잇는 글로벌 여행 신문',
-      en: 'Sky & Land — Connecting Sky and Land in Global Travel',
-      ja: '空と大地をつなぐグローバル旅行新聞',
-      zh: 'Sky · Land — 连接天空与大地的全球旅行报'
+      ko: 'SKY · ♥ · LAND — 하늘과 땅을 잇는 사람 중심의 트래블 타임즈',
+      en: 'SKY · ♥ · LAND — Human-Centered Travel Times Connecting Sky and Land',
+      ja: 'SKY · ♥ · LAND — 空と大地をつなぐ、人中心のトラベルタイムズ',
+      zh: 'SKY · ♥ · LAND — 连接天与地、以人为本的旅行时报'
     },
     /* 2026-12-26 — 푸터 발행 정보·저작권·편집국 입력 예시 (EN/JA/ZH 한국어 누수 방지) */
     legalMasthead: { ko: '제호', en: 'Masthead', ja: '紙名', zh: '报头' },
     legalMastheadV: {
-      ko: 'SL 휴먼타임즈 — 하늘과 땅을 잇는 글로벌 여행 신문 (SL Human Times)',
-      en: 'SL Human Times — Global travel newspaper',
-      ja: 'SL ヒューマンタイムズ — 空と大地をつなぐグローバル旅行新聞',
-      zh: 'SL 人类时报 — 连接天空与大地的全球旅行报'
+      ko: 'SL 휴먼타임즈 — 하늘과 땅을 잇는 사람 중심의 트래블 타임즈 (SL Human Times)',
+      en: 'SL Human Times — Human-Centered Travel Times Connecting Sky and Land',
+      ja: 'SL ヒューマンタイムズ — 空と大地をつなぐ、人中心のトラベルタイムズ',
+      zh: 'SL 人类时报 — 连接天与地、以人为本的旅行时报'
     },
     legalPublisher: { ko: '발행·운영', en: 'Publisher', ja: '発行・運営', zh: '发行·运营' },
     legalPublisherV: { ko: '멤버스투어 (MEMBERS Tour)', en: 'MEMBERS Tour', ja: 'MEMBERS Tour', zh: 'MEMBERS Tour' },
@@ -305,7 +306,13 @@
     };
     document.title = TITLES[lang] || TITLES.ko;
 
-    $$('[data-i18n]').forEach(function (el) { el.textContent = t(el.getAttribute('data-i18n')); });
+    $$('[data-i18n]').forEach(function (el) {
+      var key = el.getAttribute('data-i18n');
+      var val = t(key);
+      /* 2026-12-27 — 부제의 ♥ 를 브랜드 레드(#D62828)로 강조 (마스트헤드·푸터 공통) */
+      if (key === 'tagline') el.innerHTML = esc(val).replace(/♥/g, '<span class="tag-heart">♥</span>');
+      else el.textContent = val;
+    });
     $$('[data-i18n-ph]').forEach(function (el) { el.setAttribute('placeholder', t(el.getAttribute('data-i18n-ph'))); });
     $$('#headBack,#artBack').forEach(function (b) { b.setAttribute('aria-label', t('backAria')); });
     $$('[data-i18n-aria]').forEach(function (el) { el.setAttribute('aria-label', t(el.getAttribute('data-i18n-aria'))); });

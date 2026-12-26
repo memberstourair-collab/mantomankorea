@@ -665,6 +665,8 @@ html[dir="rtl"] .quick button,html[dir="rtl"] .chips button{direction:rtl}
 .mmmn-i .tx{min-width:0;display:flex;flex-direction:column;line-height:1.22}
 .mmmn-i .tx b{font-weight:800}
 .mmmn-i .tx small{font-size:11px;font-weight:600;color:#62807D;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+/* 2026-12-27 — SL 휴먼타임즈 메뉴 부제(SKY · ♥ · LAND — …)는 말줄임 대신 두 줄로 전체 표시 */
+.mmmn-i[href="/news/"] .tx small{white-space:normal;line-height:1.35;overflow:visible;text-overflow:clip;word-break:keep-all}
 .mmmn-i .go{margin-left:auto;color:#BFD8D4;font-size:17px;font-weight:400}
 
 .mmgb{position:fixed;inset:0;z-index:998;display:flex;align-items:center;justify-content:center;padding:16px}
@@ -2629,7 +2631,7 @@ html[dir="rtl"] .pay-opt,html[dir="rtl"] .ag-ck{text-align:right}
       <h4>미디어 · 채널</h4>
       <a class="mmmn-i" href="#mlive" data-mmmn-go="#mlive"><span class="ic">📺</span><span class="tx"><b>엠라이브 (M-Live) · 엠튜브</b><small>라이브쇼핑 영상 · 바로 예약 · 장바구니</small></span><span class="go">›</span></a>
       <button type="button" class="mmmn-i" data-spot-open><span class="ic">📍</span><span class="tx"><b>여긴 어디지?</b><small>영상·사진 올리면 여행지 바로 찾기</small></span><span class="go">›</span></button>
-      <a class="mmmn-i" href="/news/" data-mmmn-go="/news/"><span class="ic">📰</span><span class="tx"><b>SL 휴먼타임즈</b><small>SKY · LAND — 하늘과 땅을 잇는 글로벌 여행 매거진</small></span><span class="go">›</span></a>
+      <a class="mmmn-i" href="/news/" data-mmmn-go="/news/"><span class="ic">📰</span><span class="tx"><b>SL 휴먼타임즈</b><small>SKY · ♥ · LAND — 하늘과 땅을 잇는 사람 중심의 트래블 타임즈</small></span><span class="go">›</span></a>
     </div>
     <div class="mmmn-g">
       <h4>쇼핑 · 유통</h4>

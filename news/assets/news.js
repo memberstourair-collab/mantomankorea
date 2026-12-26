@@ -97,6 +97,7 @@
     leadLabel: { ko: '주요 기사', en: 'Top stories', ja: '主要記事', zh: '头条' },
     railRank: { ko: '많이 읽은 기사', en: 'Most read', ja: 'よく読まれた記事', zh: '最多阅读' },
     railRegion: { ko: '지역 특집', en: 'By place', ja: '地域特集', zh: '地方特辑' },
+    railPassKicker: { ko: '맨투맨코리아 · SL 글로벌 타임즈 코리아', en: 'MAN TO MAN Korea · SL Global Times Korea', ja: 'MAN TO MANコリア · SL グローバル・タイムズ・コリア', zh: 'MAN TO MAN 韩国 · SL 全球时报 韩国' },
     railPassTitle: { ko: '이 지역 여행, 한 번에 예약', en: 'Book the places you just read about', ja: 'この地域の旅をまとめて予約', zh: '把刚读到的旅行一次订好' },
     railPassDesc: { ko: '기사 속 골목과 시장을 일정으로 옮겨 드립니다.', en: 'We turn the alleys and markets in these stories into an itinerary.', ja: '記事の路地と市場を日程に組み替えます。', zh: '把文中的小巷与市集排成行程。' },
     railPassGo: { ko: '여행 상품 보기 →', en: 'See trips →', ja: '旅行商品を見る →', zh: '查看行程 →' },

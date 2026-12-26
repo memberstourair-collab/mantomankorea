@@ -6,7 +6,7 @@
   https://mantomankorea.com/rights.html
 */
 /* 맨투맨코리아 PWA 서비스워커 — 셸은 캐시, HTML은 네트워크 우선 */
-var CACHE = 'mantoman-v158';   /* 2026-12-26 v158 — 🤝 /corp/ 해외 바이어 매칭 · 해외 파트너 찾기: 06 섹션(5단계 매칭 파이프라인 샘플 · 요청 폼 → inquiries · 기존 역량 연계 밴드) · 6탭 서브내비(06 해외 바이어 매칭) · 바로가기 타일 · mm-corp.js?v=20261226d · mm-i18n-data.js?v=20261226f */
+var CACHE = 'mantoman-v159';   /* 2026-12-26 v159 — 🧹 홈 og:site_name 중복(2개 → 1개) 정리 · /news/ 우측 배너 kicker `Korea Pass · World Pass` → `맨투맨코리아 · SL 글로벌 타임즈 코리아`(4개 국어) · news.css?v=20261226b · news.js?v=20261226c */
 var SHELL = [
   './', './index.html', './zh.html', './lock-gate.js', './manifest.json',
   './images/logo-mark.png', './images/mantoman-logo.png', './images/logo-mark-96.png',

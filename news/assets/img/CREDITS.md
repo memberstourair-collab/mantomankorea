@@ -82,3 +82,15 @@ SL 휴먼타임즈(SL Human Times) 프로토타입의 사진은 위키미디어 
 
 - 라이선스 문서: CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0 · CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 · CC BY 4.0 https://creativecommons.org/licenses/by/4.0
 - 위키미디어 공용 원본을 880px JPEG로 다시 저장해 사이트 안에 넣었습니다. (parkgolf_ishikari · parkgolf_course: 대한노인회 파크골프 기사 / fira_barcelona_granvia · washington_convention_center: 2027 로타리·라이온스 국제대회 기사)
+
+## 2026-12-27 — SL 휴먼타임즈 12/27 기사 2편 신규 사진 4장
+
+| 파일 | 설명 | Commons 파일 문서 | 저작자 | 라이선스 |
+|---|---|---|---|---|
+| hwacheon_sancheoneo.jpg | 2023 Hwacheon Sancheoneo Ice Festival (KOCIS) | https://commons.wikimedia.org/wiki/File:Hwacheon_Sancheoneo_Ice_Festival_01_(52620586388).jpg | Republic of Korea (KOCIS) | CC BY-SA 2.0 |
+| taebaek_snow_festival.jpg | 태백산 눈축제 2019 (AMJ) | https://commons.wikimedia.org/wiki/File:%ED%83%9C%EB%B0%B1%EC%82%B0%EB%88%88%EC%B6%95%EC%A0%9C2019(AMJ).jpg | 칼빈500 | CC BY-SA 3.0 |
+| bexco_busan.jpg | BEXCO in Busan, South Korea (iau2207a) | https://commons.wikimedia.org/wiki/File:BEXCO_in_Busan,_South_Korea_(iau2207a).jpg | BEXCO | CC BY 4.0 |
+| coex_seoul.jpg | Seoul-COEX.jpg | https://commons.wikimedia.org/wiki/File:Seoul-COEX.jpg | (퍼블릭 도메인) | Public domain |
+
+- 라이선스 문서: CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0 · CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0 · CC BY 4.0 https://creativecommons.org/licenses/by/4.0
+- 위키미디어 공용 원본을 880px JPEG로 다시 저장해 사이트 안에 넣었습니다. (hwacheon_sancheoneo · taebaek_snow_festival: 2027년 1월 강원 겨울축제 기사 / bexco_busan · coex_seoul: 2027년 1월 전시장 8대 일정 기사)

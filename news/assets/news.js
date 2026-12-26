@@ -169,10 +169,10 @@
     tickerTag: { ko: '현장', en: 'FIELD', ja: '現場', zh: '现场' },
     tickerNew: { ko: '오늘', en: 'TODAY', ja: '今日', zh: '今日' },
     tickerText: {
-      ko: '여주 대통령기 파크골프 종합우승·2027 인천 개최 — 대한노인회 시니어 생활체육 … 2027 국제로타리 바르셀로나(6/26~30)·국제라이온스 워싱턴 D.C.(7/2~6) 일정 확정',
-      en: 'Yeoju wins President\'s Cup park golf, Incheon hosts 2027 — senior sport … 2027 Rotary Convention in Barcelona (26–30 June) and LionsCon in Washington, D.C. (2–6 July) confirmed',
-      ja: '大統領旗パークゴルフは驪州が総合優勝、2027年は仁川——大韓老人会のシニア生涯スポーツ … 2027年国際ロータリー＝バルセロナ（6/26～30）・国際ライオンズ＝ワシントンD.C.（7/2～6）の日程確定',
-      zh: '总统旗公园高尔夫丽州综合夺冠、2027年移师仁川——大韩老人会银发体育……2027国际扶轮巴塞罗那（6/26—30）·国际狮子会华盛顿特区（7/2—6）日程敲定'
+      ko: '태백산 눈축제 1월 30일 개막·화천 산천어축제 1월 9일 — 2027 강원 겨울축제 일정 … 2027년 1월 코엑스·킨텍스·벡스코·세텍 박람회 8대 일정',
+      en: 'Taebaeksan snow festival opens 30 January, Hwacheon ice festival 9 January — Gangwon winter festivals 2027 … eight January 2027 exhibitions at COEX, KINTEX, BEXCO and SETEC',
+      ja: '太白山雪祭りは1月30日開幕、華川氷祭りは1月9日——2027年江原の冬祭り日程 … 2027年1月のCOEX・KINTEX・BEXCO・SETECの展示会8選',
+      zh: '太白山雪节1月30日开幕、华川冰节1月9日——2027江原冬季节庆日程……2027年1月COEX·KINTEX·BEXCO·SETEC八大展会'
     }
   };
 

@@ -1,6 +1,202 @@
 /* SL Human Times — sample articles (창간 준비호 샘플 콘텐츠) */
 window.HLT_ARTICLES = [
  {
+  "id": "gangwon-winter-festivals-2027-guide",
+  "cat": "korea",
+  "featured": "hero",
+  "date": "2026-12-27T08:30:00+09:00",
+  "read": 8,
+  "byline": {
+   "ko": "SL 휴먼타임즈 겨울축제·로컬 취재팀 / 사진 자료사진",
+   "en": "Reporting by SL Human Times Winter Festivals & Local desk / Photos: file",
+   "ja": "取材・文 SL ヒューマンタイムズ 冬祭り・ローカル取材班／写真＝資料",
+   "zh": "采访·文 SL 人类时报 冬季节庆与本地采访组／照片＝资料"
+  },
+  "place": {
+   "ko": "강원 태백·화천·평창",
+   "en": "Taebaek, Hwacheon & Pyeongchang, Gangwon, Korea",
+   "ja": "江原・太白／華川／平昌",
+   "zh": "江原太白·华川·平昌"
+  },
+  "title": {
+   "ko": "1월의 강원, 네 개의 겨울 — 태백산 눈축제 1월 30일 개막, 화천·평창·대관령 일정 한눈에",
+   "en": "Four winters in Gangwon this January — Taebaeksan snow festival opens 30 January as Hwacheon, Pyeongchang and Daegwallyeong line up",
+   "ja": "1月の江原、四つの冬——太白山雪祭りは1月30日開幕、華川・平昌・大関嶺の日程を一覧に",
+   "zh": "一月的江原，四场冬雪——太白山雪节1月30日开幕，华川、平昌、大关岭日程一览"
+  },
+  "dek": {
+   "ko": "제34회 태백산 눈축제가 2027년 1월 30일(토)부터 2월 9일(화)까지 11일간 태백산국립공원 일원에서 열린다. 태백시문화재단은 12월 26일 '스노우볼'을 모티브로 태백시 캐릭터 '태붐이'가 등장하는 공식 포스터를 공개했다. 얼음나라화천 산천어축제는 1월 9일(토)~31일(일) 화천천 일원에서, 평창송어축제는 1월 8일~2월 9일, 대관령눈꽃축제는 1월 29일~2월 9일로 예정돼 있다. 화천 얼음낚시 온라인 예매는 12월 31일(목) 오후 3시 예정이다.",
+   "en": "The 34th Taebaeksan Snow Festival runs for 11 days from Saturday 30 January to Tuesday 9 February 2027 across Taebaeksan National Park. On 26 December the Taebaek Cultural Foundation unveiled the official poster, built around a snow globe and the city's mascot Taebumi. The Hwacheon Sancheoneo Ice Festival is scheduled for 9–31 January along the Hwacheon Stream, the Pyeongchang Trout Festival for 8 January–9 February and the Daegwallyeong Snow Festival for 29 January–9 February. Online booking for Hwacheon's reserved ice fishing opens at 3 p.m. on Thursday 31 December.",
+   "ja": "第34回太白山雪祭りが2027年1月30日（土）から2月9日（火）までの11日間、太白山国立公園一帯で開かれる。太白市文化財団は12月26日、「スノーグローブ」をモチーフに太白市のキャラクター「テボミ」を描いた公式ポスターを公開した。華川サンチョノ（ヤマメ）氷祭りは1月9日（土）～31日（日）に華川川一帯で、平昌マス祭りは1月8日～2月9日、大関嶺雪祭りは1月29日～2月9日に予定されている。華川の予約氷釣りのオンライン販売は12月31日（木）午後3時に始まる予定だ。",
+   "zh": "第34届太白山雪节将于2027年1月30日（周六）至2月9日（周二）在太白山国立公园一带举行，为期11天。太白市文化财团于12月26日公开官方海报，以“雪花水晶球”为灵感，描绘太白市吉祥物“太白咪”。华川山鳟鱼冰节定于1月9日（周六）至31日（周日）在华川川一带举行，平昌鳟鱼节为1月8日至2月9日，大关岭雪花节为1月29日至2月9日。华川冰钓的在线预售预计于12月31日（周四）下午3时开启。"
+  },
+  "img": {
+   "src": "assets/img/hwacheon_sancheoneo.jpg",
+   "cap": {
+    "ko": "2023년 화천 산천어축제 얼음낚시 현장. 2027년 얼음나라화천 산천어축제는 1월 9일~31일 화천천 일원에서 열릴 예정이다. (자료사진)",
+    "en": "Ice fishing at the Hwacheon Sancheoneo Ice Festival in 2023. The 2027 festival is scheduled for 9–31 January along the Hwacheon Stream. (File photo)",
+    "ja": "2023年の華川サンチョノ氷祭りの氷釣り会場。2027年の祭りは1月9日～31日、華川川一帯で開かれる予定だ。（資料写真）",
+    "zh": "2023年华川山鳟鱼冰节的冰钓现场。2027年冰节预计于1月9日至31日在华川川一带举行。（资料照片）"
+   }
+  },
+  "inline": {
+   "src": "assets/img/taebaek_snow_festival.jpg",
+   "cap": {
+    "ko": "2019년 태백산 눈축제의 대형 눈조각. 제34회 태백산 눈축제는 2027년 1월 30일~2월 9일 태백산국립공원 일원에서 열린다. (자료사진)",
+    "en": "Giant snow sculptures at the 2019 Taebaeksan Snow Festival. The 34th edition runs from 30 January to 9 February 2027 at Taebaeksan National Park. (File photo)",
+    "ja": "2019年太白山雪祭りの大型雪像。第34回太白山雪祭りは2027年1月30日～2月9日、太白山国立公園一帯で開かれる。（資料写真）",
+    "zh": "2019年太白山雪节的大型雪雕。第34届太白山雪节将于2027年1月30日至2月9日在太白山国立公园一带举行。（资料照片）"
+   }
+  },
+  "body": {
+   "ko": [
+    "강원의 겨울축제 일정이 모습을 드러냈다. (재)태백시문화재단은 2026년 12월 26일 공식 포스터를 공개하고 제34회 태백산 눈축제를 2027년 1월 30일(토)부터 2월 9일(화)까지 11일간 태백산국립공원 일원에서 연다고 밝혔다. 포스터는 겨울의 설렘과 추억을 간직하는 '스노우볼'을 모티브로, 태백시 캐릭터 '태붐이'와 대형 눈조각, 눈썰매, 빙어낚시를 즐기는 관광객을 담았다. 연합뉴스(12월 26일) 등은 재단이 대형 눈조각 전시와 모든 세대가 함께 즐길 수 있는 체험·참여형 프로그램을 준비하고, 설 연휴를 포함한 기간에 체류형 관광으로 지역 상권에 활력을 불어넣을 계획이라고 전했다.",
+    "축제를 앞당겨 달굴 연계 행사도 확정됐다. 태백청년회의소 주관으로 1월 22일부터 30일까지 태백산국립공원 당골탐방지원센터 주차장에서 전국 대학생 눈조각 경연대회가 열리고, 축제 개막일인 1월 30일 오전 9시부터는 태백시산악연맹 주관으로 당골광장에서 태백산 눈꽃 등반대회가 열린다. 세부 프로그램과 이용 요금은 공식 누리집(taebaeksnow.com)에서 확인해야 한다.",
+    "강원에서 가장 먼저 문을 여는 대형 축제는 화천이다. 얼음나라화천 산천어축제는 2027년 1월 9일(토)부터 1월 31일(일)까지 23일간 화천군 화천읍 화천천 일원에서 열린다. 체험료는 중등생 이상 일반 25,000원, 우대 20,000원이다. 우대 대상은 초등학생, 만 65세 이상, 다자녀 가족, 장애인, 참전·국가유공자, 외국인, 군 장병 등이며 증명서를 지참해야 한다. 유료 입장객에게는 15,000원 상당의 화천사랑상품권 또는 농특산물 교환권이 격일로 지급된다.",
+    "예약 얼음낚시 온라인 예매는 2026년 12월 31일(목) 오후 3시에 열릴 예정이다. 재단법인 나라는 12월 21일 공지에서 최근 이상고온과 강우로 결빙 상황을 살피고 있다며 예매 일정이 시스템 준비와 운영 여건에 따라 바뀔 수 있다고 밝혔다. 축제에 앞서 선등거리(12월 26일~1월 31일, 18:00~23:00)와 실내얼음조각광장(12월 26일~2월 9일)이 먼저 문을 연다. 화천군은 결빙 여건에 따라 축제 일정이 조정될 수 있다고 공지했으므로 방문 전 공식 누리집 공지사항을 확인하는 것이 좋다.",
+    "평창에서는 두 축제가 이어진다. 평창송어축제는 2027년 1월 8일부터 2월 9일까지 평창군 진부면 오대천 일원에서, 대관령눈꽃축제는 1월 29일부터 2월 9일까지 평창군 대관령면 송천 일원에서 열릴 예정이다. 두 축제 모두 결빙 여건과 주최 측 사정에 따라 개장일과 기간이 달라질 수 있어 공식 누리집(평창송어축제 festival700.or.kr, 대관령눈꽃축제 snowfestival.net)의 공지가 기준이다. 1월 마지막 주말인 30~31일에는 태백산·화천·평창·대관령 네 곳이 모두 열려 있는 것으로 예정돼 있다.",
+    "실용 정보: 2027년 1월 강원 겨울축제 일정은 제34회 태백산 눈축제 1월 30일~2월 9일(태백산국립공원 일원), 얼음나라화천 산천어축제 1월 9일~31일(화천천 일원), 평창송어축제 1월 8일~2월 9일 예정(진부면 오대천), 대관령눈꽃축제 1월 29일~2월 9일 예정(대관령면 송천 일원)이다. 이상기온과 결빙 여건에 따라 일정과 운영이 바뀔 수 있으므로 출발 전에 각 축제 공식 누리집과 문화체육관광부 지역축제 안내(대한민국 구석구석)에서 최신 공지를 확인해야 한다. 겨울 산간 도로와 축제장 주변은 결빙이 잦아 대중교통이나 단체 차량 이용이 안전하다. 강원 겨울축제 일정과 지역 여행 정보는 Korea Pass에서 이어 볼 수 있고, 시니어·단체의 축제 방문과 이동·숙박을 계획 중이라면 멤버스투어 기업·단체 전용관(/corp/)에서 상담할 수 있다."
+   ],
+   "en": [
+    "Gangwon's winter festival calendar is taking shape. On 26 December 2026 the Taebaek Cultural Foundation released the official poster and announced that the 34th Taebaeksan Snow Festival will run for 11 days, from Saturday 30 January to Tuesday 9 February 2027, across Taebaeksan National Park. Built around a snow globe — a keepsake of winter excitement and memories — the poster shows the city's mascot Taebumi with visitors enjoying giant snow sculptures, sledding and ice fishing. Yonhap News and other outlets reported on 26 December that the foundation is preparing large snow-sculpture displays and hands-on programmes for all ages, and aims to use the period, which includes the Lunar New Year holiday, to encourage longer stays and lift the local economy.",
+    "Linked events ahead of the opening have also been confirmed. The national university students' snow sculpture contest, organised by the Taebaek Junior Chamber of Commerce, runs from 22 to 30 January in the parking lot of the Dangol Visitor Centre at Taebaeksan National Park. On the opening day, 30 January, the Taebaek mountain federation hosts a snow-blossom climbing event from 9 a.m. at Dangol Plaza. Programme details and fees are on the official website, taebaeksnow.com.",
+    "The first big festival to open in Gangwon is in Hwacheon. The Hwacheon Sancheoneo Ice Festival runs for 23 days from Saturday 9 January to Sunday 31 January 2027 along the Hwacheon Stream in Hwacheon-eup, Hwacheon County. The experience fee is KRW 25,000 for middle-school students and older, or KRW 20,000 at the concession rate for elementary students, people aged 65 or over, multi-child families, people with disabilities, veterans and national merit awardees, foreign passport holders and conscripted soldiers, among others, with proof required. Paying visitors receive the equivalent of KRW 15,000 in Hwacheon Sarang gift certificates or local farm-produce vouchers, alternating every other day.",
+    "Online booking for reserved ice fishing is scheduled to open at 3 p.m. on Thursday 31 December 2026. In a notice dated 21 December, the Nara Foundation said it was watching ice conditions after unseasonably warm weather and rain, and that the booking schedule could change depending on system preparation and operating conditions. Before the festival proper, the lantern street (26 December–31 January, 18:00–23:00) and the indoor ice sculpture plaza (26 December–9 February) open first. Hwacheon County has also advised that festival dates may be adjusted for ice conditions, so visitors should check the official website's notices before travelling.",
+    "Two festivals follow in Pyeongchang. The Pyeongchang Trout Festival is scheduled for 8 January–9 February 2027 on the Odaecheon stream in Jinbu-myeon, and the Daegwallyeong Snow Festival for 29 January–9 February in Songcheon, Daegwallyeong-myeon. Both dates depend on ice conditions and organisers' arrangements, so the official websites (festival700.or.kr for the trout festival, snowfestival.net for Daegwallyeong) are the reference. On the last weekend of January, 30–31 January, all four venues — Taebaeksan, Hwacheon, Pyeongchang and Daegwallyeong — are scheduled to be open at the same time.",
+    "Practical notes: Gangwon's January 2027 winter festivals are the 34th Taebaeksan Snow Festival (30 January–9 February, Taebaeksan National Park), the Hwacheon Sancheoneo Ice Festival (9–31 January, Hwacheon Stream), the Pyeongchang Trout Festival (8 January–9 February, scheduled, Odaecheon in Jinbu-myeon) and the Daegwallyeong Snow Festival (29 January–9 February, scheduled, Songcheon in Daegwallyeong-myeon). Dates and operations may change with unusual temperatures and ice conditions, so check each festival's official website and the Ministry of Culture, Sports and Tourism's regional festival listings (VisitKorea) for the latest notices before setting out. Mountain roads and festival car parks freeze often in winter, and public transport or group vehicles are the safer choice. Gangwon winter festival schedules and local travel information continue on Korea Pass; senior groups and organisations planning festival visits, transport or accommodation can inquire through MEMBERS Tour's corporate and group desk at /corp/."
+   ],
+   "ja": [
+    "江原の冬祭りの日程が姿を見せ始めた。太白市文化財団は2026年12月26日、公式ポスターを公開し、第34回太白山雪祭りを2027年1月30日（土）から2月9日（火）までの11日間、太白山国立公園一帯で開くと発表した。ポスターは冬のときめきと思い出を閉じ込める「スノーグローブ」をモチーフに、太白市のキャラクター「テボミ」と大型雪像、雪そり、ワカサギ釣りを楽しむ観光客の姿を描いた。聯合ニュース（12月26日）などは、財団が大型雪像展示と、すべての世代が一緒に楽しめる体験・参加型プログラムを用意し、旧正月連休を含む期間に滞在型観光で地域経済に活力を吹き込む計画だと伝えた。",
+    "開幕に先立つ関連行事も決まった。太白青年会議所の主管で1月22日から30日まで太白山国立公園タンゴル探訪支援センター駐車場で全国大学生雪像コンクールが開かれ、開幕日の1月30日午前9時からは太白市山岳連盟の主管でタンゴル広場にて太白山雪の花登山大会が開かれる。詳細なプログラムと利用料金は公式サイト（taebaeksnow.com）で確認する必要がある。",
+    "江原で最も早く開幕する大型祭りは華川だ。華川サンチョノ（ヤマメ）氷祭りは2027年1月9日（土）から1月31日（日）までの23日間、華川郡華川邑の華川川一帯で開かれる。体験料は中学生以上が一般25,000ウォン、優待20,000ウォン。優待対象は小学生、満65歳以上、多子世帯、障害者、参戦者・国家有功者、外国人、軍兵士などで、証明書の持参が必要だ。有料入場者には15,000ウォン相当の華川サランバウチャーまたは農特産物交換券が隔日で支給される。",
+    "予約氷釣りのオンライン販売は2026年12月31日（木）午後3時に始まる予定だ。財団法人ナラは12月21日の告知で、最近の異常高温と降雨で結氷状況を見極めているとして、販売日程はシステム準備や運営事情により変わる可能性があると明らかにした。祭りに先立ち、提灯通り（12月26日～1月31日、18:00～23:00）と屋内氷像広場（12月26日～2月9日）が先行オープンする。華川郡は結氷状況により祭り日程が調整される場合があると告知しているため、訪問前に公式サイトのお知らせを確認したい。",
+    "平昌では二つの祭りが続く。平昌マス祭りは2027年1月8日から2月9日まで平昌郡珍富面の五台川一帯で、大関嶺雪祭りは1月29日から2月9日まで平昌郡大関嶺面の松川一帯で開かれる予定だ。いずれも結氷状況や主催者の事情により開幕日と期間が変わり得るため、公式サイト（平昌マス祭り festival700.or.kr、大関嶺雪祭り snowfestival.net）の告知が基準となる。1月最後の週末にあたる30～31日には、太白山・華川・平昌・大関嶺の4か所がそろって開いている予定だ。",
+    "実用情報：2027年1月の江原冬祭りの日程は、第34回太白山雪祭りが1月30日～2月9日（太白山国立公園一帯）、華川サンチョノ氷祭りが1月9日～31日（華川川一帯）、平昌マス祭りが1月8日～2月9日予定（珍富面・五台川）、大関嶺雪祭りが1月29日～2月9日予定（大関嶺面・松川一帯）だ。異常気温や結氷状況により日程や運営が変わる場合があるため、出発前に各祭りの公式サイトと文化体育観光部の地域祭り案内（韓国観光公社 VisitKorea）で最新の告知を確認する必要がある。冬の山間道路と祭り会場周辺は凍結しやすいため、公共交通や団体車両の利用が安全だ。江原の冬祭りの日程と地域旅行情報はKorea Passで続けて見ることができ、シニア・団体の祭り訪問や移動・宿泊を計画している場合は、メンバースツアーの企業・団体専用館（/corp/）で相談できる。"
+   ],
+   "zh": [
+    "江原道的冬季节庆日程正陆续公布。太白市文化财团于2026年12月26日公开官方海报，宣布第34届太白山雪节将于2027年1月30日（周六）至2月9日（周二）在太白山国立公园一带举行，为期11天。海报以收藏冬日心动与回忆的“雪花水晶球”为灵感，描绘了太白市吉祥物“太白咪”以及巨型雪雕、雪橇与冰钓等游客体验场景。据韩联社（12月26日）等报道，文化财团将推出大型雪雕展和适合各年龄层的体验参与型项目，并计划把包括春节假期在内的时段做成停留型观光，为地方商圈注入活力。",
+    "节前的联动活动也已确定。由太白青年会议所主办的全国大学生雪雕大赛将于1月22日至30日在太白山国立公园当谷探访支援中心停车场举行；开幕日1月30日上午9时起，由太白市山岳联盟主办的太白山雪花登山大会将在当谷广场举行。详细项目和费用可在官方网站（taebaeksnow.com）查询。",
+    "江原道最先开幕的大型节庆是华川。华川山鳟鱼冰节将于2027年1月9日（周六）至1月31日（周日）在华川郡华川邑华川川一带举行，为期23天。体验费为初中生以上普通25,000韩元、优惠20,000韩元；优惠对象包括小学生、65岁以上长者、多子女家庭、残障人士、参战及国家有功者、外国人、现役军人等，需携带证明。付费入场者可隔日获赠价值15,000韩元的华川爱心商品券或农特产品兑换券。",
+    "预约冰钓的在线预售预计于2026年12月31日（周四）下午3时开启。财团法人Nara在12月21日的公告中表示，近期异常高温和降雨，正在观察结冰情况，预售日程可能因系统准备和运营情况而调整。节庆之前，灯笼街（12月26日至1月31日，18:00—23:00）和室内冰雕广场（12月26日至2月9日）将先行开放。华川郡已公告节庆日程可能随结冰情况调整，出行前请查看官网公告。",
+    "平昌将接连举办两场节庆。平昌鳟鱼节预计于2027年1月8日至2月9日在平昌郡珍富面五台川一带举行，大关岭雪花节预计于1月29日至2月9日在平昌郡大关岭面松川一带举行。两场节庆都可能因结冰情况和主办方安排调整开园日与期间，请以官方网站（平昌鳟鱼节 festival700.or.kr、大关岭雪花节 snowfestival.net）的公告为准。1月最后一个周末的30日至31日，太白山、华川、平昌、大关岭四处预计同时开放。",
+    "实用信息：2027年1月江原道冬季节庆日程为——第34届太白山雪节1月30日至2月9日（太白山国立公园一带）、华川山鳟鱼冰节1月9日至31日（华川川一带）、平昌鳟鱼节预计1月8日至2月9日（珍富面五台川）、大关岭雪花节预计1月29日至2月9日（大关岭面松川一带）。日程与运营可能因异常气温和结冰情况变化，出发前请在各节庆官网及文化体育观光部的地区节庆指南（VisitKorea）确认最新公告。冬季山区道路和节庆场地周边易结冰，乘坐公共交通或团体车辆更为安全。江原道冬季节庆日程与当地旅行信息可在Korea Pass继续查看；老年团体或团体计划的节庆参访、交通与住宿，可在MEMBERS Tour企业·团体专用馆（/corp/）咨询。"
+   ]
+  },
+  "pass": {
+   "city": {
+    "ko": "강원 태백·화천·평창",
+    "en": "Taebaek, Hwacheon & Pyeongchang, Gangwon",
+    "ja": "江原・太白／華川／平昌",
+    "zh": "江原太白·华川·平昌"
+   },
+   "kind": "korea",
+   "note": {
+    "ko": "태백·화천·평창·대관령 겨울축제 일정과 강원 지역 여행 정보는 Korea Pass에서 확인하세요. 단체·시니어 이동 상담은 /corp/ 기업·단체 전용관에서.",
+    "en": "Find Taebaek, Hwacheon, Pyeongchang and Daegwallyeong winter festival schedules and Gangwon travel information on Korea Pass. Group and senior travel enquiries are at the corporate desk, /corp/.",
+    "ja": "太白・華川・平昌・大関嶺の冬祭りの日程と江原の地域旅行情報はKorea Passで。団体・シニアの移動相談は/corp/企業・団体専用館で。",
+    "zh": "太白·华川·平昌·大关岭冬季节庆日程与江原当地旅行信息请在Korea Pass查看。团体·银发出行咨询请在/corp/企业·团体专用馆。"
+   }
+  }
+ },
+ {
+  "id": "january-2027-exhibitions-mice-seoul-busan",
+  "cat": "industry",
+  "featured": "top",
+  "date": "2026-12-27T07:50:00+09:00",
+  "read": 7,
+  "byline": {
+   "ko": "SL 휴먼타임즈 MICE·전시 취재팀 / 사진 자료사진",
+   "en": "Reporting by SL Human Times MICE & Exhibitions desk / Photos: file",
+   "ja": "取材・文 SL ヒューマンタイムズ MICE・展示会取材班／写真＝資料",
+   "zh": "采访·文 SL 人类时报 MICE与展会采访组／照片＝资料"
+  },
+  "place": {
+   "ko": "서울·고양·부산 전시장",
+   "en": "Seoul, Goyang & Busan exhibition venues",
+   "ja": "ソウル・高陽・釜山の展示場",
+   "zh": "首尔·高阳·釜山展馆"
+  },
+  "title": {
+   "ko": "호텔페어·교육박람회·파크골프쇼 — 2027년 1월 수도권·부산 전시장 8대 일정",
+   "en": "Hotel Fair, Education Korea and the first Park Golf Show — eight January 2027 exhibitions across Seoul, Goyang and Busan",
+   "ja": "ホテルフェア・教育博覧会・パークゴルフショー——2027年1月、首都圏・釜山の展示会8選",
+   "zh": "酒店博览会·教育博览会·公园高尔夫展——2027年1月首尔·高阳·釜山八大展会日程"
+  },
+  "dek": {
+   "ko": "2027년 1월 COEX·KINTEX·BEXCO·SETEC에서 열리는 주요 박람회·전시회 일정이 공개됐다. 1월 7~10일 부산 BEXCO 제1전시장 3홀에서 부산가구박람회 퍼넥스가 열리고, 14~16일 COEX Hall B에서 제86회 프랜차이즈 창업박람회, 15~24일 KINTEX 제2전시장 10A홀에서 코리아보드게임즈 패밀리 파크 2027이 이어진다. 20~22일 COEX Hall D의 2027 호텔페어, 22~24일 SETEC 제1전시실의 제1회 더파크골프쇼, 27~29일 COEX Hall A·B의 제24회 대한민국 교육박람회, 28~31일 COEX Hall C·D의 서울국제조각페스타 2027과 K-일러스트레이션페어 서울 2027이 차례로 열린다.",
+   "en": "The January 2027 calendar for COEX, KINTEX, BEXCO and SETEC is out. The Busan Furniture Fair Furnex opens in Hall 3 of BEXCO Exhibition Centre 1 from 7 to 10 January, followed by the 86th World Franchise Expo at COEX Hall B (14–16 January) and Korea Boardgames Family Park 2027 at KINTEX Exhibition Centre 2, Hall 10A (15–24 January). The 2027 Hotel Fair (COEX Hall D, 20–22 January), the first Park Golf Show (SETEC Exhibition Hall 1, 22–24 January), the 24th Education Korea (COEX Halls A and B, 27–29 January) and the 16th Seoul International Sculpture Festa 2027 with K-Illustration Fair Seoul 2027 (COEX Halls C and D, 28–31 January) follow.",
+   "ja": "2027年1月にCOEX・KINTEX・BEXCO・SETECで開かれる主な博覧会・展示会の日程が公開された。1月7～10日には釜山BEXCO第1展示場3ホールで釜山家具博覧会ファーネックスが開かれ、14～16日はCOEX Hall Bで第86回フランチャイズ創業博覧会、15～24日はKINTEX第2展示場10Aホールでコリアボードゲームズ ファミリーパーク 2027が続く。20～22日のCOEX Hall Dの2027 ホテルフェア、22～24日のSETEC第1展示室の第1回ザ・パークゴルフショー、27～29日のCOEX Hall A・Bの第24回大韓民国教育博覧会、28～31日のCOEX Hall C・Dのソウル国際彫刻フェスタ2027とK-イラストレーションフェア・ソウル2027が順に開かれる。",
+   "zh": "2027年1月在COEX、KINTEX、BEXCO、SETEC举行的主要博览会与展会日程已公布。1月7日至10日，釜山BEXCO第1展馆3号厅举办釜山家具博览会FURNEX；14日至16日，COEX Hall B举办第86届加盟创业博览会；15日至24日，KINTEX第2展馆10A厅举办韩国桌游家庭乐园2027。随后还有20日至22日COEX Hall D的2027酒店博览会、22日至24日SETEC第1展厅的第1届公园高尔夫展、27日至29日COEX Hall A·B的第24届大韩民国教育博览会，以及28日至31日COEX Hall C·D的首尔国际雕塑节2027与K-插画博览会首尔2027。"
+  },
+  "img": {
+   "src": "assets/img/bexco_busan.jpg",
+   "cap": {
+    "ko": "부산 벡스코(BEXCO) 전경. 2027 부산가구박람회 퍼넥스가 1월 7~10일 제1전시장 3홀에서 열린다. (자료사진)",
+    "en": "BEXCO in Busan, where the 2027 Busan Furniture Fair Furnex opens in Hall 3 of Exhibition Centre 1 from 7 to 10 January. (File photo)",
+    "ja": "釜山のBEXCO全景。2027 釜山家具博覧会ファーネックスが1月7～10日、第1展示場3ホールで開かれる。（資料写真）",
+    "zh": "釜山BEXCO全景。2027釜山家具博览会FURNEX将于1月7日至10日在第1展馆3号厅举行。（资料照片）"
+   }
+  },
+  "inline": {
+   "src": "assets/img/coex_seoul.jpg",
+   "cap": {
+    "ko": "서울 삼성동 코엑스(COEX) 입구. 1월 전시 8개 가운데 호텔페어·프랜차이즈 창업박람회·교육박람회 등 4개가 코엑스에서 열린다. (자료사진)",
+    "en": "The entrance of COEX in Samseong-dong, Seoul. Four of the eight January exhibitions, including the Hotel Fair and Education Korea, are held at COEX. (File photo)",
+    "ja": "ソウル・三成洞のCOEX入口。1月の展示8件のうち、ホテルフェアや教育博覧会など4件がCOEXで開かれる。（資料写真）",
+    "zh": "首尔三成洞COEX入口。1月八大展会中，酒店博览会、教育博览会等四场在COEX举行。（资料照片）"
+   }
+  },
+  "body": {
+   "ko": [
+    "2027년 1월 전시장 일정이 속속 올라오고 있다. 부산에서는 1월 7일부터 10일까지 BEXCO 제1전시장 3홀에서 '2027 부산가구박람회 퍼넥스'가 열린다. 가구와 리빙, 입주·인테리어, 생활가전을 한 자리에서 비교하는 행사로, 관람시간은 오전 10시부터 오후 6시까지다. 서울 삼성동 COEX에서는 1월 14일~16일 Hall B에서 제86회 프랜차이즈 창업박람회가 열린다. 외식·카페·판매·서비스 등 업종의 브랜드 본사가 참가해 예비창업자와 1대1 상담을 진행한다.",
+    "경기 고양 KINTEX에서는 1월 15일~24일 제2전시장 10A홀에서 '코리아보드게임즈 패밀리 파크 2027'이 열린다. 겨울방학을 겨냥한 초대형 실내 보드게임 놀이공원으로, 운영시간은 오전 10시부터 오후 6시까지(오후 5시 입장 마감)다. 온라인 예매는 평일 15,400원, 주말 18,700원이고 현장 구매는 22,000원, 오후 3시 이후 입장권은 10,000원이다.",
+    "호텔·숙박산업 종사자와 창업자에게는 1월 20일~22일 COEX Hall D에서 열리는 '2027 호텔페어'가 눈에 띈다. 호텔 운영과 인테리어·시설, F&B, 스마트 호스피탈리티 등 숙박산업 전 분야를 다루는 국내 유일의 호텔·리조트·숙박산업 전문 전시회다. 관람시간은 오전 10시부터 오후 5시까지(입장 마감 오후 4시 30분)이며 입장료는 20,000원이지만 사전등록하면 무료다. 사전등록은 1월 19일까지다.",
+    "이번 달 신설 전시도 있다. 1월 22일~24일 서울 강남 SETEC 제1전시실에서 (사)대한파크골프협회가 주최하는 '제1회 더파크골프쇼(2027 대한민국 파크골프 산업박람회)'가 열린다. 파크골프 클럽·공·용품과 시설·장비, 스크린 파크골프, 시니어 헬스케어·금융까지 다루는 전시로, 운영시간은 오전 10시부터 오후 6시(마지막 날은 오후 5시까지)다. 입장료는 5,000원이며 1월 21일 밤까지 사전등록하면 무료다. 지하철 3호선 학여울역에서 바로 이어진다.",
+    "교육과 미술 분야 일정도 이어진다. 1월 27일~29일 COEX Hall A·B에서는 '교육이 미래다'를 주제로 제24회 대한민국 교육박람회(EDUCATION KOREA 2027)가 열리고, 1월 28일~31일에는 같은 건물 Hall C에서 제16회 서울국제조각페스타 2027이, Hall D에서 K-일러스트레이션페어 서울 2027이 나란히 열린다. 교육박람회는 오전 10시~오후 5시(입장 마감 오후 4시 30분)에 사전등록 성인 8,000원·학생 5,000원, 현장 성인 15,000원·학생 10,000원이다. 서울국제조각페스타는 오전 11시~오후 7시 30분(마지막 날은 오후 6시까지), 입장료 20,000원이다. K-일러스트레이션페어는 오전 11시~오후 6시에 사전 예매 9,000원, 현장 성인 12,000원이다.",
+    "실용 정보: 2027년 1월 주요 전시 일정은 2027 부산가구박람회 퍼넥스(1월 7~10일·BEXCO 제1전시장 3홀), 제86회 프랜차이즈 창업박람회(1월 14~16일·COEX Hall B), 코리아보드게임즈 패밀리 파크 2027(1월 15~24일·KINTEX 제2전시장 10A홀), 2027 호텔페어(1월 20~22일·COEX Hall D), 제1회 더파크골프쇼(1월 22~24일·SETEC 제1전시실), 제24회 대한민국 교육박람회(1월 27~29일·COEX Hall A·B), 제16회 서울국제조각페스타 2027과 K-일러스트레이션페어 서울 2027(1월 28~31일·COEX Hall C·D)이다. 일정과 홀은 주최 측 사정으로 바뀔 수 있으니 방문 전 각 전시장 공식 누리집(COEX, KINTEX, BEXCO, SETEC)에서 확인해야 한다. 행사 참관을 위해 서울·부산으로 이동하는 기업·단체는 전시장 인근 숙소와 차량, 통역, 해외 바이어 매칭까지 묶어 준비하면 동선을 줄일 수 있다. 기업·단체의 MICE 숙소·차량·통역과 해외 바이어 매칭은 멤버스투어 기업·단체 전용관(/corp/)의 MICE·기업행사 맞춤과 해외 바이어 매칭 문의에서 상담할 수 있고, 서울·부산 전시 일정과 지역 여행 정보는 Korea Pass에서 이어 볼 수 있다."
+   ],
+   "en": [
+    "Exhibition calendars for January 2027 are coming in. In Busan, the 2027 Busan Furniture Fair Furnex runs from 7 to 10 January in Hall 3 of BEXCO Exhibition Centre 1, comparing furniture and living goods, home-interior products and home appliances in one place; opening hours are 10 a.m. to 6 p.m. In Samseong-dong, Seoul, the 86th World Franchise Expo takes place at COEX Hall B from 14 to 16 January, where head offices from food service, cafés, retail and services meet prospective founders for one-to-one consultations.",
+    "At KINTEX in Goyang, Gyeonggi Province, Korea Boardgames Family Park 2027 fills Hall 10A of Exhibition Centre 2 from 15 to 24 January. It is an indoor board game theme park for the winter school holidays, open 10 a.m. to 6 p.m. (last entry 5 p.m.). Online tickets cost KRW 15,400 on weekdays and KRW 18,700 at weekends; on-site tickets are KRW 22,000, and an afternoon ticket from 3 p.m. is KRW 10,000.",
+    "For hotel and lodging professionals and founders, the 2027 Hotel Fair at COEX Hall D from 20 to 22 January stands out. It is the country's only specialised exhibition for the hotel, resort and lodging industry, covering hotel operations, interiors and facilities, F&B and smart hospitality. Hours are 10 a.m. to 5 p.m. (last entry 4:30 p.m.). Admission is KRW 20,000 but free with pre-registration, which closes on 19 January.",
+    "The month also brings a new exhibition. From 22 to 24 January, the Korean Park Golf Association hosts the first Park Golf Show (Korea Park Golf Industry Expo 2027) in Exhibition Hall 1 at SETEC in Gangnam, Seoul. It covers park golf clubs, balls and equipment, courses and facilities, screen park golf, and senior healthcare and finance. Hours are 10 a.m. to 6 p.m., until 5 p.m. on the final day. Admission is KRW 5,000 and free with pre-registration until the night of 21 January. The venue is directly connected to Hangnyeoul Station on Seoul Metro Line 3.",
+    "Education and art follow. From 27 to 29 January, COEX Halls A and B host the 24th Education Korea (EDUCATION KOREA 2027) under the theme \"The Future is Education\", while from 28 to 31 January Hall C houses the 16th Seoul International Sculpture Festa 2027 and Hall D the K-Illustration Fair Seoul 2027. Education Korea runs 10 a.m. to 5 p.m. (last entry 4:30 p.m.); pre-registration is KRW 8,000 for adults and KRW 5,000 for students, on-site KRW 15,000 and KRW 10,000. Seoul International Sculpture Festa is open 11 a.m. to 7:30 p.m. (until 6 p.m. on the last day) with KRW 20,000 admission. K-Illustration Fair is open 11 a.m. to 6 p.m., with advance tickets at KRW 9,000 and on-site adult tickets at KRW 12,000.",
+    "Practical notes: January 2027's main exhibitions are Busan Furniture Fair Furnex (7–10 January, BEXCO Exhibition Centre 1, Hall 3), the 86th World Franchise Expo (14–16 January, COEX Hall B), Korea Boardgames Family Park 2027 (15–24 January, KINTEX Exhibition Centre 2, Hall 10A), the 2027 Hotel Fair (20–22 January, COEX Hall D), the first Park Golf Show (22–24 January, SETEC Exhibition Hall 1), the 24th Education Korea (27–29 January, COEX Halls A and B) and the 16th Seoul International Sculpture Festa 2027 with K-Illustration Fair Seoul 2027 (28–31 January, COEX Halls C and D). Dates and halls may change at organisers' discretion, so check the official websites of COEX, KINTEX, BEXCO and SETEC before visiting. Companies and organisations travelling to Seoul or Busan for an exhibition can shorten their itinerary by bundling hotels near the venue, vehicles, interpretation and overseas buyer matching. Corporate and group inquiries on MICE hotels, vehicles and interpretation, and overseas buyer matching, are handled through MEMBERS Tour's corporate and group desk at /corp/; Seoul and Busan exhibition dates and local travel information continue on Korea Pass."
+   ],
+   "ja": [
+    "2027年1月の展示場日程が次々と上がってきている。釜山では1月7日から10日までBEXCO第1展示場3ホールで「2027 釜山家具博覧会ファーネックス」が開かれる。家具・リビング、入居・インテリア、生活家電を一か所で比較できる催しで、観覧時間は午前10時から午後6時まで。ソウル・三成洞のCOEXでは1月14日～16日、Hall Bで第86回フランチャイズ創業博覧会が開かれる。外食・カフェ・販売・サービスなど業種のブランド本社が参加し、創業希望者と1対1の相談を行う。",
+    "京畿・高陽のKINTEXでは1月15日～24日、第2展示場10Aホールで「コリアボードゲームズ ファミリーパーク 2027」が開かれる。冬休みに向けた超大型の屋内ボードゲーム遊園地で、運営時間は午前10時から午後6時まで（午後5時入場締切）。オンライン予約は平日15,400ウォン、週末18,700ウォン、現場購入は22,000ウォン、午後3時以降の入場券は10,000ウォンだ。",
+    "ホテル・宿泊産業の関係者や創業者には、1月20日～22日にCOEX Hall Dで開かれる「2027 ホテルフェア」が目を引く。ホテル運営とインテリア・施設、F&B、スマートホスピタリティなど宿泊産業の全分野を扱う、韓国唯一のホテル・リゾート・宿泊産業専門展示会だ。観覧時間は午前10時から午後5時まで（入場締切午後4時30分）で、入場料は20,000ウォンだが事前登録で無料となる。事前登録は1月19日まで。",
+    "今月新設の展示もある。1月22日～24日、ソウル・江南のSETEC第1展示室で、韓国パークゴルフ協会が主催する「第1回 ザ・パークゴルフショー（2027 大韓民国パークゴルフ産業博覧会）」が開かれる。パークゴルフのクラブ・ボール・用品と施設・機材、スクリーンパークゴルフ、シニアのヘルスケア・金融まで扱う展示で、運営時間は午前10時から午後6時まで（最終日は午後5時まで）。入場料は5,000ウォンで、1月21日深夜までの事前登録なら無料だ。地下鉄3号線ハンニョウル駅に直結している。",
+    "教育と美術の日程も続く。1月27日～29日、COEX Hall A・Bでは「教育が未来だ」をテーマに第24回大韓民国教育博覧会（EDUCATION KOREA 2027）が開かれ、1月28日～31日には同じ建物のHall Cで第16回ソウル国際彫刻フェスタ2027が、Hall DでK-イラストレーションフェア・ソウル2027が並んで開かれる。教育博覧会は午前10時～午後5時（入場締切午後4時30分）、事前登録が大人8,000ウォン・学生5,000ウォン、現場が大人15,000ウォン・学生10,000ウォン。ソウル国際彫刻フェスタは午前11時～午後7時30分（最終日は午後6時まで）、入場料20,000ウォン。K-イラストレーションフェアは午前11時～午後6時、事前予約9,000ウォン、現場の大人12,000ウォンだ。",
+    "実用情報：2027年1月の主な展示日程は、2027 釜山家具博覧会ファーネックス（1月7～10日・BEXCO第1展示場3ホール）、第86回フランチャイズ創業博覧会（1月14～16日・COEX Hall B）、コリアボードゲームズ ファミリーパーク 2027（1月15～24日・KINTEX第2展示場10Aホール）、2027 ホテルフェア（1月20～22日・COEX Hall D）、第1回 ザ・パークゴルフショー（1月22～24日・SETEC第1展示室）、第24回大韓民国教育博覧会（1月27～29日・COEX Hall A・B）、第16回ソウル国際彫刻フェスタ2027とK-イラストレーションフェア・ソウル2027（1月28～31日・COEX Hall C・D）だ。日程とホールは主催者の事情で変わる場合があるため、訪問前に各展示場の公式サイト（COEX、KINTEX、BEXCO、SETEC）で確認する必要がある。展示会の参観のためにソウル・釜山へ移動する企業・団体は、会場近くの宿と車両、通訳、海外バイヤーマッチングまでまとめて準備すると動線を短縮できる。企業・団体のMICE宿・車両・通訳と海外バイヤーマッチングは、メンバースツアーの企業・団体専用館（/corp/）の「MICE・企業行事向け」と「海外バイヤーマッチング」で相談でき、ソウル・釜山の展示日程と地域旅行情報はKorea Passで続けて見られる。"
+   ],
+   "zh": [
+    "2027年1月的展馆日程正陆续公布。釜山将于1月7日至10日在BEXCO第1展馆3号厅举办“2027釜山家具博览会FURNEX”，可在同一场地比较家具与家居、入住与室内装饰、生活家电，参观时间为上午10时至下午6时。首尔三成洞COEX将于1月14日至16日在Hall B举办第86届加盟创业博览会，餐饮、咖啡、零售、服务等行业品牌总部将与创业者进行一对一咨询。",
+    "京畿高阳KINTEX将于1月15日至24日在第2展馆10A厅举办“韩国桌游家庭乐园2027”。这是面向寒假的大型室内桌游主题乐园，开放时间为上午10时至下午6时（下午5时停止入场）。线上预售平日15,400韩元、周末18,700韩元，现场购票22,000韩元，下午3时后入场的午后票为10,000韩元。",
+    "对酒店及住宿业从业者和创业者而言，1月20日至22日在COEX Hall D举行的“2027酒店博览会”值得关注。这是韩国唯一专注酒店、度假村与住宿业的全领域专业展会，涵盖酒店运营、室内装饰与设施、F&B及智慧酒店科技。参观时间为上午10时至下午5时（下午4时30分停止入场），门票20,000韩元，预先登记可免费入场，预先登记截至1月19日。",
+    "本月还有全新展会。1月22日至24日，韩国公园高尔夫协会在首尔江南SETEC第1展厅举办“第1届公园高尔夫展（2027大韩民国公园高尔夫产业博览会）”，展出公园高尔夫球杆、球及用品，场地与设备，屏幕公园高尔夫，以及银发健康护理与金融等。开放时间为上午10时至下午6时（最后一天至下午5时），门票5,000韩元，1月21日深夜前预先登记可免费入场。展馆与首尔地铁3号线车站直接相连。",
+    "教育与美术展会也将接连举行。1月27日至29日，COEX Hall A·B将以“教育就是未来”为主题举办第24届大韩民国教育博览会（EDUCATION KOREA 2027）；1月28日至31日，同一建筑的Hall C举办第16届首尔国际雕塑节2027，Hall D举办K-插画博览会首尔2027。教育博览会开放时间为上午10时至下午5时（下午4时30分停止入场），预先登记成人8,000韩元、学生5,000韩元，现场成人15,000韩元、学生10,000韩元。首尔国际雕塑节开放时间为上午11时至下午7时30分（最后一天至下午6时），门票20,000韩元。K-插画博览会开放时间为上午11时至下午6时，预售价9,000韩元，现场成人票12,000韩元。",
+    "实用信息：2027年1月主要展会日程为——2027釜山家具博览会FURNEX（1月7—10日·BEXCO第1展馆3号厅）、第86届加盟创业博览会（1月14—16日·COEX Hall B）、韩国桌游家庭乐园2027（1月15—24日·KINTEX第2展馆10A厅）、2027酒店博览会（1月20—22日·COEX Hall D）、第1届公园高尔夫展（1月22—24日·SETEC第1展厅）、第24届大韩民国教育博览会（1月27—29日·COEX Hall A·B）、第16届首尔国际雕塑节2027与K-插画博览会首尔2027（1月28—31日·COEX Hall C·D）。日程与展厅可能因主办方安排变动，参展前请在各展馆官网（COEX、KINTEX、BEXCO、SETEC）确认。为参展前往首尔、釜山的企业与团体，若把展馆附近的住宿、车辆、翻译与海外买家对接一并准备，可缩短行程动线。企业·团体的MICE住宿、车辆、翻译与海外买家对接，可通过MEMBERS Tour企业·团体专用馆（/corp/）的“MICE·企业活动定制”与“海外买家对接”咨询；首尔、釜山展会日程与当地旅行信息可在Korea Pass继续查看。"
+   ]
+  },
+  "pass": {
+   "city": {
+    "ko": "서울 COEX·KINTEX·SETEC / 부산 BEXCO",
+    "en": "COEX, KINTEX, SETEC & BEXCO",
+    "ja": "ソウル COEX・KINTEX・SETEC／釜山 BEXCO",
+    "zh": "首尔COEX·KINTEX·SETEC／釜山BEXCO"
+   },
+   "kind": "korea",
+   "note": {
+    "ko": "서울·고양·부산 전시장 1월 일정과 지역 여행 정보는 Korea Pass에서 확인하세요. 기업·단체 MICE 숙소·차량·통역·해외 바이어 매칭 문의는 /corp/ 기업·단체 전용관에서.",
+    "en": "Find January 2027 exhibition schedules in Seoul, Goyang and Busan and local travel information on Korea Pass. Corporate and group MICE, interpretation and buyer-matching enquiries are at the corporate desk, /corp/.",
+    "ja": "ソウル・高陽・釜山の展示場の1月日程と地域旅行情報はKorea Passで。企業・団体のMICE宿・車両・通訳・海外バイヤーマッチングの相談は/corp/企業・団体専用館で。",
+    "zh": "首尔·高阳·釜山展馆的1月日程与当地旅行信息请在Korea Pass查看。企业·团体的MICE住宿、车辆、翻译与海外买家对接咨询请在/corp/企业·团体专用馆。"
+   }
+  }
+ },
+ {
   "id": "senior-parkgolf-2027-incheon",
   "cat": "korea",
   "featured": "hero",

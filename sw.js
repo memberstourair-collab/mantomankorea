@@ -6,7 +6,7 @@
   https://mantomankorea.com/rights.html
 */
 /* 맨투맨코리아 PWA 서비스워커 — 셸은 캐시, HTML은 네트워크 우선 */
-var CACHE = 'mantoman-v161';   /* 2026-12-27 v161 — 🗞️ SL 휴먼타임즈 부제 변경: SKY · ♥ · LAND — 하늘과 땅을 잇는 사람 중심의 트래블 타임즈 (KO/EN/JA/ZH) · 마스트헤드·푸터·제호 각주·메타·홈 메뉴 라벨 · news.css/news.js?v=20261227b */
+var CACHE = 'mantoman-v162';   /* 2026-12-27 v162 — 📰 SL 휴먼타임즈 12/27 기사 2편 (강원 겨울축제 2027 일정 / 2027년 1월 수도권·부산 전시장 8대 일정) · articles.js?v=20261227b · news.js?v=20261227c */
 var SHELL = [
   './', './index.html', './zh.html', './lock-gate.js', './manifest.json',
   './images/logo-mark.png', './images/mantoman-logo.png', './images/logo-mark-96.png',

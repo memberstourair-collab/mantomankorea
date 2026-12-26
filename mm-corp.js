@@ -1026,7 +1026,7 @@
     if (document.getElementById('mmCorpCss')) return;
     var st = document.createElement('style');
     st.id = 'mmCorpCss';
-    st.textContent = CSS + CSS2 + CSS3 + CSS4 + CSS5 + CSS6 + CSS7;
+    st.textContent = CSS + CSS2 + CSS3 + CSS4 + CSS5 + CSS6 + CSS7 + CSS8;
     (document.head || document.documentElement).appendChild(st);
   }
 
@@ -1126,7 +1126,7 @@
     { act: 'interp',   ic: '🗣️', t: '기업 실시간 통역관',    s: 'QR 동시 통역방 · 회의록 내보내기' },
     { act: 'golf',     ic: '⛳', t: '기업 골프 · 비즈니스 라운딩', s: '비즈니스 · 임원 라운딩 · 사내 대회', cls: 'golf' }
   ];
-  var CX_TAB_SEC = { travel: 'corpSecTravel', mice: 'corpSecMice', welfare: 'corpSecWelfare', living: 'corpSecLiving', sos: 'corpSecSos' };
+  var CX_TAB_SEC = { travel: 'corpSecTravel', mice: 'corpSecMice', welfare: 'corpSecWelfare', living: 'corpSecLiving', sos: 'corpSecSos', buyer: 'corpSecBuyer' };
 
   function cxStat(num, label) {
     return '<div class="cx-stat"><b>' + esc(num) + '</b><span>' + esc(tl(label)) + '</span></div>';
@@ -1158,12 +1158,14 @@
     var spPost = (lg === 'ko' || tight) ? '' : ' ';
     return pre + sp + '<span class="cx-hw">' + CX_HEART_SVG + '<span>' + word + '</span></span>' + spPost + post;
   }
-  function cxQuick(ic, label, act, go) {
+  function cxQuick(ic, label, act, go, cls) {
+    var sub = (cls && cls.indexOf('cx-q-wide') >= 0) ? '<small>' + esc(tl('현지 바이어·파트너 리스트업 · 1:1 미팅 요청')) + '</small>' : '';
     var inner = '<span class="cx-q-ic" aria-hidden="true">' + ic + '</span>' +
-      '<span class="cx-q-tx">' + esc(tl(label)) + '</span>' +
+      '<span class="cx-q-tx">' + esc(tl(label)) + sub + '</span>' +
       '<span class="cx-q-go" aria-hidden="true">›</span>';
-    if (go) return '<button type="button" class="cx-q" data-cx-go="' + esc(go) + '">' + inner + '</button>';
-    return '<button type="button" class="cx-q" data-corp-act="' + esc(act) + '">' + inner + '</button>';
+    var c = 'cx-q' + (cls ? ' ' + cls : '');
+    if (go) return '<button type="button" class="' + c + '" data-cx-go="' + esc(go) + '">' + inner + '</button>';
+    return '<button type="button" class="' + c + '" data-corp-act="' + esc(act) + '">' + inner + '</button>';
   }
   function corpSheetHTML() {
     var cfg = CORP.cfg; if (!cfg) return '';
@@ -1192,7 +1194,8 @@
       + cxQuick('🌐', 'Global Fare', '', '#cxGlobalFare')
       + cxQuick('🎁', '여행 바우처', '', '#cxVoucher')
       + cxQuick('👥', '임직원 CSV', '', '#corpEmpSummary')
-      + cxQuick('💳', '법인카드', '', '#cxCard');
+      + cxQuick('💳', '법인카드', '', '#cxCard')
+      + cxQuick('🤝', '해외 바이어 매칭', '', '#cxBuyer', 'cx-q-wide');
     var ct = corpTypeOf(cfg);
     var flowSteps = [
       { k: 'STEP 1 · PRE-TRIP', h: '견적 · 승인', items: ['출장 규정·한도 자동 확인', '국내·해외 맞춤 견적 · Global Fare · 비자', '30초 MICE RFP · 기업 코드 자동 태깅'] },
@@ -1263,6 +1266,7 @@
           '<button type="button" class="cx-tab" data-cx-tab="welfare"><span class="cx-tab-n" aria-hidden="true">03</span><span class="cx-tab-t">' + esc(tl('복지·바우처')) + '</span></button>' +
           '<button type="button" class="cx-tab" data-cx-tab="living"><span class="cx-tab-n" aria-hidden="true">04</span><span class="cx-tab-t">' + esc(tl('라이프관')) + '</span></button>' +
           '<button type="button" class="cx-tab" data-cx-tab="sos"><span class="cx-tab-n" aria-hidden="true">05</span><span class="cx-tab-t">' + esc(tl('안전·SOS')) + '</span></button>' +
+          '<button type="button" class="cx-tab" data-cx-tab="buyer"><span class="cx-tab-n" aria-hidden="true">06</span><span class="cx-tab-t">🤝 ' + esc(tl('해외 바이어 매칭')) + '</span></button>' +
         '</nav>' +
         /* ── PRE / ON / POST-TRIP — 스카이 타임라인 ─────────────────── */
         '<section class="cx-flow" aria-label="' + esc(tl('출장 3단계 프로세스')) + '">' + flowHtml + '</section>' +
@@ -1365,6 +1369,8 @@
               '<p class="cx-note">' + esc(tl('출장 중 긴급 상황이 생기면 24시간 대표번호 070-7547-5947로 바로 연결됩니다.')) + '</p></div>' +
           '</div>' +
         '</section>' +
+        /* ── 06 🤝 해외 바이어 매칭 · 해외 파트너 찾기 ──────────── */
+        cxBuyerSectionHTML() +
         /* ── 비교표 — 일반 여행사 vs 멤버스 기업 전용관 ─────── */
         '<section class="cx-cmp" aria-labelledby="cxHCmp">' +
           '<div class="cx-cmp-h"><span class="cx-eyebrow2">WHY MEMBERS</span><h3 id="cxHCmp">' + esc(tl('일반 여행사 vs 멤버스 기업 전용관')) + '</h3></div>' +
@@ -1420,7 +1426,7 @@
     CX_TAB_UNTIL = Date.now() + 1200;
     try { el.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e1) { try { el.scrollIntoView(); } catch (e2) { } }
     var sec = el.closest ? el.closest('.cx-sec') : null;
-    var mapId = { corpSecTravel: 'travel', corpSecMice: 'mice', corpSecWelfare: 'welfare', corpSecLiving: 'living', corpSecSos: 'sos' };
+    var mapId = { corpSecTravel: 'travel', corpSecMice: 'mice', corpSecWelfare: 'welfare', corpSecLiving: 'living', corpSecSos: 'sos', corpSecBuyer: 'buyer' };
     var key = sec ? mapId[sec.id] : null;
     if (!key) return;
     Array.prototype.forEach.call(document.querySelectorAll('.cx-tabs [data-cx-tab]'), function (t) {
@@ -1428,6 +1434,19 @@
       t.classList.toggle('on', on);
       if (on) t.setAttribute('aria-selected', 'true'); else t.removeAttribute('aria-selected');
     });
+    cxTabEnsure(key);
+  }
+  /* 6탭 서브내비 — 활성 탭이 모바일 가로 스크롤 밖에 있으면 가운데로 보이게 */
+  function cxTabEnsure(key) {
+    var nav = document.querySelector('.corp-sheet.cx .cx-tabs'); if (!nav) return;
+    var tb = nav.querySelector('[data-cx-tab="' + key + '"]'); if (!tb) return;
+    try {
+      var max = nav.scrollWidth - nav.clientWidth; if (max <= 2) return;
+      var nr = nav.getBoundingClientRect(), tr = tb.getBoundingClientRect();
+      var to = nav.scrollLeft + (tr.left - nr.left) - (nav.clientWidth - tr.width) / 2;
+      to = Math.max(0, Math.min(max, to));
+      if (nav.scrollTo) nav.scrollTo({ left: to, behavior: 'smooth' }); else nav.scrollLeft = to;
+    } catch (e) { }
   }
   function cxGoTab(key, btn) {
     var id = CX_TAB_SEC[key]; if (!id) return;
@@ -1439,6 +1458,7 @@
       t.classList.toggle('on', on);
       if (on) t.setAttribute('aria-selected', 'true'); else t.removeAttribute('aria-selected');
     });
+    cxTabEnsure(key);
   }
   function cxWireTabs() {
     var panel = document.getElementById('panel');
@@ -1450,7 +1470,8 @@
       tick = window.requestAnimationFrame(function () {
         tick = 0;
         if (Date.now() < CX_TAB_UNTIL) return;
-        var keys = ['travel', 'mice', 'welfare', 'living', 'sos'], cur = 'travel';
+        var keys = ['travel', 'mice', 'welfare', 'living', 'sos', 'buyer'], cur = 'travel', prevCur = '';
+        var curBtn = panel.querySelector('.cx-tabs [data-cx-tab].on'); if (curBtn) prevCur = curBtn.getAttribute('data-cx-tab') || '';
         for (var i = 0; i < keys.length; i++) {
           var el = document.getElementById(CX_TAB_SEC[keys[i]]);
           if (el && el.getBoundingClientRect().top <= 205) cur = keys[i];
@@ -1459,6 +1480,7 @@
           var on = t.getAttribute('data-cx-tab') === cur;
           if (t.classList.contains('on') !== on) { t.classList.toggle('on', on); if (on) t.setAttribute('aria-selected', 'true'); else t.removeAttribute('aria-selected'); }
         });
+        if (cur !== prevCur) cxTabEnsure(cur);
       });
     };
     panel.addEventListener('scroll', panel.__cxSpy, { passive: true });
@@ -3404,6 +3426,389 @@
     });
   }
 
+
+  /* ============================================================================
+     🤝 2026-12-26 — 해외 바이어 매칭 · 해외 파트너 찾기 (Global Buyer Matching & Partner Finder)
+       · 요청 폼: 대상 국가·지역 / 업종 / 목적 / 희망 시기·행사 / 필요 언어(복수) / 회사 소개 링크
+                 / 간단 소개·요청 메모 / 담당자명 · 업무 이메일 · 연락처 / [필수] 개인정보 수집·이용 동의
+       · 저장: 기존 inquiries 제출 흐름(sbFetch → POST inquiries · corp_meta) + client_request_id(재시도 같은 ID)
+         서버 저장이 확인된 뒤에만 「접수 완료」를 표시합니다. 실패 시 성공 표시 금지 —
+         입력값 유지 + 이 브라우저(sessionStorage)에만 임시 보관 + 메일·전화·다시 시도 안내.
+       · 5단계 매칭 진행 트래커(샘플 진행 예시) — 실제 바이어·개인 연락처는 일절 공개하지 않습니다.
+       · 기존 기업 역량(QR 동시 통역방 · 비자 대행 · Global Fare · MICE) 연계 밴드.
+     ========================================================================== */
+  var CSS8 = ''
+    + '.corp-sheet.cx .cx-q.cx-q-wide{grid-column:1/-1;border-color:var(--cx-sky-line);background:linear-gradient(120deg,#EEF4FC 0%,#E7F4F1 100%)}'
+    + '.corp-sheet.cx .cx-q.cx-q-wide .cx-q-ic{background:#fff}'
+    + '.corp-sheet.cx .cx-q.cx-q-wide .cx-q-tx small{display:block;margin-top:2px;font-size:10.5px;font-weight:700;letter-spacing:-.01em;color:var(--cx-mut);line-height:1.3}'
+    + '.corp-sheet.cx .cx-buyer .cx-sec-h h3{word-break:keep-all}'
+    + '.corp-sheet.cx .cx-buyer .bm-sample{display:inline-flex;align-items:center;font-size:10.5px;font-weight:800;letter-spacing:.02em;color:#8A6A12;background:var(--cx-gold-soft);border:1px solid #EAD9A8;border-radius:999px;padding:3px 9px;white-space:nowrap}'
+    + '.corp-sheet.cx .bm-steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}'
+    + '.corp-sheet.cx .bm-step{position:relative;min-width:0;padding:14px 13px 13px;border-radius:16px;border:1px solid var(--cx-line);background:linear-gradient(180deg,#FFFFFF 0%,#F7FAFE 100%);box-shadow:0 14px 28px -26px rgba(30,90,168,.55);overflow:hidden}'
+    + '.corp-sheet.cx .bm-step::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:linear-gradient(90deg,#1E5AA8 0%,#5E95D8 60%,#019882 100%)}'
+    + '.corp-sheet.cx .bm-step-n{display:inline-grid;place-items:center;min-width:30px;height:28px;padding:0 7px;border-radius:999px;background:var(--cx-sky);color:#fff;font-size:11.5px;font-weight:800;letter-spacing:.03em;font-variant-numeric:tabular-nums;box-shadow:0 6px 12px -8px rgba(30,90,168,.8)}'
+    + '.corp-sheet.cx .bm-step-t{display:block;margin:9px 0 4px;font-size:13.5px;font-weight:800;letter-spacing:-.03em;color:var(--cx-ink);line-height:1.3;word-break:keep-all}'
+    + '.corp-sheet.cx .bm-step-d{margin:0;font-size:11px;line-height:1.55;color:var(--cx-mut);font-weight:600;word-break:keep-all}'
+    + '.corp-sheet.cx .bm-card{background:#fff;border-color:var(--cx-sky-line);scroll-margin-top:118px}'
+    + '.corp-sheet.cx .bm-form{margin-top:12px;padding:14px 14px 12px;border:1px solid var(--cx-line);border-radius:16px;background:var(--cx-mist)}'
+    + '.corp-sheet.cx .bm-auto{display:flex;flex-wrap:wrap;gap:5px 7px;align-items:center;margin:0 0 10px;font-size:11px;font-weight:700;color:#45605f}'
+    + '.corp-sheet.cx .bm-auto span{display:inline-flex;align-items:center;gap:4px;background:#fff;border:1px solid var(--cx-sky-line);border-radius:999px;padding:4px 9px}'
+    + '.corp-sheet.cx .bm-auto code{font-family:ui-monospace,Menlo,Consolas,monospace;font-weight:800;font-size:10.5px;color:var(--cx-sky-deep)}'
+    + '.corp-sheet.cx .bm-row{margin:0 0 10px;min-width:0}'
+    + '.corp-sheet.cx .bm-form label{display:block;font-size:11.5px;font-weight:800;color:#3E5674;margin:0 0 5px}'
+    + '.corp-sheet.cx .bm-form .opt{font-weight:600;color:#8FA3BA}'
+    + '.corp-sheet.cx .bm-form input,.corp-sheet.cx .bm-form select,.corp-sheet.cx .bm-form textarea{width:100%;box-sizing:border-box;height:44px;padding:0 11px;border:1.5px solid var(--cx-line);border-radius:12px;background:#fff;font:inherit;font-family:inherit;font-size:13.5px;color:var(--cx-ink)}'
+    + '.corp-sheet.cx .bm-form textarea{height:auto;min-height:84px;padding:9px 11px;resize:vertical;line-height:1.5}'
+    + '.corp-sheet.cx .bm-form input:focus,.corp-sheet.cx .bm-form select:focus,.corp-sheet.cx .bm-form textarea:focus{outline:none;border-color:var(--cx-sky);box-shadow:0 0 0 3px rgba(30,90,168,.14)}'
+    + '.corp-sheet.cx .bm-chips{display:flex;flex-wrap:wrap;gap:6px}'
+    + '.corp-sheet.cx .bm-chip{min-height:38px;padding:0 13px;border-radius:999px;border:1.5px solid var(--cx-sky-line);background:#fff;color:var(--cx-ink);font:inherit;font-family:inherit;font-size:12px;font-weight:800;cursor:pointer;white-space:nowrap}'
+    + '.corp-sheet.cx .bm-chip:hover,.corp-sheet.cx .bm-chip:focus-visible{border-color:var(--cx-sky);outline:none}'
+    + '.corp-sheet.cx .bm-chip.on{background:linear-gradient(135deg,#1E5AA8,#154785);border-color:transparent;color:#fff;box-shadow:0 8px 16px -12px rgba(30,90,168,.8)}'
+    + '.corp-sheet.cx .bm-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}'
+    + '.corp-sheet.cx .bm-agree{margin-top:4px;border-top:0;padding-top:0}'
+    + '.corp-sheet.cx .bm-agree a{color:var(--cx-sky)}'
+    + '.corp-sheet.cx .bm-err{color:#b4231f;font-size:11.5px;font-weight:800;min-height:16px;margin:4px 0 6px;line-height:1.45}'
+    + '.corp-sheet.cx .bm-sub{width:100%;min-height:48px;font-size:14px;white-space:normal;line-height:1.3}'
+    + '.corp-sheet.cx .bm-foot{margin:8px 0 0;font-size:10.5px;color:#67788C;line-height:1.5;text-align:center;font-weight:600}'
+    + '.corp-sheet.cx .bm-done{margin-top:12px;background:#fff;border:1.5px solid #BFE8DC;border-radius:18px;padding:20px 14px;text-align:center;box-shadow:0 12px 28px -22px rgba(8,120,116,.65)}'
+    + '.corp-sheet.cx .bm-done-badge{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:800;color:#0B7A47;background:#E7F8EF;border:1px solid #B9E8D0;border-radius:999px;padding:5px 12px;margin:0 0 8px}'
+    + '.corp-sheet.cx .bm-done h4{margin:0 0 4px;font-size:17px;font-weight:800;letter-spacing:-.03em;color:var(--cx-ink)}'
+    + '.corp-sheet.cx .bm-done p{margin:0;font-size:12px;color:var(--cx-mut);line-height:1.55}'
+    + '.corp-sheet.cx .bm-done p.ref b{color:var(--cx-sky-deep)}'
+    + '.corp-sheet.cx .bm-done p.ref code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:11px;font-weight:800;color:var(--cx-land);background:var(--cx-teal-soft);border:1px solid #BDE9E4;border-radius:6px;padding:1px 5px;margin-left:3px;white-space:nowrap}'
+    + '.corp-sheet.cx .bm-recap{display:flex;flex-wrap:wrap;justify-content:center;gap:5px;margin:10px 0}'
+    + '.corp-sheet.cx .bm-recap span{font-size:11px;font-weight:800;color:var(--cx-sky-deep);background:var(--cx-sky-soft);border:1px solid var(--cx-sky-line);border-radius:999px;padding:3px 9px}'
+    + '.corp-sheet.cx .bm-done-acts{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin:10px 0 0}'
+    + '.corp-sheet.cx .bm-done-acts a,.corp-sheet.cx .bm-done-acts button{min-height:40px;padding:0 12px;border-radius:11px;font:inherit;font-family:inherit;font-size:12px;font-weight:800;display:inline-flex;align-items:center;justify-content:center;gap:4px;text-decoration:none;cursor:pointer;white-space:nowrap}'
+    + '.corp-sheet.cx .bm-done-acts a{border:1.5px solid var(--cx-sky-line);background:#fff;color:var(--cx-sky-deep)}'
+    + '.corp-sheet.cx .bm-done-acts button{border:1.5px solid var(--cx-sky-line);background:var(--cx-sky-soft);color:var(--cx-sky-deep)}'
+    + '.corp-sheet.cx .bm-fail{margin:12px 0 0;padding:12px;border-radius:14px;border:1.5px solid #F3D6A6;background:#FFF9EE}'
+    + '.corp-sheet.cx .bm-fail b{display:block;font-size:13px;font-weight:800;color:#8A4B10;margin-bottom:4px;line-height:1.4}'
+    + '.corp-sheet.cx .bm-fail p{margin:0 0 8px;font-size:11.5px;line-height:1.55;color:#6A4E20;word-break:keep-all}'
+    + '.corp-sheet.cx .bm-fail-acts{display:flex;flex-wrap:wrap;gap:6px}'
+    + '.corp-sheet.cx .bm-fail-acts a,.corp-sheet.cx .bm-fail-acts button{min-height:40px;padding:0 12px;border-radius:11px;font:inherit;font-family:inherit;font-size:12px;font-weight:800;display:inline-flex;align-items:center;justify-content:center;gap:4px;text-decoration:none;cursor:pointer;white-space:nowrap;border:1.5px solid #E6CE9E;background:#fff;color:#6A4E0E}'
+    + '.corp-sheet.cx .bm-fail-acts a:first-child{border:0;background:linear-gradient(135deg,#1E5AA8,#154785);color:#fff}'
+    + '.corp-sheet.cx .bm-band{margin:14px 0 0;padding:16px 16px 14px;border-radius:20px;border:1px solid var(--cx-sky-line);background:linear-gradient(120deg,#F4F8FC 0%,#EAF2FB 55%,#E9F6F2 100%)}'
+    + '.corp-sheet.cx .bm-band-h{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin:0 0 10px}'
+    + '.corp-sheet.cx .bm-band-h b{font-size:13px;font-weight:800;letter-spacing:-.02em;color:var(--cx-ink)}'
+    + '.corp-sheet.cx .bm-band-h span{font-size:9.5px;font-weight:800;letter-spacing:.16em;color:#7C95B5}'
+    + '.corp-sheet.cx .bm-band-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}'
+    + '.corp-sheet.cx .bm-cap{display:flex;align-items:center;gap:8px;min-width:0;min-height:56px;padding:9px 11px;border-radius:14px;border:1px solid var(--cx-line);background:#fff;color:inherit;font:inherit;font-family:inherit;text-align:left;cursor:pointer;text-decoration:none;transition:border-color .15s,transform .15s}'
+    + '.corp-sheet.cx .bm-cap:hover,.corp-sheet.cx .bm-cap:focus-visible{border-color:var(--cx-sky);outline:none;transform:translateY(-1px)}'
+    + '.corp-sheet.cx .bm-cap-ic{flex:0 0 32px;width:32px;height:32px;border-radius:10px;display:grid;place-items:center;font-size:16px;line-height:1;background:var(--cx-sky-soft)}'
+    + '.corp-sheet.cx .bm-cap-tx{min-width:0;display:flex;flex-direction:column;line-height:1.3}'
+    + '.corp-sheet.cx .bm-cap-tx b{font-size:12px;font-weight:800;letter-spacing:-.02em;color:var(--cx-ink);word-break:keep-all}'
+    + '.corp-sheet.cx .bm-cap-tx small{font-size:10px;font-weight:700;color:var(--cx-mut);line-height:1.35;margin-top:2px;word-break:keep-all}'
+    + '.corp-sheet.cx .bm-cap-go{margin-left:auto;flex:none;color:var(--cx-sky);font-size:15px;font-weight:800;line-height:1}'
+    + '@media (max-width:980px){.corp-sheet.cx .bm-steps{grid-template-columns:repeat(3,minmax(0,1fr))}.corp-sheet.cx .bm-band-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}'
+    + '@media (max-width:760px){'
+    + '.corp-sheet.cx .cx-q.cx-q-wide{flex-direction:row;min-height:56px;padding:8px 12px;gap:9px;text-align:left}'
+    + '.corp-sheet.cx .cx-q.cx-q-wide .cx-q-tx{text-align:left}'
+    + '.corp-sheet.cx .bm-steps{grid-template-columns:minmax(0,1fr);gap:8px}'
+    + '.corp-sheet.cx .bm-step{display:grid;grid-template-columns:38px minmax(0,1fr);column-gap:10px;padding:12px 13px 12px 12px}'
+    + '.corp-sheet.cx .bm-step-n{grid-row:1/3;align-self:start;margin-top:1px}'
+    + '.corp-sheet.cx .bm-step-t{margin:0 0 3px}'
+    + '.corp-sheet.cx .bm-two{grid-template-columns:minmax(0,1fr);gap:0}'
+    + '.corp-sheet.cx .bm-form{padding:12px}'
+    + '.corp-sheet.cx .bm-band{padding:14px 12px 12px;border-radius:18px}'
+    + '}'
+    + '@media (max-width:560px){.corp-sheet.cx .bm-band-grid{grid-template-columns:minmax(0,1fr)}}';
+
+  var BM_REGIONS = ['일본', '중국', '동남아', '미주', '유럽', '중동', '기타'];
+  var BM_INDUSTRIES = ['K-뷰티', '식품·F&B', '의료·헬스케어', 'IT·SaaS', '제조·소재', '패션·라이프스타일', '관광·호텔', '기타'];
+  var BM_GOALS = ['수출 판로 개척', '수입·소싱', 'OEM/ODM', 'MOU·업무협약', '현지 법인·지사', '박람회 미팅'];
+  var BM_LANGS = ['한국어', '영어', '일본어', '중국어', '기타'];
+  var BM_STEPS = [
+    { n: '01', t: '요청 접수', d: '국가·업종·목적·시기를 폼으로 접수하면 담당 매니저가 배정되고 접수번호가 발급됩니다.' },
+    { n: '02', t: '후보 리스트업', d: '현지 네트워크와 공개 전시·협회 정보로 후보를 추리고, 업종·규모·거래 조건으로 비교표를 만듭니다.' },
+    { n: '03', t: '1:1 미팅 확정', d: '일정·장소·통역 언어를 조율하고 미팅 어젠다를 사전에 공유합니다.' },
+    { n: '04', t: '통역·차량·호텔 연결', d: 'QR 동시 통역방과 의전 차량·호텔·식사 동선을 한 번에 연결합니다.' },
+    { n: '05', t: '미팅 후속 리포트', d: '미팅 요약과 후속 액션, 견적·계약 체크리스트를 정리해 드립니다.' }
+  ];
+  var BM = { region: '', industry: '', goal: '', timing: '', langs: [], profile: '', notes: '', name: '', email: '', phone: '', agree: false, busy: false, done: null, fail: null, crid: '' };
+
+  function bmStepsHTML() {
+    return '<ol class="bm-steps">' + BM_STEPS.map(function (s) {
+      return '<li class="bm-step"><span class="bm-step-n" aria-hidden="true">' + esc(s.n) + '</span>' +
+        '<b class="bm-step-t">' + esc(tl(s.t)) + '</b>' +
+        '<p class="bm-step-d">' + esc(tl(s.d)) + '</p></li>';
+    }).join('') + '</ol>';
+  }
+  function bmFormHTML() {
+    var cfg = CORP.cfg; if (!cfg) return '';
+    var regChips = BM_REGIONS.map(function (r) {
+      var on = BM.region === r;
+      return '<button type="button" class="bm-chip' + (on ? ' on' : '') + '" data-bm-region="' + esc(r) + '" aria-pressed="' + (on ? 'true' : 'false') + '">' + esc(tl(r)) + '</button>';
+    }).join('');
+    var langChips = BM_LANGS.map(function (l) {
+      var on = BM.langs.indexOf(l) >= 0;
+      return '<button type="button" class="bm-chip' + (on ? ' on' : '') + '" data-bm-lang="' + esc(l) + '" aria-pressed="' + (on ? 'true' : 'false') + '">' + esc(tl(l)) + '</button>';
+    }).join('');
+    var indOpts = '<option value="">' + esc(tl('선택해 주세요')) + '</option>' + BM_INDUSTRIES.map(function (x) {
+      return '<option value="' + esc(x) + '"' + (BM.industry === x ? ' selected' : '') + '>' + esc(tl(x)) + '</option>';
+    }).join('');
+    var goalOpts = '<option value="">' + esc(tl('선택해 주세요')) + '</option>' + BM_GOALS.map(function (x) {
+      return '<option value="' + esc(x) + '"' + (BM.goal === x ? ' selected' : '') + '>' + esc(tl(x)) + '</option>';
+    }).join('');
+    return '<form id="bmForm" class="bm-form" autocomplete="off" novalidate>' +
+      '<div class="bm-auto"><span>🏢 <b>' + esc(cfg.company_name) + '</b></span><span>' + esc(tl('기업코드')) + ' <code>' + esc(cfg.corp_code) + '</code></span></div>' +
+      '<div class="bm-row"><label id="bmRegionLb">' + esc(tl('대상 국가·지역')) + ' <span class="opt">*</span></label>' +
+        '<div class="bm-chips" role="group" aria-labelledby="bmRegionLb">' + regChips + '</div></div>' +
+      '<div class="bm-two">' +
+        '<div class="bm-row"><label for="bmIndustry">' + esc(tl('업종')) + ' <span class="opt">*</span></label><select id="bmIndustry" name="industry">' + indOpts + '</select></div>' +
+        '<div class="bm-row"><label for="bmGoal">' + esc(tl('목적')) + ' <span class="opt">*</span></label><select id="bmGoal" name="goal">' + goalOpts + '</select></div>' +
+      '</div>' +
+      '<div class="bm-row"><label for="bmTiming">' + esc(tl('희망 시기 · 행사')) + ' <span class="opt">' + esc(tl('(선택)')) + '</span></label>' +
+        '<input id="bmTiming" name="timing" maxlength="60" value="' + esc(BM.timing) + '" placeholder="' + esc(tl('예: 2027-03 코엑스 / 2027-05 도쿄')) + '"></div>' +
+      '<div class="bm-row"><label id="bmLangLb">' + esc(tl('필요 언어')) + ' <span class="opt">(' + esc(tl('복수 선택')) + ')</span></label>' +
+        '<div class="bm-chips" role="group" aria-labelledby="bmLangLb">' + langChips + '</div></div>' +
+      '<div class="bm-row"><label for="bmProfile">' + esc(tl('회사 소개 링크')) + ' <span class="opt">' + esc(tl('(선택)')) + '</span></label>' +
+        '<input id="bmProfile" name="profile" type="url" inputmode="url" maxlength="200" value="' + esc(BM.profile) + '" placeholder="' + esc(tl('예: https://www.company.com/about')) + '"></div>' +
+      '<div class="bm-row"><label for="bmNotes">' + esc(tl('간단 소개 · 요청 메모')) + '</label>' +
+        '<textarea id="bmNotes" name="notes" rows="3" maxlength="600" placeholder="' + esc(tl('예: K-뷰티 브랜드로 일본 드럭스토어 입점 바이어 미팅을 찾고 있습니다. 샘플 테스트와 유통 조건 상담 희망.')) + '">' + esc(BM.notes) + '</textarea></div>' +
+      '<div class="bm-two">' +
+        '<div class="bm-row"><label for="bmName">' + esc(tl('담당자명')) + ' <span class="opt">*</span></label><input id="bmName" name="name" maxlength="40" value="' + esc(BM.name) + '" placeholder="' + esc(tl('예: 김민수 과장')) + '"></div>' +
+        '<div class="bm-row"><label for="bmEmail">' + esc(tl('업무 이메일')) + '</label><input id="bmEmail" name="email" type="email" maxlength="80" value="' + esc(BM.email) + '" placeholder="name@company.com"></div>' +
+      '</div>' +
+      '<div class="bm-row"><label for="bmPhone">' + esc(tl('연락처')) + ' <span class="opt">(' + esc(tl('이메일 또는 연락처 중 하나')) + ')</span></label><input id="bmPhone" name="phone" type="tel" maxlength="30" value="' + esc(BM.phone) + '" placeholder="010-0000-0000"></div>' +
+      '<label class="ag-ck bm-agree"><input type="checkbox" id="bmAgree" name="privacy_agree"' + (BM.agree ? ' checked' : '') + '><span class="ag-tx"><b>' + esc(tl('[필수] 개인정보 수집·이용에 동의합니다')) + '</b><a href="/privacy.html" target="_blank" rel="noopener">' + esc(tl('개인정보처리방침 보기 →')) + '</a></span></label>' +
+      '<p class="bm-err" id="bmErr" role="alert"></p>' +
+      '<button type="submit" class="cx-btn bm-sub" id="bmSubmit">' + (BM.busy ? '⏳ ' + esc(tl('접수 중…')) : '🤝 ' + esc(tl('매칭 요청 보내기'))) + '</button>' +
+      '<p class="bm-foot">' + esc(tl('접수는')) + ' <b>' + esc(cfg.corp_code) + '</b> ' + esc(tl('코드로 멤버스 올인원에 등록되며, 담당자가 확인 후 후보 리스트와 미팅 가능 일정을 회신합니다.')) + '</p>' +
+      '</form>';
+  }
+  function bmRecapOf(d) {
+    if (!d) return [];
+    var out = [];
+    if (d.region) out.push(tl(d.region));
+    if (d.industry) out.push(tl(d.industry));
+    if (d.goal) out.push(tl(d.goal));
+    if (d.timing) out.push(d.timing);
+    if (d.langs && d.langs.length) out.push(d.langs.map(function (l) { return tl(l); }).join(' · '));
+    return out;
+  }
+  function bmDoneHTML() {
+    var cfg = CORP.cfg; if (!cfg) return '';
+    var d = BM.done || {};
+    return '<div class="bm-done" id="bmDone" role="status">' +
+      '<div class="bm-done-badge">✅ ' + esc(tl('접수 완료')) + '</div>' +
+      '<h4>' + esc(tl('해외 바이어 · 파트너 찾기 요청이 접수되었습니다')) + '</h4>' +
+      '<p class="ref">' + esc(tl('접수번호')) + ' <b>' + esc(d.ref || '') + '</b> · ' + esc(tl('기업코드')) + ' <code>' + esc(cfg.corp_code) + '</code></p>' +
+      '<div class="bm-recap">' + bmRecapOf(d).map(function (x) { return '<span>' + esc(x) + '</span>'; }).join('') + '</div>' +
+      '<p>' + esc(tl('담당자가 확인 후 후보 리스트와 미팅 가능 일정을 회신드립니다. 영업시간 30분 안에 연락드립니다.')) + '</p>' +
+      '<div class="bm-done-acts">' +
+        '<a href="tel:+827075475947">📞 070-7547-5947</a>' +
+        '<a href="https://pf.kakao.com/_Uxjjen" target="_blank" rel="noopener">💬 ' + esc(tl('카카오톡 채널')) + '</a>' +
+        '<button type="button" data-bm-reset>' + esc(tl('새 매칭 요청 작성')) + '</button>' +
+      '</div></div>';
+  }
+  function bmFailHTML() {
+    var f = BM.fail || {};
+    return '<div class="bm-fail" id="bmFail" role="alert">' +
+      '<b>⚠️ ' + esc(tl('접수 연결이 잠시 지연되고 있어요')) + ' · ' + esc(tl('서버에 저장되지 않았습니다')) + '</b>' +
+      '<p>' + esc(tl('적은 내용은 이 브라우저에만 임시 보관했습니다. 아래 메일 보내기를 누르면 같은 내용이 메일로 열립니다.')) + ' (<b>memberstourair@gmail.com</b>)</p>' +
+      '<div class="bm-fail-acts">' +
+        '<a id="bmMailto" href="' + esc(f.mailto || 'mailto:memberstourair@gmail.com') + '">✉️ ' + esc(tl('메일로 보내기')) + '</a>' +
+        '<button type="button" data-bm-copy="1">📋 ' + esc(tl('요청 내용 복사')) + '</button>' +
+        '<button type="button" data-bm-retry="1">↻ ' + esc(tl('다시 시도')) + '</button>' +
+        '<a href="tel:+827075475947">📞 070-7547-5947</a>' +
+      '</div>' +
+      '<p style="margin-top:8px">' + esc(tl('잠시 후 다시 접수하거나 위 메일·전화로 보내 주세요.')) + '</p>' +
+      '</div>';
+  }
+  function bmHostHTML() {
+    if (BM.done) return bmDoneHTML();
+    return (BM.fail ? bmFailHTML() : '') + bmFormHTML();
+  }
+  function bmBandHTML() {
+    var items = [
+      { ic: '🗣️', t: '15개 국어 QR 동시 통역방', d: '미팅·세미나 현장에서 QR로 즉시 연결하는 실시간 통역', act: 'interp' },
+      { ic: '🛂', t: '비자·전자입국 대행', d: 'K-ETA · ESTA · 중국·일본·동남아·유럽 비자', go: '#cxVisa' },
+      { ic: '✈️', t: '해외 출발 항공권 (Global Fare)', d: '해외 지사·현장 근무자의 출발 도시 기준 항공 견적', go: '#cxGlobalFare' },
+      { ic: '🏛️', t: 'COEX·KINTEX·BEXCO 박람회·MICE 연계', d: '전시·박람회 참관 · 부스 운영 · MICE 맞춤 RFP', go: '#corpSecMice' }
+    ];
+    var cards = items.map(function (x) {
+      var inner = '<span class="bm-cap-ic" aria-hidden="true">' + x.ic + '</span>' +
+        '<span class="bm-cap-tx"><b>' + esc(tl(x.t)) + '</b><small>' + esc(tl(x.d)) + '</small></span>' +
+        '<span class="bm-cap-go" aria-hidden="true">›</span>';
+      if (x.act) return '<button type="button" class="bm-cap" data-corp-act="' + esc(x.act) + '">' + inner + '</button>';
+      return '<button type="button" class="bm-cap" data-cx-go="' + esc(x.go) + '">' + inner + '</button>';
+    }).join('');
+    return '<div class="bm-band" aria-label="' + esc(tl('함께 연결되는 기업 역량')) + '">' +
+      '<div class="bm-band-h"><b>' + esc(tl('함께 연결되는 기업 역량')) + '</b><span>ONE-STOP CORPORATE</span></div>' +
+      '<div class="bm-band-grid">' + cards + '</div></div>';
+  }
+  function cxBuyerSectionHTML() {
+    var cfg = CORP.cfg; if (!cfg) return '';
+    return '<section class="cx-sec cx-buyer" id="corpSecBuyer" aria-labelledby="cxHBuyer">' +
+      '<div class="cx-sec-h"><span class="cx-sec-n" aria-hidden="true">06</span><div><h3 id="cxHBuyer">🤝 ' + esc(tl('해외 바이어 매칭 · 해외 파트너 찾기')) + '</h3>' +
+        '<p>' + esc(tl('원하는 국가·업종·목적을 적으면 현지 바이어·파트너 후보를 찾아 1:1 미팅과 통역·차량·호텔, 미팅 후속 리포트까지 연결합니다.')) + '</p></div></div>' +
+      '<div class="cx-sub-h">' + esc(tl('매칭 진행 5단계')) + ' <span class="bm-sample">' + esc(tl('샘플 진행 예시')) + '</span></div>' +
+      bmStepsHTML() +
+      '<p class="cx-note">' + esc(tl('※ 위 5단계는 샘플 진행 예시입니다. 실제 바이어·파트너의 실명과 연락처는 공개하지 않으며, 미팅이 확정된 뒤 담당자가 안전하게 안내합니다.')) + '</p>' +
+      '<div class="cx-card bm-card" id="cxBuyer">' +
+        '<div class="cx-card-h"><span class="cx-card-ic" aria-hidden="true">🤝</span><div><b>' + esc(tl('해외 바이어 · 파트너 찾기 요청')) + '</b>' +
+          '<small>' + esc(tl('국가·업종·목적만 골라 주세요. 담당자가 후보 리스트와 미팅 일정을 회신드립니다.')) + '</small></div></div>' +
+        '<div id="bmHost">' + bmHostHTML() + '</div>' +
+      '</div>' +
+      bmBandHTML() +
+      '</section>';
+  }
+  function bmReadDom() {
+    var v = function (id) { var el = document.getElementById(id); return el ? String(el.value || '').trim() : ''; };
+    if (document.getElementById('bmIndustry')) BM.industry = v('bmIndustry');
+    if (document.getElementById('bmGoal')) BM.goal = v('bmGoal');
+    if (document.getElementById('bmTiming')) BM.timing = v('bmTiming');
+    if (document.getElementById('bmProfile')) BM.profile = v('bmProfile');
+    if (document.getElementById('bmNotes')) BM.notes = v('bmNotes');
+    if (document.getElementById('bmName')) BM.name = v('bmName');
+    if (document.getElementById('bmEmail')) BM.email = v('bmEmail');
+    if (document.getElementById('bmPhone')) BM.phone = v('bmPhone');
+    var agEl = document.getElementById('bmAgree'); if (agEl) BM.agree = !!agEl.checked;
+  }
+  function bmErr(msg) {
+    var e = document.getElementById('bmErr'); if (e) e.textContent = msg || '';
+    try { if (msg && typeof window.toast === 'function') window.toast(msg); } catch (x) { }
+  }
+  function bmCode() {
+    var d = new Date(), p = function (n) { return String(n).padStart(2, '0'); };
+    var s = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789', r = '';
+    for (var i = 0; i < 4; i++) r += s.charAt(Math.floor(Math.random() * s.length));
+    return 'BR-' + String(d.getFullYear()).slice(2) + p(d.getMonth() + 1) + p(d.getDate()) + '-' + r;
+  }
+  function bmRefreshHost() {
+    var host = document.getElementById('bmHost'); if (host) host.innerHTML = bmHostHTML();
+    try { if (window.MM_I18N && typeof MM_I18N.apply === 'function' && MM_I18N.lang() !== 'ko') setTimeout(function () { try { MM_I18N.apply(); } catch (e) { } }, 40); } catch (e0) { }
+  }
+  function bmScrollTo(sel) {
+    var el = document.querySelector(sel); if (!el) return;
+    try { el.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) { try { el.scrollIntoView(); } catch (e2) { } }
+  }
+  function bmSubmit() {
+    var cfg = CORP.cfg; if (!cfg || BM.busy) return;
+    bmReadDom();
+    bmErr('');
+    if (!BM.region) { bmErr(tl('대상 국가·지역을 선택해 주세요.')); return; }
+    if (!BM.industry) { bmErr(tl('업종을 선택해 주세요.')); return; }
+    if (!BM.goal) { bmErr(tl('목적을 선택해 주세요.')); return; }
+    if (!BM.name) { bmErr(tl('담당자명을 입력해 주세요.')); return; }
+    if (!BM.email && !BM.phone) { bmErr(tl('이메일 또는 연락처를 하나 이상 입력해 주세요.')); return; }
+    if (BM.email && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(BM.email)) { bmErr(tl('이메일 주소를 확인해 주세요.')); return; }
+    if (BM.phone && !/^[0-9+\-\s()]{8,20}$/.test(BM.phone)) { bmErr(tl('연락처 번호를 확인해 주세요.')); return; }
+    if (BM.profile && !/^https?:\/\/[^\s]+\.[^\s]+/i.test(BM.profile)) { bmErr(tl('회사 소개 링크는 http:// 또는 https:// 로 시작하는 주소를 적어 주세요.')); return; }
+    if (!BM.agree) { bmErr(tl('개인정보 수집·이용 동의를 확인해 주세요.')); var mag = document.getElementById('bmAgree'); if (mag) try { mag.focus(); } catch (e0) { } return; }
+    var ref = bmCode();
+    var crid = BM.crid || (BM.crid = (typeof window.MM_UUID === 'function' ? window.MM_UUID() : ('bm-' + Date.now() + '-' + Math.random().toString(16).slice(2, 10))));
+    var meta = {
+      inquiry_type: 'buyer_match', kind: 'buyer_match', corp_code: cfg.corp_code, company_name: cfg.company_name,
+      region: BM.region, industry: BM.industry, goal: BM.goal, timing: BM.timing,
+      langs: BM.langs.slice(), profile_url: BM.profile, notes: BM.notes,
+      requester: BM.name, email: BM.email, phone: BM.phone,
+      ref: ref, client_request_id: crid, source: 'corp_buyer_match', at: new Date().toISOString()
+    };
+    var lines = [];
+    lines.push('[해외 바이어 매칭 요청] ' + ref);
+    lines.push('회사: ' + cfg.company_name + ' (' + cfg.corp_code + ')');
+    lines.push('대상 국가·지역: ' + BM.region);
+    lines.push('업종: ' + BM.industry);
+    lines.push('목적: ' + BM.goal);
+    if (BM.timing) lines.push('희망 시기·행사: ' + BM.timing);
+    lines.push('필요 언어: ' + (BM.langs.length ? BM.langs.join(', ') : '협의'));
+    if (BM.profile) lines.push('회사 소개 링크: ' + BM.profile);
+    lines.push('담당자: ' + BM.name + (BM.email ? ' · 이메일: ' + BM.email : '') + (BM.phone ? ' · 연락처: ' + BM.phone : ''));
+    if (BM.notes) lines.push('간단 소개·요청 메모: ' + BM.notes.replace(/\n/g, ' '));
+    lines.push('[개인정보 수집·이용 동의] 예');
+    lines.push('[요청ID] ' + crid);
+    lines.push('[CORP_META] ' + JSON.stringify(meta));
+    lines.push('[기업: ' + cfg.corp_code + ' · ' + cfg.company_name + ']');
+    var message = lines.join('\n');
+    var mailSubject = '[해외 바이어 매칭 요청] ' + ref + ' · ' + cfg.company_name;
+    var mailto = 'mailto:memberstourair@gmail.com?subject=' + encodeURIComponent(mailSubject) + '&body=' + encodeURIComponent(message);
+    var payload = {
+      kind: 'buyer_match', name: BM.name, phone: BM.phone, email: BM.email, message: message,
+      lang: 'ko', status: 'new', site: 'mantoman', agent_code: cfg.corp_code, corp_meta: meta
+    };
+    function localSave(saved) {
+      try {
+        var arr = JSON.parse(sessionStorage.getItem('mm_bm_req_local_v1') || '[]');
+        arr.unshift({ ref: ref, saved: !!saved, payload: payload, at: new Date().toISOString() });
+        sessionStorage.setItem('mm_bm_req_local_v1', JSON.stringify(arr.slice(0, 10)));
+      } catch (e0) { }
+    }
+    function ok() {
+      BM.busy = false; BM.fail = null; BM.crid = '';
+      BM.done = { ref: ref, region: BM.region, industry: BM.industry, goal: BM.goal, langs: BM.langs.slice(), timing: BM.timing };
+      localSave(true);
+      bmRefreshHost();
+      try { if (typeof window.toast === 'function') window.toast('✅ ' + tl('접수 완료') + ' · ' + ref); } catch (e0) { }
+      setTimeout(function () { var dEl = document.getElementById('bmDone'); if (dEl) { try { dEl.scrollIntoView({ behavior: 'smooth', block: 'center' }); } catch (e2) { } } }, 60);
+    }
+    function fail(e) {
+      BM.busy = false;
+      BM.fail = { ref: ref, mailto: mailto, text: message };
+      localSave(false);
+      try { if (window.MM_LOG_ERROR) window.MM_LOG_ERROR('buyer_match_submit_fail', { message: (e && e.message) || 'inquiries.insert failed', client_request_id: crid, ref: ref, corp_code: cfg.corp_code }); } catch (eL) { }
+      bmRefreshHost();
+      setTimeout(function () { var fEl = document.getElementById('bmFail'); if (fEl) { try { fEl.scrollIntoView({ behavior: 'smooth', block: 'center' }); } catch (e2) { } } }, 60);
+    }
+    if (typeof window.sbFetch !== 'function' || typeof window.sbOn !== 'function' || !window.sbOn()) { fail(new Error('supabase not configured')); return; }
+    BM.busy = true;
+    var btn = document.getElementById('bmSubmit');
+    if (btn) { btn.disabled = true; btn.setAttribute('aria-busy', 'true'); btn.textContent = '⏳ ' + tl('접수 중…'); }
+    function send(body) {
+      return window.sbFetch('inquiries', { method: 'POST', body: body, headers: { 'Prefer': 'return=minimal' } });
+    }
+    send(payload).catch(function (e) {
+      var m = String((e && e.message) || e || '');
+      if (/corp_meta|PGRST204|column/i.test(m)) { var fb = JSON.parse(JSON.stringify(payload)); delete fb.corp_meta; return send(fb); }
+      throw e;
+    }).then(function () { ok(); }).catch(function (e) { fail(e); });
+  }
+  function bmBind() {
+    if (window.__MM_CORP_BM_BOUND__) return;
+    window.__MM_CORP_BM_BOUND__ = true;
+    function inBm(t) { return !!(t && t.closest && t.closest('#corpSecBuyer')); }
+    document.addEventListener('click', function (e) {
+      var t = e.target; if (!t || !t.closest || !inBm(t) || !CORP.cfg) return;
+      var b = t.closest('[data-bm-region],[data-bm-lang],[data-bm-reset],[data-bm-copy],[data-bm-retry]');
+      if (!b) return;
+      if (b.hasAttribute('data-bm-region')) { BM.region = b.getAttribute('data-bm-region') || ''; bmReadDom(); bmRefreshHost(); return; }
+      if (b.hasAttribute('data-bm-lang')) {
+        var lg = b.getAttribute('data-bm-lang') || '', i = BM.langs.indexOf(lg);
+        if (i >= 0) BM.langs.splice(i, 1); else if (lg) BM.langs.push(lg);
+        bmReadDom(); bmRefreshHost(); return;
+      }
+      if (b.hasAttribute('data-bm-reset')) { BM.done = null; BM.fail = null; BM.busy = false; bmRefreshHost(); bmScrollTo('#cxBuyer'); return; }
+      if (b.hasAttribute('data-bm-retry')) { BM.fail = null; bmRefreshHost(); setTimeout(bmSubmit, 30); return; }
+      if (b.hasAttribute('data-bm-copy')) {
+        var txt = (BM.fail && BM.fail.text) || '';
+        try {
+          if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(function () { try { window.toast('📋 ' + tl('요청 내용을 복사했습니다')); } catch (e0) { } });
+          else { try { window.toast('📋 ' + tl('길게 눌러 복사해 주세요')); } catch (e1) { } }
+        } catch (e2) { }
+        return;
+      }
+    });
+    document.addEventListener('input', function (e) {
+      var t = e.target; if (!t || !inBm(t) || !t.id) return;
+      if (t.id === 'bmTiming') BM.timing = t.value;
+      else if (t.id === 'bmProfile') BM.profile = t.value;
+      else if (t.id === 'bmNotes') BM.notes = t.value;
+      else if (t.id === 'bmName') BM.name = t.value;
+      else if (t.id === 'bmEmail') BM.email = t.value;
+      else if (t.id === 'bmPhone') BM.phone = t.value;
+    });
+    document.addEventListener('change', function (e) {
+      var t = e.target; if (!t || !inBm(t) || !t.id) return;
+      if (t.id === 'bmIndustry') BM.industry = t.value;
+      else if (t.id === 'bmGoal') BM.goal = t.value;
+      else if (t.id === 'bmAgree') BM.agree = !!t.checked;
+    });
+    document.addEventListener('submit', function (e) {
+      var f = e.target; if (f && f.id === 'bmForm') { e.preventDefault(); bmSubmit(); }
+    });
+  }
+
   /* ------------------------------------------------------------ boot */
   /* 언어가 바뀌면(mm-i18n → MM_I18N_RERENDER) 열려 있는 전용관 대시보드·MICE 시트를 그 언어로 다시 그립니다 */
   function hookI18nRerender() {
@@ -3448,6 +3853,7 @@
     applyCorp(cfg, { source: src });
     hookFetch();
     hookBookingFns();
+    try { bmBind(); } catch (eBm) { }
 
     /* 실DB(corp_clients_public)가 있으면 더 최신 설정으로 덮어씁니다 */
     dbLookupByCode(firstCode).then(function (row) {
@@ -3501,6 +3907,8 @@
     /* 2026-12-24 — 🏛️ M·I·C·E 4축 + 30초 맞춤 견적(RFP) + 파트너 포트폴리오 */
     mice: miceSheet, miceSheetHTML: miceSheetHTML, miceState: function () { return MICE; },
     /* 2026-12-26 — /corp/ 리디자인 검증용 */
-    sheetHTML2: corpSheetHTML, cxGoTab: cxGoTab
+    sheetHTML2: corpSheetHTML, cxGoTab: cxGoTab,
+    /* 2026-12-26 — 🤝 해외 바이어 매칭 · 해외 파트너 찾기 */
+    buyerState: function () { return BM; }, cxBuyerSectionHTML: cxBuyerSectionHTML
   };
 })();

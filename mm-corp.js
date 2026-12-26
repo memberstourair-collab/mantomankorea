@@ -824,6 +824,8 @@
     + '.corp-sheet.cx .cx-sub{margin:12px 0 0;font-size:15px;font-weight:600;line-height:1.6;letter-spacing:-.02em;color:#40536B;word-break:keep-all;max-width:46ch}'
     + '.corp-sheet.cx .cx-hxline{display:inline-flex;align-items:center;gap:6px;margin:12px 0 0;font-size:12.5px;font-weight:800;letter-spacing:-.01em;color:var(--cx-land)}'
     + '.corp-sheet.cx .cx-heart{display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;background:#FDECEC;color:var(--cx-heart);font-size:10px;line-height:1}'
+    + '.corp-sheet.cx .cx-hw{display:inline-flex;align-items:center;gap:.26em;white-space:nowrap;color:var(--cx-heart);font-weight:800;letter-spacing:-.01em;padding:0 0 .05em;border-bottom:1.5px solid rgba(214,40,40,.30)}'
+    + '.corp-sheet.cx .cx-hw .cx-hic{flex:none;width:.92em;height:.92em;fill:var(--cx-heart);margin-top:.06em}'
     + '.corp-sheet.cx .cx-proof{display:inline-flex;flex-wrap:wrap;align-items:center;gap:0;align-self:flex-start;list-style:none;margin:14px 0 0;padding:7px 6px;border-radius:999px;background:#fff;border:1px solid var(--cx-sky-line);box-shadow:0 10px 22px -20px rgba(30,90,168,.6)}'
     + '.corp-sheet.cx .cx-proof li{display:inline-flex;align-items:baseline;gap:3px;padding:0 11px;font-size:12px;font-weight:700;color:#40536B;white-space:nowrap;line-height:1.4}'
     + '.corp-sheet.cx .cx-proof li+li{border-left:1px solid var(--cx-sky-line)}'
@@ -1143,6 +1145,19 @@
   function cxProof(num, label) {
     return '<li><b>' + esc(num) + '</b> ' + esc(tl(label)) + '</li>';
   }
+  /* ❤️ 2026-12-26 — HX 슬로건 ‘중심 심장’ (홈 #hxSlogan 과 같은 문구 · 같은 ♥ 포인트)
+     문장을 앞 / ‘중심 심장’(브랜드 레드 + 하트 SVG) / 뒤 3조각으로 나눠 15개 국어 사전(mm-i18n-data.js)에서 읽는다 */
+  var CX_HEART_SVG = '<svg class="cx-hic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>';
+  function cxHxSub() {
+    var lg = langNow();
+    var tight = (lg === 'ja' || lg === 'zh' || lg === 'zh-TW');
+    var pre = esc(tl('AI가 귀찮은 일은 덜어 주고, 사람은 진짜 중요한 세계의'));
+    var word = esc(tl('중심 심장'));
+    var post = esc(tl('입니다.'));
+    var sp = tight ? '' : ' ';
+    var spPost = (lg === 'ko' || tight) ? '' : ' ';
+    return pre + sp + '<span class="cx-hw">' + CX_HEART_SVG + '<span>' + word + '</span></span>' + spPost + post;
+  }
   function cxQuick(ic, label, act, go) {
     var inner = '<span class="cx-q-ic" aria-hidden="true">' + ic + '</span>' +
       '<span class="cx-q-tx">' + esc(tl(label)) + '</span>' +
@@ -1228,8 +1243,8 @@
               '<span class="cx-cat" id="corpTypeBadge">' + ct.ic + ' ' + esc(tl(ct.label)) + '</span>' +
             '</div>' +
             '<h2 class="cx-headline">' + esc(tl('기업 출장·MICE·복지, 사람이 중심인 비즈니스 여행')) + '</h2>' +
-            '<p class="cx-sub">' + esc(tl('AI가 귀찮은 일은 덜어 주고, 사람은 진짜 중요한 세계의 중심 심장입니다.')) + '</p>' +
-            '<p class="cx-hxline"><span class="cx-heart" aria-hidden="true">♥</span><span>' + esc(tl('사람이 사람을 만든다 — HX')) + '</span></p>' +
+            '<p class="cx-sub">' + cxHxSub() + '</p>' +
+            '<p class="cx-hxline"><span class="cx-heart" aria-hidden="true">♥</span><span>' + esc(tl('사람이 사람을 만든다 — HX (Human Experience)')) + '</span></p>' +
             '<ul class="cx-proof">' + cxProof('209', '개 상품') + cxProof('710', '개 지역') + cxProof('15', '개 국어') + cxProof(tl('24시간'), 'SOS') + '</ul>' +
             '<div class="cx-hero-cta">' +
               '<button type="button" class="cx-cta" data-corp-act="quote">📋 ' + esc(tl('출장 견적 요청')) + '</button>' +

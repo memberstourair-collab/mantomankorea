@@ -6,7 +6,7 @@
   https://mantomankorea.com/rights.html
 */
 /* 맨투맨코리아 PWA 서비스워커 — 셸은 캐시, HTML은 네트워크 우선 */
-var CACHE = 'mantoman-v156';   /* 2026-12-26 v156 — 🧭 홈 테마관(#themeHall) 순서 재배치: SL 글로벌 타임즈 코리아 → 기업 전용관(스카이) → 글로벌 라이프관 → … → 성지순례·학단·교육(뒤) · #corpMobileEntry 배너 제거 · mm-i18n-data.js?v=20261226d */
+var CACHE = 'mantoman-v157';   /* 2026-12-26 v157 — ❤️ HX 슬로건 ‘중심 심장’ 반영 (홈 #hxSlogan · /corp/ 히어로): ‘AI가 귀찮은 일은 덜어 주고, 사람은 진짜 중요한 세계의 ♥ 중심 심장입니다.’ #D62828 + 하트 SVG · 12개 국어 조각 번역 · mm-i18n-data.js?v=20261226e · mm-corp.js?v=20261226c */
 var SHELL = [
   './', './index.html', './zh.html', './lock-gate.js', './manifest.json',
   './images/logo-mark.png', './images/mantoman-logo.png', './images/logo-mark-96.png',

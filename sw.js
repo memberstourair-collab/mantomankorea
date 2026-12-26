@@ -6,7 +6,7 @@
   https://mantomankorea.com/rights.html
 */
 /* 맨투맨코리아 PWA 서비스워커 — 셸은 캐시, HTML은 네트워크 우선 */
-var CACHE = 'mantoman-v155';   /* 2026-12-26 v155 — 🗞️ SL 글로벌 타임즈 코리아 12/26 기사 2편 (대한노인회 파크골프·2027 인천 / 2027 로타리 바르셀로나·라이온스 워싱턴 D.C.) · articles.js?v=20261226b · news.js?v=20261226b */
+var CACHE = 'mantoman-v156';   /* 2026-12-26 v156 — 🧭 홈 테마관(#themeHall) 순서 재배치: SL 글로벌 타임즈 코리아 → 기업 전용관(스카이) → 글로벌 라이프관 → … → 성지순례·학단·교육(뒤) · #corpMobileEntry 배너 제거 · mm-i18n-data.js?v=20261226d */
 var SHELL = [
   './', './index.html', './zh.html', './lock-gate.js', './manifest.json',
   './images/logo-mark.png', './images/mantoman-logo.png', './images/logo-mark-96.png',

@@ -1866,12 +1866,30 @@ body:has(#mmGate) #mbkFab{opacity:0!important;pointer-events:none!important}
 #themeHall .lvh-promo .lvh-promo-ic{background:#FFF3E0}
 #themeHall .mlv-bar .mlv-bar-ic{background:#EAF2FB}
 #themeHall .th-sangjo .th-ic{background:#F3EEFB}
-/* 2026-12-24 — 📰 SL 글로벌 매거진 칩: 푸른 하늘 × 골드 땅 */
+/* 2026-12-24 — 📰 SL 글로벌 타임즈 코리아 칩: 푸른 하늘 × 골드 땅 (2026-12-26 제호 개편) */
 #themeHall .th-news{border-color:#A9CFE8;background:linear-gradient(100deg,#EEF7FD 0%,#fff 55%,#FCF4E1 100%)}
 #themeHall .th-news .th-ic{background:linear-gradient(135deg,#DDF1FD,#FAEED2)}
 #themeHall .th-news .th-tx b{color:#0B3B5B}
 #themeHall .th-news:hover{border-color:#C89B3C}
 #themeHall .th-news .th-tx b::first-letter{color:#0EA5E9}
+/* 2026-12-26 — 🗞️ SL 글로벌 타임즈 코리아: 세로 마스터 로고(엠블럼 부분)를 28px 원형 썸네일로 크롭 */
+#themeHall .th-news .th-ic{position:relative;overflow:hidden;background:#fff;box-shadow:inset 0 0 0 1px rgba(0,77,69,.12)}
+#themeHall .th-news .th-ic img{position:absolute;left:50%;top:-1px;width:48px;height:auto;max-width:none;display:block;transform:translateX(-50%);pointer-events:none}
+/* 2026-12-26 — 🏢 기업 전용관 칩: 타임즈 바로 옆 2순위 · 스카이 블루(#1E5AA8) 포인트 */
+#themeHall .mlv-bar.corp-bar{border-color:#B7CFF0;background:linear-gradient(100deg,#EEF4FD 0%,#fff 58%,#E8F1FF 100%)}
+#themeHall .mlv-bar.corp-bar .mlv-bar-ic{background:linear-gradient(135deg,#D8E7FB,#EAF2FD)}
+#themeHall .mlv-bar.corp-bar .mlv-bar-tx b{color:#123A72}
+#themeHall .mlv-bar.corp-bar:hover{border-color:#1E5AA8}
+/* 2026-12-26 — 폰(≤759px) 테마관: 1순위 타임즈 · 2순위 기업 전용관이 첫 화면에 다 들어오고 3순위 글로벌 라이프관이 살짝 보이도록 간격·여백만 살짝 조입니다 */
+@media (max-width:759px){
+  #themeHall{gap:5px}
+  #themeHall .theme-hall-hd{padding:0 8px;font-size:11.5px}
+  #themeHall .th-chip,#themeHall .mlv-bar,#themeHall .themebar-b,#themeHall .lvh-promo,#themeHall .mfn-bar{gap:6px;padding:0 9px 0 5px}
+  #themeHall .th-tx b,#themeHall .mlv-bar-tx b{font-size:12px}
+  #themeHall .th-news .th-tx b{font-size:11.5px}
+  #themeHall .th-news .th-ic,#themeHall .mlv-bar.corp-bar .mlv-bar-ic{width:25px;height:25px;flex-basis:25px}
+  #themeHall .th-news .th-ic img{width:43px}
+}
 
 /* ── ③ 플로팅 버튼 — 폰(≤619px)에서는 탭바 위 한 줄, 겹침 0 ────────── */
 @media (max-width:619px){
@@ -1888,28 +1906,6 @@ body:has(#mmGate) #mbkFab{opacity:0!important;pointer-events:none!important}
 /* 앱 설치 안내 띠 — 여행 폴더에서 분리해 히어로 아래로 */
 #appBarHost{padding-top:0;padding-bottom:0}
 html.gft-on #appBarHost,html.lvh-on #appBarHost,html.sj-on #appBarHost{display:none!important}
-</style>
-<style id="corp-mobile-entry-20261226">
-/* 2026-12-26 — 🏢 기업 전용관 모바일 첫 화면 진입 버튼 (390px · 스카이 블루 #1E5AA8)
-   테마관(.theme-hall) 가로 스크롤 안 14번째 칩이라 폰에서는 보이지 않던 「기업 전용관」을
-   히어로 HX 슬로건 바로 아래, 접힘 위에 별도 스카이 알약 카드로 노출합니다. 데스크톱(≥760px)에서는 숨김. */
-.corp-m-entry{display:none}
-@media (max-width:759px){
-  .corp-m-entry{display:flex;align-items:center;gap:10px;margin:10px 0 0;padding:10px 12px;border-radius:16px;
-    background:linear-gradient(120deg,#1E5AA8 0%,#17498A 100%);color:#fff;text-decoration:none;
-    border:1px solid rgba(255,255,255,.18);box-shadow:0 14px 26px -18px rgba(30,90,168,.85);
-    -webkit-tap-highlight-color:transparent;transition:transform .12s}
-  .corp-m-entry:active{transform:scale(.985)}
-  .corp-m-entry .cme-ic{flex:0 0 38px;width:38px;height:38px;border-radius:12px;display:grid;place-items:center;
-    font-size:19px;line-height:1;background:rgba(255,255,255,.16)}
-  .corp-m-entry .cme-tx{min-width:0;display:flex;flex-direction:column;gap:2px;line-height:1.2}
-  .corp-m-entry .cme-tx b{font-size:14.5px;font-weight:800;letter-spacing:-.02em;color:#fff;white-space:nowrap}
-  .corp-m-entry .cme-tx small{font-size:11px;font-weight:600;color:#DCE9FA;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-  .corp-m-entry .cme-go{flex:none;margin-left:auto;display:inline-flex;align-items:center;gap:3px;min-height:32px;
-    padding:0 11px;border-radius:999px;background:#fff;color:#1E5AA8;font-size:12px;font-weight:800;white-space:nowrap}
-  .corp-m-entry .cme-go i{font-style:normal;font-size:14px;line-height:1;font-weight:800}
-  html[dir="rtl"] .corp-m-entry .cme-go{margin-left:0;margin-right:auto}
-}
 </style>
 <style id="mm-pilgrimage-20261224">
 /* ==========================================================================
@@ -2066,83 +2062,82 @@ html[dir="rtl"] .ed-stops,html[dir="rtl"] .ed-bd h3{text-align:right}
         <section class="theme-sec" id="channels" aria-label="테마관">
           <div class="theme-hall" id="themeHall" role="group" aria-label="테마관">
             <span class="theme-hall-hd">테마관</span>
-            <!-- 📰 SL 글로벌 매거진 — 글로벌 여행 매거진(/news/) 바로가기 (2026-12-24) -->
-            <a class="th-chip th-news" href="/news/" aria-label="SL 글로벌 매거진 열기">
-              <span class="th-ic" aria-hidden="true">📰</span>
-              <span class="th-tx"><b>SL 글로벌 매거진</b></span>
+            <!-- 1순위 📰 SL 글로벌 타임즈 코리아 — 글로벌 여행 신문(/news/) 바로가기 (2026-12-26 제호 개편 · 세로 마스터 로고 썸네일) -->
+            <a class="th-chip th-news" href="/news/" aria-label="SL 글로벌 타임즈 코리아 열기">
+              <span class="th-ic th-ic-logo" aria-hidden="true"><img src="/news/assets/sl-logo-vertical.png" alt="" width="48" height="42" loading="lazy" decoding="async"></span>
+              <span class="th-tx"><b>SL 글로벌 타임즈 코리아</b></span>
             </a>
-            <!-- 🕊️ 성지순례 — 기독교·가톨릭·불교 12개 대표 코스 테마관 (2026-12-24) -->
-            <a class="th-chip th-pg" href="#pilgrimage" aria-label="성지순례 — 기독교 · 가톨릭 · 불교 12개 대표 코스">
-              <span class="th-ic" aria-hidden="true">🕊️</span>
-              <span class="th-tx"><b>성지순례</b></span>
-            </a>
-            <!-- 🎓 학단·교육 — 국내 수학여행·해외 문화탐방·국제교류·이공계·진로 12개 대표 프로그램 테마관 (2026-12-24) -->
-            <a class="th-chip th-ed" href="#school" aria-label="학단·교육 — 국내 수학여행 · 해외 문화탐방 · 국제교류 · 이공계·진로 12개 대표 프로그램">
-              <span class="th-ic" aria-hidden="true">🎓</span>
-              <span class="th-tx"><b>학단·교육</b></span>
-            </a>
-          <!-- ⛳ 골프 · 🏌️ 파크골프 — 테마 채널 바 (2026-12-21 · mm-golf.js) -->
-          <div class="themebar" id="golfThemeBar" role="group" aria-label="테마 채널">
-            <span class="themebar-hd">테마 채널</span>
-            <button type="button" class="themebar-b golf" data-golf-open="golf" aria-label="⛳ 골프 채널 열기 — 국내 골프 · 해외 골프">
-              <span class="tb-ic" aria-hidden="true">⛳</span>
-              <span class="tb-tx"><b>골프</b><small>국내·해외 그린피 · 카트 · 캐디</small></span>
-              <span class="tb-go" aria-hidden="true">›</span>
-            </button>
-            <button type="button" class="themebar-b pg" data-golf-open="parkgolf" aria-label="🏌️ 파크골프 채널 열기 — 국내 파크골프 · 해외 파크골프">
-              <span class="tb-ic" aria-hidden="true">🏌️</span>
-              <span class="tb-tx"><b>파크골프</b><small>국내·해외 파크골프 · 동호회·시니어</small></span>
-              <span class="tb-go" aria-hidden="true">›</span>
-            </button>
-          </div>
-          <!-- 🏠 글로벌 라이프관 · Global Life Hub — 8대 폴더 아래 특별 전용관 배너 (2026-12-09) -->
-          <div class="lvh-promo-wrap" id="livingBarWrap">
-            <a class="lvh-promo" href="#living">
-              <span class="lvh-promo-ic" aria-hidden="true">🏠</span>
-              <span class="lvh-promo-tx">
-                <b>글로벌 라이프관</b>
-                <small>한국에 사는 외국인·다문화 가정을 위한 13가지 생활 서비스 · 주거·통신·교육·쇼핑·의료·뷰티·교통·면세·문화·일자리·창업·법률·세무·상조·장례·본국 송환</small>
-              </span>
-              <span class="lvh-promo-go">글로벌 라이프관 열기</span>
-            </a>
-          </div>
-          <!-- 📺 엠라이브 (M-Live) · 엠튜브 — 라이브쇼핑 영상 보고 바로 예약·장바구니 (2026-12-19) -->
-          <div class="mlv-bar-wrap" id="mliveBarWrap">
-            <a class="mlv-bar" href="#mlive" data-mlive-open aria-label="📺 엠라이브 (M-Live) · 엠튜브 쇼핑관 열기">
-              <span class="mlv-bar-ic" aria-hidden="true">📺</span>
-              <span class="mlv-bar-tx">
-                <b>엠라이브 (M-Live)</b>
-                <small>라이브쇼핑 영상 보고 그 자리에서 바로 예약 · 장바구니 담기</small>
-              </span>
-              <span class="mlv-bar-go">쇼핑관 열기</span>
-            </a>
-          </div>
-          <!-- 🏢 기업 전용관 (B2E) — 엠라이브처럼 하나의 폴더 카드로 (2026-12-21) · /corp/ 와 연결 -->
-          <div class="mlv-bar-wrap" id="corpBarWrap">
-            <a class="mlv-bar corp-bar" id="corpFolderBar" href="/corp/" aria-label="🏢 기업 전용관 — 출장 항공·호텔 · 기업 실시간 통역 · 비즈니스 골프 · 월말 정산 열기">
-              <span class="mlv-bar-ic" aria-hidden="true">🏢</span>
-              <span class="mlv-bar-tx">
-                <b>기업 전용관</b>
-                <small>출장 항공·호텔 · 기업 실시간 통역 · 비즈니스 골프 · 월말 정산</small>
-              </span>
-              <span class="mlv-bar-go">전용관 열기</span>
-            </a>
-          </div>
-          <!-- 📍 여긴 어디지? — 영상·사진 속 여행지 찾기 (2026-12-19) · mm-spot-finder.js -->
-          <div class="mlv-bar-wrap" id="spotBarWrap">
-            <button type="button" class="mlv-bar spf-bar" data-spot-open aria-label="여긴 어디지? — 영상·사진 올리면 여행지 바로 찾기">
-              <span class="mlv-bar-ic" aria-hidden="true">📍</span>
-              <span class="mlv-bar-tx">
-                <b>여긴 어디지?</b>
-                <small>영상·사진 올리면 여행지 바로 찾기</small>
-              </span>
-              <span class="mlv-bar-go">찾아보기</span>
-            </button>
-          </div>
+            <!-- 2순위 🏢 기업 전용관 (B2E) — 타임즈 바로 옆 · /corp/ 와 연결 (2026-12-26 우선순위 승격) -->
+            <div class="mlv-bar-wrap" id="corpBarWrap">
+              <a class="mlv-bar corp-bar" id="corpFolderBar" href="/corp/" aria-label="🏢 기업 전용관 — 출장 항공·호텔 · 기업 실시간 통역 · 비즈니스 골프 · 월말 정산 열기">
+                <span class="mlv-bar-ic" aria-hidden="true">🏢</span>
+                <span class="mlv-bar-tx">
+                  <b>기업 전용관</b>
+                  <small>출장 항공·호텔 · 기업 실시간 통역 · 비즈니스 골프 · 월말 정산</small>
+                </span>
+                <span class="mlv-bar-go">전용관 열기</span>
+              </a>
+            </div>
+            <!-- 3순위 🏠 글로벌 라이프관 · Global Life Hub — 8대 폴더 아래 특별 전용관 배너 (2026-12-09) -->
+            <div class="lvh-promo-wrap" id="livingBarWrap">
+              <a class="lvh-promo" href="#living">
+                <span class="lvh-promo-ic" aria-hidden="true">🏠</span>
+                <span class="lvh-promo-tx">
+                  <b>글로벌 라이프관</b>
+                  <small>한국에 사는 외국인·다문화 가정을 위한 13가지 생활 서비스 · 주거·통신·교육·쇼핑·의료·뷰티·교통·면세·문화·일자리·창업·법률·세무·상조·장례·본국 송환</small>
+                </span>
+                <span class="lvh-promo-go">글로벌 라이프관 열기</span>
+              </a>
+            </div>
+            <!-- ⛳ 골프 · 🏌️ 파크골프 — 테마 채널 바 (2026-12-21 · mm-golf.js) -->
+            <div class="themebar" id="golfThemeBar" role="group" aria-label="테마 채널">
+              <span class="themebar-hd">테마 채널</span>
+              <button type="button" class="themebar-b golf" data-golf-open="golf" aria-label="⛳ 골프 채널 열기 — 국내 골프 · 해외 골프">
+                <span class="tb-ic" aria-hidden="true">⛳</span>
+                <span class="tb-tx"><b>골프</b><small>국내·해외 그린피 · 카트 · 캐디</small></span>
+                <span class="tb-go" aria-hidden="true">›</span>
+              </button>
+              <button type="button" class="themebar-b pg" data-golf-open="parkgolf" aria-label="🏌️ 파크골프 채널 열기 — 국내 파크골프 · 해외 파크골프">
+                <span class="tb-ic" aria-hidden="true">🏌️</span>
+                <span class="tb-tx"><b>파크골프</b><small>국내·해외 파크골프 · 동호회·시니어</small></span>
+                <span class="tb-go" aria-hidden="true">›</span>
+              </button>
+            </div>
+            <!-- 📺 엠라이브 (M-Live) · 엠튜브 — 라이브쇼핑 영상 보고 바로 예약·장바구니 (2026-12-19) -->
+            <div class="mlv-bar-wrap" id="mliveBarWrap">
+              <a class="mlv-bar" href="#mlive" data-mlive-open aria-label="📺 엠라이브 (M-Live) · 엠튜브 쇼핑관 열기">
+                <span class="mlv-bar-ic" aria-hidden="true">📺</span>
+                <span class="mlv-bar-tx">
+                  <b>엠라이브 (M-Live)</b>
+                  <small>라이브쇼핑 영상 보고 그 자리에서 바로 예약 · 장바구니 담기</small>
+                </span>
+                <span class="mlv-bar-go">쇼핑관 열기</span>
+              </a>
+            </div>
+            <!-- 📍 여긴 어디지? — 영상·사진 속 여행지 찾기 (2026-12-19) · mm-spot-finder.js -->
+            <div class="mlv-bar-wrap" id="spotBarWrap">
+              <button type="button" class="mlv-bar spf-bar" data-spot-open aria-label="여긴 어디지? — 영상·사진 올리면 여행지 바로 찾기">
+                <span class="mlv-bar-ic" aria-hidden="true">📍</span>
+                <span class="mlv-bar-tx">
+                  <b>여긴 어디지?</b>
+                  <small>영상·사진 올리면 여행지 바로 찾기</small>
+                </span>
+                <span class="mlv-bar-go">찾아보기</span>
+              </button>
+            </div>
             <!-- 🕊️ 상조 · 라이프케어 — 상조관(#sangjo)으로 -->
             <a class="th-chip th-sangjo" href="#sangjo" aria-label="상조 · 라이프케어 열기">
               <span class="th-ic" aria-hidden="true">🕊️</span>
               <span class="th-tx"><b>상조 · 라이프케어</b></span>
+            </a>
+            <!-- 🕊️ 성지순례 · 🎓 학단·교육 — 우선순위 뒤쪽으로 (2026-12-26 순서 재배치) -->
+            <a class="th-chip th-pg" href="#pilgrimage" aria-label="성지순례 — 기독교 · 가톨릭 · 불교 12개 대표 코스">
+              <span class="th-ic" aria-hidden="true">🕊️</span>
+              <span class="th-tx"><b>성지순례</b></span>
+            </a>
+            <a class="th-chip th-ed" href="#school" aria-label="학단·교육 — 국내 수학여행 · 해외 문화탐방 · 국제교류 · 이공계·진로 12개 대표 프로그램">
+              <span class="th-ic" aria-hidden="true">🎓</span>
+              <span class="th-tx"><b>학단·교육</b></span>
             </a>
           </div>
         </section>
@@ -2163,15 +2158,6 @@ html[dir="rtl"] .ed-stops,html[dir="rtl"] .ed-bd h3{text-align:right}
         </div>
         <p class="hero-brand">사람이 사람을 만들고, 사람과 사람이 이어집니다. 그 만남이 모여 새로운 산업이 되는 곳.</p>
 
-        <!-- 2026-12-26 — 🏢 기업 전용관 (B2E) 모바일 첫 화면 진입 버튼 — 390px 에서 테마관 가로 스크롤 14번째 칩에 가려지던 문제 해결 -->
-        <a class="corp-m-entry" id="corpMobileEntry" href="/corp/" aria-label="기업 전용관">
-          <span class="cme-ic" aria-hidden="true">🏢</span>
-          <span class="cme-tx">
-            <b>기업 전용관</b>
-            <small>출장·MICE·복지·비자·법인카드</small>
-          </span>
-          <span class="cme-go">열기 <i aria-hidden="true">›</i></span>
-        </a>
 
         <div class="trust">
           <div><b>15개 국어</b> 응대</div>
@@ -12000,7 +11986,7 @@ faInit();
   });
 })();
 </script>
-<script src="mm-i18n-data.js?v=20261226c"></script>
+<script src="mm-i18n-data.js?v=20261226d"></script>
 <script src="mm-pass-i18n.js?v=20261216a"></script>
 <script src="brand-i18n.js?v=20261224a"></script>
 <script src="mm-i18n.js?v=20261218b" defer></script>

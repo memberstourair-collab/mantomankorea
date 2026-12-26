@@ -1,11 +1,12 @@
-# SL 글로벌 타임즈 코리아 · SL Global Times Korea (news/)
+# SL 휴먼타임즈 · SL Human Times (news/)
 
 `https://mantomankorea.com/news/` — 멤버스투어(MEMBERS Tour)가 발행·운영하는
 글로벌 여행 신문(SKY · LAND — 하늘과 땅을 잇는 글로벌 여행 신문)입니다.
 2026-12-24 리브랜딩: 푸른 하늘(Sky) × 골드 땅(Land) 팔레트 · SL 모노그램.
-2026-12-26 제호·마스터헤드 개편: **SL 글로벌 타임즈 코리아** — 가로 마스터 로고(`assets/sl-logo-horizontal.png`),
-세로 마스터(`assets/sl-logo-vertical.png`), 파비콘·앱 아이콘(`sl-favicon-64.png`, `sl-apple-touch-180.png`),
-OG 이미지(`sl-og-1200x630.png`) 적용. 딥틸 `#004D45` · 틸 `#019882` × 샴페인 골드 `#C9A227` 언론사 디자인.
+2026-12-27 제호 전면 리브랜딩: **SL 휴먼타임즈 (SL Human Times)** — 새 가로 마스터 로고(`assets/sl-logo-horizontal.png`),
+세로 마스터(`assets/sl-logo-vertical.png`), 파비콘·앱 아이콘(`sl-favicon-64.png`, `sl-apple-touch-180.png` — 엠블럼),
+OG 이미지(`sl-og-1200x630.png` — 1200×630 · 상하 딥틸 액센트 바) 적용. 딥틸 `#004D45` · 틸 `#019882` × 샴페인 골드 `#C9A227` 언론사 디자인.
+4개 국어 제호: KO `SL 휴먼타임즈` · EN `SL Human Times` · JA `SL ヒューマンタイムズ` · ZH `SL 人类时报`.
 이 폴더는 서브페이지로 배포되며, 원본 시안은
 `memberstour/king-language-apps` 의 `gh-pages` `news/` 였습니다.
 
@@ -22,7 +23,7 @@ OG 이미지(`sl-og-1200x630.png`) 적용. 딥틸 `#004D45` · 틸 `#019882` × 
 
 ## 메모
 - 기사 내용은 창간 준비호 샘플 콘텐츠이며, 사진은 자료사진입니다.
-- 기사 상세 배너의 `Korea Pass`/`World Pass`와 레일(우측) 배너(`맨투맨코리아 · SL 글로벌 타임즈 코리아`) 링크는 `https://mantomankorea.com/` 으로 연결됩니다.
+- 기사 상세 배너의 `Korea Pass`/`World Pass`와 레일(우측) 배너(`맨투맨코리아 · SL 휴먼타임즈`) 링크는 `https://mantomankorea.com/` 으로 연결됩니다.
 - 파트너 네트워크: 상단 파트너 배너·푸터 링크 — 행복한경영대학 공식 홈페이지(`https://www.happyceo.or.kr/`, 새 탭 · 4개 국어).
 - 기사 송고 데모는 브라우저 localStorage(`hlt.savedArticles.v1`)에만 저장됩니다. 서버 전송은 없습니다.
 - 다국어 전환은 UI와 기사 제목·요약·본문에 모두 적용되며, 편집국에서 송고한 기사는 한국어 원문으로 표시됩니다.

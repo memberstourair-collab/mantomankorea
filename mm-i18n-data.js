@@ -3072,10 +3072,10 @@ Object.assign(window.MM_I18N_DATA, {
 });
 
 
-/* 2026-12-24 — 📰 SL 글로벌 매거진(SL Global Magazine · Sky × Land) 테마관 칩 + 매거진 메뉴 라벨 (15개 국어) [theme-news-20261224] */
+/* 2026-12-24 — 📰 SL 휴먼타임즈(SL Human Times · Sky × Land) 테마관 칩 + 매거진 메뉴 라벨 (15개 국어) [theme-news-20261224] */
 Object.assign(window.MM_I18N_DATA, {
-  "SL 글로벌 매거진": {"ko": "SL 글로벌 매거진", "en": "SL Global Magazine", "zh": "SL 环球杂志", "zh-TW": "SL 環球雜誌", "ja": "SL グローバルマガジン", "ru": "SL Global Magazine", "es": "SL Global Magazine", "vi": "SL Global Magazine", "th": "SL Global Magazine", "id": "SL Global Magazine", "fr": "SL Global Magazine", "ar": "SL Global Magazine", "hi": "SL Global Magazine", "el": "SL Global Magazine", "he": "SL Global Magazine"},
-  "SL 글로벌 매거진 열기": {"ko": "SL 글로벌 매거진 열기", "en": "Open SL Global Magazine", "zh": "打开 SL 环球杂志", "zh-TW": "開啟 SL 環球雜誌", "ja": "SL グローバルマガジンを開く", "ru": "Открыть SL Global Magazine", "es": "Abrir SL Global Magazine", "vi": "Mở SL Global Magazine", "th": "เปิด SL Global Magazine", "id": "Buka SL Global Magazine", "fr": "Ouvrir SL Global Magazine", "ar": "افتح SL Global Magazine", "hi": "SL Global Magazine खोलें", "el": "Άνοιγμα SL Global Magazine", "he": "פתיחת SL Global Magazine"},
+  "SL 휴먼타임즈": {"ko": "SL 휴먼타임즈", "en": "SL Human Times", "zh": "SL 人类时报", "zh-TW": "SL 人類時報", "ja": "SL ヒューマンタイムズ", "ru": "SL Human Times", "es": "SL Human Times", "vi": "SL Human Times", "th": "SL Human Times", "id": "SL Human Times", "fr": "SL Human Times", "ar": "SL Human Times", "hi": "SL Human Times", "el": "SL Human Times", "he": "SL Human Times"},
+  "SL 휴먼타임즈 열기": {"ko": "SL 휴먼타임즈 열기", "en": "Open SL Human Times", "zh": "打开 SL 人类时报", "zh-TW": "開啟 SL 人類時報", "ja": "SL ヒューマンタイムズを開く", "ru": "Открыть SL Human Times", "es": "Abrir SL Human Times", "vi": "Mở SL Human Times", "th": "เปิด SL Human Times", "id": "Buka SL Human Times", "fr": "Ouvrir SL Human Times", "ar": "افتح SL Human Times", "hi": "SL Human Times खोलें", "el": "Άνοιγμα SL Human Times", "he": "פתיחת SL Human Times"},
   "SKY · LAND — 하늘과 땅을 잇는 글로벌 여행 매거진": {"ko": "SKY · LAND — 하늘과 땅을 잇는 글로벌 여행 매거진", "en": "Sky & Land — Connecting Sky and Land in Travel", "zh": "Sky · Land — 连接天空与大地的全球旅行杂志", "zh-TW": "Sky · Land — 連結天空與大地的全球旅行雜誌", "ja": "空と大地をつなぐグローバルトラベルマガジン", "ru": "Sky & Land — глобальный туристический журнал, соединяющий небо и землю", "es": "Sky & Land — revista global de viajes que conecta el cielo y la tierra", "vi": "Sky & Land — tạp chí du lịch toàn cầu kết nối trời và đất", "th": "Sky & Land — นิตยสารท่องเที่ยวระดับโลกที่เชื่อมฟ้ากับดิน", "id": "Sky & Land — majalah wisata global yang menghubungkan langit dan bumi", "fr": "Sky & Land — magazine mondial de voyage qui relie le ciel et la terre", "ar": "Sky & Land — مجلة سفر عالمية تربط السماء بالأرض", "hi": "Sky & Land — आकाश और धरती को जोड़ने वाली वैश्विक यात्रा पत्रिका", "el": "Sky & Land — παγκόσμιο ταξιδιωτικό περιοδικό που ενώνει ουρανό και γη", "he": "Sky & Land — מגזין טיולים עולמי המחבר שמיים וארץ"}
 });
 
@@ -4858,41 +4858,41 @@ Object.assign(window.MM_I18N_DATA, {"음성 입력": {"en": "Voice input", "zh":
 /* 🏢 2026-12-26 — /corp/ 오리지널 Sky·Heart·Land 리디자인 + 홈 모바일 기업 전용관 진입 버튼 EN 사전 */
 (function (D, add) { for (var k in add) { D[k] = D[k] || {}; for (var l in add[k]) if (!D[k][l]) D[k][l] = add[k][l]; } })(window.MM_I18N_DATA, {"기업 출장·MICE·복지, 사람이 중심인 비즈니스 여행": {"en": "Business travel, MICE & benefits — people-centred business travel"}, "AI가 귀찮은 일은 덜어 주고, 사람은 진짜 중요한 세계의 중심 심장입니다.": {"en": "AI handles the busywork, and people are the beating heart at the center of what truly matters.", "ja": "AIが面倒な作業を担い、人は本当に大切な世界の中心となる心臓です。", "zh": "AI分担繁琐的工作，人是真正重要世界的核心心脏。", "zh-TW": "AI分擔繁瑣的工作，人是真正重要世界的核心心臟。", "ru": "ИИ берёт на себя рутину, а люди — бьющееся сердце в центре того, что по-настоящему важно.", "es": "La IA se encarga del trabajo pesado y las personas son el corazón que late en el centro de lo que de verdad importa.", "vi": "AI xử lý việc lặt vặt, còn con người là trái tim đang đập ở trung tâm của những điều thực sự quan trọng.", "th": "AI จัดการงานที่น่าเบื่อ และคนคือ หัวใจที่เต้นอยู่ ณ ใจกลางของสิ่งที่สำคัญอย่างแท้จริง", "id": "AI menangani pekerjaan yang merepotkan, dan orang adalah jantung yang berdetak di pusat dari hal yang sungguh penting.", "fr": "L’IA s’occupe des corvées, et les personnes sont le cœur battant au centre de ce qui compte vraiment.", "ar": "يتولى الذكاء الاصطناعي المهام المزعجة، والبشر هم القلب النابض في مركز ما يهم حقًا.", "hi": "AI झंझट भरा काम संभालता है, और लोग हैं धड़कता दिल उस केंद्र में जो सचमुच मायने रखता है।"}, "사람이 사람을 만든다 — HX": {"en": "People make people — HX"}, "출장·비자": {"en": "Travel · Visa"}, "복지·바우처": {"en": "Benefits · Voucher"}, "라이프관": {"en": "Life Hub"}, "안전·SOS": {"en": "Safety · SOS"}, "바로 시작하기": {"en": "Get started"}, "기업 출장": {"en": "Business travel"}, "여행 바우처": {"en": "Travel voucher"}, "임직원 CSV": {"en": "Employee CSV"}, "출장·MICE·복지·비자·법인카드": {"en": "Business travel · MICE · visa · card"}});
 
-/* 2026-12-26 — 🧭 테마관 순서 재배치: 📰 SL 글로벌 타임즈 코리아(제호 개편) 라벨 + 테마관 칩 aria-label 한국어 누수 정리 (15개 국어) [themehall-order-20261226] */
+/* 2026-12-26 — 🧭 테마관 순서 재배치: 📰 SL 휴먼타임즈(제호 개편) 라벨 + 테마관 칩 aria-label 한국어 누수 정리 (15개 국어) [themehall-order-20261226] */
 Object.assign(window.MM_I18N_DATA, {
- "SL 글로벌 타임즈 코리아": {
-  "ko": "SL 글로벌 타임즈 코리아",
-  "en": "SL Global Times Korea",
-  "zh": "SL 全球时报 韩国",
-  "zh-TW": "SL 全球時報 韓國",
-  "ja": "SL グローバル・タイムズ・コリア",
-  "ru": "SL Global Times Korea",
-  "es": "SL Global Times Korea",
-  "vi": "SL Global Times Korea",
-  "th": "SL Global Times Korea",
-  "id": "SL Global Times Korea",
-  "fr": "SL Global Times Korea",
-  "ar": "SL Global Times Korea",
-  "hi": "SL Global Times Korea",
-  "el": "SL Global Times Korea",
-  "he": "SL Global Times Korea"
+ "SL 휴먼타임즈": {
+  "ko": "SL 휴먼타임즈",
+  "en": "SL Human Times",
+  "zh": "SL 人类时报",
+  "zh-TW": "SL 人類時報",
+  "ja": "SL ヒューマンタイムズ",
+  "ru": "SL Human Times",
+  "es": "SL Human Times",
+  "vi": "SL Human Times",
+  "th": "SL Human Times",
+  "id": "SL Human Times",
+  "fr": "SL Human Times",
+  "ar": "SL Human Times",
+  "hi": "SL Human Times",
+  "el": "SL Human Times",
+  "he": "SL Human Times"
  },
- "SL 글로벌 타임즈 코리아 열기": {
-  "ko": "SL 글로벌 타임즈 코리아 열기",
-  "en": "Open SL Global Times Korea",
-  "zh": "打开 SL 全球时报 韩国",
-  "zh-TW": "開啟 SL 全球時報 韓國",
-  "ja": "SL グローバル・タイムズ・コリアを開く",
-  "ru": "Open SL Global Times Korea",
-  "es": "Open SL Global Times Korea",
-  "vi": "Open SL Global Times Korea",
-  "th": "Open SL Global Times Korea",
-  "id": "Open SL Global Times Korea",
-  "fr": "Open SL Global Times Korea",
-  "ar": "Open SL Global Times Korea",
-  "hi": "Open SL Global Times Korea",
-  "el": "Open SL Global Times Korea",
-  "he": "Open SL Global Times Korea"
+ "SL 휴먼타임즈 열기": {
+  "ko": "SL 휴먼타임즈 열기",
+  "en": "Open SL Human Times",
+  "zh": "打开 SL 人类时报",
+  "zh-TW": "開啟 SL 人類時報",
+  "ja": "SL ヒューマンタイムズを開く",
+  "ru": "Open SL Human Times",
+  "es": "Open SL Human Times",
+  "vi": "Open SL Human Times",
+  "th": "Open SL Human Times",
+  "id": "Open SL Human Times",
+  "fr": "Open SL Human Times",
+  "ar": "Open SL Human Times",
+  "hi": "Open SL Human Times",
+  "el": "Open SL Human Times",
+  "he": "Open SL Human Times"
  },
  "학단·교육 — 국내 수학여행 · 해외 문화탐방 · 국제교류 · 이공계·진로 12개 대표 프로그램": {
   "ko": "학단·교육 — 국내 수학여행 · 해외 문화탐방 · 국제교류 · 이공계·진로 12개 대표 프로그램",

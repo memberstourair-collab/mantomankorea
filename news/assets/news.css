@@ -1,6 +1,7 @@
 /* =========================================================================
-   SL 글로벌 타임즈 코리아 · SL Global Times Korea (SKY × LAND) — executive newspaper
+   SL 휴먼타임즈 · SL Human Times (SKY × LAND) — executive newspaper
    2026-12-26 개편: 딥틸(#004D45) · 틸(#019882) × 샴페인 골드(#C9A227) 언론사 마스터헤드
+   2026-12-27 SL 휴먼타임즈(SL Human Times) 마스터 로고 개편
    ========================================================================= */
 :root{
   --paper:#f6f5f0;
@@ -123,7 +124,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .btn-submit:hover{background:linear-gradient(135deg,var(--teal-deep),var(--teal))}
 .btn-submit svg{width:14px;height:14px;fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 
-/* masthead — 순백 위 SL 글로벌 타임즈 코리아 가로 마스터 로고 */
+/* masthead — 순백 위 SL 휴먼타임즈 가로 마스터 로고 */
 .masthead{display:block;text-align:center;padding:20px 0 12px;transition:padding .2s}
 .mast-logo{display:block;width:auto;height:clamp(50px,6.4vw,84px);max-width:100%;margin:0 auto;transition:height .2s}
 .mast-title{margin:10px 0 0;font-family:var(--serif);font-weight:700;letter-spacing:.14em;line-height:1.2;

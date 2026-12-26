@@ -1,16 +1,17 @@
 /* =========================================================================
-   SL 글로벌 타임즈 코리아 · SL Global Times Korea (SKY × LAND) — app logic
+   SL 휴먼타임즈 · SL Human Times (SKY × LAND) — app logic
    2026-12-24 리브랜딩: 푸른 하늘(Sky) × 골드 땅(Land)
-   2026-12-26 제호·마스터헤드 개편: SL 글로벌 타임즈 코리아 (딥틸 #004D45 × 샴페인 골드 #C9A227)
+   2026-12-26 제호·마스터헤드 개편: 딥틸 #004D45 × 샴페인 골드 #C9A227
+   2026-12-27 제호 전면 리브랜딩: SL 휴먼타임즈 (SL Human Times) — 새 가로·세로 마스터 로고 적용
    ========================================================================= */
 (function () {
   'use strict';
 
   var BRAND = {
-    ko: { name: 'SL 글로벌 타임즈 코리아', alt: 'SL 글로벌 타임즈 코리아 — SL Global Times Korea' },
-    en: { name: 'SL Global Times Korea', alt: 'SL Global Times Korea' },
-    ja: { name: 'SL グローバル・タイムズ・コリア', alt: 'SL グローバル・タイムズ・コリア — SL Global Times Korea' },
-    zh: { name: 'SL 全球时报 韩国', alt: 'SL 全球时报 韩国 — SL Global Times Korea' }
+    ko: { name: 'SL 휴먼타임즈', alt: 'SL 휴먼타임즈 — SL Human Times' },
+    en: { name: 'SL Human Times', alt: 'SL Human Times' },
+    ja: { name: 'SL ヒューマンタイムズ', alt: 'SL ヒューマンタイムズ — SL Human Times' },
+    zh: { name: 'SL 人类时报', alt: 'SL 人类时报 — SL Human Times' }
   };
   var LOCALE = { ko: 'ko-KR', en: 'en-GB', ja: 'ja-JP', zh: 'zh-CN' };
 
@@ -38,10 +39,10 @@
     /* 2026-12-26 — 푸터 발행 정보·저작권·편집국 입력 예시 (EN/JA/ZH 한국어 누수 방지) */
     legalMasthead: { ko: '제호', en: 'Masthead', ja: '紙名', zh: '报头' },
     legalMastheadV: {
-      ko: 'SL 글로벌 타임즈 코리아 — 하늘과 땅을 잇는 글로벌 여행 신문 (SL Global Times Korea)',
-      en: 'SL Global Times Korea — Global travel newspaper',
-      ja: 'SL グローバル・タイムズ・コリア — 空と大地をつなぐグローバル旅行新聞',
-      zh: 'SL 全球时报 韩国 — 连接天空与大地的全球旅行报'
+      ko: 'SL 휴먼타임즈 — 하늘과 땅을 잇는 글로벌 여행 신문 (SL Human Times)',
+      en: 'SL Human Times — Global travel newspaper',
+      ja: 'SL ヒューマンタイムズ — 空と大地をつなぐグローバル旅行新聞',
+      zh: 'SL 人类时报 — 连接天空与大地的全球旅行报'
     },
     legalPublisher: { ko: '발행·운영', en: 'Publisher', ja: '発行・運営', zh: '发行·运营' },
     legalPublisherV: { ko: '멤버스투어 (MEMBERS Tour)', en: 'MEMBERS Tour', ja: 'MEMBERS Tour', zh: 'MEMBERS Tour' },
@@ -71,12 +72,12 @@
     closeArticleAria: { ko: '기사 닫기', en: 'Close story', ja: '記事を閉じる', zh: '关闭报道' },
     closeEditorAria: { ko: '편집국 닫기', en: 'Close the newsroom desk', ja: '編集局を閉じる', zh: '关闭编辑部' },
     closeAria: { ko: '닫기', en: 'Close', ja: '閉じる', zh: '关闭' },
-    footSub: { ko: 'SKY · LAND · SL Global Times Korea', en: 'SKY · LAND · SL Global Times Korea', ja: 'SKY · LAND · SL Global Times Korea', zh: 'SKY · LAND · SL Global Times Korea' },
+    footSub: { ko: 'SKY · LAND · SL Human Times', en: 'SKY · LAND · SL Human Times', ja: 'SKY · LAND · SL Human Times', zh: 'SKY · LAND · SL Human Times' },
     footCopy: {
-      ko: '© 2026 SL 글로벌 타임즈 코리아 · SL Global Times Korea · SKY · LAND. Published by MEMBERS Tour. All rights reserved.',
-      en: '© 2026 SL Global Times Korea · SKY · LAND. Published by MEMBERS Tour. All rights reserved.',
-      ja: '© 2026 SL グローバル・タイムズ・コリア · SL Global Times Korea · SKY · LAND. Published by MEMBERS Tour. All rights reserved.',
-      zh: '© 2026 SL 全球时报 韩国 · SL Global Times Korea · SKY · LAND. Published by MEMBERS Tour. All rights reserved.'
+      ko: '© 2026 SL 휴먼타임즈 · SL Human Times · SKY · LAND. Published by MEMBERS Tour. All rights reserved.',
+      en: '© 2026 SL Human Times · SKY · LAND. Published by MEMBERS Tour. All rights reserved.',
+      ja: '© 2026 SL ヒューマンタイムズ · SL Human Times · SKY · LAND. Published by MEMBERS Tour. All rights reserved.',
+      zh: '© 2026 SL 人类时报 · SL Human Times · SKY · LAND. Published by MEMBERS Tour. All rights reserved.'
     },
     edPhHeadline: { ko: '예: 은평 골목의 40년 철물점', en: 'e.g. A 40-year hardware shop in an Eunpyeong alley', ja: '例：恩平（ウンピョン）の路地の40年の金物屋', zh: '例如：恩平小巷里经营40年的五金店' },
     edPhAuthor: { ko: '예: 이승우', en: 'e.g. Lee Seung-woo', ja: '例：イ・スンウ', zh: '例如：李承佑' },
@@ -97,7 +98,7 @@
     leadLabel: { ko: '주요 기사', en: 'Top stories', ja: '主要記事', zh: '头条' },
     railRank: { ko: '많이 읽은 기사', en: 'Most read', ja: 'よく読まれた記事', zh: '最多阅读' },
     railRegion: { ko: '지역 특집', en: 'By place', ja: '地域特集', zh: '地方特辑' },
-    railPassKicker: { ko: '맨투맨코리아 · SL 글로벌 타임즈 코리아', en: 'MAN TO MAN Korea · SL Global Times Korea', ja: 'MAN TO MANコリア · SL グローバル・タイムズ・コリア', zh: 'MAN TO MAN 韩国 · SL 全球时报 韩国' },
+    railPassKicker: { ko: '맨투맨코리아 · SL 휴먼타임즈', en: 'MAN TO MAN Korea · SL Human Times', ja: 'MAN TO MANコリア · SL ヒューマンタイムズ', zh: 'MAN TO MAN 韩国 · SL 人类时报' },
     railPassTitle: { ko: '이 지역 여행, 한 번에 예약', en: 'Book the places you just read about', ja: 'この地域の旅をまとめて予約', zh: '把刚读到的旅行一次订好' },
     railPassDesc: { ko: '기사 속 골목과 시장을 일정으로 옮겨 드립니다.', en: 'We turn the alleys and markets in these stories into an itinerary.', ja: '記事の路地と市場を日程に組み替えます。', zh: '把文中的小巷与市集排成行程。' },
     railPassGo: { ko: '여행 상품 보기 →', en: 'See trips →', ja: '旅行商品を見る →', zh: '查看行程 →' },
@@ -112,10 +113,10 @@
     emptyTitle: { ko: '조건에 맞는 기사가 없습니다.', en: 'No stories match this filter.', ja: '条件に合う記事がありません。', zh: '没有符合条件的报道。' },
     emptyReset: { ko: '전체 기사 보기', en: 'Show all stories', ja: 'すべての記事を見る', zh: '查看全部报道' },
     footLaw: {
-      ko: 'SL 글로벌 타임즈 코리아(SL Global Times Korea)는 멤버스투어(MEMBERS Tour)가 발행·운영하는 글로벌 여행 신문입니다. 푸른 하늘(Sky)과 골드 땅(Land)을 잇는 시선으로 취재와 제보로 만든 기사를 싣고, 창간 준비호에는 지역을 소개하는 샘플 콘텐츠와 자료사진이 함께 들어 있습니다.',
-      en: 'SL Global Times Korea is a global travel newspaper published and run by MEMBERS Tour, connecting Sky and Land. It runs stories made from reporting and reader tips; this launch edition also carries sample features and reference photographs.',
-      ja: 'SL グローバル・タイムズ・コリアは、空と大地をつなぐ視点でメンバースツアー（MEMBERS Tour）が発行・運営するグローバル旅行新聞です。取材と情報提供から作った記事を掲載し、創刊準備号には地域紹介のサンプルと資料写真も含まれます。',
-      zh: 'SL 全球时报 韩国是由 MEMBERS Tour（成员旅行社）发行运营的全球旅行报，连接天空与大地。刊登取材与读者提供的报道，创刊准备号还包含地区介绍的样例内容与资料照片。'
+      ko: 'SL 휴먼타임즈(SL Human Times)는 멤버스투어(MEMBERS Tour)가 발행·운영하는 글로벌 여행 신문입니다. 푸른 하늘(Sky)과 골드 땅(Land)을 잇는 시선으로 취재와 제보로 만든 기사를 싣고, 창간 준비호에는 지역을 소개하는 샘플 콘텐츠와 자료사진이 함께 들어 있습니다.',
+      en: 'SL Human Times is a global travel newspaper published and run by MEMBERS Tour, connecting Sky and Land. It runs stories made from reporting and reader tips; this launch edition also carries sample features and reference photographs.',
+      ja: 'SL ヒューマンタイムズは、空と大地をつなぐ視点でメンバースツアー（MEMBERS Tour）が発行・運営するグローバル旅行新聞です。取材と情報提供から作った記事を掲載し、創刊準備号には地域紹介のサンプルと資料写真も含まれます。',
+      zh: 'SL 人类时报是由 MEMBERS Tour（成员旅行社）发行运营的全球旅行报，连接天空与大地。刊登取材与读者提供的报道，创刊准备号还包含地区介绍的样例内容与资料照片。'
     },
     footYouth: { ko: '청소년보호정책', en: 'Youth protection policy', ja: '青少年保護方針', zh: '青少年保护政策' },
     footEthics: { ko: '기사 윤리·정정 보도', en: 'Ethics & corrections', ja: '記事倫理・訂正方針', zh: '报道伦理·更正' },
@@ -178,19 +179,19 @@
     youth: {
       title: { ko: '청소년보호정책', en: 'Youth protection policy', ja: '青少年保護方針', zh: '青少年保护政策' },
       body: {
-        ko: ['SL 글로벌 타임즈 코리아는 청소년이 유해한 정보에 노출되지 않도록 다음과 같이 운영합니다.', '청소년 유해 매체물은 게재하지 않으며, 제보·송고된 기사도 게재 전 같은 기준으로 확인합니다.', '청소년보호책임자는 이승우이며, 관련 신고는 편집국 메일로 접수합니다.'],
-        en: ['SL Global Times Korea operates so that young readers are not exposed to harmful material.', 'We publish no material harmful to youth, and stories submitted through the desk are checked against the same standard before publication.', 'The youth protection officer is Lee Seung-woo; reports go to the newsroom mailbox.'],
-        ja: ['SL グローバル・タイムズ・コリアは青少年が有害情報に触れないよう運営します。', '青少年に有害な資料は掲載せず、投稿記事も掲載前に同じ基準で確認します。', '青少年保護責任者はイ・スンウで、通報は編集局のメールで受け付けます。'],
-        zh: ['SL 全球时报 韩国确保青少年不接触有害信息。', '不刊载对青少年有害的内容，投稿也会按同一标准在刊发前审核。', '青少年保护负责人为李承佑，举报请发送至编辑部邮箱。']
+        ko: ['SL 휴먼타임즈는 청소년이 유해한 정보에 노출되지 않도록 다음과 같이 운영합니다.', '청소년 유해 매체물은 게재하지 않으며, 제보·송고된 기사도 게재 전 같은 기준으로 확인합니다.', '청소년보호책임자는 이승우이며, 관련 신고는 편집국 메일로 접수합니다.'],
+        en: ['SL Human Times operates so that young readers are not exposed to harmful material.', 'We publish no material harmful to youth, and stories submitted through the desk are checked against the same standard before publication.', 'The youth protection officer is Lee Seung-woo; reports go to the newsroom mailbox.'],
+        ja: ['SL ヒューマンタイムズは青少年が有害情報に触れないよう運営します。', '青少年に有害な資料は掲載せず、投稿記事も掲載前に同じ基準で確認します。', '青少年保護責任者はイ・スンウで、通報は編集局のメールで受け付けます。'],
+        zh: ['SL 人类时报确保青少年不接触有害信息。', '不刊载对青少年有害的内容，投稿也会按同一标准在刊发前审核。', '青少年保护负责人为李承佑，举报请发送至编辑部邮箱。']
       }
     },
     ethics: {
       title: { ko: '기사 윤리·정정 보도', en: 'Ethics & corrections', ja: '記事倫理・訂正方針', zh: '报道伦理·更正' },
       body: {
-        ko: ['SL 글로벌 타임즈 코리아는 취재원 보호와 사실 확인을 우선합니다.', '오보가 확인되면 해당 기사에 정정 사실과 시각을 명시하고, 같은 내용을 다시 게재하지 않습니다.', '정정 요청은 편집국 메일로 보내 주시면 접수 순서대로 확인합니다.'],
-        en: ['SL Global Times Korea puts source protection and verification first.', 'When an error is confirmed, the correction and its time are marked on the story, and the same error is not repeated.', 'Correction requests go to the newsroom mailbox and are checked in order of receipt.'],
-        ja: ['SL グローバル・タイムズ・コリアは取材源の保護と事実確認を優先します。', '誤報が確認された場合、該当記事に訂正内容と時刻を明記し、同じ内容を再掲しません。', '訂正の要請は編集局のメールで受け付け、順次確認します。'],
-        zh: ['SL 全球时报 韩国以保护消息来源和核实事实为先。', '确认误报后，将在该报道中注明更正内容与时间，并不再重复同一错误。', '更正请求请发送至编辑部邮箱，按收到顺序核实。']
+        ko: ['SL 휴먼타임즈는 취재원 보호와 사실 확인을 우선합니다.', '오보가 확인되면 해당 기사에 정정 사실과 시각을 명시하고, 같은 내용을 다시 게재하지 않습니다.', '정정 요청은 편집국 메일로 보내 주시면 접수 순서대로 확인합니다.'],
+        en: ['SL Human Times puts source protection and verification first.', 'When an error is confirmed, the correction and its time are marked on the story, and the same error is not repeated.', 'Correction requests go to the newsroom mailbox and are checked in order of receipt.'],
+        ja: ['SL ヒューマンタイムズは取材源の保護と事実確認を優先します。', '誤報が確認された場合、該当記事に訂正内容と時刻を明記し、同じ内容を再掲しません。', '訂正の要請は編集局のメールで受け付け、順次確認します。'],
+        zh: ['SL 人类时报以保护消息来源和核实事实为先。', '确认误报后，将在该报道中注明更正内容与时间，并不再重复同一错误。', '更正请求请发送至编辑部邮箱，按收到顺序核实。']
       }
     },
     privacy: {
@@ -295,12 +296,12 @@
     state.lang = lang;
     try { localStorage.setItem(LANG_KEY, lang); } catch (e) { /* ignore */ }
     document.documentElement.lang = lang === 'zh' ? 'zh-Hans' : lang;
-    /* 2026-12-26 — 제호(SL 글로벌 타임즈 코리아) 마스터 로고 + 발행일 */
+    /* 2026-12-27 — 제호(SL 휴먼타임즈) 마스터 로고 + 발행일 */
     var TITLES = {
-      ko: 'SL 글로벌 타임즈 코리아 · SL Global Times Korea',
-      en: 'SL Global Times Korea · Global travel newspaper',
-      ja: 'SL グローバル・タイムズ・コリア · グローバル旅行新聞',
-      zh: 'SL 全球时报 韩国 · 全球旅行报'
+      ko: 'SL 휴먼타임즈 · SL Human Times',
+      en: 'SL Human Times · Global travel newspaper',
+      ja: 'SL ヒューマンタイムズ · グローバル旅行新聞',
+      zh: 'SL 人类时报 · 全球旅行报'
     };
     document.title = TITLES[lang] || TITLES.ko;
 
@@ -730,8 +731,8 @@
   }
 
   /* ---------------------------------------------------------------- events */
-  /* 2026-12-24 — 「← 뒤로」: 기사 상세에서는 매거진 홈으로(기사 시트 닫기),
-     매거진 홈에서는 맨투맨코리아에서 들어온 경우 history.back(), 아니면 맨투맨코리아 홈(/)으로 */
+  /* 2026-12-24 — 「← 뒤로」: 기사 상세에서는 뉴스 홈으로(기사 시트 닫기),
+     뉴스 홈에서는 맨투맨코리아에서 들어온 경우 history.back(), 아니면 맨투맨코리아 홈(/)으로 */
   function goBack() {
     var art = $('#articleSheet');
     if (art && !art.hidden) { closeSheet('article'); return; }

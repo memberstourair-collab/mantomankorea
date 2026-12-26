@@ -1868,13 +1868,13 @@ body:has(#mmGate) #mbkFab{opacity:0!important;pointer-events:none!important}
 #themeHall .lvh-promo .lvh-promo-ic{background:#FFF3E0}
 #themeHall .mlv-bar .mlv-bar-ic{background:#EAF2FB}
 #themeHall .th-sangjo .th-ic{background:#F3EEFB}
-/* 2026-12-24 — 📰 SL 글로벌 타임즈 코리아 칩: 푸른 하늘 × 골드 땅 (2026-12-26 제호 개편) */
+/* 2026-12-24 — 📰 SL 휴먼타임즈 칩: 푸른 하늘 × 골드 땅 (2026-12-27 제호 개편) */
 #themeHall .th-news{border-color:#A9CFE8;background:linear-gradient(100deg,#EEF7FD 0%,#fff 55%,#FCF4E1 100%)}
 #themeHall .th-news .th-ic{background:linear-gradient(135deg,#DDF1FD,#FAEED2)}
 #themeHall .th-news .th-tx b{color:#0B3B5B}
 #themeHall .th-news:hover{border-color:#C89B3C}
 #themeHall .th-news .th-tx b::first-letter{color:#0EA5E9}
-/* 2026-12-26 — 🗞️ SL 글로벌 타임즈 코리아: 세로 마스터 로고(엠블럼 부분)를 28px 원형 썸네일로 크롭 */
+/* 2026-12-27 — 🗞️ SL 휴먼타임즈: 세로 마스터 로고(엠블럼 부분)를 28px 원형 썸네일로 크롭 */
 #themeHall .th-news .th-ic{position:relative;overflow:hidden;background:#fff;box-shadow:inset 0 0 0 1px rgba(0,77,69,.12)}
 #themeHall .th-news .th-ic img{position:absolute;left:50%;top:-1px;width:48px;height:auto;max-width:none;display:block;transform:translateX(-50%);pointer-events:none}
 /* 2026-12-26 — 🏢 기업 전용관 칩: 타임즈 바로 옆 2순위 · 스카이 블루(#1E5AA8) 포인트 */
@@ -2060,14 +2060,14 @@ html[dir="rtl"] .ed-stops,html[dir="rtl"] .ed-bd h3{text-align:right}
       <div>
         <!-- 2026-12-12 · 첫 화면 상품 바로가기 : 국내 → 해외 → 항공 → 호텔 (renderChannels가 채움) -->
         <div class="qc" id="quickCats" role="group" aria-label="국내 · 해외 · 항공 · 호텔 바로 가기"></div>
-        <!-- 2026-12-24 · 테마관 한 줄 — 흩어져 있던 채널(SL 글로벌 매거진·골프·파크골프·M-Live·기업관·글로벌 라이프관·상조·여긴 어디지?·환율/주식)을 가로 스크롤 한 줄로 -->
+        <!-- 2026-12-24 · 테마관 한 줄 — 흩어져 있던 채널(SL 휴먼타임즈·골프·파크골프·M-Live·기업관·글로벌 라이프관·상조·여긴 어디지?·환율/주식)을 가로 스크롤 한 줄로 -->
         <section class="theme-sec" id="channels" aria-label="테마관">
           <div class="theme-hall" id="themeHall" role="group" aria-label="테마관">
             <span class="theme-hall-hd">테마관</span>
-            <!-- 1순위 📰 SL 글로벌 타임즈 코리아 — 글로벌 여행 신문(/news/) 바로가기 (2026-12-26 제호 개편 · 세로 마스터 로고 썸네일) -->
-            <a class="th-chip th-news" href="/news/" aria-label="SL 글로벌 타임즈 코리아 열기">
-              <span class="th-ic th-ic-logo" aria-hidden="true"><img src="/news/assets/sl-logo-vertical.png" alt="" width="48" height="42" loading="lazy" decoding="async"></span>
-              <span class="th-tx"><b>SL 글로벌 타임즈 코리아</b></span>
+            <!-- 1순위 📰 SL 휴먼타임즈 — 글로벌 여행 신문(/news/) 바로가기 (2026-12-27 제호 개편 · 세로 마스터 로고 썸네일) -->
+            <a class="th-chip th-news" href="/news/" aria-label="SL 휴먼타임즈 열기">
+              <span class="th-ic th-ic-logo" aria-hidden="true"><img src="/news/assets/sl-logo-vertical.png?v=20261227a" alt="" width="48" height="38" loading="lazy" decoding="async"></span>
+              <span class="th-tx"><b>SL 휴먼타임즈</b></span>
             </a>
             <!-- 2순위 🏢 기업 전용관 (B2E) — 타임즈 바로 옆 · /corp/ 와 연결 (2026-12-26 우선순위 승격) -->
             <div class="mlv-bar-wrap" id="corpBarWrap">
@@ -2629,7 +2629,7 @@ html[dir="rtl"] .pay-opt,html[dir="rtl"] .ag-ck{text-align:right}
       <h4>미디어 · 채널</h4>
       <a class="mmmn-i" href="#mlive" data-mmmn-go="#mlive"><span class="ic">📺</span><span class="tx"><b>엠라이브 (M-Live) · 엠튜브</b><small>라이브쇼핑 영상 · 바로 예약 · 장바구니</small></span><span class="go">›</span></a>
       <button type="button" class="mmmn-i" data-spot-open><span class="ic">📍</span><span class="tx"><b>여긴 어디지?</b><small>영상·사진 올리면 여행지 바로 찾기</small></span><span class="go">›</span></button>
-      <a class="mmmn-i" href="/news/" data-mmmn-go="/news/"><span class="ic">📰</span><span class="tx"><b>SL 글로벌 매거진</b><small>SKY · LAND — 하늘과 땅을 잇는 글로벌 여행 매거진</small></span><span class="go">›</span></a>
+      <a class="mmmn-i" href="/news/" data-mmmn-go="/news/"><span class="ic">📰</span><span class="tx"><b>SL 휴먼타임즈</b><small>SKY · LAND — 하늘과 땅을 잇는 글로벌 여행 매거진</small></span><span class="go">›</span></a>
     </div>
     <div class="mmmn-g">
       <h4>쇼핑 · 유통</h4>

@@ -6,7 +6,7 @@
   https://mantomankorea.com/rights.html
 */
 /* 맨투맨코리아 PWA 서비스워커 — 셸은 캐시, HTML은 네트워크 우선 */
-var CACHE = 'mantoman-v164';   /* 2026-12-27 v164 — 📲 상품 상세 5대 메신저 공유팩(카톡·위챗·라인·왓츠앱·텔레그램·링크 복사) + 1장 일정표 저장/인쇄 · share-pack.js?v=20261227a · 15개 국어 (v163 💍 /corp/ 07 임직원 허니문 유지) */
+var CACHE = 'mantoman-v165';   /* 2026-12-27 v165 — 💍 통합 허니문 채널(해외·국내·방한 9코스 · 상담 후 확정가) + 글로벌 라이프관 K-웨딩·스드메 · 예물·커플링 MEMBERS GOLD 연계 · 15개 국어 · honeymoon-products.js?v=20261227a · mm-i18n-data.js?v=20261227b (v164 공유팩 유지) */
 var SHELL = [
   './', './index.html', './zh.html', './lock-gate.js', './manifest.json',
   './images/logo-mark.png', './images/mantoman-logo.png', './images/logo-mark-96.png',

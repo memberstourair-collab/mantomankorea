@@ -2181,7 +2181,7 @@
   ];
   var TR = {
     open: false, tab: 'flight',
-    flBusy: false, flErr: '', flList: [], flSum: null, flUrl: '', flQ: null, flFrom: '', flTo: '', flDate: '', flRet: '', flAd: 1, flCab: '',
+    flBusy: false, flErr: '', flList: [], flSum: null, flQ: null, flFrom: '', flTo: '', flDate: '', flRet: '', flAd: 1, flCab: '',
     htBusy: false, htErr: '', htList: [], htSum: '', htQ: null, htNights: 1, htCity: 0, htIn: '', htOut: '', htAd: 1, htRooms: 1
   };
 
@@ -2335,6 +2335,7 @@
       }
       if (a === 'tab') { TR.tab = b.getAttribute('data-tab') === 'hotel' ? 'hotel' : 'flight'; paintTravel(); return; }
       if (a === 'fl-inq') { var f = TR.flList[Number(b.getAttribute('data-i')) || 0]; if (f) askFromFlight(f); return; }
+      if (a === 'fl-quote') { askFromQuery(); return; }
       if (a === 'ht-inq') { var h = TR.htList[Number(b.getAttribute('data-i')) || 0]; if (h) askFromHotel(h); return; }
     });
     sec.addEventListener('submit', function (e) {
@@ -2362,7 +2363,7 @@
     if (TR.flBusy) rows = '<p class="cft-empty">⏳ 구글 플라이트에서 실시간 최저가를 찾고 있습니다… (10~20초)</p>';
     else if (TR.flErr) rows = '<p class="cft-empty" style="color:#A6402F">' + esc(TR.flErr) + '</p>';
     else if (TR.flList && TR.flList.length) rows = TR.flList.map(function (f, i) { return flightItemHTML(f, i); }).join('') +
-      (TR.flUrl ? '<p class="cft-more"><a href="' + esc(TR.flUrl) + '" target="_blank" rel="noopener">구글 플라이트에서 전체 결과 보기 ↗</a></p>' : '');
+      '<p class="cft-more" style="margin-top:10px"><button type="button" class="cft-b" data-cft="fl-quote">📋 이 조건으로 기업 맞춤 견적 · RFP 요청</button> <span>전체 결과와 최저 운임은 담당자가 견적으로 안내합니다</span></p>';
     else if (TR.flSum) rows = '<p class="cft-empty">해당 날짜의 항공편을 찾지 못했습니다. 날짜를 바꿔 보거나 출장 에약·문의로 남겨 주세요.</p>';
     return '<form id="cftFlForm" class="cft-grid" autocomplete="off">' +
       '<label>출발 공항<input id="cftFlFrom" list="cftAps" value="' + esc(TR.flFrom || 'ICN') + '" placeholder="도시·공항 (예: 서울, ICN)"></label>' +
@@ -2421,7 +2422,6 @@
       '<small>' + esc(String(depT).slice(0, 5)) + ' → ' + esc(String(arrT).slice(0, 5)) + ' · ' + (stops ? stops + '회 경유' : '직항') + (durTxt ? ' · ' + durTxt : '') + ' · ' + esc(TR.flDate || '') + (TR.flRet ? ' ~ ' + esc(TR.flRet) : '') + ' · ' + esc(CABIN_KO[cab] || cab) + ' · ' + esc((TR.flQ && TR.flQ.from) || '') + '→' + esc((TR.flQ && TR.flQ.to) || '') + '</small>' +
       '<div class="cft-item-acts">' +
         '<button type="button" class="cft-b" data-cft="fl-inq" data-i="' + i + '">🧾 출장 예약 · 문의 접수</button>' +
-        (TR.flUrl ? '<a class="cft-a" href="' + esc(TR.flUrl) + '" target="_blank" rel="noopener">구글 플라이트에서 보기 ↗</a>' : '') +
       '</div></div>';
   }
   function hotelItemHTML(h, i) {
@@ -2471,7 +2471,7 @@
     if (from === to) { TR.flErr = '출발과 도착 공항이 같습니다.'; TR.flList = []; TR.flSum = null; paintTravel(); return; }
     if (ffrom) ffrom.value = from;
     if (fto) fto.value = to;
-    TR.flBusy = true; TR.flErr = ''; TR.flList = []; TR.flUrl = ''; TR.flSum = null;
+    TR.flBusy = true; TR.flErr = ''; TR.flList = []; TR.flSum = null;
     paintTravel();
     var q = ['departure_id=' + encodeURIComponent(from), 'arrival_id=' + encodeURIComponent(to), 'outbound_date=' + encodeURIComponent(date),
       'adults=' + ad, 'currency=KRW', 'hl=ko'];
@@ -2486,7 +2486,6 @@
         var seen = {}, out = [];
         rows.forEach(function (f) { var k = ((f.flight_numbers || []).join('/')) + '|' + (f.depart || ''); if (!seen[k]) { seen[k] = 1; out.push(f); } });
         TR.flList = out.slice(0, 10);
-        TR.flUrl = d.google_flights_url || '';
         TR.flSum = TR.flQ;
         paintTravel();
       })
@@ -2541,6 +2540,15 @@
       '노선: ' + (q.from || '') + ' → ' + (q.to || '') + (q.ret ? ' (왕복 ' + q.date + ' ~ ' + q.ret + ')' : ' (편도 ' + q.date + ')') + '\n' +
       '항공편: ' + (f.airline || '') + ' ' + (f.flight_numbers || []).join(' / ') + ' · ' + ((f.depart || '') + ' → ' + (f.arrive || '')) + '\n' +
       '운임: ' + (price > 0 ? won(price) + '원 (1인)' : '운임 확인') + ' · 좌석 ' + (CABIN_KO[cab] || cab) + ' · ' + (q.ad || 1) + '명';
+    quoteSheet({ mode: domestic ? 'in' : 'out', kind: '출장', msg: msg, dest: '' });
+  }
+  function askFromQuery() {
+    var q = TR.flQ || {}; var cab = q.cab || 'economy';
+    var msg = '[출장 항공 조회]\n' +
+      '노선: ' + (q.from || '') + ' → ' + (q.to || '') + (q.ret ? ' (왕복 ' + q.date + ' ~ ' + q.ret + ')' : ' (편도 ' + q.date + ')') + '\n' +
+      '조회 결과 ' + ((TR.flList || []).length) + '편 기준 · 좌석 ' + (CABIN_KO[cab] || cab) + ' · ' + (q.ad || 1) + '명\n' +
+      '요청: 전체 결과 기준 최저 운임 · 발권 가능 여부를 기업 맞춤 견적으로 안내 (RFP 상담)';
+    var domestic = cfKrCode(q.from) && cfKrCode(q.to);
     quoteSheet({ mode: domestic ? 'in' : 'out', kind: '출장', msg: msg, dest: '' });
   }
   function askFromHotel(h) {

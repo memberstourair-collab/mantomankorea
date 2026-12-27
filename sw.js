@@ -6,14 +6,14 @@
   https://mantomankorea.com/rights.html
 */
 /* 맨투맨코리아 PWA 서비스워커 — 셸은 캐시, HTML은 네트워크 우선 */
-var CACHE = 'mantoman-v163';   /* 2026-12-27 v163 — 💍 /corp/ 07 임직원 허니문 · 스드메(K-웨딩) 결혼 준비 복지 연계 · mm-corp.js?v=20261227a · mm-i18n-data.js?v=20261227a */
+var CACHE = 'mantoman-v164';   /* 2026-12-27 v164 — 📲 상품 상세 5대 메신저 공유팩(카톡·위챗·라인·왓츠앱·텔레그램·링크 복사) + 1장 일정표 저장/인쇄 · share-pack.js?v=20261227a · 15개 국어 (v163 💍 /corp/ 07 임직원 허니문 유지) */
 var SHELL = [
   './', './index.html', './zh.html', './lock-gate.js', './manifest.json',
   './images/logo-mark.png', './images/mantoman-logo.png', './images/logo-mark-96.png',
   './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png',
   './images/hero-seoul.webp', './images/outbound-kyushu.webp', './images/outbound-danang.webp', './images/dom-jeju-signature.webp',
   './pass.css', './pass.js', './mm-pass-data.js', './mm-pass-i18n.js',
-  './pp-tools.css', './pp-tools.js', './pp-tools-data.js',
+  './pp-tools.css', './pp-tools.js', './pp-tools-data.js', './share-pack.js?v=20261227a',
   './mta-taxonomy.js', './region-routing-v2.js', './grand-tours.js', './mm-cruise.js', './mm-detail-data.js', './mta-auth.js', './mta-reviews.js', './mta-notify.js', './mta-seller.js', './mm-whitelabel.js', './mm-corp.js', './mm-live.js', './mm-spot-finder.js', './mm-finance.js', './mm-golf-data.js', './mm-golf.js', './mm-search.css', './mm-search.js',
   './map.html', './map.css', './map.js', './map-data.js', './map-i18n.js', './map-parse.js',
   './confirm.html', './confirm.css?v=20261225a', './confirm.js?v=20261225a',

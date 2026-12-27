@@ -3011,6 +3011,8 @@ html.mm-sheet-open #mbkFab,html.mm-sheet-open .genie-fab,html.mm-sheet-open .pt-
 <script src="mm-golf-data.js?v=20261221a"></script>
 <script src="mm-detail-data.js?v=20261224d"></script>
 <script src="mm-detail.js?v=20261223d"></script>
+<!-- 📲 5대 메신저 공유팩 + 1장 일정표 저장/인쇄 (2026-12-27) · 두 사이트 공통 -->
+<script src="share-pack.js?v=20261227a"></script>
 <!-- ✨ Korea Pass · World Pass — 상단 대시보드 (2026-12-16) -->
 <script>window.PP_SITE = 'mm';</script>
 <script src="mm-pass-data.js?v=20261216a"></script>
@@ -5492,6 +5494,11 @@ function copyProduct(code) {
   fb();
 }
 function shareRow(p) {
+  /* 2026-12-27 — 5대 메신저 공유팩 + 1장 일정표 저장/인쇄 (share-pack.js · 15개 국어) */
+  if (window.SharePack && window.SharePack.bar) {
+    var spl = (window.MM_I18N && window.MM_I18N.lang) ? window.MM_I18N.lang() : lang;
+    return window.SharePack.bar(p, spl);
+  }
   if (isDomestic(p)) return '';
   return '<div class="cq-share">' +
     '<button class="btn btn-light btn-full" data-act="share" data-code="' + esc(p.code) + '">일행에게 일정 공유하기</button>' +

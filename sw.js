@@ -6,7 +6,7 @@
   https://mantomankorea.com/rights.html
 */
 /* 맨투맨코리아 PWA 서비스워커 — 셸은 캐시, HTML은 네트워크 우선 */
-var CACHE = 'mantoman-v173';   /* 2026-12-28 v173 — 🎨 테마관 3개 정리(타임즈 · 기업 · 글로벌) · 나머지 여행·콘텐츠 채널은 국내·해외 아래 「채널」 줄로 재배치 · 상조·환율·주식은 기업 전용관(/corp/)으로 이동/복귀(상조관 → 기업관) · 환율·주식 섹션 뒤로가기 · mm-corp.js?v=20261228a · mm-finance.js?v=20261228a · mm-i18n-data.js?v=20261228a */
+var CACHE = 'mantoman-v173';   /* 2026-12-28 v173 — 🎨 테마관 3개 정리(타임즈 · 기업 · 글로벌) · 나머지 여행·콘텐츠 채널은 국내·해외 아래 「채널」 줄로 재배치 · 상조·환율·주식은 기업 전용관(/corp/)으로 이동/복귀(상조관 → 기업관) · 환율·주식 섹션 뒤로가기 · 🎭 K-컬처 채널(#kculture) 추가 — 해외 패션쇼·문화 원정대 · 방한 K-패션·한복 체험 투어 · SL 휴먼타임즈 공식 취재·동행 · mm-corp.js?v=20261228a · mm-finance.js?v=20261228a · mm-i18n-data.js?v=20261228a */
 var SHELL = [
   './', './index.html', './zh.html', './lock-gate.js', './manifest.json',
   './images/logo-mark.png', './images/mantoman-logo.png', './images/logo-mark-96.png',

@@ -423,21 +423,21 @@ window.HLT_ARTICLES = [
    "zh": "当所有人都在谈论人工智能（AI）与AX（AI转型）时，ManToMan Korea选择了另一条路：不是AX，而是HX——Human Experience（人的体验）。“人与人互相成就 — HX（Human Experience）”：繁琐交给AI，让人专注于真正重要的人脉与真心。连接旅行者、当地合作伙伴、企业团体（B2E）以及海外生活服务的全球生活馆的“人文融合平台ManToMan”，就是我们的答案。"
   },
   "img": {
-   "src": "assets/img/haenyeo.jpg",
+   "src": "assets/img/gwangjang.jpg",
    "cap": {
-    "ko": "제주 바다에서 물질을 마치고 웃음으로 답하는 해녀들과 곁을 지킨 사람들. 기술이 돌려준 시간은 사람 곁에 서는 시간이다. (자료사진)",
-    "en": "Jeju haenyeo (women divers) share a laugh with visitors after a dive. The time technology gives back is time to stand beside another person. (File photo)",
-    "ja": "済州の海で潜りを終え、笑顔で応える海女とそばに寄り添う人々。技術が取り戻してくれた時間は、人のそばに立つ時間だ。（資料写真）",
-    "zh": "在济州海边结束潜水、以笑容回应的海女与陪伴在旁的人们。技术换回的时间，是站在他人身边的时间。（资料照片）"
+    "ko": "서울 광장시장. 손님과 상인이 얼굴을 맞대고 밥 한 끼를 권하는 자리 — 기술이 돌려준 시간은 결국 사람 곁에 서는 시간이다. (자료사진)",
+    "en": "Gwangjang Market in Seoul: vendors and visitors face to face over a meal — the time technology gives back is time to stand beside another person. (File photo)",
+    "ja": "ソウル・広蔵市場。客と商人が顔を合わせ、食事を勧め合う場——技術が取り戻してくれた時間は、結局は人のそばに立つ時間だ。（資料写真）",
+    "zh": "首尔广藏市场。客人与摊主面对面、相互推荐一顿饭的地方——技术换回的时间，终究是站在他人身边的时间。（资料照片）"
    }
   },
   "inline": {
-   "src": "assets/img/gwangjang.jpg",
+   "src": "assets/img/myeongdong.jpg",
    "cap": {
-    "ko": "서울 광장시장. 세계 각국의 국기가 걸린 지붕 아래에서 손님과 상인이 얼굴을 맞댄다. (자료사진)",
-    "en": "Gwangjang Market in Seoul: under a roof strung with flags from around the world, visitors and vendors meet face to face. (File photo)",
-    "ja": "ソウル・広蔵市場。世界各国の国旗が並ぶ屋根の下で、客と商人が顔を合わせる。（資料写真）",
-    "zh": "首尔广藏市场。在世界各国国旗悬挂的屋顶下，客人与摊主面对面交流。（资料照片）"
+    "ko": "서울 명동의 저녁 거리. 여행자와 상인이 오가며 말을 건네는 도시의 풍경. (자료사진)",
+    "en": "An evening street in Myeongdong, Seoul — travellers and shopkeepers passing by and striking up a conversation. (File photo)",
+    "ja": "ソウル・明洞の夕暮れの通り。旅行者と商人が行き交い言葉を交わす街の風景。（資料写真）",
+    "zh": "首尔明洞傍晚的街道。旅客与商家擦肩而过、彼此招呼的城市风景。（资料照片）"
    }
   },
   "body": {

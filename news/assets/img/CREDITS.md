@@ -70,6 +70,7 @@ SL 휴먼타임즈(SL Human Times) 프로토타입의 사진은 위키미디어 
 ## 2026-12-25 — HX 브랜드 칼럼 사진 재사용
 
 - 새 사진을 추가하지 않고 기존 사진을 재사용했습니다 — haenyeo.jpg(대표 사진) · gwangjang.jpg(본문 사진), 두 장 모두 위 표의 Wikimedia Commons 자유 라이선스 자료사진입니다.
+- 2026-12-28 — 기사 내용(HX·사람 중심 플랫폼)과 맞지 않던 대표 사진(haenyeo.jpg)을 교체: 대표 gwangjang.jpg(광장시장), 본문 myeongdong.jpg(명동 거리) — 두 장 모두 위 표의 Wikimedia Commons 자유 라이선스 자료사진 재사용.
 
 ## 2026-12-26 — SL 휴먼타임즈 12/26 기사 2편 신규 사진 4장
 

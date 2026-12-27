@@ -175,8 +175,14 @@
     if (!deps.length) deps = DEFAULT_DEPTS.slice();
     return {
       corp_code: String(row.corp_code || row.code || '').toUpperCase(),
-      /* 2026-12-27 — 예시 기업(CORP-DEMO): 실DB(corp_clients_public)에 옛 회사명「샘플기업 (데모)」이 남아 있어도 화면에는 「예시 기업 (미리보기)」으로 표시 */
-      company_name: (function (code, nm) { return (String(code || '').toUpperCase() === 'CORP-DEMO' && /^(샘플기업|Sample Corp)\s*(\(데모\)|\(Demo\))?$/i.test(nm)) ? '예시 기업 (미리보기)' : nm; })(row.corp_code || row.code, String(row.company_name || row.name || '').trim() || '우리 회사'),
+      /* 2026-12-28 — 체험용 기업(CORP-DEMO): 실DB·옛 캐시에 데모 회사명(샘플기업 (데모) · 예시 기업 (미리보기) · Example Company (Preview))이 남아 있어도 화면에는 「체험용 기업」으로 표시 */
+      company_name: (function (code, nm) {
+        var v = String(nm || '').trim();
+        if (String(code || '').toUpperCase() === 'CORP-DEMO') {
+          if (!v || /^(샘플기업|Sample Corp|예시 기업|Example Company|체험용 기업)/i.test(v)) return '체험용 기업';
+        }
+        return v || '우리 회사';
+      })(row.corp_code || row.code, row.company_name || row.name),
       brand_color: normColor(row.brand_color || row.brandColor || '#0F5B5A'),
       email_domain: String(row.email_domain || row.emailDomain || '').replace(/^@/, '').trim().toLowerCase(),
       corp_type: CORP_TYPE_MAP[String(row.corp_type || 'general')] ? String(row.corp_type || 'general') : 'general',
@@ -254,12 +260,7 @@
     if (CORP.extra.fetchedCode === code && CORP.extra.dbLoaded) return;
     CORP.extra = { cards: null, cardSrc: '', empStats: null, empList: null, empSrc: '', fetchedCode: code, dbLoaded: false };
     if (!CORP.extReady) {
-      /* 실DB 마이그레이션(corp_type 열) 확인 전 · 링크 전용 기업 — 데모 기업(CORP-DEMO)만 [샘플] 데이터로 표시 (404 요청 없음) */
-      if (demo) {
-        CORP.extra.empStats = { total: DEMO_EMPLOYEES.length, active: DEMO_EMPLOYEES.length, verified: DEMO_EMPLOYEES.length, auto_domain: !!cfg.auto_approve_domain, sample: true };
-        CORP.extra.empSrc = 'sample'; CORP.extra.empList = DEMO_EMPLOYEES.slice();
-        CORP.extra.cards = DEMO_CARDS.slice(); CORP.extra.cardSrc = 'sample';
-      }
+      /* 2026-12-28 — 체험용 미리보기(CORP-DEMO)에는 샘플 임직원 3명 · 샘플 법인카드(신한카드 **** 1234)를 채우지 않습니다 */
       try { refreshCorpSheetIfOpen(); } catch (e) { }
       try { paintCardLine(); } catch (e0) { }
       return;
@@ -267,16 +268,12 @@
     var j1 = dbTry('rpc/corp_employee_stats', { method: 'POST', body: { p_corp_code: code } }).then(function (rows) {
       var r = (Array.isArray(rows) && rows[0]) || null;
       if (r) { CORP.extra.empStats = { total: Number(r.total_count) || 0, active: Number(r.active_count) || 0, verified: Number(r.verified_count) || 0, auto_domain: !!r.auto_approve_domain }; CORP.extra.empSrc = 'db'; }
-    }).catch(function () { }).then(function () {
-      if (!CORP.extra.empStats && demo) {
-        CORP.extra.empStats = { total: DEMO_EMPLOYEES.length, active: DEMO_EMPLOYEES.length, verified: DEMO_EMPLOYEES.length, auto_domain: !!cfg.auto_approve_domain, sample: true };
-        CORP.extra.empSrc = 'sample'; CORP.extra.empList = DEMO_EMPLOYEES.slice();
-      }
-    });
+    }).catch(function () { });
     var j2 = dbTry('corp_billing_cards_public?corp_code=eq.' + encodeURIComponent(code) + '&status=neq.deleted&select=corp_code,card_label,issuer,last4,pg_provider,dept_scope,per_tx_limit_krw,monthly_limit_krw,is_default,status&order=is_default.desc,created_at.asc&limit=20')
       .then(function (rows) { if (Array.isArray(rows)) { CORP.extra.cards = rows; CORP.extra.cardSrc = 'db'; } }).catch(function () { })
-      .then(function () { if (!CORP.extra.cards && demo) { CORP.extra.cards = DEMO_CARDS.slice(); CORP.extra.cardSrc = 'sample'; } });
     Promise.all([j1, j2]).then(function () {
+      /* 2026-12-28 — 체험용 미리보기(CORP-DEMO)는 DB에 들어 있는 샘플 임직원 수·샘플 법인카드를 화면에 쓰지 않습니다 */
+      if (demo) { CORP.extra.empStats = null; CORP.extra.empList = null; CORP.extra.empSrc = ''; CORP.extra.cards = null; CORP.extra.cardSrc = ''; }
       CORP.extra.dbLoaded = true;
       try { refreshCorpSheetIfOpen(); } catch (e) { }
       try { paintCardLine(); } catch (e0) { }
@@ -291,6 +288,7 @@
     }
   }
   function corpEmpSummaryText() {
+    if (isCorpDemo()) return tl('체험용 미리보기 · 임직원 명단은 도입 후 사내 이메일·CSV로 자동 승인됩니다');
     var st = CORP.extra.empStats;
     if (!st) return tl('임직원 명단 연결 대기');
     var s = tl('등록 {n}명').replace('{n}', String(st.total)) + ' · ' + tl('재직 {n}명').replace('{n}', String(st.active)) + ' · ' + tl('인증 {n}명').replace('{n}', String(st.verified));
@@ -312,6 +310,7 @@
     return (row && (row[langNow()] || row.en)) ? (row[langNow()] || row.en) : s;
   }
   function pickCorpCard(dept) {
+    if (isCorpDemo()) return null;   /* 2026-12-28 — 체험용 미리보기: 샘플 법인카드(신한카드 **** 1234) 노출 안 함 */
     var list = CORP.extra.cards || [];
     var ok = list.filter(function (c) { return c.status !== 'suspended'; });
     if (!ok.length) ok = list;
@@ -325,7 +324,7 @@
     var bits = [];
     if (c.per_tx_limit_krw != null) bits.push(tl('건당 {n}원 한도').replace('{n}', won(Number(c.per_tx_limit_krw))));
     if (c.monthly_limit_krw != null) bits.push(tl('월 {n}원 한도').replace('{n}', won(Number(c.monthly_limit_krw))));
-    var st = c.status === 'active' ? tl('빌링키 연결됨') : (c.status === 'suspended' ? tl('정지됨') : tl('PG 빌링키 심사 후 실결제'));
+    var st = c.status === 'active' ? tl('카드 연결됨') : (c.status === 'suspended' ? tl('정지됨') : tl('결제 연동 준비 중'));
     return (c.sample ? tl('[샘플]') + ' ' : '') + issuerLabel(c.issuer) + ' · **** ' + esc(String(c.last4 || '')) + (bits.length ? ' · ' + bits.join(' · ') : '') + ' (' + st + ')';
   }
   function cardLineHtml(c) {
@@ -1142,19 +1141,26 @@
     var code = (CORP.cfg && CORP.cfg.corp_code) || (ag && ag.code) || '';
     return !!(ag && ag.corp && ag.corp.demo) || /^CORP-DEMO$/i.test(String(code));
   }
+  /* 2026-12-28 — 화면에 보이는 기업 코드: 체험용 미리보기(CORP-DEMO)는 내부 코드 대신 「체험용」으로 표기 (DB 저장·조회에는 실제 코드를 그대로 사용) */
+  function dcode(cfg) {
+    try {
+      if (isCorpDemo()) return tl('체험용');
+      return String((cfg && cfg.corp_code) || (CORP.cfg && CORP.cfg.corp_code) || '');
+    } catch (e) { return ''; }
+  }
   function corpTitle(c) {
     c = c || CORP.cfg || {};
     var nm = c.company_name || '우리 회사';
-    /* 예시 기업 이름이 이미 「(미리보기)」를 포함하면(예시 기업 (미리보기)) 앞에 또 붙이지 않습니다 */
-    if (isCorpDemo()) return (/데모|demo|미리보기|preview/i.test(nm) ? '' : '(미리보기) ') + nm + ' 임직원 전용 | 맨투맨코리아 기업 전용관';
+    /* 2026-12-28 — 체험용 기업(CORP-DEMO): 「(미리보기)」 접두·조사 오류 없이 깔끔한 제목 */
+    if (isCorpDemo()) return nm + ' 임직원 전용 | 맨투맨코리아 기업 전용관';
     return nm + ' 임직원 전용 | 출장·복지 여행 서비스';
   }
   function updateExitHint() {
     var el = document.getElementById('mmCorpExitHint');
     if (!el) return;
     var cfg = CORP.cfg || {};
-    var code = cfg.corp_code || 'CORP-DEMO';
-    el.innerHTML = '🏢 기업 전용관' + (isCorpDemo() ? ' <em>(미리보기)</em>' : '') + ' · ' + esc(code);
+    var code = cfg.corp_code || '';
+    el.innerHTML = '🏢 ' + esc(tl('기업 전용관')) + (isCorpDemo() ? ' <em>' + esc(tl('체험용 미리보기')) + '</em>' : (code ? ' · ' + esc(code) : ''));
   }
   function buildExitBar() {
     if (!isCorpPath() || !document.body) return;
@@ -1176,15 +1182,9 @@
     } catch (e) { }
   }
   function paintSheetExit() {
-    if (!isCorpPath()) return;
-    var nav = document.querySelector('#panel .mm-sheet-nav');
-    if (!nav || nav.querySelector('.mm-corp-exit-btn')) return;
-    var a = document.createElement('a');
-    a.className = 'mm-corp-exit-btn';
-    a.setAttribute('href', '/');
-    a.setAttribute('aria-label', tl('맨투맨코리아 홈으로 나가기'));
-    a.innerHTML = EXIT_HTML;
-    nav.appendChild(a);
+    /* 2026-12-28 — 상단 중복 버튼 정리: 시트 안에는 「← 뒤로가기」 1개만 두고, 「← 맨투맨코리아 홈」은 페이지 맨 위 바(#mmCorpExitBar) 1곳에만 둡니다.
+       (시트 첫 화면에서 「← 뒤로가기」는 history 가 없어도 MM_NAV.userBack 이 / 로 빠져나옵니다) */
+    return;
   }
   function hookShowSheet() {
     if (window.__MM_CORP_SHOWHOOK__) return;
@@ -1291,15 +1291,12 @@
       + cxQuick('👥', '임직원 CSV', '', '#corpEmpSummary')
       + cxQuick('💳', '법인카드', '', '#cxCard')
       + cxQuick('🤝', '해외 바이어 매칭', '', '#cxBuyer', 'cx-q-wide', '현지 바이어·파트너 리스트업 · 1:1 미팅 요청')
-      + cxQuick('💍', '임직원 허니문', '', '#cxHoneymoon', 'cx-q-wide cx-q-honey', '법인 바우처·복지포인트 · 맞춤 견적')
-      /* 🕊️📈 2026-12-28 — 홈 테마관에서 기업 전용관으로 이동한 상조 · 환율·주식 바로가기 */
-      + cxQuick('🕊️', '상조 · 라이프케어', 'sangjo', '', 'cx-q-wide cx-q-sangjo', '장례·후불제 상조 · 본국 송환 · 크루즈 전환')
-      + cxQuick('📈', '환율 · 주식', 'finance', '', 'cx-q-wide cx-q-fin', '오늘의 환율 · 증시 · 여행자 계산기');
+      + cxQuick('💍', '임직원 허니문', '', '#cxHoneymoon', 'cx-q-wide cx-q-honey', '법인 바우처·복지포인트 · 맞춤 견적');
     var ct = corpTypeOf(cfg);
     var flowSteps = [
       { k: 'STEP 1 · PRE-TRIP', h: '견적 · 승인', items: ['출장 규정·한도 자동 확인', '국내·해외 맞춤 견적 · Global Fare · 비자', '30초 MICE RFP · 기업 코드 자동 태깅'] },
-      { k: 'STEP 2 · ON-TRIP', h: '항공 · 호텔 · 비자 · 지원', items: ['실시간 항공·호텔 · 법인카드 빌링', '비자·전자입국 대행 (K-ETA · ESTA · 중국·일본·동남아·유럽)', 'QR 동시 통역 16개 국어 · 엠톡 · 위치 SOS'] },
-      { k: 'STEP 3 · POST-TRIP', h: '월말 통합 정산 · 리포트', items: ['매월 {n}일 통합 정산 · 세금계산서', '법인카드 빌링키 · 복지포인트 정산', '기업 승인 큐 · 출장 리포트'] }
+      { k: 'STEP 2 · ON-TRIP', h: '항공 · 호텔 · 비자 · 지원', items: ['실시간 항공·호텔 · 법인카드 빌링', '비자·전자입국 대행 (K-ETA · ESTA · 중국·일본·동남아·유럽)', 'QR 동시 통역 15개 국어 · 엠톡 · 위치 SOS'] },
+      { k: 'STEP 3 · POST-TRIP', h: '월말 통합 정산 · 리포트', items: ['매월 {n}일 통합 정산 · 세금계산서', '법인카드 정산 · 복지포인트 정산', '기업 승인 큐 · 출장 리포트'] }
     ];
     var flowHtml = flowSteps.map(function (st, i) {
       return '<div class="cx-step"><span class="cx-step-n" aria-hidden="true">' + (i + 1) + '</span>' +
@@ -1309,11 +1306,11 @@
     var cmpRows = [
       ['기업 구분', '일반 고객 단일 서비스', '기업 7대 구분 전용관'],
       ['임직원 관리', '수기 입력', '임직원 명단 · CSV · 도메인 자동 승인'],
-      ['법인카드', '카드 실물 결제', '빌링키 (카드사 · 끝 4자리 · 한도)'],
+      ['법인카드', '카드 실물 결제', '법인카드 (카드사 · 끝 4자리 · 한도)'],
       ['MICE · 행사', '일반 문의 접수', '30초 RFP · M·I·C·E 4축'],
       ['비자 대행', '안내만 가능', '전 세계 비자 대행 요청'],
       ['해외 출발 항공', '국내 출발만', 'Global Fare · 해외 지사 출발'],
-      ['AI 통역 · SOS', '별도 앱 필요', 'QR 동시 통역 16개 국어 · 위치 SOS'],
+      ['AI 통역 · SOS', '별도 앱 필요', 'QR 동시 통역 15개 국어 · 위치 SOS'],
       ['기명식 바우처', '종이 상품권', '멤버스 여행 바우처 · 수수료 0%']
     ];
     var cmpHtml = cmpRows.map(function (r) {
@@ -1334,14 +1331,14 @@
             '<div class="cx-hero-top">' +
               '<span class="cx-hx-badge"><span class="cx-hx-s">S</span><span class="cx-hx-dot" aria-hidden="true">·</span><span class="cx-hx-h" aria-hidden="true">♥</span><span class="cx-hx-dot" aria-hidden="true">·</span><span class="cx-hx-l">L</span><span class="cx-hx-bar" aria-hidden="true"></span><span class="cx-hx-tx">' + esc(tl('기업 전용관')) + '</span></span>' +
               '<span class="cx-eyebrow">B2E CORPORATE · MEMBERS TOUR</span>' +
-              (isCorpDemo() ? '<span class="cx-demo">' + esc(tl('미리보기 · PREVIEW')) + '</span>' : '') +
+              (isCorpDemo() ? '<span class="cx-demo">' + esc(tl('체험용 미리보기')) + '</span>' : '') +
             '</div>' +
             '<div class="cx-company">' +
               '<span class="cx-co-ic" aria-hidden="true">🏢</span>' +
               '<b>' + cfgName + '</b>' +
               '<span class="cx-co-sep" aria-hidden="true">·</span>' +
               '<span class="cx-co-sub">' + esc(tl('임직원 전용관')) + '</span>' +
-              '<span class="cx-code">' + esc(tl('기업 코드')) + '<code>' + esc(code) + '</code></span>' +
+              (isCorpDemo() ? '' : '<span class="cx-code">' + esc(tl('기업 코드')) + '<code>' + esc(code) + '</code></span>') +
               '<span class="cx-cat" id="corpTypeBadge">' + ct.ic + ' ' + esc(tl(ct.label)) + '</span>' +
             '</div>' +
             '<h2 class="cx-headline">' + esc(tl('기업 출장·MICE·복지, 사람이 중심인 비즈니스 여행')) + '</h2>' +
@@ -1423,7 +1420,7 @@
           '<div class="cx-sec-h"><span class="cx-sec-n" aria-hidden="true">03</span><div><h3 id="cxHWelfare">' + esc(tl('복지 · 법인카드 · 바우처')) + '</h3>' +
             '<p>' + esc(tl('임직원 복지포인트와 법인카드 빌링, 기업 선구매 기명식 여행 바우처까지.')) + '</p></div></div>' +
           '<div class="cx-2col">' +
-            '<div class="cx-card" id="cxCard"><div class="cx-card-h"><span class="cx-card-ic" aria-hidden="true">💳</span><div><b>' + esc(tl('법인카드 빌링 (PG 빌링키)')) + '</b>' +
+            '<div class="cx-card" id="cxCard"><div class="cx-card-h"><span class="cx-card-ic" aria-hidden="true">💳</span><div><b>' + esc(tl('법인카드 빌링')) + '</b>' +
               '<small>' + esc(cardOne ? cardLineText(cardOne) : tl('등록된 법인카드가 없습니다')) + '</small></div></div>' +
               '<p class="cx-note">' + esc(tl('카드번호·CVC는 저장하지 않고 카드사·끝 4자리·한도만 관리합니다.')) + '</p></div>' +
             '<div class="cx-card"><div class="cx-card-h"><span class="cx-card-ic" aria-hidden="true">🎟️</span><div><b>' + esc(tl('임직원 복지포인트')) + '</b>' +
@@ -1445,18 +1442,6 @@
               '<button type="button" class="cx-btn gold" data-corp-act="quote-voucher">🎁 ' + esc(tl('바우처 도입 상담')) + '</button>' +
               '<span class="cx-note">' + esc(tl('※ 실제 발행 조건·정산은 상담 후 확정됩니다.')) + '</span>' +
             '</div>' +
-          '</div>' +
-          /* 🕊️📈 2026-12-28 — 복지 연계 서비스: 상조 · 라이프케어 / 환율 · 주식 (홈 테마관에서 기업 전용관으로 이동) */
-          '<div class="cx-sub-h cx-link-h"><span aria-hidden="true">🕊️📈</span> ' + esc(tl('복지 연계 서비스')) + '</div>' +
-          '<div class="cx-2col">' +
-            '<div class="cx-card cx-linkcard" id="cxSangjo"><div class="cx-card-h"><span class="cx-card-ic" aria-hidden="true">🕊️</span><div><b>' + esc(tl('상조 · 라이프케어')) + '</b>' +
-              '<small>' + esc(tl('장례·후불제 상조 · 본국 송환 · 크루즈 전환')) + '</small></div></div>' +
-              '<p class="cx-note">' + esc(tl('임직원과 가족의 장례·후불제 상조를 검증된 제휴 상조회사로 연결합니다. 15개 국어 상담.')) + '</p>' +
-              '<div class="cx-live-act"><button type="button" class="cx-btn ghost" data-corp-act="sangjo">🕊️ ' + esc(tl('상조 · 라이프케어 열기')) + ' ↗</button></div></div>' +
-            '<div class="cx-card cx-linkcard" id="cxFinance"><div class="cx-card-h"><span class="cx-card-ic" aria-hidden="true">📈</span><div><b>' + esc(tl('환율 · 주식')) + '</b>' +
-              '<small>' + esc(tl('오늘의 환율 · 증시 · 여행자 계산기')) + '</small></div></div>' +
-              '<p class="cx-note">' + esc(tl('출장·법인카드 정산에 필요한 오늘의 환율과 국내외 증시, 여행자 환율 계산기를 한 화면에서.')) + '</p>' +
-              '<div class="cx-live-act"><button type="button" class="cx-btn ghost" data-corp-act="finance">📈 ' + esc(tl('환율 · 주식 열기')) + ' ↗</button></div></div>' +
           '</div>' +
         '</section>' +
         /* ── 04 주재원 · 라이프관 ──────────────────────────── */
@@ -1485,6 +1470,25 @@
         cxBuyerSectionHTML() +
         /* ── 07 💍 임직원 허니문 · 결혼 축하 프라이빗 복지 ──────── */
         cxHoneySectionHTML() +
+        /* ── ＋ 추가 복지 제휴 (하단) — 상조·라이프케어 / 환율·주식 / 스드메(K-웨딩) (2026-12-28) ── */
+        '<section class="cx-sec cx-extra" id="cxExtraWelfare" aria-labelledby="cxHExtra">' +
+          '<div class="cx-sec-h"><span class="cx-sec-n" aria-hidden="true">＋</span><div><h3 id="cxHExtra">' + esc(tl('추가 복지 제휴')) + '</h3>' +
+            '<p>' + esc(tl('임직원 복지와 출장 정산을 돕는 연계 서비스입니다.')) + '</p></div></div>' +
+          '<div class="cx-2col">' +
+            '<div class="cx-card cx-linkcard" id="cxSangjo"><div class="cx-card-h"><span class="cx-card-ic" aria-hidden="true">🕊️</span><div><b>' + esc(tl('상조 · 라이프케어')) + '</b>' +
+              '<small>' + esc(tl('장례·후불제 상조 · 본국 송환 · 크루즈 전환')) + '</small></div></div>' +
+              '<p class="cx-note">' + esc(tl('임직원과 가족의 장례·후불제 상조를 검증된 제휴 상조회사로 연결합니다. 15개 국어 상담.')) + '</p>' +
+              '<div class="cx-live-act"><button type="button" class="cx-btn ghost" data-corp-act="sangjo">🕊️ ' + esc(tl('상조 · 라이프케어 열기')) + ' ↗</button></div></div>' +
+            '<div class="cx-card cx-linkcard" id="cxFinance"><div class="cx-card-h"><span class="cx-card-ic" aria-hidden="true">📈</span><div><b>' + esc(tl('환율 · 주식')) + '</b>' +
+              '<small>' + esc(tl('오늘의 환율 · 증시 · 여행자 계산기')) + '</small></div></div>' +
+              '<p class="cx-note">' + esc(tl('출장·법인카드 정산에 필요한 오늘의 환율과 국내외 증시, 여행자 환율 계산기를 한 화면에서.')) + '</p>' +
+              '<div class="cx-live-act"><button type="button" class="cx-btn ghost" data-corp-act="finance">📈 ' + esc(tl('환율 · 주식 열기')) + ' ↗</button></div></div>' +
+            '<div class="cx-card cx-linkcard" id="cxSdme"><div class="cx-card-h"><span class="cx-card-ic" aria-hidden="true">💐</span><div><b>' + esc(tl('스드메(K-웨딩)')) + '</b>' +
+              '<small>' + esc(tl('스드메(K-웨딩) 결혼 준비 복지 연계')) + '</small></div></div>' +
+              '<p class="cx-note">' + esc(tl('스튜디오 · 드레스 · 메이크업과 허니문까지 임직원 결혼 준비를 한 번에 상담합니다.')) + '</p>' +
+              '<div class="cx-live-act"><button type="button" class="cx-btn ghost" data-corp-act="quote-honey" data-hm-course="sdme">💐 ' + esc(tl('스드메 상담 요청')) + ' ↗</button></div></div>' +
+          '</div>' +
+        '</section>' +
         /* ── 비교표 — 일반 여행사 vs 멤버스 기업 전용관 ─────── */
         '<section class="cx-cmp" aria-labelledby="cxHCmp">' +
           '<div class="cx-cmp-h"><span class="cx-eyebrow2">WHY MEMBERS</span><h3 id="cxHCmp">' + esc(tl('일반 여행사 vs 멤버스 기업 전용관')) + '</h3></div>' +
@@ -1506,7 +1510,7 @@
         '</section>' +
         /* ── 기업 관리(로그인 · 정산 리포트) — 기존 그대로 ──── */
         '<div class="cs-admin">' +
-          '<div>📊 <b>' + esc(tl('월말 통합 정산')) + '</b> — <code>' + esc(code) + '</code>' + esc(' ' + tl('코드로 접수된 예약·문의는 멤버스투어') + ' ') + '<b>' + esc(tl('기업 전용관(B2E)')) + '</b>' + esc(' ' + tl('승인 큐 · 매월 {n}일 월말 통합 정산에 자동으로 모입니다.').replace('{n}', esc(pol.settleDay))) + '</div>' +
+          '<div>📊 <b>' + esc(tl('월말 통합 정산')) + '</b> — ' + (isCorpDemo() ? '<b>' + esc(tl('체험용 미리보기')) + '</b>' : '<code>' + esc(code) + '</code>') + esc(' ' + tl('코드로 접수된 예약·문의는 멤버스투어') + ' ') + '<b>' + esc(tl('기업 전용관(B2E)')) + '</b>' + esc(' ' + tl('승인 큐 · 매월 {n}일 월말 통합 정산에 자동으로 모입니다.').replace('{n}', esc(pol.settleDay))) + '</div>' +
           '<div class="cs-admin-acts">' +
             '<button type="button" data-corp-act="login">🔐 ' + esc(tl('기업 로그인')) + '</button>' +
             (CORP.source !== 'agency' ? '<button type="button" data-corp-act="logout">↩ ' + esc(tl('기본 기업관으로')) + '</button>' : '') +
@@ -1908,7 +1912,7 @@
         wel.textContent = '임직원 복지포인트 — 회사 지원 ' + meta.welfare_pct + '% (' + won(meta.welfare_amount) + '원) · 본인 부담 ' + won(Math.max(0, meta.total - meta.welfare_amount)) + '원';
       } else if (meta.payment === 'corp') {
         wel.textContent = '법인 후불 — ' + meta.month.replace('-', '년 ') + '월 월말 통합 정산(매월 ' + ((CORP.cfg.policy || {}).settleDay || 25) + '일)에 자동 합산됩니다.';
-      } else { wel.textContent = tl('법인카드 — PG 빌링키 심사 승인 후 실결제 자동 연결 · 카드번호·CVC 미저장'); }
+      } else { wel.textContent = tl('법인카드 — 결제 연동 준비 중 · 카드번호·CVC 미저장'); }
     }
     try { paintCardLine(); } catch (e0) { }
   }
@@ -2065,7 +2069,7 @@
       '<h3 style="margin:0 0 4px">🔐 기업 임직원 로그인</h3>' +
       '<p class="note" style="margin-top:0">기업 코드와 인증코드, 또는 <b>사내 이메일</b>로 우리 회사 전용관을 엽니다.</p>' +
       '<form id="cflForm" autocomplete="off">' +
-      '<div class="cfl-row"><label>기업 코드</label><input name="code" placeholder="예: CORP-DEMO" maxlength="24" autocomplete="off" spellcheck="false"></div>' +
+      '<div class="cfl-row"><label>기업 코드</label><input name="code" placeholder="예: CORP-XXXX" maxlength="24" autocomplete="off" spellcheck="false"></div>' +
       '<div class="cfl-row"><label>인증코드</label><input name="auth" placeholder="회사에서 안내받은 인증코드" maxlength="24" autocomplete="off" spellcheck="false"></div>' +
       '<div class="cfl-or">— 또는 —</div>' +
       '<div class="cfl-row"><label>사내 이메일</label><input name="email" type="email" placeholder="name@company.com" maxlength="80" autocomplete="off"></div>' +
@@ -2269,7 +2273,7 @@
       '<div class="body cfl-sheet" style="padding-top:20px">' +
       '<div class="cf-interp-hd"><span class="cf-interp-ic" aria-hidden="true">🗣️</span><div>' +
       '<h3 style="margin:0">기업 실시간 통역관</h3>' +
-      '<p class="note" style="margin:2px 0 0"><b>' + esc(cfg.company_name) + '</b> · <code>' + esc(cfg.corp_code) + '</code> 전용 — 회사명이 상단에 표시되는 QR 동시 통역방</p></div></div>' +
+      '<p class="note" style="margin:2px 0 0"><b>' + esc(cfg.company_name) + '</b> · <code>' + esc(dcode(cfg)) + '</code> 전용 — 회사명이 상단에 표시되는 QR 동시 통역방</p></div></div>' +
       lastHtml +
       '<form id="cfiForm" autocomplete="off">' +
       '<div class="cfl-row"><label for="cfiTitle">회의명 · 방 제목</label>' +
@@ -2283,7 +2287,7 @@
       '</form>' +
       '<ul class="cf-guide">' +
       '<li>손님은 <b>QR만 찍으면 입장 코드 없이</b> 바로 입장 — 손님 화면에 <b>' + esc(cfg.company_name) + ' · Powered by MANTOMAN B2E</b> 표시</li>' +
-      '<li>16개 국어 실시간 번역 자막 + 🔊 음성 듣기 · 손님도 마이크·키보드로 답장</li>' +
+      '<li>15개 국어 실시간 번역 자막 + 🔊 음성 듣기 · 손님도 마이크·키보드로 답장</li>' +
       '<li>호스트 화면에서 <b>회의록 .txt 저장 · 복사</b> — 기업 회의·바이어 미팅 기록 보관</li>' +
       '</ul></div>';
     if (typeof window.showSheet === 'function') window.showSheet(html);
@@ -2631,7 +2635,7 @@
       '<div class="body cfl-sheet" style="padding-top:20px">' +
       '<div class="cf-interp-hd"><span class="cf-interp-ic" aria-hidden="true">📋</span><div>' +
       '<h3 style="margin:0">국내 · 해외 맞춤 견적 요청</h3>' +
-      '<p class="note" style="margin:2px 0 0"><b>' + esc(cfg.company_name) + '</b> · <code>' + esc(cfg.corp_code) + '</code> — 출장·워크숍·바이어 의전 등 기업 맞춤 견적을 받아 보세요</p>' +
+      '<p class="note" style="margin:2px 0 0"><b>' + esc(cfg.company_name) + '</b> · <code>' + esc(dcode(cfg)) + '</code> — 출장·워크숍·바이어 의전 등 기업 맞춤 견적을 받아 보세요</p>' +
       (opt.event ? '<div class="cfq-ev">⛳ ' + esc(opt.event) + '</div>' : '') + '</div></div>' +
       '<form id="cfqForm" autocomplete="off">' +
       '<input type="hidden" name="mode" id="cfqModeV" value="' + mode + '">' +
@@ -2684,7 +2688,7 @@
       '<label class="ag-ck cfq-agree"><input type="checkbox" id="cfqAgree" name="privacy_agree"><span class="ag-tx"><b>[필수] 개인정보 수집·이용에 동의합니다</b><a href="/privacy.html" target="_blank" rel="noopener">개인정보처리방침 보기 →</a></span></label>' +
       '<p class="cfl-err" id="cfqErr" role="alert"></p>' +
       '<button class="btn btn-primary btn-full" type="submit">📋 견적 요청 보내기</button>' +
-      '<p class="note" style="margin-top:6px">접수된 요청은 <b>' + esc(cfg.corp_code) + '</b> 코드로 멤버스투어 담당자에게 전달되고, 법인 후불은 월말 통합 정산에 합산됩니다.</p>' +
+      '<p class="note" style="margin-top:6px">접수된 요청은 <b>' + esc(dcode(cfg)) + '</b> 코드로 멤버스투어 담당자에게 전달되고, 법인 후불은 월말 통합 정산에 합산됩니다.</p>' +
       '</form></div>';
     if (typeof window.showSheet === 'function') window.showSheet(html);
     var f = document.getElementById('cfqForm');
@@ -2762,7 +2766,7 @@
     function done() {
       var html = '<button class="close" data-act="close-sheet" aria-label="닫기">✕</button>' +
         '<div class="body" style="padding-top:22px">' +
-        '<div class="ok-box"><b>📋 기업 맞춤 견적 요청이 접수되었습니다</b><p class="note" style="color:var(--ink2);margin-top:6px">' + esc(cfg.company_name) + ' · ' + esc(cfg.corp_code) + ' 코드로 담당자에게 전달됩니다. 영업시간 30분 안에 연락드립니다.</p></div>' +
+        '<div class="ok-box"><b>📋 기업 맞춤 견적 요청이 접수되었습니다</b><p class="note" style="color:var(--ink2);margin-top:6px">' + esc(cfg.company_name) + ' · ' + esc(dcode(cfg)) + ' 코드로 담당자에게 전달됩니다. 영업시간 30분 안에 연락드립니다.</p></div>' +
         '<div class="cf-recap"><small>' + esc((mode === 'in' ? '🇰🇷 국내' : '✈️ 해외') + ' · ' + kind + ' · ' + (dest || (globalFare ? (gfFrom + ' → ' + gfTo) : '여행지 미정')) + ' · ' + dur + ' · ' + (Number(pax) || 1) + '명' + (visa ? ' · 🛂 ' + visaType : '') + (globalFare ? ' · ✈️ Global Fare' : '')) + '</small>' +
         '<small>💳 ' + esc(payLabel) + (pay === 'corp' ? ' — 담당자 확정 후 월말 통합 정산에 자동 합산됩니다.' : '') + '</small></div>' +
         '<a class="btn btn-line btn-full" href="/talk.html">💬 Mtalk으로 상담</a>' +
@@ -2807,7 +2811,7 @@
       '<div class="body cfl-sheet" style="padding-top:20px">' +
       '<div class="cf-interp-hd"><span class="cf-interp-ic" aria-hidden="true">🧳</span><div>' +
       '<h3 style="margin:0">전체 상품 고르기</h3>' +
-      '<p class="note" style="margin:2px 0 0"><b>' + esc(cfg.company_name) + '</b> 이 원하는 맨투맨 국내·해외 상품을 골라 <code>' + esc(cfg.corp_code) + '</code> 코드로 신청·정산까지 연결합니다.</p></div></div>' +
+      '<p class="note" style="margin:2px 0 0"><b>' + esc(cfg.company_name) + '</b> 이 원하는 맨투맨 국내·해외 상품을 골라 <code>' + esc(dcode(cfg)) + '</code> 코드로 신청·정산까지 연결합니다.</p></div></div>' +
       '<div class="cfp-btns">' +
         '<button type="button" class="btn btn-primary btn-full" data-cfp="in">🇰🇷 국내(인바운드) 상품 보기</button>' +
         '<button type="button" class="btn btn-primary btn-full" data-cfp="out">✈️ 해외(아웃바운드) 상품 보기</button>' +
@@ -2816,7 +2820,7 @@
       '<ul class="cf-guide">' +
       '<li>상품 카드에 <b>✓ 출장 규정 이내 · 자동 승인 / ⚠️ 팀장 승인 필요</b> 배지가 함께 표시됩니다</li>' +
       '<li>상품을 누르면 상세 → 예약 폼에 <b>부서 · 사번 · 결제수단(법인 후불 · 복지포인트 · 법인카드) · 항공 캐빈</b>이 자동으로 붙습니다</li>' +
-      '<li>예약은 <b>' + esc(cfg.corp_code) + '</b> 코드와 <code>[CORP_META]</code>로 저장되어 기업 승인 큐 · <b>월말 통합 정산</b>에 자동 합산됩니다</li>' +
+      '<li>예약은 <b>' + esc(dcode(cfg)) + '</b> 코드와 <code>[CORP_META]</code>로 저장되어 기업 승인 큐 · <b>월말 통합 정산</b>에 자동 합산됩니다</li>' +
       '</ul></div>';
     if (typeof window.showSheet === 'function') window.showSheet(html);
     var box = document.querySelector('#sheet [data-cfp]');
@@ -2890,7 +2894,7 @@
       : '<input id="cgfDept" name="dept" maxlength="40" value="' + esc(CG.dept) + '" placeholder="예: 총무팀">';
     var ph = CG.ch === 'email' ? 'name@company.com' : (CG.ch === 'kakao' ? '예: 카카오톡 ID' : '010-0000-0000');
     return '<form id="cgfForm" class="cgf-form" autocomplete="off" novalidate>' +
-      '<div class="cgf-auto"><span>🏢 <b>' + esc(cfg.company_name) + '</b></span><span>기업코드 <code>' + esc(cfg.corp_code) + '</code></span></div>' +
+      '<div class="cgf-auto"><span>🏢 <b>' + esc(cfg.company_name) + '</b></span><span>기업코드 <code>' + esc(dcode(cfg)) + '</code></span></div>' +
       '<div class="cgf-two">' +
         '<div class="cgf-row"><label for="cgfType">문의 유형</label><select id="cgfType" name="type">' +
           CG_TYPES.map(function (t) { return '<option value="' + t.k + '"' + (CG.type === t.k ? ' selected' : '') + '>' + esc(t.t) + '</option>'; }).join('') + '</select></div>' +
@@ -2913,7 +2917,7 @@
       '<label class="ag-ck cgf-agree"><input type="checkbox" id="cgfAgree" name="privacy_agree"><span class="ag-tx"><b>[필수] 개인정보 수집·이용에 동의합니다</b><a href="/privacy.html" target="_blank" rel="noopener">개인정보처리방침 보기 →</a></span></label>' +
       '<p class="cgf-err" id="cgfErr" role="alert"></p>' +
       '<button type="submit" class="btn btn-primary btn-full cgf-sub" id="cgfSubmit">⛳ 기업 골프 1분 견적 보내기</button>' +
-      '<p class="cgf-foot">접수된 견적은 <b>' + esc(cfg.corp_code) + '</b> 코드로 기업 승인 큐·월말 통합 정산에 자동으로 모입니다.</p>' +
+      '<p class="cgf-foot">접수된 견적은 <b>' + esc(dcode(cfg)) + '</b> 코드로 기업 승인 큐·월말 통합 정산에 자동으로 모입니다.</p>' +
     '</form>';
   }
   function cgDoneHTML() {
@@ -2921,7 +2925,7 @@
     return '<div class="cgf-done" id="cgfDone" role="status">' +
       '<div class="cgf-done-ic" aria-hidden="true">✅</div>' +
       '<h4>기업 골프 견적 요청이 접수되었습니다</h4>' +
-      '<p class="ref">접수번호 <b>' + esc(d.ref || '') + '</b> · 기업코드 <code>' + esc(cfg.corp_code) + '</code></p>' +
+      '<p class="ref">접수번호 <b>' + esc(d.ref || '') + '</b> · 기업코드 <code>' + esc(dcode(cfg)) + '</code></p>' +
       '<div class="cgf-recap">' +
         '<span>' + esc(d.type || '') + '</span><span>' + esc(d.reg || '') + '</span><span>' + esc(String(d.pax || '')) + '명</span><span>' + esc(d.month || '') + '</span>' +
       '</div>' +
@@ -2973,7 +2977,7 @@
       '<div class="cgf-hero">' +
         '<span class="cgf-kick">⛳ CORPORATE GOLF · B2E</span>' +
         '<h3>⛳ 기업 골프 · 비즈니스 라운딩</h3>' +
-        '<p><b>' + esc(cfg.company_name) + '</b> <code>' + esc(cfg.corp_code) + '</code> — 임원·VIP 라운딩부터 부서 워크숍·고객사 단체, 사내 골프대회·법인 정산까지 한 번에.</p>' +
+        '<p><b>' + esc(cfg.company_name) + '</b> <code>' + esc(dcode(cfg)) + '</code> — 임원·VIP 라운딩부터 부서 워크숍·고객사 단체, 사내 골프대회·법인 정산까지 한 번에.</p>' +
         '<div class="cgf-chips"><span>✓ 국내·해외 골프 15종</span><span>✓ 임원·단체 맞춤</span><span>✓ 법인 월말 통합 정산</span><span>✓ 1분 간편 견적</span></div>' +
         '<div class="cgf-hero-acts">' +
           '<button type="button" class="cgf-hcta" data-cgf-go="form"><span aria-hidden="true">⛳</span> 1분 간편 견적 받기</button>' +
@@ -2995,7 +2999,7 @@
       cgFaqHTML() +
       '<div class="cfg-ch">' +
         '<button type="button" class="btn btn-line btn-full" data-cg-channel="golf">⛳ 골프 · 파크골프 채널 보기</button>' +
-        '<p class="note" style="margin:6px 0 0">국내·해외 골프 상품과 파크골프 라인업을 먼저 둘러보고 싶으면 채널로 이동합니다. 상품을 누르면 <b>' + esc(cfg.corp_code) + '</b> 코드로 견적·문의까지 연결됩니다.</p>' +
+        '<p class="note" style="margin:6px 0 0">국내·해외 골프 상품과 파크골프 라인업을 먼저 둘러보고 싶으면 채널로 이동합니다. 상품을 누르면 <b>' + esc(dcode(cfg)) + '</b> 코드로 견적·문의까지 연결됩니다.</p>' +
       '</div></div>';
   }
   function cgSync() {
@@ -3282,7 +3286,7 @@
       return '<option value="' + esc(b) + '"' + (MICE.budget === b ? ' selected' : '') + '>' + esc(tl(b)) + '</option>';
     }).join('');
     return '<form id="mcRfpForm" class="mc-rfp-form" autocomplete="off" novalidate>' +
-      '<div class="mc-auto"><span>🏢 <b>' + esc(company) + '</b></span><span>' + esc(tl('기업코드')) + ' <code>' + esc(cfg.corp_code) + '</code></span></div>' +
+      '<div class="mc-auto"><span>🏢 <b>' + esc(company) + '</b></span><span>' + esc(tl('기업코드')) + ' <code>' + esc(dcode(cfg)) + '</code></span></div>' +
       '<div class="mc-row"><label>' + esc(tl('목적')) + ' <span class="opt">*</span></label>' +
         '<div class="mc-seg mc-seg4" role="group" aria-label="M·I·C·E 목적">' + segP + '</div></div>' +
       '<div class="mc-row"><label>' + esc(tl('예상 인원')) + ' <span class="opt">*</span></label>' +
@@ -3312,7 +3316,7 @@
       '<label class="ag-ck mc-agree"><input type="checkbox" id="mcAgree" name="privacy_agree"' + (MICE.agree ? ' checked' : '') + '><span class="ag-tx"><b>[필수] 개인정보 수집·이용에 동의합니다</b><a href="/privacy.html" target="_blank" rel="noopener">개인정보처리방침 보기 →</a></span></label>' +
       '<p class="mc-err" id="mcErr" role="alert"></p>' +
       '<button type="submit" class="btn btn-primary btn-full mc-sub" id="mcSubmit">' + (MICE.busy ? '⏳ ' + esc(tl('접수 중…')) : '🏛️ ' + esc(tl('30초 맞춤 견적(RFP) 접수하기'))) + '</button>' +
-      '<p class="mc-foot">' + esc(tl('접수는')) + ' <b>' + esc(cfg.corp_code) + '</b> ' + esc(tl('코드로 멤버스 올인원에 등록되며, 담당자가 확인 후 맞춤 제안(RFP)을 회신합니다.')) + '</p>' +
+      '<p class="mc-foot">' + esc(tl('접수는')) + ' <b>' + esc(dcode(cfg)) + '</b> ' + esc(tl('코드로 멤버스 올인원에 등록되며, 담당자가 확인 후 맞춤 제안(RFP)을 회신합니다.')) + '</p>' +
       '</form>';
   }
   function miceRfpDoneHTML() {
@@ -3320,7 +3324,7 @@
     return '<div class="mc-done" id="mcRfpDone" role="status">' +
       '<div class="mc-done-badge">✅ ' + esc(tl('접수 완료')) + '</div>' +
       '<h4>' + esc(tl('MICE 맞춤 견적 요청(RFP)이 접수되었습니다')) + '</h4>' +
-      '<p class="ref">' + esc(tl('접수번호')) + ' <b>' + esc(d.ref || '') + '</b> · ' + esc(tl('기업코드')) + ' <code>' + esc(cfg.corp_code) + '</code></p>' +
+      '<p class="ref">' + esc(tl('접수번호')) + ' <b>' + esc(d.ref || '') + '</b> · ' + esc(tl('기업코드')) + ' <code>' + esc(dcode(cfg)) + '</code></p>' +
       '<div class="mc-recap">' + (d.recap || []).map(function (x) { return '<span>' + esc(x) + '</span>'; }).join('') + '</div>' +
       '<p>' + esc(tl('담당자가 확인 후 맞춤 제안(RFP)으로 회신드립니다. 영업시간 30분 안에 연락드립니다.')) + '</p>' +
       '<div class="mc-done-acts">' +
@@ -3353,7 +3357,7 @@
       '<div class="mc-hero">' +
         '<span class="mc-kick">🏛️ MICE · CORPORATE EVENTS · B2E</span>' +
         '<h3>🏛️ MICE · 기업행사 맞춤</h3>' +
-        '<p><b>' + esc(cfg.company_name) + '</b> <code>' + esc(cfg.corp_code) + '</code> — ' + esc(tl('고정 상품가 대신 목적·인원·시기·예산에 맞춰 전문 파트너가 맞춤 제안(RFP)합니다.')) + '</p>' +
+        '<p><b>' + esc(cfg.company_name) + '</b> <code>' + esc(dcode(cfg)) + '</code> — ' + esc(tl('고정 상품가 대신 목적·인원·시기·예산에 맞춰 전문 파트너가 맞춤 제안(RFP)합니다.')) + '</p>' +
         '<div class="mc-hchips"><span>✓ M · I · C · E 4축 맞춤</span><span>✓ 30초 맞춤 견적(RFP)</span><span>✓ 파트너 포트폴리오</span><span>✓ 법인 후불 · 세금계산서</span></div>' +
         '<div class="mc-hero-acts">' +
           '<button type="button" class="mc-hcta" data-mc-go="rfp">🏛️ ' + esc(tl('30초 맞춤 견적(RFP) 시작')) + '</button>' +
@@ -3704,7 +3708,7 @@
       return '<option value="' + esc(x) + '"' + (BM.goal === x ? ' selected' : '') + '>' + esc(tl(x)) + '</option>';
     }).join('');
     return '<form id="bmForm" class="bm-form" autocomplete="off" novalidate>' +
-      '<div class="bm-auto"><span>🏢 <b>' + esc(cfg.company_name) + '</b></span><span>' + esc(tl('기업코드')) + ' <code>' + esc(cfg.corp_code) + '</code></span></div>' +
+      '<div class="bm-auto"><span>🏢 <b>' + esc(cfg.company_name) + '</b></span><span>' + esc(tl('기업코드')) + ' <code>' + esc(dcode(cfg)) + '</code></span></div>' +
       '<div class="bm-row"><label id="bmRegionLb">' + esc(tl('대상 국가·지역')) + ' <span class="opt">*</span></label>' +
         '<div class="bm-chips" role="group" aria-labelledby="bmRegionLb">' + regChips + '</div></div>' +
       '<div class="bm-two">' +
@@ -3727,7 +3731,7 @@
       '<label class="ag-ck bm-agree"><input type="checkbox" id="bmAgree" name="privacy_agree"' + (BM.agree ? ' checked' : '') + '><span class="ag-tx"><b>' + esc(tl('[필수] 개인정보 수집·이용에 동의합니다')) + '</b><a href="/privacy.html" target="_blank" rel="noopener">' + esc(tl('개인정보처리방침 보기 →')) + '</a></span></label>' +
       '<p class="bm-err" id="bmErr" role="alert"></p>' +
       '<button type="submit" class="cx-btn bm-sub" id="bmSubmit">' + (BM.busy ? '⏳ ' + esc(tl('접수 중…')) : '🤝 ' + esc(tl('매칭 요청 보내기'))) + '</button>' +
-      '<p class="bm-foot">' + esc(tl('접수는')) + ' <b>' + esc(cfg.corp_code) + '</b> ' + esc(tl('코드로 멤버스 올인원에 등록되며, 담당자가 확인 후 후보 리스트와 미팅 가능 일정을 회신합니다.')) + '</p>' +
+      '<p class="bm-foot">' + esc(tl('접수는')) + ' <b>' + esc(dcode(cfg)) + '</b> ' + esc(tl('코드로 멤버스 올인원에 등록되며, 담당자가 확인 후 후보 리스트와 미팅 가능 일정을 회신합니다.')) + '</p>' +
       '</form>';
   }
   function bmRecapOf(d) {
@@ -3746,7 +3750,7 @@
     return '<div class="bm-done" id="bmDone" role="status">' +
       '<div class="bm-done-badge">✅ ' + esc(tl('접수 완료')) + '</div>' +
       '<h4>' + esc(tl('해외 바이어 · 파트너 찾기 요청이 접수되었습니다')) + '</h4>' +
-      '<p class="ref">' + esc(tl('접수번호')) + ' <b>' + esc(d.ref || '') + '</b> · ' + esc(tl('기업코드')) + ' <code>' + esc(cfg.corp_code) + '</code></p>' +
+      '<p class="ref">' + esc(tl('접수번호')) + ' <b>' + esc(d.ref || '') + '</b> · ' + esc(tl('기업코드')) + ' <code>' + esc(dcode(cfg)) + '</code></p>' +
       '<div class="bm-recap">' + bmRecapOf(d).map(function (x) { return '<span>' + esc(x) + '</span>'; }).join('') + '</div>' +
       '<p>' + esc(tl('담당자가 확인 후 후보 리스트와 미팅 가능 일정을 회신드립니다. 영업시간 30분 안에 연락드립니다.')) + '</p>' +
       '<div class="bm-done-acts">' +

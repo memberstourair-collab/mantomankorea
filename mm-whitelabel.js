@@ -225,7 +225,11 @@
         var cred = document.createElement('div');
         cred.className = 'wl-credit';
         cred.style.cssText = 'margin:10px 0 0;font-size:11px;line-height:1.6;color:#6b7f7d';
-        cred.innerHTML = (isCorp(ag) ? '기업 전용 예약 사이트 · 기업 코드 ' : '화이트라벨 예약 사이트 · 판매사 코드 ') + '<b style="color:#0D6E6B">' + esc(ag.code) + '</b> · 예약·발권 운영: MAN TO MAN Korea(맨투맨코리아) · MEMBERS Tour';
+        /* 2026-12-28 — 체험용 기업(CORP-DEMO)은 내부 코드를 숨기고 「체험용 미리보기」로 표기 */
+        var isDemoCorp = isCorp(ag) && ((ag.corp && ag.corp.demo) || /^CORP-DEMO$/i.test(String(ag.code || '')));
+        cred.innerHTML = isDemoCorp
+          ? '기업 전용 예약 사이트 · 체험용 미리보기 · 예약·발권 운영: MAN TO MAN Korea(맨투맨코리아) · MEMBERS Tour'
+          : ((isCorp(ag) ? '기업 전용 예약 사이트 · 기업 코드 ' : '화이트라벨 예약 사이트 · 판매사 코드 ') + '<b style="color:#0D6E6B">' + esc(ag.code) + '</b> · 예약·발권 운영: MAN TO MAN Korea(맨투맨코리아) · MEMBERS Tour');
         fc.parentNode.insertBefore(cred, fc.nextSibling);
       }
     }

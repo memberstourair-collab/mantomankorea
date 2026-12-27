@@ -97,7 +97,10 @@
     breaking: { ko: '속보', en: 'BREAKING', ja: '速報', zh: '快讯' },
     latest: { ko: '최신 기사', en: 'Latest stories', ja: '最新記事', zh: '最新报道' },
     leadLabel: { ko: '주요 기사', en: 'Top stories', ja: '主要記事', zh: '头条' },
-    railRank: { ko: '많이 읽은 기사', en: 'Most read', ja: 'よく読まれた記事', zh: '最多阅读' },
+    railRank: { ko: '추천 기사', en: 'Editor’s picks', ja: '編集部のおすすめ', zh: '编辑推荐' },
+    rankPick: { ko: '추천', en: 'Pick', ja: 'おすすめ', zh: '推荐' },
+    chipsMore: { ko: '더보기', en: 'More', ja: 'もっと見る', zh: '更多' },
+    chipsLess: { ko: '접기', en: 'Show less', ja: '閉じる', zh: '收起' },
     railRegion: { ko: '지역 특집', en: 'By place', ja: '地域特集', zh: '地方特辑' },
     railPassKicker: { ko: '맨투맨코리아 · SL 휴먼타임즈', en: 'MAN TO MAN Korea · SL Human Times', ja: 'MAN TO MANコリア · SL ヒューマンタイムズ', zh: 'MAN TO MAN 韩国 · SL 人类时报' },
     railPassTitle: { ko: '이 지역 여행, 한 번에 예약', en: 'Book the places you just read about', ja: 'この地域の旅をまとめて予約', zh: '把刚读到的旅行一次订好' },
@@ -694,7 +697,8 @@
 
   var STORE_KEY = 'hlt.savedArticles.v1';
   var LANG_KEY = 'hlt.lang';
-  var VIEWS = [14820, 11260, 9840, 8420, 7910, 6450, 5980, 5230, 4810];
+  /* 2026-12-28 — 임의 조회수(VIEWS) 제거: 「많이 읽은 기사」는 숫자 대신 「추천」 배지로 표기 */
+  var CHIPS_FIRST = 9;   /* 지역 칩은 대표 9개만 보이고 나머지는 「더보기」 */
 
   /* 2026-12-27 — 허브 상담·견적 문의 → Supabase inquiries (mm/index.html 과 같은 공개 publishable key · 같은 테이블·같은 payload)
      · kind='general' · site='mantoman' · 첫 줄 「[지역] 단체·맞춤 문의」 → 멤버스 올인원 오더·알림 목록에 그대로 표시
@@ -704,7 +708,7 @@
     key: 'sb_publishable_KRQt77DpmURpjOVdbA8Qpg_plVaDsHT'
   };
 
-  var state = { lang: 'ko', cat: 'all', place: null, query: '', saved: [], hub: null };
+  var state = { lang: 'ko', cat: 'all', place: null, query: '', saved: [], hub: null, chipsOpen: false };
   var HUB_IDS = ['agencies', 'entry', 'calendar', 'human', 'routes', 'tips'];
   var HUB_F = { reg: 'all', type: 'all', ent: 'all', month: 'all', field: 'all', rfrom: 'all' };
   var HUB_ACTIVE = null;   /* renderHub 가 채우는 현재 허브 id (이벤트 위임용) */
@@ -861,15 +865,17 @@
       items.push('<span class="ticker-item"><b>' + esc(catLabel(articleCat(a))) + '</b>' + esc(pick(a.title, state.lang)) + '</span>');
     });
     var html = items.join('');
+    /* 2026-12-28 — 끝없이 흐르는 속보를 위해 두 번째 사본은 스크린리더가 무시하도록 aria-hidden */
+    var copy = items.map(function (s) { return s.replace('<span class="ticker-item">', '<span class="ticker-item" aria-hidden="true">'); }).join('');
     var track = $('#tickerTrack');
-    track.innerHTML = html + html;
+    track.innerHTML = html + copy;
     track.style.animationDuration = Math.max(40, items.length * 9) + 's';
   }
 
-  function thumbHTML(a, cls) {
+  function thumbHTML(a, cls, lazy) {
     var thumb = a.img && a.img.src;
     if (thumb) {
-      return '<span class="story-thumb ' + (cls || '') + '"><img src="' + esc(thumb) + '" alt="' + esc(pick(a.title, state.lang)) + '" width="880" height="550" decoding="async"></span>';
+      return '<span class="story-thumb ' + (cls || '') + '"><img src="' + esc(thumb) + '" alt="' + esc(pick(a.title, state.lang)) + '" width="880" height="550" decoding="async"' + (lazy ? ' loading="lazy"' : '') + '></span>';
     }
     return '<span class="story-thumb story-thumb--text ' + (cls || '') + '"><span>SL</span></span>';
   }
@@ -916,7 +922,7 @@
   function cardHTML(a) {
     return '<article class="card' + (a.isUser ? ' card--desk' : '') + '">' +
       '<a href="#/article/' + esc(a.id) + '" data-open="' + esc(a.id) + '">' +
-      thumbHTML(a) + kickerHTML(a) +
+      thumbHTML(a, '', true) + kickerHTML(a) +
       '<h3>' + esc(pick(a.title, state.lang)) + '</h3>' +
       '<p class="card-dek">' + esc(pick(a.dek, state.lang)) + '</p>' +
       metaHTML(a, false) +
@@ -989,11 +995,10 @@
 
   function renderRank() {
     var list = allArticles().slice(0, 5);
-    $('#rankList').innerHTML = list.map(function (a, i) {
-      var v = VIEWS[i] || 4000;
+    $('#rankList').innerHTML = list.map(function (a) {
       return '<li><a href="#/article/' + esc(a.id) + '" data-open="' + esc(a.id) + '">' +
         esc(pick(a.title, state.lang)) +
-        '<span class="rank-place">' + esc(pick(a.place, state.lang)) + ' · ' + v.toLocaleString(LOCALE[state.lang]) + '</span></a></li>';
+        '<span class="rank-place">' + esc(pick(a.place, state.lang)) + ' · ' + esc(t('rankPick')) + '</span></a></li>';
     }).join('');
   }
 
@@ -1003,9 +1008,17 @@
       var p = pick(a.place, state.lang);
       if (p && places.indexOf(p) < 0) places.push(p);
     });
-    $('#regionChips').innerHTML = places.map(function (p) {
+    /* 2026-12-28 — 지역 칩 31개 → 대표 9개 + 「더보기」 접기/펼치기 */
+    var open = !!state.chipsOpen || (state.place ? places.indexOf(state.place) >= CHIPS_FIRST : false);
+    var shown = open ? places : places.slice(0, CHIPS_FIRST);
+    var html = shown.map(function (p) {
       return '<button type="button" data-place="' + esc(p) + '" aria-pressed="' + (state.place === p ? 'true' : 'false') + '">' + esc(p) + '</button>';
     }).join('');
+    if (places.length > CHIPS_FIRST) {
+      html += '<button type="button" class="chip-more" data-chips-toggle="1" aria-expanded="' + (open ? 'true' : 'false') + '">' +
+        esc(open ? t('chipsLess') : (t('chipsMore') + ' (' + (places.length - CHIPS_FIRST) + ')')) + '</button>';
+    }
+    $('#regionChips').innerHTML = html;
   }
 
   /* =========================================================================
@@ -1921,6 +1934,12 @@
         renderNav(); renderLead(); renderCards(); renderChips();
         var stream = $('#stream');
         if (stream.getBoundingClientRect().top < 0) stream.scrollIntoView({ block: 'start' });
+        return;
+      }
+      var chipsTog = e.target.closest('[data-chips-toggle]');
+      if (chipsTog) {
+        state.chipsOpen = !state.chipsOpen;
+        renderChips();
         return;
       }
       var placeBtn = e.target.closest('[data-place]');

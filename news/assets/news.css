@@ -286,6 +286,7 @@ html[lang^="zh"] .mast-title{letter-spacing:.1em;font-size:clamp(13px,1.4vw,17px
 }
 .chips button:hover{border-color:var(--teal-2);color:var(--teal)}
 .chips button[aria-pressed="true"]{background:var(--teal);border-color:var(--teal);color:#fff;font-weight:600}
+.chips button.chip-more{border-style:dashed;color:var(--teal);font-weight:600}
 
 .rail-pass{
   display:flex;flex-direction:column;gap:7px;color:#fff;padding:18px 18px 16px;

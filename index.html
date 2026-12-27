@@ -76,8 +76,11 @@ body{
   background-image:radial-gradient(1200px 480px at 50% -220px,#E4F9F7 0%,rgba(255,255,255,0) 72%),linear-gradient(180deg,#FFFFFF 0%,#FBFEFD 100%);
   background-repeat:no-repeat;
   color:var(--ink); line-height:1.55; -webkit-font-smoothing:antialiased;
+  word-break:keep-all; overflow-wrap:break-word;
   padding-bottom:calc(76px + var(--safe-b));
 }
+/* 한국어는 단어(어절) 단위로 줄바꿈 — 조사가 홀로 떨어지는 「만남 / 이」 깨짐 방지. 중국어·일본어는 기본 규칙 유지 */
+html[lang^="zh"] body,html[lang^="ja"] body{word-break:normal;overflow-wrap:break-word}
 img{max-width:100%;display:block}
 button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
 a{color:inherit;text-decoration:none}
@@ -1803,6 +1806,8 @@ body:has(#mmGate) #mbkFab{opacity:0!important;pointer-events:none!important}
 .dst-dots{position:absolute;right:12px;top:12px;z-index:3;display:flex;gap:5px;align-items:center;flex-wrap:wrap;justify-content:flex-end;max-width:70%}
 .dst-dot{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.55);padding:0;border:0}
 .dst-dot.on{background:#fff;width:18px;border-radius:999px}
+.dst-num{position:absolute;right:12px;top:12px;z-index:3;font-size:10.5px;font-weight:800;color:#fff;font-variant-numeric:tabular-nums;
+  background:rgba(6,30,28,.5);border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:3px 9px;-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
 .dst-count{position:absolute;left:12px;top:12px;z-index:3;font-size:10.5px;font-weight:800;color:#fff;
   background:rgba(6,30,28,.5);border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:3px 8px;-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
 @media (min-width:760px){
@@ -2247,7 +2252,7 @@ html[dir="rtl"] .kc-card h3,html[dir="rtl"] .kc-desc,html[dir="rtl"] .kc-band > 
                 <span class="lvh-promo-ic" aria-hidden="true">🏠</span>
                 <span class="lvh-promo-tx">
                   <b>글로벌 라이프관</b>
-                  <small>한국에 사는 외국인·다문화 가정을 위한 13가지 생활 서비스 · 주거·통신·교육·쇼핑·의료·뷰티·교통·면세·문화·일자리·창업·법률·세무·상조·장례·본국 송환</small>
+                  <small>한국에 사는 외국인·다문화 가정을 위한 13가지 생활 서비스 · 주거·통신·교육·쇼핑·의료·문화·일자리·창업·법률·뷰티·교통·면세·상조</small>
                 </span>
                 <span class="lvh-promo-go">글로벌 라이프관 열기</span>
               </a>
@@ -2337,8 +2342,8 @@ html[dir="rtl"] .kc-card h3,html[dir="rtl"] .kc-desc,html[dir="rtl"] .kc-band > 
 
 
         <div class="trust">
-          <div><b>15개 국어</b> 응대</div>
-          <div><b>24시간</b> 카톡 상담</div>
+          <div><b>사이트 15개 국어</b> · AI 상담 7개 국어</div>
+          <div><b>평일 09:00–18:00</b> 전담 매니저 · 야간·주말 24시간 긴급 SOS</div>
           <div><b>실시간</b> 항공·호텔</div>
           <div><b>안전</b> 예약·환불 규정</div>
         </div>
@@ -2779,7 +2784,7 @@ html[dir="rtl"] .pay-opt,html[dir="rtl"] .ag-ck{text-align:right}
     <div class="foot-biz foot-biz--seller">
       <div>여행 상품 판매·주최: 멤버스투어 (대표 이승우) · 사업자등록번호 209-06-64087 · 관광사업자 등록번호 제2019-000075호 <span>(2023.7.26 등록)</span></div>
     </div>
-    <div class="foot-hours">고객센터 평일 09:00–18:00 (KST) · 주말·공휴일 휴무</div>
+    <div class="foot-hours">상담 평일 09:00–18:00 (KST) 전담 매니저 · 야간·주말 24시간 긴급 SOS · AI 자동응대 24시간</div>
     <div class="foot-sos">🆘 24시간 긴급 SOS <a href="#" data-act="sos-out">✈️ 해외 현지 경찰·구급·대사관</a> <a href="#" data-act="sos-in">🇰🇷 국내 112·119·1330</a></div>
     <p class="foot-note">상품 요금·일정은 예시이며, 실제 확정 요금은 예약 상담에서 안내합니다. 취소·환불 기준은 <a href="/terms.html">이용약관</a>에 있습니다.</p>
         <div class="cg-legal cg-legal--page" data-cg="legal"><span class="cg-c">© 2026 MAN TO MAN Korea · MEMBERS Tour. All rights reserved.</span><span class="cg-p">무단 복제 금지 · 배포·크롤링 금지</span><a class="cg-link" href="/rights.html">저작권 정책 · Copyright Policy</a></div>
@@ -2795,64 +2800,63 @@ html[dir="rtl"] .pay-opt,html[dir="rtl"] .ag-ck{text-align:right}
   </div>
   <div class="mmmn-body">
     <div class="mmmn-g">
-      <h4>브랜드 · 그룹</h4>
-      <a class="mmmn-i" href="#brand" data-mmmn-go="#brand"><span class="ic">🏛️</span><span class="tx"><b>MEMBERS TOUR GROUP</b><small>모체 + 5개 브랜드 · 브랜드 섹션</small></span><span class="go">›</span></a>
-      <a class="mmmn-i" href="#about" data-mmmn-go="#about"><span class="ic">📘</span><span class="tx"><b>브랜드 스토리</b><small>About · 모체 정의 · 슬로건 · 그룹 구조</small></span><span class="go">›</span></a>
-      <a class="mmmn-i" href="https://memberstourkorea.com" data-mmmn-go="https://memberstourkorea.com"><span class="ic">🤝</span><span class="tx"><b>MEMBERS TOUR</b><small>멤버스투어 · 인바운드 여행 DMC · B2B</small></span><span class="go">›</span></a>
-      <a class="mmmn-i" href="https://memberstourkorea.com/jewelry/" data-mmmn-go="https://memberstourkorea.com/jewelry/"><span class="ic">💛</span><span class="tx"><b>멤버스 골드 · MEMBERS GOLD</b><small>금 도소매 쥬얼리 24K·18K·14K · 종로 쇼룸</small></span><span class="go">›</span></a>
+    <h4>여행 상품</h4>
+    <button type="button" class="mmmn-i" data-mmmn-scope="in"><span class="ic">🇰🇷</span><span class="tx"><b>국내(인바운드) 상품</b><small>방한 시장 권역 칩 · 국내 여행 상품</small></span><span class="go">›</span></button>
+    <button type="button" class="mmmn-i" data-mmmn-scope="out"><span class="ic">✈️</span><span class="tx"><b>해외(아웃바운드) 상품</b><small>국가 · 세부지역 칩 · 해외 여행 상품</small></span><span class="go">›</span></button>
+    <button type="button" class="mmmn-i" data-mmmn-act="golf"><span class="ic">⛳</span><span class="tx"><b>골프 채널</b><small>국내 골프 · 해외 골프 — 그린피·카트·캐디</small></span><span class="go">›</span></button>
+    <button type="button" class="mmmn-i" data-mmmn-act="parkgolf"><span class="ic">🏌️</span><span class="tx"><b>파크골프 채널</b><small>국내 파크골프 · 해외 파크골프 — 동호회·시니어</small></span><span class="go">›</span></button>
+    <a class="mmmn-i" href="#channels" data-mmmn-go="#channels"><span class="ic">🧭</span><span class="tx"><b>한 번에 예약</b><small>항공 · 호텔 · 입장권 · 단체</small></span><span class="go">›</span></a>
+    <a class="mmmn-i" href="/talk.html"><span class="ic">💬</span><span class="tx"><b>Mtalk (엠톡) — 전용 메신저</b><small>손님·가이드·인솔자 · 15개 국어 · 코드로 입장</small></span><span class="go">›</span></a>
+    <button type="button" class="mmmn-i" data-mmmn-act="inquiry"><span class="ic">📝</span><span class="tx"><b>단체 · 맞춤 문의</b><small>기업 · 골프 · 성지순례 · 학생단체</small></span><span class="go">›</span></button>
+    <a class="mmmn-i" href="#bohun" data-mmmn-go="#bohun"><span class="ic">🎖️</span><span class="tx"><b>국가유공자 · 보훈 우대</b><small>KTX·철도 · 고궁·입장권 우대 · 보훈단체 맞춤</small></span><span class="go">›</span></a>
     </div>
     <div class="mmmn-g">
-      <h4>미디어 · 채널</h4>
-      <a class="mmmn-i" href="#mlive" data-mmmn-go="#mlive"><span class="ic">📺</span><span class="tx"><b>엠라이브 (M-Live) · 엠튜브</b><small>라이브쇼핑 영상 · 바로 예약 · 장바구니</small></span><span class="go">›</span></a>
-      <button type="button" class="mmmn-i" data-spot-open><span class="ic">📍</span><span class="tx"><b>여긴 어디지?</b><small>영상·사진 올리면 여행지 바로 찾기</small></span><span class="go">›</span></button>
-      <a class="mmmn-i" href="/news/" data-mmmn-go="/news/"><span class="ic">📰</span><span class="tx"><b>SL 휴먼타임즈</b><small>SKY · ♥ · LAND — 하늘과 땅을 잇는 사람 중심의 트래블 타임즈</small></span><span class="go">›</span></a>
+    <h4>예약 · 서비스</h4>
+    <a class="mmmn-i" href="#hotels" data-mmmn-go="#hotels"><span class="ic">🏨</span><span class="tx"><b>실시간 호텔 검색</b><small>서울·도쿄·방콕 … 원화 요금 실시간 비교</small></span><span class="go">›</span></a>
+    <button type="button" class="mmmn-i" data-wfx-open><span class="ic">🌤️</span><span class="tx"><b>오늘 날씨 · 환율</b><small>현지 날씨 · 주요 통화 환율 · 계산기</small></span><span class="go">›</span></button>
+    <button type="button" class="mmmn-i" data-mmmn-act="flights"><span class="ic">✈️</span><span class="tx"><b>실시간 항공권 검색</b><small>구글 플라이트 최저가</small></span><span class="go">›</span></button>
+    <button type="button" class="mmmn-i" data-mmmn-act="farealert"><span class="ic">🔔</span><span class="tx"><b>항공 특가 알림</b><small>관심 노선 가격이 떨어지면 알려드려요</small></span><span class="go">›</span></button>
+    <button type="button" class="mmmn-i" data-mmmn-act="mybookings"><span class="ic">🎫</span><span class="tx"><b>내 예약</b><small>예약·견적 진행 상황</small></span><span class="go">›</span></button>
+    <a class="mmmn-i" href="?keyring=demo" data-mmmn-go="?keyring=demo"><span class="ic">🔑</span><span class="tx"><b>AI 키링 비서 · 여행 패스</b><small>키링 데모 보기</small></span><span class="go">›</span></a>
+    <a class="mmmn-i" href="/map.html" data-mmmn-go="/map.html"><span class="ic">🗺️</span><span class="tx"><b>일정표 올려 동선 보기</b><small>여행 지도 · 동선 · 길찾기 · 관광지 정보</small></span><span class="go">›</span></a>
+    <button type="button" class="mmmn-i" data-mmmn-act="genie"><span class="ic">✨</span><span class="tx"><b>지니 AI 상담</b><small>상품 추천 · 일정 상담</small></span><span class="go">›</span></button>
     </div>
     <div class="mmmn-g">
-      <h4>쇼핑 · 유통</h4>
-      <a class="mmmn-i" href="#mkmart" data-mmmn-act="mkmart"><span class="ic">🛒</span><span class="tx"><b>MK 쇼핑</b><small>멤버스코리아 마트 · 직구/유통</small></span><span class="go">›</span></a>
-      <a class="mmmn-i" href="#mkkfood" data-mmmn-act="mkkfood"><span class="ic">🍜</span><span class="tx"><b>K-FOOD MALL</b><small>라면·김치·김·홍삼·장류·전통차 — 국내 배달 · 해외 직구 EMS</small></span><span class="go">›</span></a>
-    </div>
-
-    <div class="mmmn-g">
-      <h4>생활 · 정착</h4>
-      <a class="mmmn-i" href="#living" data-mmmn-go="#living"><span class="ic">🏠</span><span class="tx"><b>글로벌 라이프관</b><small>주거·통신·교육·의료·뷰티·교통·면세·일자리·창업·법률·세무·상조 — 13대 서비스</small></span><span class="go">›</span></a>
-      <a class="mmmn-i" href="#sangjo" data-mmmn-go="#sangjo"><span class="ic">🕊️</span><span class="tx"><b>상조 · 라이프케어</b><small>장례·후불제 상조 · 본국 송환·유해 운구 · 크루즈 전환 · 상조회사 입점</small></span><span class="go">›</span></a>
-      <a class="mmmn-i" href="#living" data-mmmn-go="#living"><span class="ic">🚀</span><span class="tx"><b>창업 · 비즈니스 교육</b><small>사업자등록·세무·비자 기초 상담</small></span><span class="go">›</span></a>
+    <h4>비즈니스</h4>
+    <a class="mmmn-i" href="/corp/" data-mmmn-go="/corp/"><span class="ic">🏢</span><span class="tx"><b>기업 전용관 (B2E)</b><small>출장 항공·호텔 · 기업 실시간 통역 · 비즈니스 골프 · 월말 정산</small></span><span class="go">›</span></a>
+    <a class="mmmn-i" href="https://memberstourkorea.com/#partner" target="_blank" rel="noopener" data-mmmn-go="https://memberstourkorea.com/#partner"><span class="ic">🤝</span><span class="tx"><b>파트너·판매사 등록</b><small>나두 여행사다 · 내 로고로 여행사 열기 — 멤버스투어로 이동</small></span><span class="go">↗</span></a>
+    <a class="mmmn-i" href="https://memberstourkorea.com" target="_blank" rel="noopener" data-mmmn-go="https://memberstourkorea.com"><span class="ic">🏢</span><span class="tx"><b>멤버스투어 B2B</b><small>memberstourkorea.com</small></span><span class="go">↗</span></a>
     </div>
     <div class="mmmn-g">
-      <h4>여행 상품</h4>
-      <button type="button" class="mmmn-i" data-mmmn-scope="in"><span class="ic">🇰🇷</span><span class="tx"><b>국내(인바운드) 상품</b><small>방한 시장 권역 칩 · 국내 여행 상품</small></span><span class="go">›</span></button>
-      <button type="button" class="mmmn-i" data-mmmn-scope="out"><span class="ic">✈️</span><span class="tx"><b>해외(아웃바운드) 상품</b><small>국가 · 세부지역 칩 · 해외 여행 상품</small></span><span class="go">›</span></button>
-      <button type="button" class="mmmn-i" data-mmmn-act="golf"><span class="ic">⛳</span><span class="tx"><b>골프 채널</b><small>국내 골프 · 해외 골프 — 그린피·카트·캐디</small></span><span class="go">›</span></button>
-      <button type="button" class="mmmn-i" data-mmmn-act="parkgolf"><span class="ic">🏌️</span><span class="tx"><b>파크골프 채널</b><small>국내 파크골프 · 해외 파크골프 — 동호회·시니어</small></span><span class="go">›</span></button>
-      <a class="mmmn-i" href="#channels" data-mmmn-go="#channels"><span class="ic">🧭</span><span class="tx"><b>한 번에 예약</b><small>항공 · 호텔 · 입장권 · 단체</small></span><span class="go">›</span></a>
-      <a class="mmmn-i" href="/talk.html"><span class="ic">💬</span><span class="tx"><b>Mtalk (엠톡) — 전용 메신저</b><small>손님·가이드·인솔자 · 15개 국어 · 코드로 입장</small></span><span class="go">›</span></a>
-      <button type="button" class="mmmn-i" data-mmmn-act="inquiry"><span class="ic">📝</span><span class="tx"><b>단체 · 맞춤 문의</b><small>기업 · 골프 · 성지순례 · 학생단체</small></span><span class="go">›</span></button>
-      <a class="mmmn-i" href="#bohun" data-mmmn-go="#bohun"><span class="ic">🎖️</span><span class="tx"><b>국가유공자 · 보훈 우대</b><small>KTX·철도 · 고궁·입장권 우대 · 보훈단체 맞춤</small></span><span class="go">›</span></a>
+    <h4>도움말</h4>
+    <button type="button" class="mmmn-i" data-mmmn-act="guide"><span class="ic">📖</span><span class="tx"><b>이용 가이드북</b><small>사이트 사용법 한 번에</small></span><span class="go">›</span></button>
+    <button type="button" class="mmmn-i" data-mmmn-act="inquiry"><span class="ic">💌</span><span class="tx"><b>문의하기</b><small>카톡 · 메일 · 전화</small></span><span class="go">›</span></button>
+    <a class="mmmn-i" href="/privacy.html" data-mmmn-go="/privacy.html"><span class="ic">🔒</span><span class="tx"><b>개인정보처리방침</b><small>Privacy policy</small></span><span class="go">›</span></a>
+    <a class="mmmn-i" href="tel:+827075475947" data-mmmn-go="tel:+827075475947"><span class="ic">📞</span><span class="tx"><b>고객센터 전화</b><small>070-7547-5947</small></span><span class="go">›</span></a>
     </div>
     <div class="mmmn-g">
-      <h4>예약 · 서비스</h4>
-      <a class="mmmn-i" href="#hotels" data-mmmn-go="#hotels"><span class="ic">🏨</span><span class="tx"><b>실시간 호텔 검색</b><small>서울·도쿄·방콕 … 원화 요금 실시간 비교</small></span><span class="go">›</span></a>
-      <button type="button" class="mmmn-i" data-wfx-open><span class="ic">🌤️</span><span class="tx"><b>오늘 날씨 · 환율</b><small>현지 날씨 · 주요 통화 환율 · 계산기</small></span><span class="go">›</span></button>
-      <button type="button" class="mmmn-i" data-mmmn-act="flights"><span class="ic">✈️</span><span class="tx"><b>실시간 항공권 검색</b><small>구글 플라이트 최저가</small></span><span class="go">›</span></button>
-      <button type="button" class="mmmn-i" data-mmmn-act="farealert"><span class="ic">🔔</span><span class="tx"><b>항공 특가 알림</b><small>관심 노선 가격이 떨어지면 알려드려요</small></span><span class="go">›</span></button>
-      <button type="button" class="mmmn-i" data-mmmn-act="mybookings"><span class="ic">🎫</span><span class="tx"><b>내 예약</b><small>예약·견적 진행 상황</small></span><span class="go">›</span></button>
-      <a class="mmmn-i" href="?keyring=demo" data-mmmn-go="?keyring=demo"><span class="ic">🔑</span><span class="tx"><b>AI 키링 비서 · 여행 패스</b><small>키링 데모 보기</small></span><span class="go">›</span></a>
-      <a class="mmmn-i" href="/map.html" data-mmmn-go="/map.html"><span class="ic">🗺️</span><span class="tx"><b>일정표 올려 동선 보기</b><small>여행 지도 · 동선 · 길찾기 · 관광지 정보</small></span><span class="go">›</span></a>
-      <button type="button" class="mmmn-i" data-mmmn-act="genie"><span class="ic">✨</span><span class="tx"><b>지니 AI 상담</b><small>상품 추천 · 일정 상담</small></span><span class="go">›</span></button>
+    <h4>브랜드 · 그룹</h4>
+    <a class="mmmn-i" href="#brand" data-mmmn-go="#brand"><span class="ic">🏛️</span><span class="tx"><b>MEMBERS TOUR GROUP</b><small>모체 + 5개 브랜드 · 브랜드 섹션</small></span><span class="go">›</span></a>
+    <a class="mmmn-i" href="#about" data-mmmn-go="#about"><span class="ic">📘</span><span class="tx"><b>브랜드 스토리</b><small>About · 모체 정의 · 슬로건 · 그룹 구조</small></span><span class="go">›</span></a>
+    <a class="mmmn-i" href="https://memberstourkorea.com" data-mmmn-go="https://memberstourkorea.com"><span class="ic">🤝</span><span class="tx"><b>MEMBERS TOUR</b><small>멤버스투어 · 인바운드 여행 DMC · B2B</small></span><span class="go">›</span></a>
+    <a class="mmmn-i" href="https://memberstourkorea.com/jewelry/" data-mmmn-go="https://memberstourkorea.com/jewelry/"><span class="ic">💛</span><span class="tx"><b>멤버스 골드 · MEMBERS GOLD</b><small>금 도소매 쥬얼리 24K·18K·14K · 종로 쇼룸</small></span><span class="go">›</span></a>
     </div>
     <div class="mmmn-g">
-      <h4>비즈니스</h4>
-      <a class="mmmn-i" href="/corp/" data-mmmn-go="/corp/"><span class="ic">🏢</span><span class="tx"><b>기업 전용관 (B2E)</b><small>출장 항공·호텔 · 기업 실시간 통역 · 비즈니스 골프 · 월말 정산</small></span><span class="go">›</span></a>
-      <a class="mmmn-i" href="https://memberstourkorea.com/#partner" target="_blank" rel="noopener" data-mmmn-go="https://memberstourkorea.com/#partner"><span class="ic">🤝</span><span class="tx"><b>파트너·판매사 등록</b><small>나두 여행사다 · 내 로고로 여행사 열기 — 멤버스투어로 이동 ↗</small></span><span class="go">↗</span></a>
-      <a class="mmmn-i" href="https://memberstourkorea.com" target="_blank" rel="noopener" data-mmmn-go="https://memberstourkorea.com"><span class="ic">🏢</span><span class="tx"><b>멤버스투어 B2B</b><small>memberstourkorea.com ↗</small></span><span class="go">↗</span></a>
+    <h4>미디어 · 채널</h4>
+    <a class="mmmn-i" href="#mlive" data-mmmn-go="#mlive"><span class="ic">📺</span><span class="tx"><b>엠라이브 (M-Live) · 엠튜브</b><small>라이브쇼핑 영상 · 바로 예약 · 장바구니</small></span><span class="go">›</span></a>
+    <button type="button" class="mmmn-i" data-spot-open><span class="ic">📍</span><span class="tx"><b>여긴 어디지?</b><small>영상·사진 올리면 여행지 바로 찾기</small></span><span class="go">›</span></button>
+    <a class="mmmn-i" href="/news/" data-mmmn-go="/news/"><span class="ic">📰</span><span class="tx"><b>SL 휴먼타임즈</b><small>SKY · ♥ · LAND — 하늘과 땅을 잇는 사람 중심의 트래블 타임즈</small></span><span class="go">›</span></a>
     </div>
     <div class="mmmn-g">
-      <h4>도움말</h4>
-      <button type="button" class="mmmn-i" data-mmmn-act="guide"><span class="ic">📖</span><span class="tx"><b>이용 가이드북</b><small>사이트 사용법 한 번에</small></span><span class="go">›</span></button>
-      <button type="button" class="mmmn-i" data-mmmn-act="inquiry"><span class="ic">💌</span><span class="tx"><b>문의하기</b><small>카톡 · 메일 · 전화</small></span><span class="go">›</span></button>
-      <a class="mmmn-i" href="/privacy.html" data-mmmn-go="/privacy.html"><span class="ic">🔒</span><span class="tx"><b>개인정보처리방침</b><small>Privacy policy</small></span><span class="go">›</span></a>
-      <a class="mmmn-i" href="tel:+827075475947" data-mmmn-go="tel:+827075475947"><span class="ic">📞</span><span class="tx"><b>고객센터 전화</b><small>070-7547-5947</small></span><span class="go">›</span></a>
+    <h4>쇼핑 · 유통</h4>
+    <a class="mmmn-i" href="#mkmart" data-mmmn-act="mkmart"><span class="ic">🛒</span><span class="tx"><b>MK 쇼핑</b><small>멤버스코리아 마트 · 직구/유통</small></span><span class="go">›</span></a>
+    <a class="mmmn-i" href="#mkkfood" data-mmmn-act="mkkfood"><span class="ic">🍜</span><span class="tx"><b>K-FOOD MALL</b><small>라면·김치·김·홍삼·장류·전통차 — 국내 배달 · 해외 직구 EMS</small></span><span class="go">›</span></a>
+    </div>
+    <div class="mmmn-g">
+    <h4>생활 · 정착</h4>
+    <a class="mmmn-i" href="#living" data-mmmn-go="#living"><span class="ic">🏠</span><span class="tx"><b>글로벌 라이프관</b><small>주거·통신·교육·쇼핑·의료·문화·일자리·창업·법률·뷰티·교통·면세·상조 — 13대 서비스</small></span><span class="go">›</span></a>
+    <a class="mmmn-i" href="#sangjo" data-mmmn-go="#sangjo"><span class="ic">🕊️</span><span class="tx"><b>상조 · 라이프케어</b><small>장례·후불제 상조 · 본국 송환·유해 운구 · 크루즈 전환 · 상조회사 입점</small></span><span class="go">›</span></a>
+    <a class="mmmn-i" href="#living" data-mmmn-go="#living"><span class="ic">🚀</span><span class="tx"><b>창업 · 비즈니스 교육</b><small>사업자등록·세무·비자 기초 상담</small></span><span class="go">›</span></a>
     </div>
   </div>
 </aside>
@@ -2949,11 +2953,70 @@ html[dir="rtl"] .pay-opt,html[dir="rtl"] .ag-ck{text-align:right}
   <a class="tab" href="#" data-act="inquiry"><span>✉️</span>문의</a>
 </nav>
 
+<style id="mm-quick-20261228">
+/* 2026-12-28 — 모바일(375~430px) 플로팅 통합: 통역 · AI 맞춤 설계 · 내 예약 · 지니 AI → 1개 확장형 「바로가기」 버튼 */
+.mmq{display:none}
+/* 2026-12-28 — 기업 전용관(/corp/)·시트(z60) 위로 떠 있던 우하단 「내 예약」(#mbkFab z94) 등 플로팅의 z-index 충돌 해결 */
+html.mm-corp-on #mbkFab{z-index:55!important}
+html.mm-corp-on .genie-fab,html.mm-corp-on .pt-dock{z-index:55!important}
+@media (max-width:759px){
+  .pt-dock, #mbkRoot #mbkFab, .genie-fab{display:none!important}
+  .top-actions .ghost[data-act="mybookings"]{display:none}
+  .mmq{display:block;position:fixed;right:12px;bottom:calc(66px + var(--safe-b));z-index:58}
+  .mmq-fab{display:flex;align-items:center;gap:5px;height:46px;padding:0 14px 0 12px;border-radius:999px;border:0;
+    background:linear-gradient(180deg,#12AFAB,#0B8F8C);color:#fff;font:800 12px/1 inherit;letter-spacing:-.02em;
+    box-shadow:0 14px 30px rgba(11,143,140,.36)}
+  .mmq-fab span{font-size:17px;line-height:1;display:block;transition:transform .18s ease}
+  .mmq.open .mmq-fab span{transform:rotate(45deg)}
+  .mmq-list{position:absolute;right:0;bottom:56px;display:flex;flex-direction:column;gap:7px;align-items:flex-end}
+  .mmq-list[hidden]{display:none}
+  .mmq-item{display:inline-flex;align-items:center;gap:6px;height:40px;padding:0 13px 0 11px;border-radius:999px;border:1px solid var(--teal-line);
+    background:rgba(255,255,255,.98);color:var(--ink);font:800 12px/1 inherit;letter-spacing:-.02em;
+    box-shadow:0 10px 24px -14px rgba(11,34,57,.5);white-space:nowrap}
+  .mmq-item .em{font-size:15px;line-height:1}
+  .mmq-item:active{transform:scale(.97)}
+  html.mm-sheet-open .mmq, html.mmmn-lock .mmq, body:has(#sheet.open) .mmq, body:has(.mmmn-shell.on) .mmq,
+  body:has(#geniePanel.open) .mmq{opacity:0!important;pointer-events:none!important}
+  body:has(#mmGate) .mmq{display:none!important}
+}
+</style>
+<div class="mmq" id="mmQuick" aria-label="빠른 도구">
+  <div class="mmq-list" id="mmQuickList" hidden>
+    <button type="button" class="mmq-item" data-mmq-act="tr"><span class="em" aria-hidden="true">🗣</span>통역</button>
+    <button type="button" class="mmq-item" data-mmq-act="pl"><span class="em" aria-hidden="true">✨</span>AI 맞춤 설계</button>
+    <button type="button" class="mmq-item" data-act="mybookings"><span class="em" aria-hidden="true">🧺</span>내 예약</button>
+    <button type="button" class="mmq-item" data-mmq-act="genie"><span class="em" aria-hidden="true">🤖</span>지니 AI</button>
+  </div>
+  <button type="button" class="mmq-fab" id="mmQuickFab" aria-expanded="false" aria-controls="mmQuickList" aria-label="빠른 도구 열기"><span aria-hidden="true">＋</span><b>바로가기</b></button>
+</div>
+<script>
+/* 2026-12-28 — 모바일 통합 바로가기: 기존 도구(통역 · AI 맞춤 설계 · 내 예약 · 지니 AI)를 그대로 호출 */
+(function () {
+  var box = document.getElementById('mmQuick'), fab = document.getElementById('mmQuickFab'), list = document.getElementById('mmQuickList');
+  if (!box || !fab || !list) return;
+  function setOpen(on) { box.classList.toggle('open', !!on); list.hidden = !on; fab.setAttribute('aria-expanded', on ? 'true' : 'false'); }
+  fab.addEventListener('click', function (e) { e.preventDefault(); setOpen(list.hidden); });
+  box.addEventListener('click', function (e) {
+    var it = e.target.closest ? e.target.closest('[data-mmq-act]') : null; if (!it) return;
+    var k = it.getAttribute('data-mmq-act');
+    if (k === 'tr') { var b = document.querySelector('#ptDock [data-pt-open="tr"]'); if (b) b.click(); }
+    else if (k === 'pl') { var b2 = document.querySelector('#ptDock [data-pt-open="pl"]'); if (b2) b2.click(); }
+    else if (k === 'genie') { var g = document.getElementById('genieFab'); if (g) g.click(); }
+    setOpen(false);
+  });
+  document.addEventListener('click', function (e) {
+    if (!box.classList.contains('open')) return;
+    if (e.target.closest && e.target.closest('#mmQuick')) return;
+    setOpen(false);
+  });
+})();
+</script>
+
 <div class="genie" id="genieWidget">
   <button class="genie-fab" id="genieFab" aria-controls="geniePanel" aria-expanded="false" aria-label="지니 AI 상담"><span>🤖</span><b>지니 AI</b></button>
   <section class="genie-panel" id="geniePanel" aria-hidden="true">
     <header>
-      <div class="g-h"><b>지니 AI</b><small>상품 추천 · 일정 상담 · 15개 국어</small></div>
+      <div class="g-h"><b>지니 AI</b><small>상품 추천 · 일정 상담 · 7개 국어</small></div>
       <select id="genieLang" aria-label="언어">
         <option value="ko">한국어</option><option value="en">EN</option><option value="zh">中文</option>
         <option value="ja">日本語</option><option value="ru">RU</option><option value="es">ES</option><option value="vi">VI</option>
@@ -3414,6 +3477,8 @@ html.mm-sheet-open #mbkFab,html.mm-sheet-open .genie-fab,html.mm-sheet-open .pt-
 .fl-ab-chips{display:flex;flex-wrap:wrap;gap:6px}
 .fl-ab-chips button{font-size:12px;font-weight:800;padding:6px 11px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink2);cursor:pointer;font-family:inherit;white-space:nowrap}
 .fl-ab-chips button.on{background:var(--teal-deep);border-color:var(--teal-deep);color:#fff}
+.fl-ab-chips .fl-ab-soldtog{border-style:dashed;border-color:#D9B66A;background:#FFFBF0;color:#7A5A12}
+.fl-ab-chips .fl-ab-soldtog.on{background:#7A5A12;border-color:#7A5A12;color:#fff}
 .fl-ab-list{margin-top:10px}
 .fl-ab-card{border:1px solid var(--line);border-radius:16px;padding:12px;margin:0 0 10px;
   background:linear-gradient(160deg,#F1FBFA 0%,#FFFFFF 70%);cursor:pointer;box-shadow:0 8px 20px -18px rgba(10,60,58,.55)}
@@ -4078,12 +4143,23 @@ function mmSoldLabel(kind) {
    ========================================================================== */
 var MM_PORTS = {"ICN": {"ko": "인천", "en": "Incheon", "zh": "仁川", "zh-TW": "仁川", "ja": "仁川", "ru": "Инчхон", "th": "อินชอน", "ar": "إنتشون", "hi": "इंचियोन", "el": "Ίντσον", "he": "אינצ׳ון"}, "GMP": {"ko": "김포", "en": "Gimpo", "zh": "金浦", "zh-TW": "金浦", "ja": "金浦", "ru": "Кимпо", "th": "คิมโป", "ar": "كيمبو", "hi": "गिम्पो", "el": "Κίμπο", "he": "קימפו"}, "PUS": {"ko": "부산·김해", "en": "Busan·Gimhae", "zh": "釜山·金海", "zh-TW": "釜山·金海", "ja": "釜山・金海", "ru": "Пусан·Кимхэ", "th": "ปูซาน·คิมแฮ", "ar": "بوسان·كيمهاي", "hi": "बुसान·गिमहे", "el": "Πουσάν·Κίμχε", "he": "בוסאן·קימה"}, "TAE": {"ko": "대구", "en": "Daegu", "zh": "大邱", "zh-TW": "大邱", "ja": "大邱", "ru": "Тэгу", "th": "แทกู", "ar": "دايغو", "hi": "देगू", "el": "Τεγκού", "he": "טגו"}, "CJJ": {"ko": "청주", "en": "Cheongju", "zh": "清州", "zh-TW": "清州", "ja": "清州", "ru": "Чхонджу", "th": "ชองจู", "ar": "تشونغجو", "hi": "चेओंगजू", "el": "Τσόνγκτζου", "he": "צ׳ונגג׳ו"}, "MWX": {"ko": "무안", "en": "Muan", "zh": "务安", "zh-TW": "務安", "ja": "務安", "ru": "Муан", "th": "มูอัน", "ar": "موآن", "hi": "मुआन", "el": "Μουάν", "he": "מואן"}, "CJU": {"ko": "제주", "en": "Jeju", "zh": "济州", "zh-TW": "濟州", "ja": "済州", "ru": "Чеджу", "th": "เชจู", "ar": "جيجو", "hi": "जेजू", "el": "Τζέτζου", "he": "ג׳ג׳ו"}, "YNY": {"ko": "양양", "en": "Yangyang", "zh": "襄阳", "zh-TW": "襄陽", "ja": "襄陽", "ru": "Янъян", "th": "ยังยาง", "ar": "يانغيانغ", "hi": "यांगयांग", "el": "Γιανγκγιάνγκ", "he": "יאנגיאנג"}, "KWJ": {"ko": "광주", "en": "Gwangju", "zh": "光州", "zh-TW": "光州", "ja": "光州", "ru": "Кванджу", "th": "ควังจู", "ar": "غوانغجو", "hi": "ग्वांगजू", "el": "Γκβανγκτζού", "he": "גוואנגג׳ו"}, "RSU": {"ko": "여수", "en": "Yeosu", "zh": "丽水", "zh-TW": "麗水", "ja": "麗水", "ru": "Йосу", "th": "ยอซู", "ar": "يوسو", "hi": "येओसू", "el": "Γέοσου", "he": "יוסו"}, "USN": {"ko": "울산", "en": "Ulsan", "zh": "蔚山", "zh-TW": "蔚山", "ja": "蔚山", "ru": "Ульсан", "th": "อุลซาน", "ar": "ألسان", "hi": "उल्सान", "el": "Ούλσαν", "he": "אולסן"}, "KPO": {"ko": "포항경주", "en": "Pohang·Gyeongju", "zh": "浦项·庆州", "zh-TW": "浦項·慶州", "ja": "浦項・慶州", "ru": "Пхохан·Кёнджу", "th": "โพฮัง·คยองจู", "ar": "بوهانغ·كيونغجو", "hi": "पोहांग·ग्योंगजू", "el": "Πόχανγκ·Κιόνγκτζου", "he": "פוהאנג·קיונגג׳ו"}, "HIN": {"ko": "사천", "en": "Sacheon", "zh": "泗川", "zh-TW": "泗川", "ja": "泗川", "ru": "Сачхон", "th": "ซาชอน", "ar": "ساتشون", "hi": "साचिओन", "el": "Σατσόν", "he": "סאצ׳ון"}, "WJU": {"ko": "원주", "en": "Wonju", "zh": "原州", "zh-TW": "原州", "ja": "原州", "ru": "Вонджу", "th": "วอนจู", "ar": "وونجو", "hi": "वोन्जू", "el": "Γουόντζου", "he": "וונג׳ו"}, "ICNP": {"ko": "인천항", "en": "Incheon Port", "zh": "仁川港", "zh-TW": "仁川港", "ja": "仁川港", "ru": "Порт Инчхон", "th": "ท่าเรืออินชอน", "ar": "ميناء إنتشون", "hi": "इंचियोन बंदरगाह", "el": "Λιμάνι Ίντσον", "he": "נמל אינצ׳ון"}, "KUNP": {"ko": "군산항", "en": "Gunsan Port", "zh": "群山港", "zh-TW": "群山港", "ja": "群山港", "ru": "Порт Кунсан", "th": "ท่าเรือคุนซาน", "ar": "ميناء غونسان", "hi": "गुनसान बंदरगाह", "el": "Λιμάνι Κουνσάν", "he": "נמל גונסאן"}, "PUSP": {"ko": "부산항", "en": "Busan Port", "zh": "釜山港", "zh-TW": "釜山港", "ja": "釜山港", "ru": "Порт Пусан", "th": "ท่าเรือปูซาน", "ar": "ميناء بوسان", "hi": "बुसान बंदरगाह", "el": "Λιμάνι Πουσάν", "he": "נמל בוסאן"}};
 var MM_PORT_GRP = { ICN: 'icn', GMP: 'icn', PUS: 'pus', TAE: 'tae', CJJ: 'cjj', MWX: 'mwx', CJU: 'cju' };
-var MM_AB_L = {"depTitle": {"ko": "출발지", "en": "Departure", "zh": "出发地", "zh-TW": "出發地", "ja": "出発地", "ru": "Пункт вылета", "es": "Salida", "vi": "Nơi khởi hành", "th": "ต้นทาง", "id": "Keberangkatan", "fr": "Départ", "ar": "مكان المغادرة", "hi": "प्रस्थान", "el": "Αφετηρία", "he": "מוצא"}, "depSub": {"ko": "지방공항·항구에서 출발하는 상품을 골라 보세요", "en": "Filter by regional airport or port", "zh": "按地方机场·港口筛选", "zh-TW": "依地方機場·港口篩選", "ja": "地方空港・港からの出発で絞り込み", "ru": "Фильтр по региональным аэропортам и портам", "es": "Filtra por aeropuerto o puerto regional", "vi": "Lọc theo sân bay hoặc cảng địa phương", "th": "กรองตามสนามบินหรือท่าเรือท้องถิ่น", "id": "Saring berdasarkan bandara atau pelabuhan daerah", "fr": "Filtrer par aéroport ou port régional", "ar": "التصفية حسب المطار أو الميناء الإقليمي", "hi": "क्षेत्रीय हवाई अड्डे या बंदरगाह से फ़िल्टर करें", "el": "Φίλτρο ανά περιφερειακό αεροδρόμιο ή λιμάνι", "he": "סינון לפי שדה תעופה או נמל אזורי"}, "depAll": {"ko": "전체", "en": "All", "zh": "全部", "zh-TW": "全部", "ja": "すべて", "ru": "Все", "es": "Todo", "vi": "Tất cả", "th": "ทั้งหมด", "id": "Semua", "fr": "Tous", "ar": "الكل", "hi": "सभी", "el": "Όλα", "he": "הכל"}, "grpIcn": {"ko": "인천·김포", "en": "Incheon·Gimpo", "zh": "仁川·金浦", "zh-TW": "仁川·金浦", "ja": "仁川・金浦", "ru": "Инчхон·Кимпо", "es": "Incheon·Gimpo", "vi": "Incheon·Gimpo", "th": "อินชอน·คิมโป", "id": "Incheon·Gimpo", "fr": "Incheon·Gimpo", "ar": "إنتشون·كيمبو", "hi": "इंचियोन·गिम्पो", "el": "Ίντσον·Κίμπο", "he": "אינצ׳ון·קימפו"}, "grpPus": {"ko": "부산·김해", "en": "Busan·Gimhae", "zh": "釜山·金海", "zh-TW": "釜山·金海", "ja": "釜山・金海", "ru": "Пусан·Кимхэ", "es": "Busán·Gimhae", "vi": "Busan·Gimhae", "th": "ปูซาน·คิมแฮ", "id": "Busan·Gimhae", "fr": "Busan·Gimhae", "ar": "بوسان·كيمهاي", "hi": "बुसान·गिमहे", "el": "Πουσάν·Κίμχε", "he": "בוסאן·קימה"}, "grpTae": {"ko": "대구", "en": "Daegu", "zh": "大邱", "zh-TW": "大邱", "ja": "大邱", "ru": "Тэгу", "es": "Daegu", "vi": "Daegu", "th": "แทกู", "id": "Daegu", "fr": "Daegu", "ar": "دايغو", "hi": "देगू", "el": "Τεγκού", "he": "טגו"}, "grpCjj": {"ko": "청주", "en": "Cheongju", "zh": "清州", "zh-TW": "清州", "ja": "清州", "ru": "Чхонджу", "es": "Cheongju", "vi": "Cheongju", "th": "ชองจู", "id": "Cheongju", "fr": "Cheongju", "ar": "تشونغجو", "hi": "चेओंगजू", "el": "Τσόνγκτζου", "he": "צ׳ונגג׳ו"}, "grpMwx": {"ko": "무안", "en": "Muan", "zh": "务安", "zh-TW": "務安", "ja": "務安", "ru": "Муан", "es": "Muan", "vi": "Muan", "th": "มูอัน", "id": "Muan", "fr": "Muan", "ar": "موآن", "hi": "मुआन", "el": "Μουάν", "he": "מואן"}, "grpCju": {"ko": "제주", "en": "Jeju", "zh": "济州", "zh-TW": "濟州", "ja": "済州", "ru": "Чеджу", "es": "Jeju", "vi": "Jeju", "th": "เชจู", "id": "Jeju", "fr": "Jeju", "ar": "جيجو", "hi": "जेजू", "el": "Τζέτζου", "he": "ג׳ג׳ו"}, "grpOther": {"ko": "기타·항구", "en": "Other · ports", "zh": "其他·港口", "zh-TW": "其他·港口", "ja": "その他・港", "ru": "Прочие · порты", "es": "Otros · puertos", "vi": "Khác · cảng", "th": "อื่นๆ·ท่าเรือ", "id": "Lainnya · pelabuhan", "fr": "Autres · ports", "ar": "أخرى · موانئ", "hi": "अन्य · बंदरगाह", "el": "Άλλα · λιμάνια", "he": "אחר · נמלים"}, "abFilter": {"ko": "✈️ 항공 블록(전세기·좌석)", "en": "✈️ Air seat block (charter · seats)", "zh": "✈️ 航空包位（包机·座位）", "zh-TW": "✈️ 航空包位（包機·座位）", "ja": "✈️ 航空座席ブロック（チャーター・座席）", "ru": "✈️ Блок авиамест (чартер · места)", "es": "✈️ Bloque de asientos aéreos (chárter · plazas)", "vi": "✈️ Khối chỗ máy bay (thuê chuyến · ghế)", "th": "✈️ บล็อกที่นั่งเครื่องบิน (เช่าเหมาลำ·ที่นั่ง)", "id": "✈️ Blok kursi pesawat (charter · kursi)", "fr": "✈️ Bloc de sièges aériens (charter · places)", "ar": "✈️ حجز مقاعد الطيران (رحلة عارضة · مقاعد)", "hi": "✈️ एयर सीट ब्लॉक (चार्टर · सीटें)", "el": "✈️ Μπλοκ αεροπορικών θέσεων (ναυλωμένη πτήση · θέσεις)", "he": "✈️ בלוק מושבי טיסה (צ׳ארטר · מושבים)"}, "abTitle": {"ko": "항공 좌석 블록", "en": "Air seat block", "zh": "航空包位", "zh-TW": "航空包位", "ja": "航空座席ブロック", "ru": "Блок авиамест", "es": "Bloque de asientos aéreos", "vi": "Khối chỗ máy bay", "th": "บล็อกที่นั่งเครื่องบิน", "id": "Blok kursi pesawat", "fr": "Bloc de sièges aériens", "ar": "حجز مقاعد الطيران", "hi": "एयर सीट ब्लॉक", "el": "Μπλοκ αεροπορικών θέσεων", "he": "בלוק מושבי טיסה"}, "tCharter": {"ko": "전세기", "en": "Charter", "zh": "包机", "zh-TW": "包機", "ja": "チャーター", "ru": "Чартер", "es": "Chárter", "vi": "Thuê chuyến", "th": "เช่าเหมาลำ", "id": "Charter", "fr": "Charter", "ar": "رحلة عارضة", "hi": "चार्टर", "el": "Ναυλωμένη", "he": "צ׳ארטר"}, "tHard": {"ko": "하드블록", "en": "Hard block", "zh": "买断机位", "zh-TW": "買斷機位", "ja": "ハードブロック", "ru": "Хард-блок", "es": "Bloque fijo", "vi": "Chỗ cứng", "th": "ฮาร์ดบล็อก", "id": "Blok keras", "fr": "Bloc ferme", "ar": "حجز ثابت", "hi": "हार्ड ब्लॉक", "el": "Σκληρό μπλοκ", "he": "בלוק קשיח"}, "tSoft": {"ko": "소프트블럭", "en": "Soft block", "zh": "软切位", "zh-TW": "軟切位", "ja": "ソフトブロック", "ru": "Софт-блок", "es": "Bloque blando", "vi": "Chỗ mềm", "th": "ซอฟต์บล็อก", "id": "Blok lunak", "fr": "Bloc souple", "ar": "حجز مرن", "hi": "सॉफ्ट ब्लॉक", "el": "Εύκαμπτο μπλοκ", "he": "בלוק גמיש"}, "airline": {"ko": "항공사", "en": "Airline", "zh": "航空公司", "zh-TW": "航空公司", "ja": "航空会社", "ru": "Авиакомпания", "es": "Aerolínea", "vi": "Hãng bay", "th": "สายการบิน", "id": "Maskapai", "fr": "Compagnie", "ar": "شركة الطيران", "hi": "एयरलाइन", "el": "Αεροπορική", "he": "חברת תעופה"}, "out": {"ko": "출국", "en": "Outbound", "zh": "去程", "zh-TW": "去程", "ja": "往路", "ru": "Туда", "es": "Ida", "vi": "Lượt đi", "th": "ขาไป", "id": "Berangkat", "fr": "Aller", "ar": "الذهاب", "hi": "जाना", "el": "Μετάβαση", "he": "יציאה"}, "in": {"ko": "귀국", "en": "Return", "zh": "回程", "zh-TW": "回程", "ja": "復路", "ru": "Обратно", "es": "Regreso", "vi": "Lượt về", "th": "ขากลับ", "id": "Pulang", "fr": "Retour", "ar": "العودة", "hi": "वापसी", "el": "Επιστροφή", "he": "חזרה"}, "seats": {"ko": "잔여석", "en": "Seats left", "zh": "剩余座位", "zh-TW": "剩餘座位", "ja": "残席", "ru": "Осталось мест", "es": "Asientos disponibles", "vi": "Ghế còn lại", "th": "ที่นั่งเหลือ", "id": "Kursi tersisa", "fr": "Places restantes", "ar": "المقاعد المتبقية", "hi": "शेष सीटें", "el": "Διαθέσιμες θέσεις", "he": "מושבים נותרו"}, "seatLeft": {"ko": "잔여", "en": "Left", "zh": "余", "zh-TW": "餘", "ja": "残", "ru": "Ост.", "es": "Disp.", "vi": "Còn", "th": "เหลือ", "id": "Sisa", "fr": "Rest.", "ar": "متبقي", "hi": "शेष", "el": "Απομ.", "he": "נותרו"}, "tl": {"ko": "TL (발권·반납 마감일)", "en": "TL (ticketing · return deadline)", "zh": "TL（出票·退还截止日）", "zh-TW": "TL（開票·退還截止日）", "ja": "TL（発券・返却期限）", "ru": "TL (срок выписки · возврата)", "es": "TL (límite de emisión · devolución)", "vi": "TL (hạn xuất vé · hoàn trả)", "th": "TL (กำหนดออกตั๋ว·คืนที่นั่ง)", "id": "TL (batas penerbitan · pengembalian)", "fr": "TL (limite d’émission · retour)", "ar": "TL (آخر موعد الإصدار · الإرجاع)", "hi": "TL (टिकटिंग · वापसी की समय सीमा)", "el": "TL (προθεσμία έκδοσης · επιστροφής)", "he": "TL (מועד הנפקה · החזרה)"}, "tlSoft": {"ko": "소프트블럭 — 반납 TL 안에 확정하지 않으면 좌석이 반납됩니다.", "en": "Soft block — seats are released if not confirmed by the TL (return deadline).", "zh": "软切位 — 未在退还 TL 前确认，座位将被退回。", "zh-TW": "軟切位 — 未在退還 TL 前確認，座位將被退回。", "ja": "ソフトブロック — 返却 TL までに確定しないと座席が返却されます。", "ru": "Софт-блок — места возвращаются, если не подтвердить до TL (срока возврата).", "es": "Bloque blando — las plazas se liberan si no se confirman antes del TL.", "vi": "Chỗ mềm — ghế sẽ bị hoàn trả nếu không xác nhận trước TL.", "th": "ซอฟต์บล็อก — ที่นั่งจะถูกคืนหากไม่ยืนยันภายใน TL", "id": "Blok lunak — kursi dikembalikan jika tidak dikonfirmasi sebelum TL.", "fr": "Bloc souple — les places sont libérées si non confirmées avant le TL.", "ar": "حجز مرن — تُعاد المقاعد إذا لم يتم التأكيد قبل موعد TL.", "hi": "सॉफ्ट ब्लॉक — TL (वापसी समय सीमा) तक पुष्टि न होने पर सीटें छोड़ दी जाती हैं।", "el": "Εύκαμπτο μπλοκ — οι θέσεις επιστρέφονται αν δεν επιβεβαιωθούν έως το TL.", "he": "בלוק גמיש — המושבים מוחזרים אם לא אושרו עד ה-TL."}, "tlHard": {"ko": "하드블록 — 확정 매입 · 반납 조건 별도 확인", "en": "Hard block — purchased firm · return terms confirmed separately", "zh": "买断机位 — 已确定买断 · 退还条件另行确认", "zh-TW": "買斷機位 — 已確定買斷 · 退還條件另行確認", "ja": "ハードブロック — 確定仕入れ・返却条件は別途確認", "ru": "Хард-блок — выкуплено твёрдо · условия возврата уточняются отдельно", "es": "Bloque fijo — compra en firme · condiciones de devolución aparte", "vi": "Chỗ cứng — mua chắc chắn · điều kiện hoàn trả xác nhận riêng", "th": "ฮาร์ดบล็อก — ซื้อขาดแน่นอน · เงื่อนไขคืนยืนยันแยกต่างหาก", "id": "Blok keras — beli pasti · syarat pengembalian dikonfirmasi terpisah", "fr": "Bloc ferme — achat ferme · conditions de retour à confirmer séparément", "ar": "حجز ثابت — شراء مؤكد · شروط الإرجاع تُؤكد بشكل منفصل", "hi": "हार्ड ब्लॉक — निश्चित खरीद · वापसी की शर्तें अलग से पुष्टि", "el": "Σκληρό μπλοκ — αγορά σε σταθερή βάση · όροι επιστροφής κατ’ ιδίαν", "he": "בלוק קשיח — רכישה ודאית · תנאי החזרה יאושרו בנפרד"}, "tlCharter": {"ko": "전세기 블록 — 좌석 소진 시 마감", "en": "Charter block — closed when seats are sold out", "zh": "包机机位 — 座位售罄即止", "zh-TW": "包機機位 — 座位售罄即止", "ja": "チャーター枠 — 座席売り切れ次第締切", "ru": "Чартерный блок — закрывается при продаже всех мест", "es": "Bloque chárter — se cierra al agotarse las plazas", "vi": "Khối thuê chuyến — đóng khi hết ghế", "th": "บล็อกเช่าเหมาลำ — ปิดเมื่อที่นั่งเต็ม", "id": "Blok charter — ditutup saat kursi habis", "fr": "Bloc charter — clôturé dès que les places sont épuisées", "ar": "بلوك الرحلة العارضة — يُغلق عند نفاد المقاعد", "hi": "चार्टर ब्लॉक — सीटें बिकने पर बंद", "el": "Μπλοκ ναυλωμένης πτήσης — κλείνει όταν εξαντληθούν οι θέσεις", "he": "בלוק צ׳ארטר — נסגר כשהמושבים אזלו"}, "consult": {"ko": "상담하기", "en": "Consult", "zh": "咨询", "zh-TW": "諮詢", "ja": "相談する", "ru": "Проконсультироваться", "es": "Consultar", "vi": "Tư vấn", "th": "ปรึกษา", "id": "Konsultasi", "fr": "Consulter", "ar": "استشارة", "hi": "परामर्श करें", "el": "Επικοινωνία", "he": "התייעצות"}, "from": {"ko": "출발", "en": "From", "zh": "出发", "zh-TW": "出發", "ja": "発", "ru": "Из", "es": "Desde", "vi": "Từ", "th": "จาก", "id": "Dari", "fr": "Depuis", "ar": "من", "hi": "से", "el": "Από", "he": "מ-"}};
+var MM_AB_L = {"depTitle": {"ko": "출발지", "en": "Departure", "zh": "出发地", "zh-TW": "出發地", "ja": "出発地", "ru": "Пункт вылета", "es": "Salida", "vi": "Nơi khởi hành", "th": "ต้นทาง", "id": "Keberangkatan", "fr": "Départ", "ar": "مكان المغادرة", "hi": "प्रस्थान", "el": "Αφετηρία", "he": "מוצא"}, "depSub": {"ko": "지방공항·항구에서 출발하는 상품을 골라 보세요", "en": "Filter by regional airport or port", "zh": "按地方机场·港口筛选", "zh-TW": "依地方機場·港口篩選", "ja": "地方空港・港からの出発で絞り込み", "ru": "Фильтр по региональным аэропортам и портам", "es": "Filtra por aeropuerto o puerto regional", "vi": "Lọc theo sân bay hoặc cảng địa phương", "th": "กรองตามสนามบินหรือท่าเรือท้องถิ่น", "id": "Saring berdasarkan bandara atau pelabuhan daerah", "fr": "Filtrer par aéroport ou port régional", "ar": "التصفية حسب المطار أو الميناء الإقليمي", "hi": "क्षेत्रीय हवाई अड्डे या बंदरगाह से फ़िल्टर करें", "el": "Φίλτρο ανά περιφερειακό αεροδρόμιο ή λιμάνι", "he": "סינון לפי שדה תעופה או נמל אזורי"}, "depAll": {"ko": "전체", "en": "All", "zh": "全部", "zh-TW": "全部", "ja": "すべて", "ru": "Все", "es": "Todo", "vi": "Tất cả", "th": "ทั้งหมด", "id": "Semua", "fr": "Tous", "ar": "الكل", "hi": "सभी", "el": "Όλα", "he": "הכל"}, "grpIcn": {"ko": "인천·김포", "en": "Incheon·Gimpo", "zh": "仁川·金浦", "zh-TW": "仁川·金浦", "ja": "仁川・金浦", "ru": "Инчхон·Кимпо", "es": "Incheon·Gimpo", "vi": "Incheon·Gimpo", "th": "อินชอน·คิมโป", "id": "Incheon·Gimpo", "fr": "Incheon·Gimpo", "ar": "إنتشون·كيمبو", "hi": "इंचियोन·गिम्पो", "el": "Ίντσον·Κίμπο", "he": "אינצ׳ון·קימפו"}, "grpPus": {"ko": "부산·김해", "en": "Busan·Gimhae", "zh": "釜山·金海", "zh-TW": "釜山·金海", "ja": "釜山・金海", "ru": "Пусан·Кимхэ", "es": "Busán·Gimhae", "vi": "Busan·Gimhae", "th": "ปูซาน·คิมแฮ", "id": "Busan·Gimhae", "fr": "Busan·Gimhae", "ar": "بوسان·كيمهاي", "hi": "बुसान·गिमहे", "el": "Πουσάν·Κίμχε", "he": "בוסאן·קימה"}, "grpTae": {"ko": "대구", "en": "Daegu", "zh": "大邱", "zh-TW": "大邱", "ja": "大邱", "ru": "Тэгу", "es": "Daegu", "vi": "Daegu", "th": "แทกู", "id": "Daegu", "fr": "Daegu", "ar": "دايغو", "hi": "देगू", "el": "Τεγκού", "he": "טגו"}, "grpCjj": {"ko": "청주", "en": "Cheongju", "zh": "清州", "zh-TW": "清州", "ja": "清州", "ru": "Чхонджу", "es": "Cheongju", "vi": "Cheongju", "th": "ชองจู", "id": "Cheongju", "fr": "Cheongju", "ar": "تشونغجو", "hi": "चेओंगजू", "el": "Τσόνγκτζου", "he": "צ׳ונגג׳ו"}, "grpMwx": {"ko": "무안", "en": "Muan", "zh": "务安", "zh-TW": "務安", "ja": "務安", "ru": "Муан", "es": "Muan", "vi": "Muan", "th": "มูอัน", "id": "Muan", "fr": "Muan", "ar": "موآن", "hi": "मुआन", "el": "Μουάν", "he": "מואן"}, "grpCju": {"ko": "제주", "en": "Jeju", "zh": "济州", "zh-TW": "濟州", "ja": "済州", "ru": "Чеджу", "es": "Jeju", "vi": "Jeju", "th": "เชจู", "id": "Jeju", "fr": "Jeju", "ar": "جيجو", "hi": "जेजू", "el": "Τζέτζου", "he": "ג׳ג׳ו"}, "grpOther": {"ko": "기타·항구", "en": "Other · ports", "zh": "其他·港口", "zh-TW": "其他·港口", "ja": "その他・港", "ru": "Прочие · порты", "es": "Otros · puertos", "vi": "Khác · cảng", "th": "อื่นๆ·ท่าเรือ", "id": "Lainnya · pelabuhan", "fr": "Autres · ports", "ar": "أخرى · موانئ", "hi": "अन्य · बंदरगाह", "el": "Άλλα · λιμάνια", "he": "אחר · נמלים"}, "abFilter": {"ko": "✈️ 항공 블록(전세기·좌석)", "en": "✈️ Air seat block (charter · seats)", "zh": "✈️ 航空包位（包机·座位）", "zh-TW": "✈️ 航空包位（包機·座位）", "ja": "✈️ 航空座席ブロック（チャーター・座席）", "ru": "✈️ Блок авиамест (чартер · места)", "es": "✈️ Bloque de asientos aéreos (chárter · plazas)", "vi": "✈️ Khối chỗ máy bay (thuê chuyến · ghế)", "th": "✈️ บล็อกที่นั่งเครื่องบิน (เช่าเหมาลำ·ที่นั่ง)", "id": "✈️ Blok kursi pesawat (charter · kursi)", "fr": "✈️ Bloc de sièges aériens (charter · places)", "ar": "✈️ حجز مقاعد الطيران (رحلة عارضة · مقاعد)", "hi": "✈️ एयर सीट ब्लॉक (चार्टर · सीटें)", "el": "✈️ Μπλοκ αεροπορικών θέσεων (ναυλωμένη πτήση · θέσεις)", "he": "✈️ בלוק מושבי טיסה (צ׳ארטר · מושבים)"}, "abTitle": {"ko": "항공 좌석 블록", "en": "Air seat block", "zh": "航空包位", "zh-TW": "航空包位", "ja": "航空座席ブロック", "ru": "Блок авиамест", "es": "Bloque de asientos aéreos", "vi": "Khối chỗ máy bay", "th": "บล็อกที่นั่งเครื่องบิน", "id": "Blok kursi pesawat", "fr": "Bloc de sièges aériens", "ar": "حجز مقاعد الطيران", "hi": "एयर सीट ब्लॉक", "el": "Μπλοκ αεροπορικών θέσεων", "he": "בלוק מושבי טיסה"}, "tCharter": {"ko": "전세기", "en": "Charter", "zh": "包机", "zh-TW": "包機", "ja": "チャーター", "ru": "Чартер", "es": "Chárter", "vi": "Thuê chuyến", "th": "เช่าเหมาลำ", "id": "Charter", "fr": "Charter", "ar": "رحلة عارضة", "hi": "चार्टर", "el": "Ναυλωμένη", "he": "צ׳ארטר"}, "tHard": {"ko": "블록", "en": "Block", "zh": "包位", "zh-TW": "包位", "ja": "ブロック", "ru": "Блок", "es": "Bloque", "vi": "Khối", "th": "บล็อก", "id": "Blok", "fr": "Bloc", "ar": "بلوك", "hi": "ब्लॉक", "el": "Μπλοκ", "he": "בלוק"}, "tSoft": {"ko": "블록", "en": "Block", "zh": "包位", "zh-TW": "包位", "ja": "ブロック", "ru": "Блок", "es": "Bloque", "vi": "Khối", "th": "บล็อก", "id": "Blok", "fr": "Bloc", "ar": "بلوك", "hi": "ब्लॉक", "el": "Μπλοκ", "he": "בלוק"}, "tBlock": {"ko": "블록", "en": "Block", "zh": "包位", "zh-TW": "包位", "ja": "ブロック", "ru": "Блок", "es": "Bloque", "vi": "Khối", "th": "บล็อก", "id": "Blok", "fr": "Bloc", "ar": "بلوك", "hi": "ब्लॉक", "el": "Μπλοκ", "he": "בלוק"}, "airline": {"ko": "항공사", "en": "Airline", "zh": "航空公司", "zh-TW": "航空公司", "ja": "航空会社", "ru": "Авиакомпания", "es": "Aerolínea", "vi": "Hãng bay", "th": "สายการบิน", "id": "Maskapai", "fr": "Compagnie", "ar": "شركة الطيران", "hi": "एयरलाइन", "el": "Αεροπορική", "he": "חברת תעופה"}, "out": {"ko": "출국", "en": "Outbound", "zh": "去程", "zh-TW": "去程", "ja": "往路", "ru": "Туда", "es": "Ida", "vi": "Lượt đi", "th": "ขาไป", "id": "Berangkat", "fr": "Aller", "ar": "الذهاب", "hi": "जाना", "el": "Μετάβαση", "he": "יציאה"}, "in": {"ko": "귀국", "en": "Return", "zh": "回程", "zh-TW": "回程", "ja": "復路", "ru": "Обратно", "es": "Regreso", "vi": "Lượt về", "th": "ขากลับ", "id": "Pulang", "fr": "Retour", "ar": "العودة", "hi": "वापसी", "el": "Επιστροφή", "he": "חזרה"}, "seats": {"ko": "잔여석", "en": "Seats left", "zh": "剩余座位", "zh-TW": "剩餘座位", "ja": "残席", "ru": "Осталось мест", "es": "Asientos disponibles", "vi": "Ghế còn lại", "th": "ที่นั่งเหลือ", "id": "Kursi tersisa", "fr": "Places restantes", "ar": "المقاعد المتبقية", "hi": "शेष सीटें", "el": "Διαθέσιμες θέσεις", "he": "מושבים נותרו"}, "seatLeft": {"ko": "잔여", "en": "Left", "zh": "余", "zh-TW": "餘", "ja": "残", "ru": "Ост.", "es": "Disp.", "vi": "Còn", "th": "เหลือ", "id": "Sisa", "fr": "Rest.", "ar": "متبقي", "hi": "शेष", "el": "Απομ.", "he": "נותרו"}, "tl": {"ko": "TL (발권·반납 마감일)", "en": "TL (ticketing · return deadline)", "zh": "TL（出票·退还截止日）", "zh-TW": "TL（開票·退還截止日）", "ja": "TL（発券・返却期限）", "ru": "TL (срок выписки · возврата)", "es": "TL (límite de emisión · devolución)", "vi": "TL (hạn xuất vé · hoàn trả)", "th": "TL (กำหนดออกตั๋ว·คืนที่นั่ง)", "id": "TL (batas penerbitan · pengembalian)", "fr": "TL (limite d’émission · retour)", "ar": "TL (آخر موعد الإصدار · الإرجاع)", "hi": "TL (टिकटिंग · वापसी की समय सीमा)", "el": "TL (προθεσμία έκδοσης · επιστροφής)", "he": "TL (מועד הנפקה · החזרה)"}, "tlSoft": {"ko": "블록 — 반납 TL 안에 확정하지 않으면 좌석이 반납됩니다.", "en": "Block — seats are released if not confirmed by the TL (return deadline).", "zh": "包位 — 未在退还 TL 前确认，座位将被退回。", "zh-TW": "包位 — 未在退還 TL 前確認，座位將被退回。", "ja": "ブロック — 返却 TL までに確定しないと座席が返却されます。", "ru": "Блок — места возвращаются, если не подтвердить до TL (срока возврата).", "es": "Bloque — las plazas se liberan si no se confirman antes del TL.", "vi": "Khối — ghế sẽ bị hoàn trả nếu không xác nhận trước TL.", "th": "บล็อก — ที่นั่งจะถูกคืนหากไม่ยืนยันภายใน TL", "id": "Blok — kursi dikembalikan jika tidak dikonfirmasi sebelum TL.", "fr": "Bloc — les places sont libérées si non confirmées avant le TL.", "ar": "بلوك — تُعاد المقاعد إذا لم يتم التأكيد قبل موعد TL.", "hi": "ब्लॉक — TL (वापसी समय सीमा) तक पुष्टि न होने पर सीटें छोड़ दी जाती हैं।", "el": "Μπλοκ — οι θέσεις επιστρέφονται αν δεν επιβεβαιωθούν έως το TL.", "he": "בלוק — המושבים מוחזרים אם לא אושרו עד ה-TL."}, "tlHard": {"ko": "블록 — 확정 매입 · 반납 조건 별도 확인", "en": "Block — purchased firm · return terms confirmed separately", "zh": "包位 — 已确定买断 · 退还条件另行确认", "zh-TW": "包位 — 已確定買斷 · 退還條件另行確認", "ja": "ブロック — 確定仕入れ・返却条件は別途確認", "ru": "Блок — выкуплено твёрдо · условия возврата уточняются отдельно", "es": "Bloque — compra en firme · condiciones de devolución aparte", "vi": "Khối — mua chắc chắn · điều kiện hoàn trả xác nhận riêng", "th": "บล็อก — ซื้อขาดแน่นอน · เงื่อนไขคืนยืนยันแยกต่างหาก", "id": "Blok — beli pasti · syarat pengembalian dikonfirmasi terpisah", "fr": "Bloc — achat ferme · conditions de retour à confirmer séparément", "ar": "بلوك — شراء مؤكد · شروط الإرجاع تُؤكد بشكل منفصل", "hi": "ब्लॉक — निश्चित खरीद · वापसी की शर्तें अलग से पुष्टि", "el": "Μπλοκ — αγορά σε σταθερή βάση · όροι επιστροφής κατ’ ιδίαν", "he": "בלוק — רכישה ודאית · תנאי החזרה יאושרו בנפרד"}, "tlCharter": {"ko": "전세기 블록 — 좌석 소진 시 마감", "en": "Charter block — closed when seats are sold out", "zh": "包机机位 — 座位售罄即止", "zh-TW": "包機機位 — 座位售罄即止", "ja": "チャーター枠 — 座席売り切れ次第締切", "ru": "Чартерный блок — закрывается при продаже всех мест", "es": "Bloque chárter — se cierra al agotarse las plazas", "vi": "Khối thuê chuyến — đóng khi hết ghế", "th": "บล็อกเช่าเหมาลำ — ปิดเมื่อที่นั่งเต็ม", "id": "Blok charter — ditutup saat kursi habis", "fr": "Bloc charter — clôturé dès que les places sont épuisées", "ar": "بلوك الرحلة العارضة — يُغلق عند نفاد المقاعد", "hi": "चार्टर ब्लॉक — सीटें बिकने पर बंद", "el": "Μπλοκ ναυλωμένης πτήσης — κλείνει όταν εξαντληθούν οι θέσεις", "he": "בלוק צ׳ארטר — נסגר כשהמושבים אזלו"}, "consult": {"ko": "상담하기", "en": "Consult", "zh": "咨询", "zh-TW": "諮詢", "ja": "相談する", "ru": "Проконсультироваться", "es": "Consultar", "vi": "Tư vấn", "th": "ปรึกษา", "id": "Konsultasi", "fr": "Consulter", "ar": "استشارة", "hi": "परामर्श करें", "el": "Επικοινωνία", "he": "התייעצות"}, "from": {"ko": "출발", "en": "From", "zh": "出发", "zh-TW": "出發", "ja": "発", "ru": "Из", "es": "Desde", "vi": "Từ", "th": "จาก", "id": "Dari", "fr": "Depuis", "ar": "من", "hi": "से", "el": "Από", "he": "מ-"}};
 /* ✈️ 항공 좌석 블록 4단(달별·기간·특정일·요일) + 패턴·운항기간·인원·정규노선 안내 — 15개 국어 (2026-12-23 3차) */
 var MM_AB_L_ADD = {"mMonth": {"ko": "달별", "en": "Month", "zh": "按月", "zh-TW": "按月", "ja": "月別", "ru": "По месяцам", "es": "Por mes", "vi": "Theo tháng", "th": "รายเดือน", "id": "Per bulan", "fr": "Par mois", "ar": "حسب الشهر", "hi": "माह-वार", "el": "Ανά μήνα", "he": "לפי חודש"}, "mRange": {"ko": "기간", "en": "Period", "zh": "区间", "zh-TW": "區間", "ja": "期間", "ru": "Период", "es": "Periodo", "vi": "Giai đoạn", "th": "ช่วงเวลา", "id": "Periode", "fr": "Période", "ar": "فترة", "hi": "अवधि", "el": "Περίοδος", "he": "תקופה"}, "mDate": {"ko": "특정일", "en": "Date", "zh": "特定日", "zh-TW": "特定日", "ja": "特定日", "ru": "Дата", "es": "Fecha", "vi": "Ngày cụ thể", "th": "วันเจาะจง", "id": "Tanggal", "fr": "Date", "ar": "تاريخ محدد", "hi": "विशेष तिथि", "el": "Ημερομηνία", "he": "תאריך"}, "mWeek": {"ko": "요일", "en": "Weekday", "zh": "星期", "zh-TW": "星期", "ja": "曜日", "ru": "День недели", "es": "Día", "vi": "Thứ", "th": "วัน", "id": "Hari", "fr": "Jour", "ar": "يوم الأسبوع", "hi": "सप्ताह का दिन", "el": "Ημέρα", "he": "יום בשבוע"}, "pattern": {"ko": "패턴", "en": "Pattern", "zh": "行程模式", "zh-TW": "行程模式", "ja": "パターン", "ru": "Шаблон", "es": "Patrón", "vi": "Mẫu chuyến", "th": "รูปแบบ", "id": "Pola", "fr": "Formule", "ar": "النمط", "hi": "पैटर्न", "el": "Πρόγραμμα", "he": "דפוס"}, "opPeriod": {"ko": "운항 기간", "en": "Operating period", "zh": "运营期间", "zh-TW": "營運期間", "ja": "運航期間", "ru": "Период выполнения", "es": "Periodo de operación", "vi": "Thời gian khai thác", "th": "ช่วงเวลาให้บริการ", "id": "Periode operasi", "fr": "Période d’exploitation", "ar": "فترة التشغيل", "hi": "संचालन अवधि", "el": "Περίοδος λειτουργίας", "he": "תקופת הפעלה"}, "pax": {"ko": "인원", "en": "Passengers", "zh": "人数", "zh-TW": "人數", "ja": "人数", "ru": "Пассажиры", "es": "Pasajeros", "vi": "Số khách", "th": "จำนวนผู้โดยสาร", "id": "Jumlah peserta", "fr": "Passagers", "ar": "عدد المسافرين", "hi": "यात्री", "el": "Επιβάτες", "he": "נוסעים"}, "prio": {"ko": "우선순위 — 특정일 > 기간 > 달별 > 요일 > 기본 요금", "en": "Priority: Date > Period > Month > Weekday > Base rate", "zh": "优先级：特定日 > 区间 > 按月 > 星期 > 基础价", "zh-TW": "優先順序：特定日 > 區間 > 按月 > 星期 > 基礎價", "ja": "優先順位：特定日 > 期間 > 月別 > 曜日 > 基本料金", "ru": "Приоритет: дата > период > месяц > день недели > базовая цена", "es": "Prioridad: fecha > periodo > mes > día > tarifa base", "vi": "Ưu tiên: ngày cụ thể > giai đoạn > theo tháng > thứ > giá cơ bản", "th": "ลำดับ: วันเจาะจง > ช่วงเวลา > รายเดือน > วันในสัปดาห์ > ราคาพื้นฐาน", "id": "Urutan: tanggal tertentu > periode > per bulan > hari > tarif dasar", "fr": "Priorité : date > période > mois > jour > tarif de base", "ar": "الأولوية: تاريخ محدد > فترة > حسب الشهر > يوم الأسبوع > السعر الأساسي", "hi": "प्राथमिकता: विशेष तिथि > अवधि > माह > सप्ताह का दिन > मूल दर", "el": "Σειρά: ημερομηνία > περίοδος > μήνας > ημέρα > βασική τιμή", "he": "עדיפות: תאריך > תקופה > חודש > יום בשבוע > מחיר בסיס"}, "regNote": {"ko": "파트너 직접 기입 · 정규노선 외 전세기", "en": "Entered by partner · Charter outside regular routes", "zh": "合作伙伴直接填写 · 非定期航线的包机", "zh-TW": "合作夥伴直接填寫 · 非定期航線的包機", "ja": "パートナーが直接入力 · 定期便以外のチャーター", "ru": "Указано партнёром · Чартер вне регулярных рейсов", "es": "Ingresado por el socio · Chárter fuera de rutas regulares", "vi": "Đối tác tự nhập · Thuê chuyến ngoài tuyến bay thường lệ", "th": "ป้อนโดยพาร์ทเนอร์ · เช่าเหมาลำนอกเส้นทางบินประจำ", "id": "Diisi oleh mitra · Charter di luar rute reguler", "fr": "Saisi par le partenaire · Charter hors lignes régulières", "ar": "يُدخل من الشريك · رحلة عارضة خارج الخطوط المنتظمة", "hi": "पार्टनर द्वारा भरा गया · नियमित मार्गों से अतिरिक्त चार्टर", "el": "Καταχώριση από τον συνεργάτη · Ναυλωμένη πτήση εκτός τακτικών δρομολογίων", "he": "הוזן על ידי השותף · צ׳ארטר מחוץ לקווים סדירים"}, "rules": {"ko": "규칙", "en": "Rules", "zh": "规则", "zh-TW": "規則", "ja": "ルール", "ru": "Правила", "es": "Reglas", "vi": "Quy tắc", "th": "กติกา", "id": "Aturan", "fr": "Règles", "ar": "قواعد", "hi": "नियम", "el": "Κανόνες", "he": "כללים"}};
 (function (t, a) { for (var k in a) t[k] = a[k]; })(MM_AB_L, MM_AB_L_ADD);
 var MM_LANG_LOC = { en: 'en-US', zh: 'zh-CN', 'zh-TW': 'zh-TW', ja: 'ja-JP', ru: 'ru-RU', es: 'es-ES', vi: 'vi-VN', th: 'th-TH', id: 'id-ID', fr: 'fr-FR', ar: 'ar-SA', hi: 'hi-IN', el: 'el-GR', he: 'he-IL' };
 function mmAbPatName(s) { s = String(s || ''); if (!s) return ''; var l = mmCurLang(); if (l === 'ko') return s; var t = (window.MM_I18N_DATA && window.MM_I18N_DATA[s]) || null; if (t && (t[l] || t.en)) return t[l] || t.en; return s; }
+/* 2026-12-28 — 「패턴 패턴 별도 문의」 중복 제거: 값이 「패턴 …」으로 시작하면 앞의 패턴 라벨을 떼고 보여 줍니다 (값 자체는 보존) */
+function mmAbPatStrip(s) {
+  s = String(s || '').trim(); if (!s) return '';
+  var labs = [mmAbL('pattern'), '패턴'];
+  for (var i = 0; i < labs.length; i++) {
+    var lb = labs[i]; if (!lb) continue;
+    if (s === lb) return '';
+    if (s.indexOf(lb + ' ') === 0) return s.slice(lb.length + 1).trim();
+  }
+  return s;
+}
 function mmAbPaxTxt(a) {
   a = a || {}; var mn = a.minPax, mx = a.maxPax; if (mn == null && mx == null) return '';
   var l = mmCurLang();
@@ -4105,7 +4181,8 @@ function mmAbTierBadgesHTML(p) {
   if (d.month.length) out.push('<span class="ab-tier t-month">' + esc(mmAbL('mMonth')) + ' ' + d.month.length + '</span>');
   if (d.weekday.length) out.push('<span class="ab-tier t-week">' + esc(mmAbL('mWeek')) + ' ' + d.weekday.length + '</span>');
   if (!out.length) return '';
-  return '<div class="fl-ab-tiers-l">' + out.join('') + '</div><div class="fl-ab-prio">' + esc(mmAbL('prio')) + '</div>';
+  /* 2026-12-28 — 내부 요금 규칙 메모(「우선순위 — 특정일 > 기간 > 달별 > 요일 > 기본 요금」)는 고객 화면에 내보내지 않습니다 */
+  return '<div class="fl-ab-tiers-l">' + out.join('') + '</div>';
 }
 /* ✈️ 2026-12-24 — 항공 좌석 블록 출발일별 잔여석 표 (날짜·요일·기간·잔여석) — 특정일(date) 규칙이 있는 블록만 표시 */
 var MM_AB_L_DAYS = {"dayTitle": {"ko": "출발일", "en": "Departure dates", "zh": "出发日期", "zh-TW": "出發日期", "ja": "出発日", "ru": "Даты выезда", "es": "Fechas de salida", "vi": "Ngày khởi hành", "th": "วันออกเดินทาง", "id": "Tanggal keberangkatan", "fr": "Dates de départ", "ar": "تواريخ المغادرة", "hi": "प्रस्थान तिथियाँ", "el": "Ημερομηνίες αναχώρησης", "he": "תאריכי יציאה"}, "colDate": {"ko": "날짜", "en": "Date", "zh": "日期", "zh-TW": "日期", "ja": "日付", "ru": "Дата", "es": "Fecha", "vi": "Ngày", "th": "วันที่", "id": "Tanggal", "fr": "Date", "ar": "التاريخ", "hi": "तिथि", "el": "Ημερομηνία", "he": "תאריך"}, "colDow": {"ko": "요일", "en": "Day", "zh": "星期", "zh-TW": "星期", "ja": "曜日", "ru": "День", "es": "Día", "vi": "Thứ", "th": "วัน", "id": "Hari", "fr": "Jour", "ar": "اليوم", "hi": "दिन", "el": "Ημέρα", "he": "יום"}, "colDur": {"ko": "기간", "en": "Trip", "zh": "行程", "zh-TW": "行程", "ja": "期間", "ru": "Длительность", "es": "Duración", "vi": "Thời gian", "th": "ระยะเวลา", "id": "Durasi", "fr": "Durée", "ar": "المدة", "hi": "अवधि", "el": "Διάρκεια", "he": "משך"}, "colSeats": {"ko": "잔여석", "en": "Seats left", "zh": "剩余座位", "zh-TW": "剩餘座位", "ja": "残席", "ru": "Осталось мест", "es": "Asientos", "vi": "Ghế còn", "th": "ที่นั่งเหลือ", "id": "Kursi tersisa", "fr": "Places rest.", "ar": "المقاعد المتبقية", "hi": "शेष सीटें", "el": "Διαθέσιμες θέσεις", "he": "מושבים נותרו"}};
@@ -4169,7 +4246,7 @@ function mmArrName(a) {
   if (/^[A-Z]{3}$/.test(code)) return code;
   return label || code;
 }
-function mmAbTypeName(type) { return mmAbL(type === 'hard' ? 'tHard' : (type === 'soft' ? 'tSoft' : 'tCharter')); }
+function mmAbTypeName(type) { return mmAbL((type === 'hard' || type === 'soft') ? 'tBlock' : 'tCharter'); }
 function mmAbTypeLab(type) { return (type === 'hard' ? '🔒 ' : (type === 'soft' ? '🕊️ ' : '✈️ ')) + mmAbTypeName(type); }
 function mmPortsOfMeta(meta) {
   var out = [];
@@ -4227,7 +4304,8 @@ function mmAbBlockHTML(p) {
   var seats = (a.totalSeats != null || a.remainSeats != null)
     ? ('<b>' + (a.remainSeats != null ? esc(a.remainSeats) : '?') + '</b>' + (a.totalSeats != null ? ' / ' + esc(a.totalSeats) : '')) : '';
   var opTxt = (a.opStart || a.opEnd) ? ((a.opStart ? esc(mmAbT(a.opStart)) : '?') + (a.opEnd ? ' ~ ' + esc(a.opEnd) : '')) : '';
-  var patTxt = a.pattern ? esc(mmAbPatName(a.pattern)) : '';
+  var patRaw0 = a.pattern ? mmAbPatName(a.pattern) : '';
+  var patTxt = patRaw0 ? esc(mmAbPatStrip(patRaw0)) : '';
   var paxTxt = (a.minPax != null || a.maxPax != null) ? esc(mmAbPaxTxt(a)) : '';
   var tiers = mmAbTierBadgesHTML(p);
   return '<div class="mdt-ab mdt-ab-' + esc(a.type) + '">' +
@@ -4269,7 +4347,7 @@ function renderDepChips() {
   var jw = $('#abJumpWrap');
   if (jw) {
     var nab = PRODUCTS.filter(function (p) { return p.kind === 'air_block'; }).length;
-    mmHTML(jw, '<button type="button" class="ab-jump" data-act="ab-goto">✈️ ' + esc(mmAbL('abTitle')) + ' (' + esc(mmAbL('tCharter')) + ' · ' + esc(mmAbL('tHard')) + ' · ' + esc(mmAbL('tSoft')) + ') <em>' + nab + '</em><span class="go" aria-hidden="true">→</span></button>');
+    mmHTML(jw, '<button type="button" class="ab-jump" data-act="ab-goto">✈️ ' + esc(mmAbL('abTitle')) + ' (' + esc(mmAbL('tCharter')) + ' · ' + esc(mmAbL('tBlock')) + ') <em>' + nab + '</em><span class="go" aria-hidden="true">→</span></button>');
   }
 }
 
@@ -4280,7 +4358,7 @@ function renderDepChips() {
    · 고객 판매가(B2C)만 표시하고, 도매·원가 열은 아예 그리지 않습니다.
    ========================================================================== */
 var FL_AB_DEP_CHIPS = [['all', 'depAll'], ['icn', 'grpIcn'], ['pus', 'grpPus'], ['tae', 'grpTae'], ['cjj', 'grpCjj'], ['mwx', 'grpMwx'], ['cju', 'grpCju'], ['other', 'grpOther']];
-var FL_AB_TYPE_CHIPS = [['all', 'depAll'], ['charter', 'tCharter'], ['hard', 'tHard'], ['soft', 'tSoft']];
+var FL_AB_TYPE_CHIPS = [['all', 'depAll'], ['charter', 'tCharter'], ['block', 'tBlock']];
 /* ✈️ 항공사별 필터 (2026-12-24) — 값이 항공사명(meta.airline)과 같습니다. 라벨은 mmAbT 다국어 */
 var FL_AB_AIR_CHIPS = [['all', 'depAll'], ['산동항공', '산동항공'], ['국제항공', '국제항공'], ['남방항공', '남방항공'], ['하문항공', '하문항공'], ['에어서울', '에어서울']];
 function flAbBlocks() {
@@ -4295,8 +4373,14 @@ function flAbDepGroup(p) {
 function flAbFiltered() {
   var list = flAbBlocks();
   if (FL.abDep && FL.abDep !== 'all') list = list.filter(function (p) { return flAbDepGroup(p).indexOf(FL.abDep) >= 0; });
-  if (FL.abType && FL.abType !== 'all') list = list.filter(function (p) { return (p.ab.type || 'charter') === FL.abType; });
+  if (FL.abType && FL.abType !== 'all') list = list.filter(function (p) {
+    var ty = (p.ab && p.ab.type) || 'charter';
+    return FL.abType === 'block' ? (ty === 'hard' || ty === 'soft') : ty === FL.abType;
+  });
   if (FL.abAir && FL.abAir !== 'all') list = list.filter(function (p) { return String((p.ab && p.ab.airline) || '') === FL.abAir; });
+  /* 2026-12-28 — 마감 상품(CK05 등)은 기본 숨김. 「마감 포함 보기」를 켜면 맨 아래로 정렬해 보여 줍니다 */
+  if (!FL.abSold) list = list.filter(function (p) { return !mmIsSoldOut(p); });
+  else list = list.slice().sort(function (a, b) { return (mmIsSoldOut(a) ? 1 : 0) - (mmIsSoldOut(b) ? 1 : 0); });
   return list;
 }
 function flTabsHTML() {
@@ -4334,7 +4418,9 @@ function flAbCardHTML(p) {
     ? '<button type="button" class="fl-ab-cta is-wait" data-act="consult" data-code="' + esc(p.code) + '">' + esc(mmSoldLabel('wait')) + '</button>'
     : '<button type="button" class="fl-ab-cta" data-act="consult" data-code="' + esc(p.code) + '">' + esc(mmAbL('consult')) + '</button>';
   var tiers = mmAbTierBadgesHTML(p);
-  var patTxt = a.pattern ? mmAbPatName(a.pattern) : '';
+  var patRaw = a.pattern ? mmAbPatName(a.pattern) : '';
+  var patTxt = patRaw ? mmAbPatStrip(patRaw) : '';
+  var patShow = patTxt ? (mmAbL('pattern') + ' ' + patTxt) : patRaw;
   var opTxt = (a.opStart || a.opEnd) ? ((a.opStart ? esc(mmAbT(a.opStart)) : '?') + (a.opEnd ? ' ~ ' + esc(a.opEnd) : '')) : '';
   var paxTxt = (a.minPax != null || a.maxPax != null) ? mmAbPaxTxt(a) : '';
   return '<article class="fl-ab-card ab-' + esc(type) + (sld ? ' is-soldout' : '') + '" data-code="' + esc(p.code) + '">' +
@@ -4343,7 +4429,7 @@ function flAbCardHTML(p) {
       '<span class="fl-ab-code">' + esc(p.code || '') + '</span></div>' +
     '<div class="fl-ab-route"><b>' + esc(dep) + '</b><span class="arr" aria-hidden="true">→</span><b>' + esc(arr) + '</b></div>' +
     (tiers ? '<div class="fl-ab-tiers">' + tiers + '</div>' : '') +
-    (patTxt ? '<div class="fl-ab-pat">🎯 ' + esc(mmAbL('pattern')) + ' <b>' + esc(patTxt) + '</b></div>' : '') +
+    (patRaw ? '<div class="fl-ab-pat">🎯 ' + (patTxt ? esc(mmAbL('pattern')) + ' <b>' + esc(patTxt) + '</b>' : '<b>' + esc(patRaw) + '</b>') + '</div>' : '') +
     (nm ? '<div class="fl-ab-nm">' + esc(nm) + '</div>' : '') +
     '<dl class="fl-ab-grid">' +
       '<div><dt>' + esc(mmAbL('airline')) + '</dt><dd>' + esc(mmAbT(a.airline || '—')) + '</dd></div>' +
@@ -4364,6 +4450,7 @@ function renderFlAirBlock() {
   var host = document.getElementById('flAirPanel');
   if (!host) return;
   var nAll = flAbBlocks().length;
+  var nSold = flAbBlocks().filter(function (p) { return mmIsSoldOut(p); }).length;
   var list = flAbFiltered();
   var chipsHTML = function (attr, chips, curVal) {
     return chips.map(function (x) {
@@ -4385,11 +4472,13 @@ function renderFlAirBlock() {
   } else {
     body = '<div class="fl-ab-list" id="flAbList">' + list.map(flAbCardHTML).join('') + '</div>';
   }
-  mmHTML(host, '<h3 class="fl-ab-h3">✈️ ' + esc(mmAbL('abTitle')) + ' <small>(' + esc(mmAbL('tCharter')) + ' · ' + esc(mmAbL('tHard')) + ' · ' + esc(mmAbL('tSoft')) + ')</small></h3>' +
-    '<p class="fl-ab-sub">' + esc(mmDict('파트너가 등록·승인한 전세기·하드블록·소프트블럭 좌석을 한눈에 확인하세요.')) + '</p>' +
+  mmHTML(host, '<h3 class="fl-ab-h3">✈️ ' + esc(mmAbL('abTitle')) + ' <small>(' + esc(mmAbL('tCharter')) + ' · ' + esc(mmAbL('tBlock')) + ')</small></h3>' +
+    '<p class="fl-ab-sub">' + esc(mmDict('파트너가 등록·승인한 전세기·블록 좌석을 한눈에 확인하세요.')) + '</p>' +
     '<div class="fl-ab-fl"><b>' + esc(mmAbL('airline')) + '</b><div class="fl-ab-chips" id="flAbAirChips" role="group" aria-label="' + esc(mmAbL('airline')) + '">' + chipsHTML('flabair', FL_AB_AIR_CHIPS, FL.abAir) + '</div></div>' +
     '<div class="fl-ab-fl"><b>' + esc(mmAbL('depTitle')) + '</b><div class="fl-ab-chips" id="flAbDepChips" role="group" aria-label="' + esc(mmAbL('depTitle')) + '">' + chipsHTML('flabdep', FL_AB_DEP_CHIPS, FL.abDep) + '</div></div>' +
-    '<div class="fl-ab-fl"><b>' + esc(mmDict('블록 유형')) + '</b><div class="fl-ab-chips" id="flAbTypeChips" role="group" aria-label="' + esc(mmDict('블록 유형')) + '">' + chipsHTML('flabtype', FL_AB_TYPE_CHIPS, FL.abType) + '</div></div>' +
+    '<div class="fl-ab-fl"><b>' + esc(mmDict('블록 유형')) + '</b><div class="fl-ab-chips" id="flAbTypeChips" role="group" aria-label="' + esc(mmDict('블록 유형')) + '">' + chipsHTML('flabtype', FL_AB_TYPE_CHIPS, FL.abType) +
+      (nSold ? '<button type="button" class="fl-ab-soldtog' + (FL.abSold ? ' on' : '') + '" data-flabsold="1" aria-pressed="' + (FL.abSold ? 'true' : 'false') + '">' + esc(FL.abSold ? mmDict('마감 숨기기') : (mmDict('마감 포함 보기') + ' (' + nSold + ')')) + '</button>' : '') +
+      '</div></div>' +
     body);
   var cnt = document.getElementById('flAbCount');
   if (cnt) cnt.textContent = String(nAll);
@@ -4582,13 +4671,12 @@ function renderDailyHero() {
   var goTxt = s.scope === 'in' ? (ko ? '국내 여행지 둘러보기' : 'Explore Korea') : (ko ? '해외 여행지 둘러보기' : 'Explore overseas');
   var d = new Date();
   var dayTxt = lang === 'ko' ? (d.getMonth() + 1) + '월 ' + d.getDate() + '일' : (d.getMonth() + 1) + '/' + d.getDate();
-  var dots = HERO_SLIDES.map(function (_, j) {
-    return '<button type="button" class="dst-dot' + (j === i ? ' on' : '') + '" data-dst-dot="' + j + '" aria-label="' + (j + 1) + '" aria-pressed="' + (j === i ? 'true' : 'false') + '"></button>';
-  }).join('');
+  var dots = '';
   mmHTML(host, '<img class="dst-img" src="' + esc(s.img) + '" alt="' + esc(title) + '" loading="eager" decoding="async" onerror="this.onerror=null;this.src=\'images/hero-seoul.webp\'">' +
     '<div class="dst-shade"></div>' +
-    '<span class="dst-count">' + esc(dayTxt) + ' · ' + (i + 1) + ' / ' + n + '</span>' +
-    '<div class="dst-dots" role="group" aria-label="' + esc(kick) + '">' + dots + '</div>' +
+    '<span class="dst-count">' + esc(dayTxt) + '</span>' +
+    /* 2026-12-28 — 점(dot) 18개 → 「2 / 18」 숫자 배지만 유지 */
+    '<span class="dst-num" aria-label="' + esc(kick) + ' ' + (i + 1) + ' / ' + n + '">' + (i + 1) + ' / ' + n + '</span>' +
     '<button type="button" class="dst-nav prev" data-dst="-1" aria-label="' + (ko ? '이전 여행지' : 'Previous') + '">‹</button>' +
     '<button type="button" class="dst-nav next" data-dst="1" aria-label="' + (ko ? '다음 여행지' : 'Next') + '">›</button>' +
     '<div class="dst-cap">' +
@@ -8946,7 +9034,7 @@ function krBoot() {
    타이핑하면 바로 걸러지고, 목록에 없어도 3자리 코드는 그대로 조회합니다.
    ---------------------------------------------------------------------- */
 var FL = { rows: null, busy: false, err: '', nonstop: false,
-  tab: 'air', abDep: 'all', abType: 'all', abAir: 'all',
+  tab: 'search', abDep: 'all', abType: 'all', abAir: 'all', abSold: false,
   trip: 'round', from: 'ICN', to: 'NRT', date: '', ret: '',
   adults: 2, children: 0, infants: 0, cabin: 'economy', sum: null,
   legs: [], legsOut: null, legsBusy: false, legsErr: '', legsStep: 0, legsN: 0 };
@@ -9196,8 +9284,8 @@ function mmFlightsSheet() {
     '<div class="full"><label class="fl-chk"><input id="flDirect" type="checkbox"' +
       (FL.nonstop ? ' checked' : '') + '><span>직항만</span></label></div>' +
     '</div>';
-  /* 2026-12-23 2차 — 항공 화면 상단 탭 전환: ✈️ 항공 좌석 블록(기본) ↔ 🔎 실시간 항공권 검색 */
-  if (FL.tab !== 'search') FL.tab = 'air';
+  /* 2026-12-28 — 기본 탭은 「실시간 항공권 검색」. 「항공 좌석 블록」은 별도 탭(클릭)으로 그대로 유지 */
+  if (FL.tab !== 'air' && FL.tab !== 'search') FL.tab = 'search';
   var curTab = FL.tab;
   var html = '<button class="close" data-act="close-sheet" aria-label="닫기">✕</button>' +
     '<div class="body" id="flights" style="padding-top:20px">' +
@@ -11677,7 +11765,7 @@ function mmReveal(hash) {
   }
   /* ✈️ 항공 탭(#flights) — 항공 좌석 블록 섹션 (2026-12-23 2차) */
   if (hash === '#flights') {
-    try { FL.tab = 'air'; } catch (e0) { }
+    try { FL.tab = 'search'; } catch (e0) { }
     try { if (typeof mmFlightsSheet === 'function') mmFlightsSheet(); } catch (e1) { }
     return null;
   }
@@ -11813,7 +11901,7 @@ function mmOutEntryGo() {
 
 /* ---- events ------------------------------------------------------------- */
 document.addEventListener('click', function (e) {
-  var el = e.target.closest('[data-act],[data-r],[data-st],[data-tab],[data-code],[data-lang],[data-fr],[data-mk],[data-sub],[data-mksub],[data-scope],[data-dst],[data-dst-dot],[data-depchips],[data-fltab],[data-flabdep],[data-flabtype],[data-flabair],[data-flabreset]');
+  var el = e.target.closest('[data-act],[data-r],[data-st],[data-tab],[data-code],[data-lang],[data-fr],[data-mk],[data-sub],[data-mksub],[data-scope],[data-dst],[data-dst-dot],[data-depchips],[data-fltab],[data-flabdep],[data-flabtype],[data-flabair],[data-flabreset],[data-flabsold]');
   if (!el) return;
   if (el.dataset.dst) { e.preventDefault(); heroStep(Number(el.dataset.dst) || 1); return; }
   if (el.dataset.dstDot !== undefined) { e.preventDefault(); heroGoDot(Number(el.dataset.dstDot) || 0); return; }
@@ -11845,6 +11933,7 @@ document.addEventListener('click', function (e) {
     renderFlAirBlock(); return;
   }
   if (el.dataset.flabreset !== undefined) { FL.abDep = 'all'; FL.abType = 'all'; FL.abAir = 'all'; renderFlAirBlock(); return; }
+  if (el.dataset.flabsold !== undefined) { FL.abSold = !FL.abSold; renderFlAirBlock(); return; }
   if (el.dataset.sub !== undefined) { state.sub = (state.sub === el.dataset.sub) ? 'all' : el.dataset.sub; renderAll(); return; }
   if (el.dataset.mk) { state.market = (state.market === el.dataset.mk) ? 'all' : el.dataset.mk; state.mktSub = 'all'; renderAll(); return; }
   if (el.dataset.st) { state.style = el.dataset.st; renderAll(); return; }
@@ -11894,7 +11983,7 @@ document.addEventListener('click', function (e) {
   else if (act === 'insurance-inquiry') { e.preventDefault(); openInquiry('insurance'); }
   else if (act === 'search') { mmGoProducts(); }
   else if (act === 'all') { state.region = 'all'; state.sub = 'all'; state.market = 'all'; state.mktSub = 'all'; renderAll(); }
-  else if (act === 'flights') { try { FL.tab = 'air'; } catch (e0) { } mmFlightsSheet(); }
+  else if (act === 'flights') { try { FL.tab = 'search'; } catch (e0) { } mmFlightsSheet(); }
   else if (act === 'ab-goto') { e.preventDefault(); try { FL.tab = 'air'; } catch (e0) { } mmFlightsSheet(); }
   else if (act === 'fare-alert') {
     e.preventDefault();
@@ -11926,7 +12015,13 @@ document.addEventListener('click', function (e) {
   else if (act === 'sos-in') { e.preventDefault(); if (window.PPTOOLS && PPTOOLS.sos) PPTOOLS.sos({ mode: 'in' }); }
   else if (act === 'sos-out') { e.preventDefault(); if (window.PPTOOLS && PPTOOLS.sos) PPTOOLS.sos({ mode: 'out' }); }
   else if (act === 'mkkfood') { e.preventDefault(); if (window.MKMART && window.MKMART.open) window.MKMART.open('kfood'); }
-  else if (act === 'fold-hotels') { mmFolderSheet('hotels'); }
+  else if (act === 'fold-hotels') {
+    /* 2026-12-28 — 중간 팝업(버튼 1개짜리 시트) 생략 → #hotels 실시간 호텔 검색으로 바로 이동 */
+    e.preventDefault();
+    try { closeSheet(); } catch (e0) { }
+    var hotS = mmReveal('#hotels');
+    if (hotS) setTimeout(function () { try { hotS.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e1) { hotS.scrollIntoView(); } }, 60);
+  }
   else if (act === 'partner-erp') { e.preventDefault(); mmPartnerErpSheet(); }
   else if (act === 'erp-goto') {
     e.preventDefault();
@@ -12541,12 +12636,12 @@ faInit();
   });
 })();
 </script>
-<script src="mm-i18n-data.js?v=20261228a"></script>
+<script src="mm-i18n-data.js?v=20261228b"></script>
 <script src="mm-pass-i18n.js?v=20261216a"></script>
 <script src="brand-i18n.js?v=20261224a"></script>
 <script src="mm-i18n.js?v=20261218b" defer></script>
 <!-- 🏨 LiteAPI 실시간 호텔 검색 (#hotels 섹션) — 워커 없으면 실측 샘플 -->
-<script src="hotels-live.js?v=20261222b" defer></script>
+<script src="hotels-live.js?v=20261228a" defer></script>
 <div data-mtm-origin="MTM-ORIGIN-20261209-CAB98972" hidden aria-hidden="true"></div>
 
 <!-- ===== WFX — 실시간 날씨 · 환율 (2026-12-09) ===== -->
@@ -13220,16 +13315,16 @@ faInit();
 })();
 </script>
 <!-- 🏢 화이트라벨 (2026-12-18) — /amen/ 등 여행사 주소·?agency=AGT-XXX 로 들어오면 로고·회사명·연락처 브랜딩 + 판매사 코드 자동 태깅 -->
-<script src="mm-whitelabel.js?v=20261223a" defer></script>
-<script src="mm-corp.js?v=20261228a" defer></script>
+<script src="mm-whitelabel.js?v=20261228a" defer></script>
+<script src="mm-corp.js?v=20261228b" defer></script>
 <!-- 🧺 「내 예약」 통합 장바구니 · 지니 AI 추천 카드 (2026-12-16) -->
 <script>window.MTA_BOOK_SITE = 'mm';</script>
 <!-- 👤 회원가입·소셜 로그인 · ⭐ 상품 후기/별점 · 🤝 판매사 코드 추적 (2026-12-16) -->
 <script src="mta-auth.js?v=20261227a" defer></script>
 <script src="mta-reviews.js?v=20261217a" defer></script>
 <script src="mta-notify.js?v=20261221a" defer></script>
-<script src="mta-seller.js?v=20261220a" defer></script>
-<script src="mta-book.js?v=20261227a" defer></script>
+<script src="mta-seller.js?v=20261228a" defer></script>
+<script src="mta-book.js?v=20261228a" defer></script>
 <script src="mm-book-hooks.js?v=20261216a" defer></script>
 <!-- 📺 엠라이브 (M-Live) · 엠튜브 쇼핑관 — 라이브쇼핑 영상 + 바로 예약 / 장바구니 (2026-12-19) -->
 <script src="mm-live.js?v=20261219c" defer></script>
@@ -13239,7 +13334,7 @@ faInit();
 <!-- ⛳ 골프 · 🏌️ 파크골프 채널 (2026-12-21) — 채널 탭 · 카드 · 견적 프리필 -->
 <script src="mm-golf.js?v=20261225a" defer></script>
 <!-- 🔎 통합 검색 — 상품·골프·파크골프·채널·여행사 + 한글 초성 (2026-12-22) -->
-<script src="mm-search.js?v=20261224b" defer></script>
+<script src="mm-search.js?v=20261228a" defer></script>
 <script id="ui-tidy-js-20261216">
 /* 2026-12-16 · 첫 화면 정돈 — 떠 있는 「내 예약」 알약(mbkFab)이 히어로·본문을 가리지 않도록
    맨 위(스크롤 전)에서는 숨기고, 조금 내리면 다시 보입니다. 기능·장바구니는 그대로입니다. */

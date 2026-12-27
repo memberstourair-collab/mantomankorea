@@ -630,6 +630,11 @@
   function agentLine() {
     var ag = agentCode();
     if (!ag) return '';
+    /* 2026-12-28 — 체험용 기업(CORP-DEMO)은 내부 코드를 숨기고 「체험용 미리보기」로 표기 */
+    if (/^CORP-DEMO$/i.test(ag)) {
+      return '<div class="mbk-agent" style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;background:#F5FAF9;border:1px solid #DDF0EC;border-radius:11px;padding:8px 10px;margin:0 0 8px;font-size:11.5px;font-weight:800;color:#0D6E6B">🔗 ' +
+        (LANG === 'ko' ? '체험용 미리보기' : 'Preview mode') + '</div>';
+    }
     return '<div class="mbk-agent" style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;background:#F5FAF9;border:1px solid #DDF0EC;border-radius:11px;padding:8px 10px;margin:0 0 8px;font-size:11.5px;font-weight:800;color:#0D6E6B">🔗 ' +
       (LANG === 'ko' ? (/^CORP-/.test(ag) ? '기업 코드' : '판매사 코드') : (/^CORP-/.test(ag) ? 'Corporate code' : 'Seller code')) + ' <b style="color:#0B8F8C">' + esc(ag) + '</b></div>';
   }

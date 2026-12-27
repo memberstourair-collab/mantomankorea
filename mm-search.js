@@ -148,7 +148,7 @@
     { id: 'sos', ic: '🆘', t: '24시간 긴급 SOS', te: '24h emergency SOS', d: '해외 현지 경찰·구급·대사관 · 국내 112·119·1330', kw: '긴급 응급 사고 대사관 sos emergency', run: function () { if (window.PPTOOLS && PPTOOLS.sos) PPTOOLS.sos({ mode: 'out' }); } },
     { id: 'spot', ic: '📍', t: '여긴 어디지?', te: 'Where is this?', d: '영상·사진 올리면 여행지 바로 찾기', kw: '여행지 사진 영상 찾기 spot', run: function () { var b = document.querySelector('[data-spot-open]'); if (b) b.click(); } },
     { id: 'mlive', ic: '📺', t: '엠라이브 (M-Live) · 엠튜브', te: 'M-Live · M-Tube', d: '라이브쇼핑 영상 보고 그 자리에서 바로 예약 · 장바구니', kw: '라이브 쇼핑 영상 엠튜브 mlive live', run: function () { goReveal('#mlive'); } },
-    { id: 'living', ic: '🏠', t: '글로벌 라이프관', te: 'Global Life Hub for foreigners in Korea', d: '주거·통신·교육·의료·뷰티·교통·면세·일자리·창업·법률·세무·상조 13대 서비스', kw: '글로벌 라이프 외국인 생활 정착 living', run: function () {
+    { id: 'living', ic: '🏠', t: '글로벌 라이프관', te: 'Global Life Hub for foreigners in Korea', d: '주거·통신·교육·쇼핑·의료·문화·일자리·창업·법률·뷰티·교통·면세·상조 13대 서비스', kw: '글로벌 라이프 외국인 생활 정착 living', run: function () {
         try { if (typeof window.lvhShow === 'function') window.lvhShow(); } catch (e) { }
         if (window.MM_NAV && MM_NAV.enter) MM_NAV.enter({ k: 'sec', id: 'living' });
       } },

@@ -22,7 +22,7 @@
   'use strict';
   if (window.HOTELS_LIVE && window.HOTELS_LIVE.v === '20261222b') return;
 
-  var V = '20261222b';
+  var V = '20261228a';
   var SITE = /mantomankorea/.test(location.hostname) ? 'mm' : 'mt';
   var SITE_NAME = SITE === 'mm' ? 'mantoman' : 'memberstourkorea.com';
   var DEFAULT_WORKER = 'https://genie-api.memberstourair.workers.dev';
@@ -460,7 +460,58 @@
     perNight: {
       ko: '1박', en: 'per night', zh: '每晚', 'zh-TW': '每晚', ja: '1泊', ru: 'за ночь', es: 'por noche',
       vi: 'mỗi đêm', th: 'ต่อคืน', id: 'per malam', fr: 'par nuit', ar: 'لليلة', hi: 'प्रति रात'
-    }
+    },
+    /* 2026-12-28 — 아동·유아 인원, 정렬·필터 (가격순 · 평점순 · 조식 포함 · 무료취소만) */
+    children: {
+      ko: '아동 (2~17세)', en: 'Children (2–17)', zh: '儿童（2~17岁）', 'zh-TW': '兒童（2~17歲）', ja: '子供（2~17歳）',
+      ru: 'Дети (2–17)', es: 'Niños (2–17)', vi: 'Trẻ em (2–17)', th: 'เด็ก (2–17 ปี)', id: 'Anak (2–17)',
+      fr: 'Enfants (2–17)', ar: 'الأطفال (2–17)', hi: 'बच्चे (2–17)'
+    },
+    infants: {
+      ko: '유아 (2세 미만)', en: 'Infants (under 2)', zh: '婴儿（2岁以下）', 'zh-TW': '嬰兒（2歲以下）', ja: '乳幼児（2歳未満）',
+      ru: 'Младенцы (до 2)', es: 'Bebés (menos de 2)', vi: 'Em bé (dưới 2 tuổi)', th: 'ทารก (ต่ำกว่า 2 ปี)', id: 'Bayi (di bawah 2)',
+      fr: 'Bébés (moins de 2 ans)', ar: 'الرضّع (أقل من سنتين)', hi: 'शिशु (2 वर्ष से कम)'
+    },
+    childrenShort: {
+      ko: '아동', en: 'children', zh: '儿童', 'zh-TW': '兒童', ja: '子供', ru: 'дети', es: 'niños',
+      vi: 'trẻ em', th: 'เด็ก', id: 'anak', fr: 'enfants', ar: 'أطفال', hi: 'बच्चे'
+    },
+    infantsShort: {
+      ko: '유아', en: 'infants', zh: '婴儿', 'zh-TW': '嬰兒', ja: '乳幼児', ru: 'младенцы', es: 'bebés',
+      vi: 'em bé', th: 'ทารก', id: 'bayi', fr: 'bébés', ar: 'رضّع', hi: 'शिशु'
+    },
+    childAgeN: {
+      ko: '아동 {n} 나이', en: 'Child {n} age', zh: '儿童 {n} 年龄', 'zh-TW': '兒童 {n} 年齡', ja: '子供{n}の年齢',
+      ru: 'Возраст ребёнка {n}', es: 'Edad niño {n}', vi: 'Tuổi trẻ em {n}', th: 'อายุเด็กคนที่ {n}', id: 'Usia anak {n}',
+      fr: 'Âge enfant {n}', ar: 'عمر الطفل {n}', hi: 'बच्चे {n} की उम्र'
+    },
+    ageYears: {
+      ko: '{n}세', en: '{n} yrs', zh: '{n}岁', 'zh-TW': '{n}歲', ja: '{n}歳', ru: '{n} лет', es: '{n} años',
+      vi: '{n} tuổi', th: '{n} ปี', id: '{n} thn', fr: '{n} ans', ar: '{n} سنة', hi: '{n} वर्ष'
+    },
+    guestNote: {
+      ko: '아동·유아 동반 시 요금과 객실 조건(추가 침대·조식)은 담당자가 확인해 최종 안내합니다.',
+      en: 'With children or infants, our team confirms rates and room conditions (extra bed, breakfast) before finalising.',
+      zh: '携带儿童或婴儿时，费用及客房条件（加床、早餐）由负责人确认后最终告知。',
+      'zh-TW': '攜帶兒童或嬰兒時，費用及客房條件（加床、早餐）由負責人確認後最終告知。',
+      ja: '子供・乳幼児同伴の場合、料金と客室条件（エキストラベッド・朝食）は担当者が確認してご案内します。',
+      ru: 'При детях или младенцах сотрудник уточнит стоимость и условия номера (доп. кровать, завтрак).',
+      es: 'Con niños o bebés, nuestro equipo confirma tarifas y condiciones de la habitación (cama extra, desayuno).',
+      vi: 'Khi đi cùng trẻ em hoặc em bé, nhân viên sẽ xác nhận giá và điều kiện phòng (giường phụ, bữa sáng).',
+      th: 'หากพาเด็กหรือทารกมาร่วม เจ้าหน้าที่จะตรวจสอบราคาและเงื่อนไขห้อง (เตียงเสริม อาหารเช้า) และแจ้งให้ทราบ',
+      id: 'Bila membawa anak atau bayi, staf kami memastikan tarif dan ketentuan kamar (tempat tidur tambahan, sarapan).',
+      fr: 'Avec enfants ou bébés, notre équipe confirme les tarifs et conditions de chambre (lit d’appoint, petit-déjeuner).',
+      ar: 'عند اصطحاب أطفال أو رضّع، يؤكد فريقنا الأسعار وشروط الغرفة (سرير إضافي، فطور) قبل التأكيد النهائي.',
+      hi: 'बच्चों या शिशुओं के साथ, हमारी टीम दरें और कमरे की शर्तें (अतिरिक्त बिस्तर, नाश्ता) पुष्टि करके बताएगी।'
+    },
+    sortLabel: { ko: '정렬', en: 'Sort', zh: '排序', 'zh-TW': '排序', ja: '並び替え', ru: 'Сортировка', es: 'Ordenar', vi: 'Sắp xếp', th: 'เรียงตาม', id: 'Urutkan', fr: 'Trier', ar: 'ترتيب', hi: 'क्रम' },
+    sortRec: { ko: '추천순', en: 'Recommended', zh: '推荐', 'zh-TW': '推薦', ja: 'おすすめ順', ru: 'Рекомендуемые', es: 'Recomendados', vi: 'Đề xuất', th: 'แนะนำ', id: 'Rekomendasi', fr: 'Recommandés', ar: 'الموصى بها', hi: 'अनुशंसित' },
+    sortPrice: { ko: '가격순', en: 'Price', zh: '价格', 'zh-TW': '價格', ja: '料金順', ru: 'Цена', es: 'Precio', vi: 'Giá', th: 'ราคา', id: 'Harga', fr: 'Prix', ar: 'السعر', hi: 'कीमत' },
+    sortRating: { ko: '평점순', en: 'Rating', zh: '评分', 'zh-TW': '評分', ja: '評価順', ru: 'Рейтинг', es: 'Valoración', vi: 'Đánh giá', th: 'คะแนน', id: 'Rating', fr: 'Note', ar: 'التقييم', hi: 'रेटिंग' },
+    fBoardOnly: { ko: '조식 포함', en: 'Breakfast included', zh: '含早餐', 'zh-TW': '含早餐', ja: '朝食付き', ru: 'С завтраком', es: 'Desayuno incluido', vi: 'Gồm bữa sáng', th: 'รวมอาหารเช้า', id: 'Termasuk sarapan', fr: 'Petit-déjeuner inclus', ar: 'شامل الفطور', hi: 'नाश्ता शामिल' },
+    fRfnOnly: { ko: '무료취소만', en: 'Free cancellation', zh: '仅免费取消', 'zh-TW': '僅免費取消', ja: '無料キャンセルのみ', ru: 'Только бесплатная отмена', es: 'Solo cancelación gratis', vi: 'Chỉ hủy miễn phí', th: 'ยกเลิกฟรีเท่านั้น', id: 'Hanya batal gratis', fr: 'Annulation gratuite', ar: 'إلغاء مجاني فقط', hi: 'केवल मुफ़्त रद्द' },
+    noMatch: { ko: '선택한 조건에 맞는 호텔이 없습니다.', en: 'No hotels match these filters.', zh: '没有符合所选条件的酒店。', 'zh-TW': '沒有符合所選條件的飯店。', ja: '条件に合うホテルがありません。', ru: 'Нет отелей по выбранным условиям.', es: 'No hay hoteles con estos filtros.', vi: 'Không có khách sạn phù hợp với bộ lọc.', th: 'ไม่มีโรงแรมที่ตรงกับตัวกรอง', id: 'Tidak ada hotel yang cocok dengan filter ini.', fr: 'Aucun hôtel ne correspond à ces filtres.', ar: 'لا توجد فنادق تطابق هذه الفلاتر.', hi: 'इन फ़िल्टर से कोई होटल मेल नहीं खाता।' },
+    resetFilter: { ko: '필터 초기화', en: 'Clear filters', zh: '清除筛选', 'zh-TW': '清除篩選', ja: '条件をリセット', ru: 'Сбросить фильтры', es: 'Borrar filtros', vi: 'Xóa bộ lọc', th: 'ล้างตัวกรอง', id: 'Hapus filter', fr: 'Effacer les filtres', ar: 'مسح الفلاتر', hi: 'फ़िल्टर हटाएँ' }
   };
 
   function langCode() {
@@ -539,10 +590,17 @@
   /* 영어는 1 room / 1 adult 로 단수 표기 (2026-12-11) */
   function paxText() {
     var a = Number(state.adults) || 2, r = Number(state.rooms) || 1;
+    var c = Number(state.children) || 0, i = Number(state.infants) || 0;
     if (langCode() === 'en') {
-      return a + (a === 1 ? ' adult' : ' adults') + ' · ' + r + (r === 1 ? ' room' : ' rooms');
+      var s = a + (a === 1 ? ' adult' : ' adults');
+      if (c) s += ' · ' + c + (c === 1 ? ' child' : ' children');
+      if (i) s += ' · ' + i + (i === 1 ? ' infant' : ' infants');
+      return s + ' · ' + r + (r === 1 ? ' room' : ' rooms');
     }
-    return T('paxLine', { a: a, r: r });
+    var out = T('paxLine', { a: a, r: r });
+    if (c) out += ' · ' + T('childrenShort') + ' ' + c;
+    if (i) out += ' · ' + T('infantsShort') + ' ' + i;
+    return out;
   }
   /* LiteAPI 객실의 boardType(RO·BB·HB·FB·AI)과 board 문구를 우리 말로. 값이 낯설면
      실제 응답 문구를 그대로 쓰고, 아예 없으면 「식사 조건 객실별 상이」로 둡니다. */
@@ -841,7 +899,7 @@
     var t = new Date();
     var cin = new Date(t.getTime() + 86400000);
     var cout = new Date(t.getTime() + 3 * 86400000);
-    return { region: 'all', cc: 'KR', city: 'seoul', custom: '', q: '', cin: iso(cin), cout: iso(cout), adults: 2, rooms: 1 };
+    return { region: 'all', cc: 'KR', city: 'seoul', custom: '', q: '', cin: iso(cin), cout: iso(cout), adults: 2, children: 0, childAges: [], infants: 0, rooms: 1 };
   }
   var state = defaults();
   try {
@@ -854,6 +912,9 @@
       state.cin = saved.cin;
       state.cout = saved.cout;
       state.adults = saved.adults || 2;
+      state.children = Math.max(0, Math.min(4, Number(saved.children) || 0));
+      state.childAges = Array.isArray(saved.childAges) ? saved.childAges.slice(0, 4).map(function (a) { return Math.max(1, Math.min(17, Number(a) || 8)); }) : [];
+      state.infants = Math.max(0, Math.min(2, Number(saved.infants) || 0));
       state.rooms = saved.rooms || 1;
       var sc = svCity === '__custom' ? null : cityById(svCity);
       state.cc = sc ? sc.cc : (saved.cc || 'KR');
@@ -868,8 +929,15 @@
     query: null,
     note: '',
     detail: null,
-    detailLoading: false
+    detailLoading: false,
+    sort: 'recommended',   /* recommended | price | rating */
+    onlyBoard: false,      /* 조식 포함만 */
+    onlyRfn: false         /* 무료취소(RFN)만 */
   };
+  /* mm 본사이트(섹션 #hotels 안)인지 — 제목(h2)이 이미 섹션에 있어 hl 내부 h3 를 생략하기 위한 판별 */
+  function isMmEmbed() {
+    try { return SITE === 'mm' || !!document.querySelector('section#hotels .sec-h h2'); } catch (e) { return SITE === 'mm'; }
+  }
 
   function syncState() {
     if (state.city === '__custom') return;
@@ -938,6 +1006,28 @@
       '</div></div></article>';
   }
 
+  /* 2026-12-28 — 정렬(가격·평점) · 필터(조식 포함 · 무료취소만) — API 응답의 실제 필드만 사용 */
+  function sortFiltered() {
+    var list = view.items.slice();
+    if (view.onlyBoard) list = list.filter(function (it) { return boardOk(it); });
+    if (view.onlyRfn) list = list.filter(function (it) { return it && it.refundable === 'RFN'; });
+    if (view.sort === 'price') list.sort(function (a, b) { return (Number(a.price) || 0) - (Number(b.price) || 0); });
+    else if (view.sort === 'rating') list.sort(function (a, b) { return (Number(b.rating) || 0) - (Number(a.rating) || 0); });
+    return list;
+  }
+  function controlsHTML() {
+    function sb(k, lab) {
+      var on = view.sort === k;
+      return '<button type="button" class="hl-sb' + (on ? ' on' : '') + '" data-hl-sort="' + k + '" aria-pressed="' + (on ? 'true' : 'false') + '">' + esc(lab) + '</button>';
+    }
+    function fb(k, lab, on) {
+      return '<button type="button" class="hl-fb' + (on ? ' on' : '') + '" data-hl-filter="' + k + '" aria-pressed="' + (on ? 'true' : 'false') + '">' + esc(lab) + '</button>';
+    }
+    return '<div class="hl-ctrl" data-hl-ctrl="1">' +
+      '<div class="hl-sort" role="group" aria-label="' + esc(T('sortLabel')) + '">' + sb('recommended', T('sortRec')) + sb('price', T('sortPrice')) + sb('rating', T('sortRating')) + '</div>' +
+      '<div class="hl-flt" role="group">' + fb('board', T('fBoardOnly'), view.onlyBoard) + fb('rfn', T('fRfnOnly'), view.onlyRfn) + '</div>' +
+      '</div>';
+  }
   function resultsHTML() {
     if (view.mode === 'loading') {
       return '<div class="hl-empty hl-loading"><span class="hl-spin"></span> ' + esc(T('searching')) + '</div>';
@@ -949,8 +1039,9 @@
       return '<div class="hl-empty">' + esc(T('empty')) + '</div>';
     }
     var q = view.query || {};
+    var items = sortFiltered();
     var head = '<div class="hl-rh"><b>' + esc(T('found', {
-      n: view.items.length,
+      n: items.length,
       nights: T('nights', { n: q.nights || diffDays(state.cin, state.cout) }),
       a: q.adults || state.adults
     })) + '</b>' +
@@ -958,9 +1049,12 @@
     var note = view.mode === 'sample'
       ? '<p class="hl-note">' + esc(T('sampleNote')) + '</p>'
       : '<p class="hl-note">' + esc(T('liveHint')) + '</p>';
-    /* 2026-12-22 — 🔙 호텔 결과 상단 뒤로가기 (직전 화면으로) */
-    var backRow = '<div class="hl-backrow"><button type="button" class="mm-back-btn" data-mm-back="1" aria-label="뒤로가기"><span class="arr" aria-hidden="true">←</span><span class="tx">뒤로가기</span></button></div>';
-    return backRow + head + note + '<div class="hl-grid">' + view.items.map(cardHTML).join('') + '</div>' +
+    /* 2026-12-28 — mm 본사이트는 섹션 상단에 이미 「← 뒤로가기」가 있어 결과 상단 버튼은 생략 (mt 는 유지) */
+    var backRow = isMmEmbed() ? '' : '<div class="hl-backrow"><button type="button" class="mm-back-btn" data-mm-back="1" aria-label="뒤로가기"><span class="arr" aria-hidden="true">←</span><span class="tx">뒤로가기</span></button></div>';
+    var grid = items.length
+      ? '<div class="hl-grid">' + items.map(cardHTML).join('') + '</div>'
+      : '<div class="hl-empty">' + esc(T('noMatch')) + ' <button type="button" class="hl-rst" data-hl-reset="1">' + esc(T('resetFilter')) + '</button></div>';
+    return backRow + head + note + controlsHTML() + grid +
       (SITE === 'mt' ? '<p class="hl-b2b">' + esc(T('b2b')) + '</p>' : '');
   }
 
@@ -1062,7 +1156,17 @@
     save(); render(); search();
   }
 
+  function childAgesHTML() {
+    var n = Math.max(0, Math.min(4, Number(state.children) || 0)), out = '';
+    for (var i = 0; i < n; i++) {
+      var cur = Number(state.childAges[i]) || 8, opts = '';
+      for (var a = 1; a <= 17; a++) opts += '<option value="' + a + '"' + (a === cur ? ' selected' : '') + '>' + esc(T('ageYears', { n: a })) + '</option>';
+      out += '<label class="hl-f hl-f-age"><span>' + esc(T('childAgeN', { n: i + 1 })) + '</span><select data-hl="childAge" data-idx="' + i + '">' + opts + '</select></label>';
+    }
+    return out;
+  }
   function formHTML() {
+    var cN = Number(state.children) || 0, iN = Number(state.infants) || 0;
     return '<div class="hl-picks">' +
       '<div class="hl-sw"><label class="hl-f"><span>' + esc(T('qLabel')) + '</span>' +
       '<input class="hl-q" type="text" data-hl="q" autocomplete="off" spellcheck="false" ' +
@@ -1079,14 +1183,20 @@
       '<label class="hl-f"><span>' + esc(T('checkout')) + '</span>' +
       '<input type="date" data-hl="cout" value="' + esc(state.cout) + '" min="' + esc(state.cin) + '"></label>' +
       '<label class="hl-f"><span>' + esc(T('adults')) + '</span><select data-hl="adults">' + numOpts(1, 8, state.adults) + '</select></label>' +
+      '<label class="hl-f"><span>' + esc(T('children')) + '</span><select data-hl="children">' + numOpts(0, 4, cN) + '</select></label>' +
+      childAgesHTML() +
+      '<label class="hl-f"><span>' + esc(T('infants')) + '</span><select data-hl="infants">' + numOpts(0, 2, iN) + '</select></label>' +
       '<label class="hl-f"><span>' + esc(T('rooms')) + '</span><select data-hl="rooms">' + numOpts(1, 4, state.rooms) + '</select></label>' +
       '<button type="submit" class="hl-go">' + esc(T('search')) + '</button>' +
-      '</div></form>';
+      '</div></form>' +
+      ((cN || iN) ? '<p class="hl-cnote" data-hl-gnote="1">' + esc(T('guestNote')) + '</p>' : '');
   }
 
   function rootHTML() {
     syncState();
-    return '<div class="hl-hd"><div class="hl-ttl"><h3>' + esc(T('title')) + '</h3>' +
+    /* 2026-12-28 — mm 본사이트는 섹션 제목(h2 「실시간 호텔 검색」)이 있어 hl 내부 h3 를 생략 (제목 중복 제거) */
+    var ttl = isMmEmbed() ? '' : '<h3>' + esc(T('title')) + '</h3>';
+    return '<div class="hl-hd"><div class="hl-ttl">' + ttl +
       '<p>' + esc(T('sub')) + '</p></div>' + badge() + '</div>' +
       regionsHTML() + formHTML() +
       '<div class="hl-res" data-hl-res="1">' + (view.mode === 'idle' ? '' : resultsHTML()) + '</div>';
@@ -1147,7 +1257,10 @@
     render();
     var qs = '?city=' + encodeURIComponent(apiCity()) + '&country=' + encodeURIComponent(apiCountry()) +
       '&checkin=' + encodeURIComponent(state.cin) + '&checkout=' + encodeURIComponent(state.cout) +
-      '&adults=' + state.adults + '&rooms=' + state.rooms + '&currency=KRW&lang=' + apiLang();
+      '&adults=' + state.adults +
+      ((Number(state.children) || 0) ? '&children=' + state.children + '&childAges=' + encodeURIComponent(state.childAges.slice(0, state.children).join(',')) : '') +
+      ((Number(state.infants) || 0) ? '&infants=' + state.infants : '') +
+      '&rooms=' + state.rooms + '&currency=KRW&lang=' + apiLang();
     var url = workerUrl() + '/api/hotels/search' + qs;
     var done = false;
     var finish = function (ok, data) {
@@ -1574,6 +1687,16 @@
         state.cout = t.value; save();
       } else if (k === 'adults') {
         state.adults = Number(t.value) || 2; save();
+      } else if (k === 'children') {
+        state.children = Math.max(0, Math.min(4, Number(t.value) || 0));
+        while (state.childAges.length < state.children) state.childAges.push(8);
+        state.childAges = state.childAges.slice(0, state.children);
+        save(); render();
+      } else if (k === 'childAge') {
+        var ci = Number(t.getAttribute('data-idx')) || 0;
+        state.childAges[ci] = Math.max(1, Math.min(17, Number(t.value) || 8)); save();
+      } else if (k === 'infants') {
+        state.infants = Math.max(0, Math.min(2, Number(t.value) || 0)); save(); render();
       } else if (k === 'rooms') {
         state.rooms = Number(t.value) || 1; save();
       }
@@ -1586,7 +1709,19 @@
       var pc = t.closest('[data-hl-pickcity]');
       if (pc) { e.preventDefault(); hlPickCity(el, pc.getAttribute('data-hl-pickcity')); return; }
       var open = t.closest('[data-hl-open]');
-      if (open) { e.preventDefault(); openModal(open.getAttribute('data-hl-open')); }
+      if (open) { e.preventDefault(); openModal(open.getAttribute('data-hl-open')); return; }
+      var sbtn = t.closest('[data-hl-sort]');
+      if (sbtn) { e.preventDefault(); view.sort = sbtn.getAttribute('data-hl-sort') || 'recommended'; render(); return; }
+      var fbtn = t.closest('[data-hl-filter]');
+      if (fbtn) {
+        e.preventDefault();
+        var fk = fbtn.getAttribute('data-hl-filter');
+        if (fk === 'board') view.onlyBoard = !view.onlyBoard;
+        else if (fk === 'rfn') view.onlyRfn = !view.onlyRfn;
+        render(); return;
+      }
+      var rst = t.closest('[data-hl-reset]');
+      if (rst) { e.preventDefault(); view.sort = 'recommended'; view.onlyBoard = false; view.onlyRfn = false; render(); return; }
     });
   }
 
@@ -1772,7 +1907,16 @@
       '.hl-inq-note.ok{color:#0A6B4F;font-weight:700}',
       '.hl-inq-note.err{color:#A6402F}',
       'html[dir=rtl] .hl-m-x{right:auto;left:10px}',
-      'html[dir=rtl] .hl-gal-n{right:auto;left:10px}'
+      'html[dir=rtl] .hl-gal-n{right:auto;left:10px}',
+      /* 2026-12-28 — 아동·유아 · 정렬/필터 */
+      '.hl-f-age{grid-column:1/-1}',
+      '.hl-cnote{margin:2px 0 0;padding:8px 10px;border-radius:10px;background:#FFF9E8;border:1px solid #F0DFAE;font-size:11px;line-height:1.5;color:#6B5210;font-weight:700}',
+      '.hl-ctrl{display:flex;flex-wrap:wrap;gap:6px;justify-content:space-between;align-items:center;margin:0 2px 8px}',
+      '.hl-sort,.hl-flt{display:flex;gap:5px;flex-wrap:wrap}',
+      '.hl-sb,.hl-fb{height:32px;padding:0 10px;border-radius:999px;border:1px solid #D8E6EC;background:#fff;color:#44606F;font:800 11.5px/1 inherit;cursor:pointer;white-space:nowrap}',
+      '.hl-sb.on{background:#0E6E64;border-color:#0E6E64;color:#fff}',
+      '.hl-fb.on{background:#E9F8F2;border-color:#0FA3A0;color:#0A6B4F}',
+      '.hl-rst{margin-left:6px;height:30px;padding:0 11px;border-radius:999px;border:1px solid #BFE2DC;background:#F2FBF9;color:#0A7F7D;font:800 11.5px/1 inherit;cursor:pointer}'
     ].join('\n');
     document.head.appendChild(s);
   }

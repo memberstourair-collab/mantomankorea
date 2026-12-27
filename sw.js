@@ -6,7 +6,7 @@
   https://mantomankorea.com/rights.html
 */
 /* 맨투맨코리아 PWA 서비스워커 — 셸은 캐시, HTML은 네트워크 우선 */
-var CACHE = 'mantoman-v162';   /* 2026-12-27 v162 — 📰 SL 휴먼타임즈 12/27 기사 2편 (강원 겨울축제 2027 일정 / 2027년 1월 수도권·부산 전시장 8대 일정) · articles.js?v=20261227b · news.js?v=20261227c */
+var CACHE = 'mantoman-v163';   /* 2026-12-27 v163 — 💍 /corp/ 07 임직원 허니문 · 스드메(K-웨딩) 결혼 준비 복지 연계 · mm-corp.js?v=20261227a · mm-i18n-data.js?v=20261227a */
 var SHELL = [
   './', './index.html', './zh.html', './lock-gate.js', './manifest.json',
   './images/logo-mark.png', './images/mantoman-logo.png', './images/logo-mark-96.png',

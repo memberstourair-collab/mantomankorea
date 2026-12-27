@@ -1022,11 +1022,90 @@
     + '}'
     + '@media (max-width:360px){.corp-sheet.cx .cs-grid.cx-tools{grid-template-columns:minmax(0,1fr)}}';
 
+  /* 💍 2026-12-27 — /corp/ 07 임직원 허니문 · 스드메(K-웨딩) 결혼 준비 복지 연계 [corp-honeymoon-20261227]
+     · Sky #1E5AA8 × Land Teal #004D45·#019882 × HX Heart #D62828 × Gold #C9A227(배지 한정) — 기존 디자인 시스템 그대로 */
+  var CSS9 = ''
+    + '.corp-sheet.cx .cx-q.cx-q-honey{grid-column:1/-1;border-color:#EAD9A8;background:linear-gradient(120deg,#FFFDF6 0%,#FFF8E6 55%,#EEF4FC 100%)}'
+    + '.corp-sheet.cx .cx-q.cx-q-honey .cx-q-ic{background:#fff;border-color:#EAD9A8}'
+    + '.corp-sheet.cx .cx-q.cx-q-honey .cx-q-tx small{display:block;margin-top:2px;font-size:10.5px;font-weight:700;letter-spacing:-.01em;color:#6A5720;line-height:1.3}'
+    + '.corp-sheet.cx .cx-q.cx-q-honey:hover,.corp-sheet.cx .cx-q.cx-q-honey:focus-visible{border-color:#C9A227;background:var(--cx-gold-soft)}'
+    + '.corp-sheet.cx .cx-honey .cx-sec-h h3{word-break:keep-all}'
+    + '.corp-sheet.cx .hm-chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 2px}'
+    + '.corp-sheet.cx .hm-chip{display:inline-flex;align-items:center;gap:4px;min-height:34px;padding:0 12px;border-radius:999px;border:1px solid var(--cx-sky-line);background:#fff;color:var(--cx-land);font-size:12px;font-weight:800;white-space:nowrap}'
+    + '.corp-sheet.cx .hm-chip.gold{border-color:#EAD9A8;background:var(--cx-gold-soft);color:#7A5E10}'
+    + '.corp-sheet.cx .hm-chip.heart{border-color:#F4CFCF;background:#FDECEC;color:#A61E1E}'
+    + '.corp-sheet.cx .hm-note-chip{display:inline-flex;align-items:center;font-size:10.5px;font-weight:800;letter-spacing:.02em;color:#8A6A12;background:var(--cx-gold-soft);border:1px solid #EAD9A8;border-radius:999px;padding:3px 9px;white-space:nowrap}'
+    + '.corp-sheet.cx .hm-courses{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}'
+    + '.corp-sheet.cx .hm-card{position:relative;display:flex;flex-direction:column;min-width:0;padding:16px 15px 14px;border-radius:18px;border:1px solid var(--cx-line);background:linear-gradient(180deg,#FFFFFF 0%,#F8FBFF 100%);box-shadow:0 14px 30px -26px rgba(30,90,168,.55);overflow:hidden}'
+    + '.corp-sheet.cx .hm-card::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:linear-gradient(90deg,#1E5AA8 0%,#5E95D8 55%,#019882 100%)}'
+    + '.corp-sheet.cx .hm-card-top{display:flex;align-items:center;gap:6px;margin:0 0 8px}'
+    + '.corp-sheet.cx .hm-n{display:inline-grid;place-items:center;min-width:30px;height:26px;padding:0 7px;border-radius:999px;background:var(--cx-sky);color:#fff;font-size:11px;font-weight:800;letter-spacing:.03em;font-variant-numeric:tabular-nums}'
+    + '.corp-sheet.cx .hm-tag{display:inline-flex;align-items:center;font-size:10.5px;font-weight:800;color:#7A5E10;background:var(--cx-gold-soft);border:1px solid #EAD9A8;border-radius:999px;padding:3px 9px;white-space:nowrap}'
+    + '.corp-sheet.cx .hm-ic{margin-left:auto;font-size:20px;line-height:1}'
+    + '.corp-sheet.cx .hm-card h4{margin:0 0 5px;font-size:16.5px;font-weight:800;letter-spacing:-.03em;line-height:1.3;color:var(--cx-ink);word-break:keep-all}'
+    + '.corp-sheet.cx .hm-desc{margin:0 0 10px;font-size:11.5px;line-height:1.55;color:var(--cx-mut);font-weight:600;word-break:keep-all}'
+    + '.corp-sheet.cx .hm-feat{list-style:none;margin:0 0 12px;padding:0;display:flex;flex-direction:column;gap:5px}'
+    + '.corp-sheet.cx .hm-feat li{position:relative;padding-left:17px;font-size:11.5px;line-height:1.45;font-weight:700;color:#2D425A;word-break:keep-all}'
+    + '.corp-sheet.cx .hm-feat li::before{content:"✓";position:absolute;left:0;top:0;font-size:10.5px;font-weight:800;color:var(--cx-teal)}'
+    + '.corp-sheet.cx .hm-price{margin:auto 0 10px;padding:9px 11px;border-radius:12px;border:1px solid #EAD9A8;background:linear-gradient(120deg,#FFFDF6,#FFF8E6);display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 6px}'
+    + '.corp-sheet.cx .hm-price b{font-size:13px;font-weight:800;color:#6E560E;letter-spacing:-.02em}'
+    + '.corp-sheet.cx .hm-price span{font-size:10.5px;font-weight:800;color:#8A6A12}'
+    + '.corp-sheet.cx .hm-price span::before{content:"· ";font-weight:800}'
+    + '.corp-sheet.cx .hm-cta{width:100%;min-height:44px;padding:8px 12px;border-radius:12px;border:0;background:linear-gradient(135deg,#1E5AA8,#154785);color:#fff;font:inherit;font-family:inherit;font-size:13px;font-weight:800;line-height:1.3;cursor:pointer;box-shadow:0 10px 20px -14px rgba(30,90,168,.8)}'
+    + '.corp-sheet.cx .hm-cta:hover,.corp-sheet.cx .hm-cta:focus-visible{background:linear-gradient(135deg,#2468BE,#1A55A0);outline:none}'
+    + '.corp-sheet.cx .hm-cta:active{transform:scale(.98)}'
+    + '.corp-sheet.cx .hm-sdme{margin:12px 0 0;padding:16px 18px 15px;border-radius:20px;border:1px solid #EAD9A8;background:linear-gradient(135deg,#FFFDF6 0%,#FFFFFF 46%,#F4F8FC 100%);box-shadow:0 18px 36px -32px rgba(150,120,30,.5);scroll-margin-top:118px}'
+    + '.corp-sheet.cx .hm-sdme-hd{display:flex;gap:11px;align-items:flex-start}'
+    + '.corp-sheet.cx .hm-sdme-ic{flex:none;width:42px;height:42px;border-radius:13px;display:grid;place-items:center;font-size:21px;line-height:1;background:var(--cx-gold-soft);border:1px solid #EAD9A8}'
+    + '.corp-sheet.cx .hm-sdme-tx{min-width:0}'
+    + '.corp-sheet.cx .hm-sdme-k{display:block;font-size:10px;font-weight:800;letter-spacing:.14em;color:#8A6A12}'
+    + '.corp-sheet.cx .hm-sdme-tx h4{margin:3px 0 4px;font-size:16.5px;font-weight:800;letter-spacing:-.03em;line-height:1.3;color:var(--cx-ink);word-break:keep-all}'
+    + '.corp-sheet.cx .hm-sdme-tx p{margin:0;font-size:11.5px;line-height:1.55;color:var(--cx-mut);font-weight:600;word-break:keep-all}'
+    + '.corp-sheet.cx .hm-flow{list-style:none;display:flex;flex-wrap:wrap;align-items:center;gap:6px 4px;margin:12px 0 0;padding:10px 12px;border-radius:14px;border:1px solid var(--cx-sky-line);background:#fff}'
+    + '.corp-sheet.cx .hm-flow-i{display:inline-flex;align-items:center;gap:6px;min-width:0;font-size:11.5px;font-weight:800;color:var(--cx-ink);word-break:keep-all}'
+    + '.corp-sheet.cx .hm-flow-i:not(:last-child)::after{content:"→";margin-left:4px;color:var(--cx-sky);font-weight:800}'
+    + '.corp-sheet.cx .hm-flow-n{flex:none;display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;background:var(--cx-sky-soft);border:1px solid var(--cx-sky-line);color:var(--cx-sky-deep);font-size:10px;font-weight:800;font-variant-numeric:tabular-nums}'
+    + '.corp-sheet.cx .hm-sdme-feat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px 14px;margin:10px 0 0}'
+    + '.corp-sheet.cx .hm-sdme-foot{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:12px 0 0}'
+    + '.corp-sheet.cx .hm-sdme-foot .hm-price{flex:1 1 220px;margin:0}'
+    + '.corp-sheet.cx .hm-sdme-foot .hm-cta{flex:0 0 auto;width:auto;min-width:170px;padding:8px 18px}'
+    + '.corp-sheet.cx .hm-hrs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}'
+    + '.corp-sheet.cx .hm-hr{display:flex;gap:9px;align-items:flex-start;min-width:0;padding:13px 13px 12px;border-radius:16px;border:1px solid var(--cx-line);background:linear-gradient(180deg,#FFFFFF 0%,#F7FAFE 100%);box-shadow:0 14px 28px -26px rgba(30,90,168,.55)}'
+    + '.corp-sheet.cx .hm-hr-ic{flex:0 0 34px;width:34px;height:34px;border-radius:11px;display:grid;place-items:center;font-size:17px;line-height:1;background:var(--cx-sky-soft);border:1px solid var(--cx-sky-line)}'
+    + '.corp-sheet.cx .hm-hr-bd{min-width:0}'
+    + '.corp-sheet.cx .hm-hr-bd b{display:block;font-size:12.5px;font-weight:800;letter-spacing:-.02em;line-height:1.35;color:var(--cx-ink);word-break:keep-all}'
+    + '.corp-sheet.cx .hm-hr-bd p{margin:4px 0 0;font-size:11px;line-height:1.5;color:var(--cx-mut);font-weight:600;word-break:keep-all}'
+    + '.corp-sheet.cx .hm-hr.hm-hr-hx{border-color:#F4CFCF;background:linear-gradient(180deg,#FFF8F8 0%,#FDEFEF 100%);box-shadow:0 14px 28px -26px rgba(180,30,30,.45)}'
+    + '.corp-sheet.cx .hm-hr.hm-hr-hx .hm-hr-ic{background:#FBE3E3;border-color:#F4CFCF}'
+    + '.corp-sheet.cx .hm-hr.hm-hr-hx .hm-hr-bd b{color:#8E1C1C}'
+    + '.corp-sheet.cx .hm-band{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin:16px 0 0;padding:18px 20px;border-radius:20px;border:1px solid #EAD9A8;background:linear-gradient(120deg,#FFFDF6 0%,#FFF8E6 52%,#F4F8FC 100%);box-shadow:0 18px 36px -30px rgba(150,120,30,.5);scroll-margin-top:118px}'
+    + '.corp-sheet.cx .hm-band-l{min-width:0;flex:1 1 320px}'
+    + '.corp-sheet.cx .hm-band-l > b{display:block;font-size:16.5px;font-weight:800;letter-spacing:-.03em;line-height:1.3;color:var(--cx-ink);word-break:keep-all}'
+    + '.corp-sheet.cx .hm-band-l > p{margin:5px 0 0;font-size:12px;line-height:1.55;color:#5A6B82;font-weight:600;word-break:keep-all}'
+    + '.corp-sheet.cx .hm-contact{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;margin-top:9px!important}'
+    + '.corp-sheet.cx .hm-contact-k{display:inline-flex;align-items:center;font-size:10.5px;font-weight:800;color:#7A5E10;background:var(--cx-gold-soft);border:1px solid #EAD9A8;border-radius:999px;padding:3px 9px;white-space:nowrap}'
+    + '.corp-sheet.cx .hm-contact a{font-size:12.5px;font-weight:800;color:var(--cx-sky-deep);text-decoration:none;white-space:nowrap;font-variant-numeric:tabular-nums}'
+    + '.corp-sheet.cx .hm-contact a:hover{text-decoration:underline}'
+    + '.corp-sheet.cx .hm-band-r{display:flex;flex-wrap:wrap;gap:8px}'
+    + '.corp-sheet.cx .hm-band-r .cx-btn{min-height:46px;padding:0 20px;font-size:14px;white-space:normal;line-height:1.3}'
+    + '@media (max-width:980px){.corp-sheet.cx .hm-courses{grid-template-columns:minmax(0,1fr)}.corp-sheet.cx .hm-hrs{grid-template-columns:repeat(2,minmax(0,1fr))}.corp-sheet.cx .hm-sdme-feat{grid-template-columns:minmax(0,1fr)}}'
+    + '@media (max-width:760px){'
+    + '.corp-sheet.cx .cx-q.cx-q-honey{flex-direction:row;min-height:56px;padding:8px 12px;gap:9px;text-align:left}'
+    + '.corp-sheet.cx .cx-q.cx-q-honey .cx-q-tx{text-align:left}'
+    + '.corp-sheet.cx .hm-card{padding:14px 13px 13px}'
+    + '.corp-sheet.cx .hm-sdme{padding:14px 13px 13px;border-radius:18px}'
+    + '.corp-sheet.cx .hm-sdme-foot .hm-cta{flex:1 1 100%;width:100%}'
+    + '.corp-sheet.cx .hm-band{padding:16px 14px 14px;border-radius:18px}'
+    + '.corp-sheet.cx .hm-band-r{width:100%}'
+    + '.corp-sheet.cx .hm-band-r .cx-btn{flex:1 1 100%}'
+    + '}'
+    + '@media (max-width:560px){.corp-sheet.cx .hm-hrs{grid-template-columns:minmax(0,1fr)}.corp-sheet.cx .hm-contact a{font-size:12px}}';
+
   function injectCss() {
     if (document.getElementById('mmCorpCss')) return;
     var st = document.createElement('style');
     st.id = 'mmCorpCss';
-    st.textContent = CSS + CSS2 + CSS3 + CSS4 + CSS5 + CSS6 + CSS7 + CSS8;
+    st.textContent = CSS + CSS2 + CSS3 + CSS4 + CSS5 + CSS6 + CSS7 + CSS8 + CSS9;
     (document.head || document.documentElement).appendChild(st);
   }
 
@@ -1126,7 +1205,7 @@
     { act: 'interp',   ic: '🗣️', t: '기업 실시간 통역관',    s: 'QR 동시 통역방 · 회의록 내보내기' },
     { act: 'golf',     ic: '⛳', t: '기업 골프 · 비즈니스 라운딩', s: '비즈니스 · 임원 라운딩 · 사내 대회', cls: 'golf' }
   ];
-  var CX_TAB_SEC = { travel: 'corpSecTravel', mice: 'corpSecMice', welfare: 'corpSecWelfare', living: 'corpSecLiving', sos: 'corpSecSos', buyer: 'corpSecBuyer' };
+  var CX_TAB_SEC = { travel: 'corpSecTravel', mice: 'corpSecMice', welfare: 'corpSecWelfare', living: 'corpSecLiving', sos: 'corpSecSos', buyer: 'corpSecBuyer', honey: 'corpSecHoneymoon' };
 
   function cxStat(num, label) {
     return '<div class="cx-stat"><b>' + esc(num) + '</b><span>' + esc(tl(label)) + '</span></div>';
@@ -1158,8 +1237,8 @@
     var spPost = (lg === 'ko' || tight) ? '' : ' ';
     return pre + sp + '<span class="cx-hw">' + CX_HEART_SVG + '<span>' + word + '</span></span>' + spPost + post;
   }
-  function cxQuick(ic, label, act, go, cls) {
-    var sub = (cls && cls.indexOf('cx-q-wide') >= 0) ? '<small>' + esc(tl('현지 바이어·파트너 리스트업 · 1:1 미팅 요청')) + '</small>' : '';
+  function cxQuick(ic, label, act, go, cls, subKo) {
+    var sub = subKo ? '<small>' + esc(tl(subKo)) + '</small>' : '';
     var inner = '<span class="cx-q-ic" aria-hidden="true">' + ic + '</span>' +
       '<span class="cx-q-tx">' + esc(tl(label)) + sub + '</span>' +
       '<span class="cx-q-go" aria-hidden="true">›</span>';
@@ -1195,7 +1274,8 @@
       + cxQuick('🎁', '여행 바우처', '', '#cxVoucher')
       + cxQuick('👥', '임직원 CSV', '', '#corpEmpSummary')
       + cxQuick('💳', '법인카드', '', '#cxCard')
-      + cxQuick('🤝', '해외 바이어 매칭', '', '#cxBuyer', 'cx-q-wide');
+      + cxQuick('🤝', '해외 바이어 매칭', '', '#cxBuyer', 'cx-q-wide', '현지 바이어·파트너 리스트업 · 1:1 미팅 요청')
+      + cxQuick('💍', '임직원 허니문', '', '#cxHoneymoon', 'cx-q-wide cx-q-honey', '법인 바우처·복지포인트 · 맞춤 견적');
     var ct = corpTypeOf(cfg);
     var flowSteps = [
       { k: 'STEP 1 · PRE-TRIP', h: '견적 · 승인', items: ['출장 규정·한도 자동 확인', '국내·해외 맞춤 견적 · Global Fare · 비자', '30초 MICE RFP · 기업 코드 자동 태깅'] },
@@ -1267,6 +1347,7 @@
           '<button type="button" class="cx-tab" data-cx-tab="living"><span class="cx-tab-n" aria-hidden="true">04</span><span class="cx-tab-t">' + esc(tl('라이프관')) + '</span></button>' +
           '<button type="button" class="cx-tab" data-cx-tab="sos"><span class="cx-tab-n" aria-hidden="true">05</span><span class="cx-tab-t">' + esc(tl('안전·SOS')) + '</span></button>' +
           '<button type="button" class="cx-tab" data-cx-tab="buyer"><span class="cx-tab-n" aria-hidden="true">06</span><span class="cx-tab-t">🤝 ' + esc(tl('해외 바이어 매칭')) + '</span></button>' +
+          '<button type="button" class="cx-tab" data-cx-tab="honey"><span class="cx-tab-n" aria-hidden="true">07</span><span class="cx-tab-t">💍 ' + esc(tl('임직원 허니문')) + '</span></button>' +
         '</nav>' +
         /* ── PRE / ON / POST-TRIP — 스카이 타임라인 ─────────────────── */
         '<section class="cx-flow" aria-label="' + esc(tl('출장 3단계 프로세스')) + '">' + flowHtml + '</section>' +
@@ -1371,6 +1452,8 @@
         '</section>' +
         /* ── 06 🤝 해외 바이어 매칭 · 해외 파트너 찾기 ──────────── */
         cxBuyerSectionHTML() +
+        /* ── 07 💍 임직원 허니문 · 결혼 축하 프라이빗 복지 ──────── */
+        cxHoneySectionHTML() +
         /* ── 비교표 — 일반 여행사 vs 멤버스 기업 전용관 ─────── */
         '<section class="cx-cmp" aria-labelledby="cxHCmp">' +
           '<div class="cx-cmp-h"><span class="cx-eyebrow2">WHY MEMBERS</span><h3 id="cxHCmp">' + esc(tl('일반 여행사 vs 멤버스 기업 전용관')) + '</h3></div>' +
@@ -1416,7 +1499,7 @@
       '</div>';
   }
 
-  /* 5탭 서브내비 — 섹션으로 부드럽게 이동 + 스크롤 위치에 맞춰 활성 탭 표시 */
+  /* 7탭 서브내비 — 섹션으로 부드럽게 이동 + 스크롤 위치에 맞춰 활성 탭 표시 */
   var CX_TAB_UNTIL = 0;
   /* 🧭 2026-12-26 — 바로가기 카드 타일 → 해당 카드/섹션으로 이동 + 탭 표시 동기화 */
   function cxJump(sel) {
@@ -1426,7 +1509,7 @@
     CX_TAB_UNTIL = Date.now() + 1200;
     try { el.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e1) { try { el.scrollIntoView(); } catch (e2) { } }
     var sec = el.closest ? el.closest('.cx-sec') : null;
-    var mapId = { corpSecTravel: 'travel', corpSecMice: 'mice', corpSecWelfare: 'welfare', corpSecLiving: 'living', corpSecSos: 'sos', corpSecBuyer: 'buyer' };
+    var mapId = { corpSecTravel: 'travel', corpSecMice: 'mice', corpSecWelfare: 'welfare', corpSecLiving: 'living', corpSecSos: 'sos', corpSecBuyer: 'buyer', corpSecHoneymoon: 'honey' };
     var key = sec ? mapId[sec.id] : null;
     if (!key) return;
     Array.prototype.forEach.call(document.querySelectorAll('.cx-tabs [data-cx-tab]'), function (t) {
@@ -1436,7 +1519,7 @@
     });
     cxTabEnsure(key);
   }
-  /* 6탭 서브내비 — 활성 탭이 모바일 가로 스크롤 밖에 있으면 가운데로 보이게 */
+  /* 7탭 서브내비 — 활성 탭이 모바일 가로 스크롤 밖에 있으면 가운데로 보이게 */
   function cxTabEnsure(key) {
     var nav = document.querySelector('.corp-sheet.cx .cx-tabs'); if (!nav) return;
     var tb = nav.querySelector('[data-cx-tab="' + key + '"]'); if (!tb) return;
@@ -1470,7 +1553,7 @@
       tick = window.requestAnimationFrame(function () {
         tick = 0;
         if (Date.now() < CX_TAB_UNTIL) return;
-        var keys = ['travel', 'mice', 'welfare', 'living', 'sos', 'buyer'], cur = 'travel', prevCur = '';
+        var keys = ['travel', 'mice', 'welfare', 'living', 'sos', 'buyer', 'honey'], cur = 'travel', prevCur = '';
         var curBtn = panel.querySelector('.cx-tabs [data-cx-tab].on'); if (curBtn) prevCur = curBtn.getAttribute('data-cx-tab') || '';
         for (var i = 0; i < keys.length; i++) {
           var el = document.getElementById(CX_TAB_SEC[keys[i]]);
@@ -1591,6 +1674,18 @@
       else if (a === 'quote-voucher') {
         e.preventDefault();
         quoteSheet({ kind: '여행 바우처 · 선택적 복지', voucher: true, msg: tl('「멤버스 여행 바우처」 도입 상담 문의드립니다.\n· 대상 인원: \n· 1인 지급 예정 금액: \n· 도입 희망 시기: \n· 복지몰 제휴 여부: ') });
+      }
+      else if (a === 'quote-honey') {
+        e.preventDefault();
+        var hk = b.getAttribute('data-hm-course') || '';
+        var hPick = HM_COURSES.concat([HM_SDME]), hc = null;
+        for (var hci = 0; hci < hPick.length; hci++) if (hPick[hci].k === hk) { hc = hPick[hci]; break; }
+        var hmLines = [tl('「임직원 허니문」 맞춤 상담 문의드립니다.')];
+        if (hc) hmLines.push('· ' + tl('희망 코스') + ': ' + tl(hc.t));
+        hmLines.push('· ' + tl('대상 인원') + ': ' + (hc && hc.k !== 'sdme' ? tl('예비부부 2명') : ''));
+        hmLines.push('· ' + tl('희망 시기') + ': ');
+        hmLines.push('· ' + tl('법인 바우처·복지포인트 활용') + ': ');
+        quoteSheet({ mode: hc && hc.k === 'sdme' ? 'in' : 'out', kind: '임직원 허니문', honey: true, dest: hc ? tl(hc.dest) : '', pax: 2, msg: hmLines.join('\n') });
       }
       else if (a === 'open-product') {
         e.preventDefault();
@@ -2467,7 +2562,7 @@
     var pol = cfPolicy();
     var sess = readJson(LS_SESSION) || null;
     var mode = opt.mode === 'out' ? 'out' : 'in';
-    var kinds = ['출장 (비즈니스 출장)', '워크숍 · 연수', '바이어 의전 · 방문', '인센티브 · 포상', '단체 교육 · 견학', '골프 · 레저', '비자 · 전자입국 대행', '여행 바우처 · 선택적 복지', '기타'];
+    var kinds = ['출장 (비즈니스 출장)', '워크숍 · 연수', '바이어 의전 · 방문', '인센티브 · 포상', '단체 교육 · 견학', '골프 · 레저', '비자 · 전자입국 대행', '여행 바우처 · 선택적 복지', '임직원 허니문 · 결혼 축하 복지', '기타'];
     var kind = '출장 (비즈니스 출장)';
     if (opt.kind) { for (var i = 0; i < kinds.length; i++) if (kinds[i].indexOf(String(opt.kind).slice(0, 2)) === 0) { kind = kinds[i]; break; } }
     var deps = (cfg.departments || []).map(function (d) { return '<option value="' + esc(d) + '">' + esc(d) + '</option>'; }).join('');
@@ -3654,6 +3749,105 @@
       bmBandHTML() +
       '</section>';
   }
+  /* ──────────────────────────────────────────────────────────────
+     💍 2026-12-27 — /corp/ 07 임직원 허니문 · 결혼 축하 프라이빗 복지 구좌  [corp-honeymoon-20261227]
+     · 기업 복리후생·경조사 담당자가 임직원 결혼 축하 허니문을
+       법인 바우처·선택적 복지포인트 또는 맞춤 견적으로 한 번에 준비.
+     · 인기 허니문 3코스 (발리 프라이빗 풀빌라 · 몰디브 올인클루시브 · 유럽 1~2도시 장기 체류)
+       — 가격은 임의 확정가 없이 「상담 후 확정가 · 법인 복지 특가 문의」.
+     · 스드메(K-웨딩) 결혼 준비 복지 연계 — 스드메 → 결혼 축하 바우처·복지포인트 → 프라이빗 허니문 → 24시간 AI/SOS 돌발케어.
+     · 기업 HR 담당자가 좋아하는 포인트 4가지 · 맞춤 상담 CTA → 기존 견적 시트(quoteSheet) → inquiries 접수.
+     ============================================================== */
+  var HM_COURSES = [
+    { k: 'bali', n: '01', ic: '🏝️', tag: '관광 + 휴양', t: '발리 프라이빗 풀빌라', dest: '발리',
+      d: '한적한 프라이빗 풀빌라에서 플로팅 조식과 현지 스냅, 스파·마사지까지 — 관광과 휴양을 한 번에 누리는 허니문.',
+      f: ['프라이빗 풀빌라', '플로팅 조식', '현지 스냅 촬영 옵션', '스파 · 마사지 옵션'] },
+    { k: 'maldives', n: '02', ic: '🌊', tag: '올인클루시브', t: '몰디브 올인클루시브', dest: '몰디브',
+      d: '수상 빌라에서 식사·주류까지 포함된 프라이빗 라군에서 깊이 쉬는 허니문.',
+      f: ['수상 빌라', '식사 · 주류 포함 (올인클루시브)', '프라이빗 라군 휴양', '허니문 전용 리조트 옵션'] },
+    { k: 'europe', n: '03', ic: '🏛️', tag: '장기 체류', t: '유럽 1~2도시 장기 체류', dest: '유럽 (이탈리아 · 스페인 · 그리스 등)',
+      d: '이탈리아 · 스페인 · 그리스 등 한두 도시에서 천천히 깊이 쉬는 맞춤 프라이빗 동선.',
+      f: ['이탈리아 · 스페인 · 그리스 등', '1~2도시 장기 체류', '맞춤 프라이빗 동선', '현지 통역 · 이동 지원 옵션'] }
+  ];
+  var HM_SDME = { k: 'sdme', n: '04', ic: '💐', t: '스드메(K-웨딩) 결혼 준비 복지 연계', dest: '스드메(K-웨딩)' };
+  var HM_POINTS = [
+    { ic: '🎁', t: '법인 바우처 · 선택적 복지포인트 연계 가능', d: '기업 바우처와 선택적 복지포인트로 임직원 결혼 축하 허니문을 지원할 수 있습니다.' },
+    { ic: '💌', t: '결혼 축하 기프트카드 · 메시지 카드 옵션', d: '축하 메시지 카드와 기프트카드를 함께 발행해 임직원의 새 출발을 축하합니다.' },
+    { ic: '🧭', t: '100% 자유 · 프라이빗 맞춤 설계', d: '단체 패키지 강요 없이 예비부부 취향대로 일정을 설계합니다.' },
+    { ic: '❤️', t: '15개 국어 QR 통역방 + 24시간 지니 AI/SOS 돌발케어', d: '지연 · 날씨 · 병원 같은 돌발 상황까지 24시간 챙기는 허니문 전용 안전망.', hx: true }
+  ];
+  var HM_FLOW = ['스드메(K-웨딩)', '결혼 축하 바우처·복지포인트', '프라이빗 허니문', '24시간 AI/SOS 돌발케어'];
+
+  function hmCourseCardHTML(c) {
+    return '<article class="hm-card" data-hm-card="' + esc(c.k) + '">' +
+      '<div class="hm-card-top"><span class="hm-n" aria-hidden="true">' + esc(c.n) + '</span>' +
+        '<span class="hm-tag">' + esc(tl(c.tag)) + '</span>' +
+        '<span class="hm-ic" aria-hidden="true">' + c.ic + '</span></div>' +
+      '<h4>' + esc(tl(c.t)) + '</h4>' +
+      '<p class="hm-desc">' + esc(tl(c.d)) + '</p>' +
+      '<ul class="hm-feat">' + c.f.map(function (x) { return '<li>' + esc(tl(x)) + '</li>'; }).join('') + '</ul>' +
+      '<div class="hm-price"><b>' + esc(tl('상담 후 확정가')) + '</b><span>' + esc(tl('법인 복지 특가 문의')) + '</span></div>' +
+      '<button type="button" class="hm-cta" data-corp-act="quote-honey" data-hm-course="' + esc(c.k) + '" aria-label="' + esc(tl(c.t) + ' — ' + tl('이 코스로 상담 요청')) + '">' + esc(tl('이 코스로 상담 요청')) + '</button>' +
+    '</article>';
+  }
+  function hmSdmeHTML() {
+    var flow = HM_FLOW.map(function (x, i) {
+      return '<li class="hm-flow-i"><span class="hm-flow-n" aria-hidden="true">' + (i + 1) + '</span><span>' + esc(tl(x)) + '</span></li>';
+    }).join('');
+    return '<div class="hm-sdme" id="cxHoneymoonSdme">' +
+      '<div class="hm-sdme-hd">' +
+        '<span class="hm-sdme-ic" aria-hidden="true">💐</span>' +
+        '<div class="hm-sdme-tx"><span class="hm-sdme-k">K-WEDDING · SDEUME</span>' +
+          '<h4>' + esc(tl(HM_SDME.t)) + '</h4>' +
+          '<p>' + esc(tl('스튜디오 · 드레스 · 메이크업 결혼 준비를 기업 복지로 연결하고, 결혼 축하부터 허니문까지 한 장의 흐름으로 준비합니다.')) + '</p></div>' +
+      '</div>' +
+      '<ol class="hm-flow" aria-label="' + esc(tl('임직원 결혼 복지 한 장의 흐름')) + '">' + flow + '</ol>' +
+      '<ul class="hm-feat hm-sdme-feat">' +
+        '<li>' + esc(tl('스튜디오 · 드레스 · 메이크업 (K-웨딩)')) + '</li>' +
+        '<li>' + esc(tl('결혼 준비 비용 복지포인트·바우처 연계 상담')) + '</li>' +
+        '<li>' + esc(tl('허니문과 함께 한 번에 설계')) + '</li>' +
+      '</ul>' +
+      '<div class="hm-sdme-foot">' +
+        '<div class="hm-price"><b>' + esc(tl('상담 후 확정가')) + '</b><span>' + esc(tl('법인 복지 특가 문의')) + '</span></div>' +
+        '<button type="button" class="hm-cta" data-corp-act="quote-honey" data-hm-course="sdme">' + esc(tl('스드메 상담 요청')) + '</button>' +
+      '</div>' +
+    '</div>';
+  }
+  function cxHoneySectionHTML() {
+    var cfg = CORP.cfg; if (!cfg) return '';
+    var chips = '<span class="hm-chip heart">💍 ' + esc(tl('결혼 축하')) + '</span>' +
+      '<span class="hm-chip gold">' + esc(tl('프라이빗 허니문')) + '</span>' +
+      '<span class="hm-chip">' + esc(tl('법인 바우처')) + '</span>' +
+      '<span class="hm-chip">' + esc(tl('선택적 복지포인트')) + '</span>';
+    var points = HM_POINTS.map(function (p) {
+      return '<div class="hm-hr' + (p.hx ? ' hm-hr-hx' : '') + '">' +
+        '<span class="hm-hr-ic" aria-hidden="true">' + p.ic + '</span>' +
+        '<div class="hm-hr-bd"><b>' + esc(tl(p.t)) + '</b><p>' + esc(tl(p.d)) + '</p></div></div>';
+    }).join('');
+    return '<section class="cx-sec cx-honey" id="corpSecHoneymoon" aria-labelledby="cxHHoney">' +
+      '<div class="cx-sec-h"><span class="cx-sec-n" aria-hidden="true">07</span><div><h3 id="cxHHoney">💍 ' + esc(tl('임직원 허니문')) + '</h3>' +
+        '<p>' + esc(tl('임직원 결혼 축하 허니문을 법인 바우처·복지포인트 또는 맞춤 견적으로 한 번에 준비하는 프라이빗 복지 구좌.')) + '</p></div></div>' +
+      '<div class="hm-chips">' + chips + '</div>' +
+      '<div class="cx-sub-h">' + esc(tl('인기 허니문 3코스')) + ' <span class="hm-note-chip">' + esc(tl('2026 여행 트렌드 기준')) + '</span></div>' +
+      '<div class="hm-courses">' + HM_COURSES.map(hmCourseCardHTML).join('') + '</div>' +
+      hmSdmeHTML() +
+      '<div class="cx-sub-h">🎁 ' + esc(tl('기업 HR 담당자가 좋아하는 포인트')) + '</div>' +
+      '<div class="hm-hrs">' + points + '</div>' +
+      '<div class="hm-band" id="cxHoneymoon">' +
+        '<div class="hm-band-l">' +
+          '<b>' + esc(tl('우리 회사 임직원 허니문 맞춤 상담')) + '</b>' +
+          '<p>' + esc(tl('법인 바우처 · 복지포인트 또는 맞춤 견적으로 한 번에 준비해 드립니다.')) + '</p>' +
+          '<p class="hm-contact"><span class="hm-contact-k">' + esc(tl('공식 상담')) + '</span>' +
+            '<a href="tel:+827075475947">📞 070-7547-5947</a>' +
+            '<a href="mailto:booking@memberstourkorea.com">✉️ booking@memberstourkorea.com</a></p>' +
+        '</div>' +
+        '<div class="hm-band-r">' +
+          '<button type="button" class="cx-btn" data-corp-act="quote-honey">💍 ' + esc(tl('맞춤 상담 요청')) + '</button>' +
+        '</div>' +
+      '</div>' +
+      '<p class="cx-note">' + esc(tl('※ 가격은 상담 후 확정가이며, 실제 조건·정산은 상담 후 확정됩니다.')) + '</p>' +
+    '</section>';
+  }
   function bmReadDom() {
     var v = function (id) { var el = document.getElementById(id); return el ? String(el.value || '').trim() : ''; };
     if (document.getElementById('bmIndustry')) BM.industry = v('bmIndustry');
@@ -3909,6 +4103,8 @@
     /* 2026-12-26 — /corp/ 리디자인 검증용 */
     sheetHTML2: corpSheetHTML, cxGoTab: cxGoTab,
     /* 2026-12-26 — 🤝 해외 바이어 매칭 · 해외 파트너 찾기 */
-    buyerState: function () { return BM; }, cxBuyerSectionHTML: cxBuyerSectionHTML
+    buyerState: function () { return BM; }, cxBuyerSectionHTML: cxBuyerSectionHTML,
+    /* 2026-12-27 — 💍 07 임직원 허니문 · 스드메(K-웨딩) 결혼 준비 복지 연계 */
+    cxHoneySectionHTML: cxHoneySectionHTML, honeyCourses: function () { return HM_COURSES; }, honeySdme: function () { return HM_SDME; }
   };
 })();

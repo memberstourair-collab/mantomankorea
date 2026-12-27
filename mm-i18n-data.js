@@ -8902,3 +8902,23 @@ Object.assign(window.MM_I18N_DATA, {
   "he": "טיול לאורך החוף"
  }
 });
+
+/* 2026-12-27 — 상품 상세 「입장권·액티비티 상담 요청」 (Klook 외부 링크 → 내부 맞춤 견적 전환) 15개 국어 */
+Object.assign(window.MM_I18N_DATA, {
+ "입장권·액티비티 상담 요청": {
+  "en": "Ask about tickets & activities",
+  "zh": "咨询门票·活动",
+  "zh-TW": "諮詢門票·活動",
+  "ja": "入場券・アクティビティの相談",
+  "ru": "Запрос о билетах и активностях",
+  "es": "Consultar entradas y actividades",
+  "vi": "Hỏi về vé vào cửa · hoạt động",
+  "th": "สอบถามบัตรเข้าชม · กิจกรรม",
+  "id": "Tanya tiket & aktivitas",
+  "fr": "Demander conseil billets & activités",
+  "ar": "استفسر عن التذاكر والأنشطة",
+  "hi": "टिकट·गतिविधियों के बारे में पूछें",
+  "el": "Ρώτηση για εισιτήρια & δραστηριότητες",
+  "he": "בירור על כרטיסים ופעילויות"
+ }
+});

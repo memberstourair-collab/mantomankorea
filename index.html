@@ -5315,7 +5315,7 @@ function openProduct(code) {
     ((p.region === 'africa' || p.res) ? afResp(p) : '') +
     '<p class="note">요금은 1인 기준 예시이며, 출발일·인원·항공 좌석에 따라 달라집니다. 예약 문의를 남겨 주시면 확정 요금으로 안내해 드립니다.</p>' +
     '<p class="note"><a href="https://pf.kakao.com/_Uxjjen" target="_blank" rel="noopener">💛 카카오톡 채널 상담</a> · <a href="/talk.html">💬 Mtalk 상담</a></p>' +
-    ((isDomestic(p) && p.kind !== 'air_block') ? '<div style="padding:6px 0 10px"><button type="button" class="btn btn-line btn-full" data-act="custom" data-code="' + esc(p.code) + '">🎟️ 입장권·액티비티 상담 요청</button></div>' : '') +
+    ((isDomestic(p) && p.kind !== 'air_block') ? '<div style="padding:6px 0 10px"><button type="button" class="btn btn-line btn-full" data-act="custom" data-code="' + esc(p.code) + '"><span aria-hidden="true">🎟️</span> <span>입장권·액티비티 상담 요청</span></button></div>' : '') +
     '</div>';
   showSheet(html);
 }
@@ -12312,7 +12312,7 @@ faInit();
   });
 })();
 </script>
-<script src="mm-i18n-data.js?v=20261227b"></script>
+<script src="mm-i18n-data.js?v=20261227c"></script>
 <script src="mm-pass-i18n.js?v=20261216a"></script>
 <script src="brand-i18n.js?v=20261224a"></script>
 <script src="mm-i18n.js?v=20261218b" defer></script>

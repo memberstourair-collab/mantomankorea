@@ -2465,7 +2465,7 @@ var MP_PLACES = DATA.mapPlaces || {};
   var MP_CCWORD = { kr: '대한민국', jp: '일본', cn: '중국', vn: '베트남', th: '태국', tw: '대만', ph: '필리핀', my: '말레이시아', sg: '싱가포르', es: '스페인', us: '미국', fr: '프랑스' };
   function mpPhoton(q, cc) {
     var url = 'https://photon.komoot.io/api/?limit=3&q=' + encodeURIComponent(q);
-    return mpFetchJson(url, 6000).then(function (j) {
+    return mpFetchJson(url, 3500).then(function (j) {
       if (j === null) {
         MP_GEO_FAIL += 1;
         if (MP_GEO_FAIL >= 3) MP_PHOTON_DOWN = true;   /* Photon만 잠시 건너뜁니다 */
@@ -2473,6 +2473,7 @@ var MP_PLACES = DATA.mapPlaces || {};
       }
       MP_GEO_FAIL = 0;
       var fs = (j && j.features) || [];
+      if (!fs.length) return { hit: null, net: true };   /* 빈 응답 — 바로 다음 경로(Nominatim·위키)로 */
       var pick = null, any = null;
       for (var i = 0; i < fs.length; i++) {
         var f = fs[i], pr = f.properties || {}, g = f.geometry || {};
@@ -2493,7 +2494,7 @@ var MP_PLACES = DATA.mapPlaces || {};
       encodeURIComponent(state.lang || 'ko') + '&email=' + encodeURIComponent(MP_OEM) +
       '&q=' + encodeURIComponent(cc && MP_CCWORD[cc] ? q + ' ' + MP_CCWORD[cc] : q) +
       (cc ? '&countrycodes=' + encodeURIComponent(cc) : '');
-    return mpFetchJson(url, 6000).then(function (j) {
+    return mpFetchJson(url, 4000).then(function (j) {
       var r = (j && j[0]) ? j[0] : null;
       if (!r) return null;
       var got = (r.address && r.address.country_code) ? String(r.address.country_code).toLowerCase() : '';
@@ -2509,7 +2510,7 @@ var MP_PLACES = DATA.mapPlaces || {};
       if (i >= lgs.length) return Promise.resolve(null);
       var lg = lgs[i++];
       return mpFetchJson('https://' + lg + '.wikipedia.org/w/api.php?action=query&list=search&srlimit=1&format=json&origin=*&srsearch=' +
-        encodeURIComponent(q), 6000).then(function (j) {
+        encodeURIComponent(q), 3000).then(function (j) {
           if (j === null) {
             MP_WIKI_FAIL += 1;
             if (MP_WIKI_FAIL >= 3) MP_GEO_DOWN = true;   /* 위키까지 막히면 정말 오프라인 */
@@ -2519,7 +2520,7 @@ var MP_PLACES = DATA.mapPlaces || {};
           var hit = j && j.query && j.query.search && j.query.search[0];
           if (!hit) return next();
           return mpFetchJson('https://' + lg + '.wikipedia.org/w/api.php?action=query&prop=coordinates&redirects=1&format=json&origin=*&titles=' +
-            encodeURIComponent(hit.title), 6000).then(function (c) {
+            encodeURIComponent(hit.title), 3000).then(function (c) {
               var pages = (c && c.query && c.query.pages) || {}, k;
               for (k in pages) {
                 if (!Object.prototype.hasOwnProperty.call(pages, k)) continue;
@@ -3094,8 +3095,8 @@ var MP_PLACES = DATA.mapPlaces || {};
     /* 중국 */
     ['귀양', 26.6470, 106.6302, 'cn', ['구이양', 'guiyang', '贵阳']],
     ['리보', 25.4118, 107.8745, 'cn', ['리보현', 'libo', '荔波']],
-    ['천호묘채', 26.6800, 107.1500, 'cn', ['서강천호묘채', '천호묘', '西江千户苗寨']],
-    ['칭옌고진', 26.5020, 106.7370, 'cn', ['칭옌', '青岩']],
+    ['천호묘채', 26.4955, 108.1702, 'cn', ['서강천호묘채', '천호묘', '西江千户苗寨', 'xijiang']],
+    ['칭옌고진', 26.3315, 106.6860, 'cn', ['칭옌', '青岩', '청암고진']],
     ['우루무치', 43.8256, 87.6168, 'cn', ['위구르', 'urumqi', '乌鲁木齐']],
     ['투루판', 42.9513, 89.1895, 'cn', ['turpan', '吐鲁番']],
     ['돈황', 40.1421, 94.6619, 'cn', ['둔황', 'dunhuang', '敦煌']],
@@ -3347,7 +3348,15 @@ var MP_PLACES = DATA.mapPlaces || {};
     ['울릉도', 37.4844, 130.9057, 'port', 'kr', []],
     ['저동 촛대바위', 37.5150, 130.9140, 'attraction', 'kr', ['촛대바위']],
     /* 중국 */
-    ['쌍룡 삼림공원', 26.7100, 106.7800, 'park', 'cn', ['쌍룡']],
+    /* 구이저우(귀양 · 리보 · 서강천호묘채) — 2026-12-27 실제 좌표로 보정 + 지명 추가.
+       화과원 백궁이 OSM 검색에서 서울권으로 잘못 잡히던 문제(2,252km 선)를 사전 좌표로 막습니다. */
+    ['쌍룡 삼림공원', 26.5314, 106.7718, 'park', 'cn', ['쌍룡삼림공원', '쌍룡', '双龙生态公园', '双龙森林公园', '双龙镇']],
+    ['화과원 백궁', 26.5692, 106.6850, 'attraction', 'cn', ['화과원백궁', '화과원', '화과원 백궁 야경', '花果园白宫', '花果园湿地公园', 'huaguoyuan white house']],
+    ['갑수루', 26.5749, 106.7160, 'attraction', 'cn', ['갑수루 야경', '甲秀楼', 'jiaxiu tower']],
+    ['요산고채', 25.2300, 107.7720, 'attraction', 'cn', ['요산고채 공연', '瑶山古寨', 'libo yaoshan']],
+    ['쿠완삼림', 25.5480, 107.7450, 'attraction', 'cn', ['쿠완삼림 지저', '쿠완삼림 지저 어드벤처', '酷玩森林', '荔波酷玩森林']],
+    ['은공예 거리', 26.4915, 108.1755, 'attraction', 'cn', ['은공예거리', '은공예', '银饰街', '嘎歌古巷']],
+    ['서강천호묘채', 26.4955, 108.1702, 'attraction', 'cn', ['천호묘채', '묘채', '西江千户苗寨', 'xijiang']],
     ['소칠공', 25.2590, 107.7370, 'attraction', 'cn', ['소칠공(와룡담·68급 낙차폭포)', '소치쿵']],
     ['천산천지', 43.8880, 88.1300, 'attraction', 'cn', ['천산천지 국립공원']],
     ['화염산', 42.9500, 89.1800, 'mountain', 'cn', []],
@@ -3778,6 +3787,21 @@ var MP_PLACES = DATA.mapPlaces || {};
       if (day.stops.length) rec.days.push(day);
     });
     if (rec.pend.length > 80) rec.pend = rec.pend.slice(0, 80);
+    /* 2026-12-27 — 상품 중심 앵커: 사전 좌표로 확인된 같은 나라 장소들의 중앙값.
+       (예: 구이저우 상품 ≈ 26.49°N, 107.74°E) 지오코딩 결과가 이선상에서 250km 넘게 떨어지면 버립니다. */
+    var clat = [], clon = [];
+    Object.keys(rec.places).forEach(function (id) {
+      var pp = rec.places[id];
+      if (!pp || !pp.lat || !pp.lon || pp.src !== 'dict') return;
+      if (pp.k === 'city' && mpTourIsHub(pp.q)) return;
+      if (cc && pp.c && pp.c !== cc) return;
+      clat.push(pp.lat); clon.push(pp.lon);
+    });
+    if (clat.length) {
+      clat.sort(function (a, b) { return a - b; }); clon.sort(function (a, b) { return a - b; });
+      rec.center = { lat: clat[Math.floor(clat.length / 2)], lon: clon[Math.floor(clon.length / 2)] };
+    }
+    rec.overseas = cc ? (cc !== 'kr') : !MP_KR_REGIONS[String(p.region || '').toLowerCase()];
     return rec;
   }
   function mpTourRegister(rec) {
@@ -3806,35 +3830,54 @@ var MP_PLACES = DATA.mapPlaces || {};
     if (approx) return '📍 이름만으로 위치를 찾지 못한 ' + approx + '곳은 도시 위치에 옅은 점선 핀으로 표시했습니다';
     return '📍 지도에 ' + Object.keys(rec.places || {}).length + '곳을 표시했습니다';
   }
+  /* 2026-12-27 — 지오코딩 이상치 방어 가드
+     · 해외 상품에서는 출발·도착 관문 도시(인천·서울 등 허브)를 기준점으로 쓰지 않습니다.
+       (예: 구이저우 일정의 '화과원 백궁'이 인천 근처라는 이유로 서울 좌표를 받아들이던 문제)
+     · 상품 국가(cc)와 다른 나라 좌표는 버립니다.
+     · 같은 날 도시 앵커 · 직전 장소 · 상품 중심 앵커에서 250km 이상 떨어진 결과는 버립니다.
+     버려진 곳은 도시 위치의 옅은 점선 핀(폴백)으로 남고, 상태 문구도 바로 끝납니다. */
   function mpTourGeoAccept(job, hit) {
     if (!hit || !isFinite(hit.lat) || !isFinite(hit.lon)) return false;
-    var cands = (job.alts && job.alts.length) ? job.alts : (job.anc ? [{ lat: job.anc[0], lon: job.anc[1] }] : []);
+    var overseas = (job.overseas != null) ? !!job.overseas : !!(job.cc && job.cc !== 'kr');
+    if (overseas && hit.cc && job.cc && hit.cc !== job.cc) return false;
+    var cands = [];
+    if (job.anc) cands.push({ lat: job.anc[0], lon: job.anc[1] });
+    (job.alts || []).forEach(function (c) {
+      if (!c || !isFinite(c.lat) || !isFinite(c.lon)) return;
+      if (overseas && c.n && mpTourIsHub(c.n)) return;
+      cands.push(c);
+    });
+    if (job.center) cands.push(job.center);
     if (!cands.length) return true;
     var best = 1e9;
     for (var i = 0; i < cands.length; i++) {
       var d = mpHav(cands[i], hit);
       if (d < best) best = d;
     }
-    if (job.anc) {
-      var d0 = mpHav({ lat: job.anc[0], lon: job.anc[1] }, hit);
-      if (d0 < best) best = d0;
-    }
-    return best <= 260;
+    return best <= 250;
   }
   function mpTourGeoRun(rec) {
     if (!rec || rec.geoStarted) return;
     rec.geoStarted = true;
     var jobs = (rec.pend || []).slice(0, 30);
     if (!jobs.length) { rec.done = true; return; }
-    jobs.forEach(function (job) { var pl = rec.places[job.id]; if (pl) pl.pend = true; });
-    var left = jobs.length, t0 = Date.now(), netFail = 0;
-    function doneOne() { left -= 1; if (left <= 0) { rec.done = true; mpTourRepaint(rec); } }
+    jobs.forEach(function (job) { var pl = rec.places[job.id]; if (pl) pl.pend = true; if (rec.center) job.center = rec.center; job.overseas = !!rec.overseas; });
+    var left = jobs.length, t0 = Date.now(), netFail = 0, finished = false;
+    function finishAll() {
+      if (finished) return;
+      finished = true; rec.done = true;
+      jobs.forEach(function (job) { var pl = rec.places[job.id]; if (pl && pl.pend) pl.pend = false; });
+      mpTourRepaint(rec);
+    }
+    function doneOne() { left -= 1; if (left <= 0) finishAll(); }
+    /* 안전장치 — 외부 지오코더가 막혀도 20초 안에 '장소 위치 확인 중…' 상태를 반드시 끝냅니다 */
+    setTimeout(finishAll, 20000);
     jobs.forEach(function (job) {
       mpUpQueue({
         run: function () {
           var pl = rec.places[job.id];
           if (!pl || pl.src === 'osm' || !pl.pend) { doneOne(); return Promise.resolve(); }
-          if (MP_GEO_DOWN || Date.now() - t0 > 38000) { pl.pend = false; doneOne(); return Promise.resolve(); }
+          if (MP_GEO_DOWN || finished || Date.now() - t0 > 16000) { pl.pend = false; doneOne(); return Promise.resolve(); }
           var tries = [];
           var cityList = [];
           if (job.city) cityList.push(job.city);
@@ -3845,7 +3888,7 @@ var MP_PLACES = DATA.mapPlaces || {};
           tries.push(job.q);
           var idx = 0;
           function att() {
-            if (idx >= tries.length) { pl.pend = false; doneOne(); return Promise.resolve(); }
+            if (idx >= tries.length || finished || Date.now() - t0 > 16000) { pl.pend = false; doneOne(); return Promise.resolve(); }
             var q = tries[idx++];
             return mpGeoSearch(q, job.cc).then(function (hit) {
               if (hit && mpTourGeoAccept(job, hit)) {
@@ -3880,6 +3923,12 @@ var MP_PLACES = DATA.mapPlaces || {};
     if (cap) cap.innerHTML = mpCapText();
     var geo = $('#mpProdGeo');
     if (geo) geo.textContent = mpTourGeoNote(rec);
+    /* 2026-12-27 — 기본 진입(올린 상품 지도 채널)의 상태 문구도 같이 갱신 (전에는 '확인 중…'에서 멈췄음) */
+    var chSub = $('#mpProdChSub');
+    if (chSub && MP_PROD.mode === 'channel') {
+      var cur = mpTourFind(MP_PROD.code);
+      if (cur) chSub.textContent = [cur.code, mpTourRegion(cur), mpTourDaysCount(cur) ? mpTourDaysCount(cur) + '일' : ''].filter(Boolean).join(' · ') + ' · ' + mpTourGeoNote(rec);
+    }
     mpGeo(); mpPaint();
   }
 

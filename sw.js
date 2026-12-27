@@ -6,7 +6,7 @@
   https://mantomankorea.com/rights.html
 */
 /* 맨투맨코리아 PWA 서비스워커 — 셸은 캐시, HTML은 네트워크 우선 */
-var CACHE = 'mantoman-v170';   /* 2026-12-27 v170 — SL 휴먼타임즈 2차 3대 허브(현지의 사람 HX 인터뷰 · 신규 취항·지방공항 노선 보드 39건 · 현지 파트너 제보 창구/송고 모달 유형 확장 · hubs-data.js?v=20261227c · news.js?v=20261227f · news.css?v=20261227d) */
+var CACHE = 'mantoman-v171';   /* 2026-12-27 v171 — 🔒 talk.html 비로그인 목록 잠금·실명/예약번호 마스킹(talk.js·talk.css?v=20261227a) · 🗺 map.html 구이저우 동선 좌표 보정·이상치 가드(map.js?v=20261227a) · mta-auth.js?v=20261227a */
 var SHELL = [
   './', './index.html', './zh.html', './lock-gate.js', './manifest.json',
   './images/logo-mark.png', './images/mantoman-logo.png', './images/logo-mark-96.png',

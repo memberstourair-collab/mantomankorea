@@ -1609,6 +1609,7 @@ window.HLT_HUBS = {
  "calendar": [
   {
    "id": "hwacheon-sancheoneo-2027",
+   "start": "2027-01-09",
    "months": [
     1
    ],
@@ -1653,6 +1654,7 @@ window.HLT_HUBS = {
   },
   {
    "id": "taebaeksan-snow-2027",
+   "start": "2027-01-30",
    "months": [
     1,
     2
@@ -1698,6 +1700,7 @@ window.HLT_HUBS = {
   },
   {
    "id": "pyeongchang-trout-2027",
+   "start": "2027-01-08",
    "months": [
     1,
     2
@@ -1743,6 +1746,7 @@ window.HLT_HUBS = {
   },
   {
    "id": "daegwallyeong-snow-2027",
+   "start": "2027-01-29",
    "months": [
     1,
     2
@@ -1788,6 +1792,7 @@ window.HLT_HUBS = {
   },
   {
    "id": "jumunjin-fireworks-2027",
+   "start": "2026-12-31",
    "months": [
     1
    ],
@@ -1823,6 +1828,7 @@ window.HLT_HUBS = {
   },
   {
    "id": "korea-grand-sale-2027",
+   "start": "2026-12-23",
    "months": [
     1,
     2
@@ -1859,6 +1865,7 @@ window.HLT_HUBS = {
   },
   {
    "id": "busan-furniture-fair-2027",
+   "start": "2027-01-07",
    "months": [
     1
    ],
@@ -1903,6 +1910,7 @@ window.HLT_HUBS = {
   },
   {
    "id": "franchise-expo-86",
+   "start": "2027-01-14",
    "months": [
     1
    ],
@@ -1947,6 +1955,7 @@ window.HLT_HUBS = {
   },
   {
    "id": "boardgame-family-park-2027",
+   "start": "2027-01-15",
    "months": [
     1
    ],
@@ -1991,6 +2000,7 @@ window.HLT_HUBS = {
   },
   {
    "id": "hotel-fair-2027",
+   "start": "2027-01-20",
    "months": [
     1
    ],
@@ -2036,6 +2046,7 @@ window.HLT_HUBS = {
   },
   {
    "id": "the-parkgolf-show-2027",
+   "start": "2027-01-22",
    "months": [
     1
    ],
@@ -2081,6 +2092,7 @@ window.HLT_HUBS = {
   },
   {
    "id": "education-korea-2027",
+   "start": "2027-01-27",
    "months": [
     1
    ],
@@ -2126,6 +2138,7 @@ window.HLT_HUBS = {
   },
   {
    "id": "seoul-sculpture-festa-2027",
+   "start": "2027-01-28",
    "months": [
     1
    ],
@@ -2170,6 +2183,7 @@ window.HLT_HUBS = {
   },
   {
    "id": "k-illustration-fair-2027",
+   "start": "2027-01-28",
    "months": [
     1
    ],
@@ -2214,6 +2228,7 @@ window.HLT_HUBS = {
   },
   {
    "id": "rotary-barcelona-2027",
+   "start": "2027-06-26",
    "months": [
     6
    ],
@@ -2259,6 +2274,7 @@ window.HLT_HUBS = {
   },
   {
    "id": "lionscon-2027",
+   "start": "2027-07-02",
    "months": [
     7
    ],
@@ -2304,6 +2320,7 @@ window.HLT_HUBS = {
   },
   {
    "id": "beijing-robot-week-2027",
+   "start": "2027-08-18",
    "months": [
     8
    ],
@@ -2340,6 +2357,7 @@ window.HLT_HUBS = {
   },
   {
    "id": "senior-parkgolf-2027",
+   "start": "2027-09-01",
    "months": [
     9
    ],
@@ -2384,6 +2402,7 @@ window.HLT_HUBS = {
   },
   {
    "id": "kuching-famtour-2027",
+   "start": "2027-02-22",
    "months": [
     2
    ],

@@ -915,6 +915,17 @@
       if (HUB_F.field !== 'all' && (ev.fields || []).indexOf(HUB_F.field) < 0) return false;
       return true;
     });
+    /* 2026-12-27 사용자 확인 — 전체 보기에서도 1월 → 2월 → … → 9월 시간순(월/날짜 순).
+       start 가 2026년 12월인 겨울 행사(코리아그랜드세일·주문진 해맞이)는 1월 1일 기준으로 묶고,
+       같은 날짜끼리는 실제 시작일 순으로 정렬한다. (start 없는 데이터는 맨 뒤) */
+    var calSortKey = function (ev) { var s = String(ev.start || ''); return s && s < '2027-01-01' ? '2027-01-01' : (s || '9999-12-31'); };
+    list = list.slice().sort(function (a, b) {
+      var ka = calSortKey(a), kb = calSortKey(b);
+      if (ka !== kb) return ka < kb ? -1 : 1;
+      var sa = String(a.start || ''), sb = String(b.start || '');
+      if (sa !== sb) return sa < sb ? -1 : 1;
+      return 0;
+    });
     var monthItems = [['all', t('hubAll')]].concat(CAL_MONTHS.map(function (m) { return [m, t('hubMonth_' + m)]; }));
     var fieldItems = [['all', t('hubAll')], ['mice', t('hubField_mice')], ['expo', t('hubField_expo')], ['golf', t('hubField_golf')], ['intl', t('hubField_intl')], ['winter', t('hubField_winter')]];
     return '<div class="hub-head"><span class="hub-kicker">' + esc(t('hubKicker3')) + '</span>' +

@@ -34,7 +34,8 @@ OG 이미지(`sl-og-1200x630.png` — 1200×630 · 상하 딥틸 액센트 바) 
   - **개인정보 원칙**: 여권번호·승인 QR 원본을 입력·저장하는 칸 없음(입력칸은 이름·연락처·이메일·요청 내용과 동의 체크박스뿐). 외교부 여행경보는 제도(4단계) 의미와 공식 확인 링크만 안내하며 특정 국가의 현재 단계는 표시하지 않음.
   - **상담·견적 문의**: 허브의 모든 상담 버튼 → `#inquirySheet` → `POST https://bbrdnbmhdpkxvzoqtbjs.supabase.co/rest/v1/inquiries` (mm/index.html 과 같은 publishable key·같은 테이블·같은 payload: `kind='general'`, `site='mantoman'`, `status='new'`, `lang`). 본문 첫 줄 `[지역] 단체·맞춤 문의` + `지역:`·`세부 지역:`·`행사 유형:`·`기간:`·`요청 내용:` → 멤버스 올인원(mt/index.html) 오더·알림 목록에 그대로 표시.
   - 공식 연락처: `070-7547-5947` · `booking@memberstourkorea.com` (개인번호·타사 상표 없음).
-- `assets/news.css?v=20261227c` · `assets/news.js?v=20261227d` · `assets/hubs-data.js?v=20261227a` · `mm/sw.js` `mantoman-v168`.
+- `assets/news.css?v=20261227c` · `assets/news.js?v=20261227e` · `assets/hubs-data.js?v=20261227b` · `mm/sw.js` `mantoman-v169`.
+- 행사 캘린더는 `hubs-data.js`의 각 행사 `start`(시작일) 기준으로 **전체 보기에서도 1월 → 2월 → … → 9월 시간순** 정렬합니다(2026년 12월에 시작해 1~2월까지 이어지는 겨울 행사는 1월 1일 기준으로 1월 묶음 앞에, 같은 날짜끼리는 실제 시작일 순).
 - 기사 상세 배너의 `Korea Pass`/`World Pass`와 레일(우측) 배너(`맨투맨코리아 · SL 휴먼타임즈`) 링크는 `https://mantomankorea.com/` 으로 연결됩니다.
 - 파트너 네트워크: 상단 파트너 배너·푸터 링크 — 행복한경영대학 공식 홈페이지(`https://www.happyceo.or.kr/`, 새 탭 · 4개 국어).
 - 기사 송고 데모는 브라우저 localStorage(`hlt.savedArticles.v1`)에만 저장됩니다. 서버 전송은 없습니다.

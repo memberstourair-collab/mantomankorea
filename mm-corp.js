@@ -1144,7 +1144,7 @@
   /* 2026-12-28 — 화면에 보이는 기업 코드: 체험용 미리보기(CORP-DEMO)는 내부 코드 대신 「체험용」으로 표기 (DB 저장·조회에는 실제 코드를 그대로 사용) */
   function dcode(cfg) {
     try {
-      if (isCorpDemo()) return tl('체험용');
+      if (isCorpDemo()) return tl('체험용 미리보기');
       return String((cfg && cfg.corp_code) || (CORP.cfg && CORP.cfg.corp_code) || '');
     } catch (e) { return ''; }
   }

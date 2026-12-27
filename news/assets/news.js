@@ -176,6 +176,204 @@
     }
   };
 
+  /* =========================================================================
+     2026-12-27 — SL 휴먼타임즈 1차 3대 허브(관광청·대사관 / 입출국·경보 / 행사 캘린더)
+     및 허브 상담·견적 문의 시트 문구 (KO/EN/JA/ZH — EN 화면 한글 누수 0)
+     ========================================================================= */
+  var T_HUB = {
+    hubNavAria: { ko: 'SL 휴먼타임즈 허브 코너', en: 'SL Human Times hub sections', ja: 'SL ヒューマンタイムズ ハブ', zh: 'SL 人类时报 中心栏目' },
+    hubTabStories: { ko: '기사', en: 'Stories', ja: '記事', zh: '报道' },
+    hubTabAgencies: { ko: '관광청·대사관', en: 'Tourism boards', ja: '観光局・大使館', zh: '旅游局·大使馆' },
+    hubTabEntry: { ko: '입출국·경보', en: 'Entry & alerts', ja: '入出国・警報', zh: '出入境·警报' },
+    hubTabCalendar: { ko: '행사 캘린더', en: 'Events calendar', ja: 'イベント', zh: '活动日历' },
+
+    hubKicker1: { ko: 'SL 휴먼타임즈 허브 · 1', en: 'SL Human Times Hub · 1', ja: 'SL ヒューマンタイムズ ハブ・1', zh: 'SL 人类时报 中心·1' },
+    hubKicker2: { ko: 'SL 휴먼타임즈 허브 · 2', en: 'SL Human Times Hub · 2', ja: 'SL ヒューマンタイムズ ハブ・2', zh: 'SL 人类时报 中心·2' },
+    hubKicker3: { ko: 'SL 휴먼타임즈 허브 · 3', en: 'SL Human Times Hub · 3', ja: 'SL ヒューマンタイムズ ハブ・3', zh: 'SL 人类时报 中心·3' },
+    hubAgTitle: { ko: '각국 관광청·대사관·지자체 허브', en: 'Tourism boards, embassies & local government hub', ja: '各国観光局・大使館・自治体ハブ', zh: '各国旅游局·大使馆·地方政府中心' },
+    hubAgSub: {
+      ko: '각국 관광청과 지자체·공공 관광기관의 공식 창구를 한곳에 모았습니다. 대륙·국가 칩과 유형 배지로 골라 보고, 공식 사이트에서 보도자료·팸투어·지원사업 정보를 확인한 뒤 맨투맨으로 팸투어·단체 상품 상담까지 이어 가세요.',
+      en: 'Official channels of national tourism boards, cities and public tourism bodies in one place. Filter by region and type badge, check press, fam tour and support information on each official site, then continue to a MAN TO MAN fam tour or group inquiry.',
+      ja: '各国の観光局・自治体・公共観光機関の公式窓口を一か所に集めました。大陸・国のチップと種類バッジで絞り込み、公式サイトで報道資料・ファムツアー・支援事業の情報を確認したあと、マントゥマン（MAN TO MAN）でファムツアー・団体商品の相談へ進んでください。',
+      zh: '汇集各国旅游局、地方政府与公共旅游机构的官方窗口。可用大洲·国家标签与类型徽章筛选，在官方网站查看新闻资料、考察团、支援项目信息后，再到 MAN TO MAN 进行考察团·团体产品咨询。'
+    },
+    hubFilterRegion: { ko: '대륙·국가', en: 'Region', ja: '大陸・国', zh: '大洲·国家' },
+    hubFilterType: { ko: '유형', en: 'Type', ja: '種類', zh: '类型' },
+    hubAll: { ko: '전체', en: 'All', ja: 'すべて', zh: '全部' },
+    hubReg_korea: { ko: '한국/지자체', en: 'Korea & local', ja: '韓国・自治体', zh: '韩国/地方政府' },
+    hubReg_asia: { ko: '아시아', en: 'Asia', ja: 'アジア', zh: '亚洲' },
+    hubReg_europe: { ko: '유럽', en: 'Europe', ja: 'ヨーロッパ', zh: '欧洲' },
+    hubReg_americas: { ko: '미주', en: 'Americas', ja: '米州', zh: '美洲' },
+    hubReg_oceania: { ko: '대양주/기타', en: 'Oceania & other', ja: 'オセアニア・その他', zh: '大洋洲/其他' },
+    hubEnReg_korea: { ko: '한국 입국', en: 'Entering Korea', ja: '韓国入国', zh: '入境韩国' },
+    hubType_pr: { ko: '보도자료', en: 'Press & news', ja: '報道資料', zh: '新闻资料' },
+    hubType_famtour: { ko: '팸투어', en: 'Fam tour', ja: 'ファムツアー', zh: '考察团' },
+    hubType_support: { ko: '지원사업', en: 'Support', ja: '支援事業', zh: '支援项目' },
+    hubAgCount: { ko: '공식 기관 {n}곳', en: '{n} official organisations', ja: '公式機関 {n}か所', zh: '{n}家官方机构' },
+    hubOfficial: { ko: '공식 기관', en: 'Official', ja: '公式機関', zh: '官方机构' },
+    hubOpenOfficial: { ko: '공식 사이트', en: 'Official site', ja: '公式サイト', zh: '官方网站' },
+    hubNewWin: { ko: '새 창으로 공식 기관 사이트가 열립니다', en: 'Opens the official site in a new window', ja: '公式サイトが新しいウィンドウで開きます', zh: '将在新窗口打开官方机构网站' },
+    hubAskAgency: { ko: '팸투어·단체 상담', en: 'Fam tour · group inquiry', ja: 'ファムツアー・団体相談', zh: '考察团·团体咨询' },
+    hubNoteOfficialTitle: { ko: '공식 기관 링크 안내', en: 'About official links', ja: '公式機関リンクについて', zh: '关于官方机构链接' },
+    hubNoteOfficialBody: {
+      ko: '공식 기관 링크는 각 기관의 공식 홈페이지로 새 창에서 열립니다. 맨투맨코리아와 상업적 제휴 관계가 없는 공식 정보 확인용 링크이며, 예약·결제를 유도하지 않습니다.',
+      en: 'Official links open each organisation\u2019s own website in a new window. They are provided to verify official information and are not commercial partnerships; we do not route you to booking or payment there.',
+      ja: '公式機関のリンクは各機関の公式サイトとして新しいウィンドウで開きます。マントゥマンコリアとの商業提携関係はない公式情報確認用のリンクで、予約・決済へ誘導するものではありません。',
+      zh: '官方机构链接将在新窗口打开各机构的官方网站。这些链接与 MAN TO MAN Korea 没有商业合作关系，仅用于核对官方信息，不会引导您前往预订或支付。'
+    },
+    hubAgCtaTitle: { ko: '팸투어·단체 상품이 필요하신가요?', en: 'Need a fam tour or group programme?', ja: 'ファムツアー・団体商品をお探しですか？', zh: '需要考察团或团体产品吗？' },
+    hubAgCtaDesc: {
+      ko: '기관·지자체 소식과 함께 팸투어 답사, 단체·기업 맞춤 일정까지 맨투맨·멤버스투어가 함께 준비합니다. 조건을 남겨 주시면 담당자가 견적을 드립니다.',
+      en: 'Alongside agency news, MAN TO MAN and MEMBERS Tour prepare fam tour visits and custom group and corporate itineraries. Leave your conditions and our team will send a quote.',
+      ja: '機関・自治体のニュースとあわせて、ファムツアー視察や団体・企業向けのカスタム日程までマントゥマン・メンバースツアーが一緒に準備します。条件をお書きいただければ担当者が見積りをご案内します。',
+      zh: '除了机构、地方政府消息，MAN TO MAN 与 MEMBERS Tour 还为您安排考察团踩线、团体与企业定制行程。留下条件，负责人将为您报价。'
+    },
+    hubAgCtaBtn: { ko: '맨투맨 팸투어·단체 상품 상담', en: 'MAN TO MAN fam tour · group inquiry', ja: 'マントゥマン ファムツアー・団体相談', zh: 'MAN TO MAN 考察团·团体咨询' },
+    hubEmpty: { ko: '조건에 맞는 기관이 없습니다.', en: 'No organisations match this filter.', ja: '条件に合う機関がありません。', zh: '没有符合条件的机构。' },
+
+    hubEnTitle: { ko: '입출국·여행 경보 체크판', en: 'Entry & travel alert checklist', ja: '入出国・渡航警報チェックボード', zh: '出入境·旅行警报核对板' },
+    hubEnSub: {
+      ko: '출발 전에 꼭 확인할 입출국 제도와 외교부 여행경보를 한 장에 정리했습니다. 이 화면은 요약이며 최종 기준은 각 공식 기관 사이트입니다. 여권번호·승인 QR 원본 등 개인 정보는 입력·저장하지 않습니다.',
+      en: 'Entry schemes and Korea\u2019s travel alert system on one page before you fly. This is a summary only; the official sites are authoritative. We never collect or store passport numbers or original QR codes here.',
+      ja: '出発前に確認したい入出国制度と韓国外交部の渡航警報を一枚にまとめました。この画面は要約であり、最終的な基準は各公式機関のサイトです。パスポート番号や承認QRの原本などの個人情報は入力・保存しません。',
+      zh: '把出发前须确认的出入境制度与韩国外交部旅行警报整理在一页。本页仅为摘要，最终以各官方机构网站为准。本页不输入、不保存护照号码与批准二维码原件等个人信息。'
+    },
+    hubEnNoticeTitle: { ko: '꼭 읽어 주세요', en: 'Please note', ja: '必ずお読みください', zh: '请务必阅读' },
+    hubEnNoticeBody: {
+      ko: '여행경보 단계·비자·전자입국 규정은 수시로 바뀝니다. 출발 전 반드시 공식 기관 사이트에서 최종 확인하세요. 이 체크판은 여권번호·승인 QR 원본을 저장하는 칸을 만들지 않습니다.',
+      en: 'Alert levels, visa rules and e-entry schemes change often. Always confirm on the official sites before departure. This checklist has no field for passport numbers or QR originals.',
+      ja: '渡航警報レベル・ビザ・電子入国の規定は随時変わります。出発前に必ず公式機関のサイトで最終確認してください。このチェックボードにはパスポート番号・承認QR原本を保存する欄はありません。',
+      zh: '旅行警报等级、签证与电子入境规定随时可能变化。出发前务必在官方机构网站作最终确认。本核对板不设保存护照号码、批准二维码原件的输入框。'
+    },
+    hubEnSecAlert: { ko: '① 외교부 해외안전여행 · 여행경보 4단계', en: '① MOFA safe travel · four alert levels', ja: '① 外交部の海外安全旅行・渡航警報4段階', zh: '① 外交部海外安全旅行·旅行警报4级' },
+    hubEnAlertLv: { ko: '단계', en: 'Level', ja: '段階', zh: '级别' },
+    hubEnSecAlertSub: {
+      ko: '외교부는 국가·지역별로 여행경보를 수시로 조정합니다. 이 페이지는 단계별 의미만 안내하며 특정 국가의 현재 단계는 표시하지 않습니다. 방문 전 공식 사이트에서 최신 단계를 확인하세요.',
+      en: 'Korea\u2019s Ministry of Foreign Affairs adjusts alert levels for each country and region at any time. This page explains what the levels mean and does not show any country\u2019s current level — check the official site before you travel.',
+      ja: '韓国外交部は国・地域ごとに渡航警報を随時調整しています。このページは各段階の意味だけを案内し、特定の国の現在の段階は表示しません。訪問前に公式サイトで最新の段階を確認してください。',
+      zh: '韩国外交部会随时调整各国、各地区的旅行警报级别。本页仅说明各级别的含义，不显示任何国家的当前级别，出行前请在官方网站确认最新级别。'
+    },
+    hubEnAlertLink: { ko: '외교부 해외안전여행에서 국가별 여행경보 확인', en: 'Check country travel alerts on MOFA Safe Travel', ja: '外交部「海外安全旅行」で国別の渡航警報を確認', zh: '在外交部海外安全旅行官网查看各国旅行警报' },
+    hubEnSecCheck: { ko: '② 출발 전 5분 체크리스트', en: '② Five-minute pre-departure checklist', ja: '② 出発前5分チェックリスト', zh: '② 出发前5分钟核对清单' },
+    hubEnCheckNote: { ko: '체크 표시는 이 화면에서만 쓰이며 어디에도 저장·전송되지 않습니다.', en: 'Ticks are used on this screen only and are never saved or sent anywhere.', ja: 'チェックはこの画面でのみ使われ、どこにも保存・送信されません。', zh: '勾选仅在本画面使用，不会保存或传输到任何地方。' },
+    hubEnSecEntry: { ko: '③ 전자입국·비자 요약', en: '③ E-entry & visa summary', ja: '③ 電子入国・ビザの要約', zh: '③ 电子入境·签证摘要' },
+    hubEnSecEntrySub: {
+      ko: '주요 국가의 전자입국·전자여행허가·비자 제도를 정리했습니다. 적용 대상·수수료·유효기간은 바뀔 수 있으니 반드시 공식 사이트에서 확인하세요.',
+      en: 'E-entry, travel authorisation and visa schemes for key destinations. Eligibility, fees and validity can change — always check the official site.',
+      ja: '主要国の電子入国・電子渡航認証・ビザ制度をまとめました。対象・手数料・有効期間は変わる場合があるため、必ず公式サイトで確認してください。',
+      zh: '整理了主要国家的电子入境、电子旅行授权与签证制度。适用对象、费用与有效期可能变化，请务必在官方网站确认。'
+    },
+    hubEnOfficialLink: { ko: '공식 사이트에서 확인', en: 'Check on official site', ja: '公式サイトで確認', zh: '在官方网站确认' },
+    hubEnCount: { ko: '요약 카드 {n}개국', en: '{n} destination cards', ja: '要約カード {n}か国', zh: '{n}个国家摘要卡' },
+    hubEnAsk: { ko: '비자·입국 상담', en: 'Visa & entry inquiry', ja: 'ビザ・入国相談', zh: '签证·入境咨询' },
+    hubEnCtaTitle: { ko: '비자·입국이 헷갈리시나요?', en: 'Not sure about visas or entry?', ja: 'ビザ・入国でお困りですか？', zh: '对签证·入境有疑问吗？' },
+    hubEnCtaDesc: {
+      ko: '국가·비자 종류에 따라 서류와 절차가 다릅니다. 대행 가능 여부는 상담 후 안내드리며, 여권 사본·QR 원본은 이 화면에 올리지 마세요.',
+      en: 'Documents and procedures differ by country and visa type. Whether we can handle the application is confirmed after consultation; never upload passport copies or QR originals on this screen.',
+      ja: '国・ビザの種類によって書類と手続きが異なります。代行の可否は相談後にご案内します。パスポートのコピー・QR原本はこの画面に載せないでください。',
+      zh: '不同国家、不同签证类型的材料与流程各不相同，能否代办将在咨询后告知。请勿在本画面提供护照复印件、二维码原件。'
+    },
+    hubEnCtaBtn: { ko: '비자 대행·맞춤 상담', en: 'Visa handling · custom inquiry', ja: 'ビザ代行・カスタム相談', zh: '签证代办·定制咨询' },
+
+    hubCalTitle: { ko: '글로벌 행사·박람회·축제 캘린더', en: 'Global events, expos & festival calendar', ja: 'グローバルイベント・博覧会・祭りカレンダー', zh: '全球活动·博览会·节庆日历' },
+    hubCalSub: {
+      ko: '2027년 1월 강원 겨울축제와 수도권·부산 전시장 일정, 상반기 국제대회까지 한눈에 봅니다. 월별·분야별 칩으로 골라 보고, 카드마다 있는 [이 행사 단체·출장 견적 문의] 버튼으로 바로 견적을 요청하세요.',
+      en: 'Gangwon winter festivals and January 2027 exhibitions in Seoul and Busan, plus international conventions through August. Filter by month and field, then tap [Group · business trip quote for this event] on any card to request a quote.',
+      ja: '2027年1月の江原冬祭り、首都圏・釜山の展示場日程、上半期の国際大会まで一覧できます。月別・分野別チップで絞り込み、各カードの［このイベントの団体・出張見積り相談］ボタンからすぐに見積りを依頼してください。',
+      zh: '一览2027年1月江原冬季节庆、首都圈·釜山展馆日程以及上半年国际大会。可用月份·领域标签筛选，并点击每张卡片的［本活动团体·出差报价咨询］按钮直接询价。'
+    },
+    hubCalFilterMonth: { ko: '월별', en: 'Month', ja: '月別', zh: '按月' },
+    hubCalFilterField: { ko: '분야별', en: 'Field', ja: '分野別', zh: '按领域' },
+    hubMonth_1: { ko: '1월', en: 'Jan', ja: '1月', zh: '1月' },
+    hubMonth_2: { ko: '2월', en: 'Feb', ja: '2月', zh: '2月' },
+    hubMonth_6: { ko: '6월', en: 'Jun', ja: '6月', zh: '6月' },
+    hubMonth_7: { ko: '7월', en: 'Jul', ja: '7月', zh: '7月' },
+    hubMonth_8: { ko: '8월', en: 'Aug', ja: '8月', zh: '8月' },
+    hubMonth_9: { ko: '9월', en: 'Sep', ja: '9月', zh: '9月' },
+    hubField_mice: { ko: 'MICE', en: 'MICE', ja: 'MICE', zh: 'MICE' },
+    hubField_expo: { ko: '전시회', en: 'Exhibitions', ja: '展示会', zh: '展会' },
+    hubField_golf: { ko: '골프/파크골프', en: 'Golf & park golf', ja: 'ゴルフ・パークゴルフ', zh: '高尔夫·公园高尔夫' },
+    hubField_intl: { ko: '국제대회', en: 'International conventions', ja: '国際大会', zh: '国际大会' },
+    hubField_winter: { ko: '겨울축제', en: 'Winter festivals', ja: '冬祭り', zh: '冬季节庆' },
+    hubCalCount: { ko: '일정 {n}건', en: '{n} events', ja: '日程 {n}件', zh: '日程 {n}条' },
+    hubStatus_confirmed: { ko: '공식 발표', en: 'Announced', ja: '公式発表', zh: '官方发布' },
+    hubStatus_scheduled: { ko: '예정', en: 'Scheduled', ja: '予定', zh: '预定' },
+    hubStatus_tbd: { ko: '일정 미정', en: 'Dates TBA', ja: '日程未定', zh: '日程未定' },
+    hubEventAsk: { ko: '이 행사 단체·출장 견적 문의', en: 'Group · business trip quote for this event', ja: 'このイベントの団体・出張見積り相談', zh: '本活动团体·出差报价咨询' },
+    hubEventArticle: { ko: '관련 기사 보기', en: 'Read the story', ja: '関連記事を読む', zh: '查看相关报道' },
+    hubEventOurs: { ko: '멤버스투어 진행', en: 'By MEMBERS Tour', ja: 'メンバースツアー実施', zh: 'MEMBERS Tour 主办' },
+    hubCalNote: {
+      ko: '행사 일정·장소·요금은 주최 측 사정으로 바뀔 수 있습니다. 공식 누리집 공지를 확인한 뒤 방문하세요. 공식 기관 링크는 새 창에서 열립니다.',
+      en: 'Dates, venues and fees may change at the organiser\u2019s discretion. Check official notices before you go. Official links open in a new window.',
+      ja: '日程・場所・料金は主催者の事情で変わる場合があります。公式サイトのお知らせを確認してから訪問してください。公式機関のリンクは新しいウィンドウで開きます。',
+      zh: '活动日程、地点与费用可能因主办方安排而变化，请先查看官方网站公告再出行。官方机构链接将在新窗口打开。'
+    },
+    hubCalEmpty: { ko: '조건에 맞는 일정이 없습니다.', en: 'No events match this filter.', ja: '条件に合う日程がありません。', zh: '没有符合条件的日程。' },
+
+    inqKicker: { ko: 'SL 휴먼타임즈 · 상담·견적 문의', en: 'SL Human Times · inquiry', ja: 'SL ヒューマンタイムズ・相談・見積り', zh: 'SL 人类时报·咨询·报价' },
+    inqTitle: { ko: '단체·출장 견적 문의', en: 'Group & business trip inquiry', ja: '団体・出張の見積り相談', zh: '团体·出差报价咨询' },
+    inqSub: {
+      ko: '아래 내용을 남겨 주시면 담당자가 영업시간 30분 안에 연락드립니다. 접수 내용은 맨투맨·멤버스투어 상담 접수함으로 전달됩니다.',
+      en: 'Leave your details and our team will contact you within 30 minutes during business hours. Your inquiry goes to the MAN TO MAN · MEMBERS Tour inquiry desk.',
+      ja: '以下をご記入いただければ、営業時間内に30分以内に担当者よりご連絡します。内容はマントゥマン・メンバースツアーの相談窓口に届きます。',
+      zh: '留下以下信息后，负责人将在营业时间30分钟内与您联系。内容会转达至 MAN TO MAN·MEMBERS Tour 咨询窗口。'
+    },
+    inqContextLabel: { ko: '문의 대상', en: 'About', ja: 'お問い合わせ対象', zh: '咨询对象' },
+    inqName: { ko: '이름', en: 'Name', ja: 'お名前', zh: '姓名' },
+    inqPhone: { ko: '연락처', en: 'Phone', ja: '連絡先', zh: '联系电话' },
+    inqEmail: { ko: '이메일', en: 'Email', ja: 'メール', zh: '电子邮箱' },
+    inqMsg: { ko: '요청 내용', en: 'Your request', ja: 'ご要望', zh: '需求内容' },
+    inqAgree: { ko: '[필수] 개인정보 수집·이용에 동의합니다', en: '[Required] I agree to the collection and use of my personal data', ja: '［必須］個人情報の収集・利用に同意します', zh: '[必需] 同意收集与使用个人信息' },
+    inqPrivacy: { ko: '개인정보처리방침 보기 →', en: 'Privacy policy →', ja: '個人情報の取扱いを見る →', zh: '查看个人信息处理方针 →' },
+    inqSafe: {
+      ko: '여권번호·승인 QR 원본 등 민감한 개인정보는 이 양식에 적지 마세요. 꼭 필요하면 담당자가 안내하는 별도 방법으로 전달해 주세요.',
+      en: 'Do not enter sensitive data such as passport numbers or original approval QR codes here. If needed, share them only through a separate method our team provides.',
+      ja: 'パスポート番号・承認QRの原本などの機密性の高い個人情報は、このフォームに書かないでください。必要な場合は担当者が案内する別の方法でお渡しください。',
+      zh: '请勿在本表格中填写护照号码、批准二维码原件等敏感个人信息。确需提供时，请通过负责人另行告知的方式转交。'
+    },
+    inqSend: { ko: '견적 문의 보내기', en: 'Send inquiry', ja: '見積り相談を送る', zh: '发送报价咨询' },
+    inqSending: { ko: '전송 중…', en: 'Sending…', ja: '送信中…', zh: '发送中…' },
+    inqAlt: { ko: '또는 070-7547-5947 · booking@memberstourkorea.com', en: 'Or 070-7547-5947 · booking@memberstourkorea.com', ja: 'または 070-7547-5947 · booking@memberstourkorea.com', zh: '或 070-7547-5947 · booking@memberstourkorea.com' },
+    inqErrName: { ko: '이름을 입력해 주세요.', en: 'Please enter your name.', ja: 'お名前を入力してください。', zh: '请输入姓名。' },
+    inqErrMsg: { ko: '요청 내용을 5자 이상 입력해 주세요.', en: 'Please enter at least 5 characters for your request.', ja: 'ご要望を5文字以上入力してください。', zh: '需求内容请至少输入5个字。' },
+    inqErrAgree: { ko: '개인정보 수집·이용 동의를 확인해 주세요.', en: 'Please tick the consent for personal data collection and use.', ja: '個人情報の収集・利用への同意にチェックを入れてください。', zh: '请勾选同意收集与使用个人信息。' },
+    inqErrNet: { ko: '접수하지 못했습니다. 잠시 후 다시 시도하시거나 070-7547-5947로 연락해 주세요.', en: 'Could not send your inquiry. Please try again shortly or call 070-7547-5947.', ja: '受け付けできませんでした。しばらくして再度お試しいただくか、070-7547-5947までご連絡ください。', zh: '未能提交。请稍后重试，或致电 070-7547-5947。' },
+    inqDoneTitle: { ko: '문의가 접수되었습니다', en: 'Your inquiry has been received', ja: 'お問い合わせを受け付けました', zh: '咨询已提交' },
+    inqDoneBody: { ko: '담당자가 영업시간 30분 안에 연락드립니다. 급한 문의는 070-7547-5947로 전화해 주세요.', en: 'Our team will contact you within 30 minutes during business hours. For urgent matters call 070-7547-5947.', ja: '営業時間内に30分以内に担当者よりご連絡します。お急ぎの場合は070-7547-5947までお電話ください。', zh: '负责人将在营业时间30分钟内与您联系。紧急咨询请致电 070-7547-5947。' },
+    inqDoneMail: { ko: '메일로도 보내기', en: 'Send by email too', ja: 'メールでも送る', zh: '也可发送邮件' },
+    inqTplAgency: {
+      ko: '{name} 관련 팸투어·단체 상품 견적을 문의드립니다.\n인원: \n출발일: \n기간: \n요청 사항: ',
+      en: 'I would like a quote for a fam tour or group programme connected with {name}.\nParticipants: \nDeparture date: \nDuration: \nDetails: ',
+      ja: '{name}に関連するファムツアー・団体商品の見積りを希望します。\n人数: \n出発日: \n期間: \nご要望: ',
+      zh: '想咨询与{name}相关的考察团·团体产品报价。\n人数：\n出发日期：\n期间：\n具体要求：'
+    },
+    inqTplEntry: {
+      ko: '{name} ({country}) 관련 비자·입국 상담을 문의드립니다.\n여행 목적: \n출발일: \n체류 기간: \n요청 사항: ',
+      en: 'I would like advice on visas and entry for {name} ({country}).\nPurpose of travel: \nDeparture date: \nLength of stay: \nDetails: ',
+      ja: '{name}（{country}）に関するビザ・入国の相談を希望します。\n渡航目的: \n出発日: \n滞在期間: \nご要望: ',
+      zh: '想咨询{name}（{country}）相关的签证·入境事宜。\n出行目的：\n出发日期：\n停留时间：\n具体要求：'
+    },
+    inqTplEvent: {
+      ko: '{title} ({period}) 단체·출장 견적을 문의드립니다.\n인원: \n일정: \n출장·단체 유형: \n요청 사항: ',
+      en: 'I would like a group or business trip quote for {title} ({period}).\nParticipants: \nSchedule: \nTrip type: \nDetails: ',
+      ja: '{title}（{period}）の団体・出張の見積りを希望します。\n人数: \n日程: \n出張・団体の種類: \nご要望: ',
+      zh: '想咨询{title}（{period}）的团体·出差报价。\n人数：\n日程：\n出差·团体类型：\n具体要求：'
+    },
+    inqTplAgencyAll: {
+      ko: '맨투맨 팸투어·단체 상품 상담을 신청합니다.\n인원: \n희망 지역: \n출발일: \n요청 사항: ',
+      en: 'I would like a MAN TO MAN fam tour or group programme inquiry.\nParticipants: \nDestination: \nDeparture date: \nDetails: ',
+      ja: 'マントゥマンのファムツアー・団体商品の相談を希望します。\n人数: \n希望地域: \n出発日: \nご要望: ',
+      zh: '想咨询 MAN TO MAN 考察团·团体产品。\n人数：\n希望地区：\n出发日期：\n具体要求：'
+    },
+    inqTplEntryAll: {
+      ko: '비자 대행·맞춤 상담을 신청합니다.\n국가: \n비자 종류: \n출발일: \n요청 사항: ',
+      en: 'I would like a visa handling or custom entry consultation.\nCountry: \nVisa type: \nDeparture date: \nDetails: ',
+      ja: 'ビザ代行・カスタム相談を希望します。\n国: \nビザの種類: \n出発日: \nご要望: ',
+      zh: '想申请签证代办·定制咨询。\n国家：\n签证类型：\n出发日期：\n具体要求：'
+    }
+  };
+  Object.keys(T_HUB).forEach(function (k) { T[k] = T_HUB[k]; });
+
   var INFO = {
     youth: {
       title: { ko: '청소년보호정책', en: 'Youth protection policy', ja: '青少年保護方針', zh: '青少年保护政策' },
@@ -210,7 +408,19 @@
   var LANG_KEY = 'hlt.lang';
   var VIEWS = [14820, 11260, 9840, 8420, 7910, 6450, 5980, 5230, 4810];
 
-  var state = { lang: 'ko', cat: 'all', place: null, query: '', saved: [] };
+  /* 2026-12-27 — 허브 상담·견적 문의 → Supabase inquiries (mm/index.html 과 같은 공개 publishable key · 같은 테이블·같은 payload)
+     · kind='general' · site='mantoman' · 첫 줄 「[지역] 단체·맞춤 문의」 → 멤버스 올인원 오더·알림 목록에 그대로 표시
+     · 여권번호·승인 QR 원본은 받지 않는다 (입력칸 없음). */
+  var SB = {
+    url: 'https://bbrdnbmhdpkxvzoqtbjs.supabase.co',
+    key: 'sb_publishable_KRQt77DpmURpjOVdbA8Qpg_plVaDsHT'
+  };
+
+  var state = { lang: 'ko', cat: 'all', place: null, query: '', saved: [], hub: null };
+  var HUB_IDS = ['agencies', 'entry', 'calendar'];
+  var HUB_F = { reg: 'all', type: 'all', ent: 'all', month: 'all', field: 'all' };
+  var HUB_ACTIVE = null;   /* renderHub 가 채우는 현재 허브 id (이벤트 위임용) */
+  var INQ = { ctx: null, busy: false };
   var $ = function (sel, root) { return (root || document).querySelector(sel); };
   var $$ = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
 
@@ -337,6 +547,8 @@
     renderRank();
     renderChips();
     renderDeskList();
+    renderHubNav();
+    renderHub();
     var openId = currentHashId();
     if (openId) openArticle(openId, true);
     if (!silent) {
@@ -438,6 +650,7 @@
 
   function renderLead() {
     var lead = $('#lead');
+    if (state.hub) { lead.hidden = true; lead.innerHTML = ''; return; }
     var list = allArticles();
     var hero = null, tops = [];
     for (var i = 0; i < list.length; i++) if (list[i].featured === 'hero') { hero = list[i]; break; }
@@ -462,6 +675,7 @@
   }
 
   function renderCards() {
+    var row = $('.content-row'); if (row) row.hidden = !!state.hub;
     var list = allArticles().filter(matches);
     var grid = $('#cardGrid');
     var lead = $('#lead');
@@ -502,6 +716,353 @@
     $('#regionChips').innerHTML = places.map(function (p) {
       return '<button type="button" data-place="' + esc(p) + '" aria-pressed="' + (state.place === p ? 'true' : 'false') + '">' + esc(p) + '</button>';
     }).join('');
+  }
+
+  /* =========================================================================
+     2026-12-27 — SL 휴먼타임즈 1차 3대 허브
+     허브 탭(기사 / 관광청·대사관 / 입출국·경보 / 행사 캘린더)은 기존 카테고리 탭 아래
+     서브 칩 줄에만 있고, 상단·하단 메뉴는 그대로 둔다.
+     ========================================================================= */
+  var HUBS = window.HLT_HUBS || { agencies: [], entry: { alerts: [], checklist: [], countries: [] }, calendar: [] };
+
+  function hubFromHash() {
+    var m = /^#\/hub\/([a-z]+)$/.exec(location.hash || '');
+    return m && HUB_IDS.indexOf(m[1]) >= 0 ? m[1] : null;
+  }
+  function syncHubHash() {
+    try {
+      if (state.hub) history.replaceState(null, '', location.pathname + location.search + '#/hub/' + state.hub);
+      else if (/^#\/hub\//.test(location.hash || '')) history.replaceState(null, '', location.pathname + location.search);
+    } catch (e) { /* file:// */ }
+  }
+  function setHub(id) {
+    state.hub = (id && HUB_IDS.indexOf(id) >= 0) ? id : null;
+    if (state.hub) {
+      state.cat = 'all'; state.place = null; state.query = '';
+      var si = $('#searchInput'); if (si) si.value = '';
+    }
+    syncHubHash();
+    renderHubNav(); renderLead(); renderCards(); renderChips(); renderHub();
+  }
+  function exitHub() {
+    if (!state.hub) return;
+    state.hub = null;
+    syncHubHash();
+    renderHubNav(); renderHub();
+  }
+  function renderHubNav() {
+    var nav = $('#hubNav');
+    if (!nav) return;
+    var items = [
+      { id: '', k: 'hubTabStories' },
+      { id: 'agencies', k: 'hubTabAgencies' },
+      { id: 'entry', k: 'hubTabEntry' },
+      { id: 'calendar', k: 'hubTabCalendar' }
+    ];
+    nav.innerHTML = items.map(function (it) {
+      var on = (state.hub || '') === it.id;
+      return '<button type="button" data-hub="' + it.id + '" aria-pressed="' + (on ? 'true' : 'false') + '">' + esc(t(it.k)) + '</button>';
+    }).join('');
+  }
+
+  function hubChips(labelKey, group, items, cur) {
+    return '<div class="hub-filters"><span class="hub-flabel">' + esc(t(labelKey)) + '</span>' +
+      '<div class="chips" role="group" aria-label="' + esc(t(labelKey)) + '">' +
+      items.map(function (it) {
+        return '<button type="button" data-hf="' + group + '" data-hv="' + esc(it[0]) + '" aria-pressed="' + (cur === it[0] ? 'true' : 'false') + '">' + esc(it[1]) + '</button>';
+      }).join('') + '</div></div>';
+  }
+
+  /* 공식 기관 링크: 새 창(target=_blank rel=noopener noreferrer) + 「공식 기관」 배지 + 툴팁·안내문 */
+  function officialLink(url, label, cls) {
+    var tip = t('hubNewWin');
+    return '<a class="' + (cls || 'hcard-link') + '" href="' + esc(url) + '" target="_blank" rel="noopener noreferrer" title="' + esc(tip) + '" aria-label="' + esc(label + ' — ' + tip) + '">' +
+      '<span class="hb hb--official">' + esc(t('hubOfficial')) + '</span>' + esc(label) + ' <span aria-hidden="true">↗</span></a>';
+  }
+
+  function loc(obj) {
+    return obj ? (obj[state.lang] || obj.ko || obj.en || '') : '';
+  }
+
+  function renderHub() {
+    var panel = $('#hubPanel');
+    if (!panel) return;
+    if (!state.hub) { panel.hidden = true; panel.innerHTML = ''; HUB_ACTIVE = null; return; }
+    HUB_ACTIVE = state.hub;
+    panel.hidden = false;
+    if (state.hub === 'agencies') panel.innerHTML = agenciesHTML();
+    else if (state.hub === 'entry') panel.innerHTML = entryHTML();
+    else panel.innerHTML = calendarHTML();
+  }
+
+  /* ---------------------------------------------------------- 1) 관광청·대사관 허브 */
+  function typeBadge(tp) {
+    return '<span class="hb hb--' + esc(tp) + '">' + esc(t('hubType_' + tp)) + '</span>';
+  }
+  function agencyCard(a) {
+    return '<article class="hcard">' +
+      '<div class="hcard-top"><span class="hcard-country">' + esc(loc(a.country)) + '</span>' +
+      '<span class="hcard-badges">' + (a.types || []).map(typeBadge).join('') + '</span></div>' +
+      '<h3 class="hcard-name">' + esc(loc(a.name)) + '</h3>' +
+      '<p class="hcard-desc">' + esc(loc(a.desc)) + '</p>' +
+      '<div class="hcard-actions">' + officialLink(a.url, t('hubOpenOfficial')) +
+      '<button type="button" class="hcard-ask" data-ask="agency" data-id="' + esc(a.id) + '">' + esc(t('hubAskAgency')) + '</button></div>' +
+      '<p class="hcard-warn">' + esc(t('hubNewWin')) + '</p>' +
+      '</article>';
+  }
+  function agenciesHTML() {
+    var list = HUBS.agencies || [];
+    var out = list.filter(function (a) {
+      if (HUB_F.reg !== 'all' && a.region !== HUB_F.reg) return false;
+      if (HUB_F.type !== 'all' && (a.types || []).indexOf(HUB_F.type) < 0) return false;
+      return true;
+    });
+    var regs = [['all', t('hubAll')], ['korea', t('hubReg_korea')], ['asia', t('hubReg_asia')], ['europe', t('hubReg_europe')], ['americas', t('hubReg_americas')], ['oceania', t('hubReg_oceania')]];
+    var types = [['all', t('hubAll')], ['pr', t('hubType_pr')], ['famtour', t('hubType_famtour')], ['support', t('hubType_support')]];
+    return '<div class="hub-head"><span class="hub-kicker">' + esc(t('hubKicker1')) + '</span>' +
+        '<h2 class="hub-title">' + esc(t('hubAgTitle')) + '</h2>' +
+        '<p class="hub-sub">' + esc(t('hubAgSub')) + '</p></div>' +
+      hubChips('hubFilterRegion', 'reg', regs, HUB_F.reg) +
+      hubChips('hubFilterType', 'type', types, HUB_F.type) +
+      '<p class="hub-count">' + esc(t('hubAgCount', { n: out.length })) + '</p>' +
+      (out.length ? '<div class="hub-grid">' + out.map(agencyCard).join('') + '</div>' : '<p class="empty">' + esc(t('hubEmpty')) + '</p>') +
+      '<div class="hub-note"><b>' + esc(t('hubNoteOfficialTitle')) + '</b> ' + esc(t('hubNoteOfficialBody')) + '</div>' +
+      '<div class="hub-cta"><div class="hub-cta-tx"><strong>' + esc(t('hubAgCtaTitle')) + '</strong><p>' + esc(t('hubAgCtaDesc')) + '</p></div>' +
+      '<button type="button" class="btn-gold" data-ask="agencyAll">' + esc(t('hubAgCtaBtn')) + '</button></div>';
+  }
+
+  /* ---------------------------------------------------------- 2) 입출국·여행 경보 체크판 */
+  function entryCard(c) {
+    var facts = c.facts || [];
+    var rows = '';
+    for (var i = 0; i + 1 < facts.length; i += 2) {
+      rows += '<div><dt>' + esc(loc(facts[i])) + '</dt><dd>' + esc(loc(facts[i + 1])) + '</dd></div>';
+    }
+    var links = officialLink(c.url, t('hubEnOfficialLink')) + (c.url2 ? officialLink(c.url2, t('hubOpenOfficial')) : '');
+    return '<article class="hcard ecard">' +
+      '<div class="hcard-top"><span class="hcard-country">' + esc(loc(c.country)) + '</span>' +
+      '<span class="hcard-badges"><span class="hb hb--entry">' + esc(loc(c.kind)) + '</span></span></div>' +
+      '<h3 class="hcard-name">' + esc(loc(c.name)) + '</h3>' +
+      '<p class="hcard-desc">' + esc(loc(c.desc)) + '</p>' +
+      '<dl class="ecard-facts">' + rows + '</dl>' +
+      '<div class="hcard-actions">' + links +
+      '<button type="button" class="hcard-ask" data-ask="entry" data-id="' + esc(c.id) + '">' + esc(t('hubEnAsk')) + '</button></div>' +
+      '<p class="hcard-warn">' + esc(t('hubNewWin')) + '</p>' +
+      '</article>';
+  }
+  function entryHTML() {
+    var E = HUBS.entry || {};
+    var alerts = (E.alerts || []).map(function (al) {
+      return '<div class="acard ' + esc(al.cls) + '"><span class="acard-lv">' + esc(t('hubEnAlertLv')) + ' ' + esc(al.level) + '</span>' +
+        '<b>' + esc(loc(al.name)) + '</b><p>' + esc(loc(al.desc)) + '</p></div>';
+    }).join('');
+    var checks = (E.checklist || []).map(function (c, i) {
+      var id = 'hubChk' + i;
+      return '<li><label for="' + id + '"><input type="checkbox" id="' + id + '"><span>' + esc(loc(c)) + '</span></label></li>';
+    }).join('');
+    var regs = [['all', t('hubAll')], ['korea', t('hubEnReg_korea')], ['asia', t('hubReg_asia')], ['americas', t('hubReg_americas')], ['europe', t('hubReg_europe')], ['oceania', t('hubReg_oceania')]];
+    var list = (E.countries || []).filter(function (c) { return HUB_F.ent === 'all' || c.region === HUB_F.ent; });
+    return '<div class="hub-head"><span class="hub-kicker">' + esc(t('hubKicker2')) + '</span>' +
+        '<h2 class="hub-title">' + esc(t('hubEnTitle')) + '</h2>' +
+        '<p class="hub-sub">' + esc(t('hubEnSub')) + '</p></div>' +
+      '<div class="entry-notice" role="note"><b>' + esc(t('hubEnNoticeTitle')) + '</b> ' + esc(t('hubEnNoticeBody')) + '</div>' +
+      '<section class="entry-sec"><h3 class="entry-h">' + esc(t('hubEnSecAlert')) + '</h3>' +
+        '<div class="alert-grid">' + alerts + '</div>' +
+        '<p class="entry-foot">' + esc(t('hubEnSecAlertSub')) + '</p>' +
+        '<div class="entry-official">' + officialLink(E.alertUrl || 'https://www.0404.go.kr/', t('hubEnAlertLink')) + '</div>' +
+      '</section>' +
+      '<section class="entry-sec"><h3 class="entry-h">' + esc(t('hubEnSecCheck')) + '</h3>' +
+        '<ul class="entry-checks">' + checks + '</ul>' +
+        '<p class="entry-foot">' + esc(t('hubEnCheckNote')) + '</p>' +
+      '</section>' +
+      '<section class="entry-sec"><h3 class="entry-h">' + esc(t('hubEnSecEntry')) + '</h3>' +
+        '<p class="entry-foot">' + esc(t('hubEnSecEntrySub')) + '</p>' +
+        hubChips('hubFilterRegion', 'ent', regs, HUB_F.ent) +
+        '<p class="hub-count">' + esc(t('hubEnCount', { n: list.length })) + '</p>' +
+        (list.length ? '<div class="hub-grid">' + list.map(entryCard).join('') + '</div>' : '<p class="empty">' + esc(t('hubEmpty')) + '</p>') +
+      '</section>' +
+      '<div class="hub-note"><b>' + esc(t('hubNoteOfficialTitle')) + '</b> ' + esc(t('hubNoteOfficialBody')) + '</div>' +
+      '<div class="hub-cta"><div class="hub-cta-tx"><strong>' + esc(t('hubEnCtaTitle')) + '</strong><p>' + esc(t('hubEnCtaDesc')) + '</p></div>' +
+      '<button type="button" class="btn-gold" data-ask="entryAll">' + esc(t('hubEnCtaBtn')) + '</button></div>';
+  }
+
+  /* ---------------------------------------------------------- 3) 글로벌 행사·박람회·축제 캘린더 */
+  var CAL_MONTHS = ['1', '2', '6', '7', '8', '9'];
+  function calendarCard(ev) {
+    var mm = String((ev.months || [])[0] || '1');
+    var badges = (ev.fields || []).map(function (f) {
+      return '<span class="hb hb--f-' + esc(f) + '">' + esc(t('hubField_' + f)) + '</span>';
+    }).join('') +
+      '<span class="hb hb--st hb--st-' + esc(ev.status) + '">' + esc(t('hubStatus_' + ev.status)) + '</span>' +
+      (ev.ours ? '<span class="hb hb--ours">' + esc(t('hubEventOurs')) + '</span>' : '');
+    var actions = '<button type="button" class="hcard-ask" data-ask="event" data-id="' + esc(ev.id) + '">' + esc(t('hubEventAsk')) + '</button>';
+    if (ev.link && ev.link.url) actions += officialLink(ev.link.url, loc(ev.link.label));
+    if (ev.articleId) actions += '<a class="hcard-art" href="#/article/' + esc(ev.articleId) + '" data-open="' + esc(ev.articleId) + '">' + esc(t('hubEventArticle')) + ' →</a>';
+    return '<article class="ccard">' +
+      '<div class="ccard-date"><b>' + esc(t('hubMonth_' + mm)) + '</b></div>' +
+      '<div class="ccard-body">' +
+        '<div class="ccard-badges">' + badges + '</div>' +
+        '<h3 class="hcard-name">' + esc(loc(ev.title)) + '</h3>' +
+        '<p class="ccard-when">' + esc(loc(ev.period)) + '</p>' +
+        '<p class="ccard-meta">' + esc(loc(ev.place)) + '</p>' +
+        '<p class="hcard-desc">' + esc(loc(ev.desc)) + '</p>' +
+        '<div class="hcard-actions">' + actions + '</div>' +
+      '</div></article>';
+  }
+  function calendarHTML() {
+    var list = (HUBS.calendar || []).filter(function (ev) {
+      if (HUB_F.month !== 'all' && (ev.months || []).indexOf(Number(HUB_F.month)) < 0) return false;
+      if (HUB_F.field !== 'all' && (ev.fields || []).indexOf(HUB_F.field) < 0) return false;
+      return true;
+    });
+    var monthItems = [['all', t('hubAll')]].concat(CAL_MONTHS.map(function (m) { return [m, t('hubMonth_' + m)]; }));
+    var fieldItems = [['all', t('hubAll')], ['mice', t('hubField_mice')], ['expo', t('hubField_expo')], ['golf', t('hubField_golf')], ['intl', t('hubField_intl')], ['winter', t('hubField_winter')]];
+    return '<div class="hub-head"><span class="hub-kicker">' + esc(t('hubKicker3')) + '</span>' +
+        '<h2 class="hub-title">' + esc(t('hubCalTitle')) + '</h2>' +
+        '<p class="hub-sub">' + esc(t('hubCalSub')) + '</p></div>' +
+      hubChips('hubCalFilterMonth', 'month', monthItems, HUB_F.month) +
+      hubChips('hubCalFilterField', 'field', fieldItems, HUB_F.field) +
+      '<p class="hub-count">' + esc(t('hubCalCount', { n: list.length })) + '</p>' +
+      (list.length ? '<div class="cal-grid">' + list.map(calendarCard).join('') + '</div>' : '<p class="empty">' + esc(t('hubCalEmpty')) + '</p>') +
+      '<div class="hub-note">' + esc(t('hubCalNote')) + '</div>';
+  }
+
+  /* ---------------------------------------------------------- 허브 → 상담·견적 문의 시트 */
+  var REG_KO = { korea: '한국', asia: '아시아', europe: '유럽', americas: '미주', oceania: '대양주' };
+  var FIELD_KO = { mice: 'MICE', expo: '전시회', golf: '골프·파크골프', intl: '국제대회', winter: '겨울축제' };
+  var PLACE_REG = { '강원': '강원', '서울': '서울', '경기': '경기', '부산': '부산', '인천': '인천', '전국': '전국', '스페인': '스페인', '미국': '미국', '중국': '중국', '말레이시아': '말레이시아' };
+  function byId(arr, id) {
+    for (var i = 0; i < (arr || []).length; i++) if (arr[i].id === id) return arr[i];
+    return null;
+  }
+  function inquiryContext(kind, id) {
+    if (kind === 'agency') {
+      var a = byId(HUBS.agencies, id); if (!a) return null;
+      return {
+        tagKo: a.country.ko, regionKo: REG_KO[a.region] || '', subKo: a.country.ko, typeKo: '팸투어·단체 상품 상담', periodKo: '',
+        srcKo: '관광청·대사관 허브 · ' + a.name.ko,
+        ctxLabel: loc(a.name) + ' · ' + loc(a.country),
+        prefill: t('inqTplAgency', { name: loc(a.name) })
+      };
+    }
+    if (kind === 'agencyAll') {
+      return { tagKo: 'SL 휴먼타임즈', regionKo: '', subKo: '', typeKo: '팸투어·단체 상품 상담', periodKo: '', srcKo: '관광청·대사관 허브 · 전체 상담', ctxLabel: t('hubAgCtaBtn'), prefill: t('inqTplAgencyAll') };
+    }
+    if (kind === 'entry') {
+      var c = byId(HUBS.entry.countries, id); if (!c) return null;
+      return {
+        tagKo: c.country.ko, regionKo: REG_KO[c.region] || '', subKo: c.country.ko, typeKo: '비자·입국 상담', periodKo: '',
+        srcKo: '입출국·경보 체크판 · ' + c.name.ko,
+        ctxLabel: loc(c.name) + ' · ' + loc(c.country),
+        prefill: t('inqTplEntry', { name: loc(c.name), country: loc(c.country) })
+      };
+    }
+    if (kind === 'entryAll') {
+      return { tagKo: 'SL 휴먼타임즈', regionKo: '', subKo: '', typeKo: '비자·입국 상담', periodKo: '', srcKo: '입출국·경보 체크판 · 전체 상담', ctxLabel: t('hubEnCtaBtn'), prefill: t('inqTplEntryAll') };
+    }
+    if (kind === 'event') {
+      var ev = byId(HUBS.calendar, id); if (!ev) return null;
+      var first = String(ev.place.ko || '').split(' ')[0] || '';
+      var flds = (ev.fields || []).map(function (f) { return FIELD_KO[f] || f; }).join(' · ');
+      return {
+        tagKo: PLACE_REG[first] || first, regionKo: PLACE_REG[first] || first, subKo: ev.place.ko, typeKo: flds || '단체·출장', periodKo: ev.period.ko,
+        srcKo: '행사 캘린더 · ' + ev.title.ko,
+        ctxLabel: loc(ev.title) + ' · ' + loc(ev.period),
+        prefill: t('inqTplEvent', { title: loc(ev.title), period: loc(ev.period) })
+      };
+    }
+    return null;
+  }
+  function buildInqMessage(ctx, text) {
+    var arr = ['[' + (ctx.tagKo || 'SL 휴먼타임즈') + '] 단체·맞춤 문의'];
+    if (ctx.regionKo) arr.push('지역: ' + ctx.regionKo);
+    if (ctx.subKo) arr.push('세부 지역: ' + ctx.subKo);
+    if (ctx.typeKo) arr.push('행사 유형: ' + ctx.typeKo);
+    if (ctx.periodKo) arr.push('기간: ' + ctx.periodKo);
+    arr.push('요청 내용:');
+    arr.push(text);
+    if (ctx.srcKo) arr.push('[SL 휴먼타임즈] ' + ctx.srcKo);
+    arr.push('[개인정보 수집·이용 동의] 예');
+    return arr.join('\n');
+  }
+  function showInquirySheet(ctx) {
+    INQ.ctx = ctx;
+    INQ.busy = false;
+    var form = $('#inqForm'), done = $('#inqDone'), err = $('#inqError'), box = $('#inqContext');
+    if (!form) return;
+    form.hidden = false; form.reset();
+    if (done) { done.hidden = true; done.innerHTML = ''; }
+    if (err) { err.hidden = true; err.textContent = ''; }
+    if (box) {
+      box.hidden = !ctx.ctxLabel;
+      box.innerHTML = ctx.ctxLabel ? '<span>' + esc(t('inqContextLabel')) + '</span><b>' + esc(ctx.ctxLabel) + '</b>' : '';
+    }
+    var msg = $('#inqMsg'); if (msg) msg.value = ctx.prefill || '';
+    var btn = form.querySelector('button[type=submit]'); if (btn) { btn.disabled = false; btn.textContent = t('inqSend'); }
+    var ttl = $('#inqTitle'); if (ttl) ttl.textContent = t('inqTitle');
+    openSheet('inquiry');
+  }
+  function openInquiryFor(kind, id) {
+    var ctx = inquiryContext(kind, id);
+    if (ctx) showInquirySheet(ctx);
+  }
+  function submitInquiry(e) {
+    e.preventDefault();
+    if (INQ.busy) return;
+    var name = String($('#inqName').value || '').trim();
+    var phone = String($('#inqPhone').value || '').trim();
+    var email = String($('#inqEmail').value || '').trim();
+    var msg = String($('#inqMsg').value || '').trim();
+    var agreeEl = $('#inqAgree');
+    var err = $('#inqError');
+    var form = $('#inqForm');
+    var em = '';
+    if (!name) em = t('inqErrName');
+    else if (msg.length < 5) em = t('inqErrMsg');
+    else if (!agreeEl || !agreeEl.checked) em = t('inqErrAgree');
+    if (em) {
+      err.textContent = em; err.hidden = false;
+      if (!name) $('#inqName').focus(); else if (msg.length < 5) $('#inqMsg').focus(); else if (agreeEl) agreeEl.focus();
+      return;
+    }
+    err.hidden = true;
+    var ctx = INQ.ctx || {};
+    var payload = {
+      kind: 'general', name: name, phone: phone, email: email,
+      message: buildInqMessage(ctx, msg), lang: state.lang, status: 'new', site: 'mantoman'
+    };
+    INQ.busy = true;
+    var btn = form.querySelector('button[type=submit]');
+    if (btn) { btn.disabled = true; btn.textContent = t('inqSending'); }
+    function done() { INQ.busy = false; }
+    function fail() {
+      done();
+      if (btn) { btn.disabled = false; btn.textContent = t('inqSend'); }
+      err.textContent = t('inqErrNet'); err.hidden = false;
+    }
+    function ok() {
+      done();
+      if (btn) { btn.disabled = false; btn.textContent = t('inqSend'); }
+      form.hidden = true;
+      var box = $('#inqDone');
+      if (box) {
+        box.innerHTML = '<div class="ok-box"><b>' + esc(t('inqDoneTitle')) + '</b><p>' + esc(t('inqDoneBody')) + '</p></div>' +
+          '<p class="inq-alt">' + esc(t('inqAlt')) + '</p>' +
+          '<a class="btn-ghost inq-mail" href="mailto:booking@memberstourkorea.com">' + esc(t('inqDoneMail')) + '</a>';
+        box.hidden = false;
+      }
+      var sc = $('#inquirySheet .sheet-scroll'); if (sc) sc.scrollTop = 0;
+    }
+    try {
+      fetch(SB.url + '/rest/v1/inquiries', {
+        method: 'POST',
+        headers: { 'apikey': SB.key, 'Authorization': 'Bearer ' + SB.key, 'Content-Type': 'application/json', 'Prefer': 'return=minimal' },
+        body: JSON.stringify(payload)
+      }).then(function (r) {
+        if (!r.ok) throw new Error('supabase ' + r.status);
+        ok();
+      }).catch(fail);
+    } catch (e2) { fail(); }
   }
 
   /* -------------------------------------------------------------- article */
@@ -625,7 +1186,8 @@
       document.body.style.overflow = '';
       if (lastFocus && lastFocus.focus) lastFocus.focus({ preventScroll: true });
       if (name === 'article') {
-        try { history.replaceState(null, '', location.pathname + location.search); } catch (e) { /* ignore */ }
+        var back = location.pathname + location.search + (state.hub ? '#/hub/' + state.hub : '');
+        try { history.replaceState(null, '', back); } catch (e) { /* ignore */ }
       }
     }
   }
@@ -760,6 +1322,7 @@
       if (catBtn) {
         state.cat = catBtn.getAttribute('data-cat');
         state.place = null;
+        exitHub();
         renderNav(); renderLead(); renderCards(); renderChips();
         var stream = $('#stream');
         if (stream.getBoundingClientRect().top < 0) stream.scrollIntoView({ block: 'start' });
@@ -770,9 +1333,26 @@
         var p = placeBtn.getAttribute('data-place');
         state.place = state.place === p ? null : p;
         state.cat = 'all';
+        exitHub();
         renderNav(); renderLead(); renderCards(); renderChips();
         return;
       }
+      /* 2026-12-27 — 허브 탭·칩·상담 버튼 */
+      var hubBtn = e.target.closest('[data-hub]');
+      if (hubBtn) {
+        setHub(hubBtn.getAttribute('data-hub') || null);
+        var hp = $('#hubPanel');
+        if (hp && state.hub) {
+          var hd = $('#siteHead');
+          var hTop = hp.getBoundingClientRect().top + window.scrollY - ((hd ? hd.offsetHeight : 0) + 10);
+          if (window.scrollY > hTop) window.scrollTo({ top: hTop, behavior: 'smooth' });
+        }
+        return;
+      }
+      var hfBtn = e.target.closest('[data-hf]');
+      if (hfBtn) { HUB_F[hfBtn.getAttribute('data-hf')] = hfBtn.getAttribute('data-hv'); renderHub(); return; }
+      var askBtn = e.target.closest('[data-ask]');
+      if (askBtn) { openInquiryFor(askBtn.getAttribute('data-ask'), askBtn.getAttribute('data-id')); return; }
       var langBtn = e.target.closest('#langSwitch button');
       if (langBtn) { setLang(langBtn.getAttribute('data-lang')); return; }
 
@@ -828,6 +1408,7 @@
       searchTimer = setTimeout(function () {
         state.query = v;
         state.place = null;
+        if (v) exitHub();
         renderLead(); renderCards(); renderChips();
       }, 120);
     });
@@ -839,6 +1420,7 @@
     });
     $('#emptyReset').addEventListener('click', function () {
       state.cat = 'all'; state.place = null; state.query = '';
+      exitHub();
       $('#searchInput').value = '';
       renderNav(); renderLead(); renderCards(); renderChips();
     });
@@ -846,6 +1428,7 @@
     $('#openEditor').addEventListener('click', function () { openSheet('editor'); });
     $('#openEditor2').addEventListener('click', function () { openSheet('editor'); });
     $('#submitForm').addEventListener('submit', fileStory);
+    var iqf = $('#inqForm'); if (iqf) iqf.addEventListener('submit', submitInquiry);
 
     $('#tickerPause').addEventListener('click', function (e) {
       var btn = e.currentTarget;
@@ -875,8 +1458,13 @@
 
     window.addEventListener('hashchange', function () {
       var id = currentHashId();
-      if (id) openArticle(id);
-      else closeSheet('article');
+      if (id) { openArticle(id); return; }
+      closeSheet('article');
+      var h = hubFromHash();
+      if ((h || null) !== (state.hub || null)) {
+        state.hub = h;
+        renderHubNav(); renderLead(); renderCards(); renderHub();
+      }
     });
 
     var head = $('#siteHead');
@@ -892,6 +1480,8 @@
   state.lang = loadLang();
   bind();
   setLang(state.lang, true);
+  var hDeep = hubFromHash();
+  if (hDeep) { state.hub = hDeep; renderHubNav(); renderLead(); renderCards(); renderHub(); }
   var deep = currentHashId();
   if (deep) openArticle(deep);
   window.HLT = { state: state, setLang: setLang, openArticle: openArticle, articles: allArticles };

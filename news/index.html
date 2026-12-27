@@ -24,7 +24,7 @@
 <link rel="canonical" href="https://mantomankorea.com/news/">
 <link rel="icon" type="image/png" sizes="64x64" href="assets/sl-favicon-64.png">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/sl-apple-touch-180.png">
-<link rel="stylesheet" href="assets/news.css?v=20261227b">
+<link rel="stylesheet" href="assets/news.css?v=20261227c">
 <link rel="preload" href="assets/fonts/hlt-serif-ko.woff2" as="font" type="font/woff2" crossorigin>
 </head>
 <body>
@@ -69,6 +69,7 @@
     </a>
 
     <nav class="catnav" id="catNav" aria-label="기사 카테고리" data-i18n-aria="catNavAria"></nav>
+    <nav class="hubnav" id="hubNav" aria-label="SL 휴먼타임즈 허브 코너" data-i18n-aria="hubNavAria"></nav>
   </div>
 </header>
 
@@ -94,6 +95,9 @@
     </span>
     <span class="partner-go"><span data-i18n="partnerGo">구경하기</span> <span aria-hidden="true">↗</span></span>
   </a>
+
+  <!-- 2026-12-27 — 1차 3대 허브(관광청·대사관 / 입출국·경보 / 행사 캘린더): 허브 탭이 켜지면 이 패널만 보이고 주요 기사·기사 목록은 숨는다 -->
+  <section class="hub" id="hubPanel" hidden aria-live="polite"></section>
 
   <section class="lead" id="lead" aria-label="주요 기사" data-i18n-aria="leadAria"></section>
 
@@ -261,7 +265,58 @@
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
+<!-- 2026-12-27 — 허브 상담·견적 문의 (Supabase inquiries kind='general' · site='mantoman') -->
+<div class="sheet" id="inquirySheet" hidden>
+  <div class="sheet-backdrop" data-close="inquiry"></div>
+  <div class="sheet-panel sheet-panel--inquiry" tabindex="-1" role="dialog" aria-modal="true" aria-labelledby="inqTitle">
+    <div class="sheet-bar">
+      <span class="sheet-kicker" data-i18n="inqKicker">SL 휴먼타임즈 · 상담·견적 문의</span>
+      <button type="button" class="sheet-close" data-close="inquiry" aria-label="닫기" data-i18n-aria="closeAria">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <div class="sheet-scroll">
+      <h2 class="ed-title" id="inqTitle" data-i18n="inqTitle">단체·출장 견적 문의</h2>
+      <p class="ed-sub" data-i18n="inqSub">아래 내용을 남겨 주시면 담당자가 영업시간 30분 안에 연락드립니다. 접수 내용은 맨투맨·멤버스투어 상담 접수함으로 전달됩니다.</p>
+      <div class="inq-context" id="inqContext" hidden></div>
+      <form class="ed-form" id="inqForm" novalidate>
+        <div class="field-row">
+          <div class="field">
+            <label for="inqName" data-i18n="inqName">이름</label>
+            <input id="inqName" name="name" type="text" maxlength="40" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="inqPhone" data-i18n="inqPhone">연락처</label>
+            <input id="inqPhone" name="phone" type="tel" maxlength="30" autocomplete="tel" inputmode="tel">
+          </div>
+        </div>
+        <div class="field">
+          <label for="inqEmail" data-i18n="inqEmail">이메일</label>
+          <input id="inqEmail" name="email" type="email" maxlength="80" autocomplete="email">
+        </div>
+        <div class="field">
+          <label for="inqMsg" data-i18n="inqMsg">요청 내용</label>
+          <textarea id="inqMsg" name="message" rows="5" maxlength="900"></textarea>
+        </div>
+        <label class="ag-ck" for="inqAgree">
+          <input type="checkbox" id="inqAgree" name="privacy_agree" required>
+          <span class="ag-tx"><b data-i18n="inqAgree">[필수] 개인정보 수집·이용에 동의합니다</b> <a href="/privacy.html" target="_blank" rel="noopener" data-i18n="inqPrivacy">개인정보처리방침 보기 →</a></span>
+        </label>
+        <p class="inq-safe" data-i18n="inqSafe">여권번호·승인 QR 원본 등 민감한 개인정보는 이 양식에 적지 마세요. 꼭 필요하면 담당자가 안내하는 별도 방법으로 전달해 주세요.</p>
+        <p class="ed-error" id="inqError" role="alert" hidden></p>
+        <div class="ed-actions">
+          <button type="submit" class="btn-primary" data-i18n="inqSend">견적 문의 보내기</button>
+          <button type="button" class="btn-ghost" data-close="inquiry" data-i18n="edCancel">닫기</button>
+        </div>
+        <p class="inq-alt" data-i18n="inqAlt">또는 070-7547-5947 · booking@memberstourkorea.com</p>
+      </form>
+      <div class="inq-done" id="inqDone" hidden></div>
+    </div>
+  </div>
+</div>
+
 <script src="assets/articles.js?v=20261227b"></script>
-<script src="assets/news.js?v=20261227c"></script>
+<script src="assets/hubs-data.js?v=20261227a"></script>
+<script src="assets/news.js?v=20261227d"></script>
 </body>
 </html>

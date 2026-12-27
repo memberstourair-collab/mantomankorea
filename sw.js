@@ -6,7 +6,7 @@
   https://mantomankorea.com/rights.html
 */
 /* 맨투맨코리아 PWA 서비스워커 — 셸은 캐시, HTML은 네트워크 우선 */
-var CACHE = 'mantoman-v167';   /* 2026-12-27 v167 — 「입장권·액티비티 상담 요청」 15개 국어 사전(mm-i18n-data.js?v=20261227c) 추가 (v166 외부 이탈 링크 0% 전환 유지) */
+var CACHE = 'mantoman-v168';   /* 2026-12-27 v168 — SL 휴먼타임즈(/news/) 1차 3대 허브(관광청·대사관 / 입출국·경보 체크판 / 행사 캘린더 · hubs-data.js?v=20261227a · news.css?v=20261227c · news.js?v=20261227d) + 허브 상담·견적 문의 시트 */
 var SHELL = [
   './', './index.html', './zh.html', './lock-gate.js', './manifest.json',
   './images/logo-mark.png', './images/mantoman-logo.png', './images/logo-mark-96.png',

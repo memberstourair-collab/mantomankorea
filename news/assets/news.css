@@ -771,3 +771,106 @@ html[lang^="zh"] .mast-title{letter-spacing:.1em;font-size:clamp(13px,1.4vw,17px
   .hcard-ask,.hcard-link{font-size:12.5px;padding:8px 11px}
   .sheet-panel--inquiry{width:100vw;max-width:100vw}
 }
+
+
+/* =========================================================================
+   2026-12-27 — SL 휴먼타임즈 2차 3대 허브
+   4) 「현지의 사람」 HX 인터뷰 · 5) 신규 취항·지방공항 노선 보드 · 6) 현지 파트너·특파원 제보 창구
+   · 허브 탭 줄(hubnav)은 7개 칩 — 데스크톱 1줄, 모바일 2줄로 자연스럽게 접힌다 (가로 넘침 0)
+   ========================================================================= */
+.hubnav{flex-wrap:wrap;overflow-x:visible}
+.hb--human{color:#fff;background:linear-gradient(135deg,var(--teal),var(--teal-2));border-color:var(--teal)}
+.hb--field{color:var(--teal);background:var(--teal-tint);border-color:rgba(1,152,130,.4)}
+.hb--st-operating{color:#0e5c44;background:#e7f6ef;border-color:rgba(14,92,68,.35)}
+.hb--st-scheduled{color:#7a5c07;background:var(--gold-tint);border-color:rgba(201,162,39,.65)}
+.hb--st-announced{color:#0b5f8a;background:#e8f4fb;border-color:rgba(11,95,138,.4)}
+.hb--st-charter{color:#6a3d9a;background:#f3edfa;border-color:rgba(106,61,154,.35)}
+
+.hub-cta-btns{display:flex;flex-wrap:wrap;gap:8px;flex:0 0 auto}
+.hub-cta .btn-gold--ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.65);box-shadow:inset 0 -3px 0 var(--gold)}
+.hub-cta .btn-gold--ghost:hover{background:rgba(255,255,255,.14)}
+
+/* 4) 현지의 사람 */
+.hu-quote{margin:0 0 14px;padding:15px 17px;border-left:4px solid var(--gold);background:linear-gradient(135deg,#f4fbf9 0%,#fbf7e7 100%);border-radius:2px}
+.hu-quote p{margin:0;font-family:var(--serif);font-size:17px;line-height:1.62;color:var(--teal);letter-spacing:-.01em}
+.hu-quote cite{display:block;margin-top:7px;font-style:normal;font-size:11.5px;color:var(--muted);line-height:1.5}
+.hu-col-link{margin-top:4px}
+.hu-status{margin:0 0 18px;padding:11px 14px;border-left:4px solid var(--teal-2);background:var(--teal-tint);border-radius:2px}
+.hu-status b{display:block;font-size:13px;color:var(--teal);letter-spacing:-.01em}
+.hu-status p{margin:4px 0 0;font-size:12.5px;line-height:1.65;color:var(--ink-2)}
+.hu-sec{margin:0 0 20px}
+.hu-sec-h{margin:0 0 9px;font-family:var(--serif);font-size:17.5px;line-height:1.4;letter-spacing:-.01em;color:var(--teal);display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.hu-types{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.hu-type{border:1px solid var(--line);border-top:3px solid var(--teal);background:#fff;border-radius:2px;padding:11px 12px;min-width:0}
+.hu-type b{display:block;font-family:var(--serif);font-size:15.5px;line-height:1.35;color:var(--ink);letter-spacing:-.01em}
+.hu-type p{margin:5px 0 0;font-size:12.2px;line-height:1.6;color:var(--ink-2)}
+.hu-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:10px}
+.hucard{display:flex;flex-direction:column;gap:0;padding:0;overflow:hidden;text-decoration:none;color:inherit}
+.hucard img,.hucard .story-thumb{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+.hucard-body{display:flex;flex-direction:column;gap:5px;padding:10px 12px 12px;min-width:0}
+.hucard-badges{display:flex;flex-wrap:wrap;gap:4px}
+.hucard-title{font-family:var(--serif);font-size:14.8px;line-height:1.42;color:var(--ink);letter-spacing:-.01em}
+.hucard-meta{font-size:11px;color:var(--muted)}
+
+/* 5) 신규 취항·지방공항 노선 보드 */
+.rt-group{margin:0 0 18px}
+.rt-group-h{margin:0 0 9px;font-family:var(--serif);font-size:16.5px;line-height:1.35;color:var(--teal);border-left:4px solid var(--gold);padding-left:9px;letter-spacing:-.01em}
+.rt-group-n{font-family:inherit;font-size:11.5px;font-weight:700;color:var(--muted);letter-spacing:0}
+.rt-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.rcard{display:flex;flex-direction:column;gap:6px;min-width:0;background:var(--card);border:1px solid var(--line);border-top:2px solid var(--teal);border-radius:2px;padding:12px 14px;box-shadow:0 10px 22px -22px rgba(0,77,69,.5)}
+.rcard-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 8px}
+.rcard-airline{font-size:11.5px;font-weight:800;letter-spacing:.02em;color:var(--teal)}
+.rcard-route{margin:0;font-family:var(--serif);font-size:17.5px;line-height:1.34;letter-spacing:-.015em;color:var(--ink);overflow-wrap:anywhere}
+.rt-arrow{color:var(--gold-deep);font-weight:400;padding:0 2px}
+.rcard-facts{margin:0;display:flex;flex-direction:column;gap:4px}
+.rcard-facts > div{display:flex;gap:8px;font-size:12.2px;line-height:1.55}
+.rcard-facts dt{flex:0 0 40px;font-size:11px;font-weight:800;color:var(--teal);letter-spacing:.02em}
+.rcard-facts dd{margin:0;min-width:0;color:var(--ink-2);overflow-wrap:anywhere}
+.rcard-src{margin:0;font-size:10.8px;line-height:1.45;color:var(--muted)}
+.rcard .hcard-actions{padding-top:6px}
+
+/* 6) 현지 파트너·특파원 제보 창구 */
+.tip-types{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0 0 18px}
+.tip-type{display:flex;flex-direction:column;gap:6px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-top:3px solid var(--teal);border-radius:2px;padding:13px 14px;min-width:0}
+.tip-type h3{margin:0;font-family:var(--serif);font-size:16.5px;line-height:1.36;color:var(--ink);letter-spacing:-.01em}
+.tip-type p{margin:0;font-size:12.4px;line-height:1.62;color:var(--ink-2);flex:1 1 auto}
+.tip-type .hcard-ask{margin-top:4px}
+.tip-steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px}
+.tip-steps li{background:#fff;border:1px solid var(--line);border-radius:2px;padding:10px 12px;font-size:12.2px;line-height:1.58;color:var(--ink-2);min-width:0}
+
+/* 편집국 모달 확장 (송고 유형 · 제보 필드 · 접수 완료) */
+.ed-typehint{margin:6px 0 0;font-size:11.8px;line-height:1.55;color:var(--muted)}
+.tip-fields[hidden],.tip-only[hidden],#edDone[hidden],#edTipFields[hidden]{display:none}
+.ed-done{margin:0 0 14px}
+.ed-done .ok-box{border:1px solid rgba(1,152,130,.4);background:var(--teal-tint);border-radius:2px;padding:14px 15px}
+.ed-done .ok-box b{display:block;font-family:var(--serif);font-size:18px;color:var(--teal);line-height:1.4}
+.ed-done .ok-box p{margin:6px 0 0;font-size:13px;line-height:1.65;color:var(--ink-2)}
+.ed-done .ed-actions{margin-top:12px}
+.ed-pending{margin-right:2px}
+
+@media (max-width:1080px){
+  .hu-types{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .hu-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .tip-steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:900px){
+  .rt-grid{grid-template-columns:minmax(0,1fr)}
+  .tip-types{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:720px){
+  .hubnav{justify-content:flex-start;gap:5px;padding:7px 2px 8px}
+  .hubnav button{padding:5px 10px;font-size:12px}
+  .site-head.is-compact .hubnav{padding:5px 2px 6px}
+  .site-head.is-compact .hubnav button{padding:4px 9px;font-size:11.5px}
+  .hu-types{grid-template-columns:minmax(0,1fr);gap:8px}
+  .hu-grid{grid-template-columns:minmax(0,1fr);gap:10px}
+  .hu-quote p{font-size:15.5px}
+  .hu-sec-h{font-size:16.5px}
+  .rt-grid{grid-template-columns:minmax(0,1fr);gap:10px}
+  .rcard{padding:11px 12px}
+  .rcard-route{font-size:16.5px}
+  .tip-types{grid-template-columns:minmax(0,1fr);gap:10px}
+  .tip-steps{grid-template-columns:minmax(0,1fr);gap:8px}
+  .hub-cta-btns{width:100%}
+  .hub-cta-btns .btn-gold{flex:1 1 auto;width:auto}
+}

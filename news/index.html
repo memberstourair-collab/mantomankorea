@@ -24,7 +24,7 @@
 <link rel="canonical" href="https://mantomankorea.com/news/">
 <link rel="icon" type="image/png" sizes="64x64" href="assets/sl-favicon-64.png">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/sl-apple-touch-180.png">
-<link rel="stylesheet" href="assets/news.css?v=20261227c">
+<link rel="stylesheet" href="assets/news.css?v=20261227d">
 <link rel="preload" href="assets/fonts/hlt-serif-ko.woff2" as="font" type="font/woff2" crossorigin>
 </head>
 <body>
@@ -202,9 +202,31 @@
     </div>
     <div class="sheet-scroll">
       <h2 class="ed-title" id="edTitle" data-i18n="edTitle">기사 송고</h2>
-      <p class="ed-sub" data-i18n="edSub">제목과 본문을 입력하면 편집국 데모 목록에 즉시 등록되고, 뉴스 목록에도 바로 노출됩니다. 데모는 이 브라우저에만 저장됩니다.</p>
+      <p class="ed-sub" id="edSub" data-i18n="edSub">제목과 본문을 입력하면 편집국 데모 목록에 즉시 등록되고, 뉴스 목록에도 바로 노출됩니다. 데모는 이 브라우저에만 저장됩니다.</p>
+      <div class="ed-done" id="edDone" hidden></div>
 
       <form class="ed-form" id="submitForm" novalidate>
+        <div class="field">
+          <label for="edType" data-i18n="edType">송고 유형</label>
+          <select id="edType" name="type">
+            <option value="general">일반 기사 송고</option>
+            <option value="partner">현지 파트너 제보</option>
+            <option value="interview">현지의 사람 추천</option>
+          </select>
+          <p class="ed-typehint" id="edTypeHint"></p>
+        </div>
+        <div class="tip-fields" id="edTipFields" hidden>
+          <div class="field-row">
+            <div class="field">
+              <label for="edRegion" data-i18n="edRegion">지역/국가</label>
+              <input id="edRegion" name="region" type="text" maxlength="60" placeholder="예: 일본 규슈 / 부산 해운대" data-i18n-ph="edPhRegion">
+            </div>
+            <div class="field">
+              <label for="edContact" data-i18n="edContact">연락처 (이메일 또는 메신저 ID)</label>
+              <input id="edContact" name="contact" type="text" maxlength="80" autocomplete="off" placeholder="예: name@email.com · KakaoTalk ID" data-i18n-ph="edPhContact">
+            </div>
+          </div>
+        </div>
         <div class="field">
           <label for="edHeadline" data-i18n="edHeadline">제목</label>
           <input id="edHeadline" name="headline" type="text" maxlength="90" required placeholder="예: 은평 골목의 40년 철물점" data-i18n-ph="edPhHeadline">
@@ -215,21 +237,26 @@
             <select id="edCat" name="cat"></select>
           </div>
           <div class="field">
-            <label for="edAuthor" data-i18n="edAuthor">작성자</label>
+            <label for="edAuthor" id="edAuthorLbl">작성자</label>
             <input id="edAuthor" name="author" type="text" maxlength="30" required placeholder="예: 이승우" data-i18n-ph="edPhAuthor">
           </div>
         </div>
         <div class="field">
-          <label for="edDek" data-i18n="edDek">요약</label>
+          <label for="edDek" id="edDekLbl">요약</label>
           <textarea id="edDek" name="dek" rows="2" maxlength="220" required placeholder="한두 문장으로 요약" data-i18n-ph="edPhDek"></textarea>
         </div>
         <div class="field">
-          <label for="edBody" data-i18n="edBody">본문</label>
+          <label for="edBody" id="edBodyLbl">본문</label>
           <textarea id="edBody" name="body" rows="7" required placeholder="현장에서 본 것, 들은 것을 그대로 적어 주세요. 문단은 빈 줄로 나눕니다." data-i18n-ph="edPhBody"></textarea>
         </div>
+        <label class="ag-ck tip-only" id="edB2bWrap" for="edB2b" hidden>
+          <input type="checkbox" id="edB2b" name="b2b">
+          <span class="ag-tx" data-i18n="edB2b">B2B 입점 관심 (선택) — 멤버스투어 B2B 입점 안내를 받고 싶습니다</span>
+        </label>
+        <p class="inq-safe tip-only" id="edSafe" data-i18n="edSafe" hidden>여권번호·승인 QR 원본 등 민감한 개인정보는 적지 마세요. 연락처는 이메일 또는 메신저 ID만 적어 주세요.</p>
         <p class="ed-error" id="edError" role="alert" hidden></p>
         <div class="ed-actions">
-          <button type="submit" class="btn-primary" data-i18n="edSubmit">기사 송고</button>
+          <button type="submit" class="btn-primary" id="edSubmitBtn">기사 송고</button>
           <button type="button" class="btn-ghost" data-close="editor" data-i18n="edCancel">닫기</button>
         </div>
       </form>
@@ -316,7 +343,7 @@
 </div>
 
 <script src="assets/articles.js?v=20261227b"></script>
-<script src="assets/hubs-data.js?v=20261227b"></script>
-<script src="assets/news.js?v=20261227e"></script>
+<script src="assets/hubs-data.js?v=20261227c"></script>
+<script src="assets/news.js?v=20261227f"></script>
 </body>
 </html>

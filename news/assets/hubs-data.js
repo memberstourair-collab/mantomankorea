@@ -3,6 +3,8 @@
    1) agencies : 각국 관광청·대사관·지자체 허브 (대륙/국가 칩 · 보도자료/팸투어/지원사업 배지 · 공식 기관 링크)
    2) entry    : 입출국·여행 경보 체크판 (외교부 여행경보 4단계 의미 · 전자입국/비자 요약 · 공식 확인 링크)
    3) calendar : 글로벌 행사·박람회·축제 캘린더 (월별/분야별 칩 · 단체·출장 견적 문의)
+  4) human    : 「현지의 사람」 HX 인터뷰 코너 — 기존 현장 취재 기사 연결·HX 칼럼
+  5) routes   : 신규 취항·지방공항 노선 보드 (출발 공항 칩 · 공식 발표/운항 예정/운항 중/전세기 배지 · 출처·날짜)
    · 모든 문구 4개 국어(ko/en/ja/zh).
    · 공식 기관 URL은 2026-12-27 접속(HTTP 200)·검색 확인분만 수록.
    · 개인 여권번호·승인 QR 원본을 저장하는 필드는 없다.
@@ -2436,6 +2438,1860 @@ window.HLT_HUBS = {
     "zh": "MEMBERS Tour在马来西亚政府支持下筹备的考察团。包含砂拉越文化村、实蒙谷红毛猩猩保护区、达迈海滩度假村以及3场18洞（共54洞：达迈GCC、KGS马当/山都望、西奥尔/德玛克球场）。也可为企业、MICE、企业活动定制。"
    },
    "articleId": "kuching-famtour-2027-0222"
+  }
+ ],
+ "human": {
+  "fieldIds": [
+   "jeju-gujwa-haenyeo",
+   "dalat-coffee",
+   "seoul-seodaemun-eunpyeong",
+   "gangneung-yangyang-dawn",
+   "jeonju-namwon-market",
+   "toyama-tram-himi"
+  ],
+  "columnId": "hx-human-fusion-platform-mantoman"
+ },
+ "routes": [
+  {
+   "id": "icn-hiroshima-ke",
+   "from": "icn",
+   "fromName": {
+    "ko": "인천(ICN)",
+    "en": "Incheon (ICN)",
+    "ja": "仁川(ICN)",
+    "zh": "仁川(ICN)"
+   },
+   "to": {
+    "ko": "히로시마 (일본)",
+    "en": "Hiroshima, Japan",
+    "ja": "広島（日本）",
+    "zh": "广岛（日本）"
+   },
+   "airline": {
+    "ko": "대한항공",
+    "en": "Korean Air",
+    "ja": "大韓航空",
+    "zh": "大韩航空"
+   },
+   "start": "2026-12-23",
+   "end": null,
+   "status": "operating",
+   "when": {
+    "ko": "2026.12.23부터 · 매일(주 7회) · A321neo 182석",
+    "en": "From 23 Dec 2026 · daily (7 weekly) · A321neo, 182 seats",
+    "ja": "2026.12.23から・毎日（週7便）・A321neo 182席",
+    "zh": "2026.12.23起 · 每日（每周7班）· A321neo 182座"
+   },
+   "note": {
+    "ko": "통합 대한항공 출범(12/17) 뒤 첫 신규 노선. 히로시마공항에서 차로 1시간 안팎에 골프장이 여럿 있고 신칸센으로 오카야마 연계.",
+    "en": "Korean Air’s first new route after the integrated carrier launched on 17 Dec. Several golf courses lie within an hour’s drive of Hiroshima Airport, with Okayama reachable by Shinkansen.",
+    "ja": "統合大韓航空の発足（12/17）後、初の新規路線。広島空港から車で1時間ほどのゴルフ場が複数あり、新幹線で岡山へも移動しやすい。",
+    "zh": "综合大韩航空（12/17）成立后的首条新航线。广岛机场车程约1小时内有数座高尔夫球场，也可乘新干线前往冈山。"
+   },
+   "src": {
+    "ko": "대한항공 뉴스룸 · 2026-12-23",
+    "en": "Korean Air Newsroom · 23 Dec 2026",
+    "ja": "大韓航空ニュースルーム・2026-12-23",
+    "zh": "大韩航空新闻室 · 2026-12-23"
+   },
+   "times": {
+    "ko": "인천 10:35 → 히로시마 12:15 / 히로시마 13:25 → 인천 15:25 (KE2183·KE2184)",
+    "en": "Incheon 10:35 → Hiroshima 12:15 / Hiroshima 13:25 → Incheon 15:25 (KE2183 · KE2184)",
+    "ja": "仁川 10:35 → 広島 12:15／広島 13:25 → 仁川 15:25（KE2183・KE2184）",
+    "zh": "仁川 10:35 → 广岛 12:15／广岛 13:25 → 仁川 15:25（KE2183·KE2184）"
+   },
+   "url": "https://news.koreanair.com/%EB%8C%80%ED%95%9C%ED%95%AD%EA%B3%B5-%EC%9D%B8%EC%B2%9C%ED%9E%88%EB%A1%9C%EC%8B%9C%EB%A7%88-%EC%8B%A0%EA%B7%9C-%EC%B7%A8%ED%95%AD-%EA%B8%B0%EB%85%90-%ED%96%89%EC%82%AC-%EC%97%B4%EC%96%B4/"
+  },
+  {
+   "id": "icn-kitakyushu-ke",
+   "from": "icn",
+   "fromName": {
+    "ko": "인천(ICN)",
+    "en": "Incheon (ICN)",
+    "ja": "仁川(ICN)",
+    "zh": "仁川(ICN)"
+   },
+   "to": {
+    "ko": "기타큐슈 (일본)",
+    "en": "Kitakyushu, Japan",
+    "ja": "北九州（日本）",
+    "zh": "北九州（日本）"
+   },
+   "airline": {
+    "ko": "대한항공",
+    "en": "Korean Air",
+    "ja": "大韓航空",
+    "zh": "大韩航空"
+   },
+   "start": "2027-02-01",
+   "end": "2027-03-27",
+   "status": "scheduled",
+   "when": {
+    "ko": "2027.02.01~03.27 · 매일 · B737-8 158석(정기성 전세기)",
+    "en": "1 Feb–27 Mar 2027 · daily · B737-8, 158 seats (scheduled charter)",
+    "ja": "2027.02.01〜03.27・毎日・B737-8 158席（定期チャーター）",
+    "zh": "2027.02.01~03.27 · 每日 · B737-8 158座（定期包机）"
+   },
+   "note": {
+    "ko": "2027년 하계 지속 운항 추진. 고쿠라성·모지코 레트로, 하카타역까지 약 1시간. 대한항공 규슈 6개 도시 연결.",
+    "en": "Korean Air aims to continue the service into summer 2027. Kokura Castle and Mojiko Retro; Hakata Station is about an hour away. The airline now links six Kyushu cities.",
+    "ja": "2027年夏季も継続運航を推進。小倉城・門司港レトロ、博多駅まで約1時間。大韓航空の九州6都市を結ぶ。",
+    "zh": "计划2027年夏季继续运营。小仓城·门司港怀旧街区，至博多站约1小时。大韩航空连接九州6座城市。"
+   },
+   "src": {
+    "ko": "대한항공 뉴스룸 · 2026-12-23",
+    "en": "Korean Air Newsroom · 23 Dec 2026",
+    "ja": "大韓航空ニュースルーム・2026-12-23",
+    "zh": "大韩航空新闻室 · 2026-12-23"
+   },
+   "times": {
+    "ko": "인천 19:00 → 기타큐슈 20:30 / 기타큐슈 21:30 → 인천 23:20 (KE2157·KE2158)",
+    "en": "Incheon 19:00 → Kitakyushu 20:30 / Kitakyushu 21:30 → Incheon 23:20 (KE2157 · KE2158)",
+    "ja": "仁川 19:00 → 北九州 20:30／北九州 21:30 → 仁川 23:20（KE2157・KE2158）",
+    "zh": "仁川 19:00 → 北九州 20:30／北九州 21:30 → 仁川 23:20（KE2157·KE2158）"
+   },
+   "url": "https://news.koreanair.com/%EB%8C%80%ED%95%9C%ED%95%AD%EA%B3%B5-%EB%82%B4%EB%85%84-2%EC%9B%94-%EC%9D%B8%EC%B2%9C%EA%B8%B0%ED%83%80%ED%81%90%EC%8A%88-%EC%A7%81%ED%95%AD%ED%8E%B8-%EC%9A%B4%ED%95%AD-%E6%97%A5-%EA%B7%9C/"
+  },
+  {
+   "id": "icn-nagoya-trinity",
+   "from": "icn",
+   "fromName": {
+    "ko": "인천(ICN)",
+    "en": "Incheon (ICN)",
+    "ja": "仁川(ICN)",
+    "zh": "仁川(ICN)"
+   },
+   "to": {
+    "ko": "나고야 (일본)",
+    "en": "Nagoya, Japan",
+    "ja": "名古屋（日本）",
+    "zh": "名古屋（日本）"
+   },
+   "airline": {
+    "ko": "트리니티항공",
+    "en": "Trinity Airways",
+    "ja": "トリニティ航空",
+    "zh": "Trinity Airways"
+   },
+   "start": "2026-12-18",
+   "end": null,
+   "status": "operating",
+   "when": {
+    "ko": "2026.12.18부터 · 매일 1회",
+    "en": "From 18 Dec 2026 · daily",
+    "ja": "2026.12.18から・毎日1便",
+    "zh": "2026.12.18起 · 每日1班"
+   },
+   "note": {
+    "ko": "주부 센트레아공항. 기후·다카야마·시라카와고로 이어지기 쉽고 첫날 탑승률 98%.",
+    "en": "Chubu Centrair Airport — a gateway to Gifu, Takayama and Shirakawa-go; 98% full on its first flight.",
+    "ja": "中部国際空港。岐阜・高山・白川郷へつながりやすく、初日搭乗率98%。",
+    "zh": "中部国际机场，便于前往岐阜·高山·白川乡，首日客座率98%。"
+   },
+   "src": {
+    "ko": "뉴스투데이 · 2026-12-19",
+    "en": "News Today · 19 Dec 2026",
+    "ja": "ニューストゥデイ・2026-12-19",
+    "zh": "News Today · 2026-12-19"
+   },
+   "times": {
+    "ko": "인천 08:00 → 나고야 09:55 / 나고야 10:55 → 인천 13:05",
+    "en": "Incheon 08:00 → Nagoya 09:55 / Nagoya 10:55 → Incheon 13:05",
+    "ja": "仁川 08:00 → 名古屋 09:55／名古屋 10:55 → 仁川 13:05",
+    "zh": "仁川 08:00 → 名古屋 09:55／名古屋 10:55 → 仁川 13:05"
+   }
+  },
+  {
+   "id": "icn-kobe-trinity",
+   "from": "icn",
+   "fromName": {
+    "ko": "인천(ICN)",
+    "en": "Incheon (ICN)",
+    "ja": "仁川(ICN)",
+    "zh": "仁川(ICN)"
+   },
+   "to": {
+    "ko": "고베 (일본)",
+    "en": "Kobe, Japan",
+    "ja": "神戸（日本）",
+    "zh": "神户（日本）"
+   },
+   "airline": {
+    "ko": "트리니티항공",
+    "en": "Trinity Airways",
+    "ja": "トリニティ航空",
+    "zh": "Trinity Airways"
+   },
+   "start": "2026-12-18",
+   "end": null,
+   "status": "operating",
+   "when": {
+    "ko": "2026.12.18부터 · 매일 1회",
+    "en": "From 18 Dec 2026 · daily",
+    "ja": "2026.12.18から・毎日1便",
+    "zh": "2026.12.18起 · 每日1班"
+   },
+   "note": {
+    "ko": "첫 편 만석. 고베 하버랜드·아리마온천, 오사카·교토로 이어지기 쉽다.",
+    "en": "Sold out on its first flight. Kobe Harborland and Arima Onsen, with easy links to Osaka and Kyoto.",
+    "ja": "初便は満席。神戸ハーバーランド・有馬温泉、大阪・京都へも移動しやすい。",
+    "zh": "首班满座。神户港乐园·有马温泉，前往大阪·京都也很方便。"
+   },
+   "src": {
+    "ko": "뉴스투데이 · 2026-12-19",
+    "en": "News Today · 19 Dec 2026",
+    "ja": "ニューストゥデイ・2026-12-19",
+    "zh": "News Today · 2026-12-19"
+   },
+   "times": {
+    "ko": "인천 14:10 → 고베 15:55 / 고베 16:55 → 인천 18:55",
+    "en": "Incheon 14:10 → Kobe 15:55 / Kobe 16:55 → Incheon 18:55",
+    "ja": "仁川 14:10 → 神戸 15:55／神戸 16:55 → 仁川 18:55",
+    "zh": "仁川 14:10 → 神户 15:55／神户 16:55 → 仁川 18:55"
+   }
+  },
+  {
+   "id": "icn-macau-trinity",
+   "from": "icn",
+   "fromName": {
+    "ko": "인천(ICN)",
+    "en": "Incheon (ICN)",
+    "ja": "仁川(ICN)",
+    "zh": "仁川(ICN)"
+   },
+   "to": {
+    "ko": "마카오",
+    "en": "Macau",
+    "ja": "マカオ",
+    "zh": "澳门"
+   },
+   "airline": {
+    "ko": "트리니티항공",
+    "en": "Trinity Airways",
+    "ja": "トリニティ航空",
+    "zh": "Trinity Airways"
+   },
+   "start": "2026-12-01",
+   "end": null,
+   "status": "operating",
+   "when": {
+    "ko": "2026.12.01부터 · 매일",
+    "en": "From 1 Dec 2026 · daily",
+    "ja": "2026.12.01から・毎日",
+    "zh": "2026.12.01起 · 每日"
+   },
+   "note": {
+    "ko": "같은 날 제주~마카오 노선도 매일 운항을 시작했다.",
+    "en": "The Jeju–Macau route also began daily service on the same day.",
+    "ja": "同じ日、済州〜マカオ線も毎日運航を開始した。",
+    "zh": "同日，济州—澳门航线也开始每日运营。"
+   },
+   "src": {
+    "ko": "연합뉴스 · 2026-12-01",
+    "en": "Yonhap News · 1 Dec 2026",
+    "ja": "聯合ニュース・2026-12-01",
+    "zh": "韩联社 · 2026-12-01"
+   },
+   "times": {
+    "ko": "인천 06:50 → 마카오 10:00 / 마카오 20:20(월·수·목·토)·21:30(화·금·일) → 인천 00:45·01:50(+1)",
+    "en": "Incheon 06:50 → Macau 10:00 / Macau 20:20 (Mon, Wed, Thu, Sat) · 21:30 (Tue, Fri, Sun) → Incheon 00:45 · 01:50 (+1)",
+    "ja": "仁川 06:50 → マカオ 10:00／マカオ 20:20（月・水・木・土）・21:30（火・金・日）→ 仁川 00:45・01:50（翌日）",
+    "zh": "仁川 06:50 → 澳门 10:00／澳门 20:20（周一·三·四·六）·21:30（周二·五·日）→ 仁川 00:45·01:50（次日）"
+   }
+  },
+  {
+   "id": "icn-sapporo-airpremia",
+   "from": "icn",
+   "fromName": {
+    "ko": "인천(ICN)",
+    "en": "Incheon (ICN)",
+    "ja": "仁川(ICN)",
+    "zh": "仁川(ICN)"
+   },
+   "to": {
+    "ko": "삿포로(신치토세) (일본)",
+    "en": "Sapporo (New Chitose), Japan",
+    "ja": "札幌（新千歳・日本）",
+    "zh": "札幌（新千岁·日本）"
+   },
+   "airline": {
+    "ko": "에어프레미아",
+    "en": "Air Premia",
+    "ja": "エアプレミア",
+    "zh": "Air Premia"
+   },
+   "start": "2026-12-02",
+   "end": null,
+   "status": "operating",
+   "when": {
+    "ko": "2026.12.02부터 · 주 4회(수·목·토·일) · B787-9",
+    "en": "From 2 Dec 2026 · 4 weekly (Wed, Thu, Sat, Sun) · B787-9",
+    "ja": "2026.12.02から・週4便（水・木・土・日）・B787-9",
+    "zh": "2026.12.02起 · 每周4班（周三·四·六·日）· B787-9"
+   },
+   "note": {
+    "ko": "첫 편 탑승률 98.5%. 나리타에 이은 두 번째 일본 노선. 오타루·비에이 여행 거점.",
+    "en": "98.5% full on its first flight. Air Premia’s second Japan route after Narita; a base for Otaru and Biei.",
+    "ja": "初便搭乗率98.5%。成田に続く2つ目の日本路線。小樽・美瑛の旅の拠点。",
+    "zh": "首班客座率98.5%，是继成田之后的第二条日本航线，便于前往小樽·美瑛。"
+   },
+   "src": {
+    "ko": "에어프레미아 보도자료 · 2026-12-02",
+    "en": "Air Premia press release · 2 Dec 2026",
+    "ja": "エアプレミア発表資料・2026-12-02",
+    "zh": "Air Premia 新闻稿 · 2026-12-02"
+   },
+   "times": {
+    "ko": "인천 09:40 → 삿포로 12:20 / 삿포로 13:45 → 인천 17:15",
+    "en": "Incheon 09:40 → Sapporo 12:20 / Sapporo 13:45 → Incheon 17:15",
+    "ja": "仁川 09:40 → 札幌 12:20／札幌 13:45 → 仁川 17:15",
+    "zh": "仁川 09:40 → 札幌 12:20／札幌 13:45 → 仁川 17:15"
+   },
+   "url": "https://company.airpremia.com/117/?bmode=view&idx=176191899"
+  },
+  {
+   "id": "icn-sendai-jejuair",
+   "from": "icn",
+   "fromName": {
+    "ko": "인천(ICN)",
+    "en": "Incheon (ICN)",
+    "ja": "仁川(ICN)",
+    "zh": "仁川(ICN)"
+   },
+   "to": {
+    "ko": "센다이 (일본)",
+    "en": "Sendai, Japan",
+    "ja": "仙台（日本）",
+    "zh": "仙台（日本）"
+   },
+   "airline": {
+    "ko": "제주항공",
+    "en": "Jeju Air",
+    "ja": "チェジュ航空",
+    "zh": "济州航空"
+   },
+   "start": "2027-01-08",
+   "end": null,
+   "status": "scheduled",
+   "when": {
+    "ko": "2027.01.08부터 · 주 3회(수·금·일) · B737-8/800",
+    "en": "From 8 Jan 2027 · 3 weekly (Wed, Fri, Sun) · B737-8/800",
+    "ja": "2027.01.08から・週3便（水・金・日）・B737-8/800",
+    "zh": "2027.01.08起 · 每周3班（周三·五·日）· B737-8/800"
+   },
+   "note": {
+    "ko": "도호쿠 지방 첫 정기 취항으로 제주항공이 일본 8개 지방 전역을 연결. 마쓰시마·아키우 온천.",
+    "en": "The first scheduled service to Tohoku, completing Jeju Air’s network across all eight Japanese regions. Matsushima and Akiu Onsen.",
+    "ja": "東北地方へ初の定期就航で、チェジュ航空は日本の8地方すべてを結ぶ。松島・秋保温泉。",
+    "zh": "首次开通东北地区定期航线，济州航空由此连通日本八大地区。松岛·秋保温泉。"
+   },
+   "src": {
+    "ko": "제주항공·센다이공항 발표 · 2026-10-23",
+    "en": "Jeju Air & Sendai Airport · 23 Oct 2026",
+    "ja": "チェジュ航空・仙台空港発表・2026-10-23",
+    "zh": "济州航空·仙台机场发布 · 2026-10-23"
+   },
+   "times": {
+    "ko": "인천 08:35 → 센다이 10:30 / 센다이 11:30 → 인천 14:40 (7C1631·7C1632)",
+    "en": "Incheon 08:35 → Sendai 10:30 / Sendai 11:30 → Incheon 14:40 (7C1631 · 7C1632)",
+    "ja": "仁川 08:35 → 仙台 10:30／仙台 11:30 → 仁川 14:40（7C1631・7C1632）",
+    "zh": "仁川 08:35 → 仙台 10:30／仙台 11:30 → 仁川 14:40（7C1631·7C1632）"
+   },
+   "url": "https://www.sendai-airport.co.jp/assets/20261023_PressRelease_JJA.pdf"
+  },
+  {
+   "id": "icn-clark-ke",
+   "from": "icn",
+   "fromName": {
+    "ko": "인천(ICN)",
+    "en": "Incheon (ICN)",
+    "ja": "仁川(ICN)",
+    "zh": "仁川(ICN)"
+   },
+   "to": {
+    "ko": "클라크 (필리핀)",
+    "en": "Clark, Philippines",
+    "ja": "クラーク（フィリピン）",
+    "zh": "克拉克（菲律宾）"
+   },
+   "airline": {
+    "ko": "대한항공",
+    "en": "Korean Air",
+    "ja": "大韓航空",
+    "zh": "大韩航空"
+   },
+   "start": "2026-12-18",
+   "end": null,
+   "status": "operating",
+   "when": {
+    "ko": "2026.12.18부터 · 매일 · A321neo",
+    "en": "From 18 Dec 2026 · daily · A321neo",
+    "ja": "2026.12.18から・毎日・A321neo",
+    "zh": "2026.12.18起 · 每日 · A321neo"
+   },
+   "note": {
+    "ko": "마닐라 수도권과 중부·북부 루손의 관문. 보라카이·엘니도·코론 연결.",
+    "en": "Gateway to Metro Manila and central and northern Luzon, with connections to Boracay, El Nido and Coron.",
+    "ja": "マニラ首都圏とルソン中部・北部の玄関口。ボラカイ・エルニド・コロンへ接続。",
+    "zh": "马尼拉首都圈与吕宋中部·北部的门户，可衔接长滩岛·爱妮岛·科隆。"
+   },
+   "src": {
+    "ko": "뉴스투데이 · 2026-12-19",
+    "en": "News Today · 19 Dec 2026",
+    "ja": "ニューストゥデイ・2026-12-19",
+    "zh": "News Today · 2026-12-19"
+   },
+   "times": {
+    "ko": "인천 22:05 → 클라크 01:00(+1) / 클라크 02:05 → 인천 07:05 (KE605·KE606)",
+    "en": "Incheon 22:05 → Clark 01:00 (+1) / Clark 02:05 → Incheon 07:05 (KE605 · KE606)",
+    "ja": "仁川 22:05 → クラーク 01:00（翌日）／クラーク 02:05 → 仁川 07:05（KE605・KE606）",
+    "zh": "仁川 22:05 → 克拉克 01:00（次日）／克拉克 02:05 → 仁川 07:05（KE605·KE606）"
+   }
+  },
+  {
+   "id": "icn-danang-sunphuquoc",
+   "from": "icn",
+   "fromName": {
+    "ko": "인천(ICN)",
+    "en": "Incheon (ICN)",
+    "ja": "仁川(ICN)",
+    "zh": "仁川(ICN)"
+   },
+   "to": {
+    "ko": "다낭 (베트남)",
+    "en": "Da Nang, Vietnam",
+    "ja": "ダナン（ベトナム）",
+    "zh": "岘港（越南）"
+   },
+   "airline": {
+    "ko": "썬푸꾸옥항공",
+    "en": "Sun PhuQuoc Airways",
+    "ja": "サンフーコック航空",
+    "zh": "Sun PhuQuoc Airways"
+   },
+   "start": "2027-01-16",
+   "end": null,
+   "status": "scheduled",
+   "when": {
+    "ko": "2027.01.16 인천발 첫 편(다낭발 01.15) · 매일 · A320·A321",
+    "en": "First Incheon flight 16 Jan 2027 (first from Da Nang 15 Jan) · daily · A320/A321",
+    "ja": "2027.01.16 仁川発初便（ダナン発は01.15）・毎日・A320・A321",
+    "zh": "2027.01.16 仁川首航（岘港出发01.15）· 每日 · A320·A321"
+   },
+   "note": {
+    "ko": "오전 10시대 다낭 도착으로 첫날부터 일정 가능. 서울은 썬푸꾸옥항공의 베트남 4대 거점 모두와 직항으로 연결된다.",
+    "en": "Arriving mid-morning lets you start on day one. Seoul becomes the first foreign city linked directly to all four of the airline’s Vietnamese bases.",
+    "ja": "午前10時台にダナン着で初日から日程を組める。ソウルは同社のベトナム4拠点すべてと直行で結ばれる最初の海外都市になる。",
+    "zh": "上午10时许抵达岘港，第一天即可安排行程。首尔成为该航司与越南四大据点全部直航的首个海外城市。"
+   },
+   "src": {
+    "ko": "썬푸꾸옥항공 공식 발표 · 2026-12-01",
+    "en": "Sun PhuQuoc Airways official · 1 Dec 2026",
+    "ja": "サンフーコック航空公式発表・2026-12-01",
+    "zh": "Sun PhuQuoc Airways 官方发布 · 2026-12-01"
+   },
+   "times": {
+    "ko": "인천 07:00 → 다낭 10:10 / 다낭 23:15 → 인천 05:30(+1) (9G421·9G420)",
+    "en": "Incheon 07:00 → Da Nang 10:10 / Da Nang 23:15 → Incheon 05:30 (+1) (9G421 · 9G420)",
+    "ja": "仁川 07:00 → ダナン 10:10／ダナン 23:15 → 仁川 05:30（翌日）（9G421・9G420）",
+    "zh": "仁川 07:00 → 岘港 10:10／岘港 23:15 → 仁川 05:30（次日）（9G421·9G420）"
+   },
+   "url": "https://www.sunphuquocairways.com/kr/ko/explore/offers/seoul-da-nang-flights-20-percent-off"
+  },
+  {
+   "id": "icn-la-parata",
+   "from": "icn",
+   "fromName": {
+    "ko": "인천(ICN)",
+    "en": "Incheon (ICN)",
+    "ja": "仁川(ICN)",
+    "zh": "仁川(ICN)"
+   },
+   "to": {
+    "ko": "로스앤젤레스(LAX) (미국)",
+    "en": "Los Angeles (LAX), USA",
+    "ja": "ロサンゼルス（LAX・米国）",
+    "zh": "洛杉矶（LAX·美国）"
+   },
+   "airline": {
+    "ko": "파라타항공",
+    "en": "Parata Air",
+    "ja": "パラタ航空",
+    "zh": "Parata Air"
+   },
+   "start": "2027-05-01",
+   "end": "2027-10-30",
+   "status": "scheduled",
+   "when": {
+    "ko": "2027.05.01~10.30 · 매일 · A330-200 260석",
+    "en": "1 May–30 Oct 2027 · daily · A330-200, 260 seats",
+    "ja": "2027.05.01〜10.30・毎日・A330-200 260席",
+    "zh": "2027.05.01~10.30 · 每日 · A330-200 260座"
+   },
+   "note": {
+    "ko": "파라타항공 첫 미주·장거리 노선. LA 터미널 B, 탑승수속은 출발 3시간 전부터 1시간 전까지.",
+    "en": "Parata Air’s first Americas and long-haul route. LA Terminal B; check-in opens 3 hours before departure and closes 1 hour before.",
+    "ja": "パラタ航空初の米州・長距離路線。LAターミナルB、搭乗手続きは出発3時間前から1時間前まで。",
+    "zh": "Parata Air 首条美洲·长途航线。洛杉矶B航站楼，值机时间为起飞前3小时至1小时。"
+   },
+   "src": {
+    "ko": "파라타항공 공식 공지 · 2026-11-21",
+    "en": "Parata Air official notice · 21 Nov 2026",
+    "ja": "パラタ航空公式案内・2026-11-21",
+    "zh": "Parata Air 官方公告 · 2026-11-21"
+   },
+   "times": {
+    "ko": "인천 12:00 → LA 07:20 / LA 09:50 → 인천 15:20(+1) (WE301·WE302)",
+    "en": "Incheon 12:00 → LA 07:20 / LA 09:50 → Incheon 15:20 (+1) (WE301 · WE302)",
+    "ja": "仁川 12:00 → LA 07:20／LA 09:50 → 仁川 15:20（翌日）（WE301・WE302）",
+    "zh": "仁川 12:00 → 洛杉矶 07:20／洛杉矶 09:50 → 仁川 15:20（次日）（WE301·WE302）"
+   },
+   "url": "https://m.parataair.com/ko/contents/news/151"
+  },
+  {
+   "id": "icn-newark-ke",
+   "from": "icn",
+   "fromName": {
+    "ko": "인천(ICN)",
+    "en": "Incheon (ICN)",
+    "ja": "仁川(ICN)",
+    "zh": "仁川(ICN)"
+   },
+   "to": {
+    "ko": "뉴어크(EWR) (미국)",
+    "en": "Newark (EWR), USA",
+    "ja": "ニューアーク（EWR・米国）",
+    "zh": "纽瓦克（EWR·美国）"
+   },
+   "airline": {
+    "ko": "대한항공",
+    "en": "Korean Air",
+    "ja": "大韓航空",
+    "zh": "大韩航空"
+   },
+   "start": "2027-05-22",
+   "end": null,
+   "status": "scheduled",
+   "when": {
+    "ko": "2027.05.22부터 · 매일 · B777-300ER",
+    "en": "From 22 May 2027 · daily · B777-300ER",
+    "ja": "2027.05.22から・毎日・B777-300ER",
+    "zh": "2027.05.22起 · 每日 · B777-300ER"
+   },
+   "note": {
+    "ko": "2001년 이후 26년 만의 재취항. 뉴욕 JFK 노선은 유지하고 뉴어크를 추가한다.",
+    "en": "Korean Air returns after 26 years, keeping JFK and adding Newark for the New York area.",
+    "ja": "2001年以来26年ぶりの再就航。ニューヨークJFK線は維持し、ニューアークを追加する。",
+    "zh": "自2001年以来时隔26年复航，保留纽约JFK航线并新增纽瓦克。"
+   },
+   "src": {
+    "ko": "대한항공 발표 · 2026-11-12",
+    "en": "Korean Air announcement · 12 Nov 2026",
+    "ja": "大韓航空発表・2026-11-12",
+    "zh": "大韩航空发布 · 2026-11-12"
+   },
+   "times": {
+    "ko": "인천 22:00 → 뉴어크 23:00 / 뉴어크 01:00 → 인천 05:15(+1) (KE097·KE098)",
+    "en": "Incheon 22:00 → Newark 23:00 / Newark 01:00 → Incheon 05:15 (+1) (KE097 · KE098)",
+    "ja": "仁川 22:00 → ニューアーク 23:00／ニューアーク 01:00 → 仁川 05:15（翌日）（KE097・KE098）",
+    "zh": "仁川 22:00 → 纽瓦克 23:00／纽瓦克 01:00 → 仁川 05:15（次日）（KE097·KE098）"
+   }
+  },
+  {
+   "id": "icn-haikou-hainan",
+   "from": "icn",
+   "fromName": {
+    "ko": "인천(ICN)",
+    "en": "Incheon (ICN)",
+    "ja": "仁川(ICN)",
+    "zh": "仁川(ICN)"
+   },
+   "to": {
+    "ko": "하이커우(메이란) (중국)",
+    "en": "Haikou (Meilan), China",
+    "ja": "海口（美蘭・中国）",
+    "zh": "海口（美兰·中国）"
+   },
+   "airline": {
+    "ko": "해남항공",
+    "en": "Hainan Airlines",
+    "ja": "海南航空",
+    "zh": "海南航空"
+   },
+   "start": "2026-10-25",
+   "end": "2027-03-27",
+   "status": "operating",
+   "when": {
+    "ko": "동계 2026.10.25~2027.03.27 · 주 4회(월·수·금·토)",
+    "en": "Winter 25 Oct 2026–27 Mar 2027 · 4 weekly (Mon, Wed, Fri, Sat)",
+    "ja": "冬期 2026.10.25〜2027.03.27・週4便（月・水・金・土）",
+    "zh": "冬季 2026.10.25~2027.03.27 · 每周4班（周一·三·五·六）"
+   },
+   "note": {
+    "ko": "멤버스투어 해남항공 대리점 노선. 2027년 3월 출발 해구 에어텔(MTA-OB-HAK23E)이 이 직항편을 이용한다.",
+    "en": "A route of MEMBERS Tour’s Hainan Airlines agency. The March 2027 Haikou airtel (MTA-OB-HAK23E) uses these direct flights.",
+    "ja": "メンバースツアーの海南航空代理店路線。2027年3月出発の海口エアテル（MTA-OB-HAK23E）がこの直行便を利用する。",
+    "zh": "MEMBERS Tour 海南航空代理航线。2027年3月出发的海口机酒套餐（MTA-OB-HAK23E）使用该直航航班。"
+   },
+   "src": {
+    "ko": "멤버스투어 대리점 운항 정보 · 2026-11-27",
+    "en": "MEMBERS Tour agency schedule · 27 Nov 2026",
+    "ja": "メンバースツアー代理店運航情報・2026-11-27",
+    "zh": "MEMBERS Tour 代理航线信息 · 2026-11-27"
+   },
+   "times": {
+    "ko": "인천 21:20 → 하이커우 01:00(+1) / 하이커우 15:15 → 인천 20:15 (HU450·HU449)",
+    "en": "Incheon 21:20 → Haikou 01:00 (+1) / Haikou 15:15 → Incheon 20:15 (HU450 · HU449)",
+    "ja": "仁川 21:20 → 海口 01:00（翌日）／海口 15:15 → 仁川 20:15（HU450・HU449）",
+    "zh": "仁川 21:20 → 海口 01:00（次日）／海口 15:15 → 仁川 20:15（HU450·HU449）"
+   }
+  },
+  {
+   "id": "icn-haikou-trinity",
+   "from": "icn",
+   "fromName": {
+    "ko": "인천(ICN)",
+    "en": "Incheon (ICN)",
+    "ja": "仁川(ICN)",
+    "zh": "仁川(ICN)"
+   },
+   "to": {
+    "ko": "하이커우(메이란) (중국)",
+    "en": "Haikou (Meilan), China",
+    "ja": "海口（美蘭・中国）",
+    "zh": "海口（美兰·中国）"
+   },
+   "airline": {
+    "ko": "트리니티항공",
+    "en": "Trinity Airways",
+    "ja": "トリニティ航空",
+    "zh": "Trinity Airways"
+   },
+   "start": "2026-12-24",
+   "end": "2027-03-04",
+   "status": "operating",
+   "when": {
+    "ko": "2026.12.24~2027.03.04 · 주 2회(목·일 인천발) · B737 MAX 8 · 01.30~02.13 운휴",
+    "en": "24 Dec 2026–4 Mar 2027 · 2 weekly (from Incheon Thu, Sun) · B737 MAX 8 · no service 30 Jan–13 Feb",
+    "ja": "2026.12.24〜2027.03.04・週2便（仁川発 木・日）・B737 MAX 8・01.30〜02.13 運休",
+    "zh": "2026.12.24~2027.03.04 · 每周2班（仁川出发 周四·日）· B737 MAX 8 · 01.30~02.13 停飞"
+   },
+   "note": {
+    "ko": "트리니티항공 하이커우 노선. 설 연휴 기간(1/30~2/13)에는 운항하지 않는다.",
+    "en": "Trinity Airways’ Haikou service — no flights during the Lunar New Year period (30 Jan–13 Feb).",
+    "ja": "トリニティ航空の海口線。旧正月期間（1/30〜2/13）は運航しない。",
+    "zh": "Trinity Airways 海口航线，春节假期（1/30~2/13）停飞。"
+   },
+   "src": {
+    "ko": "AeroRoutes 운항 스케줄 · 2026-12-22",
+    "en": "AeroRoutes schedule · 22 Dec 2026",
+    "ja": "AeroRoutes運航スケジュール・2026-12-22",
+    "zh": "AeroRoutes 班期 · 2026-12-22"
+   },
+   "times": {
+    "ko": "인천 22:05 → 하이커우 02:00(+1) / 하이커우 02:50 → 인천 07:40 (TW623·TW624)",
+    "en": "Incheon 22:05 → Haikou 02:00 (+1) / Haikou 02:50 → Incheon 07:40 (TW623 · TW624)",
+    "ja": "仁川 22:05 → 海口 02:00（翌日）／海口 02:50 → 仁川 07:40（TW623・TW624）",
+    "zh": "仁川 22:05 → 海口 02:00（次日）／海口 02:50 → 仁川 07:40（TW623·TW624）"
+   }
+  },
+  {
+   "id": "icn-shenzhen-parata",
+   "from": "icn",
+   "fromName": {
+    "ko": "인천(ICN)",
+    "en": "Incheon (ICN)",
+    "ja": "仁川(ICN)",
+    "zh": "仁川(ICN)"
+   },
+   "to": {
+    "ko": "선전(바오안) (중국)",
+    "en": "Shenzhen (Bao’an), China",
+    "ja": "深圳（宝安・中国）",
+    "zh": "深圳（宝安·中国）"
+   },
+   "airline": {
+    "ko": "파라타항공",
+    "en": "Parata Air",
+    "ja": "パラタ航空",
+    "zh": "Parata Air"
+   },
+   "start": "2026-11-09",
+   "end": null,
+   "status": "operating",
+   "when": {
+    "ko": "2026.11.09부터 · 주 4회(월·화·목·금) · A330-200 260석(비즈니스 18석)",
+    "en": "From 9 Nov 2026 · 4 weekly (Mon, Tue, Thu, Fri) · A330-200, 260 seats (18 business)",
+    "ja": "2026.11.09から・週4便（月・火・木・金）・A330-200 260席（ビジネス18席）",
+    "zh": "2026.11.09起 · 每周4班（周一·二·四·五）· A330-200 260座（商务舱18座）"
+   },
+   "note": {
+    "ko": "파라타항공 첫 중국 노선. IT·AI·전기차 산업도시 선전, 장거리 환승 네트워크의 축.",
+    "en": "Parata Air’s first China route — Shenzhen, an IT, AI and EV hub, as a pillar of its long-haul transfer network.",
+    "ja": "パラタ航空初の中国路線。IT・AI・EVの産業都市・深圳、長距離乗り継ぎ網の軸。",
+    "zh": "Parata Air 首条中国航线。IT·AI·电动车产业城市深圳，是其长途中转网络的重要支点。"
+   },
+   "src": {
+    "ko": "파라타항공 보도자료 · 2026-11-10",
+    "en": "Parata Air press release · 10 Nov 2026",
+    "ja": "パラタ航空発表資料・2026-11-10",
+    "zh": "Parata Air 新闻稿 · 2026-11-10"
+   },
+   "times": {
+    "ko": "인천 23:10 → 선전 02:00(+1) / 선전 03:30 → 인천 (오전 도착)",
+    "en": "Incheon 23:10 → Shenzhen 02:00 (+1) / Shenzhen 03:30 → Incheon (morning arrival)",
+    "ja": "仁川 23:10 → 深圳 02:00（翌日）／深圳 03:30 → 仁川（午前着）",
+    "zh": "仁川 23:10 → 深圳 02:00（次日）／深圳 03:30 → 仁川（上午抵达）"
+   },
+   "url": "https://www.parataair.com/ko/contents/press-release/178"
+  },
+  {
+   "id": "icn-wuyishan-shandong",
+   "from": "icn",
+   "fromName": {
+    "ko": "인천(ICN)",
+    "en": "Incheon (ICN)",
+    "ja": "仁川(ICN)",
+    "zh": "仁川(ICN)"
+   },
+   "to": {
+    "ko": "무이산 (중국)",
+    "en": "Wuyishan, China",
+    "ja": "武夷山（中国）",
+    "zh": "武夷山（中国）"
+   },
+   "airline": {
+    "ko": "산동항공(전세기)",
+    "en": "Shandong Airlines (charter)",
+    "ja": "山東航空（チャーター）",
+    "zh": "山东航空（包机）"
+   },
+   "start": null,
+   "end": null,
+   "status": "charter",
+   "when": {
+    "ko": "전세기 · 출발일 한정 (상품 문의)",
+    "en": "Charter · limited departure dates (inquire about the package)",
+    "ja": "チャーター・出発日限定（商品問い合わせ）",
+    "zh": "包机 · 限定出发日（套餐咨询）"
+   },
+   "note": {
+    "ko": "멤버스투어 ‘무이산 직항·상요·영산 3박 4일’(MTA-OB-WYS4) 전세기. 출발일은 상품 상세와 상담으로 확인.",
+    "en": "The charter behind MEMBERS Tour’s 4-day Wuyishan, Shangrao and Lingshan package (MTA-OB-WYS4). Departure dates are confirmed in the package details or by inquiry.",
+    "ja": "メンバースツアー「武夷山直行・上饒・霊山3泊4日」（MTA-OB-WYS4）のチャーター。出発日は商品詳細・相談で確認。",
+    "zh": "MEMBERS Tour“武夷山直航·上饶·灵山4天3晚”（MTA-OB-WYS4）包机，出发日期请查看套餐详情或咨询确认。"
+   },
+   "src": {
+    "ko": "멤버스투어 상품 운항 정보 · 2026-12-24",
+    "en": "MEMBERS Tour package schedule · 24 Dec 2026",
+    "ja": "メンバースツアー商品運航情報・2026-12-24",
+    "zh": "MEMBERS Tour 套餐航班信息 · 2026-12-24"
+   },
+   "times": {
+    "ko": "인천 12:25 → 무이산(약 1시간 50분) / 무이산 15:15 → 인천 19:05 (SC7686·SC7685)",
+    "en": "Incheon 12:25 → Wuyishan (about 1 h 50 min) / Wuyishan 15:15 → Incheon 19:05 (SC7686 · SC7685)",
+    "ja": "仁川 12:25 → 武夷山（約1時間50分）／武夷山 15:15 → 仁川 19:05（SC7686・SC7685）",
+    "zh": "仁川 12:25 → 武夷山（约1小时50分）／武夷山 15:15 → 仁川 19:05（SC7686·SC7685）"
+   }
+  },
+  {
+   "id": "icn-guiyang-9h",
+   "from": "icn",
+   "fromName": {
+    "ko": "인천(ICN)",
+    "en": "Incheon (ICN)",
+    "ja": "仁川(ICN)",
+    "zh": "仁川(ICN)"
+   },
+   "to": {
+    "ko": "구이양(룽둥바오) (중국)",
+    "en": "Guiyang (Longdongbao), China",
+    "ja": "貴陽（龍洞堡・中国）",
+    "zh": "贵阳（龙洞堡·中国）"
+   },
+   "airline": {
+    "ko": "9H 항공(전세기)",
+    "en": "9H airline (charter)",
+    "ja": "9H航空（チャーター）",
+    "zh": "9H航空（包机）"
+   },
+   "start": null,
+   "end": null,
+   "status": "charter",
+   "when": {
+    "ko": "전세기 · 출발일 한정 (상품 문의)",
+    "en": "Charter · limited departure dates (inquire about the package)",
+    "ja": "チャーター・出発日限定（商品問い合わせ）",
+    "zh": "包机 · 限定出发日（套餐咨询）"
+   },
+   "note": {
+    "ko": "멤버스투어 구이저우 상품(4박 5일 MTA-OB-GZ5D·3박 4일 MTA-OB-GZ4D) 전세기. 인천 제1터미널 출발.",
+    "en": "The charter for MEMBERS Tour’s Guizhou packages (5 days MTA-OB-GZ5D, 4 days MTA-OB-GZ4D), departing Incheon Terminal 1.",
+    "ja": "メンバースツアーの貴州商品（5日間 MTA-OB-GZ5D・4日間 MTA-OB-GZ4D）のチャーター。仁川第1ターミナル発。",
+    "zh": "MEMBERS Tour 贵州套餐（5天 MTA-OB-GZ5D·4天 MTA-OB-GZ4D）包机，仁川第1航站楼出发。"
+   },
+   "src": {
+    "ko": "멤버스투어 상품 운항 정보 · 2026-12-24",
+    "en": "MEMBERS Tour package schedule · 24 Dec 2026",
+    "ja": "メンバースツアー商品運航情報・2026-12-24",
+    "zh": "MEMBERS Tour 套餐航班信息 · 2026-12-24"
+   },
+   "times": {
+    "ko": "인천 22:15 → 구이양 01:40(+1) / 구이양 16:40 → 인천 21:15 (9H8382·9H8381)",
+    "en": "Incheon 22:15 → Guiyang 01:40 (+1) / Guiyang 16:40 → Incheon 21:15 (9H8382 · 9H8381)",
+    "ja": "仁川 22:15 → 貴陽 01:40（翌日）／貴陽 16:40 → 仁川 21:15（9H8382・9H8381）",
+    "zh": "仁川 22:15 → 贵阳 01:40（次日）／贵阳 16:40 → 仁川 21:15（9H8382·9H8381）"
+   }
+  },
+  {
+   "id": "pus-haneda-trinity",
+   "from": "pus",
+   "fromName": {
+    "ko": "김해/부산(PUS)",
+    "en": "Gimhae/Busan (PUS)",
+    "ja": "金海・釜山(PUS)",
+    "zh": "金海/釜山(PUS)"
+   },
+   "to": {
+    "ko": "도쿄 하네다 (일본)",
+    "en": "Tokyo Haneda, Japan",
+    "ja": "東京羽田（日本）",
+    "zh": "东京羽田（日本）"
+   },
+   "airline": {
+    "ko": "트리니티항공",
+    "en": "Trinity Airways",
+    "ja": "トリニティ航空",
+    "zh": "Trinity Airways"
+   },
+   "start": "2026-12-18",
+   "end": "2027-03-27",
+   "status": "operating",
+   "when": {
+    "ko": "2026.12.18~2027.03.27 · 매일 1회(야간 부정기편)",
+    "en": "18 Dec 2026–27 Mar 2027 · daily (night-time scheduled charter)",
+    "ja": "2026.12.18〜2027.03.27・毎日1便（夜間チャーター）",
+    "zh": "2026.12.18~2027.03.27 · 每日1班（夜间定期包机）"
+   },
+   "note": {
+    "ko": "첫 사흘 탑승률 평균 96%. 하네다는 게이큐선·도쿄모노레일로 도쿄 도심과 바로 연결.",
+    "en": "A 96% average load over the first three days. Haneda links straight to central Tokyo by Keikyu Line and Tokyo Monorail.",
+    "ja": "最初の3日間の搭乗率は平均96%。羽田は京急線・東京モノレールで都心と直結。",
+    "zh": "前三天平均客座率96%。羽田经京急线·东京单轨电车直通东京市中心。"
+   },
+   "src": {
+    "ko": "매일경제 · 2026-12-21",
+    "en": "Maeil Business Newspaper · 21 Dec 2026",
+    "ja": "毎日経済・2026-12-21",
+    "zh": "每日经济 · 2026-12-21"
+   },
+   "times": {
+    "ko": "김해 22:10 → 하네다 00:30(+1) / 하네다 05:00 → 김해 07:30 (TW273·TW274)",
+    "en": "Gimhae 22:10 → Haneda 00:30 (+1) / Haneda 05:00 → Gimhae 07:30 (TW273 · TW274)",
+    "ja": "金海 22:10 → 羽田 00:30（翌日）／羽田 05:00 → 金海 07:30（TW273・TW274）",
+    "zh": "金海 22:10 → 羽田 00:30（次日）／羽田 05:00 → 金海 07:30（TW273·TW274）"
+   }
+  },
+  {
+   "id": "pus-manila-jejuair",
+   "from": "pus",
+   "fromName": {
+    "ko": "김해/부산(PUS)",
+    "en": "Gimhae/Busan (PUS)",
+    "ja": "金海・釜山(PUS)",
+    "zh": "金海/釜山(PUS)"
+   },
+   "to": {
+    "ko": "마닐라 (필리핀)",
+    "en": "Manila, Philippines",
+    "ja": "マニラ（フィリピン）",
+    "zh": "马尼拉（菲律宾）"
+   },
+   "airline": {
+    "ko": "제주항공",
+    "en": "Jeju Air",
+    "ja": "チェジュ航空",
+    "zh": "济州航空"
+   },
+   "start": "2026-12-17",
+   "end": null,
+   "status": "operating",
+   "when": {
+    "ko": "2026.12.17부터 · 주 5회(월·화·목·금·토)",
+    "en": "From 17 Dec 2026 · 5 weekly (Mon, Tue, Thu, Fri, Sat)",
+    "ja": "2026.12.17から・週5便（月・火・木・金・土）",
+    "zh": "2026.12.17起 · 每周5班（周一·二·四·五·六）"
+   },
+   "note": {
+    "ko": "첫 편 탑승률 98%(185명). 제주항공 동계 부산발 국제선 정기편이 15개로 늘었다.",
+    "en": "98% full on its first flight (185 passengers). Jeju Air’s winter scheduled network from Busan now totals 15 routes.",
+    "ja": "初便搭乗率98%（185名）。チェジュ航空の冬期・釜山発国際線定期便は15路線に増えた。",
+    "zh": "首班客座率98%（185人）。济州航空冬季釜山出发国际定期航线增至15条。"
+   },
+   "src": {
+    "ko": "매일경제 · 2026-12-21",
+    "en": "Maeil Business Newspaper · 21 Dec 2026",
+    "ja": "毎日経済・2026-12-21",
+    "zh": "每日经济 · 2026-12-21"
+   }
+  },
+  {
+   "id": "pus-guangzhou-airbusan",
+   "from": "pus",
+   "fromName": {
+    "ko": "김해/부산(PUS)",
+    "en": "Gimhae/Busan (PUS)",
+    "ja": "金海・釜山(PUS)",
+    "zh": "金海/釜山(PUS)"
+   },
+   "to": {
+    "ko": "광저우 (중국)",
+    "en": "Guangzhou, China",
+    "ja": "広州（中国）",
+    "zh": "广州（中国）"
+   },
+   "airline": {
+    "ko": "에어부산",
+    "en": "Air Busan",
+    "ja": "エアプサン",
+    "zh": "釜山航空"
+   },
+   "start": "2026-12-02",
+   "end": null,
+   "status": "operating",
+   "when": {
+    "ko": "2026.12.02부터 · 주 4회 정기편",
+    "en": "From 2 Dec 2026 · 4 weekly scheduled",
+    "ja": "2026.12.02から・週4便定期",
+    "zh": "2026.12.02起 · 每周4班定期"
+   },
+   "note": {
+    "ko": "9~10월 부정기편으로 수요를 확인한 뒤 정기편으로 전환. 부산~광저우 정기 직항은 약 6년 만에 재개.",
+    "en": "After testing demand with charter flights in September–October, the route became scheduled — Busan–Guangzhou direct service returns after about six years.",
+    "ja": "9〜10月のチャーター便で需要を確認したうえで定期便に移行。釜山〜広州の定期直行便は約6年ぶりの再開。",
+    "zh": "9~10月以包机检验需求后转为定期航班。釜山—广州定期直航约6年后恢复。"
+   },
+   "src": {
+    "ko": "글로벌이코노믹 · 2026-12-23",
+    "en": "Global Economic · 23 Dec 2026",
+    "ja": "グローバルエコノミック・2026-12-23",
+    "zh": "Global Economic · 2026-12-23"
+   }
+  },
+  {
+   "id": "pus-hangzhou-istar",
+   "from": "pus",
+   "fromName": {
+    "ko": "김해/부산(PUS)",
+    "en": "Gimhae/Busan (PUS)",
+    "ja": "金海・釜山(PUS)",
+    "zh": "金海/釜山(PUS)"
+   },
+   "to": {
+    "ko": "항저우 (중국)",
+    "en": "Hangzhou, China",
+    "ja": "杭州（中国）",
+    "zh": "杭州（中国）"
+   },
+   "airline": {
+    "ko": "이스타항공",
+    "en": "Eastar Jet",
+    "ja": "イースター航空",
+    "zh": "易斯达航空"
+   },
+   "start": "2026-12-02",
+   "end": null,
+   "status": "operating",
+   "when": {
+    "ko": "2026.12.02부터 · 주 4회",
+    "en": "From 2 Dec 2026 · 4 weekly",
+    "ja": "2026.12.02から・週4便",
+    "zh": "2026.12.02起 · 每周4班"
+   },
+   "note": {
+    "ko": "이스타항공이 이 노선 취항으로 중화권 노선을 21개로 넓혔다.",
+    "en": "With this route Eastar Jet’s Greater China network grew to 21 routes.",
+    "ja": "イースター航空はこの路線の就航で中華圏路線を21路線に広げた。",
+    "zh": "易斯达航空借该航线将大中华区航线扩至21条。"
+   },
+   "src": {
+    "ko": "글로벌이코노믹 · 2026-12-23",
+    "en": "Global Economic · 23 Dec 2026",
+    "ja": "グローバルエコノミック・2026-12-23",
+    "zh": "Global Economic · 2026-12-23"
+   }
+  },
+  {
+   "id": "pus-phuquoc-sunphuquoc",
+   "from": "pus",
+   "fromName": {
+    "ko": "김해/부산(PUS)",
+    "en": "Gimhae/Busan (PUS)",
+    "ja": "金海・釜山(PUS)",
+    "zh": "金海/釜山(PUS)"
+   },
+   "to": {
+    "ko": "푸꾸옥 (베트남)",
+    "en": "Phu Quoc, Vietnam",
+    "ja": "フーコック（ベトナム）",
+    "zh": "富国岛（越南）"
+   },
+   "airline": {
+    "ko": "썬푸꾸옥항공",
+    "en": "Sun PhuQuoc Airways",
+    "ja": "サンフーコック航空",
+    "zh": "Sun PhuQuoc Airways"
+   },
+   "start": "2027-03-29",
+   "end": null,
+   "status": "scheduled",
+   "when": {
+    "ko": "2027.03.29 부산발 첫 편(푸꾸옥발 03.28) · 매일 · A320neo",
+    "en": "First Busan flight 29 Mar 2027 (first from Phu Quoc 28 Mar) · daily · A320neo",
+    "ja": "2027.03.29 釜山発初便（フーコック発 03.28）・毎日・A320neo",
+    "zh": "2027.03.29 釜山首航（富国岛出发 03.28）· 每日 · A320neo"
+   },
+   "note": {
+    "ko": "썬푸꾸옥항공의 한국 두 번째 직항 거점 부산. 인천~다낭에 이어 영남권 노선 확대.",
+    "en": "Busan becomes Sun PhuQuoc Airways’ second direct Korean gateway, extending its Yeongnam network after Incheon–Da Nang.",
+    "ja": "サンフーコック航空の韓国2つ目の直行拠点・釜山。仁川〜ダナンに続く嶺南圏の拡大。",
+    "zh": "釜山成为 Sun PhuQuoc Airways 在韩国的第二个直航门户，继仁川—岘港之后扩大岭南地区航线。"
+   },
+   "src": {
+    "ko": "썬푸꾸옥항공 발표 · 2026-12-22",
+    "en": "Sun PhuQuoc Airways announcement · 22 Dec 2026",
+    "ja": "サンフーコック航空発表・2026-12-22",
+    "zh": "Sun PhuQuoc Airways 发布 · 2026-12-22"
+   },
+   "times": {
+    "ko": "부산 08:05 → 푸꾸옥 11:30 / 푸꾸옥 23:50 → 부산 07:05(+1) (9G441·9G440)",
+    "en": "Busan 08:05 → Phu Quoc 11:30 / Phu Quoc 23:50 → Busan 07:05 (+1) (9G441 · 9G440)",
+    "ja": "釜山 08:05 → フーコック 11:30／フーコック 23:50 → 釜山 07:05（翌日）（9G441・9G440）",
+    "zh": "釜山 08:05 → 富国岛 11:30／富国岛 23:50 → 釜山 07:05（次日）（9G441·9G440）"
+   }
+  },
+  {
+   "id": "pus-chengdu-airbusan",
+   "from": "pus",
+   "fromName": {
+    "ko": "김해/부산(PUS)",
+    "en": "Gimhae/Busan (PUS)",
+    "ja": "金海・釜山(PUS)",
+    "zh": "金海/釜山(PUS)"
+   },
+   "to": {
+    "ko": "청두 (중국)",
+    "en": "Chengdu, China",
+    "ja": "成都（中国）",
+    "zh": "成都（中国）"
+   },
+   "airline": {
+    "ko": "에어부산",
+    "en": "Air Busan",
+    "ja": "エアプサン",
+    "zh": "釜山航空"
+   },
+   "start": null,
+   "end": null,
+   "status": "announced",
+   "when": {
+    "ko": "운수권 주 4회 · 2027년 하계 개설 예정",
+    "en": "Traffic rights 4 weekly · planned for summer 2027",
+    "ja": "運航権 週4便・2027年夏季開設予定",
+    "zh": "航权每周4班 · 计划2027年夏季开通"
+   },
+   "note": {
+    "ko": "국토교통부 운수권 배분(2026-09-16). 에어부산은 부정기편을 운항 중이며 정기편 인가를 받았다. 실제 취항일은 항공사 발표로 확인.",
+    "en": "Rights allocated by the Ministry of Land, Infrastructure and Transport on 16 Sep 2026. Air Busan flies the route as a charter and has won scheduled rights; the start date is subject to the airline’s announcement.",
+    "ja": "国土交通部の運航権配分（2026-09-16）。エアプサンはチャーター便を運航中で定期便の認可を受けた。実際の就航日は航空会社の発表で確認。",
+    "zh": "国土交通部航权分配（2026-09-16）。釜山航空目前运营包机并获定期航权，实际开航日期以航司发布为准。"
+   },
+   "src": {
+    "ko": "국토교통부 운수권 배분 · 2026-09-16",
+    "en": "MOLIT traffic rights · 16 Sep 2026",
+    "ja": "韓国国土交通部 運航権配分・2026-09-16",
+    "zh": "韩国国土交通部 航权分配 · 2026-09-16"
+   }
+  },
+  {
+   "id": "pus-harbin-airbusan",
+   "from": "pus",
+   "fromName": {
+    "ko": "김해/부산(PUS)",
+    "en": "Gimhae/Busan (PUS)",
+    "ja": "金海・釜山(PUS)",
+    "zh": "金海/釜山(PUS)"
+   },
+   "to": {
+    "ko": "하얼빈 (중국)",
+    "en": "Harbin, China",
+    "ja": "ハルビン（中国）",
+    "zh": "哈尔滨（中国）"
+   },
+   "airline": {
+    "ko": "에어부산",
+    "en": "Air Busan",
+    "ja": "エアプサン",
+    "zh": "釜山航空"
+   },
+   "start": null,
+   "end": null,
+   "status": "announced",
+   "when": {
+    "ko": "운수권 주 4회 · 2027년 하계 개설 예정",
+    "en": "Traffic rights 4 weekly · planned for summer 2027",
+    "ja": "運航権 週4便・2027年夏季開設予定",
+    "zh": "航权每周4班 · 计划2027年夏季开通"
+   },
+   "note": {
+    "ko": "국토교통부 운수권 배분(2026-09-16). 부산~하얼빈 정기편 신설 예정. 실제 취항일은 항공사 발표로 확인.",
+    "en": "Rights allocated on 16 Sep 2026. A new scheduled Busan–Harbin service is planned; the start date is subject to the airline’s announcement.",
+    "ja": "国土交通部の運航権配分（2026-09-16）。釜山〜ハルビン定期便の新設予定。実際の就航日は航空会社の発表で確認。",
+    "zh": "国土交通部航权分配（2026-09-16）。计划新开釜山—哈尔滨定期航班，实际开航日期以航司发布为准。"
+   },
+   "src": {
+    "ko": "국토교통부 운수권 배분 · 2026-09-16",
+    "en": "MOLIT traffic rights · 16 Sep 2026",
+    "ja": "韓国国土交通部 運航権配分・2026-09-16",
+    "zh": "韩国国土交通部 航权分配 · 2026-09-16"
+   }
+  },
+  {
+   "id": "cjj-kumamoto-aerok",
+   "from": "cjj",
+   "fromName": {
+    "ko": "청주(CJJ)",
+    "en": "Cheongju (CJJ)",
+    "ja": "清州(CJJ)",
+    "zh": "清州(CJJ)"
+   },
+   "to": {
+    "ko": "구마모토 (일본)",
+    "en": "Kumamoto, Japan",
+    "ja": "熊本（日本）",
+    "zh": "熊本（日本）"
+   },
+   "airline": {
+    "ko": "에어로케이",
+    "en": "Aero K",
+    "ja": "エアロK",
+    "zh": "Aero K"
+   },
+   "start": "2026-12-22",
+   "end": null,
+   "status": "operating",
+   "when": {
+    "ko": "2026.12.22 취항(정기편 12.23부터) · 주 3회(월·수·금) · A320-200 180석",
+    "en": "Launched 22 Dec 2026 (scheduled from 23 Dec) · 3 weekly (Mon, Wed, Fri) · A320-200, 180 seats",
+    "ja": "2026.12.22就航（定期便は12.23から）・週3便（月・水・金）・A320-200 180席",
+    "zh": "2026.12.22首航（定期航班12.23起）· 每周3班（周一·三·五）· A320-200 180座"
+   },
+   "note": {
+    "ko": "에어로케이 청주발 11번째 일본 정기노선. 첫 편 170명 탑승(93%). 청주공항 연간 이용객 첫 500만 돌파.",
+    "en": "Aero K’s 11th scheduled Japan route from Cheongju. 170 passengers (93%) on the first flight; Cheongju Airport passed 5 million annual passengers for the first time.",
+    "ja": "エアロKの清州発11本目の日本定期路線。初便は170名（93%）。清州空港の年間利用客が初めて500万人を超えた。",
+    "zh": "Aero K 清州出发第11条日本定期航线。首班170人（93%）。清州机场年旅客量首次突破500万。"
+   },
+   "src": {
+    "ko": "연합뉴스·에어로케이 · 2026-12-23",
+    "en": "Yonhap News · Aero K · 23 Dec 2026",
+    "ja": "聯合ニュース・エアロK・2026-12-23",
+    "zh": "韩联社·Aero K · 2026-12-23"
+   },
+   "times": {
+    "ko": "청주 14:15 → 구마모토 15:30 / 구마모토 16:30 → 청주 18:10 (RF362·RF361)",
+    "en": "Cheongju 14:15 → Kumamoto 15:30 / Kumamoto 16:30 → Cheongju 18:10 (RF362 · RF361)",
+    "ja": "清州 14:15 → 熊本 15:30／熊本 16:30 → 清州 18:10（RF362・RF361）",
+    "zh": "清州 14:15 → 熊本 15:30／熊本 16:30 → 清州 18:10（RF362·RF361）"
+   }
+  },
+  {
+   "id": "cjj-kobe-aerok",
+   "from": "cjj",
+   "fromName": {
+    "ko": "청주(CJJ)",
+    "en": "Cheongju (CJJ)",
+    "ja": "清州(CJJ)",
+    "zh": "清州(CJJ)"
+   },
+   "to": {
+    "ko": "고베 (일본)",
+    "en": "Kobe, Japan",
+    "ja": "神戸（日本）",
+    "zh": "神户（日本）"
+   },
+   "airline": {
+    "ko": "에어로케이",
+    "en": "Aero K",
+    "ja": "エアロK",
+    "zh": "Aero K"
+   },
+   "start": "2026-12-24",
+   "end": "2027-03-27",
+   "status": "operating",
+   "when": {
+    "ko": "2026.12.24~2027.03.27 · 주 4회(화·목·토·일)",
+    "en": "24 Dec 2026–27 Mar 2027 · 4 weekly (Tue, Thu, Sat, Sun)",
+    "ja": "2026.12.24〜2027.03.27・週4便（火・木・土・日）",
+    "zh": "2026.12.24~2027.03.27 · 每周4班（周二·四·六·日）"
+   },
+   "note": {
+    "ko": "부정기편 첫 편부터 90% 웃도는 탑승률. 고베공항은 오사카·교토·간사이로 이어지기 쉽다.",
+    "en": "Charter flights ran above 90% from the start. Kobe Airport is a convenient gateway to Osaka, Kyoto and the Kansai region.",
+    "ja": "チャーター便は初便から90%超の搭乗率。神戸空港は大阪・京都・関西へ移動しやすい。",
+    "zh": "包机首班起客座率即超90%。神户机场便于前往大阪·京都·关西地区。"
+   },
+   "src": {
+    "ko": "청주시·연합뉴스 · 2026-12-24",
+    "en": "Cheongju City · Yonhap News · 24 Dec 2026",
+    "ja": "清州市・聯合ニュース・2026-12-24",
+    "zh": "清州市·韩联社 · 2026-12-24"
+   },
+   "times": {
+    "ko": "청주 14:40 → 고베 16:10 / 고베 17:15 → 청주 18:50",
+    "en": "Cheongju 14:40 → Kobe 16:10 / Kobe 17:15 → Cheongju 18:50",
+    "ja": "清州 14:40 → 神戸 16:10／神戸 17:15 → 清州 18:50",
+    "zh": "清州 14:40 → 神户 16:10／神户 17:15 → 清州 18:50"
+   }
+  },
+  {
+   "id": "cjj-matsuyama-aerok",
+   "from": "cjj",
+   "fromName": {
+    "ko": "청주(CJJ)",
+    "en": "Cheongju (CJJ)",
+    "ja": "清州(CJJ)",
+    "zh": "清州(CJJ)"
+   },
+   "to": {
+    "ko": "마쓰야마 (일본)",
+    "en": "Matsuyama, Japan",
+    "ja": "松山（日本）",
+    "zh": "松山（日本）"
+   },
+   "airline": {
+    "ko": "에어로케이",
+    "en": "Aero K",
+    "ja": "エアロK",
+    "zh": "Aero K"
+   },
+   "start": "2027-01-02",
+   "end": "2027-03-27",
+   "status": "scheduled",
+   "when": {
+    "ko": "2027.01.02~03.27 · 주 3회(화·목·토) · A320",
+    "en": "2 Jan–27 Mar 2027 · 3 weekly (Tue, Thu, Sat) · A320",
+    "ja": "2027.01.02〜03.27・週3便（火・木・土）・A320",
+    "zh": "2027.01.02~03.27 · 每周3班（周二·四·六）· A320"
+   },
+   "note": {
+    "ko": "에어로케이의 시코쿠 지역 첫 정기 노선. 에히메현과 협력해 부정기편을 정기편으로 전환.",
+    "en": "Aero K’s first scheduled service to Shikoku. Charter demand and cooperation with Ehime Prefecture led to scheduled service.",
+    "ja": "エアロKの四国初の定期路線。愛媛県との連携とチャーター便の需要が定期便化につながった。",
+    "zh": "Aero K 在四国地区的首条定期航线，借与爱媛县合作将包机转为定期航班。"
+   },
+   "src": {
+    "ko": "에어로케이·에히메현 발표 · 2026-11-01",
+    "en": "Aero K & Ehime Prefecture · 1 Nov 2026",
+    "ja": "エアロK・愛媛県発表・2026-11-01",
+    "zh": "Aero K·爱媛县发布 · 2026-11-01"
+   },
+   "times": {
+    "ko": "청주 14:50 → 마쓰야마 16:25 / 마쓰야마 17:25 → 청주 19:00 (RF364·RF363)",
+    "en": "Cheongju 14:50 → Matsuyama 16:25 / Matsuyama 17:25 → Cheongju 19:00 (RF364 · RF363)",
+    "ja": "清州 14:50 → 松山 16:25／松山 17:25 → 清州 19:00（RF364・RF363）",
+    "zh": "清州 14:50 → 松山 16:25／松山 17:25 → 清州 19:00（RF364·RF363）"
+   }
+  },
+  {
+   "id": "cjj-obihiro-aerok",
+   "from": "cjj",
+   "fromName": {
+    "ko": "청주(CJJ)",
+    "en": "Cheongju (CJJ)",
+    "ja": "清州(CJJ)",
+    "zh": "清州(CJJ)"
+   },
+   "to": {
+    "ko": "오비히로 (일본)",
+    "en": "Obihiro, Japan",
+    "ja": "帯広（日本）",
+    "zh": "带广（日本）"
+   },
+   "airline": {
+    "ko": "에어로케이",
+    "en": "Aero K",
+    "ja": "エアロK",
+    "zh": "Aero K"
+   },
+   "start": "2027-01-01",
+   "end": "2027-03-01",
+   "status": "scheduled",
+   "when": {
+    "ko": "2027.01.01~03.01 · 주 4회(일·월·수·금)",
+    "en": "1 Jan–1 Mar 2027 · 4 weekly (Sun, Mon, Wed, Fri)",
+    "ja": "2027.01.01〜03.01・週4便（日・月・水・金）",
+    "zh": "2027.01.01~03.01 · 每周4班（周日·一·三·五）"
+   },
+   "note": {
+    "ko": "홋카이도 오비히로 노선 동계 재개. 3월 2일부터는 다시 운휴.",
+    "en": "The Hokkaido Obihiro route returns for winter and pauses again from 2 March.",
+    "ja": "北海道・帯広線を冬期に再開。3月2日から再び運休。",
+    "zh": "北海道带广航线冬季恢复，3月2日起再次停飞。"
+   },
+   "src": {
+    "ko": "에어로케이 운항 안내 · 2026-12",
+    "en": "Aero K schedule notice · Dec 2026",
+    "ja": "エアロK運航案内・2026-12",
+    "zh": "Aero K 航班公告 · 2026-12"
+   },
+   "times": {
+    "ko": "청주 14:00 → 오비히로 16:25 / 오비히로 18:10 → 청주 21:20",
+    "en": "Cheongju 14:00 → Obihiro 16:25 / Obihiro 18:10 → Cheongju 21:20",
+    "ja": "清州 14:00 → 帯広 16:25／帯広 18:10 → 清州 21:20",
+    "zh": "清州 14:00 → 带广 16:25／带广 18:10 → 清州 21:20"
+   }
+  },
+  {
+   "id": "cjj-xiamen-istar",
+   "from": "cjj",
+   "fromName": {
+    "ko": "청주(CJJ)",
+    "en": "Cheongju (CJJ)",
+    "ja": "清州(CJJ)",
+    "zh": "清州(CJJ)"
+   },
+   "to": {
+    "ko": "샤먼 (중국)",
+    "en": "Xiamen, China",
+    "ja": "厦門（中国）",
+    "zh": "厦门（中国）"
+   },
+   "airline": {
+    "ko": "이스타항공",
+    "en": "Eastar Jet",
+    "ja": "イースター航空",
+    "zh": "易斯达航空"
+   },
+   "start": "2026-12-03",
+   "end": null,
+   "status": "operating",
+   "when": {
+    "ko": "2026.12.03부터 · 주 2회",
+    "en": "From 3 Dec 2026 · 2 weekly",
+    "ja": "2026.12.03から・週2便",
+    "zh": "2026.12.03起 · 每周2班"
+   },
+   "note": {
+    "ko": "이스타항공 청주~샤먼 취항으로 중화권 노선이 21개로 늘었다. 12월 2일 부산~항저우에 이은 이틀 연속 취항.",
+    "en": "Eastar Jet’s Cheongju–Xiamen launch took its Greater China network to 21 routes, a day after Busan–Hangzhou on 2 December.",
+    "ja": "イースター航空の清州〜厦門就航で中華圏路線が21路線に。12月2日の釜山〜杭州に続く2日連続の就航。",
+    "zh": "易斯达航空开通清州—厦门后大中华区航线达21条，是继12月2日釜山—杭州后连续两天开航。"
+   },
+   "src": {
+    "ko": "글로벌이코노믹 · 2026-12-23",
+    "en": "Global Economic · 23 Dec 2026",
+    "ja": "グローバルエコノミック・2026-12-23",
+    "zh": "Global Economic · 2026-12-23"
+   }
+  },
+  {
+   "id": "cjj-haikou-trinity",
+   "from": "cjj",
+   "fromName": {
+    "ko": "청주(CJJ)",
+    "en": "Cheongju (CJJ)",
+    "ja": "清州(CJJ)",
+    "zh": "清州(CJJ)"
+   },
+   "to": {
+    "ko": "하이커우(메이란) (중국)",
+    "en": "Haikou (Meilan), China",
+    "ja": "海口（美蘭・中国）",
+    "zh": "海口（美兰·中国）"
+   },
+   "airline": {
+    "ko": "트리니티항공",
+    "en": "Trinity Airways",
+    "ja": "トリニティ航空",
+    "zh": "Trinity Airways"
+   },
+   "start": "2026-12-30",
+   "end": "2027-02-27",
+   "status": "scheduled",
+   "when": {
+    "ko": "2026.12.30~2027.02.27 · 주 2회(수·토 청주발) · B737 MAX 8 (전세기)",
+    "en": "30 Dec 2026–27 Feb 2027 · 2 weekly (from Cheongju Wed, Sat) · B737 MAX 8 (charter)",
+    "ja": "2026.12.30〜2027.02.27・週2便（清州発 水・土）・B737 MAX 8（チャーター）",
+    "zh": "2026.12.30~2027.02.27 · 每周2班（清州出发 周三·六）· B737 MAX 8（包机）"
+   },
+   "note": {
+    "ko": "트리니티항공 청주~하이커우 전세기. 인천~하이커우(12/24~)와 함께 운항.",
+    "en": "Trinity Airways’ Cheongju–Haikou charter, running alongside its Incheon–Haikou service from 24 December.",
+    "ja": "トリニティ航空の清州〜海口チャーター。仁川〜海口（12/24〜）とあわせて運航。",
+    "zh": "Trinity Airways 清州—海口包机，与仁川—海口（12/24起）同步运营。"
+   },
+   "src": {
+    "ko": "AeroRoutes 운항 스케줄 · 2026-12-22",
+    "en": "AeroRoutes schedule · 22 Dec 2026",
+    "ja": "AeroRoutes運航スケジュール・2026-12-22",
+    "zh": "AeroRoutes 班期 · 2026-12-22"
+   },
+   "times": {
+    "ko": "청주 21:35 → 하이커우 01:20(+1) / 하이커우 02:20 → 청주 07:05 (TW9623·TW9624)",
+    "en": "Cheongju 21:35 → Haikou 01:20 (+1) / Haikou 02:20 → Cheongju 07:05 (TW9623 · TW9624)",
+    "ja": "清州 21:35 → 海口 01:20（翌日）／海口 02:20 → 清州 07:05（TW9623・TW9624）",
+    "zh": "清州 21:35 → 海口 01:20（次日）／海口 02:20 → 清州 07:05（TW9623·TW9624）"
+   }
+  },
+  {
+   "id": "cjj-huangshan-istar",
+   "from": "cjj",
+   "fromName": {
+    "ko": "청주(CJJ)",
+    "en": "Cheongju (CJJ)",
+    "ja": "清州(CJJ)",
+    "zh": "清州(CJJ)"
+   },
+   "to": {
+    "ko": "황산 (중국)",
+    "en": "Huangshan, China",
+    "ja": "黄山（中国）",
+    "zh": "黄山（中国）"
+   },
+   "airline": {
+    "ko": "이스타항공",
+    "en": "Eastar Jet",
+    "ja": "イースター航空",
+    "zh": "易斯达航空"
+   },
+   "start": null,
+   "end": null,
+   "status": "announced",
+   "when": {
+    "ko": "운수권 주 2회 · 2027년 하계 개설 예정",
+    "en": "Traffic rights 2 weekly · planned for summer 2027",
+    "ja": "運航権 週2便・2027年夏季開設予定",
+    "zh": "航权每周2班 · 计划2027年夏季开通"
+   },
+   "note": {
+    "ko": "국토교통부 운수권 배분(2026-04-24)과 2026년 12월 보도에서 2027년 4~10월 청주~황산 신설 예정으로 소개. 실제 취항일은 항공사 발표로 확인.",
+    "en": "Rights allocated on 24 Apr 2026; December 2026 reporting listed a new Cheongju–Huangshan service for April–October 2027. The start date is subject to the airline’s announcement.",
+    "ja": "国土交通部の運航権配分（2026-04-24）と2026年12月の報道で、2027年4〜10月に清州〜黄山を新設予定と紹介。実際の就航日は航空会社の発表で確認。",
+    "zh": "国土交通部航权分配（2026-04-24）及2026年12月报道称2027年4~10月将新开清州—黄山航线，实际开航日期以航司发布为准。"
+   },
+   "src": {
+    "ko": "국토교통부 운수권 배분 · 2026-04-24",
+    "en": "MOLIT traffic rights · 24 Apr 2026",
+    "ja": "韓国国土交通部 運航権配分・2026-04-24",
+    "zh": "韩国国土交通部 航权分配 · 2026-04-24"
+   }
+  },
+  {
+   "id": "yny-shanghai-parata",
+   "from": "yny",
+   "fromName": {
+    "ko": "양양(YNY)",
+    "en": "Yangyang (YNY)",
+    "ja": "襄陽(YNY)",
+    "zh": "襄阳(YNY)"
+   },
+   "to": {
+    "ko": "상하이(푸둥) (중국)",
+    "en": "Shanghai Pudong, China",
+    "ja": "上海浦東（中国）",
+    "zh": "上海浦东（中国）"
+   },
+   "airline": {
+    "ko": "파라타항공",
+    "en": "Parata Air",
+    "ja": "パラタ航空",
+    "zh": "Parata Air"
+   },
+   "start": "2026-12-21",
+   "end": "2027-02-12",
+   "status": "operating",
+   "when": {
+    "ko": "2026.12.21~2027.02.12 · 주 2회(월·금) · A320-200 174석",
+    "en": "21 Dec 2026–12 Feb 2027 · 2 weekly (Mon, Fri) · A320-200, 174 seats",
+    "ja": "2026.12.21〜2027.02.12・週2便（月・金）・A320-200 174席",
+    "zh": "2026.12.21~2027.02.12 · 每周2班（周一·五）· A320-200 174座"
+   },
+   "note": {
+    "ko": "플라이강원 기업회생 이후 3년 7개월 만에 양양공항 국제선 정기편 재개. 첫 출국편 88.5%(154석). 양양군 무료 셔틀은 2027.02.12까지.",
+    "en": "Scheduled international service returns to Yangyang Airport after 3 years and 7 months. The first outbound flight was 88.5% full (154 seats). Yangyang County’s free shuttle runs until 12 Feb 2027.",
+    "ja": "フライ江原の企業再生以降3年7か月ぶりに襄陽空港の国際線定期便が再開。初出発便は88.5%（154席）。襄陽郡の無料シャトルは2027.02.12まで。",
+    "zh": "自 Fly Gangwon 企业重整后时隔3年7个月恢复襄阳机场国际定期航班。首班出境航班客座率88.5%（154座）。襄阳郡免费班车运行至2027.02.12。"
+   },
+   "src": {
+    "ko": "국토교통부 보도자료·파라타항공 · 2026-12-20",
+    "en": "MOLIT release · Parata Air · 20 Dec 2026",
+    "ja": "韓国国土交通部発表・パラタ航空・2026-12-20",
+    "zh": "韩国国土交通部发布·Parata Air · 2026-12-20"
+   },
+   "times": {
+    "ko": "양양 23:45 → 상하이 02:00(+1) / 상하이 03:00 → 양양 06:15 (WE813·WE814)",
+    "en": "Yangyang 23:45 → Shanghai 02:00 (+1) / Shanghai 03:00 → Yangyang 06:15 (WE813 · WE814)",
+    "ja": "襄陽 23:45 → 上海 02:00（翌日）／上海 03:00 → 襄陽 06:15（WE813・WE814）",
+    "zh": "襄阳 23:45 → 上海 02:00（次日）／上海 03:00 → 襄阳 06:15（WE813·WE814）"
+   },
+   "url": "https://www.parataair.com/ko/contents/press-release/180"
+  },
+  {
+   "id": "yny-hangzhou-parata",
+   "from": "yny",
+   "fromName": {
+    "ko": "양양(YNY)",
+    "en": "Yangyang (YNY)",
+    "ja": "襄陽(YNY)",
+    "zh": "襄阳(YNY)"
+   },
+   "to": {
+    "ko": "항저우 (중국)",
+    "en": "Hangzhou, China",
+    "ja": "杭州（中国）",
+    "zh": "杭州（中国）"
+   },
+   "airline": {
+    "ko": "파라타항공",
+    "en": "Parata Air",
+    "ja": "パラタ航空",
+    "zh": "Parata Air"
+   },
+   "start": null,
+   "end": null,
+   "status": "announced",
+   "when": {
+    "ko": "운수권 주 3회 · 2027년 하계 취항 검토",
+    "en": "Traffic rights 3 weekly · summer 2027 launch under review",
+    "ja": "運航権 週3便・2027年夏季就航を検討",
+    "zh": "航权每周3班 · 正在考虑2027年夏季开航"
+   },
+   "note": {
+    "ko": "국토교통부 운수권 배분(2026-09-16). 강원도는 파라타항공의 항저우 노선 2027년 하계 시즌 취항 검토를 전했다. 실제 취항은 미확정.",
+    "en": "Rights allocated on 16 Sep 2026. Gangwon Province said Parata Air is reviewing a summer 2027 launch; actual service is not confirmed.",
+    "ja": "国土交通部の運航権配分（2026-09-16）。江原道はパラタ航空の杭州線が2027年夏季就航を検討中と伝えた。就航は未確定。",
+    "zh": "国土交通部航权分配（2026-09-16）。江原道表示 Parata Air 正考虑2027年夏季开航杭州线，尚未确定。"
+   },
+   "src": {
+    "ko": "국토교통부 운수권 · 2026-09-16",
+    "en": "MOLIT traffic rights · 16 Sep 2026",
+    "ja": "韓国国土交通部 運航権・2026-09-16",
+    "zh": "韩国国土交通部 航权 · 2026-09-16"
+   }
+  },
+  {
+   "id": "other-jeju-macau-trinity",
+   "from": "other",
+   "fromName": {
+    "ko": "제주(CJU)",
+    "en": "Jeju (CJU)",
+    "ja": "済州(CJU)",
+    "zh": "济州(CJU)"
+   },
+   "to": {
+    "ko": "마카오",
+    "en": "Macau",
+    "ja": "マカオ",
+    "zh": "澳门"
+   },
+   "airline": {
+    "ko": "트리니티항공",
+    "en": "Trinity Airways",
+    "ja": "トリニティ航空",
+    "zh": "Trinity Airways"
+   },
+   "start": "2026-12-01",
+   "end": null,
+   "status": "operating",
+   "when": {
+    "ko": "2026.12.01부터 · 매일",
+    "en": "From 1 Dec 2026 · daily",
+    "ja": "2026.12.01から・毎日",
+    "zh": "2026.12.01起 · 每日"
+   },
+   "note": {
+    "ko": "트리니티항공 제주~마카오 매일 운항. 운항 시각은 요일과 기간에 따라 달라 트리니티항공 홈페이지에서 확인.",
+    "en": "Trinity Airways flies Jeju–Macau daily. Times vary by day and period — check the Trinity Airways website.",
+    "ja": "トリニティ航空の済州〜マカオ線を毎日運航。時刻は曜日・期間で異なるため、トリニティ航空のサイトで確認。",
+    "zh": "Trinity Airways 济州—澳门每日执飞。时刻随星期与期间变化，请在 Trinity Airways 官网确认。"
+   },
+   "src": {
+    "ko": "연합뉴스 · 2026-12-01",
+    "en": "Yonhap News · 1 Dec 2026",
+    "ja": "聯合ニュース・2026-12-01",
+    "zh": "韩联社 · 2026-12-01"
+   }
+  },
+  {
+   "id": "other-daegu-shanghai",
+   "from": "other",
+   "fromName": {
+    "ko": "대구(TAE)",
+    "en": "Daegu (TAE)",
+    "ja": "大邱(TAE)",
+    "zh": "大邱(TAE)"
+   },
+   "to": {
+    "ko": "상하이 (중국)",
+    "en": "Shanghai, China",
+    "ja": "上海（中国）",
+    "zh": "上海（中国）"
+   },
+   "airline": {
+    "ko": "증편 예정",
+    "en": "Frequency increase planned",
+    "ja": "増便予定",
+    "zh": "计划加密"
+   },
+   "start": null,
+   "end": null,
+   "status": "announced",
+   "when": {
+    "ko": "2027년 3월 증편 예정",
+    "en": "Frequency increase planned for March 2027",
+    "ja": "2027年3月に増便予定",
+    "zh": "计划2027年3月加密"
+   },
+   "note": {
+    "ko": "정부가 지방공항 활성화 대책에서 2027년 3월 대구~상하이 노선 증편을 추진한다고 밝혔다. 항공사·편수는 발표로 확인.",
+    "en": "The government said it would increase Daegu–Shanghai frequencies in March 2027 as part of its regional airport plan; the carrier and number of flights await announcement.",
+    "ja": "政府が地方空港活性化策で2027年3月の大邱〜上海線の増便を進めると発表。航空会社・便数は発表で確認。",
+    "zh": "政府在地方机场振兴方案中表示将于2027年3月增加大邱—上海航班，航司与班次以发布为准。"
+   },
+   "src": {
+    "ko": "국토교통부·뉴스투데이 · 2026-12-23",
+    "en": "MOLIT · News Today · 23 Dec 2026",
+    "ja": "韓国国土交通部・ニューストゥデイ・2026-12-23",
+    "zh": "韩国国土交通部·News Today · 2026-12-23"
+   }
+  },
+  {
+   "id": "other-daegu-beijing-istar",
+   "from": "other",
+   "fromName": {
+    "ko": "대구(TAE)",
+    "en": "Daegu (TAE)",
+    "ja": "大邱(TAE)",
+    "zh": "大邱(TAE)"
+   },
+   "to": {
+    "ko": "베이징 (중국)",
+    "en": "Beijing, China",
+    "ja": "北京（中国）",
+    "zh": "北京（中国）"
+   },
+   "airline": {
+    "ko": "이스타항공",
+    "en": "Eastar Jet",
+    "ja": "イースター航空",
+    "zh": "易斯达航空"
+   },
+   "start": null,
+   "end": null,
+   "status": "announced",
+   "when": {
+    "ko": "운수권 주 3회 · 2027년 하계 개설 예정",
+    "en": "Traffic rights 3 weekly · planned for summer 2027",
+    "ja": "運航権 週3便・2027年夏季開設予定",
+    "zh": "航权每周3班 · 计划2027年夏季开通"
+   },
+   "note": {
+    "ko": "국토교통부 운수권 배분(2026-09-16). 대구~베이징 신설 예정. 실제 취항일은 항공사 발표로 확인.",
+    "en": "Rights allocated on 16 Sep 2026. A new Daegu–Beijing service is planned; the start date is subject to the airline’s announcement.",
+    "ja": "国土交通部の運航権配分（2026-09-16）。大邱〜北京の新設予定。実際の就航日は航空会社の発表で確認。",
+    "zh": "国土交通部航权分配（2026-09-16）。计划新开大邱—北京航线，实际开航日期以航司发布为准。"
+   },
+   "src": {
+    "ko": "국토교통부 운수권 배분 · 2026-09-16",
+    "en": "MOLIT traffic rights · 16 Sep 2026",
+    "ja": "韓国国土交通部 運航権配分・2026-09-16",
+    "zh": "韩国国土交通部 航权分配 · 2026-09-16"
+   }
+  },
+  {
+   "id": "other-daegu-xiamen-trinity",
+   "from": "other",
+   "fromName": {
+    "ko": "대구(TAE)",
+    "en": "Daegu (TAE)",
+    "ja": "大邱(TAE)",
+    "zh": "大邱(TAE)"
+   },
+   "to": {
+    "ko": "샤먼 (중국)",
+    "en": "Xiamen, China",
+    "ja": "厦門（中国）",
+    "zh": "厦门（中国）"
+   },
+   "airline": {
+    "ko": "트리니티항공",
+    "en": "Trinity Airways",
+    "ja": "トリニティ航空",
+    "zh": "Trinity Airways"
+   },
+   "start": null,
+   "end": null,
+   "status": "announced",
+   "when": {
+    "ko": "운수권 주 3회 · 2027년 하계 개설 예정",
+    "en": "Traffic rights 3 weekly · planned for summer 2027",
+    "ja": "運航権 週3便・2027年夏季開設予定",
+    "zh": "航权每周3班 · 计划2027年夏季开通"
+   },
+   "note": {
+    "ko": "국토교통부 운수권 배분(2026-09-16). 대구~샤먼 신설 예정. 실제 취항일은 항공사 발표로 확인.",
+    "en": "Rights allocated on 16 Sep 2026. A new Daegu–Xiamen service is planned; the start date is subject to the airline’s announcement.",
+    "ja": "国土交通部の運航権配分（2026-09-16）。大邱〜厦門の新設予定。実際の就航日は航空会社の発表で確認。",
+    "zh": "国土交通部航权分配（2026-09-16）。计划新开大邱—厦门航线，实际开航日期以航司发布为准。"
+   },
+   "src": {
+    "ko": "국토교통부 운수권 배분 · 2026-09-16",
+    "en": "MOLIT traffic rights · 16 Sep 2026",
+    "ja": "韓国国土交通部 運航権配分・2026-09-16",
+    "zh": "韩国国土交通部 航权分配 · 2026-09-16"
+   }
+  },
+  {
+   "id": "intl-tlv-elal",
+   "from": "intl",
+   "fromName": {
+    "ko": "텔아비브(TLV)",
+    "en": "Tel Aviv (TLV)",
+    "ja": "テルアビブ(TLV)",
+    "zh": "特拉维夫(TLV)"
+   },
+   "to": {
+    "ko": "인천(ICN)",
+    "en": "Incheon (ICN)",
+    "ja": "仁川(ICN)",
+    "zh": "仁川(ICN)"
+   },
+   "airline": {
+    "ko": "엘알이스라엘항공",
+    "en": "EL AL Israel Airlines",
+    "ja": "エルアル・イスラエル航空",
+    "zh": "以色列航空"
+   },
+   "start": "2027-03-27",
+   "end": null,
+   "status": "scheduled",
+   "when": {
+    "ko": "2027.03.27 텔아비브발 첫 편(인천발 03.28) · 주 3회 · B787-9",
+    "en": "First flight from Tel Aviv 27 Mar 2027 (first from Incheon 28 Mar) · 3 weekly · B787-9",
+    "ja": "2027.03.27 テルアビブ発初便（仁川発 03.28）・週3便・B787-9",
+    "zh": "2027.03.27 特拉维夫首航（仁川出发 03.28）· 每周3班 · B787-9"
+   },
+   "note": {
+    "ko": "2023년 10월 대한항공 운항 중단 이후 약 3년 반 만에 직항 재개. 다만 이스라엘 대부분 지역에 외교부 여행경보 3단계(출국권고)가 유지 중이니 출발 전 외교부 해외안전여행에서 확인하고 여행 여부를 신중히 결정하세요.",
+    "en": "Direct service returns about three and a half years after Korean Air suspended the route in October 2023. However, Korea’s MOFA keeps a Level 3 travel alert (advise departure) for most of Israel — check MOFA Safe Travel before booking and decide carefully.",
+    "ja": "2023年10月に大韓航空が運航を止めて以来、約3年半ぶりに直行便が再開。ただしイスラエルの大部分に韓国外交部の渡航警報3段階（出国勧告）が続いているため、出発前に外交部「海外安全旅行」で確認し、渡航の可否は慎重に判断してください。",
+    "zh": "自大韩航空2023年10月停飞后约三年半直航恢复。但以色列大部分地区仍维持韩国外交部旅行警报3级（建议离境），出发前请在韩国外交部“海外安全旅行”确认并慎重决定是否出行。"
+   },
+   "src": {
+    "ko": "이스라엘관광청·엘알이스라엘항공 · 2026-11-17",
+    "en": "Israel Ministry of Tourism · EL AL · 17 Nov 2026",
+    "ja": "イスラエル観光省・エルアル航空・2026-11-17",
+    "zh": "以色列旅游局·以色列航空 · 2026-11-17"
+   },
+   "times": {
+    "ko": "텔아비브 23:45 → 인천 15:20(+1) (LY077) / 인천 17:35 → 텔아비브 23:05 (LY078)",
+    "en": "Tel Aviv 23:45 → Incheon 15:20 (+1) (LY077) / Incheon 17:35 → Tel Aviv 23:05 (LY078)",
+    "ja": "テルアビブ 23:45 → 仁川 15:20（翌日）（LY077）／仁川 17:35 → テルアビブ 23:05（LY078）",
+    "zh": "特拉维夫 23:45 → 仁川 15:20（次日）（LY077）／仁川 17:35 → 特拉维夫 23:05（LY078）"
+   }
+  },
+  {
+   "id": "intl-cph-sas",
+   "from": "intl",
+   "fromName": {
+    "ko": "코펜하겐(CPH)",
+    "en": "Copenhagen (CPH)",
+    "ja": "コペンハーゲン(CPH)",
+    "zh": "哥本哈根(CPH)"
+   },
+   "to": {
+    "ko": "인천(ICN)",
+    "en": "Incheon (ICN)",
+    "ja": "仁川(ICN)",
+    "zh": "仁川(ICN)"
+   },
+   "airline": {
+    "ko": "스칸디나비아항공(SAS)",
+    "en": "SAS (Scandinavian Airlines)",
+    "ja": "スカンジナビア航空（SAS）",
+    "zh": "北欧航空（SAS）"
+   },
+   "start": "2027-05-09",
+   "end": "2027-10-30",
+   "status": "scheduled",
+   "when": {
+    "ko": "2027.05.09~10.30(코펜하겐발 기준) · 주 6회 → 매일(주 7회) 증편",
+    "en": "9 May–30 Oct 2027 (from Copenhagen) · 6 weekly → daily (7 weekly)",
+    "ja": "2027.05.09〜10.30（コペンハーゲン発基準）・週6便→毎日（週7便）に増便",
+    "zh": "2027.05.09~10.30（哥本哈根出发）· 每周6班 → 每日（每周7班）加密"
+   },
+   "note": {
+    "ko": "2025년 9월 주 4회 취항 이후 단계적으로 증편해 2027년 하계에는 매일 운항 체제가 된다.",
+    "en": "After launching with four weekly flights in September 2025, SAS adds frequencies step by step to daily service for summer 2027.",
+    "ja": "2025年9月に週4便で就航後、段階的に増便し、2027年夏季は毎日運航体制となる。",
+    "zh": "自2025年9月每周4班开航后逐步加密，2027年夏季将实现每日运营。"
+   },
+   "src": {
+    "ko": "여행신문 · 2026-11-22",
+    "en": "Travel Times · 22 Nov 2026",
+    "ja": "旅行新聞・2026-11-22",
+    "zh": "旅行新闻 · 2026-11-22"
+   }
+  },
+  {
+   "id": "intl-ckg-airchina",
+   "from": "intl",
+   "fromName": {
+    "ko": "충칭(CKG)",
+    "en": "Chongqing (CKG)",
+    "ja": "重慶(CKG)",
+    "zh": "重庆(CKG)"
+   },
+   "to": {
+    "ko": "인천(ICN)",
+    "en": "Incheon (ICN)",
+    "ja": "仁川(ICN)",
+    "zh": "仁川(ICN)"
+   },
+   "airline": {
+    "ko": "에어차이나",
+    "en": "Air China",
+    "ja": "中国国際航空",
+    "zh": "中国国际航空"
+   },
+   "start": "2027-01-22",
+   "end": null,
+   "status": "scheduled",
+   "when": {
+    "ko": "2027.01.22부터 · 1일 1왕복 → 2왕복 증편",
+    "en": "From 22 Jan 2027 · 1 → 2 round trips daily",
+    "ja": "2027.01.22から・1日1往復→2往復に増便",
+    "zh": "2027.01.22起 · 每日1往返 → 2往返加密"
+   },
+   "note": {
+    "ko": "충칭~인천 1일 2왕복 체제. 중국 항공사의 한국 노선 확대 흐름 속 증편.",
+    "en": "Twice-daily Chongqing–Incheon service, part of Chinese carriers expanding Korea routes.",
+    "ja": "重慶〜仁川が1日2往復体制に。中国航空会社の韓国路線拡大の流れの中での増便。",
+    "zh": "重庆—仁川增至每日2往返，顺应中国航司扩大韩国航线的趋势。"
+   },
+   "src": {
+    "ko": "AviationCN 노선 업데이트 · 2026-12-08",
+    "en": "AviationCN route update · 8 Dec 2026",
+    "ja": "AviationCN路線更新・2026-12-08",
+    "zh": "AviationCN 航线更新 · 2026-12-08"
+   },
+   "times": {
+    "ko": "기존 CA439·CA440 + CA453·CA454 추가",
+    "en": "Existing CA439 · CA440 plus extra CA453 · CA454",
+    "ja": "既存のCA439・CA440にCA453・CA454を追加",
+    "zh": "原有 CA439·CA440 外加 CA453·CA454"
+   }
   }
  ]
 };

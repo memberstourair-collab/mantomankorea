@@ -6,7 +6,7 @@
   https://mantomankorea.com/rights.html
 */
 /* 맨투맨코리아 PWA 서비스워커 — 셸은 캐시, HTML은 네트워크 우선 */
-var CACHE = 'mantoman-v169';   /* 2026-12-27 v169 — SL 휴먼타임즈 행사 캘린더 전체 보기 시간순 정렬(1월→2월→…→9월 · start 기준 · hubs-data.js?v=20261227b · news.js?v=20261227e) */
+var CACHE = 'mantoman-v170';   /* 2026-12-27 v170 — SL 휴먼타임즈 2차 3대 허브(현지의 사람 HX 인터뷰 · 신규 취항·지방공항 노선 보드 39건 · 현지 파트너 제보 창구/송고 모달 유형 확장 · hubs-data.js?v=20261227c · news.js?v=20261227f · news.css?v=20261227d) */
 var SHELL = [
   './', './index.html', './zh.html', './lock-gate.js', './manifest.json',
   './images/logo-mark.png', './images/mantoman-logo.png', './images/logo-mark-96.png',

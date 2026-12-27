@@ -374,6 +374,291 @@
   };
   Object.keys(T_HUB).forEach(function (k) { T[k] = T_HUB[k]; });
 
+  /* =========================================================================
+     2026-12-27 — SL 휴먼타임즈 2차 3대 허브(현지의 사람 / 신규 취항·지방공항 노선 보드 / 파트너 제보 창구)
+     + 편집국 「현지 파트너 제보·현지의 사람 추천」 유형 확장 (KO/EN/JA/ZH — EN 화면 한글 누수 0)
+     ========================================================================= */
+  var T_HUB2 = {
+    hubTabHuman: { ko: '현지의 사람', en: 'HX Interviews', ja: '現地の人', zh: '当地的人' },
+    hubTabRoutes: { ko: '신규 취항', en: 'New routes', ja: '新規就航', zh: '新开航线' },
+    hubTabTips: { ko: '파트너 제보', en: 'Partner tips', ja: 'パートナー投稿', zh: '伙伴爆料' },
+
+    /* ------------------------------------------------ 4) 「현지의 사람」 HX 인터뷰 */
+    hubKicker4: { ko: 'SL 휴먼타임즈 허브 · 4', en: 'SL Human Times Hub · 4', ja: 'SL ヒューマンタイムズ ハブ・4', zh: 'SL 人类时报 中心·4' },
+    hubHumanTitle: { ko: '「현지의 사람」 — HX 인터뷰', en: '“People of the Field” — HX Interviews', ja: '「現地の人」— HXインタビュー', zh: '“当地的人”——HX访谈' },
+    hubHumanSub: {
+      ko: '하늘과 땅을 잇는 사람 중심의 트래블 타임즈 SL 휴먼타임즈는 AI가 아니라 사람이 만드는 현장 경험(HX, Human Experience)에 주목합니다. 로컬 호스트, 현지 가이드, 장인·셰프, 지자체 담당자 — 여행지를 진짜로 움직이는 사람들의 목소리를 Q&A로 전합니다.',
+      en: 'SL Human Times, a human-centred travel newspaper connecting sky and land, looks at HX (Human Experience): what people, not AI, bring to the field. Local hosts, guides, artisans and chefs, and local government officials — the people who really make a destination move, in their own words, in Q&A.',
+      ja: '空と大地をつなぐ人中心のトラベルタイムズ SL ヒューマンタイムズは、AIではなく人がつくる現場の経験（HX＝Human Experience）に注目します。ローカルホスト、現地ガイド、職人・シェフ、自治体担当者——旅先を本当に動かしている人々の声をQ&Aでお届けします。',
+      zh: '连接天与地、以人为本的旅行时报 SL 人类时报，关注由人而非 AI 创造的现场体验（HX，Human Experience）。当地主人、当地导游、匠人·主厨、地方政府负责人——用问答听一听真正带动目的地的人们的声音。'
+    },
+    hubHumanQuote: {
+      ko: '사람이 사람을 만든다 — AI가 귀찮은 일은 덜어 주고, 사람은 진짜 중요한 인맥과 진심에 집중한다.',
+      en: 'People make people — AI takes the tedious work away, so people can focus on the relationships and sincerity that truly matter.',
+      ja: '人が人をつくる——AIが面倒な仕事を引き受け、人は本当に大切なつながりと真心に集中する。',
+      zh: '人成就人——AI 分担繁琐的事务，人则专注于真正重要的人脉与真心。'
+    },
+    hubHumanQuoteSrc: {
+      ko: '「AX가 아니라 HX — 휴먼 융합 플랫폼 ‘맨투맨’」 중에서',
+      en: 'From the column “Not AX but HX — MAN TO MAN, a human fusion platform”',
+      ja: '「AXではなくHX——ヒューマン融合プラットフォーム『マントゥマン』」より',
+      zh: '摘自「不是AX而是HX——人文融合平台“MAN TO MAN”」'
+    },
+    hubHumanColumnLink: { ko: 'HX 칼럼 읽기', en: 'Read the HX column', ja: 'HXコラムを読む', zh: '阅读HX专栏' },
+    hubHumanStatusT: {
+      ko: '창간 준비 · 첫 인터뷰·제보 모집 중',
+      en: 'Launch preparation · first interviews and tips now open',
+      ja: '創刊準備・最初のインタビューと情報提供を募集中',
+      zh: '创刊准备中·首批访谈与线索征集中'
+    },
+    hubHumanStatusB: {
+      ko: '아직 실명 인터뷰 원고가 쌓이기 전입니다. 확인되지 않은 인물이나 지어낸 이야기는 싣지 않습니다. 직접 만난 현지의 사람을 추천해 주시면 편집국이 섭외·취재를 거쳐 Q&A 기사로 전합니다.',
+      en: 'We do not yet have a stack of named interviews, and we will not publish unverified people or invented stories. Recommend someone from the field you have met, and our newsroom will arrange the interview and report it as a Q&A.',
+      ja: 'まだ実名インタビューの原稿は蓄積していません。確認できない人物や作り話は掲載しません。実際に会った現地の人をご推薦いただければ、編集局がアポイントと取材を経てQ&A記事でお伝えします。',
+      zh: '目前尚未积累实名访谈稿件，也不刊登未经核实的人物或虚构的故事。欢迎推荐您亲身接触过的当地人，编辑部将安排邀约与采访，以问答报道呈现。'
+    },
+    hubHumanBadge: { ko: '현지의 사람', en: 'HX Interview', ja: '現地の人', zh: '当地的人' },
+    hubHumanFieldBadge: { ko: '현장 취재', en: 'Field story', ja: '現場取材', zh: '现场采访' },
+    hubHumanTypesH: { ko: '이런 분들을 만나고 싶습니다', en: 'The people we want to meet', ja: 'お会いしたい人たち', zh: '我们想采访的人' },
+    hubHumanTypeBadge: { ko: '인터뷰 유형', en: 'Interview types', ja: 'インタビュー種別', zh: '访谈类型' },
+    hubHumanType1T: { ko: '로컬 호스트', en: 'Local hosts', ja: 'ローカルホスト', zh: '当地主人' },
+    hubHumanType1D: {
+      ko: '그 동네를 가장 잘 아는 사람에게서만 나오는 이야기. 골목과 시장, 숙소와 식탁의 주인.',
+      en: 'Stories only someone who knows the neighbourhood inside out can tell — the keepers of its alleys, markets and tables.',
+      ja: 'その街を一番よく知る人にしか語れない話。路地、市場、宿、食卓の主人。',
+      zh: '只有最懂这个街区的人才能讲出的故事——小巷、市集、住所与餐桌的主人。'
+    },
+    hubHumanType2T: { ko: '현지 가이드', en: 'Local guides', ja: '現地ガイド', zh: '当地导游' },
+    hubHumanType2D: {
+      ko: '공항에서 마지막 식탁까지, 손님을 가장 가까이에서 챙기는 사람.',
+      en: 'From the airport to the last meal — the person who takes care of travellers closest of all.',
+      ja: '空港から最後の食卓まで、旅人を一番近くで支える人。',
+      zh: '从机场到最后一餐，离游客最近、照顾最多的人。'
+    },
+    hubHumanType3T: { ko: '장인·셰프', en: 'Artisans & chefs', ja: '職人・シェフ', zh: '匠人·主厨' },
+    hubHumanType3D: {
+      ko: '수십 년 같은 자리에서 손맛과 고집을 지켜 온 사람.',
+      en: 'People who have kept the same craft, the same spot and the same stubbornness for decades.',
+      ja: '数十年、同じ場所で技とこだわりを守り続ける人。',
+      zh: '数十年如一日，守着同一门手艺与执念的人。'
+    },
+    hubHumanType4T: { ko: '지자체 담당자', en: 'Local government officials', ja: '自治体担当者', zh: '地方政府负责人' },
+    hubHumanType4D: {
+      ko: '지역 관광과 축제, 지원 사업의 창구를 여는 공무원·공공기관 담당자.',
+      en: 'Public officials who open the door to regional tourism, festivals and support programmes.',
+      ja: '地域観光や祭り、支援事業の窓口を開く公務員・公共機関の担当者。',
+      zh: '为地区旅游、节庆与扶持项目打开窗口的公务员与公共机构负责人。'
+    },
+    hubHumanFieldH: { ko: '현장의 목소리를 담은 기존 기사', en: 'Field stories already published', ja: '現場の声を伝える既存記事', zh: '记录现场声音的已有报道' },
+    hubHumanFieldNote: {
+      ko: '※ 아래 기사는 창간 준비호에 실린 현장 취재 샘플 콘텐츠입니다. 인터뷰 확정 원고가 실리기 전까지 사람과 현장을 다룬 기존 기사를 먼저 소개합니다.',
+      en: 'Note: the stories below are sample field reporting from the launch edition. Until the first interviews are confirmed, we present existing stories about people and places in the field.',
+      ja: '※ 下記の記事は創刊準備号に掲載した現場取材のサンプルです。インタビュー原稿が揃うまで、人と現場を扱った既存記事を先にご紹介します。',
+      zh: '※ 以下报道为创刊准备号刊载的现场采访样例。在访谈稿件确定之前，先介绍以人物与现场为题材的已有报道。'
+    },
+    hubHumanRecT: { ko: '현지의 사람을 추천해 주세요', en: 'Recommend someone from the field', ja: '現地の人をご推薦ください', zh: '请推荐一位当地人' },
+    hubHumanRecD: {
+      ko: '인터뷰에 응해 주실 분이나 현지 파트너를 편집국에 추천·참여 신청하시면 취재 일정을 조율해 연락드립니다.',
+      en: 'Recommend someone for an interview or apply to take part. Our newsroom will arrange a reporting schedule and get in touch.',
+      ja: 'インタビューに応じてくださる方や現地パートナーをご推薦・お申し込みいただければ、取材日程を調整してご連絡します。',
+      zh: '欢迎推荐愿意接受访谈的人或当地合作伙伴，编辑部将协调采访日程并与您联系。'
+    },
+    hubHumanCtaRec: { ko: '인터뷰 추천·참여 신청', en: 'Recommend · apply for an interview', ja: 'インタビュー推薦・参加申し込み', zh: '推荐·申请访谈' },
+    hubHumanCtaPartner: { ko: '현지 파트너 제보', en: 'Local partner tip', ja: '現地パートナーの投稿', zh: '当地伙伴爆料' },
+
+    /* ------------------------------------------------ 5) 신규 취항·지방공항 노선 보드 */
+    hubKicker5: { ko: 'SL 휴먼타임즈 허브 · 5', en: 'SL Human Times Hub · 5', ja: 'SL ヒューマンタイムズ ハブ・5', zh: 'SL 人类时报 中心·5' },
+    hubRoutesTitle: { ko: '신규 취항·지방공항 노선 보드', en: 'New routes & regional airport board', ja: '新規就航・地方空港路線ボード', zh: '新开航线·地方机场航线板' },
+    hubRoutesSub: {
+      ko: '2026년 하반기부터 2027년 상반기까지 인천·김해(부산)·청주·양양 등 국내 공항과 해외 공항에서 새로 열리거나 곧 취항하는 직항·전세기 노선을 공식 발표와 보도로 확인해 정리했습니다. 출발 공항 칩으로 골라 보고, 카드의 [이 노선 단체·항공 문의] 버튼으로 단체 좌석·전세기 견적을 문의하세요.',
+      en: 'Direct and charter routes opening or starting soon between Korea’s Incheon, Gimhae (Busan), Cheongju and Yangyang airports (and from overseas) from the second half of 2026 into the first half of 2027, verified against official announcements and press reports. Filter by departure airport, then tap [Group · air inquiry for this route] on any card for group seats or a charter quote.',
+      ja: '2026年下半期から2027年上半期にかけて、仁川・金海（釜山）・清州・襄陽など韓国の空港、および海外の空港から新たに開設・就航予定の直行便・チャーター便を公式発表と報道で確認してまとめました。出発空港のチップで絞り込み、カードの［この路線の団体・航空相談］ボタンから団体座席・チャーターの見積りをご相談ください。',
+      zh: '整理2026年下半年至2027年上半年在仁川·金海（釜山）·清州·襄阳等韩国机场及海外机场新开或即将开航的直航·包机航线，均经官方发布与报道核实。可用出发机场标签筛选，并点击卡片上的［本航线团体·航空咨询］按钮咨询团体座位·包机报价。'
+    },
+    hubRoutesFilterFrom: { ko: '출발 공항', en: 'Departure airport', ja: '出発空港', zh: '出发机场' },
+    hubRoutesFrom_icn: { ko: '인천(ICN)', en: 'Incheon (ICN)', ja: '仁川(ICN)', zh: '仁川(ICN)' },
+    hubRoutesFrom_pus: { ko: '김해/부산(PUS)', en: 'Gimhae/Busan (PUS)', ja: '金海・釜山(PUS)', zh: '金海/釜山(PUS)' },
+    hubRoutesFrom_cjj: { ko: '청주(CJJ)', en: 'Cheongju (CJJ)', ja: '清州(CJJ)', zh: '清州(CJJ)' },
+    hubRoutesFrom_yny: { ko: '양양(YNY)', en: 'Yangyang (YNY)', ja: '襄陽(YNY)', zh: '襄阳(YNY)' },
+    hubRoutesFrom_other: { ko: '대구/제주/기타', en: 'Daegu/Jeju & other', ja: '大邱・済州など', zh: '大邱/济州等' },
+    hubRoutesFrom_intl: { ko: '해외', en: 'Overseas', ja: '海外', zh: '海外' },
+    hubRoutesGroup: { ko: '{name} 출발', en: 'From {name}', ja: '{name}発', zh: '{name}出发' },
+    hubRoutesCount: { ko: '노선 {n}건', en: '{n} routes', ja: '路線 {n}件', zh: '航线 {n}条' },
+    hubRoutesSt_operating: { ko: '운항 중', en: 'In service', ja: '運航中', zh: '运营中' },
+    hubRoutesSt_scheduled: { ko: '운항 예정', en: 'Starting soon', ja: '運航予定', zh: '即将开航' },
+    hubRoutesSt_announced: { ko: '공식 발표', en: 'Announced', ja: '公式発表', zh: '官方发布' },
+    hubRoutesSt_charter: { ko: '전세기', en: 'Charter', ja: 'チャーター', zh: '包机' },
+    hubRoutesAirlineLbl: { ko: '항공사', en: 'Airline', ja: '航空会社', zh: '航空公司' },
+    hubRoutesWhen: { ko: '운항', en: 'Schedule', ja: '運航', zh: '班期' },
+    hubRoutesTime: { ko: '시각', en: 'Times', ja: '時刻', zh: '时刻' },
+    hubRoutesSrc: { ko: '출처', en: 'Source', ja: '出典', zh: '来源' },
+    hubRoutesAsk: { ko: '이 노선 단체·항공 문의', en: 'Group · air inquiry for this route', ja: 'この路線の団体・航空相談', zh: '本航线团体·航空咨询' },
+    hubRoutesNote: {
+      ko: '※ 운항 일정·요금·기종은 항공사 사정과 정부 인가에 따라 바뀔 수 있습니다. 출발 전 항공사 공식 예매 화면에서 요일·시각을 다시 확인하세요. ‘공식 발표’ 배지의 노선은 운수권 배분·발표 단계로 실제 취항 일정이 확정되지 않았습니다.',
+      en: 'Note: schedules, fares and aircraft may change with airline decisions and government approval. Recheck days and times on the airline’s official booking page before you fly. Routes marked “Announced” are at the traffic-rights or announcement stage, with no confirmed start date yet.',
+      ja: '※ 運航日程・運賃・機材は航空会社の事情や政府の認可により変わる場合があります。出発前に航空会社の公式予約画面で曜日・時刻を再確認してください。「公式発表」バッジの路線は運航権配分・発表段階で、実際の就航日程は未確定です。',
+      zh: '※ 班期、票价与机型可能因航司安排与政府批准而变化。出发前请再次在航司官方预订页面确认星期与时刻。标有“官方发布”的航线处于航权分配或发布阶段，实际开航日期尚未确定。'
+    },
+    hubRoutesEmpty: { ko: '조건에 맞는 노선이 없습니다.', en: 'No routes match this filter.', ja: '条件に合う路線がありません。', zh: '没有符合条件的航线。' },
+    hubRoutesCtaTitle: { ko: '단체 좌석·전세기 견적이 필요하신가요?', en: 'Need group seats or a charter quote?', ja: '団体座席・チャーターの見積りが必要ですか？', zh: '需要团体座位·包机报价吗？' },
+    hubRoutesCtaDesc: {
+      ko: '20인 이상 단체, 기업 출장, 전세기(차터)가 필요하면 노선과 날짜를 알려 주세요. 멤버스투어·맨투맨이 항공사 좌석과 일정을 확인해 견적을 드립니다.',
+      en: 'For groups of 20 or more, corporate travel or a charter, tell us the route and dates. MEMBERS Tour and MAN TO MAN will check airline seats and schedules and send a quote.',
+      ja: '20名以上の団体、企業出張、チャーターが必要な場合は路線と日付をお知らせください。メンバースツアー・マントゥマンが航空会社の座席と日程を確認して見積りをご案内します。',
+      zh: '20人以上团体、企业出差或包机需求，请告知航线与日期。MEMBERS Tour 与 MAN TO MAN 将核实航司座位与班期并为您报价。'
+    },
+    hubRoutesCtaBtn: { ko: '단체·항공 맞춤 상담', en: 'Group · air custom inquiry', ja: '団体・航空カスタム相談', zh: '团体·航空定制咨询' },
+    inqTplRoute: {
+      ko: '{airline} {from}~{to} 노선 단체·항공 문의를 드립니다.\n인원: \n출발일: \n왕복/편도: \n요청 사항: ',
+      en: 'I would like a group or air inquiry for the {airline} {from}–{to} route.\nParticipants: \nDeparture date: \nReturn/one-way: \nDetails: ',
+      ja: '{airline} {from}〜{to}線の団体・航空相談を希望します。\n人数: \n出発日: \n往復・片道: \nご要望: ',
+      zh: '想咨询{airline} {from}—{to}航线的团体·航空事宜。\n人数：\n出发日期：\n往返/单程：\n具体要求：'
+    },
+    inqTplRouteAll: {
+      ko: '신규 취항 노선 단체·항공 상담을 신청합니다.\n노선/지역: \n인원: \n출발일: \n요청 사항: ',
+      en: 'I would like a group or air inquiry about a new route.\nRoute/destination: \nParticipants: \nDeparture date: \nDetails: ',
+      ja: '新規就航路線の団体・航空相談を希望します。\n路線・地域: \n人数: \n出発日: \nご要望: ',
+      zh: '想咨询新开航线的团体·航空事宜。\n航线/地区：\n人数：\n出发日期：\n具体要求：'
+    },
+
+    /* ------------------------------------------------ 6) 현지 파트너·특파원 제보 창구 */
+    hubKicker6: { ko: 'SL 휴먼타임즈 허브 · 6', en: 'SL Human Times Hub · 6', ja: 'SL ヒューマンタイムズ ハブ・6', zh: 'SL 人类时报 中心·6' },
+    hubTipsTitle: { ko: '현지 파트너·특파원 제보 창구', en: 'Local partner & correspondent tip desk', ja: '現地パートナー・特派員の投稿窓口', zh: '当地伙伴·特派员爆料窗口' },
+    hubTipsSub: {
+      ko: '현지 여행사·가이드·호스트·기업 담당자, 그리고 각 지역의 독자 특파원이 보내는 소식을 기다립니다. 지역·국가, 제목, 소식 내용, 연락처만 남겨 주시면 편집국이 검수해 기사로 전합니다. 채택된 제보는 기사화 후 멤버스투어 B2B 입점 안내와 연결됩니다.',
+      en: 'We welcome news from local travel agencies, guides, hosts and company staff, and from reader correspondents in every region. Leave the region or country, a headline, the news itself and your contact, and our newsroom will review it and turn it into a story. Accepted tips are followed by guidance on MEMBERS Tour’s B2B partner programme.',
+      ja: '現地の旅行会社・ガイド・ホスト・企業担当者、そして各地域の読者特派員からの情報をお待ちしています。地域・国、見出し、内容、連絡先をお寄せいただければ、編集局が確認して記事化します。採用された投稿には、メンバースツアーのB2B参入案内もご案内します。',
+      zh: '欢迎当地旅行社、导游、主人、企业负责人以及各地读者特派员提供线索。只需留下地区·国家、标题、线索内容和联系方式，编辑部将审核并整理成报道。被采用的爆料在报道之后，还会为您对接 MEMBERS Tour 的B2B入驻说明。'
+    },
+    hubTipsType1T: { ko: '현지 파트너 제보', en: 'Local partner tip', ja: '現地パートナーの投稿', zh: '当地伙伴爆料' },
+    hubTipsType1D: {
+      ko: '현지 여행사·가이드·호스트·기업 담당자의 현장 소식. 새 노선·상품·행사·제휴 소식.',
+      en: 'Field news from local travel agencies, guides, hosts and company staff — new routes, products, events and partnerships.',
+      ja: '現地の旅行会社・ガイド・ホスト・企業担当者による現場のニュース。新路線・商品・イベント・提携の情報。',
+      zh: '来自当地旅行社、导游、主人、企业负责人的现场消息——新航线、产品、活动与合作。'
+    },
+    hubTipsType2T: { ko: '현지의 사람 추천', en: 'Recommend a local person', ja: '現地の人の推薦', zh: '推荐当地人' },
+    hubTipsType2D: {
+      ko: '인터뷰에 응해 주실 로컬 호스트·현지 가이드·장인·셰프·지자체 담당자 추천.',
+      en: 'Recommend a local host, guide, artisan, chef or local government official for an HX Interview.',
+      ja: 'インタビューに応じてくださるローカルホスト・現地ガイド・職人・シェフ・自治体担当者の推薦。',
+      zh: '推荐愿意接受HX访谈的当地主人、当地导游、匠人·主厨或地方政府负责人。'
+    },
+    hubTipsType3T: { ko: '일반 기사 송고', en: 'General story submission', ja: '一般記事の投稿', zh: '一般报道投稿' },
+    hubTipsType3D: {
+      ko: '현장에서 본 것, 들은 것을 그대로 보내는 독자·특파원 제보.',
+      en: 'A reader or correspondent tip: what you saw and heard on the ground, in your own words.',
+      ja: '現場で見たこと・聞いたことをそのまま送る読者・特派員の投稿。',
+      zh: '把现场所见所闻原样寄来的读者·特派员爆料。'
+    },
+    hubTipsBtn: { ko: '이 유형으로 제보하기', en: 'Send a tip of this type', ja: 'この種別で投稿する', zh: '以此类型爆料' },
+    hubTipsStepsTitle: { ko: '제보는 이렇게 처리됩니다', en: 'What happens to your tip', ja: '投稿の流れ', zh: '爆料处理流程' },
+    hubTipsStep1: { ko: '① 접수 — 유형·지역·제목·소식 내용·연락처를 남깁니다', en: '① Received — you leave the type, region, headline, news and contact', ja: '① 受付——種別・地域・見出し・内容・連絡先を記入', zh: '① 接收——填写类型·地区·标题·线索内容·联系方式' },
+    hubTipsStep2: { ko: '② 검수·취재 — 편집국이 사실 확인과 보완 취재를 합니다', en: '② Review — the newsroom verifies facts and fills the gaps', ja: '② 確認・取材——編集局が事実確認と補足取材を行う', zh: '② 审核·采访——编辑部核实事实并补充采访' },
+    hubTipsStep3: { ko: '③ 기사화 — 채택된 제보는 SL 휴먼타임즈에 게재됩니다', en: '③ Published — accepted tips appear in SL Human Times', ja: '③ 記事化——採用された投稿はSL ヒューマンタイムズに掲載', zh: '③ 成稿——被采用的线索将在 SL 人类时报刊载' },
+    hubTipsStep4: { ko: '④ B2B 입점 안내 — 희망자에게 멤버스투어 B2B 입점 안내를 연결합니다', en: '④ B2B guidance — interested partners are linked to MEMBERS Tour’s B2B partner programme', ja: '④ B2B参入案内——希望者にメンバースツアーのB2B参入案内をご案内', zh: '④ B2B入驻说明——为有意者对接 MEMBERS Tour 的B2B入驻说明' },
+    hubTipsSafe: {
+      ko: '여권번호·승인 QR 원본 등 민감한 개인정보는 제보에 적지 마세요. 연락처는 이메일 또는 메신저 ID만 적어 주세요.',
+      en: 'Do not include sensitive personal data such as passport numbers or original approval QR codes. For contact details, give only an email address or messenger ID.',
+      ja: 'パスポート番号・承認QRの原本など機密性の高い個人情報は投稿に書かないでください。連絡先はメールアドレスかメッセンジャーIDのみご記入ください。',
+      zh: '请勿在爆料中填写护照号码、批准二维码原件等敏感个人信息。联系方式只需填写电子邮箱或即时通讯ID。'
+    },
+    hubTipsNote: {
+      ko: '※ 제보가 채택을 보장하지 않으며, 기사화 여부와 시점은 편집국 검수 후 안내합니다. B2B 입점 관심은 선택이며, 입점 여부는 별도 심사를 거칩니다.',
+      en: 'Note: sending a tip does not guarantee publication; the newsroom will confirm whether and when it runs. Interest in the B2B programme is optional and joining is subject to a separate review.',
+      ja: '※ 投稿が採用を保証するものではなく、記事化の可否と時期は編集局の確認後にご案内します。B2B参入への関心は任意で、参入可否は別途審査を経ます。',
+      zh: '※ 爆料不保证一定采用，是否成稿及刊发时间由编辑部审核后告知。B2B入驻意向为可选项，能否入驻须另行审核。'
+    },
+    hubTipsCtaTitle: { ko: '지금 바로 제보하기', en: 'Send your tip now', ja: '今すぐ投稿する', zh: '立即爆料' },
+    hubTipsCtaDesc: {
+      ko: '상단 ‘기사 송고’ 버튼이나 위 유형 카드에서 바로 편집국으로 보낼 수 있습니다.',
+      en: 'Use the “Submit a story” button at the top or the type cards above to send it straight to the newsroom.',
+      ja: '上部の「記事投稿」ボタン、または上の種別カードから編集局へ直接送れます。',
+      zh: '可通过顶部“投稿”按钮或上方类型卡片直接发送到编辑部。'
+    },
+    hubTipsCtaBtn: { ko: '기사 송고 열기', en: 'Open the submission form', ja: '記事投稿を開く', zh: '打开投稿表单' },
+
+    /* ------------------------------------------------ 편집국 모달 확장 (현지 파트너 제보·현지의 사람 추천) */
+    edType: { ko: '송고 유형', en: 'Submission type', ja: '投稿種別', zh: '投稿类型' },
+    edType_general: { ko: '일반 기사 송고', en: 'General story submission', ja: '一般記事の投稿', zh: '一般报道投稿' },
+    edType_partner: { ko: '현지 파트너 제보', en: 'Local partner tip', ja: '現地パートナーの投稿', zh: '当地伙伴爆料' },
+    edType_interview: { ko: '현지의 사람 추천', en: 'Recommend a local person', ja: '現地の人の推薦', zh: '推荐当地人' },
+    edTypeHintGeneral: {
+      ko: '제목과 본문을 입력하면 편집국 접수함과 뉴스 목록에 바로 등록되는 데모입니다(이 브라우저에만 저장).',
+      en: 'Demo: enter a headline and body and the piece is filed in the desk inbox and story list at once (saved in this browser only).',
+      ja: 'デモ：見出しと本文を入れると編集局受付と記事一覧にすぐ登録されます（このブラウザにのみ保存）。',
+      zh: '演示：填写标题与正文后会立即登记到编辑部收件箱与报道列表（仅保存在本浏览器）。'
+    },
+    edTypeHintPartner: {
+      ko: '현지 여행사·가이드·호스트·기업 담당자의 현장 소식을 보내 주세요. 편집국 검수 후 기사화하며, 희망자에게 멤버스투어 B2B 입점 안내를 연결합니다.',
+      en: 'Send field news from local travel agencies, guides, hosts and company staff. The newsroom reviews and publishes it, then links interested senders to MEMBERS Tour’s B2B programme.',
+      ja: '現地の旅行会社・ガイド・ホスト・企業担当者の現場ニュースをお送りください。編集局の確認後に記事化し、希望者にはメンバースツアーのB2B参入案内をご案内します。',
+      zh: '欢迎发送当地旅行社、导游、主人、企业负责人的现场消息。编辑部审核后成稿，并为有意者对接 MEMBERS Tour 的B2B入驻说明。'
+    },
+    edTypeHintInterview: {
+      ko: '인터뷰에 응해 주실 로컬 호스트·현지 가이드·장인·셰프·지자체 담당자를 추천해 주세요. 편집국이 섭외·취재해 Q&A 기사로 전합니다.',
+      en: 'Recommend a local host, guide, artisan, chef or local government official for an interview. The newsroom arranges the interview and reports it as a Q&A.',
+      ja: 'インタビューに応じてくださるローカルホスト・現地ガイド・職人・シェフ・自治体担当者をご推薦ください。編集局がアポイント・取材を行いQ&A記事にします。',
+      zh: '请推荐愿意接受访谈的当地主人、当地导游、匠人·主厨或地方政府负责人。编辑部将安排邀约与采访并以问答报道呈现。'
+    },
+    edTipSub: {
+      ko: '현지 파트너 제보·현지의 사람 추천은 편집국이 검수한 뒤 기사화하며, 희망자에게 멤버스투어 B2B 입점 안내를 연결합니다. 접수 내용은 편집국으로 전달됩니다.',
+      en: 'Local partner tips and interview recommendations are reviewed by the newsroom before publication, and interested senders are linked to MEMBERS Tour’s B2B programme. Your tip is sent to the newsroom.',
+      ja: '現地パートナーの投稿・現地の人の推薦は編集局が確認してから記事化し、希望者にはメンバースツアーのB2B参入案内をご案内します。内容は編集局に届きます。',
+      zh: '当地伙伴爆料·当地人推荐由编辑部审核后成稿，并为有意者对接 MEMBERS Tour 的B2B入驻说明。所填内容将发送至编辑部。'
+    },
+    edRegion: { ko: '지역/국가', en: 'Region / country', ja: '地域・国', zh: '地区/国家' },
+    edPhRegion: { ko: '예: 일본 규슈 / 부산 해운대', en: 'e.g. Kyushu, Japan / Haeundae, Busan', ja: '例：日本・九州／釜山・海雲台', zh: '例如：日本九州／釜山海云台' },
+    edContact: { ko: '연락처 (이메일 또는 메신저 ID)', en: 'Contact (email or messenger ID)', ja: '連絡先（メールまたはメッセンジャーID）', zh: '联系方式（邮箱或即时通讯ID）' },
+    edPhContact: { ko: '예: name@email.com · KakaoTalk ID', en: 'e.g. name@email.com · KakaoTalk ID', ja: '例：name@email.com・KakaoTalk ID', zh: '例如：name@email.com · KakaoTalk ID' },
+    edB2b: { ko: 'B2B 입점 관심 (선택) — 멤버스투어 B2B 입점 안내를 받고 싶습니다', en: 'Interested in the B2B programme (optional) — send me MEMBERS Tour’s B2B partner guidance', ja: 'B2B参入に関心あり（任意）——メンバースツアーのB2B参入案内を受け取りたい', zh: '有意B2B入驻（可选）——希望收到 MEMBERS Tour 的B2B入驻说明' },
+    edSafe: {
+      ko: '여권번호·승인 QR 원본 등 민감한 개인정보는 적지 마세요. 연락처는 이메일 또는 메신저 ID만 적어 주세요.',
+      en: 'Do not enter sensitive personal data such as passport numbers or original approval QR codes. For contact details, give only an email address or messenger ID.',
+      ja: 'パスポート番号・承認QRの原本など機密性の高い個人情報は書かないでください。連絡先はメールアドレスかメッセンジャーIDのみご記入ください。',
+      zh: '请勿填写护照号码、批准二维码原件等敏感个人信息。联系方式只需填写电子邮箱或即时通讯ID。'
+    },
+    edRegionLbl: { ko: '지역/국가', en: 'Region / country', ja: '地域・国', zh: '地区/国家' },
+    edAuthorOpt: { ko: '작성자 · 이름 (선택)', en: 'Byline · name (optional)', ja: '執筆者・お名前（任意）', zh: '作者·姓名（可选）' },
+    edDekOpt: { ko: '요약 (선택)', en: 'Summary (optional)', ja: '要約（任意）', zh: '摘要（可选）' },
+    edBodyTip: { ko: '소식 내용', en: 'The news', ja: 'ニュースの内容', zh: '线索内容' },
+    edPhBodyTip: {
+      ko: '누가, 어디서, 언제, 무엇을 했는지 알려 주세요. 확인할 수 있는 사실과 출처를 함께 적으면 채택에 도움이 됩니다.',
+      en: 'Tell us who, where, when and what happened. Facts and sources we can check help your tip get accepted.',
+      ja: '誰が・どこで・いつ・何をしたのかをお書きください。確認できる事実と出典を添えると採用につながります。',
+      zh: '请说明谁、在哪里、何时、做了什么。写明可核实的事实与来源更有助于采用。'
+    },
+    edErrRegion: { ko: '지역/국가를 2자 이상 입력해 주세요.', en: 'Enter a region or country (at least 2 characters).', ja: '地域・国を2文字以上入力してください。', zh: '地区/国家请至少输入2个字。' },
+    edErrContact: { ko: '연락처(이메일 또는 메신저 ID)를 입력해 주세요.', en: 'Enter a contact (email or messenger ID).', ja: '連絡先（メールまたはメッセンジャーID）を入力してください。', zh: '请填写联系方式（邮箱或即时通讯ID）。' },
+    edErrNet: {
+      ko: '접수하지 못했습니다. 잠시 후 다시 시도하시거나 070-7547-5947로 연락해 주세요.',
+      en: 'Could not send your tip. Please try again shortly or call 070-7547-5947.',
+      ja: '受け付けできませんでした。しばらくして再度お試しいただくか、070-7547-5947までご連絡ください。',
+      zh: '未能提交。请稍后重试，或致电 070-7547-5947。'
+    },
+    edSending: { ko: '전송 중…', en: 'Sending…', ja: '送信中…', zh: '发送中…' },
+    edSubmitTip: { ko: '제보 보내기', en: 'Send the tip', ja: '投稿を送る', zh: '发送爆料' },
+    edDoneTitle: { ko: '제보가 접수되었습니다', en: 'Your tip has been received', ja: '投稿を受け付けました', zh: '爆料已提交' },
+    edDoneBody: {
+      ko: '관리자 검수 후 기사화 + 멤버스투어 B2B 입점 안내 연계로 이어집니다. 확인이 필요하면 편집국에서 연락드립니다.',
+      en: 'Our editors will review it for publication, followed by guidance on MEMBERS Tour’s B2B partner programme. The newsroom will contact you if we need to confirm anything.',
+      ja: '管理者の確認後に記事化し、メンバースツアーのB2B参入案内へつなげます。確認が必要な場合は編集局よりご連絡します。',
+      zh: '经管理员审核后将成稿，并对接 MEMBERS Tour 的B2B入驻说明。如需确认，编辑部会与您联系。'
+    },
+    edDoneAgain: { ko: '다른 제보 보내기', en: 'Send another tip', ja: '別の投稿を送る', zh: '再发一条爆料' },
+    edPending: { ko: '검수 대기', en: 'Pending review', ja: '確認待ち', zh: '待审核' },
+    toastTipFiled: {
+      ko: '제보가 편집국에 접수되었습니다. 관리자 검수 후 기사화합니다.',
+      en: 'Your tip has been received by the newsroom and will be reviewed for publication.',
+      ja: '投稿を編集局で受け付けました。確認のうえ記事化します。',
+      zh: '爆料已送达编辑部，审核后将成稿。'
+    },
+    edDel: { ko: '삭제', en: 'Delete', ja: '削除', zh: '删除' },
+    edDelConfirm: { ko: '삭제 확인', en: 'Confirm', ja: '削除確認', zh: '确认删除' },
+    edCount: { ko: '{n}건', en: '{n}', ja: '{n}件', zh: '{n}条' }
+  };
+  Object.keys(T_HUB2).forEach(function (k) { T[k] = T_HUB2[k]; });
+
   var INFO = {
     youth: {
       title: { ko: '청소년보호정책', en: 'Youth protection policy', ja: '青少年保護方針', zh: '青少年保护政策' },
@@ -417,8 +702,8 @@
   };
 
   var state = { lang: 'ko', cat: 'all', place: null, query: '', saved: [], hub: null };
-  var HUB_IDS = ['agencies', 'entry', 'calendar'];
-  var HUB_F = { reg: 'all', type: 'all', ent: 'all', month: 'all', field: 'all' };
+  var HUB_IDS = ['agencies', 'entry', 'calendar', 'human', 'routes', 'tips'];
+  var HUB_F = { reg: 'all', type: 'all', ent: 'all', month: 'all', field: 'all', rfrom: 'all' };
   var HUB_ACTIVE = null;   /* renderHub 가 채우는 현재 허브 id (이벤트 위임용) */
   var INQ = { ctx: null, busy: false };
   var $ = function (sel, root) { return (root || document).querySelector(sel); };
@@ -449,7 +734,8 @@
     return (window.HLT_ARTICLES || []).slice();
   }
   function allArticles() {
-    var saved = state.saved.slice();
+    /* 2026-12-27 — 현지 파트너 제보·현지의 사람 추천(pending)은 검수 전까지 공개 목록에 노출하지 않는다 */
+    var saved = state.saved.filter(function (a) { return !a.pending; }).slice();
     var list = saved.concat(baseArticles());
     return list.sort(function (a, b) { return new Date(b.date) - new Date(a.date); });
   }
@@ -547,6 +833,7 @@
     renderRank();
     renderChips();
     renderDeskList();
+    syncEditorType();
     renderHubNav();
     renderHub();
     var openId = currentHashId();
@@ -757,7 +1044,10 @@
       { id: '', k: 'hubTabStories' },
       { id: 'agencies', k: 'hubTabAgencies' },
       { id: 'entry', k: 'hubTabEntry' },
-      { id: 'calendar', k: 'hubTabCalendar' }
+      { id: 'calendar', k: 'hubTabCalendar' },
+      { id: 'human', k: 'hubTabHuman' },
+      { id: 'routes', k: 'hubTabRoutes' },
+      { id: 'tips', k: 'hubTabTips' }
     ];
     nav.innerHTML = items.map(function (it) {
       var on = (state.hub || '') === it.id;
@@ -792,7 +1082,10 @@
     panel.hidden = false;
     if (state.hub === 'agencies') panel.innerHTML = agenciesHTML();
     else if (state.hub === 'entry') panel.innerHTML = entryHTML();
-    else panel.innerHTML = calendarHTML();
+    else if (state.hub === 'calendar') panel.innerHTML = calendarHTML();
+    else if (state.hub === 'human') panel.innerHTML = humanHTML();
+    else if (state.hub === 'routes') panel.innerHTML = routesHTML();
+    else panel.innerHTML = tipsHTML();
   }
 
   /* ---------------------------------------------------------- 1) 관광청·대사관 허브 */
@@ -938,6 +1231,124 @@
       '<div class="hub-note">' + esc(t('hubCalNote')) + '</div>';
   }
 
+
+  /* ---------------------------------------------------------- 4) 「현지의 사람」 HX 인터뷰 */
+  function humanHTML() {
+    var H = HUBS.human || {};
+    var fieldIds = H.fieldIds || [];
+    var fieldCards = '';
+    fieldIds.forEach(function (id) {
+      var a = findArticle(id);
+      if (!a) return;
+      var th = a.img && a.img.src
+        ? '<img src="' + esc(a.img.src) + '" alt="' + esc(pick(a.title, state.lang)) + '" width="300" height="188" decoding="async">'
+        : '<span class="story-thumb story-thumb--text"><span>SL</span></span>';
+      fieldCards += '<a class="hcard hucard" href="#/article/' + esc(a.id) + '" data-open="' + esc(a.id) + '">' + th +
+        '<span class="hucard-body"><span class="hucard-badges"><span class="hb hb--human">' + esc(t('hubHumanBadge')) + '</span>' +
+        '<span class="hb hb--field">' + esc(t('hubHumanFieldBadge')) + '</span></span>' +
+        '<strong class="hucard-title">' + esc(pick(a.title, state.lang)) + '</strong>' +
+        '<small class="hucard-meta">' + esc(pick(a.place, state.lang)) + ' · ' + esc(fmtDate(a.date)) + '</small></span></a>';
+    });
+    var types = [1, 2, 3, 4].map(function (n) {
+      return '<div class="hu-type"><b>' + esc(t('hubHumanType' + n + 'T')) + '</b><p>' + esc(t('hubHumanType' + n + 'D')) + '</p></div>';
+    }).join('');
+    var col = H.columnId ? '<a class="hcard-art hu-col-link" href="#/article/' + esc(H.columnId) + '" data-open="' + esc(H.columnId) + '">' + esc(t('hubHumanColumnLink')) + ' →</a>' : '';
+    return '<div class="hub-head"><span class="hub-kicker">' + esc(t('hubKicker4')) + '</span>' +
+        '<h2 class="hub-title">' + esc(t('hubHumanTitle')) + '</h2>' +
+        '<p class="hub-sub">' + esc(t('hubHumanSub')) + '</p></div>' +
+      '<div class="hu-quote"><p>“' + esc(t('hubHumanQuote')) + '”</p><cite>' + esc(t('hubHumanQuoteSrc')) + '</cite>' + col + '</div>' +
+      '<div class="hu-status" role="note"><b>' + esc(t('hubHumanStatusT')) + '</b><p>' + esc(t('hubHumanStatusB')) + '</p></div>' +
+      '<section class="hu-sec"><h3 class="hu-sec-h"><span class="hb hb--human">' + esc(t('hubHumanBadge')) + '</span> ' + esc(t('hubHumanTypesH')) + '</h3>' +
+        '<div class="hu-types">' + types + '</div></section>' +
+      '<section class="hu-sec"><h3 class="hu-sec-h">' + esc(t('hubHumanFieldH')) + '</h3>' +
+        '<p class="entry-foot">' + esc(t('hubHumanFieldNote')) + '</p>' +
+        '<div class="hu-grid">' + fieldCards + '</div></section>' +
+      '<div class="hub-cta"><div class="hub-cta-tx"><strong>' + esc(t('hubHumanRecT')) + '</strong><p>' + esc(t('hubHumanRecD')) + '</p></div>' +
+        '<span class="hub-cta-btns"><button type="button" class="btn-gold" data-open-editor="interview">' + esc(t('hubHumanCtaRec')) + '</button>' +
+        '<button type="button" class="btn-gold btn-gold--ghost" data-open-editor="partner">' + esc(t('hubHumanCtaPartner')) + '</button></span></div>';
+  }
+
+  /* ---------------------------------------------------------- 5) 신규 취항·지방공항 노선 보드 */
+  var ROUTE_GROUPS = ['icn', 'pus', 'cjj', 'yny', 'other', 'intl'];
+  function routeCard(r) {
+    var st = r.status || 'operating';
+    var facts = '<div><dt>' + esc(t('hubRoutesWhen')) + '</dt><dd>' + esc(loc(r.when)) + '</dd></div>' +
+      (r.times ? '<div><dt>' + esc(t('hubRoutesTime')) + '</dt><dd>' + esc(loc(r.times)) + '</dd></div>' : '');
+    var acts = '<button type="button" class="hcard-ask" data-ask="route" data-id="' + esc(r.id) + '">' + esc(t('hubRoutesAsk')) + '</button>';
+    if (r.url) acts += officialLink(r.url, t('hubOpenOfficial'));
+    return '<article class="rcard">' +
+      '<div class="rcard-top"><span class="rcard-airline">' + esc(t('hubRoutesAirlineLbl')) + ' · ' + esc(loc(r.airline)) + '</span>' +
+      '<span class="hcard-badges"><span class="hb hb--st hb--st-' + esc(st) + '">' + esc(t('hubRoutesSt_' + st)) + '</span></span></div>' +
+      '<h3 class="rcard-route">' + esc(loc(r.fromName)) + ' <span class="rt-arrow" aria-hidden="true">→</span> ' + esc(loc(r.to)) + '</h3>' +
+      '<dl class="rcard-facts">' + facts + '</dl>' +
+      '<p class="hcard-desc">' + esc(loc(r.note)) + '</p>' +
+      '<p class="rcard-src">' + esc(t('hubRoutesSrc')) + ' · ' + esc(loc(r.src)) + '</p>' +
+      '<div class="hcard-actions">' + acts + '</div>' +
+      '</article>';
+  }
+  function routesHTML() {
+    var all = (HUBS.routes || []).slice();
+    var list = all.filter(function (r) { return HUB_F.rfrom === 'all' || r.from === HUB_F.rfrom; });
+    var fromItems = [['all', t('hubAll')], ['icn', t('hubRoutesFrom_icn')], ['pus', t('hubRoutesFrom_pus')], ['cjj', t('hubRoutesFrom_cjj')], ['yny', t('hubRoutesFrom_yny')], ['other', t('hubRoutesFrom_other')], ['intl', t('hubRoutesFrom_intl')]];
+    /* 정렬: 출발 공항 묶음 → 운항 예정(시작일 빠른 순) → 공식 발표 → 운항 중(최근 취항 순) → 전세기 */
+    var ST_RANK = { scheduled: 0, announced: 1, operating: 2, charter: 3 };
+    var sortKey = function (r) { return r.start || '9999-12-31'; };
+    list = list.slice().sort(function (a, b) {
+      var ia = ROUTE_GROUPS.indexOf(a.from), ib = ROUTE_GROUPS.indexOf(b.from);
+      if (ia !== ib) return ia - ib;
+      var sa = ST_RANK[a.status], sb = ST_RANK[b.status];
+      if (sa !== sb) return sa - sb;
+      var ka = sortKey(a), kb = sortKey(b);
+      if (ka !== kb) return (a.status === 'operating') ? (ka < kb ? 1 : -1) : (ka < kb ? -1 : 1);
+      return 0;
+    });
+    var body = '';
+    if (list.length) {
+      ROUTE_GROUPS.forEach(function (g) {
+        var items = list.filter(function (r) { return r.from === g; });
+        if (!items.length) return;
+        var gName = t('hubRoutesFrom_' + g);
+        body += '<section class="rt-group"><h3 class="rt-group-h">' + esc(t('hubRoutesGroup', { name: gName })) +
+          ' <span class="rt-group-n">' + esc(t('hubRoutesCount', { n: items.length })) + '</span></h3>' +
+          '<div class="rt-grid">' + items.map(routeCard).join('') + '</div></section>';
+      });
+    } else {
+      body = '<p class="empty">' + esc(t('hubRoutesEmpty')) + '</p>';
+    }
+    return '<div class="hub-head"><span class="hub-kicker">' + esc(t('hubKicker5')) + '</span>' +
+        '<h2 class="hub-title">' + esc(t('hubRoutesTitle')) + '</h2>' +
+        '<p class="hub-sub">' + esc(t('hubRoutesSub')) + '</p></div>' +
+      hubChips('hubRoutesFilterFrom', 'rfrom', fromItems, HUB_F.rfrom) +
+      '<p class="hub-count">' + esc(t('hubRoutesCount', { n: list.length })) + '</p>' +
+      body +
+      '<div class="hub-note">' + esc(t('hubRoutesNote')) + '</div>' +
+      '<div class="hub-cta"><div class="hub-cta-tx"><strong>' + esc(t('hubRoutesCtaTitle')) + '</strong><p>' + esc(t('hubRoutesCtaDesc')) + '</p></div>' +
+      '<button type="button" class="btn-gold" data-ask="routeAll">' + esc(t('hubRoutesCtaBtn')) + '</button></div>';
+  }
+
+  /* ---------------------------------------------------------- 6) 현지 파트너·특파원 제보 창구 */
+  function tipsHTML() {
+    var types = [
+      { id: 'partner', n: 1 },
+      { id: 'interview', n: 2 },
+      { id: 'general', n: 3 }
+    ].map(function (x) {
+      return '<div class="tip-type">' +
+        '<h3>' + esc(t('hubTipsType' + x.n + 'T')) + '</h3><p>' + esc(t('hubTipsType' + x.n + 'D')) + '</p>' +
+        '<button type="button" class="hcard-ask" data-open-editor="' + x.id + '">' + esc(t('hubTipsBtn')) + '</button></div>';
+    }).join('');
+    var steps = [1, 2, 3, 4].map(function (n) { return '<li>' + esc(t('hubTipsStep' + n)) + '</li>'; }).join('');
+    return '<div class="hub-head"><span class="hub-kicker">' + esc(t('hubKicker6')) + '</span>' +
+        '<h2 class="hub-title">' + esc(t('hubTipsTitle')) + '</h2>' +
+        '<p class="hub-sub">' + esc(t('hubTipsSub')) + '</p></div>' +
+      '<div class="tip-types">' + types + '</div>' +
+      '<section class="hu-sec"><h3 class="hu-sec-h">' + esc(t('hubTipsStepsTitle')) + '</h3><ol class="tip-steps">' + steps + '</ol></section>' +
+      '<div class="hub-note"><b>' + esc(t('edSafe')) + '</b></div>' +
+      '<div class="hub-note">' + esc(t('hubTipsNote')) + '</div>' +
+      '<div class="hub-cta"><div class="hub-cta-tx"><strong>' + esc(t('hubTipsCtaTitle')) + '</strong><p>' + esc(t('hubTipsCtaDesc')) + '</p></div>' +
+      '<button type="button" class="btn-gold" data-open-editor="general">' + esc(t('hubTipsCtaBtn')) + '</button></div>';
+  }
+
   /* ---------------------------------------------------------- 허브 → 상담·견적 문의 시트 */
   var REG_KO = { korea: '한국', asia: '아시아', europe: '유럽', americas: '미주', oceania: '대양주' };
   var FIELD_KO = { mice: 'MICE', expo: '전시회', golf: '골프·파크골프', intl: '국제대회', winter: '겨울축제' };
@@ -981,6 +1392,19 @@
         ctxLabel: loc(ev.title) + ' · ' + loc(ev.period),
         prefill: t('inqTplEvent', { title: loc(ev.title), period: loc(ev.period) })
       };
+    }
+    if (kind === 'route') {
+      var rt = byId(HUBS.routes, id); if (!rt) return null;
+      var tag = String(rt.fromName.ko || '').replace(/\(.*$/, '').replace(/\//g, '·') || 'SL 휴먼타임즈';
+      return {
+        tagKo: tag, regionKo: tag, subKo: rt.to.ko, typeKo: '단체 항공·전세기', periodKo: rt.start || rt.when.ko,
+        srcKo: '신규 취항 노선 보드 · ' + rt.airline.ko + ' ' + rt.fromName.ko + '~' + rt.to.ko,
+        ctxLabel: loc(rt.airline) + ' · ' + loc(rt.fromName) + ' → ' + loc(rt.to),
+        prefill: t('inqTplRoute', { airline: loc(rt.airline), from: loc(rt.fromName), to: loc(rt.to) })
+      };
+    }
+    if (kind === 'routeAll') {
+      return { tagKo: 'SL 휴먼타임즈', regionKo: '', subKo: '', typeKo: '단체 항공·전세기', periodKo: '', srcKo: '신규 취항 노선 보드 · 전체 상담', ctxLabel: t('hubRoutesCtaBtn'), prefill: t('inqTplRouteAll') };
     }
     return null;
   }
@@ -1216,54 +1640,55 @@
   }
 
   /* ------------------------------------------------------------------ desk */
-  function renderDeskList() {
-    var list = $('#edList');
-    var empty = $('#edListEmpty');
-    var count = $('#edListCount');
-    if (!list) return;
-    list.innerHTML = state.saved.map(function (a) {
-      return '<li data-id="' + esc(a.id) + '"><span class="ed-li-txt"><b>' + esc(pick(a.title, 'ko')) + '</b>' +
-        '<small>' + esc(catLabel(a.cat)) + ' · ' + esc(a.author || '') + ' · ' + esc(fmtDate(a.date, true)) + '</small></span>' +
-        '<button type="button" class="ed-del" data-del="' + esc(a.id) + '">' + (state.lang === 'ko' ? '삭제' : 'Delete') + '</button></li>';
-    }).join('');
-    empty.hidden = state.saved.length > 0;
-    count.textContent = state.saved.length ? state.saved.length + (state.lang === 'ko' ? '건' : '') : '';
-  }
+  /* 2026-12-27 — 편집국 모달 「송고 유형」 확장: 일반 기사 송고 / 현지 파트너 제보 / 현지의 사람 추천 */
+  var ED_TYPES = ['general', 'partner', 'interview'];
+  var ED_BUSY = false;
 
-  function fileStory(e) {
-    e.preventDefault();
-    var headline = $('#edHeadline').value.trim();
-    var cat = $('#edCat').value || 'korea';
-    var author = $('#edAuthor').value.trim();
-    var dek = $('#edDek').value.trim();
-    var body = $('#edBody').value.trim();
-    var err = $('#edError');
-    var msg = '';
-    if (headline.length < 2) msg = t('edErrTitle');
-    else if (!author) msg = t('edErrAuthor');
-    else if (dek.length < 5) msg = t('edErrDek');
-    else if (body.length < 10) msg = t('edErrBody');
-    if (msg) {
-      err.textContent = msg;
-      err.hidden = false;
-      ($('#edHeadline').value.trim().length < 2 ? $('#edHeadline') : $('#edBody')).focus();
-      return;
+  function edType() {
+    var el = $('#edType');
+    var v = el ? el.value : 'general';
+    return ED_TYPES.indexOf(v) >= 0 ? v : 'general';
+  }
+  function syncEditorType() {
+    var type = edType();
+    var isTip = type !== 'general';
+    var typeSel = $('#edType');
+    if (typeSel) {
+      typeSel.innerHTML = ED_TYPES.map(function (k) {
+        return '<option value="' + k + '">' + esc(t('edType_' + k)) + '</option>';
+      }).join('');
+      typeSel.value = type;
     }
-    err.hidden = true;
-    var paras = body.split(/\n{2,}/).map(function (s) { return s.replace(/\s+$/gm, '').trim(); }).filter(Boolean);
-    var article = {
-      id: 'desk-' + Date.now().toString(36),
-      isUser: true,
-      cat: cat,
-      author: author,
-      date: new Date().toISOString(),
-      read: Math.max(2, Math.round(body.length / 420)),
-      place: { ko: '제보', en: 'Tip', ja: '投稿', zh: '来稿' },
-      title: { ko: headline },
-      dek: { ko: dek },
-      body: { ko: paras }
-    };
-    state.saved.unshift(article);
+    var hintKey = 'edTypeHint' + type.charAt(0).toUpperCase() + type.slice(1);
+    var hint = $('#edTypeHint'); if (hint) hint.textContent = t(hintKey);
+    var sub = $('#edSub'); if (sub) sub.textContent = isTip ? t('edTipSub') : t('edSub');
+    var tf = $('#edTipFields'); if (tf) tf.hidden = !isTip;
+    var b2b = $('#edB2bWrap'); if (b2b) b2b.hidden = !isTip;
+    var safe = $('#edSafe'); if (safe) safe.hidden = !isTip;
+    ['#edRegion', '#edContact', '#edB2b'].forEach(function (sel) { var el = $(sel); if (el) el.disabled = !isTip; });
+    var aLbl = $('#edAuthorLbl'); if (aLbl) aLbl.textContent = isTip ? t('edAuthorOpt') : t('edAuthor');
+    var dLbl = $('#edDekLbl'); if (dLbl) dLbl.textContent = isTip ? t('edDekOpt') : t('edDek');
+    var bLbl = $('#edBodyLbl'); if (bLbl) bLbl.textContent = isTip ? t('edBodyTip') : t('edBody');
+    var bEl = $('#edBody'); if (bEl) bEl.setAttribute('placeholder', isTip ? t('edPhBodyTip') : t('edPhBody'));
+    var aEl = $('#edAuthor'); if (aEl) aEl.required = !isTip;
+    var dEl = $('#edDek'); if (dEl) dEl.required = !isTip;
+    var btn = $('#edSubmitBtn');
+    if (btn && !ED_BUSY) btn.textContent = isTip ? t('edSubmitTip') : t('edSubmit');
+  }
+  function openEditorWith(type) {
+    var sel = $('#edType');
+    if (sel) sel.value = ED_TYPES.indexOf(type) >= 0 ? type : 'general';
+    var done = $('#edDone'), form = $('#submitForm');
+    if (done) { done.hidden = true; done.innerHTML = ''; }
+    if (form) form.hidden = false;
+    var err = $('#edError'); if (err) { err.hidden = true; err.textContent = ''; }
+    ED_BUSY = false;
+    syncEditorType();
+    openSheet('editor');
+    var sc = $('#editorSheet .sheet-scroll'); if (sc) sc.scrollTop = 0;
+  }
+  function saveArticle(a) {
+    state.saved.unshift(a);
     persistSaved();
     renderDeskList();
     renderTicker();
@@ -1271,11 +1696,159 @@
     renderCards();
     renderRank();
     renderChips();
-    $('#submitForm').reset();
-    $('#edAuthor').value = author;
-    toast(t('toastFiled'));
-    var first = $('#edList li');
-    if (first) first.scrollIntoView({ block: 'nearest' });
+  }
+
+  function renderDeskList() {
+    var list = $('#edList');
+    var empty = $('#edListEmpty');
+    var count = $('#edListCount');
+    if (!list) return;
+    list.innerHTML = state.saved.map(function (a) {
+      var tag = a.pending
+        ? '<span class="hb hb--st hb--st-scheduled ed-pending">' + esc(t('edPending')) + '</span> ' + esc(t('edType_' + (a.tipType || 'partner'))) + ' · '
+        : '';
+      return '<li data-id="' + esc(a.id) + '"><span class="ed-li-txt"><b>' + esc(pick(a.title, 'ko')) + '</b>' +
+        '<small>' + tag + esc(catLabel(a.cat)) + ' · ' + esc(a.author || '') + ' · ' + esc(fmtDate(a.date, true)) + '</small></span>' +
+        '<button type="button" class="ed-del" data-del="' + esc(a.id) + '">' + esc(t('edDel')) + '</button></li>';
+    }).join('');
+    empty.hidden = state.saved.length > 0;
+    count.textContent = state.saved.length ? t('edCount', { n: state.saved.length }) : '';
+  }
+
+  function fileStory(e) {
+    e.preventDefault();
+    if (ED_BUSY) return;
+    var type = edType();
+    var isTip = type !== 'general';
+    var headline = $('#edHeadline').value.trim();
+    var cat = $('#edCat').value || 'korea';
+    var author = $('#edAuthor').value.trim();
+    var dek = $('#edDek').value.trim();
+    var body = $('#edBody').value.trim();
+    var region = isTip ? String($('#edRegion').value || '').trim() : '';
+    var contact = isTip ? String($('#edContact').value || '').trim() : '';
+    var b2bEl = $('#edB2b');
+    var b2b = isTip && !!(b2bEl && b2bEl.checked);
+    var err = $('#edError');
+    var msg = '';
+    var focusEl = $('#edHeadline');
+    if (isTip) {
+      if (region.length < 2) { msg = t('edErrRegion'); focusEl = $('#edRegion'); }
+      else if (headline.length < 2) { msg = t('edErrTitle'); focusEl = $('#edHeadline'); }
+      else if (body.length < 10) { msg = t('edErrBody'); focusEl = $('#edBody'); }
+      else if (contact.length < 2) { msg = t('edErrContact'); focusEl = $('#edContact'); }
+    } else {
+      if (headline.length < 2) { msg = t('edErrTitle'); focusEl = $('#edHeadline'); }
+      else if (!author) { msg = t('edErrAuthor'); focusEl = $('#edAuthor'); }
+      else if (dek.length < 5) { msg = t('edErrDek'); focusEl = $('#edDek'); }
+      else if (body.length < 10) { msg = t('edErrBody'); focusEl = $('#edBody'); }
+    }
+    if (msg) {
+      err.textContent = msg;
+      err.hidden = false;
+      if (focusEl) focusEl.focus();
+      return;
+    }
+    err.hidden = true;
+    var paras = body.split(/\n{2,}/).map(function (s) { return s.replace(/\s+$/gm, '').trim(); }).filter(Boolean);
+
+    if (!isTip) {
+      /* 기존 일반 기사 송고(편집국 데모 · localStorage) — 동작 그대로 유지 */
+      var article = {
+        id: 'desk-' + Date.now().toString(36),
+        isUser: true,
+        cat: cat,
+        author: author,
+        date: new Date().toISOString(),
+        read: Math.max(2, Math.round(body.length / 420)),
+        place: { ko: '제보', en: 'Tip', ja: '投稿', zh: '来稿' },
+        title: { ko: headline },
+        dek: { ko: dek },
+        body: { ko: paras }
+      };
+      saveArticle(article);
+      $('#submitForm').reset();
+      $('#edAuthor').value = author;
+      syncEditorType();
+      toast(t('toastFiled'));
+      var first = $('#edList li');
+      if (first) first.scrollIntoView({ block: 'nearest' });
+      return;
+    }
+
+    /* 현지 파트너 제보 · 현지의 사람 추천 — 편집국 inquiries 로 접수 + 검수 대기로 접수함에 보관 */
+    var useDek = dek.length >= 5 ? dek : body.replace(/\s+/g, ' ').slice(0, 140);
+    var useAuthor = author || t('edType_' + type);
+    var tipKo = type === 'partner' ? '현지 파트너 제보' : '현지의 사람 추천';
+    var lines = [
+      '[' + region + '] ' + tipKo,
+      '유형: ' + tipKo,
+      '지역/국가: ' + region,
+      '제목: ' + headline,
+      '연락처: ' + contact,
+      'B2B 입점 관심: ' + (b2b ? '예 — 멤버스투어 B2B 입점 안내 연계 희망' : '아니오'),
+      '소식 내용:',
+      body,
+      '[SL 휴먼타임즈] 기사 송고 · 현지 파트너·특파원 제보 창구',
+      '[개인정보 수집·이용 동의] 예'
+    ];
+    var isEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(contact);
+    var payload = {
+      kind: 'general', name: (author || region || t('edType_' + type)).slice(0, 40), phone: '', email: isEmail ? contact.slice(0, 80) : '',
+      message: lines.join('\n'), lang: state.lang, status: 'new', site: 'mantoman'
+    };
+    ED_BUSY = true;
+    var btn = $('#edSubmitBtn');
+    if (btn) { btn.disabled = true; btn.textContent = t('edSending'); }
+    function fail() {
+      ED_BUSY = false;
+      if (btn) { btn.disabled = false; btn.textContent = t('edSubmitTip'); }
+      err.textContent = t('edErrNet'); err.hidden = false;
+    }
+    function ok() {
+      ED_BUSY = false;
+      if (btn) { btn.disabled = false; btn.textContent = t('edSubmitTip'); }
+      saveArticle({
+        id: 'desk-' + Date.now().toString(36),
+        isUser: true,
+        pending: true,
+        tipType: type,
+        region: region,
+        contact: contact,
+        b2b: b2b,
+        cat: cat,
+        author: useAuthor,
+        date: new Date().toISOString(),
+        read: Math.max(2, Math.round(body.length / 420)),
+        place: { ko: region, en: region, ja: region, zh: region },
+        title: { ko: headline },
+        dek: { ko: useDek },
+        body: { ko: paras }
+      });
+      $('#submitForm').reset();
+      var tsel = $('#edType'); if (tsel) tsel.value = type;
+      syncEditorType();
+      var form = $('#submitForm'), done = $('#edDone');
+      if (form) form.hidden = true;
+      if (done) {
+        done.innerHTML = '<div class="ok-box"><b>' + esc(t('edDoneTitle')) + '</b><p>' + esc(t('edDoneBody')) + '</p></div>' +
+          '<div class="ed-actions"><button type="button" class="btn-primary" data-ed-again="' + esc(type) + '">' + esc(t('edDoneAgain')) + '</button>' +
+          '<button type="button" class="btn-ghost" data-close="editor">' + esc(t('edCancel')) + '</button></div>';
+        done.hidden = false;
+      }
+      toast(t('toastTipFiled'));
+      var sc = $('#editorSheet .sheet-scroll'); if (sc) sc.scrollTop = 0;
+    }
+    try {
+      fetch(SB.url + '/rest/v1/inquiries', {
+        method: 'POST',
+        headers: { 'apikey': SB.key, 'Authorization': 'Bearer ' + SB.key, 'Content-Type': 'application/json', 'Prefer': 'return=minimal' },
+        body: JSON.stringify(payload)
+      }).then(function (r) {
+        if (!r.ok) throw new Error('supabase ' + r.status);
+        ok();
+      }).catch(fail);
+    } catch (e2) { fail(); }
   }
 
   /* ---------------------------------------------------------------- toast */
@@ -1362,6 +1935,11 @@
       }
       var hfBtn = e.target.closest('[data-hf]');
       if (hfBtn) { HUB_F[hfBtn.getAttribute('data-hf')] = hfBtn.getAttribute('data-hv'); renderHub(); return; }
+      /* 2026-12-27 — 허브 CTA·유형 카드에서 편집국 모달을 유형 지정해 바로 열기 */
+      var edOpen = e.target.closest('[data-open-editor]');
+      if (edOpen) { openEditorWith(edOpen.getAttribute('data-open-editor')); return; }
+      var edAgain = e.target.closest('[data-ed-again]');
+      if (edAgain) { openEditorWith(edAgain.getAttribute('data-ed-again')); return; }
       var askBtn = e.target.closest('[data-ask]');
       if (askBtn) { openInquiryFor(askBtn.getAttribute('data-ask'), askBtn.getAttribute('data-id')); return; }
       var langBtn = e.target.closest('#langSwitch button');
@@ -1375,7 +1953,7 @@
         var id = delBtn.getAttribute('data-del');
         if (delBtn.getAttribute('data-armed') !== '1') {
           delBtn.setAttribute('data-armed', '1');
-          delBtn.textContent = state.lang === 'ko' ? '삭제 확인' : 'Confirm';
+          delBtn.textContent = t('edDelConfirm');
           return;
         }
         state.saved = state.saved.filter(function (a) { return a.id !== id; });
@@ -1436,9 +2014,10 @@
       renderNav(); renderLead(); renderCards(); renderChips();
     });
 
-    $('#openEditor').addEventListener('click', function () { openSheet('editor'); });
-    $('#openEditor2').addEventListener('click', function () { openSheet('editor'); });
+    $('#openEditor').addEventListener('click', function () { openEditorWith('general'); });
+    $('#openEditor2').addEventListener('click', function () { openEditorWith('general'); });
     $('#submitForm').addEventListener('submit', fileStory);
+    var edTypeSel = $('#edType'); if (edTypeSel) edTypeSel.addEventListener('change', function () { var d = $('#edDone'); if (d) { d.hidden = true; d.innerHTML = ''; } var f = $('#submitForm'); if (f) f.hidden = false; syncEditorType(); });
     var iqf = $('#inqForm'); if (iqf) iqf.addEventListener('submit', submitInquiry);
 
     $('#tickerPause').addEventListener('click', function (e) {

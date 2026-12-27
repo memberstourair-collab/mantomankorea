@@ -1838,61 +1838,63 @@ body:has(#mmGate) #mbkFab{opacity:0!important;pointer-events:none!important}
 .hero-grid>div{min-width:0}
 
 /* ── ② 테마관 한 줄 ─────────────────────────────────────────────── */
-#channels.theme-sec{margin:9px 0 4px;padding:0;scroll-margin-top:76px}
+#channels.theme-sec{margin:9px 0 1px;padding:0;scroll-margin-top:76px}
+/* 2026-12-28 — 「채널」 줄 — 국내·해외 바로가기 아래 두 번째 줄 (테마관과 같은 칩 스타일) */
+#channelSec.theme-sec{margin:0 0 4px;padding:0;scroll-margin-top:76px}
 .theme-hall{display:flex;align-items:center;gap:7px;overflow-x:auto;overflow-y:hidden;
   -webkit-overflow-scrolling:touch;scrollbar-width:none;-ms-overflow-style:none;
   padding:2px 2px 5px;margin:0 -2px;max-width:100%}
 .theme-hall::-webkit-scrollbar{display:none}
 .theme-hall-hd{flex:0 0 auto;display:inline-flex;align-items:center;height:40px;padding:0 12px;border-radius:999px;
   background:linear-gradient(135deg,#0B8C86,#06807D);color:#fff;font-size:12px;font-weight:800;letter-spacing:.02em;white-space:nowrap}
-#themeHall>.themebar,#themeHall>.lvh-promo-wrap,#themeHall>.mlv-bar-wrap,#themeHall>.mfn-bar-wrap,#themeHall>.sj-bar-wrap{display:contents!important}
-#themeHall .themebar-hd{display:none!important}
-#themeHall .themebar-b,
-#themeHall .lvh-promo,
-#themeHall .mlv-bar,
-#themeHall .mfn-bar,
-#themeHall .th-chip{flex:0 0 auto;display:inline-flex;align-items:center;gap:7px;width:auto;min-width:0;height:40px;margin:0;
+.theme-hall>.themebar,.theme-hall>.lvh-promo-wrap,.theme-hall>.mlv-bar-wrap,.theme-hall>.mfn-bar-wrap,.theme-hall>.sj-bar-wrap{display:contents!important}
+.theme-hall .themebar-hd{display:none!important}
+.theme-hall .themebar-b,
+.theme-hall .lvh-promo,
+.theme-hall .mlv-bar,
+.theme-hall .mfn-bar,
+.theme-hall .th-chip{flex:0 0 auto;display:inline-flex;align-items:center;gap:7px;width:auto;min-width:0;height:40px;margin:0;
   padding:0 12px 0 6px;border-radius:999px;border:1px solid #DCEDE9;background:#fff;color:#123230;
   box-shadow:0 6px 14px -12px rgba(10,90,88,.55);text-align:left;text-decoration:none;font-style:normal;line-height:1;
   font-size:12.5px;font-weight:800;letter-spacing:-.02em;white-space:nowrap;cursor:pointer;
   transition:border-color .12s,transform .12s}
-#themeHall .themebar-b:hover,#themeHall .lvh-promo:hover,#themeHall .mlv-bar:hover,#themeHall .mfn-bar:hover,#themeHall .th-chip:hover{transform:none;border-color:#9FE0DA}
-#themeHall .themebar-b:active,#themeHall .lvh-promo:active,#themeHall .mlv-bar:active,#themeHall .mfn-bar:active,#themeHall .th-chip:active{transform:scale(.97)}
-#themeHall .tb-ic,#themeHall .lvh-promo-ic,#themeHall .mlv-bar-ic,#themeHall .mfn-ic,#themeHall .th-ic{
+.theme-hall .themebar-b:hover,.theme-hall .lvh-promo:hover,.theme-hall .mlv-bar:hover,.theme-hall .mfn-bar:hover,.theme-hall .th-chip:hover{transform:none;border-color:#9FE0DA}
+.theme-hall .themebar-b:active,.theme-hall .lvh-promo:active,.theme-hall .mlv-bar:active,.theme-hall .mfn-bar:active,.theme-hall .th-chip:active{transform:scale(.97)}
+.theme-hall .tb-ic,.theme-hall .lvh-promo-ic,.theme-hall .mlv-bar-ic,.theme-hall .mfn-ic,.theme-hall .th-ic{
   width:28px;height:28px;flex:0 0 28px;display:grid;place-items:center;border-radius:999px;font-size:15px;line-height:1;background:#EAF7F4;border:0;box-shadow:none}
-#themeHall .tb-tx,#themeHall .lvh-promo-tx,#themeHall .mlv-bar-tx,#themeHall .mfn-tx,#themeHall .th-tx{display:block;min-width:0;flex:0 0 auto;line-height:1.2}
-#themeHall .tb-tx b,#themeHall .lvh-promo-tx b,#themeHall .mlv-bar-tx b,#themeHall .mfn-tx b,#themeHall .th-tx b{
+.theme-hall .tb-tx,.theme-hall .lvh-promo-tx,.theme-hall .mlv-bar-tx,.theme-hall .mfn-tx,.theme-hall .th-tx{display:block;min-width:0;flex:0 0 auto;line-height:1.2}
+.theme-hall .tb-tx b,.theme-hall .lvh-promo-tx b,.theme-hall .mlv-bar-tx b,.theme-hall .mfn-tx b,.theme-hall .th-tx b{
   display:block;font-size:12.5px;font-weight:800;letter-spacing:-.02em;color:#123230;white-space:nowrap}
-#themeHall .tb-tx small,#themeHall .lvh-promo-tx small,#themeHall .mlv-bar-tx small,#themeHall .mfn-tx small{display:none!important}
-#themeHall .tb-go,#themeHall .lvh-promo-go,#themeHall .mlv-bar-go,#themeHall .mfn-go{display:none!important}
-#themeHall .themebar-b.golf .tb-ic{background:#E9F7EC}
-#themeHall .themebar-b.pg .tb-ic{background:#F1F8E4}
-#themeHall .lvh-promo .lvh-promo-ic{background:#FFF3E0}
-#themeHall .mlv-bar .mlv-bar-ic{background:#EAF2FB}
-#themeHall .th-sangjo .th-ic{background:#F3EEFB}
+.theme-hall .tb-tx small,.theme-hall .lvh-promo-tx small,.theme-hall .mlv-bar-tx small,.theme-hall .mfn-tx small{display:none!important}
+.theme-hall .tb-go,.theme-hall .lvh-promo-go,.theme-hall .mlv-bar-go,.theme-hall .mfn-go{display:none!important}
+.theme-hall .themebar-b.golf .tb-ic{background:#E9F7EC}
+.theme-hall .themebar-b.pg .tb-ic{background:#F1F8E4}
+.theme-hall .lvh-promo .lvh-promo-ic{background:#FFF3E0}
+.theme-hall .mlv-bar .mlv-bar-ic{background:#EAF2FB}
+.theme-hall .th-sangjo .th-ic{background:#F3EEFB}
 /* 2026-12-24 — 📰 SL 휴먼타임즈 칩: 푸른 하늘 × 골드 땅 (2026-12-27 제호 개편) */
-#themeHall .th-news{border-color:#A9CFE8;background:linear-gradient(100deg,#EEF7FD 0%,#fff 55%,#FCF4E1 100%)}
-#themeHall .th-news .th-ic{background:linear-gradient(135deg,#DDF1FD,#FAEED2)}
-#themeHall .th-news .th-tx b{color:#0B3B5B}
-#themeHall .th-news:hover{border-color:#C89B3C}
-#themeHall .th-news .th-tx b::first-letter{color:#0EA5E9}
+.theme-hall .th-news{border-color:#A9CFE8;background:linear-gradient(100deg,#EEF7FD 0%,#fff 55%,#FCF4E1 100%)}
+.theme-hall .th-news .th-ic{background:linear-gradient(135deg,#DDF1FD,#FAEED2)}
+.theme-hall .th-news .th-tx b{color:#0B3B5B}
+.theme-hall .th-news:hover{border-color:#C89B3C}
+.theme-hall .th-news .th-tx b::first-letter{color:#0EA5E9}
 /* 2026-12-27 — 🗞️ SL 휴먼타임즈: 세로 마스터 로고(엠블럼 부분)를 28px 원형 썸네일로 크롭 */
-#themeHall .th-news .th-ic{position:relative;overflow:hidden;background:#fff;box-shadow:inset 0 0 0 1px rgba(0,77,69,.12)}
-#themeHall .th-news .th-ic img{position:absolute;left:50%;top:-1px;width:48px;height:auto;max-width:none;display:block;transform:translateX(-50%);pointer-events:none}
+.theme-hall .th-news .th-ic{position:relative;overflow:hidden;background:#fff;box-shadow:inset 0 0 0 1px rgba(0,77,69,.12)}
+.theme-hall .th-news .th-ic img{position:absolute;left:50%;top:-1px;width:48px;height:auto;max-width:none;display:block;transform:translateX(-50%);pointer-events:none}
 /* 2026-12-26 — 🏢 기업 전용관 칩: 타임즈 바로 옆 2순위 · 스카이 블루(#1E5AA8) 포인트 */
-#themeHall .mlv-bar.corp-bar{border-color:#B7CFF0;background:linear-gradient(100deg,#EEF4FD 0%,#fff 58%,#E8F1FF 100%)}
-#themeHall .mlv-bar.corp-bar .mlv-bar-ic{background:linear-gradient(135deg,#D8E7FB,#EAF2FD)}
-#themeHall .mlv-bar.corp-bar .mlv-bar-tx b{color:#123A72}
-#themeHall .mlv-bar.corp-bar:hover{border-color:#1E5AA8}
+.theme-hall .mlv-bar.corp-bar{border-color:#B7CFF0;background:linear-gradient(100deg,#EEF4FD 0%,#fff 58%,#E8F1FF 100%)}
+.theme-hall .mlv-bar.corp-bar .mlv-bar-ic{background:linear-gradient(135deg,#D8E7FB,#EAF2FD)}
+.theme-hall .mlv-bar.corp-bar .mlv-bar-tx b{color:#123A72}
+.theme-hall .mlv-bar.corp-bar:hover{border-color:#1E5AA8}
 /* 2026-12-26 — 폰(≤759px) 테마관: 1순위 타임즈 · 2순위 기업 전용관이 첫 화면에 다 들어오고 3순위 글로벌 라이프관이 살짝 보이도록 간격·여백만 살짝 조입니다 */
 @media (max-width:759px){
-  #themeHall{gap:5px}
-  #themeHall .theme-hall-hd{padding:0 8px;font-size:11.5px}
-  #themeHall .th-chip,#themeHall .mlv-bar,#themeHall .themebar-b,#themeHall .lvh-promo,#themeHall .mfn-bar{gap:6px;padding:0 9px 0 5px}
-  #themeHall .th-tx b,#themeHall .mlv-bar-tx b{font-size:12px}
-  #themeHall .th-news .th-tx b{font-size:11.5px}
-  #themeHall .th-news .th-ic,#themeHall .mlv-bar.corp-bar .mlv-bar-ic{width:25px;height:25px;flex-basis:25px}
-  #themeHall .th-news .th-ic img{width:43px}
+  .theme-hall{gap:5px}
+  .theme-hall .theme-hall-hd{padding:0 8px;font-size:11.5px}
+  .theme-hall .th-chip,.theme-hall .mlv-bar,.theme-hall .themebar-b,.theme-hall .lvh-promo,.theme-hall .mfn-bar{gap:6px;padding:0 9px 0 5px}
+  .theme-hall .th-tx b,.theme-hall .mlv-bar-tx b{font-size:12px}
+  .theme-hall .th-news .th-tx b{font-size:11.5px}
+  .theme-hall .th-news .th-ic,.theme-hall .mlv-bar.corp-bar .mlv-bar-ic{width:25px;height:25px;flex-basis:25px}
+  .theme-hall .th-news .th-ic img{width:43px}
 }
 
 /* ── ③ 플로팅 버튼 — 폰(≤619px)에서는 탭바 위 한 줄, 겹침 0 ────────── */
@@ -1920,10 +1922,10 @@ html.gft-on #appBarHost,html.lvh-on #appBarHost,html.sj-on #appBarHost{display:n
 #pilgrimageHub{display:none;padding:0}
 html.pg-on #pilgrimageHub{display:block!important}
 html.pg-on main > section:not(#pilgrimageHub){display:none!important}
-#themeHall .th-pg{border-color:#E6D7A8;background:linear-gradient(100deg,#FFF9EA 0%,#fff 60%,#EAF7F4 100%)}
-#themeHall .th-pg .th-ic{background:linear-gradient(135deg,#FBEFC8,#DDF1FD)}
-#themeHall .th-pg .th-tx b{color:#0B3B5B}
-#themeHall .th-pg:hover{border-color:#C89B3C}
+.theme-hall .th-pg{border-color:#E6D7A8;background:linear-gradient(100deg,#FFF9EA 0%,#fff 60%,#EAF7F4 100%)}
+.theme-hall .th-pg .th-ic{background:linear-gradient(135deg,#FBEFC8,#DDF1FD)}
+.theme-hall .th-pg .th-tx b{color:#0B3B5B}
+.theme-hall .th-pg:hover{border-color:#C89B3C}
 .pg-notice{display:flex;gap:10px;align-items:flex-start;border:1px solid #E8DDB6;border-left:4px solid #C89B3C;background:#FFFBF0;border-radius:14px;padding:11px 13px;margin:0 0 13px;font-size:12px;line-height:1.6;color:#4B4530;word-break:keep-all}
 .pg-notice b{display:inline-flex;flex:0 0 auto;align-items:center;border-radius:999px;background:#0B8C86;color:#fff;padding:2px 9px;font-size:10.5px;font-weight:900;white-space:nowrap}
 .pg-notice span{min-width:0}
@@ -1972,10 +1974,10 @@ html[dir="rtl"] .pg-stops,html[dir="rtl"] .pg-bd h3{text-align:right}
 #schoolHub{display:none;padding:0}
 html.ed-on #schoolHub{display:block!important}
 html.ed-on main > section:not(#schoolHub){display:none!important}
-#themeHall .th-ed{border-color:#C7D8F2;background:linear-gradient(100deg,#EEF5FF 0%,#fff 60%,#EAF7F4 100%)}
-#themeHall .th-ed .th-ic{background:linear-gradient(135deg,#DCE9FF,#DDF1FD)}
-#themeHall .th-ed .th-tx b{color:#123A6B}
-#themeHall .th-ed:hover{border-color:#4C7BD9}
+.theme-hall .th-ed{border-color:#C7D8F2;background:linear-gradient(100deg,#EEF5FF 0%,#fff 60%,#EAF7F4 100%)}
+.theme-hall .th-ed .th-ic{background:linear-gradient(135deg,#DCE9FF,#DDF1FD)}
+.theme-hall .th-ed .th-tx b{color:#123A6B}
+.theme-hall .th-ed:hover{border-color:#4C7BD9}
 .ed-notice{display:flex;gap:10px;align-items:flex-start;border:1px solid #D6E3F5;border-left:4px solid #3D6FD0;background:#F6FAFF;border-radius:14px;padding:11px 13px;margin:0 0 11px;font-size:12px;line-height:1.6;color:#33425B;word-break:keep-all}
 .ed-notice b{display:inline-flex;flex:0 0 auto;align-items:center;border-radius:999px;background:#0B8C86;color:#fff;padding:2px 9px;font-size:10.5px;font-weight:900;white-space:nowrap}
 .ed-notice span{min-width:0}
@@ -2029,10 +2031,10 @@ html[dir="rtl"] .ed-stops,html[dir="rtl"] .ed-bd h3{text-align:right}
 #honeymoonHub{display:none;padding:0}
 html.hm-on #honeymoonHub{display:block!important}
 html.hm-on main > section:not(#honeymoonHub){display:none!important}
-#themeHall .th-hm{border-color:#F2C9D6;background:linear-gradient(100deg,#FFF1F5 0%,#fff 58%,#FFF8E6 100%)}
-#themeHall .th-hm .th-ic{background:linear-gradient(135deg,#FFE0EA,#FFF0CC)}
-#themeHall .th-hm .th-tx b{color:#8A2447}
-#themeHall .th-hm:hover{border-color:#E8618C}
+.theme-hall .th-hm{border-color:#F2C9D6;background:linear-gradient(100deg,#FFF1F5 0%,#fff 58%,#FFF8E6 100%)}
+.theme-hall .th-hm .th-ic{background:linear-gradient(135deg,#FFE0EA,#FFF0CC)}
+.theme-hall .th-hm .th-tx b{color:#8A2447}
+.theme-hall .th-hm:hover{border-color:#E8618C}
 .hm-page .lvh-wrap{padding-bottom:112px}
 .hm-hero{background:radial-gradient(760px 360px at 88% -18%,rgba(232,97,140,.42),transparent 62%),radial-gradient(520px 300px at -8% 110%,rgba(201,162,39,.34),transparent 60%),linear-gradient(118deg,#2B0A1A 0%,#4A1030 46%,#6A1B45 78%,#8E2A55 100%)}
 .hm-hero .lvh-tag{color:#FFD3E0}
@@ -2172,7 +2174,7 @@ html[dir="rtl"] .hm-card .hm-bd,html[dir="rtl"] .lvw-list li,html[dir="rtl"] .hm
       <div>
         <!-- 2026-12-12 · 첫 화면 상품 바로가기 : 국내 → 해외 → 항공 → 호텔 (renderChannels가 채움) -->
         <div class="qc" id="quickCats" role="group" aria-label="국내 · 해외 · 항공 · 호텔 바로 가기"></div>
-        <!-- 2026-12-24 · 테마관 한 줄 — 흩어져 있던 채널(SL 휴먼타임즈·골프·파크골프·M-Live·기업관·글로벌 라이프관·상조·여긴 어디지?·환율/주식)을 가로 스크롤 한 줄로 -->
+        <!-- 2026-12-28 · 테마관 — 타임즈 · 기업 · 글로벌 3개 대표 전용관만 (사용자 지시) · 나머지 여행·콘텐츠 채널은 바로 아래 「채널」 줄로 이동 -->
         <section class="theme-sec" id="channels" aria-label="테마관">
           <div class="theme-hall" id="themeHall" role="group" aria-label="테마관">
             <span class="theme-hall-hd">테마관</span>
@@ -2203,6 +2205,14 @@ html[dir="rtl"] .hm-card .hm-bd,html[dir="rtl"] .lvw-list li,html[dir="rtl"] .hm
                 <span class="lvh-promo-go">글로벌 라이프관 열기</span>
               </a>
             </div>
+          </div>
+        </section>
+        <!-- 2026-12-28 · 「채널」 줄 — 국내·해외 바로가기 아래, 테마관과 같은 깔끔한 칩 스타일로 여행·콘텐츠 채널을 모은 줄
+             (허니문 · 골프 · 파크골프 · 엠라이브 · 여긴 어디지? · 성지순례 · 학단·교육)
+             — 상조 · 라이프케어 와 환율 · 주식 은 기업 전용관(/corp/)으로 이동했습니다. -->
+        <section class="theme-sec channel-sec" id="channelSec" aria-label="채널">
+          <div class="theme-hall channel-hall" id="channelHall" role="group" aria-label="채널">
+            <span class="theme-hall-hd">채널</span>
             <!-- 💍 허니문 — 해외 · 국내 · 방한 인바운드 통합 채널 (#honeymoon · 2026-12-27) -->
             <a class="th-chip th-hm" href="#honeymoon" aria-label="💍 허니문 — 해외 · 국내 · 방한 인바운드">
               <span class="th-ic" aria-hidden="true">💍</span>
@@ -2244,11 +2254,6 @@ html[dir="rtl"] .hm-card .hm-bd,html[dir="rtl"] .lvw-list li,html[dir="rtl"] .hm
                 <span class="mlv-bar-go">찾아보기</span>
               </button>
             </div>
-            <!-- 🕊️ 상조 · 라이프케어 — 상조관(#sangjo)으로 -->
-            <a class="th-chip th-sangjo" href="#sangjo" aria-label="상조 · 라이프케어 열기">
-              <span class="th-ic" aria-hidden="true">🕊️</span>
-              <span class="th-tx"><b>상조 · 라이프케어</b></span>
-            </a>
             <!-- 🕊️ 성지순례 · 🎓 학단·교육 — 우선순위 뒤쪽으로 (2026-12-26 순서 재배치) -->
             <a class="th-chip th-pg" href="#pilgrimage" aria-label="성지순례 — 기독교 · 가톨릭 · 불교 12개 대표 코스">
               <span class="th-ic" aria-hidden="true">🕊️</span>
@@ -10260,6 +10265,19 @@ function sjRoute() {
 }
 function sjBack() {
   sjHide();
+  /* 2026-12-28 — 기업 전용관(/corp/)에서 들어온 상조관은 「홈으로」가 기업 전용관 대시보드로 돌아갑니다 */
+  if (document.documentElement.classList.contains('mm-corp-on') && window.MM_CORP && typeof MM_CORP.dashboard === 'function') {
+    try {
+      if (window.MM_NAV && MM_NAV.canGoBack && MM_NAV.canGoBack() && MM_NAV.back && MM_NAV.back()) return;
+    } catch (e0) { }
+    try {
+      if (location.hash === '#sangjo') history.replaceState(null, '', location.pathname + location.search);
+      if (window.MM_NAV && MM_NAV.enter) MM_NAV.enter({ k: 'corp-dash' });
+      MM_CORP.dashboard();
+    } catch (e2) { }
+    window.scrollTo({ top: 0, behavior: 'auto' });
+    return;
+  }
   /* 해시(#sangjo)를 먼저 지우고 홈 뷰로 — 뒤로가기 후에도 주소가 #sangjo 로 남지 않게 */
   try { if (location.hash === '#sangjo') history.replaceState(null, '', location.pathname + location.search); } catch (e) { }
   try { if (window.MM_NAV && MM_NAV.enter) MM_NAV.enter({ k: 'home' }); } catch (e1) { }
@@ -11343,7 +11361,7 @@ var MM_NAV = (function () {
   function corpCall(name, args) {
     try { if (window.MM_CORP && typeof MM_CORP[name] === 'function') MM_CORP[name].apply(null, args || []); } catch (e) { }
   }
-  function restoreCorpDash() { closeHotelModal(); removeCorpTravel(); hideGolf(); hideLiving(); corpCall('dashboard'); }
+  function restoreCorpDash() { closeHotelModal(); removeCorpTravel(); hideGolf(); hideLiving(); hideSangjo(); clearForce(); corpCall('dashboard'); }
   function restoreCorpMice() { closeHotelModal(); removeCorpTravel(); hideGolf(); hideLiving(); corpCall('mice', [true]); }
   function restoreCorpGolf() { closeHotelModal(); removeCorpTravel(); hideGolf(); corpCall('golf'); }
   function restoreCorpInterp() { closeHotelModal(); removeCorpTravel(); hideGolf(); corpCall('interp'); }
@@ -12323,7 +12341,7 @@ faInit();
   });
 })();
 </script>
-<script src="mm-i18n-data.js?v=20261227d"></script>
+<script src="mm-i18n-data.js?v=20261228a"></script>
 <script src="mm-pass-i18n.js?v=20261216a"></script>
 <script src="brand-i18n.js?v=20261224a"></script>
 <script src="mm-i18n.js?v=20261218b" defer></script>
@@ -13003,7 +13021,7 @@ faInit();
 </script>
 <!-- 🏢 화이트라벨 (2026-12-18) — /amen/ 등 여행사 주소·?agency=AGT-XXX 로 들어오면 로고·회사명·연락처 브랜딩 + 판매사 코드 자동 태깅 -->
 <script src="mm-whitelabel.js?v=20261223a" defer></script>
-<script src="mm-corp.js?v=20261227c" defer></script>
+<script src="mm-corp.js?v=20261228a" defer></script>
 <!-- 🧺 「내 예약」 통합 장바구니 · 지니 AI 추천 카드 (2026-12-16) -->
 <script>window.MTA_BOOK_SITE = 'mm';</script>
 <!-- 👤 회원가입·소셜 로그인 · ⭐ 상품 후기/별점 · 🤝 판매사 코드 추적 (2026-12-16) -->
@@ -13017,7 +13035,7 @@ faInit();
 <script src="mm-live.js?v=20261219c" defer></script>
 <!-- 📍 여긴 어디지? — 영상·사진 속 여행지 찾기 (2026-12-19) -->
 <script src="mm-spot-finder.js?v=20261219b" defer></script>
-<script src="mm-finance.js?v=20261223a" defer></script>
+<script src="mm-finance.js?v=20261228a" defer></script>
 <!-- ⛳ 골프 · 🏌️ 파크골프 채널 (2026-12-21) — 채널 탭 · 카드 · 견적 프리필 -->
 <script src="mm-golf.js?v=20261225a" defer></script>
 <!-- 🔎 통합 검색 — 상품·골프·파크골프·채널·여행사 + 한글 초성 (2026-12-22) -->

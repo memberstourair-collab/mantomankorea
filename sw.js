@@ -6,7 +6,7 @@
   https://mantomankorea.com/rights.html
 */
 /* 맨투맨코리아 PWA 서비스워커 — 셸은 캐시, HTML은 네트워크 우선 */
-var CACHE = 'mantoman-v172';   /* 2026-12-27 v172 — 🧹 전수 점검 🟠·🟡 8건 일괄 정리: 쿠칭 팸투어 4박6일·54홀 통일 · 사업자 관광사업 등록일(에이맨 2024.7.24 / 멤버스투어 2023.7.26) · 이메일 공식 수신 memberstour@kakao.com 통일(booking@ 발신 전용) · /news/ 개인정보 모달 · JA 한글 누수 0 · /corp/ 예시 기업(미리보기) · #mmGuide v2026.12.27a · 게이트 빈칸 문구 구분 · confirm 샘플 트윈 1실 · 12월 시작 행사 월 배지(12~2월/12~1월) · mm-corp.js?v=20261227c · mm-i18n-data.js?v=20261227d · mta-book.js?v=20261227a · share-pack.js?v=20261227b · lock-gate.js?v=42 · confirm.js?v=20261227a · news.js?v=20261227g */
+var CACHE = 'mantoman-v173';   /* 2026-12-28 v173 — 🎨 테마관 3개 정리(타임즈 · 기업 · 글로벌) · 나머지 여행·콘텐츠 채널은 국내·해외 아래 「채널」 줄로 재배치 · 상조·환율·주식은 기업 전용관(/corp/)으로 이동/복귀(상조관 → 기업관) · 환율·주식 섹션 뒤로가기 · mm-corp.js?v=20261228a · mm-finance.js?v=20261228a · mm-i18n-data.js?v=20261228a */
 var SHELL = [
   './', './index.html', './zh.html', './lock-gate.js', './manifest.json',
   './images/logo-mark.png', './images/mantoman-logo.png', './images/logo-mark-96.png',

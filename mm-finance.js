@@ -14,14 +14,15 @@
           하나투어 · 모두투어의 직전 종가·등락률을 받아 옵니다(한국 20분·미국 10~15분 지연).
           조회가 막히면 가짜 숫자를 넣지 않고 「일시 조회 지연」 + 다시 시도 버튼만 보여 주고,
           종목별 네이버 증권 / 야후 파이낸스 바로가기와 시장 체크리스트는 그대로 둡니다.
-  · 진입: .mm-extra 섹션 #finance (☰ 메뉴 「환율 · 주식」 · 홈 배너 · #finance 해시).
+  · 진입: .mm-extra 섹션 #finance (☰ 메뉴 「환율 · 주식」 · 기업 전용관(/corp/) 바로가기 · #finance 해시).
+  · 2026-12-28 — 홈 테마관/채널 줄에서는 빠지고 기업 전용관(/corp/)으로 이동 (사용자 지시) — 홈 배너 칩 insertBanner 제거.
   · 13개 국어: 이 파일이 MM_I18N_DATA 에 문구를 보태고 tr() 로 그때그때 번역합니다.
   · 다른 모듈과 분리: mmHTML(같은 HTML 이면 다시 쓰지 않음)로만 그리고,
     MutationObserver 로 스스로를 다시 그리지 않습니다.
 */
 (function () {
   'use strict';
-  var V = '20261219a';
+  var V = '20261228a';
   if (window.MM_FIN && window.MM_FIN.v === V) return;
 
   var SEC_ID = 'finance';
@@ -301,6 +302,7 @@
     }).join('');
     return '<section class="sec mm-extra" id="' + SEC_ID + '" aria-labelledby="finTitle">'
       + '<div class="wrap">'
+      + '<button type="button" class="mm-back-btn mm-back-bar" data-mm-back="1" aria-label="' + esc(tr('뒤로가기')) + '"><span class="arr" aria-hidden="true">←</span><span class="tx">' + esc(tr('뒤로가기')) + '</span></button>'
       + '<div class="fin-head"><div><h2 id="finTitle">' + esc(tr('📈 환율 · 주식')) + '</h2>'
       + '<p>' + esc(tr('오늘의 환율과 국내외 증시 — 여행자 환율 계산기까지 한 화면에')) + '</p></div>'
       + '<button type="button" class="fin-ref" data-fin-refresh aria-label="' + esc(tr('새로고침')) + '">↻ <span class="fin-ref-t">' + esc(tr('새로고침')) + '</span></button></div>'
@@ -688,21 +690,8 @@
     else target.appendChild(a);
   }
 
-  function insertBanner() {
-    if (document.querySelector('[data-fin-bar]')) return;
-    var spot = document.getElementById('spotBarWrap') || document.getElementById('mliveBarWrap');
-    if (!spot || !spot.parentNode) return;
-    var wrap = document.createElement('div');
-    wrap.className = 'mfn-bar-wrap';
-    wrap.setAttribute('data-fin-bar', '1');
-    wrap.innerHTML = '<button type="button" class="mfn-bar" data-fin-open aria-label="' + esc(tr('환율 · 주식 — 오늘의 환율 · 증시 · 여행자 계산기')) + '">'
-      + '<span class="mfn-ic" aria-hidden="true">📈</span>'
-      + '<span class="mfn-tx"><b>' + esc(tr('환율 · 주식')) + '</b>'
-      + '<small>' + esc(tr('오늘의 환율 · 증시 · 여행자 계산기')) + '</small></span>'
-      + '<span class="mfn-go">' + esc(tr('열기')) + '</span>'
-      + '</button>';
-    spot.parentNode.insertBefore(wrap, spot.nextSibling);
-  }
+  /* 2026-12-28 — 홈 테마관/채널 줄의 「환율 · 주식」 칩은 제거하고 기업 전용관(/corp/) 바로가기로 옮겼습니다.
+     (사용자 지시: 상조랑 환율·주식은 기업으로) — 홈에 배너를 다시 넣지 않습니다. */
   /* '열기' — 다른 화면에서도 쓰는 짧은 말이라 사전에 있으면 그대로, 없으면 한국어 */
   if (!D['열기']) D['열기'] = { en: 'Open', zh: '打开', 'zh-TW': '開啟', ja: '開く', ru: 'Открыть', es: 'Abrir', vi: 'Mở', th: 'เปิด', id: 'Buka', fr: 'Ouvrir', ar: 'فتح', hi: 'खोलें' };
 
@@ -782,7 +771,6 @@
     }
     insertSection();
     insertMenu();
-    insertBanner();
     if (!S.fx.per) primeFx();
     if (!S.st.rows) primeStocks();
     paintFx();
@@ -838,12 +826,9 @@
     if (s2) s2.value = S.cur;
     paintFx();
     paintStocks();
-    var bar = document.querySelector('[data-fin-bar]');
-    if (bar) bar.remove();
     var menu = document.querySelector('[data-fin-menu]');
     if (menu) menu.remove();
     insertMenu();
-    insertBanner();
   }
 
   window.MM_FIN = {

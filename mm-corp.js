@@ -1102,11 +1102,26 @@
     + '}'
     + '@media (max-width:560px){.corp-sheet.cx .hm-hrs{grid-template-columns:minmax(0,1fr)}.corp-sheet.cx .hm-contact a{font-size:12px}}';
 
+  /* 🕊️📈 2026-12-28 — /corp/ 「상조 · 라이프케어」 · 「환율 · 주식」 바로가기 [corp-sangjo-finance-20261228]
+     · 홈 테마관/채널 줄에서 빠진 두 칩을 기업 전용관(QUICK ACCESS + 03 복지·바우처 「복지 연계 서비스」)으로 이동
+     · 기존 Sky(#1E5AA8) × Land(#004D45) 토큰 위에 상조=라벤더(#F1ECFC)·환율=민트(#E7F6F2) 미세 포인트만 */
+  var CSS10 = ''
+    + '.corp-sheet.cx .cx-q.cx-q-sangjo{border-color:#D9CFF0;background:linear-gradient(120deg,#F7F3FF 0%,#F1ECFC 55%,#EEF4FC 100%)}'
+    + '.corp-sheet.cx .cx-q.cx-q-sangjo .cx-q-ic{background:#fff;border-color:#D9CFF0}'
+    + '.corp-sheet.cx .cx-q.cx-q-sangjo .cx-q-tx small{color:#56477A}'
+    + '.corp-sheet.cx .cx-q.cx-q-sangjo:hover,.corp-sheet.cx .cx-q.cx-q-sangjo:focus-visible{border-color:#8A6BC9;background:#F1ECFC}'
+    + '.corp-sheet.cx .cx-q.cx-q-fin{border-color:#BFE3DC;background:linear-gradient(120deg,#F0FBF8 0%,#E7F6F2 55%,#EEF4FC 100%)}'
+    + '.corp-sheet.cx .cx-q.cx-q-fin .cx-q-ic{background:#fff;border-color:#BFE3DC}'
+    + '.corp-sheet.cx .cx-q.cx-q-fin .cx-q-tx small{color:#1E5C55}'
+    + '.corp-sheet.cx .cx-q.cx-q-fin:hover,.corp-sheet.cx .cx-q.cx-q-fin:focus-visible{border-color:#0B8C86;background:#E7F6F2}'
+    + '.corp-sheet.cx .cx-linkcard .cx-live-act{margin:12px 0 0}'
+    + '.corp-sheet.cx .cx-linkcard .cx-btn{width:100%;margin:0}';
+
   function injectCss() {
     if (document.getElementById('mmCorpCss')) return;
     var st = document.createElement('style');
     st.id = 'mmCorpCss';
-    st.textContent = CSS + CSS2 + CSS3 + CSS4 + CSS5 + CSS6 + CSS7 + CSS8 + CSS9;
+    st.textContent = CSS + CSS2 + CSS3 + CSS4 + CSS5 + CSS6 + CSS7 + CSS8 + CSS9 + CSS10;
     (document.head || document.documentElement).appendChild(st);
   }
 
@@ -1276,7 +1291,10 @@
       + cxQuick('👥', '임직원 CSV', '', '#corpEmpSummary')
       + cxQuick('💳', '법인카드', '', '#cxCard')
       + cxQuick('🤝', '해외 바이어 매칭', '', '#cxBuyer', 'cx-q-wide', '현지 바이어·파트너 리스트업 · 1:1 미팅 요청')
-      + cxQuick('💍', '임직원 허니문', '', '#cxHoneymoon', 'cx-q-wide cx-q-honey', '법인 바우처·복지포인트 · 맞춤 견적');
+      + cxQuick('💍', '임직원 허니문', '', '#cxHoneymoon', 'cx-q-wide cx-q-honey', '법인 바우처·복지포인트 · 맞춤 견적')
+      /* 🕊️📈 2026-12-28 — 홈 테마관에서 기업 전용관으로 이동한 상조 · 환율·주식 바로가기 */
+      + cxQuick('🕊️', '상조 · 라이프케어', 'sangjo', '', 'cx-q-wide cx-q-sangjo', '장례·후불제 상조 · 본국 송환 · 크루즈 전환')
+      + cxQuick('📈', '환율 · 주식', 'finance', '', 'cx-q-wide cx-q-fin', '오늘의 환율 · 증시 · 여행자 계산기');
     var ct = corpTypeOf(cfg);
     var flowSteps = [
       { k: 'STEP 1 · PRE-TRIP', h: '견적 · 승인', items: ['출장 규정·한도 자동 확인', '국내·해외 맞춤 견적 · Global Fare · 비자', '30초 MICE RFP · 기업 코드 자동 태깅'] },
@@ -1427,6 +1445,18 @@
               '<button type="button" class="cx-btn gold" data-corp-act="quote-voucher">🎁 ' + esc(tl('바우처 도입 상담')) + '</button>' +
               '<span class="cx-note">' + esc(tl('※ 실제 발행 조건·정산은 상담 후 확정됩니다.')) + '</span>' +
             '</div>' +
+          '</div>' +
+          /* 🕊️📈 2026-12-28 — 복지 연계 서비스: 상조 · 라이프케어 / 환율 · 주식 (홈 테마관에서 기업 전용관으로 이동) */
+          '<div class="cx-sub-h cx-link-h"><span aria-hidden="true">🕊️📈</span> ' + esc(tl('복지 연계 서비스')) + '</div>' +
+          '<div class="cx-2col">' +
+            '<div class="cx-card cx-linkcard" id="cxSangjo"><div class="cx-card-h"><span class="cx-card-ic" aria-hidden="true">🕊️</span><div><b>' + esc(tl('상조 · 라이프케어')) + '</b>' +
+              '<small>' + esc(tl('장례·후불제 상조 · 본국 송환 · 크루즈 전환')) + '</small></div></div>' +
+              '<p class="cx-note">' + esc(tl('임직원과 가족의 장례·후불제 상조를 검증된 제휴 상조회사로 연결합니다. 15개 국어 상담.')) + '</p>' +
+              '<div class="cx-live-act"><button type="button" class="cx-btn ghost" data-corp-act="sangjo">🕊️ ' + esc(tl('상조 · 라이프케어 열기')) + ' ↗</button></div></div>' +
+            '<div class="cx-card cx-linkcard" id="cxFinance"><div class="cx-card-h"><span class="cx-card-ic" aria-hidden="true">📈</span><div><b>' + esc(tl('환율 · 주식')) + '</b>' +
+              '<small>' + esc(tl('오늘의 환율 · 증시 · 여행자 계산기')) + '</small></div></div>' +
+              '<p class="cx-note">' + esc(tl('출장·법인카드 정산에 필요한 오늘의 환율과 국내외 증시, 여행자 환율 계산기를 한 화면에서.')) + '</p>' +
+              '<div class="cx-live-act"><button type="button" class="cx-btn ghost" data-corp-act="finance">📈 ' + esc(tl('환율 · 주식 열기')) + ' ↗</button></div></div>' +
           '</div>' +
         '</section>' +
         /* ── 04 주재원 · 라이프관 ──────────────────────────── */
@@ -1688,6 +1718,24 @@
         hmLines.push('· ' + tl('희망 시기') + ': ');
         hmLines.push('· ' + tl('법인 바우처·복지포인트 활용') + ': ');
         quoteSheet({ mode: hc && hc.k === 'sdme' ? 'in' : 'out', kind: '임직원 허니문', honey: true, dest: hc ? tl(hc.dest) : '', pax: 2, msg: hmLines.join('\n') });
+      }
+      else if (a === 'sangjo') {
+        /* 🕊️ 2026-12-28 — 상조 · 라이프케어 (홈 테마관에서 기업 전용관으로 이동) — 시트를 닫고 /corp/#sangjo 상조관으로 */
+        e.preventDefault();
+        try { if (typeof window.closeSheet === 'function') window.closeSheet(); } catch (e0) { }
+        if (location.hash !== '#sangjo') { try { location.hash = '#sangjo'; } catch (e1) { } }
+        else { try { if (typeof window.sjShow === 'function') window.sjShow(); } catch (e2) { } }
+      }
+      else if (a === 'finance') {
+        /* 📈 2026-12-28 — 환율 · 주식 (홈 테마관에서 기업 전용관으로 이동) — 시트를 닫고 #finance 섹션으로 (뒤로가기로 전용관 복귀) */
+        e.preventDefault();
+        try { if (typeof window.closeSheet === 'function') window.closeSheet(); } catch (e0) { }
+        try {
+          if (window.MM_FIN && typeof window.MM_FIN.open === 'function') {
+            if (window.MM_NAV && MM_NAV.enter) MM_NAV.enter({ k: 'sec', id: 'finance' });
+            window.MM_FIN.open();
+          } else if (location.hash !== '#finance') { location.hash = '#finance'; }
+        } catch (e1) { }
       }
       else if (a === 'open-product') {
         e.preventDefault();

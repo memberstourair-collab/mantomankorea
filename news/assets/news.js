@@ -290,6 +290,9 @@
     hubMonth_7: { ko: '7월', en: 'Jul', ja: '7月', zh: '7月' },
     hubMonth_8: { ko: '8월', en: 'Aug', ja: '8月', zh: '8月' },
     hubMonth_9: { ko: '9월', en: 'Sep', ja: '9月', zh: '9月' },
+    /* 2026-12-27 — 2026년 12월에 시작해 1~2월로 이어지는 겨울 행사 월 배지(기간 표기) */
+    hubMonthSpan_12_1: { ko: '12~1월', en: 'Dec–Jan', ja: '12–1月', zh: '12–1月' },
+    hubMonthSpan_12_2: { ko: '12~2월', en: 'Dec–Feb', ja: '12–2月', zh: '12–2月' },
     hubField_mice: { ko: 'MICE', en: 'MICE', ja: 'MICE', zh: 'MICE' },
     hubField_expo: { ko: '전시회', en: 'Exhibitions', ja: '展示会', zh: '展会' },
     hubField_golf: { ko: '골프/파크골프', en: 'Golf & park golf', ja: 'ゴルフ・パークゴルフ', zh: '高尔夫·公园高尔夫' },
@@ -333,7 +336,7 @@
     },
     inqSend: { ko: '견적 문의 보내기', en: 'Send inquiry', ja: '見積り相談を送る', zh: '发送报价咨询' },
     inqSending: { ko: '전송 중…', en: 'Sending…', ja: '送信中…', zh: '发送中…' },
-    inqAlt: { ko: '또는 070-7547-5947 · booking@memberstourkorea.com', en: 'Or 070-7547-5947 · booking@memberstourkorea.com', ja: 'または 070-7547-5947 · booking@memberstourkorea.com', zh: '或 070-7547-5947 · booking@memberstourkorea.com' },
+    inqAlt: { ko: '또는 070-7547-5947 · memberstour@kakao.com', en: 'Or 070-7547-5947 · memberstour@kakao.com', ja: 'または 070-7547-5947 · memberstour@kakao.com', zh: '或 070-7547-5947 · memberstour@kakao.com' },
     inqErrName: { ko: '이름을 입력해 주세요.', en: 'Please enter your name.', ja: 'お名前を入力してください。', zh: '请输入姓名。' },
     inqErrMsg: { ko: '요청 내용을 5자 이상 입력해 주세요.', en: 'Please enter at least 5 characters for your request.', ja: 'ご要望を5文字以上入力してください。', zh: '需求内容请至少输入5个字。' },
     inqErrAgree: { ko: '개인정보 수집·이용 동의를 확인해 주세요.', en: 'Please tick the consent for personal data collection and use.', ja: '個人情報の収集・利用への同意にチェックを入れてください。', zh: '请勾选同意收集与使用个人信息。' },
@@ -681,10 +684,10 @@
     privacy: {
       title: { ko: '개인정보 처리방침', en: 'Privacy policy', ja: '個人情報の取扱い', zh: '个人信息处理方针' },
       body: {
-        ko: ['이 사이트의 편집국 데모는 입력한 기사 내용을 이용자의 브라우저(localStorage)에만 저장하며 서버로 전송하지 않습니다.', '검색어와 언어 설정도 화면 표시 목적으로만 사용됩니다.', '문의는 편집국 메일로 받습니다.'],
-        en: ['The newsroom demo on this site stores what you type only in your browser (localStorage); nothing is sent to a server.', 'Search terms and language choice are used only to render the screen.', 'Enquiries go to the newsroom mailbox.'],
-        ja: ['このサイトの編集局デモは、入力内容を利用者のブラウザ（localStorage）にのみ保存し、サーバーへ送信しません。', '検索語と言語設定も画面表示の目的にのみ使います。', 'お問い合わせは編集局のメールで受け付けます。'],
-        zh: ['本站编辑部演示仅将输入内容保存在用户浏览器（localStorage），不发送到服务器。', '搜索词与语言设置仅用于画面显示。', '咨询请发送至编辑部邮箱。']
+        ko: ['일반 기사 송고 데모는 이용자의 브라우저(localStorage)에만 저장되며 서버로 전송되지 않습니다.', '견적·노선 문의와 현지 파트너 제보·현지의 사람 추천 폼의 내용은 Supabase 서버(inquiries 테이블)에 저장됩니다.', '검색어와 언어 설정은 화면 표시 목적으로만 사용됩니다.', '문의는 편집국 메일로 받습니다.'],
+        en: ['The general story-submission demo is stored only in your browser (localStorage) and is not sent to a server.', 'Quote and route enquiries, and the local partner tip or “People of the Field” recommendation forms, are stored on the Supabase server (inquiries table).', 'Search terms and language choice are used only to render the screen.', 'Enquiries go to the newsroom mailbox.'],
+        ja: ['一般記事の投稿デモは利用者のブラウザ（localStorage）にのみ保存され、サーバーへ送信されません。', '見積り・路線のご相談、現地パートナーの投稿・「現地の人」推薦フォームの内容は Supabase サーバー（inquiries テーブル）に保存されます。', '検索語と言語設定は画面表示の目的にのみ使います。', 'お問い合わせは編集局のメールで受け付けます。'],
+        zh: ['普通稿件提交演示仅保存在用户浏览器（localStorage），不发送到服务器。', '报价·航线咨询以及当地伙伴爆料·“当地的人”推荐表单的内容会保存到 Supabase 服务器（inquiries 表）。', '搜索词与语言设置仅用于画面显示。', '咨询请发送至编辑部邮箱。']
       }
     }
   };
@@ -1183,6 +1186,14 @@
   var CAL_MONTHS = ['1', '2', '6', '7', '8', '9'];
   function calendarCard(ev) {
     var mm = String((ev.months || [])[0] || '1');
+    /* 2026-12-27 — 12월에 시작하는 겨울 행사(코리아그랜드세일 12/23~2/13 · 주문진 해맞이 12/31~1/1)는
+       월 배지를 「12~2월」「12~1월」처럼 기간으로 보여 오해가 없게 합니다. */
+    var _st = String(ev.start || '');
+    var _ms = ev.months || [1];
+    var _mk = 'hubMonth_' + mm;
+    if (_st && _st < '2027-01-01') _mk = 'hubMonthSpan_12_' + String(_ms[_ms.length - 1] || mm || 1);
+    var mLabel = t(_mk);
+    if (mLabel === _mk) mLabel = t('hubMonth_' + mm);
     var badges = (ev.fields || []).map(function (f) {
       return '<span class="hb hb--f-' + esc(f) + '">' + esc(t('hubField_' + f)) + '</span>';
     }).join('') +
@@ -1192,7 +1203,7 @@
     if (ev.link && ev.link.url) actions += officialLink(ev.link.url, loc(ev.link.label));
     if (ev.articleId) actions += '<a class="hcard-art" href="#/article/' + esc(ev.articleId) + '" data-open="' + esc(ev.articleId) + '">' + esc(t('hubEventArticle')) + ' →</a>';
     return '<article class="ccard">' +
-      '<div class="ccard-date"><b>' + esc(t('hubMonth_' + mm)) + '</b></div>' +
+      '<div class="ccard-date"><b>' + esc(mLabel) + '</b></div>' +
       '<div class="ccard-body">' +
         '<div class="ccard-badges">' + badges + '</div>' +
         '<h3 class="hcard-name">' + esc(loc(ev.title)) + '</h3>' +
@@ -1483,7 +1494,7 @@
       if (box) {
         box.innerHTML = '<div class="ok-box"><b>' + esc(t('inqDoneTitle')) + '</b><p>' + esc(t('inqDoneBody')) + '</p></div>' +
           '<p class="inq-alt">' + esc(t('inqAlt')) + '</p>' +
-          '<a class="btn-ghost inq-mail" href="mailto:booking@memberstourkorea.com">' + esc(t('inqDoneMail')) + '</a>';
+          '<a class="btn-ghost inq-mail" href="mailto:memberstour@kakao.com">' + esc(t('inqDoneMail')) + '</a>';
         box.hidden = false;
       }
       var sc = $('#inquirySheet .sheet-scroll'); if (sc) sc.scrollTop = 0;

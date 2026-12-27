@@ -25,7 +25,7 @@
     — 대시보드에 「🏛️ MICE · 기업행사 맞춤」 배너·타일을 추가하고, 전용 시트(miceSheet)에서
       M·I·C·E 4축 목적 탭 · 30초 RFP 폼 · 파트너 포트폴리오 카드 슬롯(샘플 배지 · 금액 없음)을 제공합니다.
     — RFP 접수: Supabase inquiries (kind='mice_rfp' · corp_meta.inquiry_type='mice_rfp' · [CORP_META])
-      → 실패 시 기기 저장 + 메일토(memberstourair@gmail.com) 폴백 안내 → 성공 시 「✅ 접수 완료」 배지.
+      → 실패 시 기기 저장 + 메일토(memberstour@kakao.com) 폴백 안내 → 성공 시 「✅ 접수 완료」 배지.
     — 기존 CORP-DEMO 로그인 · 출장 규정 · 쿠칭 4박6일 MICE · 베이징 로봇격투 Track B(MTA-OB-BJRB-B) · ← 나가기는 그대로 보존.
 */
 (function () {
@@ -175,7 +175,8 @@
     if (!deps.length) deps = DEFAULT_DEPTS.slice();
     return {
       corp_code: String(row.corp_code || row.code || '').toUpperCase(),
-      company_name: String(row.company_name || row.name || '').trim() || '우리 회사',
+      /* 2026-12-27 — 예시 기업(CORP-DEMO): 실DB(corp_clients_public)에 옛 회사명「샘플기업 (데모)」이 남아 있어도 화면에는 「예시 기업 (미리보기)」으로 표시 */
+      company_name: (function (code, nm) { return (String(code || '').toUpperCase() === 'CORP-DEMO' && /^(샘플기업|Sample Corp)\s*(\(데모\)|\(Demo\))?$/i.test(nm)) ? '예시 기업 (미리보기)' : nm; })(row.corp_code || row.code, String(row.company_name || row.name || '').trim() || '우리 회사'),
       brand_color: normColor(row.brand_color || row.brandColor || '#0F5B5A'),
       email_domain: String(row.email_domain || row.emailDomain || '').replace(/^@/, '').trim().toLowerCase(),
       corp_type: CORP_TYPE_MAP[String(row.corp_type || 'general')] ? String(row.corp_type || 'general') : 'general',
@@ -1129,8 +1130,8 @@
   function corpTitle(c) {
     c = c || CORP.cfg || {};
     var nm = c.company_name || '우리 회사';
-    /* 데모 기업 이름이 이미 「(데모)」를 포함하면(샘플기업 (데모)) 앞에 또 붙이지 않습니다 */
-    if (isCorpDemo()) return (/데모|demo/i.test(nm) ? '' : '(데모) ') + nm + ' 임직원 전용 | 맨투맨코리아 기업 전용관';
+    /* 예시 기업 이름이 이미 「(미리보기)」를 포함하면(예시 기업 (미리보기)) 앞에 또 붙이지 않습니다 */
+    if (isCorpDemo()) return (/데모|demo|미리보기|preview/i.test(nm) ? '' : '(미리보기) ') + nm + ' 임직원 전용 | 맨투맨코리아 기업 전용관';
     return nm + ' 임직원 전용 | 출장·복지 여행 서비스';
   }
   function updateExitHint() {
@@ -1138,7 +1139,7 @@
     if (!el) return;
     var cfg = CORP.cfg || {};
     var code = cfg.corp_code || 'CORP-DEMO';
-    el.innerHTML = '🏢 기업 전용관' + (isCorpDemo() ? ' <em>(데모)</em>' : '') + ' · ' + esc(code);
+    el.innerHTML = '🏢 기업 전용관' + (isCorpDemo() ? ' <em>(미리보기)</em>' : '') + ' · ' + esc(code);
   }
   function buildExitBar() {
     if (!isCorpPath() || !document.body) return;
@@ -1315,7 +1316,7 @@
             '<div class="cx-hero-top">' +
               '<span class="cx-hx-badge"><span class="cx-hx-s">S</span><span class="cx-hx-dot" aria-hidden="true">·</span><span class="cx-hx-h" aria-hidden="true">♥</span><span class="cx-hx-dot" aria-hidden="true">·</span><span class="cx-hx-l">L</span><span class="cx-hx-bar" aria-hidden="true"></span><span class="cx-hx-tx">' + esc(tl('기업 전용관')) + '</span></span>' +
               '<span class="cx-eyebrow">B2E CORPORATE · MEMBERS TOUR</span>' +
-              (isCorpDemo() ? '<span class="cx-demo">' + esc(tl('데모 · DEMO')) + '</span>' : '') +
+              (isCorpDemo() ? '<span class="cx-demo">' + esc(tl('미리보기 · PREVIEW')) + '</span>' : '') +
             '</div>' +
             '<div class="cx-company">' +
               '<span class="cx-co-ic" aria-hidden="true">🏢</span>' +
@@ -1490,8 +1491,9 @@
             '<a href="/rights.html">' + esc(tl('저작권 정책')) + '</a>' +
           '</div>' +
           '<div class="cx-foot-biz">' +
-            '<div><span>' + esc(tl('운영')) + '</span> ' + esc(tl('㈜에이맨컴퍼니')) + ' · ' + esc(tl('대표전화')) + ' <a href="tel:+827075475947">070-7547-5947</a> · <a href="mailto:memberstourair@gmail.com">memberstourair@gmail.com</a> · <a href="mailto:memberstour@kakao.com">memberstour@kakao.com</a></div>' +
-            '<div><span>' + esc(tl('사업자등록번호')) + '</span> 890-86-03758 · <span>' + esc(tl('통신판매업')) + '</span> ' + esc(tl('제2026-서울중구-1797호')) + ' · <span>' + esc(tl('관광사업자')) + '</span> ' + esc(tl('제2019-000075호')) + ' · ' + esc(tl('제2024-000075호')) + '</div>' +
+            '<div><span>' + esc(tl('운영')) + '</span> ' + esc(tl('㈜에이맨컴퍼니')) + ' · ' + esc(tl('대표전화')) + ' <a href="tel:+827075475947">070-7547-5947</a> · <a href="mailto:memberstour@kakao.com">memberstour@kakao.com</a></div>' +
+            '<div><span>' + esc(tl('사업자등록번호')) + '</span> 890-86-03758 · <span>' + esc(tl('통신판매업')) + '</span> ' + esc(tl('제2026-서울중구-1797호')) + ' · <span>' + esc(tl('관광사업자')) + '</span> ' + esc(tl('제2024-000075호')) + ' (종합여행업 · 2024.7.24 등록)</div>' +
+            '<div>' + esc(tl('여행 상품 판매·주최')) + ': ' + esc(tl('멤버스투어')) + ' (' + esc(tl('대표')) + ' 이승우 · ' + esc(tl('사업자등록번호')) + ' 209-06-64087 · ' + esc(tl('제2019-000075호')) + ' · 2023.7.26)</div>' +
           '</div>' +
           '<p class="cx-foot-note">💡 ' + esc(tl('이 전용관은 {n} 임직원만을 위한 페이지입니다 · 다른 회사는 기업 로그인에서 기업 코드로 입장하세요.').replace('{n}', tl(cfg.company_name))) + '</p>' +
           '<p class="cx-foot-copy">© 2026 MEMBERS TOUR · AMEN COMPANY · HX (Human Experience)</p>' +
@@ -2735,7 +2737,7 @@
     function fail(e) {
       qBusy(false);
       localSave();   /* 실패해도 적은 내용은 이 기기에 보관 */
-      if (err) err.textContent = '접수하지 못했습니다. 통신 오류로 서버에 저장되지 않았습니다. 입력하신 내용은 그대로 남아 있으니 다시 시도해 주세요. 계속 문제가 있으면 070-7547-5947 · memberstourair@gmail.com 으로 연락해 주세요.';
+      if (err) err.textContent = '접수하지 못했습니다. 통신 오류로 서버에 저장되지 않았습니다. 입력하신 내용은 그대로 남아 있으니 다시 시도해 주세요. 계속 문제가 있으면 070-7547-5947 · memberstour@kakao.com 으로 연락해 주세요.';
       try { if (window.MM_LOG_ERROR) window.MM_LOG_ERROR('corp_quote_submit_fail', { message: (e && e.message) || String(e || 'network error'), client_request_id: crid, corp_code: cfg.corp_code, step: 'inquiries.insert' }); } catch (eL) { }
       try { if (err && err.scrollIntoView) err.scrollIntoView({ block: 'center' }); } catch (eS) { }
     }
@@ -3283,9 +3285,9 @@
     var f = MICE.fail || {};
     return '<div class="mc-fail" id="mcRfpFail" role="alert">' +
       '<b>⚠️ ' + esc(tl('접수 연결이 잠시 지연되고 있어요')) + '</b>' +
-      '<p>' + esc(tl('적은 내용은 이 기기에 저장했습니다. 아래 메일 보내기를 누르면 같은 내용이 메일로 열립니다.')) + ' (<b>memberstourair@gmail.com</b>)</p>' +
+      '<p>' + esc(tl('적은 내용은 이 기기에 저장했습니다. 아래 메일 보내기를 누르면 같은 내용이 메일로 열립니다.')) + ' (<b>memberstour@kakao.com</b>)</p>' +
       '<div class="mc-fail-acts">' +
-        '<a id="mcMailto" href="' + esc(f.mailto || 'mailto:memberstourair@gmail.com') + '">✉️ ' + esc(tl('메일로 보내기')) + '</a>' +
+        '<a id="mcMailto" href="' + esc(f.mailto || 'mailto:memberstour@kakao.com') + '">✉️ ' + esc(tl('메일로 보내기')) + '</a>' +
         '<button type="button" data-mc-copy="1">📋 ' + esc(tl('요청 내용 복사')) + '</button>' +
         '<a href="tel:+827075475947">📞 070-7547-5947</a>' +
       '</div>' +
@@ -3322,7 +3324,7 @@
         micePortfolioHTML() +
         '<p class="mc-note">' + esc(tl('※ 위 실적은 샘플이며, 입점 파트너가 등록하면 실제 수행 실적으로 교체됩니다. 금액·상품가는 표시하지 않습니다.')) + '</p>' +
         '<div class="mc-slot"><span class="mc-slot-tx"><b>🤝 ' + esc(tl('파트너 포트폴리오 슬롯')) + '</b>' + esc(tl('입점 파트너가 수행 분야(M/I/C/E) · 가능 인원 · 강점 국가 · 익명 실적 카드를 등록하는 자리입니다.')) + '</span>' +
-          '<a class="mc-slot-a" href="mailto:memberstourair@gmail.com?subject=' + encodeURIComponent('[MICE 파트너 입점 문의]') + '">' + esc(tl('파트너 입점 문의 ✉️')) + '</a></div>' +
+          '<a class="mc-slot-a" href="mailto:memberstour@kakao.com?subject=' + encodeURIComponent('[MICE 파트너 입점 문의]') + '">' + esc(tl('파트너 입점 문의 ✉️')) + '</a></div>' +
       '</div>' +
       '<p class="mc-foot">' + esc(tl('※ 금액은 목적·인원·시기·지역·예산대에 따라 담당자가 맞춤 제안(RFP)으로 회신합니다 · 대표전화 070-7547-5947')) + '</p>' +
       '</div>';
@@ -3424,7 +3426,7 @@
     lines.push('[기업: ' + cfg.corp_code + ' · ' + cfg.company_name + ']');
     var message = lines.join('\n');
     var mailSubject = '[MICE RFP] ' + ref + ' · ' + MICE.company;
-    var mailto = 'mailto:memberstourair@gmail.com?subject=' + encodeURIComponent(mailSubject) + '&body=' + encodeURIComponent(message);
+    var mailto = 'mailto:memberstour@kakao.com?subject=' + encodeURIComponent(mailSubject) + '&body=' + encodeURIComponent(message);
     var payload = {
       kind: 'mice_rfp', name: MICE.name, phone: MICE.phone, email: MICE.email, message: message,
       lang: 'ko', status: 'new', site: 'mantoman', agent_code: cfg.corp_code, corp_meta: meta
@@ -3709,9 +3711,9 @@
     var f = BM.fail || {};
     return '<div class="bm-fail" id="bmFail" role="alert">' +
       '<b>⚠️ ' + esc(tl('접수 연결이 잠시 지연되고 있어요')) + ' · ' + esc(tl('서버에 저장되지 않았습니다')) + '</b>' +
-      '<p>' + esc(tl('적은 내용은 이 브라우저에만 임시 보관했습니다. 아래 메일 보내기를 누르면 같은 내용이 메일로 열립니다.')) + ' (<b>memberstourair@gmail.com</b>)</p>' +
+      '<p>' + esc(tl('적은 내용은 이 브라우저에만 임시 보관했습니다. 아래 메일 보내기를 누르면 같은 내용이 메일로 열립니다.')) + ' (<b>memberstour@kakao.com</b>)</p>' +
       '<div class="bm-fail-acts">' +
-        '<a id="bmMailto" href="' + esc(f.mailto || 'mailto:memberstourair@gmail.com') + '">✉️ ' + esc(tl('메일로 보내기')) + '</a>' +
+        '<a id="bmMailto" href="' + esc(f.mailto || 'mailto:memberstour@kakao.com') + '">✉️ ' + esc(tl('메일로 보내기')) + '</a>' +
         '<button type="button" data-bm-copy="1">📋 ' + esc(tl('요청 내용 복사')) + '</button>' +
         '<button type="button" data-bm-retry="1">↻ ' + esc(tl('다시 시도')) + '</button>' +
         '<a href="tel:+827075475947">📞 070-7547-5947</a>' +
@@ -3847,7 +3849,7 @@
           '<p>' + esc(tl('법인 바우처 · 복지포인트 또는 맞춤 견적으로 한 번에 준비해 드립니다.')) + '</p>' +
           '<p class="hm-contact"><span class="hm-contact-k">' + esc(tl('공식 상담')) + '</span>' +
             '<a href="tel:+827075475947">📞 070-7547-5947</a>' +
-            '<a href="mailto:booking@memberstourkorea.com">✉️ booking@memberstourkorea.com</a></p>' +
+            '<a href="mailto:memberstour@kakao.com">✉️ memberstour@kakao.com</a></p>' +
         '</div>' +
         '<div class="hm-band-r">' +
           '<button type="button" class="cx-btn" data-corp-act="quote-honey">💍 ' + esc(tl('맞춤 상담 요청')) + '</button>' +
@@ -3925,7 +3927,7 @@
     lines.push('[기업: ' + cfg.corp_code + ' · ' + cfg.company_name + ']');
     var message = lines.join('\n');
     var mailSubject = '[해외 바이어 매칭 요청] ' + ref + ' · ' + cfg.company_name;
-    var mailto = 'mailto:memberstourair@gmail.com?subject=' + encodeURIComponent(mailSubject) + '&body=' + encodeURIComponent(message);
+    var mailto = 'mailto:memberstour@kakao.com?subject=' + encodeURIComponent(mailSubject) + '&body=' + encodeURIComponent(message);
     var payload = {
       kind: 'buyer_match', name: BM.name, phone: BM.phone, email: BM.email, message: message,
       lang: 'ko', status: 'new', site: 'mantoman', agent_code: cfg.corp_code, corp_meta: meta

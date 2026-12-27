@@ -248,8 +248,21 @@
     var err = gate.querySelector('#mmGateErr');
     var btn = gate.querySelector('#mmGateBtn');
 
-    function fail() {
+    /* 2026-12-27 — 빈칸 제출과 틀린 코드 안내를 구분합니다 */
+    var MSG = {
+      blank: { ko: '입장 코드를 입력해 주세요.', en: 'Please enter the access code.' },
+      bad: { ko: '입장 코드가 올바르지 않습니다. 다시 확인해 주세요.', en: 'Incorrect access code. Please try again.' },
+      crypto: { ko: '이 브라우저에서는 입장 코드를 확인할 수 없습니다.', en: 'This browser cannot verify the code. Please use a recent Chrome, Safari or Edge.' }
+    };
+    function setErr(m) {
       err.hidden = false;
+      if (err.firstChild && err.firstChild.nodeType === 3) err.firstChild.nodeValue = m.ko;
+      var sub = err.querySelector('span');
+      if (sub) sub.textContent = m.en;
+    }
+
+    function fail(m) {
+      setErr(m || MSG.bad);
       input.value = '';
       try { input.focus(); } catch (e) { }
       var card = gate.querySelector('.mmg-card');
@@ -276,11 +289,9 @@
 
     function verify(value) {
       var norm = String(value || '').replace(/\s+/g, '').toUpperCase();
-      if (!norm) { fail(); return; }
+      if (!norm) { fail(MSG.blank); return; }
       if (!(window.crypto && window.crypto.subtle && window.crypto.subtle.digest)) {
-        err.hidden = false;
-        var sub = err.querySelector('span');
-        if (sub) sub.textContent = 'This browser cannot verify the code. Please use a recent Chrome, Safari or Edge.';
+        setErr(MSG.crypto);
         return;
       }
       btn.disabled = true;

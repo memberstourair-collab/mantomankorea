@@ -1,6 +1,202 @@
 /* SL Human Times — sample articles (창간 준비호 샘플 콘텐츠) */
 window.HLT_ARTICLES = [
  {
+  "id": "china-inbound-657m-kbeauty-skies",
+  "cat": "korea",
+  "featured": "hero",
+  "date": "2026-12-28T08:30:00+09:00",
+  "read": 8,
+  "byline": {
+   "ko": "SL 휴먼타임즈 인바운드·항공 취재팀 / 사진 자료사진",
+   "en": "Reporting by SL Human Times Inbound & Aviation desk / Photos: file",
+   "ja": "取材・文 SL ヒューマンタイムズ インバウンド・航空取材班／写真＝資料",
+   "zh": "采访·文 SL 人类时报 入境与航空采访组／照片＝资料"
+  },
+  "place": {
+   "ko": "서울·전국 공항",
+   "en": "Seoul & Korea's gateway airports",
+   "ja": "ソウル・全国の空港",
+   "zh": "首尔·韩国各地机场"
+  },
+  "title": {
+   "ko": "10년 만에 최대 방한 중국인 657만 명 — 한·중 하늘길 좌석 30.1% 늘어 세계 1위, 면세점 대신 피부과·미용실로",
+   "en": "6.57 million Chinese visitors, most in a decade — Korea–China air seats up 30.1%, fastest growth among the world's 20 biggest international markets, as spending moves from duty-free to skin clinics and salons",
+   "ja": "10年ぶり最多の訪韓中国人657万人——韓中航空座席は30.1%増で世界1位、免税店から皮膚科・美容室へ",
+   "zh": "访韩中国人657万创十年新高——韩中航线座位数增长30.1%居全球第一，消费从免税店转向皮肤科与美容院"
+  },
+  "dek": {
+   "ko": "한경에이셀과 IBK투자증권에 따르면 2026년 1~11월 한국을 찾은 중국인 관광객은 657만 명으로 2016년 이후 가장 많았다. 올해 1~10월 방한 중국인 수가 전년 대비 29% 늘어나는 동안 국내 카드 결제액은 186% 급증했고, 소비는 면세점 쇼핑에서 피부과·미용실·화장품 체험형으로 옮겨가고 있다. OAG 집계로 12월 한·중 노선 공급 좌석은 206만 1,840석으로 전년 동월 대비 30.1% 늘어 세계 20대 국제 항공시장 가운데 증가율 1위다.",
+   "en": "According to Hankyung Aicel and IBK Investment & Securities, 6.57 million Chinese tourists visited Korea in January–November 2026, the most since 2016. While the number of Chinese visitors rose 29% year on year in January–October, their card spending in Korea jumped 186%, with consumption shifting from duty-free shopping to skin clinics, hair salons and hands-on cosmetics stores. OAG data put Korea–China supplied seats in December at 2,061,840, up 30.1% from a year earlier — the fastest growth among the world's 20 largest international air markets.",
+   "ja": "ハンギョン・アイセルとIBK投資証券によると、2026年1～11月に韓国を訪れた中国人観光客は657万人で、2016年以降最も多かった。今年1～10月に訪韓した中国人が前年比29%増える間に、国内でのカード決済額は186%急増し、消費は免税店での買い物から皮膚科・美容室・化粧品の体験型へ移りつつある。OAGの集計では、12月の韓中路線の供給座席は206万1,840席で前年同月比30.1%増となり、世界の主要20国際航空市場のうち増加率1位だった。",
+   "zh": "据韩经Aicel与IBK投资证券统计，2026年1至11月访韩中国游客达657万人次，为2016年以来最多。今年1至10月访韩中国人同比增长29%期间，他们在韩国的信用卡消费额激增186%，消费方式正从免税店购物转向皮肤科、美容院与化妆品体验店。OAG数据显示，12月韩中航线供给座位数为206万1,840个，同比增长30.1%，在全球20大国际航空市场中增幅居首。"
+  },
+  "img": {
+   "src": "assets/img/myeongdong.jpg",
+   "cap": {
+    "ko": "서울 중구 명동 거리. 방한 중국인 관광객의 소비가 면세점 쇼핑에서 피부과·미용실·화장품 매장으로 옮겨가고 있다. (자료사진)",
+    "en": "Myeongdong street in Jung-gu, Seoul. Chinese visitors' spending is shifting from duty-free shopping to skin clinics, hair salons and cosmetics stores. (File photo)",
+    "ja": "ソウル・中区の明洞通り。訪韓中国人観光客の消費は免税店での買い物から皮膚科・美容室・化粧品店へ移りつつある。（資料写真）",
+    "zh": "首尔中区明洞街。访韩中国游客的消费正从免税店购物转向皮肤科、美容院与化妆品店。（资料照片）"
+   }
+  },
+  "inline": {
+   "src": "assets/img/incheon.jpg",
+   "cap": {
+    "ko": "인천국제공항. OAG 집계로 12월 한·중 노선 공급 좌석은 206만 1,840석으로 전년 동월 대비 30.1% 늘었다. (자료사진)",
+    "en": "Incheon International Airport. OAG counted 2,061,840 supplied seats on Korea–China routes in December, up 30.1% from a year earlier. (File photo)",
+    "ja": "仁川国際空港。OAGの集計では12月の韓中路線の供給座席は206万1,840席で、前年同月比30.1%増えた。（資料写真）",
+    "zh": "仁川国际机场。据OAG统计，12月韩中航线供给座位数为206万1,840个，同比增长30.1%。（资料照片）"
+   }
+  },
+  "body": {
+   "ko": [
+    "중국인 관광객이 한국으로 돌아왔다. 12월 27일 한국경제가 한경에이셀과 IBK투자증권 자료를 인용해 보도한 데 따르면 2026년 1~11월 한국을 찾은 중국인은 657만 명으로, 역대 최대였던 2016년(807만 명) 이후 가장 많았다. 2017년 417만 명으로 반 토막 났던 방한 중국인은 2019년 602만 명까지 회복했다가 코로나19로 얼어붙어 2021년 17만 명까지 줄었고, 2023년 202만 명, 2024년 460만 명, 2025년 548만 명으로 다시 늘어 올해는 코로나19 이전 수준을 넘어섰다. 양국의 무비자 정책에 중·일 갈등에 따른 반사이익이 더해진 결과로 분석된다.",
+    "씀씀이는 더 빠르게 커졌다. 올해 1~10월 방한 중국인 수가 전년 동기 대비 29% 늘어나는 동안 이들의 국내 카드 결제액은 186% 급증했다. 같은 기간 전체 외국인 관광객의 카드 결제액 증가율(47%)의 네 배에 달하는 속도다. 소비의 방향도 달라졌다. 과거에는 유명 관광지를 둘러본 뒤 면세점에서 화장품과 명품을 대량으로 사는 일이 일반적이었지만, 최근에는 피부과와 미용실, 화장품 매장을 중심으로 여행 일정을 짜는 중국인이 늘고 있다. 위안화 강세도 씀씀이를 키운 요인으로 꼽힌다. 원·위안 환율이 올해 1월 평균 209원에서 6월 226원으로 약 8% 오르면서 중국인 관광객의 원화 구매력이 커졌다.",
+    "하늘길도 빠르게 넓어지고 있다. 글로벌 항공정보업체 OAG가 항공사들의 12월 운항 계획을 분석한 결과, 12월 한·중 노선의 왕복 공급 좌석은 206만 1,840석으로 전년 동월 대비 30.1% 늘어 세계 20대 국제 항공시장 가운데 증가율이 가장 높았다. 이탈리아~스페인(19.0%)과 한국~일본(16.2%)이 뒤를 이었다. 반대로 중·일 노선 공급 좌석은 122만 3,958석으로 같은 달보다 17.5% 줄어 감소폭이 가장 컸다. 중국발 국제선 가운데 한국행 공급 좌석은 103만 837석으로 홍콩(72만 1,391석)과 태국(69만 8,224석)을 크게 앞섰고, 일본행(61만 995석)의 약 1.7배에 달했다. 1년 전만 해도 일본을 찾는 중국인이 한국보다 368만 명 많았지만, 올해는 한국이 251만 명 앞섰다.",
+    "연말연시 예약에서도 신호가 잡힌다. 중국 온라인 여행 플랫폼 취날에 따르면 내년 신정 연휴 해외 항공권 예약 증가율이 가장 높은 도시는 부산(150%)이었고 제주도 10위권에 올랐다. 최대 명절인 춘제(설) 연휴 해외 항공권 예약에서도 한국은 태국에 이어 2위를 차지했다. 잔더빈 중국 상하이대외경제무역대 한반도연구센터장은 최근 환구시보 기고에서 한국의 뷰티와 영화·드라마, 대중음악이 외국인 관광객을 끌어들이는 배경이며 비자 발급 절차 간소화와 국제선 운항 회복도 힘을 보태고 있다고 밝혔다.",
+    "지방으로 눈을 돌려야 할 이유도 숫자로 확인된다. 한국관광공사는 12월 24일 서울 중구 코리아나호텔에서 기자간담회를 열고 올해 외국인 방문객이 11월 12일 2,000만 명을 첫 돌파해 12월 24일 기준 약 2,240만 명을 기록했다고 밝혔다. 1~11월 방한객은 전년 대비 21.4% 늘었고 외국인 카드 결제액은 44.7% 증가한 19조 9,000억 원이었다. 지방공항 입국객은 36.6%, 비수도권 지출은 52.8% 늘었지만 증가분의 83.5%가 부산·제주에 몰렸다. 비수도권을 찾은 외국인의 비중은 1~11월 34.2%로, 관광공사는 이를 2027년 39.5%, 2028년 44.7%, 2029년 50%까지 끌어올려 수도권·비수도권 5:5를 만들겠다고 밝혔다. 청주·김해·대구·양양 등 지방공항을 중심으로 33개 국내외 지사를 연계해 새 노선을 발굴하고, 내년에는 외국인 2,700만 명을 목표로 한다.",
+    "실용 정보: 2026년 1~11월 방한 중국인은 657만 명(2016년 이후 최대), 12월 한·중 노선 공급 좌석은 206만 1,840석(+30.1%)으로 세계 20대 국제 항공시장 증가율 1위다. 올해 1~10월 방한 중국인 카드 결제액은 전년 대비 186% 늘었고, 소비는 면세점에서 피부과·미용실·화장품 체험으로 옮겨가고 있다. 방한 K-뷰티·의료·지방 맞춤 여행 상담은 맨투맨코리아의 국내 여행(#domestic)과 글로벌 라이프관(#living)에서, 기업·협회 인바운드·MICE 초청은 멤버스투어 기업·단체 전용관(/corp/)에서 상담할 수 있다. 지방공항 입국과 지역 여행 정보는 Korea Pass에서 이어 볼 수 있다. 항공편과 비자·입국 제도는 바뀔 수 있으므로 출발 전 항공사와 공공기관의 최신 공지를 확인해야 한다."
+   ],
+   "en": [
+    "Chinese tourists are coming back to Korea. According to a 27 December report by the Korea Economic Daily citing Hankyung Aicel and IBK Investment & Securities, 6.57 million Chinese visited Korea in January–November 2026, the most since the record 8.07 million of 2016. Chinese arrivals to Korea, halved to 4.17 million in 2017, recovered to 6.02 million in 2019 before the COVID-19 pandemic cut them to 170,000 in 2021. They then rose to 2.02 million in 2023, 4.6 million in 2024 and 5.48 million in 2025, and this year surpassed the pre-pandemic level. Analysts attribute the rebound to the two countries' visa-free policies on top of a spillover effect from friction between China and Japan.",
+    "Spending has grown even faster. While Chinese arrivals in January–October rose 29% from a year earlier, their card spending in Korea surged 186% — four times the 47% increase for all foreign visitors' card spending. The pattern of spending has changed too. Chinese travellers used to tour famous sights and then buy cosmetics and luxury goods in bulk at duty-free shops; increasingly they build their itineraries around skin clinics, hair salons and cosmetics stores. A stronger Chinese yuan is another factor: the won–yuan rate rose about 8%, from an average of 209 won in January to 226 won in June, increasing Chinese visitors' purchasing power in won.",
+    "The skies are widening quickly as well. OAG, analysing airlines' December schedules, counted 2,061,840 supplied seats on round-trip Korea–China routes in December, up 30.1% from a year earlier — the highest growth rate among the world's 20 largest international air markets, ahead of Italy–Spain (19.0%) and Korea–Japan (16.2%). China–Japan seats, in contrast, fell 17.5% to 1,223,958, the steepest decline. Among international routes out of China, supplied seats to Korea reached 1,030,837, well ahead of Hong Kong (721,391) and Thailand (698,224) and about 1.7 times the 610,995 to Japan. A year ago Japan drew 3.68 million more Chinese visitors than Korea; this year Korea is ahead by 2.51 million.",
+    "Year-end bookings show the same signal. According to the Chinese online travel platform Qunar, Busan had the highest growth in overseas flight bookings for the New Year holiday (150%), with Jeju also in the top ten. For the Lunar New Year holiday, Korea ranked second after Thailand in overseas flight bookings. Zhan Debin, head of the Center for Korean Peninsula Studies at Shanghai University of International Business and Economics, wrote recently in the Global Times that Korea's beauty, film, drama and pop music draw foreign visitors, helped by simplified visa procedures and the recovery of international flights.",
+    "The numbers also show why attention should turn to the regions. At a press conference at the Koreana Hotel in Jung-gu, Seoul on 24 December, the Korea Tourism Organization (KTO) said foreign arrivals passed 20 million in a year for the first time on 12 November, reaching about 22.4 million as of 24 December. Arrivals in January–November rose 21.4% year on year and foreign visitors' card spending rose 44.7% to 19.9 trillion won. Arrivals through regional airports rose 36.6% and spending outside the capital region rose 52.8%, but Busan and Jeju took 83.5% of that increase. The share of foreign visitors reaching areas outside the capital region was 34.2% in January–November, and KTO aims to raise it to 39.5% in 2027, 44.7% in 2028 and 50% in 2029 — a 50–50 split between capital and non-capital regions. It will link its 33 domestic and overseas branches around regional airports in Cheongju, Gimhae, Daegu and Yangyang to develop new routes, and targets 27 million foreign visitors next year.",
+    "Practical notes: 6.57 million Chinese visited Korea in January–November 2026, the most since 2016, and Korea–China supplied seats reached 2,061,840 in December (+30.1%), the fastest growth among the world's 20 largest international air markets. Chinese visitors' card spending rose 186% year on year in January–October, shifting from duty-free shops to skin clinics, hair salons and cosmetics experiences. Inquiries on K-beauty, medical and regional trips for visitors to Korea are handled through MAN TO MAN Korea's domestic travel (#domestic) and Global Living section (#living); corporate, association and MICE inbound programmes are at MEMBERS Tour's corporate and group desk (/corp/). Regional airport arrivals and local travel information continue on Korea Pass. Flights, visas and entry rules can change, so check the latest notices from airlines and public authorities before departure."
+   ],
+   "ja": [
+    "中国人観光客が韓国に戻ってきた。12月27日、韓国経済新聞がハンギョン・アイセルとIBK投資証券の資料を引用して報じたところによると、2026年1～11月に韓国を訪れた中国人は657万人で、過去最多だった2016年（807万人）以降で最も多かった。2017年に417万人へ半減した訪韓中国人は2019年に602万人まで回復したが、新型コロナウイルスの影響で2021年には17万人まで落ち込み、2023年202万人、2024年460万人、2025年548万人と再び増え、今年はコロナ前の水準を超えた。両国のビザ免除政策に、中・日対立による反動効果が加わった結果と分析されている。",
+    "消費の伸びはさらに速い。今年1～10月に訪韓した中国人が前年同期比29%増える間に、彼らの国内カード決済額は186%急増した。同じ期間の外国人観光客全体のカード決済額増加率（47%）の4倍に当たる。消費の形も変わった。以前は有名観光地を回ったあと免税店で化粧品や高級品をまとめ買いするのが一般的だったが、最近は皮膚科や美容室、化粧品店を中心に旅程を組む中国人が増えている。中国元の強さも消費を押し上げる要因だ。ウォン・元の為替レートが今年1月平均209ウォンから6月226ウォンへ約8%上がり、中国人観光客のウォン購買力が高まった。",
+    "空の道も急速に広がっている。世界の航空情報会社OAGが航空各社の12月の運航計画を分析した結果、12月の韓中路線の往復供給座席は206万1,840席で前年同月比30.1%増となり、世界の主要20国際航空市場のうち増加率が最も高かった。イタリア～スペイン（19.0%）と韓国～日本（16.2%）が続いた。一方、中日路線の供給座席は122万3,958席で前年同月比17.5%減となり、減少幅が最も大きかった。中国発の国際線のうち韓国行きの供給座席は103万837席で、香港（72万1,391席）とタイ（69万8,224席）を大きく上回り、日本行き（61万995席）の約1.7倍だった。1年前は日本を訪れる中国人が韓国より368万人多かったが、今年は韓国が251万人上回った。",
+    "年末年始の予約にも兆しが見える。中国のオンライン旅行プラットフォーム「去哪儿（Qunar）」によると、来年の新年連休に海外航空券の予約増加率が最も高い都市は釜山（150%）で、済州も上位10位に入った。最大の祝日である春節（旧正月）連休の海外航空券予約でも、韓国はタイに次ぐ2位だった。上海対外経済貿易大学朝鮮半島研究センター長の詹徳斌氏は最近の環球時報への寄稿で、韓国のビューティーや映画・ドラマ、大衆音楽が外国人観光客を引き寄せる背景であり、ビザ発給手続きの簡素化と国際線の運航回復も後押ししていると述べた。",
+    "地方に目を向けるべき理由も数字で確認できる。韓国観光公社は12月24日、ソウル・中区のコリアナホテルで記者懇談会を開き、今年の外国人訪問客が11月12日に初めて2,000万人を突破し、12月24日時点で約2,240万人に達したと発表した。1～11月の訪韓客は前年比21.4%増え、外国人カード決済額は44.7%増の19兆9,000億ウォンだった。地方空港からの入国客は36.6%、首都圏以外での消費は52.8%増えたが、増加分の83.5%は釜山・済州に集中した。首都圏以外を訪れる外国人の割合は1～11月で34.2%にとどまり、観光公社はこれを2027年39.5%、2028年44.7%、2029年50%へ引き上げ、首都圏と地方を5対5にする目標を示した。清州・金海・大邱・襄陽など地方空港を軸に国内外33支社を連携させて新路線を開拓し、来年は外国人2,700万人を目指す。",
+    "実用情報：2026年1～11月の訪韓中国人は657万人（2016年以降最多）、12月の韓中路線の供給座席は206万1,840席（+30.1%）で世界の主要20国際航空市場の増加率1位だ。今年1～10月の訪韓中国人のカード決済額は前年比186%増え、消費は免税店から皮膚科・美容室・化粧品体験へ移りつつある。訪韓するKビューティー・医療・地方向けのオーダーメイド旅行の相談はマントゥマンコリアの国内旅行（#domestic）とグローバルライフ館（#living）で、企業・協会のインバウンドやMICE招請はメンバースツアーの企業・団体専用館（/corp/）で受け付けている。地方空港からの入国と地域旅行の情報はKorea Passで続けて見られる。航空便やビザ・入国制度は変わり得るため、出発前に航空会社と公的機関の最新のお知らせを確認したい。"
+   ],
+   "zh": [
+    "中国游客回来了。据韩国经济新闻12月27日援引韩经Aicel与IBK投资证券资料报道，2026年1至11月访韩中国人达657万人次，为历史最高的2016年（807万人次）以来最多。2017年腰斩至417万人次的访韩中国人，2019年恢复至602万人次，随后受新冠疫情影响跌至2021年的17万人次，2023年202万、2024年460万、2025年548万逐年回升，今年已超过疫情前水平。分析认为，这是两国免签政策叠加中日矛盾带来的溢出效应。",
+    "消费增长更快。今年1至10月访韩中国人同比增长29%期间，他们在韩国的信用卡消费额激增186%，达到同期全体外国游客信用卡消费增幅（47%）的四倍。消费方式也在改变。过去通常是游览知名景点后在免税店大量购买化妆品和奢侈品，如今以皮肤科、美容院、化妆品店为中心安排行程的中国人越来越多。人民币走强也是推动消费的因素之一。韩元对人民币汇率从今年1月平均209韩元升至6月的226韩元，涨幅约8%，中国游客的韩元购买力随之提高。",
+    "空中通道也在快速拓宽。全球航空信息企业OAG分析各航空公司12月运力计划的结果显示，12月韩中航线往返供给座位数为206万1,840个，同比增长30.1%，在全球20大国际航空市场中增幅最高，意大利—西班牙（19.0%）与韩国—日本（16.2%）紧随其后。相反，中日航线供给座位数为122万3,958个，同比减少17.5%，降幅最大。在中国出发的国际航线中，飞往韩国的供给座位数达103万837个，大幅领先香港（72万1,391个）和泰国（69万8,224个），约为飞往日本（61万995个）的1.7倍。一年前访日中国人比访韩多368万人次，今年访韩则反超251万人次。",
+    "年末年初的预订也释放出信号。据中国在线旅游平台去哪儿（Qunar）数据，明年新年假期海外机票预订增幅最高的城市是釜山（150%），济州也进入前十。在最大节日春节假期的海外机票预订中，韩国位列泰国之后排名第二。上海对外经贸大学朝鲜半岛研究中心主任詹德斌近日在《环球时报》撰文指出，韩国的美妆、影视剧和大众音乐是吸引外国游客的背景，签证手续简化和国际航线恢复也起到了助推作用。",
+    "数字也说明了为何要把目光转向地方。韩国观光公社12月24日在首尔中区高丽亚娜酒店举行记者座谈会表示，今年外国游客于11月12日首次突破2,000万人次，截至12月24日约达2,240万人次。1至11月访韩游客同比增长21.4%，外国游客信用卡消费额增长44.7%，达19.9万亿韩元。地方机场入境增长36.6%，首都圈以外消费增长52.8%，但增量的83.5%集中在釜山和济州。访问首都圈以外地区的外国游客占比1至11月为34.2%，观光公社提出2027年提高至39.5%、2028年44.7%、2029年50%，实现首都圈与非首都圈5比5的目标。将以清州、金海、大邱、襄阳等地方机场为据点联动33个国内外支社开拓新航线，明年目标吸引外国游客2,700万人次。",
+    "实用信息：2026年1至11月访韩中国人657万人次（2016年以来最多），12月韩中航线供给座位数206万1,840个（+30.1%），在全球20大国际航空市场中增幅第一。今年1至10月访韩中国人信用卡消费额同比增长186%，消费正从免税店转向皮肤科、美容院和化妆品体验。来韩美妆、医疗及地方定制旅行咨询可在ManToMan Korea的国内旅行（#domestic）与全球生活馆（#living）；企业、协会入境及MICE邀请可在MEMBERS Tour企业·团体专用馆（/corp/）咨询。地方机场入境与当地旅行信息可在Korea Pass继续查看。航班、签证与入境制度可能变化，出发前请确认航空公司与公共机构的最新公告。"
+   ]
+  },
+  "pass": {
+   "city": {
+    "ko": "서울·전국 공항",
+    "en": "Seoul & Korea's gateway airports",
+    "ja": "ソウル・全国の空港",
+    "zh": "首尔·韩国各地机场"
+   },
+   "kind": "korea",
+   "note": {
+    "ko": "방한 K-뷰티·의료·지방 여행 상담은 맨투맨 국내 여행(#domestic)·글로벌 라이프관(#living), 기업·협회 인바운드·MICE는 /corp/ 기업·단체 전용관에서. 지방공항과 지역 여행 정보는 Korea Pass에서.",
+    "en": "For K-beauty, medical and regional visits to Korea, see MAN TO MAN's domestic travel (#domestic) and Global Living (#living); corporate, association and MICE inbound at the corporate desk, /corp/. Regional airports and local travel continue on Korea Pass.",
+    "ja": "訪韓Kビューティー・医療・地方旅行の相談はマントゥマンの国内旅行（#domestic）・グローバルライフ館（#living）、企業・協会のインバウンド・MICEは/corp/企業・団体専用館で。地方空港と地域旅行情報はKorea Passで。",
+    "zh": "来韩美妆、医疗与地方旅行咨询请在ManToMan国内旅行（#domestic）·全球生活馆（#living），企业·协会入境与MICE请在/corp/企业·团体专用馆。地方机场与当地旅行信息见Korea Pass。"
+   }
+  }
+ },
+ {
+  "id": "regional-skies-busan-yonago-cheongju-kobe",
+  "cat": "industry",
+  "featured": "top",
+  "date": "2026-12-28T07:50:00+09:00",
+  "read": 7,
+  "byline": {
+   "ko": "SL 휴먼타임즈 지방공항·노선 취재팀 / 사진 자료사진",
+   "en": "Reporting by SL Human Times Regional Airports & Routes desk / Photos: file",
+   "ja": "取材・文 SL ヒューマンタイムズ 地方空港・路線取材班／写真＝資料",
+   "zh": "采访·文 SL 人类时报 地方机场与航线采访组／照片＝资料"
+  },
+  "place": {
+   "ko": "부산·인천·청주 / 일본 요나고·고베",
+   "en": "Busan, Incheon & Cheongju / Yonago & Kobe, Japan",
+   "ja": "釜山・仁川・清州／日本・米子・神戸",
+   "zh": "釜山·仁川·清州／日本米子·神户"
+  },
+  "title": {
+   "ko": "연말 지방 하늘길 넓어졌다 — 부산 국제선 각축·인천–요나고 매일 운항·청주–고베 정기편 재개",
+   "en": "Local skies widen for the year-end — Busan's international scramble, daily Incheon–Yonago flights and Cheongju–Kobe back on schedule",
+   "ja": "年末、地方の空が広がる——釜山の国際線競争・仁川～米子は毎日運航・清州～神戸は定期便再開",
+   "zh": "年末地方航线扩容——釜山国际线群雄逐鹿、仁川—米子每日执飞、清州—神户定期航班复航"
+  },
+  "dek": {
+   "ko": "김해공항에서는 트리니티항공이 12월 18일 부산–하네다를 매일 왕복 1회로 신규 취항했고, 제주항공은 12월 17일 부산–마닐라 주 5회를 열었으며, 이스타항공은 12월 2일 부산–항저우 취항으로 부산발 국제선을 12개로 늘렸다. 인천–요나고 에어서울 편은 12월 26일부터 매일(주 7회) 운항하고, 청주–고베 에어로케이 편은 12월 24일부터 주 4회 정기편으로 돌아왔다. 김해공항은 1~11월 누적 1,409만 4,949명을 실어 지난해 연간 이용객을 이미 넘어섰다.",
+   "en": "At Gimhae Airport, Trinity Airways launched a daily round trip to Haneda on 18 December, Jeju Air added Busan–Manila five times a week on 17 December, and Eastar Jet's Busan–Hangzhou service on 2 December brought its Busan international network to 12 routes. Air Seoul's Incheon–Yonago flights became daily (seven a week) on 26 December, and Aero K's Cheongju–Kobe service returned as a four-times-weekly scheduled route on 24 December. Gimhae handled 14,094,949 passengers from January to November, already past last year's full-year figure.",
+   "ja": "金海空港では、トリニティ航空が12月18日に釜山～羽田を毎日1往復で新規就航し、チェジュ航空は12月17日に釜山～マニラを週5回開設、イースター航空は12月2日の釜山～杭州就航で釜山発の国際線を12路線に増やした。仁川～米子のエアソウル便は12月26日から毎日（週7回）運航し、清州～神戸のエアロK便は12月24日から週4回の定期便に戻った。金海空港は1～11月の累計で1,409万4,949人を運び、前年の年間利用客をすでに上回った。",
+   "zh": "在金海机场，Trinity航空于12月18日新开釜山—羽田每日1个往返航班，济州航空12月17日开通釜山—马尼拉每周5班，易斯达航空12月2日开通釜山—杭州后，釜山出发国际航线增至12条。Air Seoul的仁川—米子航班自12月26日起增至每日（每周7班），Aero K的清州—神户航班自12月24日起恢复为每周4班的定期航班。金海机场1至11月累计运送1,409万4,949人次，已超过去年全年。"
+  },
+  "img": {
+   "src": "assets/img/gimhae.jpg",
+   "cap": {
+    "ko": "김해국제공항 국제선 출국장. 김해공항은 올해 1~11월 누적 여객 1,409만 4,949명으로 지난해 연간 이용객 1,364만 6,612명을 넘어섰다. (자료사진)",
+    "en": "The international departure hall at Gimhae International Airport. Gimhae handled 14,094,949 passengers in January–November, surpassing last year's full-year total of 13,646,612. (File photo)",
+    "ja": "金海国際空港の国際線出発ロビー。金海空港は今年1～11月の累計利用客が1,409万4,949人となり、前年の年間利用客1,364万6,612人を上回った。（資料写真）",
+    "zh": "金海国际机场国际线出发大厅。金海机场今年1至11月累计旅客达1,409万4,949人次，超过去年全年的1,364万6,612人次。（资料照片）"
+   }
+  },
+  "inline": {
+   "src": "assets/img/cheongju.jpg",
+   "cap": {
+    "ko": "청주국제공항. 에어로케이 청주–고베 노선이 12월 24일부터 2027년 3월 27일까지 화·목·토·일 주 4회 정기편으로 운항한다. (자료사진)",
+    "en": "Cheongju International Airport. Aero K's Cheongju–Kobe service runs four days a week, Tuesday, Thursday, Saturday and Sunday, as a scheduled route from 24 December to 27 March 2027. (File photo)",
+    "ja": "清州国際空港。エアロKの清州～神戸線は12月24日から2027年3月27日まで、火・木・土・日の週4回の定期便として運航する。（資料写真）",
+    "zh": "清州国际机场。Aero K清州—神户航线自12月24日至2027年3月27日，每周二、四、六、日执飞4班定期航班。（资料照片）"
+   }
+  },
+  "body": {
+   "ko": [
+    "부산 하늘길이 연말에 빠르게 넓어졌다. IT조선이 12월 27일 전한 항공업계 집계에 따르면 트리니티항공은 12월 18일 부산–일본 하네다 노선에 매일 왕복 1회 일정으로 신규 취항했다. 오사카(간사이)·후쿠오카·삿포로, 베트남 나트랑, 홍콩 등에 이어 부산발 국제선을 늘린 것이다. 제주항공은 12월 17일 부산–필리핀 마닐라 노선에 월·화·목·금·토요일 주 5회로 신규 취항했고, 일본·중화권·동남아 등 15개 국제선에 부산발 정기편을 운항한다. 이스타항공은 12월 2일 부산–중국 항저우 노선에 취항해 오사카·삿포로·후쿠오카, 홍콩, 치앙마이 등에 이어 부산발 국제선을 12개로 늘렸다.",
+    "항공사들의 잇단 부산 취항은 내년 3월 예정된 통합 진에어 출범을 앞둔 선점 경쟁으로 풀이된다. 진에어·에어부산·에어서울 3사가 합쳐지는 통합 진에어는 부산시와 본사를 부산에 두기로 합의했고, 항공기 60대를 갖춘 국내 최대 LCC가 된다. 통합 진에어는 김해공항 국제선을 기존 28개에서 33개로, 운항 횟수를 주 281회에서 339회로 늘리기로 했다. 업계는 2035년 말 개항 예정인 가덕도신공항을 앞두고 LCC들이 부산 거점을 미리 확보하려는 포석으로 본다.",
+    "수요도 뒤따른다. 김해공항은 올해 1~11월 누적 1,409만 4,949명이 국내·국제선을 이용해 지난해 연간 이용객 1,364만 6,612명을 이미 넘어섰다. 1~11월 국제선 이용객은 1,130만 9,674명으로 전체의 80.2%를 차지했다. 제주항공은 11월 누적 기준 부산발 국제선 이용객이 158만 2,100여 명으로 전년 동기 141만 1,800여 명보다 12% 늘었고, 이스타항공은 10월까지 누적 기준 김해공항 국제선의 외국인 승객이 전년 동기 대비 171% 증가했다.",
+    "인천에서는 일본 돗토리현 요나고로 가는 길이 매일 열렸다. 에어서울은 12월 26일부터 인천–요나고 직항편을 주 5회에서 주 7회로 늘려 2027년 3월 27일까지 매일 운항한다. 인천발 RS471편은 월·수·목·금·일요일 오후 1시 20분, 화·토요일 오후 1시 15분에 출발해 매일 오후 2시 50분 요나고에 도착하고, 요나고발 RS472편은 매일 오후 3시 50분 출발해 인천에 오후 5시 40분 도착한다. 에어서울은 인천국제공항 제2여객터미널을 이용한다. 요나고 기타로공항에서 인천을 잇는 정기 국제선은 이 노선뿐이며, 요나고시도 12월 18일 공지에서 화요일과 토요일 편이 돌아온다고 안내했다.",
+    "요나고에 내리면 공항 7번 승강장에서 인천편 연결버스를 탈 수 있다. 오후 3시 50분에 출발해 가이케온천에 16시 15분(편도 500엔), JR 요나고역에 16시 35분(편도 640엔) 도착한다. 연결버스는 인천편 운항에 맞춰 다니며 현금 결제가 기본이고, 항공편이 결항하면 운행하지 않거나 자리가 없으면 탈 수 없으므로 공항 공식 시간표를 확인해야 한다. 청주에서는 에어로케이가 12월 24일부터 2027년 3월 27일까지 청주–고베 노선을 화·목·토·일 주 4회 정기편으로 운항한다. 청주를 오후 2시 40분에 출발해 고베에 오후 4시 10분 도착하고, 고베에서 오후 5시 15분에 출발해 청주에 오후 6시 50분 도착한다. 에어로케이는 지난해 첫 취항 뒤 부정기편을 세 차례 운항했고, 첫 편부터 90%를 웃도는 탑승률을 기록했다. 이번 겨울에는 운항 요일과 시간을 고정해 간사이 수요에 대응한다. 하루 3회 운항하는 청주–오사카 노선과 함께 쓰면 일정이 넓어진다.",
+    "실용 정보: 이번 겨울 지방발 하늘길은 부산–하네다 매일 1회(트리니티항공, 12월 18일 취항), 부산–마닐라 주 5회(제주항공, 12월 17일 취항), 부산–항저우(이스타항공, 12월 2일 취항), 인천–요나고 매일(에어서울, 12월 26일~2027년 3월 27일), 청주–고베 주 4회(에어로케이, 12월 24일~2027년 3월 27일)다. 여기에 제32회 고베 루미나리에가 2027년 1월 29일~2월 7일 고베 메리켄파크·히가시유엔치·구거류지 일대에서 열려, 청주–고베 정기편과 일정을 맞출 수 있다. 점등은 해 질 무렵부터 오후 9시 30분까지이며 히가시유엔치와 구거류지는 무료, 메리켄파크는 유료 구역이다. 운항 시간과 기간은 항공사 사정으로 바뀔 수 있으므로 예약 전 각 항공사 공식 채널에서 최신 시각과 변경·환불 규정을 확인해야 한다. 지방 출발 단체 항공과 노선별 좌석 블록은 mantomankorea.com 항공 탭(#flights)에서 지방 출발지 필터로 살펴볼 수 있고, 기업·동호회 단체 일정은 멤버스투어 기업·단체 전용관(/corp/)에서 상담할 수 있다. 국내 지역 일정은 Korea Pass, 일본 현지 일정은 World Pass에서 이어 볼 수 있다."
+   ],
+   "en": [
+    "Busan's skies widened quickly at the end of the year. According to airline industry figures reported by IT Chosun on 27 December, Trinity Airways launched a new daily round-trip service between Busan and Haneda, Japan, on 18 December, extending its Busan international network beyond Osaka (Kansai), Fukuoka, Sapporo, Nha Trang in Vietnam and Hong Kong. Jeju Air began Busan–Manila, Philippines on 17 December, operating Monday, Tuesday, Thursday, Friday and Saturday (five times a week); the carrier runs scheduled Busan flights on 15 international routes across Japan, Greater China and Southeast Asia. Eastar Jet launched Busan–Hangzhou, China on 2 December, bringing its Busan international routes to 12 after Osaka, Sapporo, Fukuoka, Hong Kong and Chiang Mai.",
+    "The wave of Busan launches is seen as a race to win ground ahead of the integrated Jin Air, due to launch next March. The merged carrier of Jin Air, Air Busan and Air Seoul has agreed with Busan city to base its head office in Busan and will become Korea's largest low-cost airline with 60 aircraft. It plans to increase Gimhae International Airport's international routes from 28 to 33 and weekly flights from 281 to 339. Industry observers see the moves as positioning for the Gadeokdo New Airport, due to open at the end of 2035.",
+    "Demand is following. Gimhae Airport handled 14,094,949 domestic and international passengers from January to November, already past last year's full-year total of 13,646,612. International passengers reached 11,309,674, or 80.2% of the total. Jeju Air carried about 1.5821 million passengers on Busan international routes in the first 11 months, up 12% from about 1.4118 million a year earlier, while Eastar Jet's foreign passengers at Gimhae's international terminal rose 171% year on year in the first ten months.",
+    "From Incheon, the route to Yonago in Tottori Prefecture, Japan, is now open every day. Air Seoul raised its Incheon–Yonago direct service from five to seven flights a week from 26 December, operating daily through 27 March 2027. Flight RS471 leaves Incheon Terminal 2 at 1:20 p.m. on Monday, Wednesday, Thursday, Friday and Sunday and at 1:15 p.m. on Tuesday and Saturday, arriving in Yonago at 2:50 p.m. every day; RS472 leaves Yonago at 3:50 p.m. daily and arrives at Incheon at 5:40 p.m. Yonago Kitaro Airport's only scheduled international route is this Incheon service, and the city of Yonago announced on 18 December that the Tuesday and Saturday flights were returning.",
+    "After landing in Yonago, travellers can take the Incheon connection bus from stop 7 at the airport. It leaves at 3:50 p.m. and reaches Kaike Onsen at 4:15 p.m. (JPY 500 one way) and JR Yonago Station at 4:35 p.m. (JPY 640). The bus runs to match the Incheon flight, takes cash by default, and may not run if the flight is cancelled or may be full; check the airport's official timetable. In Cheongju, Aero K is operating Cheongju–Kobe four times a week — Tuesday, Thursday, Saturday and Sunday — as a scheduled service from 24 December to 27 March 2027. It departs Cheongju at 2:40 p.m. and arrives in Kobe at 4:10 p.m.; the return leaves Kobe at 5:15 p.m. and reaches Cheongju at 6:50 p.m. After first launching the route last year, Aero K operated three charter series, with load factors above 90% from the first flight, and this winter has fixed the days and times to meet Kansai demand. Combined with its three-times-daily Cheongju–Osaka flights, it widens the choice of itineraries.",
+    "Practical notes: this winter's regional routes are Busan–Haneda daily (Trinity Airways, launched 18 December), Busan–Manila five times a week (Jeju Air, launched 17 December), Busan–Hangzhou (Eastar Jet, launched 2 December), Incheon–Yonago daily (Air Seoul, 26 December–27 March 2027) and Cheongju–Kobe four times a week (Aero K, 24 December–27 March 2027). The 32nd Kobe Luminarie runs from 29 January to 7 February 2027 around Meriken Park, Higashi Yuenchi and the former foreign settlement in Kobe, which can be timed with the Cheongju–Kobe schedule. Lights come on from dusk until 9:30 p.m.; Higashi Yuenchi and the former foreign settlement are free, while Meriken Park has a paid area. Times and periods may change at airlines' discretion, so check each airline's official channel for the latest schedule and change and refund rules before booking. Group flights from regional airports and seat blocks by route can be viewed with the regional origin filter on the flights tab (#flights) at mantomankorea.com, and corporate or club group itineraries can be discussed at MEMBERS Tour's corporate and group desk (/corp/). Domestic itineraries continue on Korea Pass and Japan itineraries on World Pass."
+   ],
+   "ja": [
+    "釜山の空は年末に急速に広がった。IT朝鮮が12月27日に伝えた航空業界の集計によると、トリニティ航空は12月18日、釜山～日本の羽田線に毎日1往復で新規就航した。大阪（関西）・福岡・札幌、ベトナム・ニャチャン、香港などに続き、釜山発の国際線をさらに広げた形だ。チェジュ航空は12月17日、釜山～フィリピン・マニラ線に月・火・木・金・土の週5回で新規就航し、日本・中華圏・東南アジアなど15の国際線で釜山発の定期便を運航する。イースター航空は12月2日に釜山～中国・杭州線に就航し、大阪・札幌・福岡、香港、チェンマイなどに続き、釜山発の国際線を12路線に増やした。",
+    "航空各社の相次ぐ釜山就航は、来年3月に予定される統合ジンエアーの発足を前にした先取り競争とみられている。ジンエアー・エアプサン・エアソウルの3社が合わさる統合ジンエアーは、釜山市と本社を釜山に置くことで合意し、航空機60機を持つ国内最大のLCCとなる。統合ジンエアーは金海空港の国際線を従来の28路線から33路線へ、運航回数を週281回から339回へ増やす方針だ。業界は2035年末に開港予定の加徳島新空港を前に、LCCが釜山の拠点を先に確保しようとする布石と見ている。",
+    "需要も後を追う。金海空港は今年1～11月の累計で1,409万4,949人が国内・国際線を利用し、前年の年間利用客1,364万6,612人をすでに上回った。1～11月の国際線利用客は1,130万9,674人で全体の80.2%を占めた。チェジュ航空は11月累計で釜山発国際線の利用客が158万2,100人余りとなり、前年同期の141万1,800人余りより12%増えた。イースター航空は10月までの累計で、金海空港国際線の外国人乗客が前年同期比171%増加した。",
+    "仁川では、日本の鳥取県・米子への道が毎日開かれた。エアソウルは12月26日から仁川～米子の直行便を週5回から週7回に増やし、2027年3月27日まで毎日運航する。仁川発RS471便は月・水・木・金・日曜が午後1時20分、火・土曜が午後1時15分に出発し、毎日午後2時50分に米子へ到着する。米子発RS472便は毎日午後3時50分に出発し、仁川に午後5時40分に到着する。エアソウルは仁川国際空港第2旅客ターミナルを利用する。米子鬼太郎空港で仁川を結ぶ定期国際線はこの路線だけで、米子市も12月18日の告知で火曜と土曜の便が戻ると案内した。",
+    "米子に降りると、空港7番乗り場から仁川便連絡バスに乗れる。午後3時50分に出発し、皆生温泉に午後4時15分（片道500円）、JR米子駅に午後4時35分（片道640円）に到着する。連絡バスは仁川便の運航に合わせて走り、現金払いが基本で、欠航時は運休し、満席なら乗れないため、空港の公式時刻表を確認したい。清州ではエアロKが12月24日から2027年3月27日まで、清州～神戸線を火・木・土・日の週4回の定期便として運航する。清州を午後2時40分に出発して神戸に午後4時10分に到着し、神戸を午後5時15分に出発して清州に午後6時50分に到着する。エアロKは昨年の初就航後、不定期便を3回運航し、初便から搭乗率90%超を記録した。今冬は運航曜日と時間を固定して関西の需要に対応する。1日3回運航する清州～大阪線と組み合わせれば日程の幅が広がる。",
+    "実用情報：今冬の地方発の空は、釜山～羽田が毎日1往復（トリニティ航空、12月18日就航）、釜山～マニラが週5回（チェジュ航空、12月17日就航）、釜山～杭州（イースター航空、12月2日就航）、仁川～米子が毎日（エアソウル、12月26日～2027年3月27日）、清州～神戸が週4回（エアロK、12月24日～2027年3月27日）だ。第32回神戸ルミナリエは2027年1月29日～2月7日、神戸・メリケンパーク・東遊園地・旧居留地一帯で開かれ、清州～神戸の定期便と日程を合わせられる。点灯は夕暮れから午後9時30分までで、東遊園地と旧居留地は無料、メリケンパークは有料エリアだ。運航時間や期間は航空会社の事情で変わり得るため、予約前に各航空会社の公式チャネルで最新の時刻と変更・払い戻しの規定を確認したい。地方発の団体航空と路線別の座席ブロックはmantomankorea.comの航空タブ（#flights）で地方出発地フィルターから確認でき、企業・同好会などの団体日程はメンバースツアーの企業・団体専用館（/corp/）で相談できる。国内の地域日程はKorea Pass、日本の現地日程はWorld Passで続けて見られる。"
+   ],
+   "zh": [
+    "釜山的空中通道在年底迅速拓宽。据IT朝鲜12月27日报道的航空业界统计，Trinity航空于12月18日新开釜山—日本羽田每日1个往返航班，在原有大阪（关西）、福冈、札幌、越南芽庄、香港等航线基础上进一步扩大釜山出发国际航线。济州航空12月17日新开釜山—菲律宾马尼拉航线，每周一、二、四、五、六共5班，并在日本、中华圈、东南亚等15条国际航线上运营釜山出发定期航班。易斯达航空12月2日开通釜山—中国杭州航线，继大阪、札幌、福冈、香港、清迈之后，将釜山出发国际航线增至12条。",
+    "航空公司接连在釜山开航，被视为明年3月统合真航空成立前的抢滩竞争。真航空、釜山航空与Air Seoul三家公司合并的统合真航空已与釜山市商定将总部设在釜山，并将成为拥有60架飞机的韩国最大低成本航空公司。统合真航空计划把金海机场国际航线从28条增至33条，每周航班从281班增至339班。业界认为，这是各家低成本航空在2035年底预计开航的加德岛新机场之前提前占据釜山据点的布局。",
+    "需求也随之增长。金海机场今年1至11月累计运送国内与国际航线旅客1,409万4,949人次，已超过去年全年的1,364万6,612人次。1至11月国际航线旅客为1,130万9,674人次，占总数的80.2%。济州航空截至11月累计釜山出发国际航线旅客约158万2,100人次，较去年同期的约141万1,800人次增长12%；易斯达航空截至10月累计，金海机场国际航线外国旅客同比增长171%。",
+    "在仁川，通往日本鸟取县米子的路已每日开通。Air Seoul自12月26日起将仁川—米子直飞航班从每周5班增至每周7班，每天执飞至2027年3月27日。仁川出发RS471航班周一、三、四、五、日下午1时20分出发，周二、周六下午1时15分出发，每天下午2时50分抵达米子；米子出发RS472航班每天下午3时50分出发，下午5时40分抵达仁川。Air Seoul使用仁川国际机场第2航站楼。米子鬼太郎机场连接仁川的定期国际航线仅此一条，米子市也在12月18日的公告中告知周二与周六航班恢复。",
+    "抵达米子后，可在机场7号站台乘坐仁川航班接驳巴士。巴士下午3时50分出发，下午4时15分到皆生温泉（单程500日元）、下午4时35分到JR米子站（单程640日元）。接驳巴士配合仁川航班运行，原则上现金支付，航班取消时不运行，满座时无法乘坐，请提前查看机场官方时刻表。在清州，Aero K自12月24日至2027年3月27日将清州—神户航线作为每周二、四、六、日4班的定期航班运营。清州下午2时40分出发，下午4时10分抵达神户；神户下午5时15分出发，下午6时50分抵达清州。Aero K去年首次开航后曾三次运营不定期航班，首班起上座率即超过90%；今冬固定运行日与时刻，以应对关西需求。若与每天3班的清州—大阪航线组合，行程选择将更丰富。",
+    "实用信息：今冬地方出发航线为釜山—羽田每日1班（Trinity航空，12月18日开航）、釜山—马尼拉每周5班（济州航空，12月17日开航）、釜山—杭州（易斯达航空，12月2日开航）、仁川—米子每日（Air Seoul，12月26日至2027年3月27日）、清州—神户每周4班（Aero K，12月24日至2027年3月27日）。第32届神户Luminarie将于2027年1月29日至2月7日在神户Meriken Park、东游园地及旧居留地一带举行，可与清州—神户定期航班配合安排行程。点灯时间为傍晚至晚上9时30分，东游园地与旧居留地免费，Meriken Park为收费区域。航班时刻与期间可能因航空公司安排调整，预订前请在各航空公司官方渠道确认最新时刻及变更、退票规定。地方出发的团体机票与各航线座位区块可在mantomankorea.com航空标签（#flights）通过地方出发地筛选查看，企业、同好会等团体行程可在MEMBERS Tour企业·团体专用馆（/corp/）咨询。韩国国内当地行程见Korea Pass，日本当地行程见World Pass。"
+   ]
+  },
+  "pass": {
+   "city": {
+    "ko": "부산·인천·청주 / 요나고·고베",
+    "en": "Busan, Incheon, Cheongju / Yonago & Kobe",
+    "ja": "釜山・仁川・清州／米子・神戸",
+    "zh": "釜山·仁川·清州／米子·神户"
+   },
+   "kind": "world",
+   "note": {
+    "ko": "지방 출발 단체 항공과 노선별 좌석 블록은 mantomankorea.com 항공 탭(#flights)의 지방 출발지 필터에서 확인하세요. 기업·동호회 단체 일정은 /corp/ 기업·단체 전용관에서.",
+    "en": "Group flights from regional airports and seat blocks by route are on the flights tab (#flights) at mantomankorea.com with the regional origin filter. Corporate and club group itineraries are at the corporate desk, /corp/.",
+    "ja": "地方発の団体航空と路線別座席ブロックはmantomankorea.comの航空タブ（#flights）の地方出発地フィルターで確認できます。企業・同好会の団体日程は/corp/企業・団体専用館で。",
+    "zh": "地方出发团体机票与各航线座位区块请在mantomankorea.com航空标签（#flights）的地方出发地筛选查看。企业、同好会团体行程请在/corp/企业·团体专用馆。"
+   }
+  }
+ },
+ {
   "id": "gangwon-winter-festivals-2027-guide",
   "cat": "korea",
   "featured": "hero",

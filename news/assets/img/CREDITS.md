@@ -95,3 +95,7 @@ SL 휴먼타임즈(SL Human Times) 프로토타입의 사진은 위키미디어 
 
 - 라이선스 문서: CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0 · CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0 · CC BY 4.0 https://creativecommons.org/licenses/by/4.0
 - 위키미디어 공용 원본을 880px JPEG로 다시 저장해 사이트 안에 넣었습니다. (hwacheon_sancheoneo · taebaek_snow_festival: 2027년 1월 강원 겨울축제 기사 / bexco_busan · coex_seoul: 2027년 1월 전시장 8대 일정 기사)
+
+## 2026-12-28 — SL 휴먼타임즈 12/28 기사 2편 사진 재사용
+
+- 새 사진을 추가하지 않고 기존 사진을 재사용했습니다 — myeongdong.jpg(대표)·incheon.jpg(본문) : 방한 중국인·한·중 하늘길 기사 / gimhae.jpg(대표)·cheongju.jpg(본문) : 부산 국제선·인천–요나고·청주–고베 기사. 네 장 모두 위 표의 Wikimedia Commons 자유 라이선스 자료사진입니다.

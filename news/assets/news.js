@@ -172,10 +172,10 @@
     tickerTag: { ko: '현장', en: 'FIELD', ja: '現場', zh: '现场' },
     tickerNew: { ko: '오늘', en: 'TODAY', ja: '今日', zh: '今日' },
     tickerText: {
-      ko: '태백산 눈축제 1월 30일 개막·화천 산천어축제 1월 9일 — 2027 강원 겨울축제 일정 … 2027년 1월 코엑스·킨텍스·벡스코·세텍 박람회 8대 일정',
-      en: 'Taebaeksan snow festival opens 30 January, Hwacheon ice festival 9 January — Gangwon winter festivals 2027 … eight January 2027 exhibitions at COEX, KINTEX, BEXCO and SETEC',
-      ja: '太白山雪祭りは1月30日開幕、華川氷祭りは1月9日——2027年江原の冬祭り日程 … 2027年1月のCOEX・KINTEX・BEXCO・SETECの展示会8選',
-      zh: '太白山雪节1月30日开幕、华川冰节1月9日——2027江原冬季节庆日程……2027年1月COEX·KINTEX·BEXCO·SETEC八大展会'
+      ko: '방한 중국인 657만 명 10년 만에 최대·한·중 항공 좌석 30.1% 늘어 세계 1위 … 부산 국제선 각축·인천–요나고 매일 운항·청주–고베 정기편 재개',
+      en: '6.57 million Chinese visitors to Korea, most in a decade, Korea–China air seats up 30.1% — world No. 1 … Busan international routes expand, daily Incheon–Yonago flights, Cheongju–Kobe back on schedule',
+      ja: '訪韓中国人657万人が10年ぶり最多・韓中航空座席30.1%増で世界1位 … 釜山の国際線競争・仁川～米子は毎日運航・清州～神戸は定期便再開',
+      zh: '访韩中国人657万创十年新高·韩中航线座位数增30.1%居全球第一……釜山国际线扩容、仁川—米子每日执飞、清州—神户定期航班复航'
     }
   };
 

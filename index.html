@@ -5232,9 +5232,10 @@ function pLangSuf() { var v = P_SUF[lang]; return v === undefined ? 'En' : v; }
 function pName(p) {
   if (!p) return '';
   var l = String(lang || 'ko');
-  if (p[l]) return p[l];            /* p.zh · p.ja · p.ru 처럼 언어 코드 그대로 둔 이름 칸 */
-  if (l !== 'ko' && p.en) return p.en;
-  return p.ko || p.en || '';
+  var nm = p[l] ? p[l] : (l !== 'ko' && p.en ? p.en : (p.ko || p.en || ''));
+  /* 2026-12-29 — 마감 상품 제목 끝의 「[마감]」/「[Sold out]」 중복 표기 제거 (마감 상태는 배지·CTA 로 일관 표시) */
+  if (mmIsSoldOut(p)) nm = String(nm).replace(/\s*\[(?:마감|Sold\s*out|売り切れ|満席|已满员|已滿員)\]\s*$/i, '');
+  return nm;
 }
 function pSum(p) {
   if (!p) return '';
@@ -13064,7 +13065,7 @@ faInit();
   });
 })();
 </script>
-<script src="mm-i18n-data.js?v=20261228d"></script>
+<script src="mm-i18n-data.js?v=20261229a"></script>
 <script src="mm-pass-i18n.js?v=20261216a"></script>
 <script src="brand-i18n.js?v=20261224a"></script>
 <script src="mm-i18n.js?v=20261218b" defer></script>

@@ -11,6 +11,9 @@
     · 공통 행정 · 계약 지원 : 수의계약 · 나라장터(G2B) 절차 상담 · 법인카드/세금계산서 · 구비서류 요청
     · 내부 맞춤 상담 · RFP · 의전 요청 폼 → Supabase inquiries (kind='gov_inquiry' · site='mantoman')
       (mm/index.html · /corp/ · /news/ 와 같은 공개 publishable key · 같은 payload 방식 · 여권/신분증 원본 업로드 없음)
+    · 🗺️ 2026-12-28 — 연결 파트 바로 아래 「대상 지역 / 국가」 선택 필드 추가
+      국내·방한 → 국내 시·도 17 + 전국/미정 · 해외·출국 → 해외 권역·국가 10 · 공통 행정 → 국내·해외 공통
+      → message 첫 줄 [대상 지역/국가: …] · [GOV_META] region_scope · region_key · region_label · routing_policy='hq_plus_verified_partner'
     · KO / EN / JA / ZH 4개 국어 완전 번역 · 외부 상업 링크 0 · 개인 직통번호 0 · 모든 요금 「상담 후 확정가」
 -->
 <html lang="ko">
@@ -30,7 +33,7 @@
 <meta property="og:description" content="방한 VIP 의전 · 해외 VIP 의전·수행 · 공무국외출장·정책연수 · 지자체 행사·팸투어 · 수의계약·서류 요청 — 공공·외교 의전 전문 데스크.">
 <meta property="og:url" content="https://mantomankorea.com/gov/">
 <meta property="og:locale" content="ko_KR">
-<link rel="stylesheet" href="gov.css?v=20261228a">
+<link rel="stylesheet" href="gov.css?v=20261228b">
 </head>
 <body>
 <a class="skip" href="#main" data-i18n="skip">본문으로 바로 가기</a>
@@ -275,6 +278,13 @@
         </div>
 
         <form class="gov-form" id="govForm" novalidate>
+          <!-- 🗺️ 2026-12-28 — 연결 파트(국내·방한 / 해외·출국 / 공통 행정) 바로 아래 대상 지역 / 국가 -->
+          <div class="gov-field full" id="govRegionField">
+            <label for="govRegion"><span data-i18n="fRegion">대상 지역 / 국가</span><span class="req" aria-hidden="true">*</span></label>
+            <select id="govRegion" name="region" required></select>
+            <p class="gov-hint"><span aria-hidden="true">📍</span> <span data-i18n="fRegionHint">선택한 지역·국가에 맞는 전담 데스크가 배정됩니다.</span></p>
+          </div>
+
           <div class="gov-field full">
             <label for="govCat"><span data-i18n="fCat">구분</span></label>
             <select id="govCat" name="category">
@@ -374,6 +384,6 @@
   </div>
 </footer>
 
-<script src="gov.js?v=20261228a"></script>
+<script src="gov.js?v=20261228b"></script>
 </body>
 </html>

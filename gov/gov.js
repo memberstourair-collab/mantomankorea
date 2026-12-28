@@ -240,6 +240,16 @@
     partOut: { ko: "해외 · 출국 파트", en: "Overseas · Outbound part", ja: "海外・出国パート", zh: "海外 · 出国板块" },
     partCommon: { ko: "공통 지원 (수의계약 · 서류)", en: "Common support (contract · documents)", ja: "共通サポート（随意契約・書類）", zh: "共通支持（随意契约 · 材料）" },
 
+    /* 🗺️ 2026-12-28 — 대상 지역 / 국가 선택 필드 */
+    fRegion: { ko: "대상 지역 / 국가", en: "Target region / country", ja: "対象地域・国", zh: "目标地区 / 国家" },
+    fRegionHint: {
+      ko: "선택한 지역·국가에 맞는 전담 데스크가 배정됩니다.",
+      en: "A dedicated desk for the selected region or country is assigned.",
+      ja: "選択した地域・国に応じた専任デスクが配置されます。",
+      zh: "将按所选地区 / 国家配置专职窗口。"
+    },
+    regionCommon: { ko: "국내·해외 공통", en: "Korea & overseas (common)", ja: "国内・海外共通", zh: "国内·海外通用" },
+
     fCat: { ko: "구분", en: "Category", ja: "区分", zh: "类别" },
     optInVip: { ko: "방한 VIP 의전", en: "Inbound VIP protocol", ja: "訪韓VIP儀典", zh: "访韩VIP礼宾" },
     optOutVip: { ko: "해외 VIP 의전", en: "Outbound VIP protocol", ja: "海外VIP儀典", zh: "海外VIP礼宾" },
@@ -270,10 +280,10 @@
     fAgree: { ko: "[필수] 개인정보 수집·이용에 동의합니다", en: "[Required] I agree to the collection and use of personal information", ja: "【必須】個人情報の収集・利用に同意します", zh: "【必填】同意收集·使用个人信息" },
     fPrivacy: { ko: "개인정보처리방침 보기", en: "View privacy policy", ja: "個人情報の取扱いを見る", zh: "查看个人信息处理方针" },
     fPrivacyNote: {
-      ko: "수집·이용 항목: 기관명 · 부서 · 담당자 · 연락처 · 요청 내용 — 의전·견적 상담 및 회신 목적으로만 사용합니다.",
-      en: "Collected & used: institution, department, contact person, contact, request details — used only to consult and reply about protocol and quotations.",
-      ja: "収集・利用項目：機関名・部署・担当者・連絡先・ご依頼内容 — 儀典・見積りのご相談および返信の目的にのみ使用します。",
-      zh: "收集·使用项目：机构名称 · 部门 · 负责人 · 联系方式 · 请求内容 — 仅用于礼宾·报价咨询及回复。"
+      ko: "수집·이용 항목: 기관명 · 부서 · 담당자 · 연락처 · 대상 지역·국가 · 요청 내용 — 의전·견적 상담 및 회신 목적으로만 사용합니다.",
+      en: "Collected & used: institution, department, contact person, contact, target region/country, request details — used only to consult and reply about protocol and quotations.",
+      ja: "収集・利用項目：機関名・部署・担当者・連絡先・対象地域・国・ご依頼内容 — 儀典・見積りのご相談および返信の目的にのみ使用します。",
+      zh: "收集·使用项目：机构名称 · 部门 · 负责人 · 联系方式 · 目标地区 / 国家 · 请求内容 — 仅用于礼宾·报价咨询及回复。"
     },
     fSafe: {
       ko: "여권번호·신분증 원본 등 민감한 개인정보는 이 양식에 적거나 업로드하지 마세요. 필요 서류는 담당자가 안내하는 별도 보안 경로로 전달합니다.",
@@ -288,6 +298,7 @@
     errName: { ko: "담당자 이름을 입력해 주세요.", en: "Please enter the contact person's name.", ja: "担当者のお名前をご入力ください。", zh: "请输入负责人姓名。" },
     errContact: { ko: "연락처(전화번호 또는 이메일)를 입력해 주세요.", en: "Please enter a contact (phone or email).", ja: "連絡先（電話番号またはメール）をご入力ください。", zh: "请输入联系方式（电话或邮箱）。" },
     errContactFmt: { ko: "연락처를 전화번호 또는 이메일 형식으로 다시 확인해 주세요.", en: "Please check that the contact is a valid phone number or email.", ja: "連絡先を電話番号またはメールの形式でご確認ください。", zh: "请确认联系方式为有效的电话号码或邮箱格式。" },
+    errRegion: { ko: "대상 지역 / 국가를 선택해 주세요.", en: "Please choose the target region or country.", ja: "対象地域・国を選択してください。", zh: "请选择目标地区 / 国家。" },
     errAgree: { ko: "개인정보 수집·이용에 동의해 주세요.", en: "Please agree to the collection and use of personal information.", ja: "個人情報の収集・利用にご同意ください。", zh: "请同意收集·使用个人信息。" },
     errNet: {
       ko: "접수하지 못했습니다. 통신 상태를 확인하고 다시 시도해 주세요. 급하시면 070-7547-5947 · memberstour@kakao.com 으로 연락해 주세요.",
@@ -350,7 +361,52 @@
   };
   var PART_KO = { in: '국내·방한', out: '해외·출국', common: '공통' };
 
-  var state = { lang: 'ko', tab: 'in', cat: 'in-vip', busy: false, done: null };
+  /* 🗺️ 2026-12-28 — 대상 지역 / 국가 (region_routing v2 코드 체계 호환)
+     · key  : 표준 영문 키 (GOV_META.region_key) — 예: seoul · busan · jp · cn · sea
+     · nodes: region_routing v2 노드 코드 (region_nodes) — 예: neasia/kr/seoul · neasia/jp · sea
+     · 국내·방한 파트 → 국내 시·도 17 + 전국/미정 · 해외·출국 파트 → 해외 권역·국가 10 · 공통 행정 → 국내·해외 공통 */
+  var REGIONS = {
+    domestic: [
+      { key: 'seoul',     nodes: ['neasia/kr/seoul'],   ko: '서울',     en: 'Seoul',                   ja: 'ソウル',           zh: '首尔' },
+      { key: 'busan',     nodes: ['neasia/kr/busan'],   ko: '부산',     en: 'Busan',                   ja: '釜山',             zh: '釜山' },
+      { key: 'daegu',     nodes: ['neasia/kr/daegu'],   ko: '대구',     en: 'Daegu',                   ja: '大邱',             zh: '大邱' },
+      { key: 'incheon',   nodes: ['neasia/kr/incheon'], ko: '인천',     en: 'Incheon',                 ja: '仁川',             zh: '仁川' },
+      { key: 'gwangju',   nodes: ['neasia/kr/gwangju'], ko: '광주',     en: 'Gwangju',                 ja: '光州',             zh: '光州' },
+      { key: 'daejeon',   nodes: ['neasia/kr/daejeon'], ko: '대전',     en: 'Daejeon',                 ja: '大田',             zh: '大田' },
+      { key: 'ulsan',     nodes: ['neasia/kr/ulsan'],   ko: '울산',     en: 'Ulsan',                   ja: '蔚山',             zh: '蔚山' },
+      { key: 'sejong',    nodes: ['neasia/kr'],          ko: '세종',     en: 'Sejong',                  ja: '世宗',             zh: '世宗' },
+      { key: 'gyeonggi',  nodes: ['neasia/kr'],          ko: '경기',     en: 'Gyeonggi',                ja: '京畿',             zh: '京畿' },
+      { key: 'gangwon',   nodes: ['neasia/kr'],          ko: '강원',     en: 'Gangwon',                 ja: '江原',             zh: '江原' },
+      { key: 'chungbuk',  nodes: ['neasia/kr'],          ko: '충북',     en: 'Chungbuk',                ja: '忠北',             zh: '忠北' },
+      { key: 'chungnam',  nodes: ['neasia/kr'],          ko: '충남',     en: 'Chungnam',                ja: '忠南',             zh: '忠南' },
+      { key: 'jeonbuk',   nodes: ['neasia/kr'],          ko: '전북',     en: 'Jeonbuk',                 ja: '全北',             zh: '全北' },
+      { key: 'jeonnam',   nodes: ['neasia/kr'],          ko: '전남',     en: 'Jeonnam',                 ja: '全南',             zh: '全南' },
+      { key: 'gyeongbuk', nodes: ['neasia/kr'],          ko: '경북',     en: 'Gyeongbuk',               ja: '慶北',             zh: '庆北' },
+      { key: 'gyeongnam', nodes: ['neasia/kr'],          ko: '경남',     en: 'Gyeongnam',               ja: '慶南',             zh: '庆南' },
+      { key: 'jeju',      nodes: ['neasia/kr/jeju'],    ko: '제주',     en: 'Jeju',                    ja: '済州',             zh: '济州' },
+      { key: 'all',       nodes: ['neasia/kr'],          ko: '전국/미정', en: 'Nationwide / Undecided',  ja: '全国/未定',        zh: '全境/未定' }
+    ],
+    overseas: [
+      { key: 'jp',       nodes: ['neasia/jp'],           ko: '일본',              en: 'Japan',                     ja: '日本',             zh: '日本' },
+      { key: 'cn',       nodes: ['neasia/cn'],           ko: '중국',              en: 'China',                     ja: '中国',             zh: '中国' },
+      { key: 'tw_hk_mo', nodes: ['neasia/tw', 'neasia/hk', 'neasia/mo'], ko: '대만 · 홍콩 · 마카오', en: 'Taiwan · Hong Kong · Macau', ja: '台湾・香港・マカオ', zh: '台湾 · 香港 · 澳门' },
+      { key: 'sea',      nodes: ['sea'],                 ko: '동남아',            en: 'Southeast Asia',            ja: '東南アジア',        zh: '东南亚' },
+      { key: 'america',  nodes: ['namerica', 'latam'],   ko: '미주',              en: 'Americas',                  ja: '米州',             zh: '美洲' },
+      { key: 'europe',   nodes: ['eu'],                  ko: '유럽',              en: 'Europe',                    ja: 'ヨーロッパ',        zh: '欧洲' },
+      { key: 'oceania',  nodes: ['oceania'],             ko: '대양주',            en: 'Oceania',                   ja: '大洋州',           zh: '大洋洲' },
+      { key: 'me_af',    nodes: ['me', 'af'],            ko: '중동 · 아프리카',    en: 'Middle East · Africa',      ja: '中東・アフリカ',    zh: '中东 · 非洲' },
+      { key: 'casia',    nodes: ['casia'],               ko: '중앙아시아',        en: 'Central Asia',              ja: '中央アジア',        zh: '中亚' },
+      { key: 'other',    nodes: ['other'],               ko: '기타/미정',         en: 'Other / Undecided',         ja: 'その他/未定',       zh: '其他/未定' }
+    ],
+    common: [
+      { key: 'common', nodes: [], ko: '국내·해외 공통', en: 'Korea & overseas (common)', ja: '国内・海外共通', zh: '国内·海外通用' }
+    ]
+  };
+  /* 일반 판매사 자동 배정 제외 — ⭐ 본사 최우선 + 검증 전담 파트너 이중 배정 */
+  var ROUTING_POLICY = 'hq_plus_verified_partner';
+  var SCOPE_KO = { domestic: '국내', overseas: '해외', common: '공통' };
+
+  var state = { lang: 'ko', tab: 'in', cat: 'in-vip', busy: false, done: null, regionByPart: { in: '', out: '', common: 'common' } };
 
   function $(sel, root) { return (root || document).querySelector(sel); }
   function $$(sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); }
@@ -409,6 +465,7 @@
       b.setAttribute('aria-pressed', b.getAttribute('data-lang') === code ? 'true' : 'false');
     });
     updatePartBadge();
+    rebuildRegionOptions();
     updateSubmitLabel();
     if (state.done) renderDone();
     try { localStorage.setItem(LANG_KEY, code); } catch (e) { }
@@ -446,6 +503,48 @@
     var part = partOf(state.cat);
     if (part === 'in' || part === 'out') setTab(part);
     updatePartBadge();
+    rebuildRegionOptions(part);
+  }
+
+  /* ------------------------------------------------------------ 🗺️ 대상 지역 / 국가 (2026-12-28) */
+  function regionScopeOf(part) { return part === 'out' ? 'overseas' : (part === 'common' ? 'common' : 'domestic'); }
+  function regionList(part) { return part === 'out' ? REGIONS.overseas : (part === 'common' ? REGIONS.common : REGIONS.domestic); }
+  function regionText(r) { return r[state.lang] || r.ko || r.key; }
+  function findRegion(part, key) {
+    var list = regionList(part);
+    for (var i = 0; i < list.length; i++) if (list[i].key === key) return list[i];
+    return null;
+  }
+  /* 파트(in/out/common)에 맞는 지역·국가 옵션을 즉시 다시 채운다 — 언어 전환 때도 같은 함수로 라벨만 갈아 끼운다 */
+  function rebuildRegionOptions(part, keepKey) {
+    var sel = document.getElementById('govRegion');
+    if (!sel) return;
+    part = (part === 'in' || part === 'out' || part === 'common') ? part : partOf(state.cat);
+    var list = regionList(part);
+    var prev = keepKey != null ? keepKey : (state.regionByPart[part] || sel.value || list[0].key);
+    if (!findRegion(part, prev)) prev = list[0].key;
+    sel.innerHTML = list.map(function (r) {
+      return '<option value="' + esc(r.key) + '">' + esc(regionText(r)) + '</option>';
+    }).join('');
+    sel.value = prev;
+    state.regionByPart[part] = prev;
+  }
+  /* 두 갈래 파트 탭(국내·방한 ↔ 해외·출국)을 누르면 폼의 구분·지역/국가 옵션도 같은 파트로 맞춘다 */
+  function syncPartToForm(which) {
+    if (which !== 'in' && which !== 'out') return;
+    if (partOf(state.cat) !== which) {
+      var order = ['in-vip', 'in-event', 'in-welfare', 'out-vip', 'out-trip'];
+      for (var i = 0; i < order.length; i++) {
+        if (partOf(order[i]) === which) {
+          state.cat = order[i];
+          var sel = document.getElementById('govCat');
+          if (sel) sel.value = state.cat;
+          break;
+        }
+      }
+    }
+    updatePartBadge();
+    rebuildRegionOptions(which);
   }
   function scrollToForm() {
     var sec = document.getElementById('request');
@@ -460,6 +559,7 @@
     var part = partOf(cat);
     if (part === 'in' || part === 'out') setTab(part);
     updatePartBadge();
+    rebuildRegionOptions(part);
     /* 성공 화면이 떠 있으면 폼으로 되돌린다 */
     if (state.done) resetForm();
     scrollToForm();
@@ -509,6 +609,8 @@
     clearInvalid();
     var org = val('govOrg'), name = val('govName'), contact = val('govContact');
     var agree = document.getElementById('govAgree');
+    var reg = document.getElementById('govRegion');
+    if (!reg || !reg.value) return { id: 'govRegion', err: 'errRegion' };
     if (!org) return { id: 'govOrg', err: 'errOrg' };
     if (!name) return { id: 'govName', err: 'errName' };
     if (!contact) return { id: 'govContact', err: 'errContact' };
@@ -520,9 +622,11 @@
   }
   function buildMessage(d, ref) {
     var partKo = PART_KO[d.part] || '국내·방한';
+    var regionTag = '[대상 지역/국가: ' + d.region_label + ']';
     var lines = [];
-    lines.push('[관공서·의전 전용창구] ' + ref + ' · ' + CAT_KO[d.cat] + ' · ' + partKo);
+    lines.push('[관공서·의전 전용창구] ' + ref + ' · ' + CAT_KO[d.cat] + ' · ' + partKo + ' · ' + regionTag);
     lines.push('구분: ' + CAT_KO[d.cat] + ' (' + partKo + ' 파트)');
+    lines.push('대상 지역/국가: ' + d.region_label + ' (' + (SCOPE_KO[d.region_scope] || '국내') + ' · ' + d.region_key + ')');
     lines.push('기관: ' + d.org);
     if (d.dept) lines.push('부서: ' + d.dept);
     lines.push('담당자: ' + d.name);
@@ -534,6 +638,8 @@
     if (d.msg) lines.push('요청 내용:\n' + d.msg);
     lines.push('[GOV_META] ' + JSON.stringify({
       kind: 'gov_inquiry', ref: ref, cat: d.cat, part: d.part,
+      region_scope: d.region_scope, region_key: d.region_key, region_label: d.region_label,
+      region_nodes: d.region_nodes || [], routing_policy: d.routing_policy || ROUTING_POLICY,
       org: d.org, dept: d.dept, requester: d.name, pax: d.pax, when: d.when,
       lang: d.lang, at: d.at
     }));
@@ -581,6 +687,8 @@
     hideErr();
     clearInvalid();
     updatePartBadge();
+    var rp = partOf(state.cat);
+    rebuildRegionOptions(rp, state.regionByPart[rp]);
   }
   function submitForm(e) {
     if (e) e.preventDefault();
@@ -598,8 +706,12 @@
     hideErr();
     var cat = val('govCat') || state.cat;
     state.cat = cat;
+    var part = partOf(cat);
+    var reg = findRegion(part, val('govRegion')) || regionList(part)[0];
     var d = {
-      cat: cat, part: partOf(cat),
+      cat: cat, part: part,
+      region_scope: regionScopeOf(part), region_key: reg.key, region_label: reg.ko,
+      region_nodes: reg.nodes || [], routing_policy: ROUTING_POLICY,
       org: val('govOrg'), dept: val('govDept'), name: val('govName'),
       contact: val('govContact'), pax: val('govPax'), when: val('govWhen'),
       msg: val('govMsg'), lang: state.lang, at: new Date().toISOString()
@@ -618,12 +730,16 @@
       lang: state.lang,
       created_at: d.at
     };
-    var mailto = 'mailto:memberstour@kakao.com?subject=' + encodeURIComponent('[관공서·의전 전용창구] ' + CAT_KO[d.cat] + ' · ' + d.ref) +
+    var mailto = 'mailto:memberstour@kakao.com?subject=' + encodeURIComponent('[관공서·의전 전용창구] ' + CAT_KO[d.cat] + ' · ' + d.region_label + ' · ' + d.ref) +
       '&body=' + encodeURIComponent(message + '\n\nRef: ' + d.ref);
     setBusy(true);
     function ok() {
       setBusy(false);
-      window.__GOV_LAST = { ok: true, status: 201, ref: d.ref, cat: d.cat, part: d.part, at: new Date().toISOString() };
+      window.__GOV_LAST = {
+        ok: true, status: 201, ref: d.ref, cat: d.cat, part: d.part,
+        region_scope: d.region_scope, region_key: d.region_key, region_label: d.region_label,
+        routing_policy: d.routing_policy, at: new Date().toISOString()
+      };
       showDone({ ref: d.ref, cat: d.cat, mailto: mailto, payload: payload });
     }
     function fail(err) {
@@ -661,18 +777,28 @@
 
     var tabs = $$('.gov-tab');
     tabs.forEach(function (tab, i) {
-      tab.addEventListener('click', function () { setTab(tab.getAttribute('data-tab')); });
+      tab.addEventListener('click', function () {
+        var w = tab.getAttribute('data-tab');
+        setTab(w); syncPartToForm(w);
+      });
       tab.addEventListener('keydown', function (ev) {
         if (ev.key !== 'ArrowLeft' && ev.key !== 'ArrowRight') return;
         ev.preventDefault();
         var next = tabs[(i + (ev.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length];
-        if (next) setTab(next.getAttribute('data-tab'), true);
+        if (next) { var w2 = next.getAttribute('data-tab'); setTab(w2, true); syncPartToForm(w2); }
       });
     });
     setTab('in');
+    rebuildRegionOptions(partOf(state.cat));
 
     var sel = document.getElementById('govCat');
     if (sel) sel.addEventListener('change', onCategoryChange);
+
+    var rsel = document.getElementById('govRegion');
+    if (rsel) rsel.addEventListener('change', function () {
+      var rp = partOf(state.cat);
+      state.regionByPart[rp] = rsel.value;
+    });
 
     $$('[data-cat]').forEach(function (b) {
       b.addEventListener('click', function () { pickCategory(b.getAttribute('data-cat')); });

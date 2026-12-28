@@ -213,10 +213,10 @@
     tickerTag: { ko: '현장', en: 'FIELD', ja: '現場', zh: '现场' },
     tickerNew: { ko: '오늘', en: 'TODAY', ja: '今日', zh: '今日' },
     tickerText: {
-      ko: '방한 중국인 657만 명 10년 만에 최대·한·중 항공 좌석 30.1% 늘어 세계 1위 … 부산 국제선 각축·인천–요나고 매일 운항·청주–고베 정기편 재개',
-      en: '6.57 million Chinese visitors to Korea, most in a decade, Korea–China air seats up 30.1% — world No. 1 … Busan international routes expand, daily Incheon–Yonago flights, Cheongju–Kobe back on schedule',
-      ja: '訪韓中国人657万人が10年ぶり最多・韓中航空座席30.1%増で世界1位 … 釜山の国際線競争・仁川～米子は毎日運航・清州～神戸は定期便再開',
-      zh: '访韩中国人657万创十年新高·韩中航线座位数增30.1%居全球第一……釜山国际线扩容、仁川—米子每日执飞、清州—神户定期航班复航'
+      ko: '한국관광공사 2029년 수도권·지역 5:5 목표·양양~상하이 3년 7개월 만에 재개 첫 편 88.5% … 1월 유류할증료 8단계 인하·진에어 인천~호찌민 취항',
+      en: 'KTO targets a 50–50 capital–region split by 2029 · Yangyang–Shanghai resumes after 3 years 7 months at 88.5% full … January fuel surcharge cut 8 tiers, Jin Air launches Incheon–Ho Chi Minh City',
+      ja: '韓国観光公社、2029年に首都圏・地方5対5へ・襄陽～上海が3年7か月ぶり再開し初便88.5% … 1月燃油サーチャージ8段階下げ・ジンエアー仁川～ホーチミン就航',
+      zh: '韩国观光公社提出2029年首都圈与地方5:5·襄阳—上海时隔3年7个月复航首班88.5%……1月燃油附加费下调8档、真航空仁川—胡志明市开航'
     }
   };
 

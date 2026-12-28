@@ -1,6 +1,202 @@
 /* SL Human Times — sample articles (창간 준비호 샘플 콘텐츠) */
 window.HLT_ARTICLES = [
  {
+  "id": "kto-5050-regional-tourism-yangyang-shanghai",
+  "cat": "korea",
+  "featured": "hero",
+  "date": "2026-12-29T08:30:00+09:00",
+  "read": 8,
+  "byline": {
+   "ko": "SL 휴먼타임즈 지역관광·지방공항 취재팀 / 사진 자료사진",
+   "en": "Reporting by SL Human Times Regional Tourism & Local Airports desk / Photos: file",
+   "ja": "取材・文 SL ヒューマンタイムズ 地域観光・地方空港取材班／写真＝資料",
+   "zh": "采访·文 SL 人类时报 地区旅游与地方机场采访组／照片＝资料"
+  },
+  "place": {
+   "ko": "서울·양양·청주·김해·대구 / 중국 상하이",
+   "en": "Seoul, Yangyang, Cheongju, Gimhae & Daegu / Shanghai, China",
+   "ja": "ソウル・襄陽・清州・金海・大邱／中国・上海",
+   "zh": "首尔·襄阳·清州·金海·大邱／中国上海"
+  },
+  "title": {
+   "ko": "한국관광공사, 2029년 수도권·지역 5:5 목표 — 양양~상하이 3년 7개월 만에 재개, 첫 편 88.5%",
+   "en": "KTO sets a 50–50 goal for capital and regions by 2029 — Yangyang–Shanghai resumes after 3 years 7 months, first flight 88.5% full",
+   "ja": "韓国観光公社、2029年に首都圏・地方5対5を目標——襄陽～上海が3年7か月ぶりに再開、初便搭乗率88.5%",
+   "zh": "韩国观光公社提出2029年首都圈与地方5:5目标——襄阳—上海时隔3年7个月复航，首班客座率88.5%"
+  },
+  "dek": {
+   "ko": "한국관광공사가 12월 24일 서울 중구 코리아나호텔에서 기자간담회를 열고 현재 약 7:3인 외래객의 수도권·지역 방문 비중을 2029년까지 5:5로 균형 있게 개선하겠다고 밝혔다. 2028년 방한객 3,000만 명·지역 입국 1,000만 명 목표에 맞춘 지역관광 중심 개편이다. 양양국제공항에서는 12월 21일 파라타항공의 상하이 정기편이 2023년 5월 이후 3년 7개월 만에 다시 떴다. 174석 A320-200에 154명이 타 첫 편 탑승률은 88.5%였고, 상하이발 26·29일 편은 예약률 99%를 기록했다.",
+   "en": "At a press conference at the Koreana Hotel in Jung-gu, Seoul on 24 December, the Korea Tourism Organization (KTO) said it will rebalance foreign visitors' capital-versus-region share from about 7:3 now to 5:5 by 2029, aligning with the national goal of 30 million visitors and 10 million regional arrivals by 2028. At Yangyang International Airport, Parata Air's scheduled Shanghai service took off on 21 December for the first time since May 2023 — three years and seven months later. Of the 174 seats on the A320-200, 154 were taken, an 88.5% load, and the Shanghai-originating flights on 26 and 29 December were 99% booked.",
+   "ja": "韓国観光公社は12月24日、ソウル・中区のコリアナホテルで記者懇談会を開き、現在約7対3の外国人観光客の首都圏・地方訪問比率を2029年までに5対5へと均衡させる方針を示した。2028年に訪韓客3,000万人・地方入国1,000万人を目指す政府目標に沿った地域観光中心の再編だ。襄陽国際空港では12月21日、パラタ航空の上海定期便が2023年5月以来3年7か月ぶりに運航を再開した。174席のA320-200に154人が搭乗し、初便の搭乗率は88.5%、上海発の26日・29日便は予約率99%を記録した。",
+   "zh": "韩国观光公社12月24日在首尔中区高丽亚娜酒店举行记者座谈会，提出将目前约7:3的外国游客首都圈与地方访问比例在2029年前改善至5:5。这是配合2028年访韩游客3,000万人次、地方入境1,000万人次国家目标的地区旅游中心重组。襄阳国际机场方面，PARATA航空上海定期航班于12月21日复航，这是2023年5月以来时隔3年7个月再次开通国际定期航班。174座A320-200客机首班搭载154人，客座率88.5%；上海出发的26日、29日航班预订率达99%。"
+  },
+  "img": {
+   "src": "assets/img/yangyang.jpg",
+   "cap": {
+    "ko": "강원 양양읍 전경. 양양국제공항에서는 12월 21일 파라타항공의 상하이 정기편이 3년 7개월 만에 다시 떴다. (자료사진)",
+    "en": "Yangyang-eup in Gangwon Province. At Yangyang International Airport, Parata Air's scheduled Shanghai flight took off again on 21 December after three years and seven months. (File photo)",
+    "ja": "江原・襄陽邑の全景。襄陽国際空港では12月21日、パラタ航空の上海定期便が3年7か月ぶりに運航を再開した。（資料写真）",
+    "zh": "江原道襄阳邑全景。12月21日，PARATA航空上海定期航班在襄阳国际机场时隔3年7个月复航。（资料照片）"
+   }
+  },
+  "inline": {
+   "src": "assets/img/shanghai.jpg",
+   "cap": {
+    "ko": "중국 상하이 황푸공원에서 바라본 푸둥 지구. 양양~상하이 정기편은 상하이 푸둥공항에 오전 2시 도착한다. (자료사진)",
+    "en": "The Pudong district seen from Huangpu Park in Shanghai. The Yangyang–Shanghai service arrives at Shanghai Pudong International Airport at 2 a.m. (File photo)",
+    "ja": "中国・上海の黄浦公園から望む浦東地区。襄陽～上海定期便は上海浦東空港に午前2時に到着する。（資料写真）",
+    "zh": "从上海黄浦公园眺望浦东地区。襄阳—上海定期航班于凌晨2时抵达上海浦东机场。（资料照片）"
+   }
+  },
+  "body": {
+   "ko": [
+    "한국관광공사가 지역관광을 중심으로 조직과 사업 구조를 다시 짠다. 박성혁 사장은 12월 24일 서울 중구 코리아나호텔에서 연 기자간담회에서 “방한관광 2,000만 명 돌파로 한국관광의 저력이 증명됐다”며 “이제 3,000만 명으로 가는 길은 지역에서 열겠다”고 밝혔다. 공사는 현재 약 7:3 수준인 외국인 관광객의 수도권·지역 방문 비중을 2029년까지 5:5로 개선하겠다는 목표를 제시했다. 올해 비수도권 방문 비중은 34.2%로, 공사는 이를 2027년 39.5%, 2028년 44.7%, 2029년 50%까지 끌어올린다. 정부가 12월 7일 제12차 국가관광전략회의에서 내놓은 2028년 방한객 3,000만 명, 지역 입국 1,000만 명 목표에 맞춘 청사진이다.",
+    "실행 조직도 2027년 1월 1일 자로 바뀐다. 기존 국민관광본부를 지역콘텐츠본부로, 국제관광본부를 마케팅본부로 재편하고 관광브랜드실을 신설해 콘텐츠 발굴과 해외 홍보, 실제 유치를 한 흐름으로 묶는다. 지방공항을 중심으로 한 5대 광역 관광권에는 지자체·항공사·선사·지역 관광기업·여행업계가 참여하는 상시 협의체를 정례화한다. 올해 시범 운영한 지역유치 중점지사제도 전면 확대한다. 청주·김해·대구·양양 등 지방공항을 거점으로 국내외 33개 지사를 연결해 새 항공노선을 발굴하고 현지 수요 창출 마케팅을 강화한다.",
+    "지역 콘텐츠 지원 방식도 ‘선택과 집중’으로 바뀐다. 전국 기초지자체 수보다 많아진 출렁다리와 비슷한 형태의 지역 축제가 되풀이되는 상황을 개선하기 위해, 여행자 행동 데이터와 공사가 쌓은 데이터를 토대로 육성 대상을 다시 고르고 방문객 호응도와 성장 가능성에 따라 지원 규모를 달리한다. 한국관광공사는 내년 방한객 목표를 올해 추정치(약 2,240만 명)보다 20.5% 늘어난 2,700만 명으로 잡았다. 박 사장은 유가·환율 변동성에 더해 엔저를 내년 최대 변수로 꼽았다.",
+    "디지털 서비스도 내년에 잇달아 문을 연다. 관광공사는 2027년 2월 비지트코리아 등 공사가 운영하는 12개 플랫폼의 정보와 기능을 결합한 대화형 ‘AI 여행비서(가칭)’를 공개한다. 단순한 정보 제공을 넘어 공공기관이 제공하는 검증된 관광정보를 바탕으로 취향에 맞는 여행 일정을 짤 수 있게 하겠다는 것이다. 11월에는 관광업계의 상품 기획을 돕는 통합 디지털마케팅 허브를 구축한다. 공사는 2월 2일 구체적인 실행계획을 담은 전 고객 대상 사업계획 설명회를 연다.",
+    "지방공항의 새 하늘길도 열렸다. 파라타항공은 12월 21일 양양국제공항에서 상하이 정기편 취항식을 열고 첫 운항을 시작했다. 2023년 5월 플라이강원의 기업회생 신청으로 양양공항 국제선 정기편이 끊긴 지 3년 7개월 만이다. 174석 규모 A320-200 기종이 주 2회(월·금) 심야에 오간다. 양양발 WE813편은 월·금요일 오후 11시 45분 출발해 다음 날 현지 시각 오전 2시 상하이 푸둥공항에 도착하고, 상하이발 WE814편은 화·토요일 오전 3시 출발해 오전 6시 15분 양양에 내린다. 첫 출국편은 174석 가운데 154명이 탑승해 88.5%를 채워 강원도가 목표로 잡은 70~80%를 웃돌았다. 항공 추적 사이트 플라이트레이더24에 따르면 첫 편의 양양~상하이 비행시간은 1시간 46분이었다. 중국발 수요도 연말에 몰렸다. 22일 첫 입국편 예약률은 40% 수준이었지만 26일과 29일 입국편은 모두 99%를 기록했다. 항공사가 공지한 양양 출발 일정은 2027년 2월 12일까지다. 양양군은 심야·새벽 시간대 공항 이용객을 위해 12월 21일부터 무료 셔틀버스(15인승)를 추가 편성했다. 상하이행 편은 월·금요일 오후 9시 5분 양양종합여객터미널을 출발해 양양시장 입구 등을 거쳐 공항으로 가고, 상하이발 편은 화·토요일 오전 7시 45분 공항에서 출발한다. 강원도는 국제선 운항장려금 월 지원 한도를 6,300만 원에서 1억 2,600만 원으로 늘렸고, 중국 항저우 노선 취항과 중국동방항공의 내년 상반기 취항도 추진 중이다.",
+    "실용 정보: 한국관광공사는 2027년 1월 1일 자 조직개편과 함께 2029년까지 외래객의 수도권·지역 방문 비중을 5:5(지역 50%)로 끌어올리고, 청주·김해·대구·양양 등 지방공항을 중심으로 한 5대 광역 관광권과 국내외 33개 지사로 새 노선을 발굴한다. 2월에는 12개 공공 플랫폼 데이터를 결합한 ‘AI 여행비서(가칭)’가 공개되고, 2월 2일 사업계획 설명회가 열린다. 파라타항공 양양~상하이 정기편은 주 2회(양양발 월·금 23:45, 상하이발 화·토 03:00) 운항하며, 현재 공지된 일정은 2027년 2월 12일까지다. 비자 제도도 넓어졌다. 중국은 한국을 포함한 49개국 일반여권 소지자에 대한 30일 무비자를 2028년 12월 31일까지 연장했고, 한국도 전담여행사가 인솔하는 3인 이상 중국 단체관광객의 무비자 입국을 2027년 말까지 허용한다. 지방공항 입국과 지역 여행 상담은 맨투맨코리아 국내 여행(#domestic)과 글로벌 라이프관(#living)에서, 기업·협회 인바운드·MICE 초청은 멤버스투어 기업·단체 전용관(/corp/)에서 할 수 있다. 항공 시각과 운항 기간, 비자 제도는 바뀔 수 있으므로 출발 전 항공사와 공공기관의 최신 공지를 확인해야 한다."
+   ],
+   "en": [
+    "The Korea Tourism Organization (KTO) is reorganising its structure and programmes around regional tourism. At a press conference at the Koreana Hotel in Jung-gu, Seoul on 24 December, KTO president Park Sung-hyuk said the industry's strength had been proven by passing 20 million visitors this year, and that “the road to 30 million now opens in the regions.” KTO aims to move foreign visitors' share between the capital region and the regions from about 7:3 to 5:5 by 2029, raising the regional share from 34.2% this year to 39.5% in 2027, 44.7% in 2028 and 50% in 2029. The plan aligns with the government's target, set at the 12th National Tourism Strategy Meeting on 7 December, of 30 million visitors and 10 million arrivals through regional airports and ports by 2028.",
+    "The organisation changes from 1 January 2027. The National Tourism Headquarters becomes the Regional Content Headquarters and the International Tourism Headquarters becomes the Marketing Headquarters, while a new Tourism Brand Office links content development, overseas promotion and visitor recruitment into one chain. For the five metropolitan tourism zones built around regional airports, KTO will make standing consultative bodies of local governments, airlines, shipping lines, local tourism firms and travel agencies a regular fixture. The Regional Recruitment Key Branch scheme, piloted this year, is being expanded in full: 33 domestic and overseas branches will be linked around regional airports such as Cheongju, Gimhae, Daegu and Yangyang to develop new air routes and strengthen marketing that creates demand on the ground.",
+    "Support for regional content is also moving to a “selection and concentration” approach. To counter the spread of suspension bridges and look-alike local festivals — now more numerous than the country's basic local governments — KTO will re-select candidates using traveller behaviour data and its own data, and vary the level of support by visitor response and growth potential. KTO set next year's target at 27 million foreign visitors, up 20.5% from an estimated 22.4 million this year. Park named the weak yen as the biggest variable for next year, on top of oil prices and exchange-rate swings.",
+    "Digital services arrive through next year. In February 2027 KTO will unveil a conversational “AI Travel Assistant” (working name) that combines the information and functions of 12 platforms it runs, including VisitKorea. Beyond providing information, it is meant to help travellers build itineraries to their taste on verified public tourism data. In November KTO will build an integrated digital marketing hub to help the travel industry plan products. On 2 February KTO will hold a business plan briefing for all customers with specific action plans.",
+    "A new regional air route has also opened. Parata Air held a launch ceremony at Yangyang International Airport on 21 December for its scheduled Shanghai service. It is the first scheduled international flight at Yangyang in three years and seven months, since Fly Gangwon entered court receivership in May 2023. A 174-seat A320-200 flies twice a week (Mondays and Fridays), overnight: WE813 leaves Yangyang at 11:45 p.m. and arrives at Shanghai Pudong at 2 a.m. local time the next day; WE814 leaves Shanghai at 3 a.m. on Tuesdays and Saturdays and lands in Yangyang at 6:15 a.m. The first outbound flight carried 154 of 174 seats — 88.5%, above the 70–80% Gangwon Province had targeted. Flight-tracking site Flightradar24 put the first flight's air time at 1 hour 46 minutes. Demand from China clustered around the year-end: the first inbound flight on 22 December was about 40% booked, while the 26 and 29 December arrivals were both 99% booked. The airline's published Yangyang schedule runs to 12 February 2027. Yangyang County has added a free 15-seat shuttle bus from 21 December for the overnight and early-morning flights: on Mondays and Fridays it leaves Yangyang Intercity Bus Terminal at 9:05 p.m. via Yangyang Market and other stops for the airport, and on Tuesdays and Saturdays it leaves the airport at 7:45 a.m. Gangwon Province doubled its monthly cap for international route incentives from 63 million won to 126 million won, and is pursuing a Yangyang–Hangzhou route and a launch by China Eastern Airlines in the first half of next year.",
+    "Practical notes: From 1 January 2027 KTO will reorganise and lift foreign visitors' regional share to 50% by 2029, working through five metropolitan tourism zones around regional airports such as Cheongju, Gimhae, Daegu and Yangyang and 33 domestic and overseas branches. In February an “AI Travel Assistant” (working name) combining data from 12 public platforms will be released, followed by a business plan briefing on 2 February. Parata Air's scheduled Yangyang–Shanghai service runs twice a week (Yangyang 23:45 on Mondays and Fridays; Shanghai 03:00 on Tuesdays and Saturdays), with the published schedule running to 12 February 2027. Visa rules have widened too: China has extended its 30-day visa-free entry for ordinary passport holders of Korea and 48 other countries to 31 December 2028, and Korea allows visa-free entry for Chinese group tourists of three or more travelling through designated agencies until the end of 2027. Inquiries on regional airport arrivals and local travel are handled through MAN TO MAN Korea's domestic travel (#domestic) and Global Living (#living); corporate, association and MICE inbound programmes at MEMBERS Tour's corporate and group desk (/corp/). Flight times, operating periods and visa rules can change, so check the latest notices from airlines and public authorities before departure."
+   ],
+   "ja": [
+    "韓国観光公社が地域観光を軸に組織と事業構造を組み直す。朴成赫（パク・ソンヒョク）社長は12月24日、ソウル・中区のコリアナホテルで開いた記者懇談会で「訪韓観光2,000万人突破で韓国観光の底力が証明された」「3,000万人へ向かう道は地域で開く」と述べた。公社は現在約7対3の外国人観光客の首都圏・地方訪問比率を2029年までに5対5へ改善する目標を示した。今年の地方訪問比率は34.2%で、公社はこれを2027年39.5%、2028年44.7%、2029年50%に引き上げる。政府が12月7日の第12回国家観光戦略会議で示した2028年訪韓客3,000万人・地方入国1,000万人の目標に合わせた絵姿だ。",
+    "実行組織も2027年1月1日付で変わる。国民観光本部を地域コンテンツ本部に、国際観光本部をマーケティング本部に再編し、観光ブランド室を新設して、コンテンツの発掘から海外広報、実際の誘致までを一つの流れにまとめる。地方空港を軸とした5大広域観光圏には、地方自治体・航空会社・船会社・地域観光企業・旅行業界が参加する常設協議体を定例化する。今年試験導入した「地域誘致重点支社制」も全面拡大し、清州・金海・大邱・襄陽など地方空港を拠点に国内外33支社を連携させ、新規航空路線を開拓して現地需要を創出するマーケティングを強化する。",
+    "地域コンテンツへの支援方式も「選択と集中」に変わる。全国の基礎自治体の数より多くなったつり橋や似た形の地域祭りが繰り返される状況を改めようと、旅行者の行動データと公社が蓄積したデータをもとに育成対象を選び直し、来訪者の反応と成長可能性に応じて支援規模を変える。韓国観光公社は来年の訪韓客目標を今年の推計（約2,240万人）より20.5%増の2,700万人とした。朴社長は原油価格・為替の変動に加え、円安を来年の最大の変数に挙げた。",
+    "デジタルサービスも来年に相次いで始まる。公社は2027年2月、ビジットコリアなど公社が運営する12プラットフォームの情報と機能を組み合わせた対話型「AI旅行アシスタント（仮称）」を公開する。単なる情報提供を超え、公共機関が提供する検証済みの観光情報をもとに好みに合った旅程を組めるようにする。11月には観光業界の商品企画を支援する統合デジタルマーケティングハブを構築する。公社は2月2日、具体的な実行計画をまとめた全顧客向け事業計画説明会を開く。",
+    "地方空港の新しい空の道も開いた。パラタ航空は12月21日、襄陽国際空港で上海定期便の就航式を開き、初便を運航した。2023年5月にフライカンウォンが企業回生を申請して以来、襄陽空港の国際線定期便が途絶えてから3年7か月ぶりだ。174席規模のA320-200が週2回（月・金）深夜に往復する。襄陽発WE813便は月・金曜日の午後11時45分に出発し、翌日現地時間の午前2時に上海浦東空港に到着、上海発WE814便は火・土曜日の午前3時に出発し午前6時15分に襄陽に着く。初の出国便は174席のうち154人が搭乗して88.5%を埋め、カンウォン道が目標とした70～80%を上回った。航空機追跡サイトのフライトレーダー24によると、初便の襄陽～上海の飛行時間は1時間46分だった。中国発の需要も年末に集中し、22日の初入国便は予約率40%台だったが、26日と29日の入国便はともに99%だった。航空会社が告知した襄陽発の日程は2027年2月12日まで。襄陽郡は深夜・早朝の空港利用客のため12月21日から無料シャトルバス（15人乗り）を追加し、上海行きは月・金曜日の午後9時5分に襄陽総合旅客ターミナルを出て襄陽市場入口などを経由して空港へ、上海発は火・土曜日の午前7時45分に空港を出る。カンウォン道は国際線運航奨励金の月額支援上限を6,300万ウォンから1億2,600万ウォンに倍増したほか、中国・杭州路線の就航や中国東方航空の来年上半期の就航も推進している。",
+    "実用情報：韓国観光公社は2027年1月1日付の組織改編とともに、2029年までに外国人観光客の首都圏・地方訪問比率を5対5（地方50%）へ引き上げ、清州・金海・大邱・襄陽など地方空港を軸とする5大広域観光圏と国内外33支社で新路線を開拓する。2月には12の公共プラットフォームのデータを組み合わせた「AI旅行アシスタント（仮称）」が公開され、2月2日には事業計画説明会が開かれる。パラタ航空の襄陽～上海定期便は週2回（襄陽発は月・金23:45、上海発は火・土03:00）運航し、現在告知されている日程は2027年2月12日までだ。ビザ制度も広がった。中国は韓国を含む49か国の一般旅券所持者に対する30日間のビザ免除を2028年12月31日まで延長し、韓国も専担旅行会社が引率する3人以上の中国団体観光客のビザ免除入国を2027年末まで認めている。地方空港からの入国や地域旅行の相談はマントゥマンコリアの国内旅行（#domestic）とグローバルライフ館（#living）、企業・協会のインバウンドやMICE招請はメンバースツアーの企業・団体専用館（/corp/）で受け付けている。航空便の時刻や運航期間、ビザ制度は変わり得るため、出発前に航空会社と公的機関の最新のお知らせを確認したい。"
+   ],
+   "zh": [
+    "韩国观光公社正以地区旅游为中心重新调整组织与业务结构。社长朴成赫12月24日在首尔中区高丽亚娜酒店举行的记者座谈会上表示：“访韩旅游突破2,000万人次证明了韩国旅游的底蕴”，“通往3,000万人次的道路将从地方打开”。公社提出，将目前约7:3的外国游客首都圈与地方访问比例在2029年前改善至5:5。今年非首都圈访问比例为34.2%，公社计划将其提升至2027年39.5%、2028年44.7%、2029年50%。这一蓝图与政府12月7日在第12次国家旅游战略会议上提出的2028年访韩游客3,000万人次、地方入境1,000万人次目标相衔接。",
+    "执行组织也将自2027年1月1日起调整。原国民观光本部改为地区内容本部，国际观光本部改为营销本部，并新设观光品牌室，把内容发掘、海外宣传与实际招徕串联为一个流程。在以地方机场为轴心的五大广域旅游圈，将把由地方政府、航空公司、船运公司、地区旅游企业和旅行业界参与的常设协商体定期化。今年试运行的“地区招徕重点支社制”也将全面扩大，以清州、金海、大邱、襄阳等地方机场为据点连接国内外33个支社，开拓新航线并加强创造当地需求的营销。",
+    "对地区内容的扶持方式也转向“选择与集中”。为改变吊桥和形式雷同的地方庆典比全国基层地方政府数量还多的局面，公社将依据游客行为数据和自身积累的数据重新筛选培育对象，并按访客反响和成长潜力区别扶持规模。韩国观光公社把明年访韩游客目标定为2,700万人次，比今年推算的约2,240万人次增长20.5%。朴社长把日元疲软列为明年最大变数，此外还有油价与汇率波动。",
+    "数字服务也将在明年相继推出。公社将于2027年2月公开对话型“AI旅行助手（暂称）”，整合VISITKOREA等公社运营的12个平台的信息与功能。它不止于提供信息，还能基于公共机构提供的经过验证的旅游信息，为游客量身规划行程。11月将构建帮助旅游业界规划商品的综合数字营销中心。公社将于2月2日举行面向全体客户、公布具体执行计划的事业计划说明会。",
+    "地方机场的新航线也已开通。PARATA航空12月21日在襄阳国际机场举行上海定期航班开通仪式并完成首航。这是自2023年5月江原航空申请企业重整后，襄阳机场国际定期航班中断3年7个月以来的首次恢复。174座A320-200客机每周两班（周一、周五）深夜往返。襄阳出发的WE813航班周一、周五晚11时45分起飞，次日当地时间凌晨2时抵达上海浦东机场；上海出发的WE814航班周二、周六凌晨3时起飞，早6时15分抵达襄阳。首班出境航班174座中搭载154人，客座率88.5%，超过江原道设定的70%至80%目标。据航班追踪网站Flightradar24，首班襄阳至上海飞行时间为1小时46分。来自中国的需求也集中在年末：22日首个入境航班预订率约40%，而26日和29日入境航班均达99%。航空公司公布的襄阳出发时刻表至2027年2月12日。襄阳郡自12月21日起为深夜和清晨航班旅客增开免费班车（15座），上海方向于周一、周五晚9时5分从襄阳综合客运站出发，经襄阳市场入口等地前往机场；上海出发航班则于周二、周六早7时45分从机场开出。江原道将国际航线运营奖励金月度支援上限从6,300万韩元提高至1亿2,600万韩元，并推进中国杭州航线开通及中国东方航空明年上半年开航。",
+    "实用信息：韩国观光公社将自2027年1月1日实施组织改编，并在2029年前把外国游客首都圈与地方访问比例提升至5:5（地方50%），依托清州、金海、大邱、襄阳等地方机场的五大广域旅游圈和国内外33个支社开拓新航线。2月将公开整合12个公共平台数据的“AI旅行助手（暂称）”，2月2日举行事业计划说明会。PARATA航空襄阳—上海定期航班每周两班（襄阳出发周一、周五23:45，上海出发周二、周六03:00），目前公布的时刻表至2027年2月12日。签证制度也有所放宽：中国已将包括韩国在内的49国普通护照持有者30天免签延长至2028年12月31日；韩国也允许由指定旅行社带队的3人以上中国团体游客免签入境至2027年底。地方机场入境与地区旅行咨询请在ManToMan韩国国内旅行（#domestic）与全球生活馆（#living），企业·协会入境与MICE邀请请在MEMBERS Tour企业·团体专用馆（/corp/）。航班时刻、运营期间与签证制度可能变动，出发前请确认航空公司与公共机构的最新公告。"
+   ]
+  },
+  "pass": {
+   "city": {
+    "ko": "서울·양양·청주·김해·대구 / 중국 상하이",
+    "en": "Seoul, Yangyang, Cheongju, Gimhae & Daegu / Shanghai, China",
+    "ja": "ソウル・襄陽・清州・金海・大邱／中国・上海",
+    "zh": "首尔·襄阳·清州·金海·大邱／中国上海"
+   },
+   "kind": "korea",
+   "note": {
+    "ko": "지방공항 입국·지역 여행 상담은 맨투맨 국내 여행(#domestic)·글로벌 라이프관(#living), 기업·협회 인바운드·MICE는 /corp/ 기업·단체 전용관에서. 지역 관광과 지방공항 소식은 Korea Pass에서.",
+    "en": "Inquiries on regional airport arrivals and local travel are at MAN TO MAN's domestic travel (#domestic) and Global Living (#living); corporate, association and MICE inbound at the corporate desk, /corp/. Regional tourism and local airport news continue on Korea Pass.",
+    "ja": "地方空港からの入国・地域旅行の相談はマントゥマンの国内旅行（#domestic）・グローバルライフ館（#living）、企業・協会のインバウンド・MICEは/corp/企業・団体専用館で。地域観光と地方空港のニュースはKorea Passで。",
+    "zh": "地方机场入境与地区旅行咨询请在ManToMan国内旅行（#domestic）·全球生活馆（#living），企业·协会入境与MICE请在/corp/企业·团体专用馆。地区旅游与地方机场新闻见Korea Pass。"
+   }
+  }
+ },
+ {
+  "id": "2027-newyear-japan-fuel-surcharge-jinair-hcmc",
+  "cat": "industry",
+  "featured": "top",
+  "date": "2026-12-29T07:50:00+09:00",
+  "read": 7,
+  "byline": {
+   "ko": "SL 휴먼타임즈 항공·여행산업 취재팀 / 사진 자료사진",
+   "en": "Reporting by SL Human Times Aviation & Travel Industry desk / Photos: file",
+   "ja": "取材・文 SL ヒューマンタイムズ 航空・旅行産業取材班／写真＝資料",
+   "zh": "采访·文 SL 人类时报 航空与旅游产业采访组／照片＝资料"
+  },
+  "place": {
+   "ko": "서울·부산 / 일본·베트남",
+   "en": "Seoul & Busan / Japan & Vietnam",
+   "ja": "ソウル・釜山／日本・ベトナム",
+   "zh": "首尔·釜山／日本·越南"
+  },
+  "title": {
+   "ko": "2027 새해 여행 트렌드 — 상반기 예약 10건 중 8건이 1~2월 출발, 1월 유류할증료 8단계 인하·진에어 인천~호찌민 취항",
+   "en": "2027 New Year travel trends — eight in ten first-half bookings depart in January–February, January fuel surcharge cut by 8 tiers, Jin Air launches Incheon–Ho Chi Minh City",
+   "ja": "2027年正月の旅行トレンド——上半期予約の10件中8件が1～2月出発、1月の燃油サーチャージは8段階引き下げ・ジンエアー仁川～ホーチミン就航",
+   "zh": "2027年新年旅游趋势——上半年预订十件中八件在1—2月出发，1月燃油附加费下调8档、真航空开通仁川—胡志明市航线"
+  },
+  "dek": {
+   "ko": "놀유니버스 집계에서 12월 21일~2027년 1월 3일 국제선 항공 예약 인원의 48.4%가 일본이었고, 중국은 4.8%로 지난해 6위에서 3위로 뛰었다. 투어비스의 2027년 상반기(1~6월) 출발 항공권 유효 예약은 85.1%가 1~2월 출발이었고, 해외 도시 1위는 오사카(12.1%)였다. 2027년 1월 1일 발권분 국제선 유류할증료는 12월 25단계에서 17단계로 8단계 내려 대한항공 기준 구간별 25.7~39.7% 인하한다. 진에어는 12월 24일부터 인천~호찌민을 매일 1회 운항하고 부산~나트랑·방콕도 매일 다시 띄웠다.",
+   "en": "Nol Universe counted 48.4% of international flight bookings for 21 December–3 January going to Japan, while China rose from sixth to third with 4.8%. In Tourbiz's valid bookings for departures in the first half of 2027 (January–June), 85.1% leave in January–February, and Osaka (12.1%) is the top overseas city. International fuel surcharges for tickets issued from 1 January 2027 fall eight tiers, from 25 to 17, cutting Korean Air's rates 25.7–39.7% by distance band. Jin Air began daily Incheon–Ho Chi Minh City flights on 24 December and restored daily Busan–Nha Trang and Busan–Bangkok services.",
+   "ja": "ノルユニバースの集計で、12月21日～2027年1月3日の国際線航空券予約人数の48.4%が日本だった。中国は4.8%で前年の6位から3位に浮上した。ツアービズの2027年上半期（1～6月）出発航空券の有効予約は85.1%が1～2月出発で、海外都市の1位は大阪（12.1%）だった。2027年1月1日発券分の国際線燃油サーチャージは12月の25段階から17段階へ8段階下がり、大韓航空では区間別に25.7～39.7%下がる。ジンエアーは12月24日から仁川～ホーチミンを毎日1便運航し、釜山～ニャチャン・バンコクも毎日再開した。",
+   "zh": "Nol Universe统计显示，12月21日至2027年1月3日国际航班预订人数中日本占48.4%。中国占4.8%，从去年的第6位跃升至第3位。Tourbiz对2027年上半年（1—6月）出发机票有效预订的统计显示，85.1%在1—2月出发，海外城市排名第一的是大阪（12.1%）。2027年1月1日起出票的国际航线燃油附加费从12月的第25档下调至第17档，大韩航空按航距区间下调25.7%至39.7%。真航空自12月24日起每日一班执飞仁川—胡志明市，釜山—芽庄、釜山—曼谷也恢复每日航班。"
+  },
+  "img": {
+   "src": "assets/img/incheon.jpg",
+   "cap": {
+    "ko": "인천국제공항. 2027년 1월 1~31일 발권분 국제선 유류할증료는 12월보다 8단계 내린 17단계로 책정됐다. (자료사진)",
+    "en": "Incheon International Airport. International fuel surcharges for tickets issued from 1 to 31 January 2027 fall eight tiers to tier 17. (File photo)",
+    "ja": "仁川国際空港。2027年1月1～31日発券分の国際線燃油サーチャージは12月より8段階下がった17段階に設定された。（資料写真）",
+    "zh": "仁川国际机场。2027年1月1日至31日出票的国际航线燃油附加费定为第17档，较12月下调8档。（资料照片）"
+   }
+  },
+  "inline": {
+   "src": "assets/img/hiroshima.jpg",
+   "cap": {
+    "ko": "일본 히로시마 평화기념공원. 2027년 상반기 해외 항공권 예약 상위 10개 도시 가운데 7곳이 일본 도시였다. (자료사진)",
+    "en": "The Hiroshima Peace Memorial in Japan. Seven of the top ten overseas cities in first-half 2027 flight bookings were in Japan. (File photo)",
+    "ja": "日本の広島平和記念公園。2027年上半期の海外航空券予約の上位10都市のうち7都市が日本の都市だった。（資料写真）",
+    "zh": "日本广岛和平纪念公园。2027年上半年海外机票预订前十座城市中有七座位于日本。（资料照片）"
+   }
+  },
+  "body": {
+   "ko": [
+    "연말연시 해외여행 예약이 일본과 중국으로 쏠렸다. 12월 27일 놀유니버스에 따르면 12월 21일부터 2027년 1월 3일까지 국제선 항공 예약 인원 가운데 일본 비중은 48.4%로 지난해 같은 기간보다 1.1%포인트 올라 절반에 육박했다. 중국은 1.1%포인트 오른 4.8%로 지난해 6위에서 3위로 세 계단 뛰었다. 반면 베트남·태국·필리핀 등 동남아 전체 비중은 4.5%포인트 줄었다.",
+    "공항별로도 일본의 강세가 뚜렷하다. 놀유니버스 집계에서 인기 공항은 후쿠오카 11.4%, 오사카 간사이 11.2%, 도쿄 나리타 7.7% 순이었고, 베트남 나트랑 5.5%, 다낭 4.7%가 그 뒤를 이었다. 삿포로 4.4%, 오키나와 3.4%, 푸꾸옥 2.7%도 상위 8곳에 들었다. 업계에서는 1월 유류할증료 인하와 겨울방학·설 연휴가 맞물리면서 위축됐던 동남아 중심의 중장거리 수요가 회복될 것으로 본다.",
+    "2027년 상반기 예약도 연초에 몰렸다. 12월 28일 투어비스가 2027년 1~6월 출발 항공권의 유효 예약을 집계한 결과, 1~2월 출발이 85.1%를 차지했다. 국제선 비중은 93.0%, 국내선은 7.0%였다. 해외 도시별로는 오사카가 12.1%로 1위, 도쿄 11.4%, 후쿠오카 9.6%, 삿포로 6.5%가 뒤를 이어 상위 4곳을 일본 도시가 채웠다. 5위는 베트남 나트랑 5.9%, 6위는 다낭 4.9%였다. 10위권에는 나고야 3.9%, 다카마쓰 2.3%, 오키나와 2.3%도 이름을 올려 해외 인기 도시 10곳 중 7곳이 일본이었다. 국가별로는 일본이 상위 20개 도시의 51.4%로 과반이었고 베트남 10.8%, 필리핀 3.8%, 태국 3.2%, 대만 2.9% 순이었다. 투어비스는 가까운 비행 거리와 먹거리·쇼핑, 교토·나라 연계 여행, 엔화 약세에 따른 환율 부담 완화를 오사카 인기의 배경으로 꼽았다.",
+    "항공권 부담을 낮출 변수는 유류할증료다. 대한항공이 12월 16일 공지한 2027년 1월 1~31일 발권분 한국 출발 국제선 유류할증료는 12월(25단계)보다 8단계 내린 17단계로 책정됐다. 편도 기준 3만 4,600~25만 6,900원으로, 지난달(5만 800~37만 7,800원)보다 거리 구간별로 25.7~39.7% 낮아진다. 후쿠오카·칭다오 등 최단 노선은 5만 800원에서 3만 4,600원, 도쿄·오사카 등은 6만 9,500원에서 4만 6,600원, 방콕·싱가포르·괌은 16만 9,600원에서 10만 2,500원, 자카르타·발리는 17만 2,200원에서 10만 3,800원, 로스앤젤레스·런던·파리는 33만 6,400원에서 23만 2,900원, 뉴욕·시카고·토론토 등은 37만 7,800원에서 25만 6,900원으로 내려간다. 왕복 기준으로 도쿄·오사카는 4만 5,800원, 뉴욕은 24만 1,800원이 줄어든다. 유류할증료는 탑승일이 아니라 발권일 기준이라 1월에 출국해도 12월 31일까지 발권하면 12월 요율이 적용되고, 이미 발권한 표는 차액을 돌려받을 수 없다. 산정 기준인 싱가포르 항공유(MOPS) 평균 가격이 11월 16일~12월 15일 배럴당 133.61달러로 직전 기간(165.66달러)보다 19.3% 떨어지면서 단계가 내려갔다. 국내선도 1월 발권분은 편도 2만 900원으로 12월(2만 4,200원)보다 3,300원 내린다. 대한항공은 12월 17일 아시아나항공과 통합 출범해 아시아나 별도 유류할증료는 12월 16일 발권분까지만 적용됐다.",
+    "하늘길도 넓어졌다. 진에어는 12월 24일 인천국제공항 제2여객터미널에서 취항식을 열고 인천~베트남 호찌민 노선 운항을 시작했다고 12월 28일 밝혔다. 189석 보잉 737-800 항공기를 투입해 주 7회(매일 1회) 운항한다. 출국편 LJ131은 매일 오후 9시 30분 인천을 출발해 다음 날 오전 1시 15분(현지 시각) 호찌민 탄손넛공항에 도착하고, 귀국편 LJ132는 오전 2시 15분 호찌민을 출발해 오전 9시 15분 인천에 도착한다. 무료 위탁 수하물은 15kg이다. 이번 취항으로 진에어의 베트남 취항지는 다낭·나트랑·푸꾸옥·호찌민 4곳이 됐다. 부산발 동남아 노선도 다시 열렸다. 진에어는 12월 23일 부산~나트랑(매일 오후 6시 55분 출발), 24일 부산~방콕(매일 오후 7시 50분 출발) 운항을 각각 재개했다. 세 노선 모두 189석 기종으로 매일 운항하며, 한국 출발편 기준 주 21편·주당 3,969석을 공급한다.",
+    "실용 정보: 2027년 1월 1~31일 발권분 국제선 유류할증료는 12월보다 8단계 내린 17단계로, 대한항공 한국 출발 기준 편도 3만 4,600~25만 6,900원(구간별 25.7~39.7% 인하)이다. 적용 기준은 탑승일이 아니라 발권일이다. 진에어 인천~호찌민은 매일 1회(인천 21:30→호찌민 01:15 / 호찌민 02:15→인천 09:15), 부산~나트랑(18:55)·부산~방콕(19:50)도 매일 운항한다. 호찌민 도착이 한밤중인 만큼 공항에서의 이동과 숙소의 늦은 체크인 가능 여부를 미리 확인하는 것이 좋다. 항공권 예약과 노선별 좌석 블록은 mantomankorea.com 항공 탭(#flights)에서, 기업·단체 출장과 단체 항공은 멤버스투어 기업·단체 전용관(/corp/)에서 상담할 수 있다. 일본·베트남 현지 일정은 World Pass에서 이어 볼 수 있으며, 운임과 유류할증료·운항 시각은 바뀔 수 있으므로 발권 전 항공사 공식 공지에서 최신 내용을 확인해야 한다."
+   ],
+   "en": [
+    "Year-end and New Year overseas travel bookings swung toward Japan and China. According to Nol Universe on 27 December, Japan took 48.4% of international flight bookings for 21 December to 3 January, up 1.1 percentage points from a year earlier and close to half. China rose 1.1 points to 4.8%, climbing three places from sixth to third. Southeast Asia as a whole — Vietnam, Thailand, the Philippines and others — fell 4.5 points.",
+    "Japan's strength shows in the airport ranking too. Nol Universe listed Fukuoka first at 11.4%, Osaka Kansai at 11.2% and Tokyo Narita at 7.7%, followed by Nha Trang in Vietnam at 5.5% and Da Nang at 4.7%. Sapporo (4.4%), Okinawa (3.4%) and Phu Quoc (2.7%) also made the top eight. The industry expects the January fuel surcharge cut, together with the winter break and the Lunar New Year holiday, to revive demand for longer-haul and Southeast Asian routes that had shrunk.",
+    "First-half 2027 bookings are bunched at the start of the year too. According to Tourbiz's tally on 28 December of valid bookings for flights departing January–June 2027, 85.1% depart in January–February. International routes made up 93.0% and domestic 7.0%. Among overseas cities, Osaka led with 12.1%, followed by Tokyo (11.4%), Fukuoka (9.6%) and Sapporo (6.5%) — Japanese cities in the top four. Nha Trang in Vietnam came fifth at 5.9% and Da Nang sixth at 4.9%. Nagoya (3.9%), Takamatsu (2.3%) and Okinawa (2.3%) made the top ten, putting seven Japanese cities among the ten most popular overseas destinations. By country, Japan took 51.4% of the top 20 cities, followed by Vietnam (10.8%), the Philippines (3.8%), Thailand (3.2%) and Taiwan (2.9%). Tourbiz cited short flight times, food and shopping, trips linking Kyoto and Nara, and a weaker yen easing the exchange-rate burden behind Osaka's popularity.",
+    "Fuel surcharges are the variable that will lower the cost of a ticket. Korean Air's notice of 16 December set international fuel surcharges for tickets issued from 1 to 31 January 2027 at tier 17, eight tiers below December's 25. One way from Korea they range from 34,600 to 256,900 won, 25.7–39.7% lower than last month's 50,800–377,800 won depending on distance. The shortest routes such as Fukuoka and Qingdao fall from 50,800 to 34,600 won; Tokyo and Osaka from 69,500 to 46,600; Bangkok, Singapore and Guam from 169,600 to 102,500; Jakarta and Bali from 172,200 to 103,800; Los Angeles, London and Paris from 336,400 to 232,900; and New York, Chicago and Toronto from 377,800 to 256,900. Round trip, Tokyo and Osaka drop 45,800 won and New York 241,800 won. The surcharge applies by ticketing date, not departure date, so a ticket issued by 31 December pays the December rate even for a January departure, and tickets already issued cannot claim the difference. The tier fell because the average Singapore jet fuel (MOPS) price for 16 November–15 December was $133.61 a barrel, 19.3% below the previous period's $165.66. Domestic surcharges also fall 3,300 won to 20,900 won one way from December's 24,200 won. Korean Air launched as an integrated carrier with Asiana on 17 December, so Asiana's separate surcharge applied only to tickets issued by 16 December.",
+    "The skies have widened as well. Jin Air said on 28 December that it opened a ceremony at Terminal 2 of Incheon International Airport on 24 December and began flying Incheon–Ho Chi Minh City. It deploys a 189-seat Boeing 737-800 seven times a week, daily. Flight LJ131 leaves Incheon at 9:30 p.m. daily and arrives at Ho Chi Minh City's Tan Son Nhat International Airport at 1:15 a.m. local time the next day; return flight LJ132 leaves Ho Chi Minh City at 2:15 a.m. and arrives at Incheon at 9:15 a.m. Free checked baggage is 15 kg. With the launch, Jin Air serves four cities in Vietnam: Da Nang, Nha Trang, Phu Quoc and Ho Chi Minh City. Services from Busan also returned: Jin Air resumed Busan–Nha Trang (departing daily at 6:55 p.m.) on 23 December and Busan–Bangkok (daily at 7:50 p.m.) on 24 December. All three routes use 189-seat aircraft and fly daily, supplying 21 flights and 3,969 seats a week from Korea.",
+    "Practical notes: For tickets issued from 1 to 31 January 2027 the international fuel surcharge is tier 17, eight tiers below December — 34,600 to 256,900 won one way from Korea on Korean Air, down 25.7–39.7% by distance band. It applies by ticketing date, not departure date. Jin Air flies Incheon–Ho Chi Minh City daily (Incheon 21:30 → Ho Chi Minh City 01:15; Ho Chi Minh City 02:15 → Incheon 09:15), and Busan–Nha Trang (18:55) and Busan–Bangkok (19:50) also run daily. Because flights arrive in Ho Chi Minh City in the middle of the night, check airport transport and whether the hotel offers late check-in. Flight reservations and seat blocks by route are on the flights tab (#flights) at mantomankorea.com; corporate and group trips can be discussed at MEMBERS Tour's corporate and group desk (/corp/). Local itineraries in Japan and Vietnam continue on World Pass; fares, surcharges and schedules can change, so check the airline's official notices before ticketing."
+   ],
+   "ja": [
+    "年末年始の海外旅行予約が日本と中国に集まった。12月27日のノルユニバースによると、12月21日から2027年1月3日までの国際線航空券予約人数のうち日本の比率は48.4%で、前年同期より1.1ポイント上昇してほぼ半分に達した。中国は1.1ポイント上がって4.8%となり、前年の6位から3位へ3つ順位を上げた。一方、ベトナム・タイ・フィリピンなど東南アジア全体の比率は4.5ポイント下がった。",
+    "空港別でも日本の強さが際立つ。ノルユニバースの集計で人気空港は福岡11.4%、大阪・関西11.2%、東京・成田7.7%の順で、ベトナムのニャチャン5.5%、ダナン4.7%が続いた。札幌4.4%、沖縄3.4%、フーコック2.7%も上位8位に入った。業界では、1月の燃油サーチャージ引き下げと冬休み・旧正月が重なり、縮んでいた東南アジア中心の中長距離需要が回復するとみている。",
+    "2027年上半期の予約も年初に集中した。12月28日にツアービズが2027年1～6月出発航空券の有効予約を集計した結果、1～2月出発が85.1%を占めた。国際線は93.0%、国内線は7.0%だった。海外都市別では大阪が12.1%で1位、東京11.4%、福岡9.6%、札幌6.5%が続き上位4都市を日本の都市が占めた。5位はベトナムのニャチャン5.9%、6位はダナン4.9%だった。上位10位には名古屋3.9%、高松2.3%、沖縄2.3%も入り、海外人気都市10か所のうち7か所が日本だった。国別では日本が上位20都市の51.4%で過半を占め、ベトナム10.8%、フィリピン3.8%、タイ3.2%、台湾2.9%が続いた。ツアービズは、近い飛行距離と食・買い物、京都・奈良と組み合わせた旅、円安による為替負担の緩和を大阪人気の背景に挙げた。",
+    "航空券の負担を軽くする変数は燃油サーチャージだ。大韓航空が12月16日に告知した2027年1月1～31日発券分の韓国発国際線燃油サーチャージは、12月（25段階）より8段階下がった17段階に設定された。片道3万4,600～25万6,900ウォンで、先月（5万800～37万7,800ウォン）より距離区間別に25.7～39.7%下がる。福岡・青島など最短区間は5万800ウォンから3万4,600ウォン、東京・大阪などは6万9,500ウォンから4万6,600ウォン、バンコク・シンガポール・グアムは16万9,600ウォンから10万2,500ウォン、ジャカルタ・バリは17万2,200ウォンから10万3,800ウォン、ロサンゼルス・ロンドン・パリは33万6,400ウォンから23万2,900ウォン、ニューヨーク・シカゴ・トロントなどは37万7,800ウォンから25万6,900ウォンになる。往復換算では東京・大阪が4万5,800ウォン、ニューヨークが24万1,800ウォン下がる。燃油サーチャージは搭乗日ではなく発券日基準で、1月に出発しても12月31日までに発券すれば12月の料率が適用され、すでに発券した券は差額の払い戻しを受けられない。算定基準のシンガポール航空油（MOPS）平均価格が11月16日～12月15日に1バレル133.61ドルと、直前の期間（165.66ドル）より19.3%下がったことで段階が下がった。国内線も1月発券分は片道2万900ウォンで、12月（2万4,200ウォン）より3,300ウォン下がる。大韓航空は12月17日にアシアナ航空と統合して発足し、アシアナの別個の燃油サーチャージは12月16日発券分まで適用された。",
+    "空の道も広がった。ジンエアーは12月24日、仁川国際空港第2旅客ターミナルで就航式を開き、仁川～ベトナム・ホーチミン線の運航を始めたと12月28日に発表した。189席のボーイング737-800を投入し、週7回（毎日1便）運航する。出国便LJ131は毎日午後9時30分に仁川を出て、翌日午前1時15分（現地時間）にホーチミンのタンソンニャット国際空港に着く。帰国便LJ132は午前2時15分にホーチミンを出て午前9時15分に仁川に着く。無料受託手荷物は15kg。今回の就航でジンエアーのベトナム就航地はダナン・ニャチャン・フーコック・ホーチミンの4か所になった。釜山発の東南アジア路線も再開した。ジンエアーは12月23日に釜山～ニャチャン（毎日午後6時55分発）、24日に釜山～バンコク（毎日午後7時50分発）の運航をそれぞれ再開した。3路線とも189席機材で毎日運航し、韓国発基準で週21便・週3,969席を供給する。",
+    "実用情報：2027年1月1～31日発券分の国際線燃油サーチャージは12月より8段階下がった17段階で、大韓航空の韓国発基準では片道3万4,600～25万6,900ウォン（区間別25.7～39.7%引き下げ）だ。適用基準は搭乗日ではなく発券日。ジンエアー仁川～ホーチミンは毎日1便（仁川21:30→ホーチミン01:15／ホーチミン02:15→仁川09:15）、釜山～ニャチャン（18:55）・釜山～バンコク（19:50）も毎日運航する。ホーチミン到着が深夜のため、空港からの移動と宿の深夜チェックインの可否をあらかじめ確認したい。航空券の予約と路線別の座席ブロックはmantomankorea.comの航空タブ（#flights）で、企業・団体の出張や団体航空はメンバースツアーの企業・団体専用館（/corp/）で相談できる。日本・ベトナムの現地日程はWorld Passで続けて見られ、運賃・燃油サーチャージ・運航時刻は変わり得るため、発券前に航空会社の公式告知で最新情報を確認したい。"
+   ],
+   "zh": [
+    "年末年初的海外旅行预订向日本和中国集中。据Nol Universe 12月27日数据，12月21日至2027年1月3日国际航班预订人数中日本占48.4%，较去年同期上升1.1个百分点，接近一半。中国上升1.1个百分点至4.8%，从去年的第6位上升三位至第3位。相反，越南、泰国、菲律宾等东南亚整体占比下降4.5个百分点。",
+    "按机场看，日本的强势同样明显。Nol Universe统计中，热门机场依次为福冈11.4%、大阪关西11.2%、东京成田7.7%，随后是越南芽庄5.5%、岘港4.7%。札幌4.4%、冲绳3.4%、富国岛2.7%也进入前八。业界认为，1月燃油附加费下调叠加寒假与春节假期，此前萎缩的以东南亚为主的中长途需求有望回升。",
+    "2027年上半年的预订也集中在年初。Tourbiz 12月28日对2027年1—6月出发机票有效预订的统计显示，1—2月出发占85.1%。国际航线占93.0%，国内航线占7.0%。海外城市方面，大阪以12.1%居首，东京11.4%、福冈9.6%、札幌6.5%紧随其后，前四位均为日本城市。第五位是越南芽庄5.9%，第六位岘港4.9%。前十名中还有名古屋3.9%、高松2.3%、冲绳2.3%，海外热门城市十处中有七处位于日本。按国家看，日本占前20座城市的51.4%，超过半数，其后为越南10.8%、菲律宾3.8%、泰国3.2%、台湾2.9%。Tourbiz将航程近、美食与购物、可联动京都和奈良的行程以及日元走弱减轻汇率负担列为大阪人气的原因。",
+    "降低机票负担的变量是燃油附加费。大韩航空12月16日公告的2027年1月1日至31日出票的韩国出发国际航线燃油附加费定为第17档，比12月（第25档）下调8档。单程为34,600至256,900韩元，较上月（50,800至377,800韩元）按航距区间下降25.7%至39.7%。福冈、青岛等最短航线从50,800韩元降至34,600韩元，东京、大阪等从69,500韩元降至46,600韩元，曼谷、新加坡、关岛从169,600韩元降至102,500韩元，雅加达、巴厘岛从172,200韩元降至103,800韩元，洛杉矶、伦敦、巴黎从336,400韩元降至232,900韩元，纽约、芝加哥、多伦多等从377,800韩元降至256,900韩元。按往返计算，东京、大阪减少45,800韩元，纽约减少241,800韩元。燃油附加费以出票日而非搭乘日为准，即使1月出发，12月31日前出票仍按12月费率，已出票的机票无法退还差额。作为计算基准的新加坡航油（MOPS）均价在11月16日至12月15日为每桶133.61美元，较前一周期（165.66美元）下降19.3%，档次随之下调。国内航线1月出票单程20,900韩元，较12月（24,200韩元）下降3,300韩元。大韩航空12月17日与韩亚航空合并成立，韩亚单独燃油附加费仅适用至12月16日出票。",
+    "航线网络也在扩大。真航空12月28日表示，12月24日在仁川国际机场第2航站楼举行开航仪式，开始运营仁川—越南胡志明市航线。投入189座波音737-800，每周7班（每日1班）。出境航班LJ131每日晚9时30分从仁川起飞，次日当地时间凌晨1时15分抵达胡志明市新山一国际机场；回程LJ132凌晨2时15分从胡志明市起飞，上午9时15分抵达仁川。免费托运行李15公斤。此次开航后真航空在越南的通航城市增至岘港、芽庄、富国岛、胡志明市四处。釜山出发的东南亚航线也恢复运营。真航空分别于12月23日恢复釜山—芽庄（每日晚6时55分出发）、24日恢复釜山—曼谷（每日晚7时50分出发）。三条航线均使用189座机型每日执飞，韩国出发每周21班、共3,969座。",
+    "实用信息：2027年1月1日至31日出票的国际航线燃油附加费为第17档，比12月下调8档，大韩航空韩国出发单程34,600至256,900韩元（按区间下调25.7%至39.7%）。适用以出票日为准而非搭乘日。真航空仁川—胡志明市每日1班（仁川21:30→胡志明市01:15／胡志明市02:15→仁川09:15），釜山—芽庄（18:55）、釜山—曼谷（19:50）也每日执飞。因抵达胡志明市已是深夜，建议提前确认机场交通与酒店深夜入住。机票预订与各航线座位区块请在mantomankorea.com航空标签（#flights）查看，企业·团体出差与团体机票请在MEMBERS Tour企业·团体专用馆（/corp/）咨询。日本与越南当地行程可在World Pass继续查看；票价、燃油附加费与航班时刻可能变动，出票前请确认航空公司官方公告。"
+   ]
+  },
+  "pass": {
+   "city": {
+    "ko": "서울·부산 / 일본·베트남",
+    "en": "Seoul & Busan / Japan & Vietnam",
+    "ja": "ソウル・釜山／日本・ベトナム",
+    "zh": "首尔·釜山／日本·越南"
+   },
+   "kind": "world",
+   "note": {
+    "ko": "항공권 예약과 노선별 좌석 블록은 mantomankorea.com 항공 탭(#flights), 기업·단체 출장·단체 항공은 /corp/ 기업·단체 전용관에서. 일본·베트남 현지 일정은 World Pass에서.",
+    "en": "Flight reservations and seat blocks by route are on the flights tab (#flights) at mantomankorea.com; corporate and group travel at the corporate desk, /corp/. Local itineraries in Japan and Vietnam continue on World Pass.",
+    "ja": "航空券の予約と路線別座席ブロックはmantomankorea.comの航空タブ（#flights）、企業・団体の出張・団体航空は/corp/企業・団体専用館で。日本・ベトナムの現地日程はWorld Passで。",
+    "zh": "机票预订与各航线座位区块请在mantomankorea.com航空标签（#flights），企业·团体出差与团体机票请在/corp/企业·团体专用馆。日本、越南当地行程见World Pass。"
+   }
+  }
+ },
+ {
   "id": "china-inbound-657m-kbeauty-skies",
   "cat": "korea",
   "featured": "hero",

@@ -339,6 +339,11 @@ html[lang^="zh"] .mast-title{letter-spacing:.1em;font-size:clamp(13px,1.4vw,17px
 .foot-net-a:hover{border-color:var(--gold-2);background:rgba(201,162,39,.24);color:#fff}
 .foot-copy{margin:14px 0 0;font-size:11px;color:#729188}
 
+/* 2026-12-28 — 파트너 네트워크 2카드 배치 (행복한경영대학 · 휴넷CEO 나란히 / 모바일 2행) */
+.partner-banners{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:0 0 18px}
+.partner-banners .partner-banner{margin:0;min-width:0}
+.partner-banner--hunet::before{background:linear-gradient(180deg,var(--teal-deep) 0%,var(--teal) 55%,var(--gold) 100%)}
+.partner-banner--hunet .partner-ic{background:linear-gradient(135deg,#fbf0d6,#dcefec)}
 /* 2026-12-24 — 파트너 네트워크 배너 (행복한경영대학 공식 홈페이지 ↗ · 새 탭) */
 .partner-banner{
   display:flex;align-items:center;gap:12px;margin:0 0 18px;padding:11px 16px 11px 16px;
@@ -354,8 +359,8 @@ html[lang^="zh"] .mast-title{letter-spacing:.1em;font-size:clamp(13px,1.4vw,17px
 .partner-ic{flex:0 0 36px;width:36px;height:36px;display:grid;place-items:center;border-radius:999px;
   background:linear-gradient(135deg,#dcefec,#fbf0d6);font-size:18px;line-height:1}
 .partner-tx{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;line-height:1.3}
-.partner-kicker{font-size:10.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-deep)}
-.partner-tx strong{font-family:var(--serif);font-size:15.5px;font-weight:700;color:var(--teal);letter-spacing:-.01em}
+.partner-kicker{font-size:10.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-deep);line-height:1.4;word-break:keep-all}
+.partner-tx strong{font-family:var(--serif);font-size:15.5px;font-weight:700;color:var(--teal);letter-spacing:-.01em;word-break:keep-all}
 .partner-go{flex:0 0 auto;display:inline-flex;align-items:center;gap:4px;font-size:12px;font-weight:800;
   color:#fff;background:linear-gradient(135deg,var(--teal),var(--teal-2));padding:7px 11px;border-radius:999px;white-space:nowrap}
 .partner-banner:hover .partner-go{background:linear-gradient(135deg,var(--teal-deep),var(--teal))}
@@ -539,6 +544,8 @@ html[lang^="zh"] .mast-title{letter-spacing:.1em;font-size:clamp(13px,1.4vw,17px
   .head-meta{order:1;flex:1 1 0;min-width:0;white-space:normal;flex-wrap:wrap;row-gap:1px;font-size:11px;line-height:1.35}
   .head-tools{order:2;width:100%;gap:7px;flex-wrap:wrap}
   .sheet-back{height:36px;padding:0 12px}
+  .partner-banners{grid-template-columns:minmax(0,1fr);gap:9px;margin-bottom:14px}
+  .partner-banners .partner-banner{margin-bottom:0}
   .partner-banner{padding:10px 13px 10px 14px;gap:9px;margin-bottom:14px;border-radius:5px}
   .partner-ic{flex-basis:32px;width:32px;height:32px;font-size:16px}
   .partner-tx strong{font-size:14.5px;line-height:1.3}

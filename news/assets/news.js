@@ -90,6 +90,12 @@
     partnerSub: { ko: '공식 홈페이지', en: 'Official website', ja: '公式サイト', zh: '官方网站' },
     partnerGo: { ko: '구경하기', en: 'Visit', ja: '見に行く', zh: '去看看' },
     partnerFoot: { ko: '공식 홈페이지 ↗', en: 'Official website ↗', ja: '公式サイト ↗', zh: '官方网站 ↗' },
+    /* 2026-12-28 — 파트너 네트워크 2번째 카드: 휴넷CEO 공식 홈페이지 ↗ (새 탭 · 행복한경영대학과 같은 휴넷 가족) */
+    partnerHunetKicker: { ko: 'CEO 인사이트 · 파트너 네트워크', en: 'CEO insights · Partner network', ja: 'CEOインサイト・パートナーネットワーク', zh: 'CEO 洞察 · 合作伙伴网络' },
+    partnerHunetName: { ko: '휴넷CEO', en: 'Hunet CEO', ja: 'Hunet CEO', zh: 'Hunet CEO' },
+    partnerHunetSub: { ko: '공식 홈페이지', en: 'Official', ja: '公式', zh: '官网' },
+    partnerHunetGo: { ko: '구경하기', en: 'Visit', ja: '見る', zh: '浏览' },
+    partnerHunetFoot: { ko: '공식 홈페이지 ↗', en: 'Official ↗', ja: '公式 ↗', zh: '官网 ↗' },
     footNet: { ko: '파트너 · 네트워크', en: 'Partners · Network', ja: 'パートナー・ネットワーク', zh: '合作伙伴 · 网络' },
     searchLabel: { ko: '기사 검색', en: 'Search stories', ja: '記事検索', zh: '搜索报道' },
     searchPh: { ko: '기사 검색', en: 'Search stories', ja: '記事検索', zh: '搜索报道' },

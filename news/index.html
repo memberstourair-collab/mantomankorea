@@ -24,7 +24,7 @@
 <link rel="canonical" href="https://mantomankorea.com/news/">
 <link rel="icon" type="image/png" sizes="64x64" href="assets/sl-favicon-64.png">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/sl-apple-touch-180.png">
-<link rel="stylesheet" href="assets/news.css?v=20261228a">
+<link rel="stylesheet" href="assets/news.css?v=20261228b">
 <link rel="preload" href="assets/fonts/hlt-serif-ko.woff2" as="font" type="font/woff2" crossorigin>
 </head>
 <body>
@@ -86,15 +86,25 @@
 </div>
 
 <main class="page">
-  <!-- 2026-12-24 — 파트너 네트워크 배너: 행복한경영대학 공식 홈페이지 ↗ (새 탭) -->
-  <a class="partner-banner" id="partnerBanner" href="https://www.happyceo.or.kr/" target="_blank" rel="noopener">
-    <span class="partner-ic" aria-hidden="true">🎓</span>
-    <span class="partner-tx">
-      <span class="partner-kicker" data-i18n="partnerKicker">파트너 네트워크</span>
-      <strong><span data-i18n="partnerName">행복한경영대학</span> <span data-i18n="partnerSub">공식 홈페이지</span></strong>
-    </span>
-    <span class="partner-go"><span data-i18n="partnerGo">구경하기</span> <span aria-hidden="true">↗</span></span>
-  </a>
+  <!-- 2026-12-28 — 파트너 네트워크 2카드: 행복한경영대학 · 휴넷CEO 공식 홈페이지 ↗ (새 탭 · 둘 다 휴넷 가족) -->
+  <div class="partner-banners">
+    <a class="partner-banner" id="partnerBanner" href="https://www.happyceo.or.kr/" target="_blank" rel="noopener noreferrer">
+      <span class="partner-ic" aria-hidden="true">🎓</span>
+      <span class="partner-tx">
+        <span class="partner-kicker" data-i18n="partnerKicker">파트너 네트워크</span>
+        <strong><span data-i18n="partnerName">행복한경영대학</span> <span data-i18n="partnerSub">공식 홈페이지</span></strong>
+      </span>
+      <span class="partner-go"><span data-i18n="partnerGo">구경하기</span> <span aria-hidden="true">↗</span></span>
+    </a>
+    <a class="partner-banner partner-banner--hunet" id="partnerBannerHunet" href="https://ceo.hunet.co.kr/" target="_blank" rel="noopener noreferrer">
+      <span class="partner-ic" aria-hidden="true">💼</span>
+      <span class="partner-tx">
+        <span class="partner-kicker" data-i18n="partnerHunetKicker">CEO 인사이트 · 파트너 네트워크</span>
+        <strong><span data-i18n="partnerHunetName">휴넷CEO</span> <span data-i18n="partnerHunetSub">공식 홈페이지</span></strong>
+      </span>
+      <span class="partner-go"><span data-i18n="partnerHunetGo">구경하기</span> <span aria-hidden="true">↗</span></span>
+    </a>
+  </div>
 
   <!-- 2026-12-27 — 1차 3대 허브(관광청·대사관 / 입출국·경보 / 행사 캘린더): 허브 탭이 켜지면 이 패널만 보이고 주요 기사·기사 목록은 숨는다 -->
   <section class="hub" id="hubPanel" hidden aria-live="polite"></section>
@@ -167,7 +177,8 @@
     </div>
     <div class="foot-net">
       <span class="foot-net-hd" data-i18n="footNet">파트너 · 네트워크</span>
-      <a class="foot-net-a" href="https://www.happyceo.or.kr/" target="_blank" rel="noopener"><span data-i18n="partnerName">행복한경영대학</span> <span data-i18n="partnerFoot">공식 홈페이지 ↗</span></a>
+      <a class="foot-net-a" href="https://www.happyceo.or.kr/" target="_blank" rel="noopener noreferrer"><span data-i18n="partnerName">행복한경영대학</span> <span data-i18n="partnerFoot">공식 홈페이지 ↗</span></a>
+      <a class="foot-net-a" href="https://ceo.hunet.co.kr/" target="_blank" rel="noopener noreferrer"><span data-i18n="partnerHunetName">휴넷CEO</span> <span data-i18n="partnerHunetFoot">공식 홈페이지 ↗</span></a>
     </div>
     <p class="foot-copy" data-i18n="footCopy">© 2026 SL 휴먼타임즈 · SL Human Times · SKY · LAND. Published by MEMBERS Tour. All rights reserved.</p>
   </div>
@@ -344,6 +355,6 @@
 
 <script src="assets/articles.js?v=20261228b"></script>
 <script src="assets/hubs-data.js?v=20261227c"></script>
-<script src="assets/news.js?v=20261228b"></script>
+<script src="assets/news.js?v=20261228c"></script>
 </body>
 </html>

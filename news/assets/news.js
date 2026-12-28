@@ -97,6 +97,40 @@
     partnerHunetGo: { ko: '구경하기', en: 'Visit', ja: '見る', zh: '浏览' },
     partnerHunetFoot: { ko: '공식 홈페이지 ↗', en: 'Official ↗', ja: '公式 ↗', zh: '官网 ↗' },
     footNet: { ko: '파트너 · 네트워크', en: 'Partners · Network', ja: 'パートナー・ネットワーク', zh: '合作伙伴 · 网络' },
+    /* 2026-12-29 — 유관기관 · 여행 전문지 링크 박스 (공공·협회·언론 공식 홈페이지 · 상업 제휴 아님) */
+    orgsTitle: { ko: '유관기관 · 여행 전문지', en: 'Related Organizations · Travel Press', ja: '関連機関・旅行専門紙', zh: '相关机构 · 旅游专业媒体' },
+    orgsNote: {
+      ko: '공공기관·협회·여행 전문지의 공식 홈페이지로 이동하는 정보 참고 링크입니다. 상업 제휴·후원 관계가 아닙니다.',
+      en: 'Reference links to the official websites of public bodies, associations and travel trade media. No commercial partnership or sponsorship.',
+      ja: '公共機関・協会・旅行専門紙の公式サイトへ移動する参考リンクです。商業提携・後援関係ではありません。',
+      zh: '通往公共机构、协会及旅游专业媒体官方网站的信息参考链接，非商业合作或赞助关系。'
+    },
+    orgsPublic: { ko: '공공 · 관광 협회', en: 'Public · Tourism Associations', ja: '公共・観光協会', zh: '公共 · 旅游协会' },
+    orgsPress: { ko: '대표 여행 · 항공 전문지', en: 'Travel & Aviation Trade Press', ja: '主要旅行・航空専門紙', zh: '主要旅游 · 航空专业媒体' },
+    orgGuguseokgu: { ko: '대한민국 구석구석 (한국관광공사)', en: 'VisitKorea Korea (KTO)', ja: '韓国観光公社 VisitKorea', zh: '韩国旅游发展局 VisitKorea' },
+    orgVisitkorea: { ko: 'VISITKOREA (영문)', en: 'VISITKOREA (English)', ja: 'VISITKOREA（英語）', zh: 'VISITKOREA（英文）' },
+    orgTouraz: { ko: '투어라즈 (한국관광산업포털)', en: 'Tourraz (Korea Tourism Portal)', ja: 'Tourraz（韓国観光産業ポータル）', zh: 'Tourraz（韩国旅游产业门户）' },
+    orgKata: { ko: '한국여행업협회 (KATA)', en: 'KATA (Korea Travel Agents)', ja: '韓国旅行業協会 (KATA)', zh: '韩国旅行业协会 (KATA)' },
+    orgKta: { ko: '한국관광협회중앙회 (KTA)', en: 'KTA (Korea Tourism Association)', ja: '韓国観光協会中央会 (KTA)', zh: '韩国观光协会中央会 (KTA)' },
+    orgTraveltimes: { ko: '여행신문', en: 'Travel Times', ja: '旅行新聞 (Travel Times)', zh: '旅行新闻 (Travel Times)' },
+    orgGtn: { ko: '세계여행신문', en: 'Global Travel News (GTN)', ja: '世界旅行新聞 (GTN)', zh: '世界旅行新闻 (GTN)' },
+    orgTravelinfo: { ko: '여행정보신문', en: 'Travel Info News', ja: '旅行情報新聞', zh: '旅行信息新闻' },
+    orgTraveldaily: { ko: '트래블데일리', en: 'Travel Daily', ja: 'トラベルデイリー', zh: 'Travel Daily' },
+    orgsHelp: {
+      ko: '관광통역·불편상담 1330 | 여행불편처리센터(KATA) 1588-8692',
+      en: 'Tourism interpretation & complaints 1330 | Travel Inconvenience Center (KATA) 1588-8692',
+      ja: '観光通訳・苦情相談 1330 | 旅行不便処理センター（KATA）1588-8692',
+      zh: '旅游翻译·投诉咨询 1330 | 旅行不便处理中心（KATA）1588-8692'
+    },
+    legalReg: { ko: '인터넷신문 등록', en: 'Online newspaper registration', ja: 'インターネット新聞登録', zh: '网络报纸登记' },
+    legalRegV: { ko: '등록 진행 중', en: 'Registration in progress', ja: '登録手続き中', zh: '登记进行中' },
+    legalLayout: { ko: '기사 배열 방침', en: 'Story arrangement policy', ja: '記事配置方針', zh: '报道编排方针' },
+    legalLayoutV: {
+      ko: '주요 기사 상단 우선 · 최신 기사 최신순 배열',
+      en: 'Top stories first · latest stories in reverse chronological order',
+      ja: '主要記事を上部に優先・最新記事は新しい順に配列',
+      zh: '主要报道置顶优先 · 最新报道按时间倒序排列'
+    },
     searchLabel: { ko: '기사 검색', en: 'Search stories', ja: '記事検索', zh: '搜索报道' },
     searchPh: { ko: '기사 검색', en: 'Search stories', ja: '記事検索', zh: '搜索报道' },
     submitBtn: { ko: '기사 송고', en: 'Submit a story', ja: '記事投稿', zh: '投稿' },
@@ -802,6 +836,14 @@
   }
 
   /* ------------------------------------------------------------ rendering */
+  /* 2026-12-29 — 유관기관 링크 순서: 국문은 대한민국 구석구석, EN·JA·ZH 는 VISITKOREA(영문) 를 먼저 */
+  function reorderOrgs(lang) {
+    var box = document.getElementById('footOrgsPublic');
+    if (!box) return;
+    var want = (lang === 'ko') ? 'ko' : 'intl';
+    var first = box.querySelector('[data-org-first="' + want + '"]');
+    if (first && box.firstElementChild !== first) box.insertBefore(first, box.firstElementChild);
+  }
   function setLang(lang, silent) {
     state.lang = lang;
     try { localStorage.setItem(LANG_KEY, lang); } catch (e) { /* ignore */ }
@@ -825,6 +867,7 @@
     $$('[data-i18n-ph]').forEach(function (el) { el.setAttribute('placeholder', t(el.getAttribute('data-i18n-ph'))); });
     $$('#headBack,#artBack').forEach(function (b) { b.setAttribute('aria-label', t('backAria')); });
     $$('[data-i18n-aria]').forEach(function (el) { el.setAttribute('aria-label', t(el.getAttribute('data-i18n-aria'))); });
+    reorderOrgs(lang);
     var mastName = $('#mastName'); if (mastName) mastName.textContent = BRAND[lang].name;
     var mastLogo = $('#mastLogo'); if (mastLogo) mastLogo.alt = BRAND[lang].alt;
     var footBrand = $('#footBrand'); if (footBrand) footBrand.textContent = BRAND[lang].name;

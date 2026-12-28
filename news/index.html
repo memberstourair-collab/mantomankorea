@@ -24,7 +24,7 @@
 <link rel="canonical" href="https://mantomankorea.com/news/">
 <link rel="icon" type="image/png" sizes="64x64" href="assets/sl-favicon-64.png">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/sl-apple-touch-180.png">
-<link rel="stylesheet" href="assets/news.css?v=20261228b">
+<link rel="stylesheet" href="assets/news.css?v=20261229a">
 <link rel="preload" href="assets/fonts/hlt-serif-ko.woff2" as="font" type="font/woff2" crossorigin>
 </head>
 <body>
@@ -158,12 +158,44 @@
       <p class="foot-slogan" data-i18n="tagline">SKY · ♥ · LAND — 하늘과 땅을 잇는 사람 중심의 트래블 타임즈</p>
     </div>
 
+    <!-- 2026-12-29 — 유관기관 · 여행 전문지 정보 참고 링크 (공공·협회·언론 공식 홈페이지 · 로고 미사용 · 상업 제휴 아님)
+         EN/JA/ZH 에서는 VISITKOREA(영문) 가 먼저 오도록 news.js reorderOrgs() 가 순서를 바꿉니다 -->
+    <section class="foot-orgs" id="footOrgs" aria-labelledby="footOrgsTitle">
+      <div class="foot-orgs-hd">
+        <h2 class="foot-orgs-title" id="footOrgsTitle" data-i18n="orgsTitle">유관기관 · 여행 전문지</h2>
+        <p class="foot-orgs-note" data-i18n="orgsNote">공공기관·협회·여행 전문지의 공식 홈페이지로 이동하는 정보 참고 링크입니다. 상업 제휴·후원 관계가 아닙니다.</p>
+      </div>
+      <div class="foot-orgs-grp">
+        <h3 class="foot-orgs-sub" data-i18n="orgsPublic">공공 · 관광 협회</h3>
+        <div class="foot-orgs-links" id="footOrgsPublic">
+          <a class="org-link" data-org-first="ko" href="https://korean.visitkorea.or.kr/main/main.do" target="_blank" rel="noopener noreferrer"><span data-i18n="orgGuguseokgu">대한민국 구석구석 (한국관광공사)</span><span class="org-ext" aria-hidden="true">↗</span></a>
+          <a class="org-link" data-org-first="intl" href="https://english.visitkorea.or.kr/svc/main/index.do" target="_blank" rel="noopener noreferrer"><span data-i18n="orgVisitkorea">VISITKOREA (영문)</span><span class="org-ext" aria-hidden="true">↗</span></a>
+          <a class="org-link" href="https://touraz.kr/" target="_blank" rel="noopener noreferrer"><span data-i18n="orgTouraz">투어라즈 (한국관광산업포털)</span><span class="org-ext" aria-hidden="true">↗</span></a>
+          <a class="org-link" href="https://www.kata.or.kr/v2/" target="_blank" rel="noopener noreferrer"><span data-i18n="orgKata">한국여행업협회 (KATA)</span><span class="org-ext" aria-hidden="true">↗</span></a>
+          <a class="org-link" href="https://www.ekta.kr/" target="_blank" rel="noopener noreferrer"><span data-i18n="orgKta">한국관광협회중앙회 (KTA)</span><span class="org-ext" aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="foot-orgs-grp">
+        <h3 class="foot-orgs-sub" data-i18n="orgsPress">대표 여행 · 항공 전문지</h3>
+        <div class="foot-orgs-links" id="footOrgsPress">
+          <a class="org-link" href="https://www.traveltimes.co.kr/" target="_blank" rel="noopener noreferrer"><span data-i18n="orgTraveltimes">여행신문</span><span class="org-ext" aria-hidden="true">↗</span></a>
+          <a class="org-link" href="https://www.gtn.co.kr/" target="_blank" rel="noopener noreferrer"><span data-i18n="orgGtn">세계여행신문</span><span class="org-ext" aria-hidden="true">↗</span></a>
+          <a class="org-link" href="http://www.travelinfo.co.kr/main/main.html" target="_blank" rel="noopener noreferrer"><span data-i18n="orgTravelinfo">여행정보신문</span><span class="org-ext" aria-hidden="true">↗</span></a>
+          <a class="org-link" href="https://www.traveldaily.co.kr/" target="_blank" rel="noopener noreferrer"><span data-i18n="orgTraveldaily">트래블데일리</span><span class="org-ext" aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <p class="foot-orgs-help" data-i18n="orgsHelp">관광통역·불편상담 1330 | 여행불편처리센터(KATA) 1588-8692</p>
+    </section>
+
     <dl class="foot-legal">
       <div><dt data-i18n="legalMasthead">제호</dt><dd data-i18n="legalMastheadV">SL 휴먼타임즈 — 하늘과 땅을 잇는 사람 중심의 트래블 타임즈 (SL Human Times)</dd></div>
       <div><dt data-i18n="legalPublisher">발행·운영</dt><dd data-i18n="legalPublisherV">멤버스투어 (MEMBERS Tour)</dd></div>
       <div><dt data-i18n="legalEditor">대표 · 편집</dt><dd data-i18n="legalEditorV">이승우</dd></div>
       <div><dt data-i18n="legalOffice">발행소</dt><dd data-i18n="legalOfficeV">서울특별시 중구 세종대로21길 49, 오양수산빌딩 별관 317호</dd></div>
       <div><dt data-i18n="legalContact">문의 · 제보</dt><dd data-i18n="legalContactV">070-7547-5947 · memberstour@kakao.com — 상단 ‘기사 송고(편집국)’에서도 보내실 수 있습니다</dd></div>
+      <!-- 2026-12-29 — 인터넷신문 등록 완료(2027-01-18 예정) 후: 아래 「등록 진행 중」을 실제 등록번호·등록일·발행인·편집인·청소년보호책임자 실값으로 교체합니다. 가짜 등록번호·날짜는 넣지 않습니다. -->
+      <div><dt data-i18n="legalReg">인터넷신문 등록</dt><dd id="legalRegV" data-i18n="legalRegV">등록 진행 중</dd></div>
+      <div><dt data-i18n="legalLayout">기사 배열 방침</dt><dd data-i18n="legalLayoutV">주요 기사 상단 우선 · 최신 기사 최신순 배열</dd></div>
     </dl>
 
     <p class="foot-law" data-i18n="footLaw">SL 휴먼타임즈(SL Human Times)는 멤버스투어(MEMBERS Tour)가 발행·운영하는 글로벌 여행 신문입니다. 푸른 하늘(Sky)과 골드 땅(Land)을 잇는 시선으로 취재와 제보로 만든 기사를 싣고, 창간 준비호에는 지역을 소개하는 샘플 콘텐츠와 자료사진이 함께 들어 있습니다.</p>
@@ -355,6 +387,6 @@
 
 <script src="assets/articles.js?v=20261228b"></script>
 <script src="assets/hubs-data.js?v=20261227c"></script>
-<script src="assets/news.js?v=20261228c"></script>
+<script src="assets/news.js?v=20261229a"></script>
 </body>
 </html>

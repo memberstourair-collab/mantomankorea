@@ -3,7 +3,7 @@
   MAN TO MAN Korea / MEMBERS Tour — 화이트라벨 부트스트랩 (proprietary)
   Origin: MTM-ORIGIN-20261209-CAB98972 — https://mantomankorea.com/rights.html
 
-  ■ 기업 전용(B2E) 부트스트랩 — 공용 화이트라벨 부트스트랩(2026-12-18)을 복사해 기업 샘플 링크 /corp/ 로 사용합니다 (2026-12-20 · CORP-DEMO)
+  ■ 기업 전용(B2E) 부트스트랩 — 공용 화이트라벨 부트스트랩(2026-12-18)을 복사해 체험용 기업 미리보기 링크 /corp/ 로 사용합니다 (2026-12-20 · 체험용 기업)
     1) /agencies.json 에서 이 주소(/<슬러그>/)에 맞는 여행사 설정 한 줄을 읽고
     2) 맨투맨 본체(/index.html — 상품·항공·호텔·예약·판매사 시스템)를 그대로 불러와
        브랜드(로고·회사명·연락처·판매사 코드)만 그 여행사 것으로 바꿔 그립니다.
@@ -27,7 +27,8 @@
 <link rel="icon" href="icon-192.png" sizes="192x192">
 <style>
   html,body{margin:0;height:100%}
-  body{background:#FFFCF5;color:#123230;font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+  body{background:#FFFCF5;color:#123230;font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;word-break:keep-all;overflow-wrap:break-word}
+  html[lang^="zh"] body,html[lang^="ja"] body{word-break:normal;overflow-wrap:break-word}
   #wlBoot{min-height:100vh;display:grid;place-items:center;text-align:center;padding:24px;box-sizing:border-box}
   #wlBoot .in{max-width:320px}
   #wlBoot img{width:96px;height:96px;object-fit:contain;margin:0 auto 10px;display:block}
@@ -54,7 +55,7 @@
 <script>
 (function () {
   'use strict';
-  /* 화이트라벨 슬러그: /corp/ · /corp/index.html → 'corp' (기업 전용 샘플 CORP-DEMO · 2026-12-20) */
+  /* 화이트라벨 슬러그: /corp/ · /corp/index.html → 'corp' (기업 전용 체험용 미리보기 · 2026-12-20) */
   var segs = String(location.pathname || '/').split('/').filter(Boolean);
   var slug = (segs.length && !/\.html?$/i.test(segs[0])) ? segs[0].toLowerCase() : '';
   var bootMsg = document.getElementById('wlBootMsg');

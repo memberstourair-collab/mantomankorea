@@ -3361,7 +3361,7 @@ html.mm-sheet-open #mbkFab,html.mm-sheet-open .genie-fab,html.mm-sheet-open .pt-
 <script src="mm-africa.js?v=20261210a"></script>
 <script src="mm-china.js?v=20261224d"></script>
 <!-- ✈️ 항공사별 시리즈 항공 좌석 블록 36종 — 정적 대체 데이터 (2026-12-24) · window.MM_AB36 -->
-<script src="airblock-series.js?v=20261224b"></script>
+<script src="airblock-series.js?v=20261229a"></script>
 <!-- 🛫 부산 출발 10종 (상담 후 확정가) — 정적 대체 데이터 (2026-12-24) · window.MM_PUS10 -->
 <script src="pus-products.js?v=20261224a"></script>
 <!-- 🕊️ 성지순례 테마관 12종 (상담 후 확정가) — 정적 대체 데이터 (2026-12-24) · window.MM_PG12 -->
@@ -3537,7 +3537,7 @@ html.mm-sheet-open #mbkFab,html.mm-sheet-open .genie-fab,html.mm-sheet-open .pt-
 .mdt-dep-seat{font-size:10.5px;color:var(--muted);font-weight:700}
 [dir="rtl"] .mdt-dep-rule,[dir="rtl"] .mdt-dep-row{justify-content:flex-start}
 @media print{.mdt-dep{break-inside:avoid;background:none!important}}
-/* ✈️ 지방 출발·도착 배지 + 항공 좌석 블록 (전세기 · 하드블록 · 소프트블럭) 2026-12-23 */
+/* ✈️ 지방 출발·도착 배지 + 항공 좌석 블록 (전세기 · 블록) 2026-12-23 */
 .dep-filter{margin:0 0 8px}
 .dep-filter-h{display:flex;gap:6px;flex-wrap:wrap;align-items:baseline;margin:0 0 4px}
 .dep-filter-h b{font-size:12.5px;font-weight:900;color:var(--teal-deep)}
@@ -3580,7 +3580,7 @@ html.mm-sheet-open #mbkFab,html.mm-sheet-open .genie-fab,html.mm-sheet-open .pt-
 .mdt-ab-note{margin-top:8px;font-size:10.5px;font-weight:800;border-radius:8px;padding:5px 8px;background:#EFFAF9;color:#0A6B69;border:1px solid #BFEAE6}
 .mdt-ab.ab-hard .mdt-ab-note{background:#FFF7EA;color:#8A4B00;border-color:#F3D2A6}
 .mdt-ab.ab-soft .mdt-ab-note{background:#EFFAF9;color:#0B6E55}
-/* ✈️ 항공 탭(#flights) — 실시간 항공권 ↔ 항공 좌석 블록(전세기·하드블록·소프트블럭) 탭 전환 (2026-12-23 2차) */
+/* ✈️ 항공 탭(#flights) — 실시간 항공권 ↔ 항공 좌석 블록(전세기·블록) 탭 전환 (2026-12-23 2차) */
 .fl-tabs{display:flex;gap:6px;margin:0 0 12px;background:#F2F6F5;border:1px solid var(--line);border-radius:12px;padding:3px}
 .fl-tabs button{flex:1 1 0;min-width:0;height:38px;border:0;border-radius:9px;background:none;font:inherit;font-size:12.5px;font-weight:800;color:var(--ink2);cursor:pointer;white-space:nowrap;padding:0 6px;display:inline-flex;align-items:center;justify-content:center;gap:5px}
 .fl-tabs button.on{background:#fff;color:var(--teal-deep);box-shadow:0 1px 3px rgba(10,40,38,.14)}
@@ -4253,7 +4253,7 @@ function mmSoldLabel(kind) {
 }
 
 /* ============================================================================
-   ✈️ 지방 출발·도착 + 항공 좌석 블록 (전세기 · 하드블록 · 소프트블럭) — 2026-12-23
+   ✈️ 지방 출발·도착 + 항공 좌석 블록 (전세기 · 블록) — 2026-12-23
    멤버스투어 등록기가 products.itinerary 끝 { "__mta": { dep_ports:["PUS"], arr_port:"DAD", arr_label:"다낭",
    kind:"air_block", block_type:"charter|hard|soft", airline, flt_out, flt_out_time, flt_in, flt_in_time,
    total_seats, remain_seats, tl, tl_note } } 로 저장한 값을 읽습니다.
@@ -4267,7 +4267,7 @@ var MM_AB_L_ADD = {"mMonth": {"ko": "달별", "en": "Month", "zh": "按月", "zh
 (function (t, a) { for (var k in a) t[k] = a[k]; })(MM_AB_L, MM_AB_L_ADD);
 var MM_LANG_LOC = { en: 'en-US', zh: 'zh-CN', 'zh-TW': 'zh-TW', ja: 'ja-JP', ru: 'ru-RU', es: 'es-ES', vi: 'vi-VN', th: 'th-TH', id: 'id-ID', fr: 'fr-FR', ar: 'ar-SA', hi: 'hi-IN', el: 'el-GR', he: 'he-IL' };
 function mmAbPatName(s) { s = String(s || ''); if (!s) return ''; var l = mmCurLang(); if (l === 'ko') return s; var t = (window.MM_I18N_DATA && window.MM_I18N_DATA[s]) || null; if (t && (t[l] || t.en)) return t[l] || t.en; return s; }
-/* 2026-12-28 — 「패턴 패턴 별도 문의」 중복 제거: 값이 「패턴 …」으로 시작하면 앞의 패턴 라벨을 떼고 보여 줍니다 (값 자체는 보존) */
+/* 2026-12-28 — 패턴 라벨 중복 표기 제거: 값이 「패턴 …」으로 시작하면 앞의 패턴 라벨을 떼고 보여 줍니다 (값 자체는 보존) */
 function mmAbPatStrip(s) {
   s = String(s || '').trim(); if (!s) return '';
   var labs = [mmAbL('pattern'), '패턴'];
@@ -4470,7 +4470,7 @@ function renderDepChips() {
 }
 
 /* ============================================================================
-   ✈️ 항공 탭(#flights) — 항공 좌석 블록(전세기 · 하드블록 · 소프트블럭) 섹션 (2026-12-23 2차)
+   ✈️ 항공 탭(#flights) — 항공 좌석 블록(전세기 · 블록) 섹션 (2026-12-23 2차)
    · 항공 화면(mmFlightsSheet) 상단 탭 전환: 기본 = 항공 좌석 블록 / 🔎 실시간 항공권 검색.
    · 활성 블록 = PRODUCTS 의 kind==='air_block' (loadProducts 가 is_active=true 만 불러옵니다).
    · 고객 판매가(B2C)만 표시하고, 도매·원가 열은 아예 그리지 않습니다.
@@ -4658,8 +4658,8 @@ function loadProducts() {
       });
       /* Supabase 에 없는 내장 상품은 뒤에 붙입니다 */
       SEED.concat(window.MM_MKT || []).concat(window.MM_AF || []).concat(window.MM_CN || []).concat(window.MM_IB || []).concat(window.MM_WD || []).concat(window.MM_GZ || []).concat(window.MM_GRT || []).concat(window.MM_CR || []).concat(window.MM_GF || []).concat(window.MM_PG || []).concat(window.MM_AB36 || []).concat(window.MM_PUS10 || []).concat(window.MM_PG12 || []).concat(window.MM_ED12 || []).concat(window.MM_HM9 || []).forEach(function (p) { if (!seen[p.code]) out.push(p); });
-      /* ✈️ 2026-12-24 — CK36 행이 아직 새 특가(19개 출발일)로 DB에 갱신되기 전이면 정적 폴백의 출발일·편명을 씁니다.
-         DB itinerary 에 dep.date 가 들어오면(아래 SQL 실행 후) DB 값이 우선합니다. */
+      /* ✈️ 내장 항공 좌석 블록 시리즈 폴백 — DB 행에 출발일(dep.date)이 아직 없으면
+         내장 정적 값의 출발일·편명을 씁니다. DB 값이 있으면 DB 값이 우선합니다. */
       try {
         var ab36By = {}; (window.MM_AB36 || []).forEach(function (r) { if (r && r.code) ab36By[r.code] = r; });
         out.forEach(function (p) {
@@ -13744,7 +13744,7 @@ faInit();
 </script>
 <!-- 🏢 화이트라벨 (2026-12-18) — /amen/ 등 여행사 주소·?agency=AGT-XXX 로 들어오면 로고·회사명·연락처 브랜딩 + 판매사 코드 자동 태깅 -->
 <script src="mm-whitelabel.js?v=20261228a" defer></script>
-<script src="mm-corp.js?v=20261228c" defer></script>
+<script src="mm-corp.js?v=20261229a" defer></script>
 <!-- 🧺 「내 예약」 통합 장바구니 · 지니 AI 추천 카드 (2026-12-16) -->
 <script>window.MTA_BOOK_SITE = 'mm';</script>
 <!-- 👤 회원가입·소셜 로그인 · ⭐ 상품 후기/별점 · 🤝 판매사 코드 추적 (2026-12-16) -->

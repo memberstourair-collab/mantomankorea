@@ -451,6 +451,9 @@
 
   /* ------------------------------------------------------------ CSS */
   var CSS = ''
+    /* 2026-12-29 — 기업관(/corp/) 한글 단어 단위 줄바꿈(keep-all). 중국어·일본어는 기본 줄바꿈 유지 */
+    + 'html.mm-corp-on body{word-break:keep-all;overflow-wrap:break-word}'
+    + 'html.mm-corp-on[lang^="zh"] body,html.mm-corp-on[lang^="ja"] body{word-break:normal;overflow-wrap:break-word}'
     + '.mmcorp{background:linear-gradient(180deg,var(--corp-soft,#EAF7F5) 0%,#F7FCFB 100%);border-bottom:1px solid var(--corp-line,#CFE9E6);padding:14px 0 12px}'
     + '.mmcorp .mmcorp-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px;margin-bottom:10px}'
     + '.mmcorp .mmcorp-id{display:flex;align-items:center;flex-wrap:wrap;gap:6px 8px;min-width:0}'

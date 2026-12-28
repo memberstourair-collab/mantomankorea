@@ -18,7 +18,7 @@
 */
 (function () {
   'use strict';
-  var V = '20261222a';
+  var V = '20261228a';
   if (window.MM_SRCH && window.MM_SRCH.v === V) return;
 
   var CHO = 'ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ';
@@ -152,6 +152,7 @@
         try { if (typeof window.lvhShow === 'function') window.lvhShow(); } catch (e) { }
         if (window.MM_NAV && MM_NAV.enter) MM_NAV.enter({ k: 'sec', id: 'living' });
       } },
+    { id: 'insurance', ic: '🛡️', t: '여행자보험 · 멤버스 케어', te: 'Travel insurance · Members Care', d: '해외 출국·방한·단체·기업 맞춤 상담 — 보험사·GA 파트너 입점', kw: '여행자보험 보험 insurance 멤버스케어 members care 보험사 GA', run: function () { goReveal('#insurance'); } },
     { id: 'sangjo', ic: '🕊️', t: '상조 · 라이프케어 제휴관', te: 'Sangjo · Life Care partner channel', d: '장례·후불제 상조 · 본국 송환·유해 운구 · 크루즈 전환 · 상조회사 입점', kw: '상조 장례 라이프케어 후불제 본국송환 유해운구 상조회사 sangjo funeral', run: function () {
         if (location.hash !== '#sangjo') location.hash = '#sangjo';
         else { try { if (typeof window.sjShow === 'function') window.sjShow(); } catch (e) { } }

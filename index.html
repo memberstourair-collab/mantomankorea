@@ -6708,7 +6708,7 @@ var GAI_ALIAS = [
   ['여수', 'korea', 'yeosu'], ['강릉', 'korea', 'gangwon'], ['속초', 'korea', 'gangwon'], ['강원', 'korea', 'gangwon'], ['남해', 'korea', 'namhae'],
   ['인천', 'korea', 'incheon'], ['한옥마을', 'korea', 'other'], ['경복궁', 'korea', 'seoul'], ['국내', 'korea', '']
 ];
-var GAI_STATE = { busy: false, pick: '', dateFlex: false, dateText: '', attach: [], autoMemo: '' };
+var GAI_STATE = { busy: false, pick: '', dateFlex: false, dateText: '', attach: [], autoMemo: '', hm: null };
 /* 🗺️ region_routing v2 상태 (2026-12-25) */
 var GAI_RRV = { picker: null, type: '', themes: [], typeTouched: false };
 
@@ -7156,9 +7156,13 @@ function gaiBodyText(o) {
 /* 저장용 메시지 — 첫 줄 [지역] 태그 + 세부 항목을 '항목: 값' 줄로 묶음 (기존 inquiries.message 호환) */
 function gaiBuildMessage() {
   var v = gaiFormVals();
+  var hm = GAI_STATE.hm || null;
   var reg = gaiRegionByKey(v.region);
   var tag = gaiTag(reg, v.sub, v.dest);
-  var L = [tag + ' 단체·맞춤 문의'];
+  /* 💍 2026-12-28 — 허니문 3갈래(해외·국내·방한): 첫 줄 요약 [대상 지역/국가: …] + [HM_META] (끝줄) */
+  var L = [hm
+    ? ('[허니문 · ' + hm.scope_ko + '] ' + (hm.course_name || gaiK('t.honeymoon')) + (hm.course_code ? ' (' + hm.course_code + ')' : '') + ' · [대상 지역/국가: ' + hm.region_label + ']')
+    : (tag + ' 단체·맞춤 문의')];
   /* 지역은 대권역/국가 한 줄 + 세부지역 한 줄로 나눠 적는다 — 멤버스 올인원 지역 라우팅이 「지역:」 줄을 그대로 읽습니다 */
   if (reg) L.push('지역: ' + gaiK('r.' + reg.k));
   var subK = reg && v.sub ? gaiSubKo(reg, v.sub) : '';
@@ -7166,6 +7170,13 @@ function gaiBuildMessage() {
   if (v.dest && v.dest !== subK) L.push('도시·지역: ' + v.dest);
   var rrCode = $('#gaiRegionCode') ? String($('#gaiRegionCode').value || '') : '';
   if (rrCode) L.push('지역 코드: ' + rrCode);
+  if (hm) {
+    L.push('허니문 갈래: ' + hm.scope_ko + ' (' + hm.hm_scope + ')');
+    L.push('대상 지역/국가: ' + hm.region_label + ' (' + hm.scope_ko + ' · ' + hm.region_key + ')');
+    if (hm.course_code) L.push('허니문 코스: ' + hm.course_code + ' · ' + hm.course_name);
+    L.push('라우팅 정책: ' + hm.routing_policy);
+    if (hm.k_wedding_link) L.push('연계: K-웨딩·스드메 · MEMBERS GOLD (예물·커플링)');
+  }
   L.push('요청 유형: ' + gaiK('r2.' + ((GAI_RRV && GAI_RRV.type) || 'package')));
   if (GAI_RRV && GAI_RRV.themes && GAI_RRV.themes.length) L.push('특수 테마: ' + GAI_RRV.themes.map(function (x) { return gaiK('th2.' + x); }).join(', '));
   if (v.type) L.push('행사 유형: ' + gaiK('t.' + v.type));
@@ -7184,6 +7195,13 @@ function gaiBuildMessage() {
   var attL = gaiAttachLines(); for (var al = 0; al < attL.length; al++) L.push(attL[al]);
   if (v.msg) { L.push('요청 내용:'); L.push(v.msg); }
   if (L.length <= 1 && !v.msg) return '';
+  if (hm) {
+    L.push('[HM_META] ' + JSON.stringify({
+      kind: 'honeymoon', hm_scope: hm.hm_scope, region_key: hm.region_key, region_label: hm.region_label,
+      region_nodes: hm.region_nodes, routing_policy: hm.routing_policy, k_wedding_link: hm.k_wedding_link,
+      course_code: hm.course_code || '', course_name: hm.course_name || '', lang: gaiDictLang(), at: new Date().toISOString()
+    }));
+  }
   return L.join('\n');
 }
 
@@ -8077,6 +8095,19 @@ function gaiBind() {
   });
   form.addEventListener('submit', gaiSubmit);
 }
+/* 💍 2026-12-28 — 허니문 3갈래 라우팅 프리셋: 상담 시트에 대표 region_routing v2 코드 연결 */
+function gaiApplyHmMeta(hm) {
+  if (!hm || !GAI_STATE) return;
+  GAI_STATE.hm = hm;
+  if (hm.rrv_code) {
+    try {
+      if (window.RRV2 && GAI_RRV.picker) GAI_RRV.picker.setCode(hm.rrv_code);
+    } catch (e0) { }
+    var hid = $('#gaiRegionCode'); if (hid) hid.value = hm.rrv_code;
+    gaiUpdateRemark();
+    gaiRefreshRecs();
+  }
+}
 function openGroupInquiry(preset) {
   /* 2026-12-20 — 시트가 이미 단체·맞춤 문의로 열려 있으면 다시 그리지 않는다.
      같은 탭이 두 번 들어오거나 다른 경로가 다시 불러도 쓰던 입력값·스크롤을 지우지 않습니다. */
@@ -8171,6 +8202,8 @@ function openGroupInquiry(preset) {
     gaiStatus(gaiT('preset.hint') + (preset.label ? ' · ' + preset.label : ''), 'on');
   }
   gaiRRSyncFromLegacy();
+  /* 💍 2026-12-28 — 허니문 코스/탭 상담이면 [HM_META] · 대표 region_routing v2 코드를 먼저 채운다 */
+  if (preset && preset.hmMeta) gaiApplyHmMeta(preset.hmMeta);
 }
 
 /* ---- travel talk -------------------------------------------------------- */
@@ -10945,6 +10978,47 @@ var HM_SHORT_DESC = {
   'MTA-HM-OS-EUR': '이탈리아 · 스페인 · 그리스 등 한두 도시에서 천천히 깊이 쉬는 맞춤 프라이빗 동선.'
 };
 var HM_GOLD_URL = 'https://memberstourkorea.com/jewelry/';
+/* 🗺️ 2026-12-28 — 허니문 3갈래 지역·국가 라우팅 메타 (region_routing v2 노드 코드 호환)
+   · 해외(overseas) → 발리·몰디브·유럽: 국가/권역별 전담 파트너 (sea · sasia · eu)
+   · 국내(domestic) → 제주·부산/강릉·남해/여수: 시·도별 국내 전담 (neasia/kr/*)
+   · 방한(inbound) → 서울/경주·제주·부산: 국내 인바운드팀 + K-웨딩·스드메 / MEMBERS GOLD 연계(k_wedding_link)
+   · key: 표준 영문 키(HM_META.region_key) · label: 한국어 표시명(region_label) · nodes: region_routing v2 노드 코드(region_nodes)
+   · rrv: 상담 시트의 region_routing v2 선택기 · notify_routing_v2 에 넘길 대표 region_code */
+var HM_META_DEF = {
+  'MTA-HM-OS-BALI':   { key: 'bali',             label: '발리',        nodes: ['sea/id/balidenpasar'],                     rrv: 'sea/id/balidenpasar' },
+  'MTA-HM-OS-MLE':    { key: 'maldives',         label: '몰디브',      nodes: ['sasia/mv', 'sasia/mv/maldives'],          rrv: 'sasia/mv' },
+  'MTA-HM-OS-EUR':    { key: 'europe',           label: '유럽',        nodes: ['eu'],                                     rrv: 'eu' },
+  'MTA-HM-KR-JEJU':   { key: 'jeju',             label: '제주',        nodes: ['neasia/kr/jeju'],                         rrv: 'neasia/kr/jeju' },
+  'MTA-HM-KR-OCEAN':  { key: 'busan_gangneung',  label: '부산 · 강릉', nodes: ['neasia/kr/busan', 'neasia/kr/gangneung'], rrv: 'neasia/kr/busan' },
+  'MTA-HM-KR-NAMHAE': { key: 'namhae_yeosu',     label: '남해 · 여수', nodes: ['neasia/kr/namhae', 'neasia/kr/yeosu'],    rrv: 'neasia/kr/namhae' },
+  'MTA-HM-IN-HANOK':  { key: 'seoul_gyeongju',   label: '서울 · 경주', nodes: ['neasia/kr/seoul', 'neasia/kr/gyeongju'],  rrv: 'neasia/kr/seoul' },
+  'MTA-HM-IN-JEJU':   { key: 'jeju',             label: '제주',        nodes: ['neasia/kr/jeju'],                         rrv: 'neasia/kr/jeju' },
+  'MTA-HM-IN-BUSAN':  { key: 'busan',            label: '부산',        nodes: ['neasia/kr/busan'],                        rrv: 'neasia/kr/busan' }
+};
+/* 갈래(탭)만 골라 상담 — 코스 미정 시 권역/전국 단위 */
+var HM_TRACK_META = {
+  overseas: { key: 'other', label: '해외 (국가 미정)', nodes: ['other'],     rrv: '' },
+  domestic: { key: 'all',   label: '국내 (지역 미정)', nodes: ['neasia/kr'], rrv: '' },
+  inbound:  { key: 'all',   label: '방한 (지역 미정)', nodes: ['neasia/kr'], rrv: '' }
+};
+var HM_KWEDDING_LINK = { k_wedding: true, sdme: true, members_gold: true,
+  members_gold_url: 'https://memberstourkorea.com/jewelry/', living_url: 'https://mantomankorea.com/#living' };
+var HM_ROUTING_POLICY = 'hq_plus_verified_partner';
+function hmScopeKo(scope) { return scope === 'domestic' ? '국내' : (scope === 'inbound' ? '방한' : '해외'); }
+function hmMetaFor(code, trackKey) {
+  var track = trackKey || (code ? hmTrackOf(code) : 'overseas');
+  if (track !== 'overseas' && track !== 'domestic' && track !== 'inbound') track = 'overseas';
+  var def = (code && HM_META_DEF[code]) ? HM_META_DEF[code] : (HM_TRACK_META[track] || HM_TRACK_META.overseas);
+  var p = code ? hmFind(code) : null;
+  return {
+    hm_scope: track, scope_ko: hmScopeKo(track),
+    region_key: def.key, region_label: def.label, region_nodes: (def.nodes || []).slice(),
+    routing_policy: HM_ROUTING_POLICY,
+    k_wedding_link: (track === 'inbound') ? HM_KWEDDING_LINK : null,
+    course_code: (p && p.code) ? p.code : (code || ''), course_name: p ? p.ko : '허니문 맞춤 상담',
+    rrv_code: def.rrv || ''
+  };
+}
 function hmOn() { return document.documentElement.classList.contains('hm-on'); }
 function hmApplyI18n() { try { if (window.MM_I18N && MM_I18N.apply) MM_I18N.apply(); } catch (e) { } }
 function hmTrackOf(code) {
@@ -11085,12 +11159,12 @@ function hmConsult(code) {
   var tr = p.track || hmTrackOf(p.code), trk = hmTrack(tr);
   var trLab = mmDict(trk.label), titleKo = HM_SHORT_TITLE[p.code] || p.ko;
   try {
-    openGroupInquiry({ etype: 'honeymoon', honey: trLab, honeyKey: trk.k, product: mmDict(titleKo), code: p.code, label: trLab + ' · ' + mmDict(titleKo) });
+    openGroupInquiry({ etype: 'honeymoon', honey: trLab, honeyKey: trk.k, product: mmDict(titleKo), code: p.code, label: trLab + ' · ' + mmDict(titleKo), hmMeta: hmMetaFor(p.code, tr) });
   } catch (e) { }
 }
 function hmConsultTrack(k) {
   var trk = hmTrack(k), trLab = mmDict(trk.label);
-  try { openGroupInquiry({ etype: 'honeymoon', honey: trLab, honeyKey: trk.k, product: mmDict('허니문 맞춤 상담'), code: '', label: trLab }); } catch (e) { }
+  try { openGroupInquiry({ etype: 'honeymoon', honey: trLab, honeyKey: trk.k, product: mmDict('허니문 맞춤 상담'), code: '', label: trLab, hmMeta: hmMetaFor('', trk.k) }); } catch (e) { }
 }
 function hmRelang() { if (hmOn()) { hmRender(); hmApplyI18n(); } }
 function hmBoot() {

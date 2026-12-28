@@ -5233,7 +5233,7 @@ function pName(p) {
   if (!p) return '';
   var l = String(lang || 'ko');
   var nm = p[l] ? p[l] : (l !== 'ko' && p.en ? p.en : (p.ko || p.en || ''));
-  /* 2026-12-29 — 마감 상품 제목 끝의 「[마감]」/「[Sold out]」 중복 표기 제거 (마감 상태는 배지·CTA 로 일관 표시) */
+  /* 2026-12-29 — 마감 상품 제목 끝의 대괄호 마감 표기(마감 · Sold out) 중복 제거 (마감 상태는 배지·CTA 로 일관 표시) */
   if (mmIsSoldOut(p)) nm = String(nm).replace(/\s*\[(?:마감|Sold\s*out|売り切れ|満席|已满员|已滿員)\]\s*$/i, '');
   return nm;
 }

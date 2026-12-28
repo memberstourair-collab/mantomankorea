@@ -2281,6 +2281,11 @@ html[dir="rtl"] .ins-tcard,html[dir="rtl"] .ins-ccard b,html[dir="rtl"] .ins-ban
 html[lang^="zh"] .ins-tcard h3,html[lang^="zh"] .ins-tcard p,html[lang^="zh"] .ins-ccard b,html[lang^="zh"] .ins-ccard p,
 html[lang^="zh"] .ins-banner h2,html[lang^="zh"] .ins-banner p{word-break:normal}
 html[lang^="ja"] .ins-tcard h3,html[lang^="ja"] .ins-tcard p,html[lang^="ja"] .ins-ccard b,html[lang^="ja"] .ins-ccard p{word-break:normal}
+/* 일본어·중국어는 띄어쓰기가 없어 keep-all 이면 한 문장이 통째로 넘친다 — 절차 카드·안내문은 단어 중간 줄바꿈 허용 */
+.ins-page .lvh-step{min-width:0}
+.ins-page .lvh-step b,.ins-page .lvh-step p,.ins-page .ins-sec-hd p,.ins-page .ins-stnote{overflow-wrap:anywhere}
+html[lang^="ja"] .ins-page .lvh-step b,html[lang^="ja"] .ins-page .lvh-step p,html[lang^="ja"] .ins-page .ins-sec-hd p,html[lang^="ja"] .ins-page .ins-stnote,
+html[lang^="zh"] .ins-page .lvh-step b,html[lang^="zh"] .ins-page .lvh-step p,html[lang^="zh"] .ins-page .ins-sec-hd p,html[lang^="zh"] .ins-page .ins-stnote{word-break:normal}
 </style>
 </head>
 <body>

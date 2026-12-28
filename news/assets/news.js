@@ -112,6 +112,7 @@
     orgTouraz: { ko: '투어라즈 (한국관광산업포털)', en: 'Tourraz (Korea Tourism Portal)', ja: 'Tourraz（韓国観光産業ポータル）', zh: 'Tourraz（韩国旅游产业门户）' },
     orgKata: { ko: '한국여행업협회 (KATA)', en: 'KATA (Korea Travel Agents)', ja: '韓国旅行業協会 (KATA)', zh: '韩国旅行业协会 (KATA)' },
     orgKta: { ko: '한국관광협회중앙회 (KTA)', en: 'KTA (Korea Tourism Association)', ja: '韓国観光協会中央会 (KTA)', zh: '韩国观光协会中央会 (KTA)' },
+    orgBizinfo: { ko: '기업마당 (지원사업 포털)', en: 'Bizinfo (SME Support)', ja: 'Bizinfo（中小企業支援事業）', zh: 'Bizinfo（中小企业扶持）' },
     orgTraveltimes: { ko: '여행신문', en: 'Travel Times', ja: '旅行新聞 (Travel Times)', zh: '旅行新闻 (Travel Times)' },
     orgGtn: { ko: '세계여행신문', en: 'Global Travel News (GTN)', ja: '世界旅行新聞 (GTN)', zh: '世界旅行新闻 (GTN)' },
     orgTravelinfo: { ko: '여행정보신문', en: 'Travel Info News', ja: '旅行情報新聞', zh: '旅行信息新闻' },
@@ -235,10 +236,10 @@
     hubKicker3: { ko: 'SL 휴먼타임즈 허브 · 3', en: 'SL Human Times Hub · 3', ja: 'SL ヒューマンタイムズ ハブ・3', zh: 'SL 人类时报 中心·3' },
     hubAgTitle: { ko: '각국 관광청·대사관·지자체 허브', en: 'Tourism boards, embassies & local government hub', ja: '各国観光局・大使館・自治体ハブ', zh: '各国旅游局·大使馆·地方政府中心' },
     hubAgSub: {
-      ko: '각국 관광청과 지자체·공공 관광기관의 공식 창구를 한곳에 모았습니다. 대륙·국가 칩과 유형 배지로 골라 보고, 공식 사이트에서 보도자료·팸투어·지원사업 정보를 확인한 뒤 맨투맨으로 팸투어·단체 상품 상담까지 이어 가세요.',
-      en: 'Official channels of national tourism boards, cities and public tourism bodies in one place. Filter by region and type badge, check press, fam tour and support information on each official site, then continue to a MAN TO MAN fam tour or group inquiry.',
-      ja: '各国の観光局・自治体・公共観光機関の公式窓口を一か所に集めました。大陸・国のチップと種類バッジで絞り込み、公式サイトで報道資料・ファムツアー・支援事業の情報を確認したあと、マントゥマン（MAN TO MAN）でファムツアー・団体商品の相談へ進んでください。',
-      zh: '汇集各国旅游局、地方政府与公共旅游机构的官方窗口。可用大洲·国家标签与类型徽章筛选，在官方网站查看新闻资料、考察团、支援项目信息后，再到 MAN TO MAN 进行考察团·团体产品咨询。'
+      ko: '각국 관광청과 지자체·공공 관광기관의 공식 창구를 한곳에 모았습니다. 대륙·국가 칩과 유형 배지로 골라 보고, 공식 사이트에서 보도자료·팸투어·지원사업 정보를 확인하세요.',
+      en: 'Official channels of national tourism boards, cities and public tourism bodies in one place. Filter by region and type badge, and check press, fam tour and support information on each official site.',
+      ja: '各国の観光局・自治体・公共観光機関の公式窓口を一か所に集めました。大陸・国のチップと種類バッジで絞り込み、公式サイトで報道資料・ファムツアー・支援事業の情報を確認できます。',
+      zh: '汇集各国旅游局、地方政府与公共旅游机构的官方窗口。可用大洲·国家标签与类型徽章筛选，并在官方网站查看新闻资料、考察团、支援项目信息。'
     },
     hubFilterRegion: { ko: '대륙·국가', en: 'Region', ja: '大陸・国', zh: '大洲·国家' },
     hubFilterType: { ko: '유형', en: 'Type', ja: '種類', zh: '类型' },
@@ -256,7 +257,6 @@
     hubOfficial: { ko: '공식 기관', en: 'Official', ja: '公式機関', zh: '官方机构' },
     hubOpenOfficial: { ko: '공식 사이트', en: 'Official site', ja: '公式サイト', zh: '官方网站' },
     hubNewWin: { ko: '새 창으로 공식 기관 사이트가 열립니다', en: 'Opens the official site in a new window', ja: '公式サイトが新しいウィンドウで開きます', zh: '将在新窗口打开官方机构网站' },
-    hubAskAgency: { ko: '팸투어·단체 상담', en: 'Fam tour · group inquiry', ja: 'ファムツアー・団体相談', zh: '考察团·团体咨询' },
     hubNoteOfficialTitle: { ko: '공식 기관 링크 안내', en: 'About official links', ja: '公式機関リンクについて', zh: '关于官方机构链接' },
     hubNoteOfficialBody: {
       ko: '공식 기관 링크는 각 기관의 공식 홈페이지로 새 창에서 열립니다. 맨투맨코리아와 상업적 제휴 관계가 없는 공식 정보 확인용 링크이며, 예약·결제를 유도하지 않습니다.',
@@ -264,14 +264,6 @@
       ja: '公式機関のリンクは各機関の公式サイトとして新しいウィンドウで開きます。マントゥマンコリアとの商業提携関係はない公式情報確認用のリンクで、予約・決済へ誘導するものではありません。',
       zh: '官方机构链接将在新窗口打开各机构的官方网站。这些链接与 MAN TO MAN Korea 没有商业合作关系，仅用于核对官方信息，不会引导您前往预订或支付。'
     },
-    hubAgCtaTitle: { ko: '팸투어·단체 상품이 필요하신가요?', en: 'Need a fam tour or group programme?', ja: 'ファムツアー・団体商品をお探しですか？', zh: '需要考察团或团体产品吗？' },
-    hubAgCtaDesc: {
-      ko: '기관·지자체 소식과 함께 팸투어 답사, 단체·기업 맞춤 일정까지 맨투맨·멤버스투어가 함께 준비합니다. 조건을 남겨 주시면 담당자가 견적을 드립니다.',
-      en: 'Alongside agency news, MAN TO MAN and MEMBERS Tour prepare fam tour visits and custom group and corporate itineraries. Leave your conditions and our team will send a quote.',
-      ja: '機関・自治体のニュースとあわせて、ファムツアー視察や団体・企業向けのカスタム日程までマントゥマン・メンバースツアーが一緒に準備します。条件をお書きいただければ担当者が見積りをご案内します。',
-      zh: '除了机构、地方政府消息，MAN TO MAN 与 MEMBERS Tour 还为您安排考察团踩线、团体与企业定制行程。留下条件，负责人将为您报价。'
-    },
-    hubAgCtaBtn: { ko: '맨투맨 팸투어·단체 상품 상담', en: 'MAN TO MAN fam tour · group inquiry', ja: 'マントゥマン ファムツアー・団体相談', zh: 'MAN TO MAN 考察团·团体咨询' },
     hubEmpty: { ko: '조건에 맞는 기관이 없습니다.', en: 'No organisations match this filter.', ja: '条件に合う機関がありません。', zh: '没有符合条件的机构。' },
 
     hubEnTitle: { ko: '입출국·여행 경보 체크판', en: 'Entry & travel alert checklist', ja: '入出国・渡航警報チェックボード', zh: '出入境·旅行警报核对板' },
@@ -387,12 +379,6 @@
     inqDoneTitle: { ko: '문의가 접수되었습니다', en: 'Your inquiry has been received', ja: 'お問い合わせを受け付けました', zh: '咨询已提交' },
     inqDoneBody: { ko: '담당자가 영업시간 30분 안에 연락드립니다. 급한 문의는 070-7547-5947로 전화해 주세요.', en: 'Our team will contact you within 30 minutes during business hours. For urgent matters call 070-7547-5947.', ja: '営業時間内に30分以内に担当者よりご連絡します。お急ぎの場合は070-7547-5947までお電話ください。', zh: '负责人将在营业时间30分钟内与您联系。紧急咨询请致电 070-7547-5947。' },
     inqDoneMail: { ko: '메일로도 보내기', en: 'Send by email too', ja: 'メールでも送る', zh: '也可发送邮件' },
-    inqTplAgency: {
-      ko: '{name} 관련 팸투어·단체 상품 견적을 문의드립니다.\n인원: \n출발일: \n기간: \n요청 사항: ',
-      en: 'I would like a quote for a fam tour or group programme connected with {name}.\nParticipants: \nDeparture date: \nDuration: \nDetails: ',
-      ja: '{name}に関連するファムツアー・団体商品の見積りを希望します。\n人数: \n出発日: \n期間: \nご要望: ',
-      zh: '想咨询与{name}相关的考察团·团体产品报价。\n人数：\n出发日期：\n期间：\n具体要求：'
-    },
     inqTplEntry: {
       ko: '{name} ({country}) 관련 비자·입국 상담을 문의드립니다.\n여행 목적: \n출발일: \n체류 기간: \n요청 사항: ',
       en: 'I would like advice on visas and entry for {name} ({country}).\nPurpose of travel: \nDeparture date: \nLength of stay: \nDetails: ',
@@ -404,12 +390,6 @@
       en: 'I would like a group or business trip quote for {title} ({period}).\nParticipants: \nSchedule: \nTrip type: \nDetails: ',
       ja: '{title}（{period}）の団体・出張の見積りを希望します。\n人数: \n日程: \n出張・団体の種類: \nご要望: ',
       zh: '想咨询{title}（{period}）的团体·出差报价。\n人数：\n日程：\n出差·团体类型：\n具体要求：'
-    },
-    inqTplAgencyAll: {
-      ko: '맨투맨 팸투어·단체 상품 상담을 신청합니다.\n인원: \n희망 지역: \n출발일: \n요청 사항: ',
-      en: 'I would like a MAN TO MAN fam tour or group programme inquiry.\nParticipants: \nDestination: \nDeparture date: \nDetails: ',
-      ja: 'マントゥマンのファムツアー・団体商品の相談を希望します。\n人数: \n希望地域: \n出発日: \nご要望: ',
-      zh: '想咨询 MAN TO MAN 考察团·团体产品。\n人数：\n希望地区：\n出发日期：\n具体要求：'
     },
     inqTplEntryAll: {
       ko: '비자 대행·맞춤 상담을 신청합니다.\n국가: \n비자 종류: \n출발일: \n요청 사항: ',
@@ -1163,8 +1143,7 @@
       '<span class="hcard-badges">' + (a.types || []).map(typeBadge).join('') + '</span></div>' +
       '<h3 class="hcard-name">' + esc(loc(a.name)) + '</h3>' +
       '<p class="hcard-desc">' + esc(loc(a.desc)) + '</p>' +
-      '<div class="hcard-actions">' + officialLink(a.url, t('hubOpenOfficial')) +
-      '<button type="button" class="hcard-ask" data-ask="agency" data-id="' + esc(a.id) + '">' + esc(t('hubAskAgency')) + '</button></div>' +
+      '<div class="hcard-actions">' + officialLink(a.url, t('hubOpenOfficial')) + '</div>' +
       '<p class="hcard-warn">' + esc(t('hubNewWin')) + '</p>' +
       '</article>';
   }
@@ -1184,9 +1163,7 @@
       hubChips('hubFilterType', 'type', types, HUB_F.type) +
       '<p class="hub-count">' + esc(t('hubAgCount', { n: out.length })) + '</p>' +
       (out.length ? '<div class="hub-grid">' + out.map(agencyCard).join('') + '</div>' : '<p class="empty">' + esc(t('hubEmpty')) + '</p>') +
-      '<div class="hub-note"><b>' + esc(t('hubNoteOfficialTitle')) + '</b> ' + esc(t('hubNoteOfficialBody')) + '</div>' +
-      '<div class="hub-cta"><div class="hub-cta-tx"><strong>' + esc(t('hubAgCtaTitle')) + '</strong><p>' + esc(t('hubAgCtaDesc')) + '</p></div>' +
-      '<button type="button" class="btn-gold" data-ask="agencyAll">' + esc(t('hubAgCtaBtn')) + '</button></div>';
+      '<div class="hub-note"><b>' + esc(t('hubNoteOfficialTitle')) + '</b> ' + esc(t('hubNoteOfficialBody')) + '</div>';
   }
 
   /* ---------------------------------------------------------- 2) 입출국·여행 경보 체크판 */
@@ -1431,18 +1408,6 @@
     return null;
   }
   function inquiryContext(kind, id) {
-    if (kind === 'agency') {
-      var a = byId(HUBS.agencies, id); if (!a) return null;
-      return {
-        tagKo: a.country.ko, regionKo: REG_KO[a.region] || '', subKo: a.country.ko, typeKo: '팸투어·단체 상품 상담', periodKo: '',
-        srcKo: '관광청·대사관 허브 · ' + a.name.ko,
-        ctxLabel: loc(a.name) + ' · ' + loc(a.country),
-        prefill: t('inqTplAgency', { name: loc(a.name) })
-      };
-    }
-    if (kind === 'agencyAll') {
-      return { tagKo: 'SL 휴먼타임즈', regionKo: '', subKo: '', typeKo: '팸투어·단체 상품 상담', periodKo: '', srcKo: '관광청·대사관 허브 · 전체 상담', ctxLabel: t('hubAgCtaBtn'), prefill: t('inqTplAgencyAll') };
-    }
     if (kind === 'entry') {
       var c = byId(HUBS.entry.countries, id); if (!c) return null;
       return {

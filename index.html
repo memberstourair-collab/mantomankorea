@@ -2184,6 +2184,17 @@ html.kc-on #appBarHost{display:none!important}
 @media (max-width:480px){.kc-cta-btn{width:100%}}
 html[dir="rtl"] .kc-card h3,html[dir="rtl"] .kc-desc,html[dir="rtl"] .kc-band > div{text-align:right}
 </style>
+<style id="mm-gov-20261228">
+/* ==========================================================================
+   🏛️ 관공서·의전 전용창구 (/gov/) — 2026-12-28
+   · 「채널」 줄 칩 .th-gov (네이비 · 딥 틸 × 골드) — 테마관 3개는 그대로 유지
+   · 국내·방한 의전 · 해외·출국 의전 · 공무국외출장·정책연수 · 수의계약·서류 요청
+   ========================================================================== */
+.theme-hall .th-gov{border-color:#D6C39A;background:linear-gradient(100deg,#F7F1E2 0%,#fff 58%,#EAF3F1 100%)}
+.theme-hall .th-gov .th-ic{background:linear-gradient(135deg,#0B2A3C,#004D45);color:#F3E7C9;box-shadow:inset 0 0 0 1px rgba(201,162,75,.55)}
+.theme-hall .th-gov .th-tx b{color:#0B2A3C}
+.theme-hall .th-gov:hover{border-color:#C9A24B}
+</style>
 </head>
 <body>
 <!-- 정식 오픈 전 관계자 전용 입장 잠금 (2026-12-15) · lock-gate.js -->
@@ -2319,6 +2330,11 @@ html[dir="rtl"] .kc-card h3,html[dir="rtl"] .kc-desc,html[dir="rtl"] .kc-band > 
             <a class="th-chip th-kc" href="#kculture" aria-label="🎭 K-컬처 — 패션 · 문화 · 한복">
               <span class="th-ic" aria-hidden="true">🎭</span>
               <span class="th-tx"><b>K-컬처</b></span>
+            </a>
+            <!-- 🏛️ 관공서·의전 — 정부·지자체·대사관 의전 · 공무국외출장 전용창구 (/gov/ · 2026-12-28) -->
+            <a class="th-chip th-gov" href="/gov/" aria-label="🏛️ 관공서·의전 — 국내·방한 · 해외·출국 의전 전용창구">
+              <span class="th-ic" aria-hidden="true">🏛️</span>
+              <span class="th-tx"><b>관공서·의전</b></span>
             </a>
           </div>
         </section>
@@ -2763,6 +2779,7 @@ html[dir="rtl"] .pay-opt,html[dir="rtl"] .ag-ck{text-align:right}
     <div class="foot-links">
       <a href="#" data-act="inquiry">문의하기</a>
       <a href="#" data-act="mybookings">내 예약</a>
+      <a href="/gov/">관공서·의전 전용창구</a>
       <a href="https://memberstourkorea.com/#partner" target="_blank" rel="noopener">파트너·판매사 등록 (멤버스투어) ↗</a>
       <a href="#about">브랜드 스토리</a>
       <a href="/map.html">여행 지도 · 동선</a>
@@ -2824,6 +2841,7 @@ html[dir="rtl"] .pay-opt,html[dir="rtl"] .ag-ck{text-align:right}
     <div class="mmmn-g">
     <h4>비즈니스</h4>
     <a class="mmmn-i" href="/corp/" data-mmmn-go="/corp/"><span class="ic">🏢</span><span class="tx"><b>기업 전용관 (B2E)</b><small>출장 항공·호텔 · 기업 실시간 통역 · 비즈니스 골프 · 월말 정산</small></span><span class="go">›</span></a>
+    <a class="mmmn-i" href="/gov/" data-mmmn-go="/gov/"><span class="ic">🏛️</span><span class="tx"><b>관공서·의전 전용창구</b><small>방한 VIP 의전 · 공무국외출장·정책연수 · 수의계약·서류</small></span><span class="go">›</span></a>
     <a class="mmmn-i" href="https://memberstourkorea.com/#partner" target="_blank" rel="noopener" data-mmmn-go="https://memberstourkorea.com/#partner"><span class="ic">🤝</span><span class="tx"><b>파트너·판매사 등록</b><small>나두 여행사다 · 내 로고로 여행사 열기 — 멤버스투어로 이동</small></span><span class="go">↗</span></a>
     <a class="mmmn-i" href="https://memberstourkorea.com" target="_blank" rel="noopener" data-mmmn-go="https://memberstourkorea.com"><span class="ic">🏢</span><span class="tx"><b>멤버스투어 B2B</b><small>memberstourkorea.com</small></span><span class="go">↗</span></a>
     </div>
@@ -12637,7 +12655,7 @@ faInit();
   });
 })();
 </script>
-<script src="mm-i18n-data.js?v=20261228b"></script>
+<script src="mm-i18n-data.js?v=20261228c"></script>
 <script src="mm-pass-i18n.js?v=20261216a"></script>
 <script src="brand-i18n.js?v=20261224a"></script>
 <script src="mm-i18n.js?v=20261218b" defer></script>
@@ -13317,7 +13335,7 @@ faInit();
 </script>
 <!-- 🏢 화이트라벨 (2026-12-18) — /amen/ 등 여행사 주소·?agency=AGT-XXX 로 들어오면 로고·회사명·연락처 브랜딩 + 판매사 코드 자동 태깅 -->
 <script src="mm-whitelabel.js?v=20261228a" defer></script>
-<script src="mm-corp.js?v=20261228b" defer></script>
+<script src="mm-corp.js?v=20261228c" defer></script>
 <!-- 🧺 「내 예약」 통합 장바구니 · 지니 AI 추천 카드 (2026-12-16) -->
 <script>window.MTA_BOOK_SITE = 'mm';</script>
 <!-- 👤 회원가입·소셜 로그인 · ⭐ 상품 후기/별점 · 🤝 판매사 코드 추적 (2026-12-16) -->

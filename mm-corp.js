@@ -674,12 +674,16 @@
     + '.mm-corp-exit-btn .arr{font-size:15px;line-height:1;font-weight:800}'
     + '.mm-exit-hint{min-width:0;flex:1 1 auto;font-size:11.5px;font-weight:800;color:#0B6B67;letter-spacing:-.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.3}'
     + '.mm-exit-hint em{font-style:normal;color:#0D9488}'
+    + '.mm-corp-gov-btn{flex:0 1 auto;min-width:0;max-width:100%;overflow:hidden;margin-left:auto;display:inline-flex;align-items:center;justify-content:center;gap:5px;min-height:36px;padding:0 12px;border-radius:999px;border:1.5px solid #C9A24B;background:linear-gradient(135deg,#0B2A3C,#004D45);color:#F3E7C9;font:800 12.5px/1 inherit;font-family:inherit;letter-spacing:-.01em;white-space:nowrap;text-decoration:none;box-shadow:0 8px 16px -12px rgba(11,42,60,.8);-webkit-tap-highlight-color:transparent}'
+    + '.mm-corp-gov-btn span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}'
+    + '.mm-corp-gov-btn:hover,.mm-corp-gov-btn:focus-visible{border-color:#E3C680;filter:brightness(1.12)}'
+    + '.mm-corp-gov-btn:active{transform:scale(.97)}'
     + 'html.mm-corp-on .topbar{top:var(--mm-exit-h,48px)}'
     + 'html.mm-corp-on #products,html.mm-corp-on #channels,html.mm-corp-on #hotels,html.mm-corp-on .mm-extra,html.mm-corp-on #brand,html.mm-corp-on #about,html.mm-corp-on #bohun{scroll-margin-top:calc(72px + var(--mm-exit-h,48px))}'
     + '.mm-sheet-nav .mm-corp-exit-btn{min-height:40px;padding:0 14px;font-size:13px;margin-left:8px}'
     + '.cs-kick.cs-demo{margin-left:5px;color:#8A6414;background:#FBF0D2;border-color:#F0E0B4}'
     + '@media (max-width:420px){.mm-sheet-nav .mm-corp-exit-btn{padding:0 12px;font-size:12.5px;margin-left:6px}.mm-sheet-nav .mm-corp-exit-btn .arr{font-size:14px}}'
-    + '@media (max-width:360px){#mmCorpExitBar .mm-exit-in{gap:6px}.mm-corp-exit-btn{padding:0 11px;font-size:12px}.mm-exit-hint{font-size:10.5px}html.mm-corp-on .mm-sheet-nav .mm-corp-exit-btn{padding:0 9px;font-size:11.5px;margin-left:4px}html.mm-corp-on .mm-sheet-nav .mm-back-btn{padding:0 10px;font-size:12px}}';
+    + '@media (max-width:360px){#mmCorpExitBar .mm-exit-in{gap:6px}.mm-corp-exit-btn{padding:0 11px;font-size:12px}.mm-corp-gov-btn{padding:0 9px;font-size:11.5px}.mm-exit-hint{font-size:10.5px}html.mm-corp-on .mm-sheet-nav .mm-corp-exit-btn{padding:0 9px;font-size:11.5px;margin-left:4px}html.mm-corp-on .mm-sheet-nav .mm-back-btn{padding:0 10px;font-size:12px}}';
 
 
   /* 🏛️ MICE · 기업행사 — 4축 탭 · 30초 RFP · 포트폴리오 (2026-12-24) */
@@ -831,6 +835,8 @@
     + '.corp-sheet.cx .cx-proof li+li{border-left:1px solid var(--cx-sky-line)}'
     + '.corp-sheet.cx .cx-proof li b{font-size:13px;font-weight:800;color:var(--cx-sky);font-variant-numeric:tabular-nums}'
     + '.corp-sheet.cx .cx-hero-cta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0}'
+    + '.corp-sheet.cx .cx-cta.cx-cta-gov{background:linear-gradient(135deg,#0B2A3C,#004D45);color:#F3E7C9;border:1px solid rgba(201,162,75,.65);text-decoration:none;box-shadow:0 12px 22px -14px rgba(11,42,60,.8)}'
+    + '.corp-sheet.cx .cx-cta.cx-cta-gov:hover{filter:brightness(1.12)}'
     + '.corp-sheet.cx .cx-cta{min-height:46px;padding:0 20px;border-radius:12px;border:0;background:linear-gradient(135deg,#1E5AA8,#154785);color:#fff;font:inherit;font-family:inherit;font-size:14px;font-weight:800;letter-spacing:-.01em;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:6px;box-shadow:0 12px 22px -14px rgba(30,90,168,.75)}'
     + '.corp-sheet.cx .cx-cta:hover,.corp-sheet.cx .cx-cta:focus-visible{background:linear-gradient(135deg,#2468BE,#1A55A0);outline:none}'
     + '.corp-sheet.cx .cx-cta.ghost{background:#fff;border:1.5px solid var(--cx-sky);color:var(--cx-sky);box-shadow:none}'
@@ -1173,6 +1179,7 @@
     bar.innerHTML = '<div class="mm-exit-in">' +
       '<a class="mm-corp-exit-btn" id="mmCorpHomeBtn" href="/" aria-label="' + esc(tl('맨투맨코리아 홈으로 나가기')) + '">' + EXIT_HTML + '</a>' +
       '<span class="mm-exit-hint" id="mmCorpExitHint"></span>' +
+      '<a class="mm-corp-gov-btn" href="/gov/" aria-label="' + esc(tl('관공서·의전 전용창구')) + '">🏛️ <span>' + esc(tl('관공서·의전')) + '</span></a>' +
       '</div>';
     document.body.insertBefore(bar, document.body.firstChild);
     updateExitHint();
@@ -1348,6 +1355,7 @@
             '<div class="cx-hero-cta">' +
               '<button type="button" class="cx-cta" data-corp-act="quote">📋 ' + esc(tl('출장 견적 요청')) + '</button>' +
               '<button type="button" class="cx-cta ghost" data-corp-act="mice">🏛️ ' + esc(tl('MICE 30초 RFP')) + '</button>' +
+              '<a class="cx-cta cx-cta-gov" href="/gov/">🏛️ ' + esc(tl('관공서·의전 전용창구')) + ' <span aria-hidden="true">→</span></a>' +
             '</div>' +
           '</div>' +
           '<aside class="cx-quick" aria-labelledby="cxQuickH">' +
@@ -1523,6 +1531,7 @@
             '<a href="/terms.html">' + esc(tl('이용약관')) + '</a>' +
             '<a href="/privacy.html">' + esc(tl('개인정보처리방침')) + '</a>' +
             '<a href="/rights.html">' + esc(tl('저작권 정책')) + '</a>' +
+            '<a href="/gov/">🏛️ ' + esc(tl('관공서·의전 전용창구')) + '</a>' +
           '</div>' +
           '<div class="cx-foot-biz">' +
             '<div><span>' + esc(tl('운영')) + '</span> ' + esc(tl('㈜에이맨컴퍼니')) + ' · ' + esc(tl('대표전화')) + ' <a href="tel:+827075475947">070-7547-5947</a> · <a href="mailto:memberstour@kakao.com">memberstour@kakao.com</a></div>' +

@@ -1,0 +1,216 @@
+/*
+  MAN TO MAN Korea / MEMBERS Tour — proprietary file: /gov/gov.css
+  Origin: MTM-ORIGIN-20261209-CAB98972 — https://mantomankorea.com/rights.html
+  © 2026 MAN TO MAN Korea · MEMBERS Tour. All rights reserved.
+  Unauthorized reproduction, distribution or automated collection is prohibited.
+
+  🏛️ 관공서 · 의전 전용창구 (/gov/) — 2026-12-28
+  · 오리지널 네이비/딥 틸(#0B2A3C · #004D45) × 골드(#C9A24B) 공공·외교 의전 톤
+  · 모바일 390px · 데스크톱 1440px 대응 · word-break: keep-all · 가로 넘침 0px
+*/
+:root{
+  --navy:#0B2A3C; --navy-d:#071E2C; --teal:#004D45; --teal-l:#0A6B5F;
+  --gold:#C9A24B; --gold-l:#E3C680; --gold-soft:#F3E7C9; --gold-line:#D9C495;
+  --ivory:#F5F1E7; --paper:#FBF9F3; --white:#fff;
+  --ink:#10222E; --ink2:#3A4C58; --muted:#63727C;
+  --line:#E2D8C2; --line2:#D3C5A6;
+  --ok:#0B6B4F; --err:#A33A2A;
+  --max:1180px; --pad:16px;
+  --serif:Georgia,"Times New Roman","Noto Serif KR","Nanum Myeongjo","AppleMyungjo","Batang",serif;
+  --sans:"Pretendard","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR","Noto Sans JP","Noto Sans SC",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ivory);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.6;word-break:keep-all;overflow-wrap:break-word;-webkit-font-smoothing:antialiased}
+/* JA · ZH 는 띄어쓰기가 없어 keep-all 이면 한 줄이 끊기지 않음 → 언어별로 일반 줄바꿈 적용 */
+html[lang="ja"] body, html[lang="ja"] body *, html[lang="zh-CN"] body, html[lang="zh-CN"] body *{word-break:normal}
+html[lang="ja"] .gov-safe span:last-child, html[lang="zh-CN"] .gov-safe span:last-child, html[lang="ko"] .gov-safe span:last-child{min-width:0}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+img,svg{display:block;max-width:100%}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid rgba(201,162,75,.75);outline-offset:2px}
+.skip{position:absolute;left:-9999px;top:8px;z-index:100;background:#fff;color:var(--navy);padding:8px 14px;border-radius:10px;font-weight:800;font-size:12px}
+.skip:focus{left:12px}
+.gov-safe span{min-width:0}
+.gov-wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad);min-width:0}
+@media (min-width:760px){:root{--pad:24px}}
+@media (min-width:1200px){:root{--pad:32px}}
+
+/* ================= 상단 바 ================= */
+.gov-top{position:sticky;top:0;z-index:50;background:rgba(7,30,44,.96);border-bottom:1px solid rgba(201,162,75,.42);-webkit-backdrop-filter:saturate(150%) blur(12px);backdrop-filter:saturate(150%) blur(12px)}
+.gov-top-in{max-width:var(--max);margin:0 auto;padding:9px var(--pad);display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"brand lang" "nav nav";align-items:center;gap:7px 8px;min-width:0}
+@media (min-width:900px){.gov-top-in{grid-template-columns:auto minmax(0,1fr) auto;grid-template-areas:"brand nav lang";padding-top:11px;padding-bottom:11px;gap:12px 18px}}
+.gov-brand{grid-area:brand;display:flex;align-items:center;gap:8px;min-width:0;color:#F7F2E4}
+.gov-emblem{flex:0 0 32px;width:32px;height:32px;border-radius:10px;display:grid;place-items:center;font-size:17px;line-height:1;background:linear-gradient(135deg,rgba(201,162,75,.3),rgba(0,77,69,.6));border:1px solid rgba(201,162,75,.55)}
+@media (min-width:900px){.gov-emblem{flex-basis:36px;width:36px;height:36px;font-size:19px}}
+.gov-brand-tx{display:block;min-width:0;line-height:1.2}
+.gov-brand-tx b{display:block;font-size:13.5px;font-weight:800;letter-spacing:-.01em;color:#F7F2E4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media (min-width:900px){.gov-brand-tx b{font-size:15px}}
+.gov-brand-tx small{display:block;font-size:8.5px;font-weight:800;letter-spacing:.15em;color:#D8C28E;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media (min-width:900px){.gov-brand-tx small{font-size:9.5px}}
+.gov-nav{grid-area:nav;display:flex;flex-wrap:wrap;gap:5px;min-width:0}
+.gov-nav a{display:inline-flex;align-items:center;gap:4px;min-height:32px;padding:0 10px;border-radius:999px;border:1px solid rgba(201,162,75,.38);background:rgba(255,255,255,.05);color:#F1E9D3;font-size:11.5px;font-weight:800;letter-spacing:-.01em;line-height:1.2;white-space:nowrap;word-break:keep-all}
+.gov-nav a:hover,.gov-nav a:focus-visible{background:rgba(201,162,75,.2);border-color:var(--gold)}
+.gov-lang{grid-area:lang;display:flex;align-items:center;gap:2px;flex:none;padding:3px;border-radius:999px;border:1px solid rgba(201,162,75,.42);background:rgba(255,255,255,.06)}
+.gov-lang button{min-height:30px;min-width:0;padding:0 7px;border-radius:999px;border:0;background:transparent;color:#EADFC2;font-size:11px;font-weight:800;line-height:1;white-space:nowrap}
+.gov-lang button[aria-pressed="true"]{background:linear-gradient(135deg,#E3C680,#C9A24B);color:#0B2A3C}
+@media (min-width:900px){.gov-lang button{font-size:12px;padding:0 10px;min-height:32px}}
+
+/* ================= HERO ================= */
+.gov-hero{position:relative;overflow:hidden;color:#F4EFE2;background:radial-gradient(760px 380px at 88% -14%,rgba(201,162,75,.36),transparent 62%),radial-gradient(560px 320px at -8% 112%,rgba(10,140,128,.34),transparent 60%),linear-gradient(118deg,#061A26 0%,#0B2A3C 44%,#083B3A 78%,#004D45 100%);padding:30px 0 28px}
+@media (min-width:900px){.gov-hero{padding:54px 0 44px}}
+.gov-hero::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(201,162,75,.09) 0 1px,transparent 1px 66px);pointer-events:none}
+.gov-hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:linear-gradient(90deg,transparent,var(--gold) 18%,#F0DCA8 50%,var(--gold) 82%,transparent);opacity:.85}
+.gov-hero .gov-wrap{position:relative;z-index:1}
+.gov-kicker{margin:0 0 9px;font-size:10px;font-weight:800;letter-spacing:.24em;color:var(--gold-l);text-transform:uppercase;line-height:1.3}
+.gov-kicker-dark{color:#94742C}
+.gov-hero-badge{display:inline-flex;align-items:center;margin:0 0 10px;padding:4px 11px;border-radius:999px;border:1px solid rgba(201,162,75,.55);background:rgba(201,162,75,.12);font-size:11px;font-weight:800;color:#F3E7C9;letter-spacing:-.01em;line-height:1.4;word-break:keep-all}
+.gov-hero h1{margin:0 0 12px;font-family:var(--serif);font-weight:700;font-size:clamp(27px,7.4vw,52px);line-height:1.16;letter-spacing:-.01em;color:#FBF7EC;word-break:keep-all}
+.gov-hero h1 em{font-style:normal;color:var(--gold-l)}
+.gov-lead{margin:0 0 12px;max-width:780px;font-size:14px;line-height:1.7;color:#D9E4DF;word-break:keep-all}
+@media (min-width:900px){.gov-lead{font-size:15.5px}}
+.gov-note{display:flex;align-items:flex-start;gap:7px;margin:0 0 16px;font-size:11.5px;font-weight:700;color:#E9D9AE;line-height:1.55;word-break:keep-all}
+.gov-note span[aria-hidden="true"]{flex:none;color:var(--gold);font-size:8px;line-height:2.2}
+.gov-hero-cta{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}
+.gov-btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:46px;padding:6px 18px;border-radius:12px;border:1.5px solid transparent;font:800 13px/1.25 var(--sans);letter-spacing:-.01em;text-align:center;white-space:normal;word-break:keep-all;text-decoration:none;transition:filter .15s,background .15s,transform .1s}
+.gov-btn:active{transform:scale(.985)}
+.gov-btn-gold{background:linear-gradient(135deg,#EBD297 0%,#C9A24B 100%);border-color:#E3C680;color:#0B2A3C;box-shadow:0 12px 24px -16px rgba(201,162,75,.95)}
+.gov-btn-gold:hover{filter:brightness(1.05)}
+.gov-btn-ghost{background:rgba(255,255,255,.06);border-color:rgba(201,162,75,.55);color:#F3E7C9}
+.gov-btn-ghost:hover{background:rgba(201,162,75,.18)}
+.gov-btn-line{background:#fff;border-color:var(--gold-line);color:var(--navy)}
+.gov-btn-line:hover{border-color:var(--gold);background:#FFFBF0}
+@media (max-width:560px){.gov-hero-cta .gov-btn{flex:1 1 auto}}
+.gov-trust{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px 14px;margin:4px 0 0;padding:14px 0 0;border-top:1px solid rgba(201,162,75,.3)}
+@media (min-width:900px){.gov-trust{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}}
+.gov-trust > div{min-width:0}
+.gov-trust b{display:block;font-size:12px;font-weight:800;color:#F7F1E0;line-height:1.35;word-break:keep-all}
+.gov-trust small{display:block;margin-top:2px;font-size:10.2px;font-weight:600;color:#B9CCC6;line-height:1.45;word-break:keep-all}
+
+/* ================= 공통 섹션 머리 ================= */
+.gov-parts,.gov-admin,.gov-request{padding:30px 0 4px}
+@media (min-width:900px){.gov-parts,.gov-admin,.gov-request{padding-top:46px}}
+.gov-parts h2,.gov-admin h2,.gov-request h2{margin:0 0 6px;font-family:var(--serif);font-weight:700;font-size:clamp(21px,4.6vw,32px);line-height:1.24;letter-spacing:-.01em;color:var(--navy);word-break:keep-all}
+.gov-sec-sub{margin:0 0 16px;font-size:12.8px;line-height:1.65;color:var(--ink2);max-width:820px;word-break:keep-all}
+
+/* ================= 두 갈래 탭 ================= */
+.gov-tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:0 0 14px;padding:0}
+@media (min-width:760px){.gov-tabs{gap:12px;margin-bottom:18px}}
+.gov-tab{position:relative;display:flex;align-items:center;gap:8px;width:100%;min-width:0;min-height:62px;padding:11px 10px;border-radius:16px;border:1.5px solid var(--line2);background:#fff;color:var(--ink);text-align:left;box-shadow:0 10px 22px -20px rgba(11,42,60,.5);transition:border-color .15s,background .15s,color .15s}
+.gov-tab:hover{border-color:var(--gold)}
+.gov-tab[aria-selected="true"]{border-color:var(--gold);background:linear-gradient(130deg,#0B2A3C 0%,#0A3D45 58%,#004D45 100%);color:#F8F3E4;box-shadow:0 16px 30px -18px rgba(11,42,60,.85)}
+.gov-tab-ic{flex:0 0 30px;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-size:17px;line-height:1;background:rgba(11,42,60,.07);border:1px solid var(--line)}
+@media (min-width:760px){.gov-tab{padding:14px 18px;gap:12px}.gov-tab-ic{flex-basis:40px;width:40px;height:40px;font-size:22px}}
+.gov-tab[aria-selected="true"] .gov-tab-ic{background:rgba(201,162,75,.2);border-color:rgba(201,162,75,.55)}
+.gov-tab-tx{display:block;min-width:0;line-height:1.25}
+.gov-tab-tx b{display:block;font-size:clamp(12.5px,3.5vw,15px);font-weight:800;letter-spacing:-.01em;word-break:keep-all}
+@media (min-width:760px){.gov-tab-tx b{font-size:17px}}
+.gov-tab-tx small{display:block;margin-top:2px;font-size:10.5px;font-weight:700;opacity:.72;word-break:keep-all}
+@media (min-width:760px){.gov-tab-tx small{font-size:12px}}
+.gov-panel-lead{margin:0 0 12px;padding:9px 12px;border-left:3px solid var(--gold);background:#FFFDF7;border-radius:0 10px 10px 0;font-size:12px;font-weight:700;color:var(--ink2);line-height:1.55;word-break:keep-all}
+@media (min-width:760px){.gov-panel-lead{font-size:13px}}
+
+/* ================= 카드 ================= */
+.gov-cards{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
+@media (min-width:900px){.gov-cards{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}}
+.gov-card{display:flex;flex-direction:column;min-width:0;background:#fff;border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:18px;padding:15px 14px 15px;box-shadow:0 16px 34px -30px rgba(11,42,60,.55)}
+@media (min-width:900px){.gov-card{padding:18px 18px 18px}}
+.gov-card-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 10px;min-width:0}
+.gov-card-badge{display:inline-block;padding:4px 9px;border-radius:999px;background:var(--gold-soft);border:1px solid #E1CFA0;font-size:9.8px;font-weight:900;letter-spacing:.08em;color:#6E5418;line-height:1.25;white-space:normal;word-break:keep-all}
+.gov-card-ic{flex:0 0 36px;width:36px;height:36px;border-radius:11px;display:grid;place-items:center;font-size:19px;line-height:1;background:linear-gradient(135deg,#0B2A3C,#004D45);color:#F3E7C9;border:1px solid rgba(201,162,75,.55)}
+.gov-card h3{margin:0 0 7px;font-size:16.5px;font-weight:800;line-height:1.32;letter-spacing:-.015em;color:var(--navy);word-break:keep-all}
+@media (min-width:900px){.gov-card h3{font-size:18px}}
+.gov-card-desc{margin:0 0 10px;font-size:12.3px;line-height:1.62;color:var(--ink2);word-break:keep-all}
+.gov-feats{display:flex;flex-wrap:wrap;gap:5px;margin:0 0 12px;padding:0;list-style:none}
+.gov-feats li{font-size:10.8px;font-weight:700;color:#173F4E;background:#F1F6F4;border:1px solid #D6E4DF;border-radius:8px;padding:3px 7px;line-height:1.42;word-break:keep-all}
+.gov-card-link{display:inline-flex;align-items:center;gap:5px;align-self:flex-start;margin:0 0 10px;padding:5px 10px;border-radius:999px;border:1px solid var(--gold-line);background:#FFFAEE;color:#5E4712;font-size:11px;font-weight:800;line-height:1.3;word-break:keep-all}
+.gov-card-link:hover{border-color:var(--gold);background:#FFF3D6}
+.gov-card-foot{margin-top:auto;padding-top:2px}
+.gov-price{display:inline-block;margin:0 0 8px;padding:4px 10px;border-radius:999px;background:#F7F1E1;border:1px solid #E3D2A9;font-size:11px;font-weight:900;color:#6A5219;line-height:1.35;word-break:keep-all;max-width:100%;white-space:normal;text-align:start}
+.gov-cta{display:inline-flex;align-items:center;justify-content:center;width:100%;min-height:46px;padding:8px 12px;border-radius:12px;border:1px solid rgba(201,162,75,.6);background:linear-gradient(135deg,#0B2A3C 0%,#004D45 100%);color:#F6EBCB;font:800 12.8px/1.3 var(--sans);letter-spacing:-.01em;text-align:center;white-space:normal;word-break:keep-all;box-shadow:0 10px 20px -14px rgba(11,42,60,.9);transition:filter .15s,transform .1s}
+.gov-cta:hover{filter:brightness(1.12)}
+.gov-cta:active{transform:scale(.985)}
+
+/* ================= 공통 행정 · 계약 지원 ================= */
+.gov-admin{padding-bottom:8px}
+.gov-admin-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;margin:0 0 16px}
+@media (min-width:900px){.gov-admin-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}}
+.gov-acard{display:flex;flex-direction:column;min-width:0;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:14px 14px}
+.gov-acard-ic{width:36px;height:36px;border-radius:10px;display:grid;place-items:center;font-size:18px;line-height:1;background:#fff;border:1px solid var(--line2);margin:0 0 9px}
+.gov-acard h3{margin:0 0 5px;font-size:14.5px;font-weight:800;line-height:1.35;color:var(--navy);letter-spacing:-.01em;word-break:keep-all}
+.gov-acard p{margin:0 0 10px;font-size:12px;line-height:1.6;color:var(--ink2);word-break:keep-all}
+.gov-acard-btn{align-self:flex-start;margin-top:auto;min-height:40px;padding:0 14px;border-radius:10px;border:1.5px solid var(--gold);background:#fff;color:var(--navy);font:800 12px/1.2 var(--sans);word-break:keep-all}
+.gov-acard-btn:hover{background:#FFF6DF}
+.gov-biz{background:linear-gradient(125deg,#071E2C 0%,#0B2A3C 52%,#004D45 100%);color:#F1EBDD;border:1px solid rgba(201,162,75,.5);border-radius:18px;padding:16px 15px;box-shadow:0 18px 34px -26px rgba(7,30,44,.85)}
+@media (min-width:900px){.gov-biz{padding:22px 24px}}
+.gov-biz h3{margin:0 0 10px;font-size:15px;font-weight:800;color:var(--gold-l);letter-spacing:.02em;word-break:keep-all}
+.gov-biz dl{margin:0;display:grid;grid-template-columns:minmax(0,1fr);gap:8px}
+@media (min-width:900px){.gov-biz dl{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 24px}}
+.gov-biz dl > div{min-width:0;padding:8px 10px;border-radius:10px;background:rgba(255,255,255,.055);border:1px solid rgba(201,162,75,.2)}
+.gov-biz dt{font-size:10.5px;font-weight:800;letter-spacing:.08em;color:#D8C28E;margin:0 0 2px;line-height:1.3}
+.gov-biz dd{margin:0;font-size:12.2px;line-height:1.55;font-weight:600;color:#F3EEE1;word-break:keep-all;overflow-wrap:anywhere}
+.gov-biz dd a{color:#F7E6B5;text-decoration:underline;text-decoration-color:rgba(201,162,75,.55);text-underline-offset:2px}
+.gov-biz-note{margin:11px 0 0;font-size:11px;line-height:1.55;color:#C8D5CF;font-weight:600;word-break:keep-all}
+
+/* ================= RFP · 의전 요청 폼 ================= */
+.gov-request{padding-bottom:52px;scroll-margin-top:96px}
+#request{scroll-margin-top:104px}
+.gov-form-card{background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:0 22px 46px -36px rgba(11,42,60,.6);overflow:hidden}
+.gov-form-hd{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;padding:13px 15px;background:linear-gradient(120deg,#0B2A3C 0%,#004D45 100%);color:#F5EFE0;border-bottom:2px solid var(--gold)}
+@media (min-width:760px){.gov-form-hd{padding:15px 24px}}
+.gov-part-ind{display:flex;align-items:center;flex-wrap:wrap;gap:6px;min-width:0}
+.gov-part-ind-k{font-size:10.5px;font-weight:800;letter-spacing:.08em;color:#D8C28E}
+.gov-part-ind b{display:inline-flex;align-items:center;padding:4px 10px;border-radius:999px;background:rgba(201,162,75,.22);border:1px solid rgba(201,162,75,.55);font-size:11.5px;font-weight:800;line-height:1.3;color:#F7EDD0;word-break:keep-all;white-space:normal}
+.gov-part-ind b[data-part="out"]{background:rgba(10,140,128,.32);border-color:rgba(120,220,205,.55);color:#DDF5EF}
+.gov-part-ind b[data-part="common"]{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.3);color:#EDE5CF}
+.gov-form{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;padding:16px 14px 18px}
+@media (min-width:760px){.gov-form{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 16px;padding:22px 24px 24px}}
+.gov-field{min-width:0;display:flex;flex-direction:column;gap:5px}
+.gov-field.full{grid-column:1/-1}
+.gov-field label{font-size:12.2px;font-weight:800;color:var(--ink);letter-spacing:-.01em;line-height:1.35;word-break:keep-all}
+.gov-field label .req{color:#B2432E;font-weight:900;margin-left:2px}
+.gov-field input,.gov-field select,.gov-field textarea{width:100%;min-width:0;min-height:46px;padding:0 12px;border-radius:12px;border:1.5px solid var(--line2);background:#FFFDF8;color:var(--ink);font:600 16px/1.4 var(--sans);letter-spacing:-.01em;box-sizing:border-box;-webkit-appearance:none;appearance:none}
+.gov-field select{padding-right:34px;background-image:linear-gradient(45deg,transparent 50%,#7A6A45 50%),linear-gradient(135deg,#7A6A45 50%,transparent 50%);background-position:calc(100% - 18px) 55%,calc(100% - 13px) 55%;background-size:5px 5px,5px 5px;background-repeat:no-repeat}
+.gov-field textarea{min-height:118px;padding:10px 12px;resize:vertical;line-height:1.55}
+.gov-field input::placeholder,.gov-field textarea::placeholder{color:#93897A;font-weight:500}
+.gov-field input:focus,.gov-field select:focus,.gov-field textarea:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(201,162,75,.25);background:#fff}
+.gov-invalid{border-color:#C4563F!important;box-shadow:0 0 0 3px rgba(196,86,63,.15)!important}
+.gov-consent{grid-column:1/-1;min-width:0;padding:11px 12px;border-radius:14px;border:1px solid var(--line);background:#F8F5EC}
+.gov-ck{display:flex;align-items:flex-start;gap:9px;cursor:pointer;min-width:0}
+.gov-ck input{flex:0 0 20px;width:20px;height:20px;min-height:0;margin:1px 0 0;padding:0;accent-color:#0B6B5F}
+.gov-ck-tx{display:block;min-width:0;font-size:12.2px;line-height:1.5;color:var(--ink);font-weight:700;word-break:keep-all}
+.gov-ck-tx a{color:#0A6157;text-decoration:underline;text-underline-offset:2px;font-weight:800}
+.gov-ck-note{display:block;margin-top:4px;font-size:11px;font-weight:500;color:var(--muted);line-height:1.5}
+.gov-safe{grid-column:1/-1;display:flex;gap:8px;align-items:flex-start;margin:0;padding:10px 12px;border-radius:12px;border:1px solid #E6D3A4;border-left:4px solid var(--gold);background:#FFFAEC;font-size:11.4px;line-height:1.55;color:#584716;font-weight:600;word-break:keep-all}
+.gov-safe span[aria-hidden="true"]{flex:none;line-height:1.4}
+.gov-err{grid-column:1/-1;margin:0;padding:9px 12px;border-radius:10px;background:#FDF1EE;border:1px solid #EFC3B8;color:#9E3523;font-size:12.2px;font-weight:800;line-height:1.5;word-break:keep-all}
+.gov-actions{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:2px}
+@media (min-width:760px){.gov-actions{justify-content:flex-end}}
+.gov-submit{display:inline-flex;align-items:center;justify-content:center;width:100%;min-height:52px;padding:0 24px;border-radius:14px;border:0;background:linear-gradient(135deg,#EBD297 0%,#C9A24B 100%);color:#0B2A3C;font:900 14.5px/1.2 var(--sans);letter-spacing:-.01em;box-shadow:0 14px 28px -16px rgba(170,130,45,.9);white-space:normal;word-break:keep-all}
+@media (min-width:760px){.gov-submit{width:auto;min-width:280px}}
+.gov-submit:hover{filter:brightness(1.05)}
+.gov-submit[disabled]{opacity:.65;cursor:wait}
+.gov-done{padding:26px 16px 28px;text-align:center}
+@media (min-width:760px){.gov-done{padding:36px 24px 38px}}
+.gov-done-ic{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;margin:0 auto 12px;background:linear-gradient(135deg,#0B6B5F,#004D45);color:#F4E7BD;font-size:24px;font-weight:900;border:2px solid var(--gold)}
+.gov-done h3{margin:0 0 6px;font-size:20px;font-weight:800;color:var(--navy);letter-spacing:-.01em;word-break:keep-all}
+.gov-done p{margin:0 0 12px;font-size:12.8px;line-height:1.6;color:var(--ink2);word-break:keep-all}
+.gov-done-ref{display:inline-flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px;margin:0 0 16px;padding:9px 16px;border-radius:12px;background:#F8F3E4;border:1px dashed var(--gold);font-size:12px;font-weight:800;color:#5E4712;max-width:100%}
+.gov-done-ref b{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:15px;letter-spacing:.04em;color:var(--navy);overflow-wrap:anywhere}
+.gov-done-acts{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:0 0 12px}
+.gov-done-call{margin:0;font-size:12px}
+.gov-done-call a{color:#0A6157;font-weight:800;text-decoration:underline;text-underline-offset:2px}
+
+/* ================= 푸터 ================= */
+.gov-foot{margin-top:0;background:linear-gradient(160deg,#061A26,#0B2A3C 60%,#004D45);color:#E9E3D3;border-top:3px solid var(--gold);padding:24px 0 calc(26px + env(safe-area-inset-bottom))}
+.gov-foot-top{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:space-between;margin:0 0 12px}
+.gov-foot-brand{margin:0;font-size:12.5px;font-weight:800;color:#F7F1E0;line-height:1.4;min-width:0;word-break:keep-all}
+.gov-foot-brand small{display:inline-block;margin-left:6px;font-size:9.5px;letter-spacing:.14em;color:#D8C28E;font-weight:800}
+.gov-foot-links{display:flex;flex-wrap:wrap;gap:6px}
+.gov-foot-links a{display:inline-flex;align-items:center;min-height:34px;padding:0 11px;border-radius:999px;border:1px solid rgba(201,162,75,.4);color:#F1E8D2;font-size:11.5px;font-weight:800;line-height:1.2;word-break:keep-all}
+.gov-foot-links a:hover{background:rgba(201,162,75,.18)}
+.gov-foot-biz{margin:0 0 8px;font-size:11px;line-height:1.6;color:#B9C9C4;font-weight:600;word-break:keep-all;overflow-wrap:anywhere}
+.gov-foot-contact{margin:0 0 10px;font-size:11.5px;font-weight:800;color:#D8C28E;word-break:keep-all}
+.gov-foot-contact a{text-decoration:underline;text-underline-offset:2px}
+.gov-foot-copy{margin:0;font-size:10.5px;letter-spacing:.06em;color:#8FA4A9;font-weight:700}

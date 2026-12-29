@@ -213,10 +213,10 @@
     tickerTag: { ko: '현장', en: 'FIELD', ja: '現場', zh: '现场' },
     tickerNew: { ko: '오늘', en: 'TODAY', ja: '今日', zh: '今日' },
     tickerText: {
-      ko: '한국관광공사 2029년 수도권·지역 5:5 목표·양양~상하이 3년 7개월 만에 재개 첫 편 88.5% … 1월 유류할증료 8단계 인하·진에어 인천~호찌민 취항',
-      en: 'KTO targets a 50–50 capital–region split by 2029 · Yangyang–Shanghai resumes after 3 years 7 months at 88.5% full … January fuel surcharge cut 8 tiers, Jin Air launches Incheon–Ho Chi Minh City',
-      ja: '韓国観光公社、2029年に首都圏・地方5対5へ・襄陽～上海が3年7か月ぶり再開し初便88.5% … 1月燃油サーチャージ8段階下げ・ジンエアー仁川～ホーチミン就航',
-      zh: '韩国观光公社提出2029年首都圈与地方5:5·襄阳—上海时隔3年7个月复航首班88.5%……1月燃油附加费下调8档、真航空仁川—胡志明市开航'
+      ko: '2027년 방한객 2,608만·해외여행 3,105만 명 \'역대 최대\' 전망… 한·중 하늘길·지방공항·해외카드 결제가 관건 … 2027 화천산천어축제 1월 9일 개막·예약 얼음낚시 예매 내일(31일) 오후 3시',
+      en: '2027 forecast: 26.08 million inbound visitors and 31.05 million outbound trips, both record highs — Korea–China skies, local airports and overseas card payments are the test … Hwacheon Sancheoneo Ice Festival opens 9 January, reserved ice-fishing booking tomorrow (31st) at 3 p.m.',
+      ja: '2027年は訪韓客2,608万人・海外旅行3,105万人で過去最多の見通し——韓中航空路・地方空港・海外カード決済が鍵 … 2027華川サンチョノ氷祭り1月9日開幕・予約氷釣り販売は明日31日午後3時',
+      zh: '2027年访韩游客2,608万、海外旅行3,105万人均创历史新高——韩中航线、地方机场与海外银行卡支付成关键……2027华川山鳟鱼冰节1月9日开幕·预约冰钓预售明日（31日）下午3时'
     }
   };
 

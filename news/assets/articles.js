@@ -1,6 +1,202 @@
 /* SL Human Times — sample articles (창간 준비호 샘플 콘텐츠) */
 window.HLT_ARTICLES = [
  {
+  "id": "yanolja-research-2027-inbound-outbound-forecast",
+  "cat": "industry",
+  "featured": "hero",
+  "date": "2026-12-30T08:30:00+09:00",
+  "read": 8,
+  "byline": {
+   "ko": "SL 휴먼타임즈 관광·산업 취재팀 / 사진 자료사진",
+   "en": "Reporting by SL Human Times Tourism & Industry desk / Photos: file",
+   "ja": "取材・文 SL ヒューマンタイムズ 観光・産業取材班／写真＝資料",
+   "zh": "采访·文 SL 人类时报 旅游与产业采访组／照片＝资料"
+  },
+  "place": {
+   "ko": "서울 / 중국·일본·대만·미국",
+   "en": "Seoul / China, Japan, Taiwan & the US",
+   "ja": "ソウル／中国・日本・台湾・米国",
+   "zh": "首尔／中国·日本·台湾·美国"
+  },
+  "title": {
+   "ko": "2027년 방한객 2,608만·해외여행 3,105만 명 '역대 최대' 전망… 한·중 하늘길·지방공항·해외카드 결제가 관건",
+   "en": "2027 forecast: 26.08 million inbound visitors and 31.05 million outbound trips, both record highs — Korea–China skies, local airports and overseas card payments are the test",
+   "ja": "2027年は訪韓客2,608万人・海外旅行3,105万人で過去最多の見通し——韓中航空路・地方空港・海外カード決済が鍵",
+   "zh": "2027年访韩游客2,608万、海外旅行3,105万人均创历史新高——韩中航线、地方机场与海外银行卡支付成关键"
+  },
+  "dek": {
+   "ko": "야놀자리서치가 12월 29일 서울글로벌센터에서 미국 퍼듀대 CHRIBA 연구소·경희대 H&T애널리틱스센터와 공동으로 연 '2027 인·아웃바운드 수요 예측과 관광 전략' 세미나에서 2027년 방한객을 올해 추정치(2,297만 명)보다 13.5% 늘어난 2,608만 명, 해외여행객을 3.5% 늘어난 3,105만 명으로 전망했다. 둘 다 역대 최대다. 증가분의 절반가까이는 중국인(858만 명, +21.6%)이 채워 2016년 최고치(807만 명)를 넘어설 것으로 봤다. 정부 목표 2,700만 명에는 전망 상단(2,683만 명)도 못 미친다. 김해·청주공항 국제선 터미널 이용률은 각각 127%, 128%로 이미 처리 능력을 넘었고, 고속버스 영문 예매에 한국 휴대전화 번호를 요구하거나 해외카드 결제를 거절하는 불편도 남아 있다.",
+   "en": "At the “2027 Inbound and Outbound Demand Forecast and Tourism Strategy” seminar held jointly by Yanolja Research, Purdue University's CHRIBA Research Institute and Kyung Hee University's H&T Analytics Center at the Seoul Global Center on 29 December, Yanolja Research forecast 26.08 million visitors to Korea in 2027, 13.5% more than this year's estimated 22.97 million, and 31.05 million overseas trips by Koreans, 3.5% more than 29.99 million. Both would be record highs. Chinese visitors (8.58 million, +21.6%) would fill about half the inbound increase, exceeding the 2016 high of 8.07 million. Even the top of the inbound range (26.83 million) falls short of the government's 27 million target. International terminal utilisation at Gimhae and Cheongju airports is already 127% and 128%, and inconveniences remain such as English express-bus booking demanding a Korean mobile number and overseas cards being refused.",
+   "ja": "ヤノルジャリサーチは12月29日、ソウルグローバルセンターで米パデュー大学CHRIBA研究所、慶熙大学H&Tアナリティクスセンターと共同で開いた「2027 イン・アウトバウンド需要予測と観光戦略」セミナーで、2027年の訪韓客を今年の推計2,297万人より13.5%増の2,608万人、海外旅行客を3.5%増の3,105万人と予測した。いずれも過去最多となる。増加分の約半分は中国人（858万人、+21.6%）が占め、2016年の最高記録（807万人）を上回る見通しだ。訪韓客の予測上限（2,683万人）も政府目標の2,700万人には届かない。金海・清州空港の国際線ターミナル利用率はそれぞれ127%、128%とすでに処理能力を超え、高速バスの英語予約で韓国の携帯電話番号を求められることや海外カードの決済拒否といった不便も残る。",
+   "zh": "Yanolja Research于12月29日在首尔全球中心与美国普渡大学CHRIBA研究所、庆熙大学H&T Analytics中心联合举办“2027入境·出境需求预测与旅游战略”研讨会，预测2027年访韩游客将达2,608万人次，较今年估计的2,297万人次增长13.5%；海外旅行将达3,105万人次，较2,999万人次增长3.5%。两者均将创历史新高。中国游客（858万人次，+21.6%）将贡献约一半的增量，超过2016年807万人次的历史最高纪录。即使按访韩预测上限（2,683万人次）计算，也未达到政府2,700万人次的目标。金海、清州机场国际线航站楼利用率已分别达127%和128%，超出处理能力；高速巴士英文预订要求韩国手机号、海外银行卡遭拒等不便仍然存在。"
+  },
+  "img": {
+   "src": "assets/img/incheon.jpg",
+   "cap": {
+    "ko": "인천국제공항 전경. 올해 1~10월 외국인 입국자의 91.3%가 인천·김해·제주공항에 집중됐다. (자료사진)",
+    "en": "Incheon International Airport. From January to October this year, 91.3% of foreign arrivals were concentrated at Incheon, Gimhae and Jeju airports. (File photo)",
+    "ja": "仁川国際空港。今年1～10月の外国人入国者の91.3%が仁川・金海・済州空港に集中した。（資料写真）",
+    "zh": "仁川国际机场。今年1—10月，91.3%的外国入境者集中在仁川、金海、济州机场。（资料照片）"
+   }
+  },
+  "inline": {
+   "src": "assets/img/cheongju.jpg",
+   "cap": {
+    "ko": "청주국제공항 여객터미널. 김해공항과 청주공항의 국제선 터미널 이용률은 각각 127%, 128%로 이미 처리 능력을 넘어섰다. (자료사진)",
+    "en": "Cheongju International Airport terminal. International terminal utilisation at Gimhae and Cheongju airports stands at 127% and 128%, already beyond capacity. (File photo)",
+    "ja": "清州国際空港旅客ターミナル。金海空港と清州空港の国際線ターミナル利用率はそれぞれ127%、128%とすでに処理能力を超えている。（資料写真）",
+    "zh": "清州国际机场航站楼。金海机场与清州机场国际线航站楼利用率分别为127%和128%，已超出处理能力。（资料照片）"
+   }
+  },
+  "body": {
+   "ko": [
+    "내년 한국을 찾는 외국인 관광객과 해외로 나가는 국민 모두 역대 최대를 기록할 전망이다. 야놀자리서치는 12월 29일 서울글로벌센터에서 미국 퍼듀대 CHRIBA 연구소, 경희대 H&T애널리틱스센터와 공동으로 '2027 인·아웃바운드 수요 예측과 관광 전략' 세미나를 열고 YARI 모델로 산출한 전망을 발표했다. 2027년 방한객은 올해 추정치 2,297만 명보다 311만 명(13.5%) 늘어난 2,608만 명, 해외여행객은 올해 2,999만 명보다 106만 명(3.5%) 늘어난 3,105만 명(연인원)이다. 환율·유가 가정에 따른 전망 범위는 방한객 2,533만~2,683만 명, 해외여행객 3,008만~3,219만 명이다. 방한객은 3년 연속, 해외여행객은 2년 연속 최대 기록이다. 방한객 전망 상단도 정부의 내년 목표치 2,700만 명에는 미치지 못한다.",
+    "방한객 증가분의 절반가량은 중국인이 채운다. 홍석원 야놀자리서치 수석연구원은 2027년 중국인 방한객을 올해 추정치(706만 명)보다 21.6% 늘어난 858만 명으로 내다봤다. 종전 최고치인 2016년 807만 명을 넘어선다. 전체 방한객의 32.9%, 순증분(311만 명)의 48.9%(152만 명)가 중국이다. 홍 연구원은 중국인 수요를 이끄는 축으로 단체관광객 무비자 연장(2027년 말까지), 중·일 갈등의 반사이익, 항공·뱃길 확대를 꼽았다. 중국 정부가 일본 방문 자제를 권고한 지난해 11월부터 올해 10월까지 방일 중국인은 475만 명(51%) 줄고 방한 중국인은 152만 명 늘었으며, 올겨울 한·중 노선 운항 예정 편수도 1년 전보다 15.4% 많다. 대만인은 15.8% 늘어난 282만 명, 미국인은 10.9% 늘어난 187만 명으로 미국인은 5년 연속 최대를 기록할 전망이다. 일본인은 3.7% 늘어난 436만 명에 그쳐 증가세가 크게 둔화한다. 홍 연구원은 “2027년 인바운드 시장은 급증기를 지나 견조한 성장세를 이어갈 것”이라며 “성장의 폭은 중국 시장과 원화 강세의 지속 여부가 좌우할 것”이라고 말했다.",
+    "해외여행은 일본과 중국으로 더 쏠린다. 서대철 야놀자리서치 선임연구원은 2027년 일본행이 6.7% 늘어난 1,216만 명으로 최고치를 다시 경신하고, 중국행이 8.0% 늘어난 392만 명으로 베트남을 제치고 두 번째로 많이 찾는 해외여행지가 될 것으로 봤다. 두 나라가 전체의 약 52%를 차지한다. 두 나라의 증가분만 105만 6,000명으로 전체 순증(105만 8,000명)에 육박한다. 일본은 동계 노선 운항 계획이 약 14% 늘었고, 중국은 한국인의 무비자 입국이 2028년 말까지 연장됐으며 한·중 항공 여객 운수권도 주 608회에서 664회로 약 9% 확대됐다. 반면 베트남행은 373만 명(-7.7%), 태국행은 94만 명(-15.9%)으로 3년 연속 줄어 목적지별 양극화가 이어진다. 서 연구원은 “베트남을 찾는 전체 외국인은 사상 최대를 경신하는데 한국인만 유독 줄고 있다”며 일본이라는 강력한 대체재와 패키지·가족여행 중심 구조를 원인으로 들었다.",
+    "변수는 환율이다. 국제결제은행(BIS)이 집계한 한국의 실질실효환율(2020년=100)은 올해 6월 83에서 11월 95.1로 반등했다. 원화 가치가 오르면 외국인에게 한국 여행은 비싸지고 한국인에게 해외여행은 싸진다. 해외여행객과 방한객의 격차는 2025년 1,061만 명에서 올해 702만 명, 내년 497만 명으로 좁혀진다. 야놀자리서치가 인원수만으로 단순 계산하면 관광수지 균형에 필요한 1인당 소비액 차이는 2025년 약 56%에서 내년 약 19%로 줄어든다. 올해 1~10월 관광수지 적자도 26억 7,300만 달러로 1년 전 같은 기간(88억 8,200만 달러)보다 약 70% 줄었다. 다만 전망대로 되려면 2028년 방한객 3,000만 명 목표까지 1년 새 392만 명(15%)이 더 늘어야 한다.",
+    "관문이 병목이다. 한국항공협회와 한국문화관광연구원에 따르면 김해·청주공항의 국제선 터미널 이용률은 각각 127%, 128%로 이미 처리 능력을 넘어섰다. 올해 1~10월 외국인 입국자의 91.3%는 인천·김해·제주공항에 집중됐다. 최규완 경희대 호텔관광대학 교수는 김해공항 슬롯(이착륙 시간대) 이용률이 80%를 넘는 8개 시간대에 대구공항은 32~70%에 그친 점을 들어 대구 입국·김해 출국 연계 상품을 제안했다. 대구공항 입국자 10명 중 3명은 부산까지 이동했고, 공항별 수용 능력을 고려해 이용 공항을 재배분하면 전체 이동 거리를 약 14% 줄일 수 있다는 분석이다. 장수청 야놀자리서치 원장은 고속버스 영문 예매가 한국 휴대전화 번호를 요구하고 과거 택시 앱이 해외 카드를 거절한 사례를 들었다. 지난해 문화체육관광부 외래관광객조사 원자료를 분석한 결과 만족도는 97.5%, 두 항목 이상 불만을 적은 응답자도 75.9%가 만족했지만 추천 의향은 63.8%로 불만 없는 응답자(97.8%)보다 34%포인트 낮았다. 장 원장은 “외국인을 위한 앱을 자꾸 만들기보다 가진 카드를 그냥 쓰게 하는 게 제일 좋다”고 말했다.",
+    "실용 정보: 2027년 전망은 방한객 2,608만 명(2,533만~2,683만 명), 해외여행객 3,105만 명(3,008만~3,219만 명)이며, 방한 증가분은 중국(858만 명)·대만(282만 명) 등 중화권과 미국(187만 명)이 이끈다. 정부는 내년 목표로 방한객 2,700만 명을 제시했고 강정원 문화체육관광부 관광정책실장은 “100만 명을 더 얹어 2,700만 명을 해보겠다”며 5대 지역공항 중심 관광권 조성, 교통·결제 편의 개선, 숙박 수용 태세 정비를 추진하겠다고 밝혔다. 여행객에게는 겨울 한·중 노선 증편(운항 예정 편수 +15.4%)과 중국 무비자 입국(단체는 2027년 말까지, 중국은 한국을 포함한 49개국 일반여권에 2028년 말까지 30일 무비자)이 변수다. 지방공항 입국·분산(대구 입국·김해 출국)과 방한·국내 여행 상담은 맨투맨코리아 국내 여행(#domestic)·글로벌 라이프관(#living), 항공권과 노선별 좌석 블록은 항공 탭(#flights), 기업·단체 인바운드·MICE는 멤버스투어 기업·단체 전용관(/corp/)에서 할 수 있다. 전망치는 환율·유가에 따라 달라질 수 있고 일정은 출발 전 공공기관·항공사 공지에서 확인해야 한다. (출처: 한국경제 2026.12.29, 파이낸셜뉴스·뉴스1 2026.12.29)"
+   ],
+   "en": [
+    "Both the foreigners visiting Korea and the Koreans heading abroad next year are forecast to set record highs. At a seminar titled “2027 Inbound and Outbound Demand Forecast and Tourism Strategy” at the Seoul Global Center on 29 December, held jointly with Purdue University's CHRIBA Research Institute and Kyung Hee University's H&T Analytics Center, Yanolja Research presented forecasts produced by its YARI model. Inbound visitors in 2027 are put at 26.08 million, up 3.11 million (13.5%) from this year's estimated 22.97 million, and overseas trips at 31.05 million, up 1.06 million (3.5%) from 29.99 million. Depending on exchange-rate and oil-price assumptions the range is 25.33–26.83 million inbound and 30.08–32.19 million outbound. That would be a third straight record for inbound visitors and a second for outbound travellers. Even the top of the inbound range falls short of the government's target of 27 million for next year.",
+    "Chinese visitors fill about half the inbound increase. Hong Seok-won, senior researcher at Yanolja Research, forecast 8.58 million Chinese visitors in 2027, up 21.6% from this year's estimated 7.06 million and above the previous high of 8.07 million in 2016. China accounts for 32.9% of all inbound visitors and 48.9% (1.52 million) of the net increase of 3.11 million. Hong cited the extension of visa-free entry for Chinese group tourists (to the end of 2027), a spillover benefit from China–Japan tensions, and more flights and ferry links as the drivers of Chinese demand. From November last year, when Beijing advised against travel to Japan, to October this year, Chinese visits to Japan fell 4.75 million (51%) while visits to Korea rose 1.52 million, and the number of Korea–China flights scheduled this winter is 15.4% higher than a year earlier. Taiwanese visitors are expected to rise 15.8% to 2.82 million and Americans 10.9% to 1.87 million, a fifth straight record for the US. Japanese visitors grow only 3.7% to 4.36 million, a sharp slowdown. “The 2027 inbound market moves past a surge into solid growth,” Hong said, adding that “the width of that growth will depend on the China market and on whether the won stays strong.”",
+    "Outbound travel tilts further toward Japan and China. Seo Dae-cheol, senior researcher at Yanolja Research, forecast 12.16 million trips to Japan, up 6.7% and another record, and 3.92 million to China, up 8.0% and overtaking Vietnam as the second most-visited destination. Together the two take about 52% of all departures; their combined increase of 1.056 million almost equals the total net increase of 1.058 million. Winter flight plans to Japan are about 14% larger, Korea's visa-free entry to China for Koreans was extended to the end of 2028, and Korea–China passenger traffic rights rose about 9% from 608 to 664 flights a week under the May air talks. Vietnam, by contrast, falls 7.7% to 3.73 million and Thailand 15.9% to 940,000, a third consecutive annual decline, widening the gap between destinations. “Foreign visitors to Vietnam are setting records while only Koreans are falling,” Seo said, pointing to Japan as an exceptionally strong substitute and to the package and family-trip structure of Korean travel.",
+    "The swing factor is the exchange rate. The Bank for International Settlements' real effective exchange rate for Korea (2020 = 100) rebounded from 83 in June to 95.1 in November. A stronger won makes Korea costlier for foreigners and foreign travel cheaper for Koreans. The gap between outbound travellers and inbound visitors narrows from 10.61 million in 2025 to 7.02 million this year and 4.97 million next year. On headcount alone, Yanolja Research calculates, the per-person spending gap needed to balance the tourism account falls from about 56% in 2025 to about 19% next year. The tourism account deficit for January–October this year was $2.673 billion, about 70% smaller than the $8.882 billion of a year earlier. Still, reaching the government's target of 30 million inbound visitors in 2028 would require another 3.92 million (15%) in a single year.",
+    "The gateways are the bottleneck. According to the Korea Airports Association and the Korea Culture & Tourism Institute, international terminal utilisation at Gimhae and Cheongju airports is 127% and 128%, already beyond capacity, and 91.3% of foreign arrivals in January–October this year were concentrated at Incheon, Gimhae and Jeju airports. Choi Gyu-wan, a professor at Kyung Hee University's College of Hotel and Tourism Management, noted that Daegu Airport ran at 32–70% in the eight time slots where Gimhae's slot utilisation exceeded 80%, and proposed packages that enter via Daegu and leave via Gimhae. Three in ten passengers arriving at Daegu Airport travelled on to Busan, and rebalancing airports by capacity would cut total travel distance by about 14%, according to the analysis. Jang Su-cheong, director of Yanolja Research, cited English express-bus booking asking for a Korean mobile number and taxi apps that used to reject overseas cards. In last year's Ministry of Culture, Sports and Tourism survey of foreign visitors, satisfaction was 97.5% and even 75.9% of those who cited two or more complaints said they were satisfied, but their intent to recommend was 63.8%, 34 percentage points below the 97.8% of those with no complaints. “Rather than keep building apps for foreigners, the best thing is to let them use the cards they already have,” Jang said.",
+    "Practical notes: The 2027 forecast is 26.08 million inbound visitors (range 25.33–26.83 million) and 31.05 million outbound trips (30.08–32.19 million), with the inbound gain led by China (8.58 million), Taiwan (2.82 million) and the US (1.87 million). The government's target for next year is 27 million; Kang Jeong-won, director-general of tourism policy at the Ministry of Culture, Sports and Tourism, said it would “add one million on top” and push five regional airport-based tourism zones, easier transport and payments, and more lodging capacity. For travellers, the variables are winter Korea–China capacity (+15.4% scheduled flights) and visa-free entry (Chinese groups to the end of 2027; China's 30-day visa-free entry for ordinary Korean passports to the end of 2028). Inquiries on local-airport arrivals and dispersal (enter at Daegu, leave at Gimhae) and Korea travel are at MAN TO MAN Korea's domestic travel (#domestic) and Global Living (#living); flights and seat blocks by route are on the flights tab (#flights); corporate and association inbound and MICE at MEMBERS Tour's corporate desk (/corp/). Forecasts can shift with exchange rates and oil prices; check public agencies and airlines before departure. (Sources: The Korea Economic Daily, 29 December 2026; Financial News / News1, 29 December 2026)"
+   ],
+   "ja": [
+    "来年、韓国を訪れる外国人観光客と海外へ出る韓国人がともに過去最多を記録する見通しだ。ヤノルジャリサーチは12月29日、ソウルグローバルセンターで米パデュー大学CHRIBA研究所、慶熙大学H&Tアナリティクスセンターと共同で開いた「2027 イン・アウトバウンド需要予測と観光戦略」セミナーで、独自モデルYARIで算出した予測を発表した。2027年の訪韓客は今年の推計2,297万人より311万人（13.5%）増の2,608万人、海外旅行客は今年の2,999万人より106万人（3.5%）増の3,105万人（延べ人数）だ。為替・油価の前提による予測範囲は訪韓客2,533万～2,683万人、海外旅行客3,008万～3,219万人。訪韓客は3年連続、海外旅行客は2年連続で過去最多となる。訪韓客は予測上限でも政府の来年目標2,700万人には届かない。",
+    "訪韓客の増加分の約半分は中国人が占める。ヤノルジャリサーチのホン・ソグォン首席研究員は、2027年の中国人訪韓客を今年の推計（706万人）より21.6%増の858万人と予測した。従来の最高記録である2016年の807万人を上回る。訪韓客全体の32.9%、純増分（311万人）の48.9%（152万人）が中国だ。ホン研究員は、中国人需要をけん引する軸として団体観光客のビザ免除延長（2027年末まで）、中日の対立による反動、航空・船路の拡大を挙げた。中国政府が日本への訪問自粛を勧告した昨年11月から今年10月までに、日本を訪れた中国人は475万人（51%）減り、訪韓中国人は152万人増えた。今冬の韓中路線の運航予定便数も前年同期より15.4%多い。台湾人は15.8%増の282万人、米国人は10.9%増の187万人で、米国人は5年連続で過去最多となる見通しだ。日本人は3.7%増の436万人にとどまり増加ペースが大きく鈍化する。ホン研究員は「2027年のインバウンド市場は急増期を過ぎ、堅調な成長を続ける」とし、「成長の幅は中国市場とウォン高が続くかどうかが左右する」と述べた。",
+    "海外旅行はさらに日本と中国に偏る。ヤノルジャリサーチのソ・デチョル上級研究員は、2027年の日本行きが6.7%増の1,216万人と最高記録を再び更新し、中国行きが8.0%増の392万人とベトナムを抜いて2番目に多く訪れる海外旅行先になると予測した。両国で全体の約52%を占め、両国の増加分だけで105万6,000人と全体の純増（105万8,000人）に迫る。日本は冬の路線運航計画が約14%増え、中国は韓国人のビザ免除入国が2028年末まで延長され、韓中航空旅客の運送権も週608回から664回へ約9%拡大した。一方、ベトナム行きは373万人（-7.7%）、タイ行きは94万人（-15.9%）と3年連続で減り、目的地による二極化が続く。ソ研究員は「ベトナムを訪れる外国人全体は過去最多を更新する中で、韓国人だけが特に減っている」とし、日本という強い代替先とパッケージ・家族旅行中心の構造を原因に挙げた。",
+    "変数は為替だ。国際決済銀行（BIS）が集計した韓国の実質実効為替レート（2020年＝100）は、今年6月の83から11月に95.1へと反発した。ウォンの価値が上がると、外国人には韓国旅行が高くなり、韓国人には海外旅行が安くなる。海外旅行客と訪韓客の差は2025年の1,061万人から今年702万人、来年497万人へと縮まる。ヤノルジャリサーチが人数だけで単純計算すると、観光収支の均衡に必要な1人当たり消費額の差は2025年の約56%から来年は約19%に減る。今年1～10月の観光収支の赤字も26億7,300万ドルと、前年同期（88億8,200万ドル）より約70%縮んだ。ただし見通しどおりになるには、2028年の訪韓客3,000万人目標まで1年でさらに392万人（15%）増える必要がある。",
+    "ゲートがボトルネックだ。韓国空港協会と韓国文化観光研究院によると、金海・清州空港の国際線ターミナル利用率はそれぞれ127%、128%で、すでに処理能力を超えている。今年1～10月の外国人入国者の91.3%は仁川・金海・済州空港に集中した。慶熙大学ホテル観光大学のチェ・ギュワン教授は、金海空港のスロット（発着時間帯）利用率が80%を超える8つの時間帯に大邱空港は32～70%にとどまる点を挙げ、大邱入国・金海出国の連携商品を提案した。大邱空港の入国者の10人に3人は釜山まで移動しており、空港別の受入能力を考慮して利用空港を再配分すれば総移動距離を約14%減らせるという分析だ。ヤノルジャリサーチのチャン・スチョン院長は、高速バスの英語予約が韓国の携帯電話番号を求めていたことや、過去にタクシーアプリが海外カードを拒否した事例を紹介した。昨年の文化体育観光部の外来観光客調査の原資料を分析すると、満足度は97.5%、2項目以上に不満を書いた回答者も75.9%が満足と答えたが、推薦意向は63.8%で、不満のない回答者（97.8%）より34ポイント低かった。チャン院長は「外国人のためのアプリを次々作るより、持っているカードをそのまま使えるようにするのが一番いい」と述べた。",
+    "実用情報：2027年の予測は訪韓客2,608万人（2,533万～2,683万人）、海外旅行客3,105万人（3,008万～3,219万人）で、訪韓の増加分は中国（858万人）・台湾（282万人）など中華圏と米国（187万人）がけん引する。政府は来年の目標に訪韓客2,700万人を掲げ、カン・ジョンウォン文化体育観光部観光政策室長は「100万人を上乗せして2,700万人を目指す」と述べ、5大地方空港を中心とした観光圏の造成、交通・決済の利便性改善、宿泊受入態勢の整備を進めるとした。旅行者にとっては、冬の韓中路線増便（運航予定便数+15.4%）とビザ免除（中国団体は2027年末まで、中国側は韓国を含む49か国の一般旅券に2028年末まで30日ビザ免除）が変数となる。地方空港からの入国・分散（大邱入国・金海出国）や訪韓・韓国国内旅行の相談はマントゥマンの国内旅行（#domestic）・グローバルライフ館（#living）、航空券と路線別座席ブロックは航空タブ（#flights）、企業・団体のインバウンド・MICEはメンバースツアーの企業・団体専用館（/corp/）で。予測値は為替・油価により変わり得るため、日程は出発前に公共機関・航空会社の告知で確認したい。（出典：韓国経済新聞 2026.12.29、ファイナンシャルニュース・ニュース1 2026.12.29）"
+   ],
+   "zh": [
+    "明年访问韩国的外国游客与出境旅游的韩国人预计都将创下历史新高。Yanolja Research于12月29日在首尔全球中心与美国普渡大学CHRIBA研究所、庆熙大学H&T Analytics中心联合举行“2027入境·出境需求预测与旅游战略”研讨会，发布了基于自有YARI模型的预测。2027年访韩游客为2,608万人次，比今年估计的2,297万人次增加311万（13.5%）；海外旅行者为3,105万人次，比今年的2,999万人次增加106万（3.5%）。按汇率和油价假设，预测区间为访韩游客2,533万—2,683万人次、海外旅行者3,008万—3,219万人次。访韩游客将连续三年、海外旅行者连续两年创历史新高。访韩预测上限也达不到政府明年2,700万人次的目标。",
+    "访韩增量约一半由中国游客贡献。Yanolja Research首席研究员Hong Seok-won预测，2027年中国访韩游客将达858万人次，比今年估计的706万人次增长21.6%，超过2016年807万人次的历史最高纪录。中国游客占全部访韩游客的32.9%，占净增量（311万）的48.9%（152万）。Hong研究员指出，拉动中国需求的是中国团体游客免签延长（至2027年末）、中日矛盾带来的溢出效应以及航空和海运线路的扩大。自去年11月中国政府劝告避免赴日旅游至今年10月，赴日中国游客减少475万（51%），访韩中国游客增加152万；今冬韩中航线计划执飞班次也比去年同期多15.4%。台湾游客预计增长15.8%至282万，美国游客增长10.9%至187万，美国游客将连续五年创新高。日本游客仅增长3.7%至436万，增速明显放缓。Hong研究员表示：“2027年入境市场将越过激增期，延续稳健增长”，“增长幅度取决于中国市场以及韩元强势能否持续”。",
+    "出境游进一步向日本和中国集中。Yanolja Research高级研究员Seo Dae-cheol预测，2027年赴日游客将增长6.7%至1,216万，再次刷新最高纪录；赴华游客增长8.0%至392万，超过越南成为第二大海外旅行目的地。两国合计约占全部的52%，两国增量达105.6万，接近整体净增的105.8万。日本冬季航线计划增加约14%；韩国人免签入境中国延长至2028年末；韩中航空客运航权也在5月航空会谈后由每周608班增至664班，增加约9%。相反，赴越南373万（-7.7%）、赴泰国94万（-15.9%），连续三年减少，目的地两极分化持续。Seo研究员表示：“访问越南的外国游客整体创历史新高，唯独韩国人在减少”，并将日本这一强有力的替代目的地以及以跟团游、家庭游为主的结构列为主因。",
+    "变量是汇率。国际清算银行（BIS）统计的韩国实际有效汇率（2020年=100）从今年6月的83回升至11月的95.1。韩元升值会让外国人觉得韩国旅行更贵，让韩国人觉得海外旅行更便宜。出境与访韩人数差将从2025年的1,061万缩小至今年的702万、明年的497万。Yanolja Research仅按人数简单计算，实现旅游收支平衡所需的人均消费差将从2025年的约56%降至明年的约19%。今年1—10月旅游收支逆差为26.73亿美元，较去年同期（88.82亿美元）减少约70%。不过要实现预测，距2028年访韩3,000万人次目标还需在一年内再增加392万（15%）。",
+    "门户成为瓶颈。据韩国机场协会和韩国文化观光研究院，金海、清州机场国际线航站楼利用率分别为127%和128%，已超出处理能力。今年1—10月91.3%的外国入境者集中在仁川、金海、济州机场。庆熙大学酒店观光大学教授Choi Gyu-wan指出，在金海机场航班时刻（起降时段）利用率超过80%的8个时段，大邱机场仅为32%—70%，并提出大邱入境、金海出境的联动产品。大邱机场入境者中十人有三人前往釜山；分析认为，若按机场承载能力重新分配入境机场，可将总移动距离减少约14%。Yanolja Research院长Jang Su-cheong举例说，高速巴士英文预订要求韩国手机号，过去的出租车App也曾拒收海外银行卡。分析去年文化体育观光部外国游客调查原始数据，满意度为97.5%，提出两项以上不满的受访者中也有75.9%表示满意，但推荐意向仅63.8%，比没有不满的受访者（97.8%）低34个百分点。Jang院长说：“与其不断为外国人开发App，不如让他们直接用自己手里的卡，这样最好。”",
+    "实用信息：2027年预测为访韩游客2,608万人次（2,533万—2,683万）、海外旅行者3,105万人次（3,008万—3,219万），访韩增量由中国（858万）、台湾（282万）等中华圈及美国（187万）带动。政府提出明年访韩游客2,700万人次目标，文化体育观光部观光政策室长Kang Jeong-won表示要“再加100万，争取2,700万”，并将推进以五大地方机场为中心的旅游圈建设、交通与支付便利改善以及住宿接待能力整备。对旅行者而言，变量是冬季韩中航线增班（计划班次+15.4%）和免签（中国团体游客至2027年末；中方对包括韩国在内的49国普通护照至2028年末实施30天免签）。地方机场入境与分散（大邱入境、金海出境）及访韩、韩国国内旅行咨询请在ManToMan Korea国内旅行（#domestic）·全球生活馆（#living），机票与各航线座位区块在航空标签（#flights），企业·团体入境与MICE请在MEMBERS Tour企业·团体专用馆（/corp/）。预测可能随汇率、油价变化，出发前请在公共机构、航空公司公告确认日程。（来源：韩国经济新闻 2026.12.29、Financial News·News1 2026.12.29）"
+   ]
+  },
+  "pass": {
+   "city": {
+    "ko": "서울·김해·청주·대구 / 중국·일본·대만·미국",
+    "en": "Seoul, Gimhae, Cheongju & Daegu / China, Japan, Taiwan & the US",
+    "ja": "ソウル・金海・清州・大邱／中国・日本・台湾・米国",
+    "zh": "首尔·金海·清州·大邱／中国·日本·台湾·美国"
+   },
+   "kind": "korea",
+   "note": {
+    "ko": "방한·지방공항 입국 상담은 맨투맨 국내 여행(#domestic)·글로벌 라이프관(#living), 항공권·좌석 블록은 항공 탭(#flights), 기업·단체 인바운드·MICE는 /corp/ 기업·단체 전용관에서. 방한 동향은 Korea Pass에서.",
+    "en": "Inquiries on inbound and local-airport arrivals are at MAN TO MAN Korea's domestic travel (#domestic) and Global Living (#living), flights and seat blocks on the flights tab (#flights), and corporate, association and MICE inbound at the corporate desk, /corp/. Inbound trends continue on Korea Pass.",
+    "ja": "訪韓・地方空港入国の相談はマントゥマンの国内旅行（#domestic）・グローバルライフ館（#living）、航空券・座席ブロックは航空タブ（#flights）、企業・団体のインバウンド・MICEは/corp/企業・団体専用館で。訪韓動向はKorea Passで。",
+    "zh": "访韩与地方机场入境咨询请在ManToMan Korea国内旅行（#domestic）·全球生活馆（#living），机票与座位区块在航空标签（#flights），企业·团体入境与MICE请在/corp/企业·团体专用馆。访韩动态见Korea Pass。"
+   }
+  }
+ },
+ {
+  "id": "hwacheon-sancheoneo-festival-2027-booking-dec31",
+  "cat": "korea",
+  "featured": "top",
+  "date": "2026-12-30T07:50:00+09:00",
+  "read": 7,
+  "byline": {
+   "ko": "SL 휴먼타임즈 로컬·축제 취재팀 / 사진 자료사진",
+   "en": "Reporting by SL Human Times Local & Festivals desk / Photos: file",
+   "ja": "取材・文 SL ヒューマンタイムズ 地域・祭り取材班／写真＝資料",
+   "zh": "采访·文 SL 人类时报 地方·庆典采访组／照片＝资料"
+  },
+  "place": {
+   "ko": "강원 화천",
+   "en": "Hwacheon, Gangwon",
+   "ja": "江原・華川",
+   "zh": "江原华川"
+  },
+  "title": {
+   "ko": "2027 화천산천어축제 1월 9일 개막 — 예약 얼음낚시 온라인 예매, 내일(31일) 오후 3시 시작",
+   "en": "Hwacheon Sancheoneo Ice Festival 2027 opens on 9 January — online booking for reserved ice fishing starts tomorrow (31st) at 3 p.m.",
+   "ja": "2027華川サンチョノ（ヤマメ）氷祭り、1月9日開幕——予約制氷釣りのオンライン販売は明日31日午後3時開始",
+   "zh": "2027华川山鳟鱼冰节1月9日开幕——预约制冰钓线上预售明日（31日）下午3时开启"
+  },
+  "dek": {
+   "ko": "2027 얼음나라화천 산천어축제가 2027년 1월 9일(토)부터 31일(일)까지 23일간 강원특별자치도 화천군 화천읍 화천천과 읍내 일대에서 열린다. 예약제로 운영하는 얼음낚시 온라인 예매는 12월 31일(목) 오후 3시 우리은행 2TM(투더문) 홈페이지와 앱에서 시작되며, 예약 낚시터의 동시 최대 수용 인원은 5,400명이다. 체험료는 중학생 이상 일반 25,000원, 외국 여권 소지자를 포함한 우대 20,000원이고, 화천사랑상품권·농특산물 교환권 15,000원 상당을 돌려받아 실부담은 일반 1만 원 수준이다. 올해는 산천어 코타와 핀란드 사우나가 새로 들어서고, 개막 밤에는 드론·레이저 미디어쇼가 열린다. 기상·결빙 여건에 따라 일정과 예매 시각이 조정될 수 있다.",
+   "en": "The 2027 Ice Country Hwacheon Sancheoneo Ice Festival runs for 23 days from Saturday 9 January to Sunday 31 January 2027 along the Hwacheon Stream and around Hwacheon-eup, Hwacheon County, Gangwon. Online booking for reserved ice fishing opens at 3 p.m. on Thursday 31 December on Woori Bank's 2TM (To the Moon) website and app, with up to 5,400 people at the reserved fishing site at once. The experience fee is KRW 25,000 for middle-school students and older, or KRW 20,000 at the reduced rate including foreign passport holders, with KRW 15,000 back in Hwacheon Sarang gift certificates or farm-produce vouchers. New this year are Sancheoneo Kota huts and a Finnish sauna, and a drone and laser media show on opening night. Dates and booking times may change with weather and ice conditions.",
+   "ja": "2027年の「氷の国・華川サンチョノ（ヤマメ）氷祭り」が2027年1月9日（土）から31日（日）まで23日間、江原特別自治道華川郡華川邑の華川川と邑内一帯で開かれる。予約制の氷釣りのオンライン販売は12月31日（木）午後3時にウリ銀行2TM（トゥ・ザ・ムーン）の公式サイトとアプリで始まり、予約釣り場の同時最大収容人数は5,400人。体験料は中学生以上が一般25,000ウォン、海外旅券所持者を含む優待が20,000ウォンで、華川サランバウチャー・農特産物交換券15,000ウォン相当が戻る。今年はサンチョノ・コタとフィンランド式サウナが新設され、開幕の夜にはドローンとレーザーのメディアショーが行われる。天候・結氷状況により日程や販売時刻が調整される場合がある。",
+   "zh": "2027年华川山鳟鱼冰节将于2027年1月9日（周六）至31日（周日）在江原特别自治道华川郡华川邑华川川及邑内一带举行，为期23天。预约制冰钓的线上预售于12月31日（周四）下午3时在友利银行2TM（To The Moon）官网及App开启，预约钓场同时最多容纳5,400人。体验费初中生以上普通25,000韩元、含持外国护照者在内的优惠20,000韩元，可获价值15,000韩元的华川爱心商品券或农特产品兑换券。今年新设山鳟鱼Kota木屋与芬兰桑拿，开幕之夜将上演无人机与激光媒体秀。日程与预售时间可能因天气、结冰情况调整。"
+  },
+  "img": {
+   "src": "assets/img/hwacheon_sancheoneo.jpg",
+   "cap": {
+    "ko": "2023년 화천산천어축제 얼음낚시터의 모습. 2027년 축제는 1월 9일부터 31일까지 23일간 화천천 일대에서 열린다. (자료사진)",
+    "en": "The ice-fishing ground at the 2023 Hwacheon Sancheoneo Ice Festival. The 2027 festival runs for 23 days from 9 to 31 January along the Hwacheon Stream. (File photo)",
+    "ja": "2023年華川サンチョノ氷祭りの氷釣り場。2027年の祭りは1月9日から31日まで23日間、華川川一帯で開かれる。（資料写真）",
+    "zh": "2023年华川山鳟鱼冰节的冰钓场。2027年节庆将于1月9日至31日举行，为期23天，地点在华川川一带。（资料照片）"
+   }
+  },
+  "inline": {
+   "src": "assets/img/hwacheon_eup.jpg",
+   "cap": {
+    "ko": "화천읍 전경. 축제가 열리는 화천천이 읍내를 가로지른다. (자료사진)",
+    "en": "Hwacheon-eup. The Hwacheon Stream, where the festival is held, runs through the town. (File photo)",
+    "ja": "華川邑の全景。祭りが開かれる華川川が邑内を流れる。（資料写真）",
+    "zh": "华川邑全景。节庆举办地华川川穿城而过。（资料照片）"
+   }
+  },
+  "body": {
+   "ko": [
+    "강원 화천천이 다시 얼음 축제장으로 바뀐다. 화천군과 재단법인 나라는 2027년 1월 9일(토)부터 1월 31일(일)까지 23일간 강원특별자치도 화천군 화천읍 산천어길 79 화천천과 읍내 일대에서 '2027 얼음나라화천 산천어축제'를 연다. 매년 100만 명 넘게 찾는 겨울축제로, 2011년 미국 CNN이 꼽은 '겨울의 7대 불가사의' 중 하나다. 축제장 입장은 무료이고 얼음낚시·맨손잡기·눈썰매 같은 개별 체험에만 요금이 붙는다. 축제에 앞서 12월 26일 선등거리 점등식과 함께 세계 최대 규모 실내얼음조각광장이 문을 열어 시즌이 시작됐다. 개막일인 1월 9일 밤에는 그동안 축제 시작을 알리던 불꽃놀이 대신 드론과 레이저를 결합한 미디어쇼가 펼쳐진다.",
+    "예약제 얼음낚시 온라인 예매는 12월 31일(목) 오후 3시에 열린다. 예매처는 우리은행 2TM(투더문) 공식 홈페이지(2tm.co.kr)와 앱이다. 대상은 축제장 상류(배머리교 하단~배머리보)의 예약접수 얼음낚시로, 동시 최대 5,400명이 들어갈 수 있다. 예매자도 이용일 당일 예약접수처에서 예매 내역과 본인 확인을 거쳐 표를 받아야 하고, 한 사람이 일행 몫까지 예매했다면 그 사람이 도착해야 일행 표가 나온다. 예약되지 않은 잔여석은 당일 현장에서 판다. 축제장 하류(제1터널~가동보)의 현장접수 낚시터는 동시 최대 8,000명으로 선착순이며 주말에는 오전에 마감되는 경우가 많다. 예약 낚시터는 주말 2개소, 평일 1개소를 연다. 예매 일정은 시스템 준비 상황과 운영 여건에 따라 바뀔 수 있다.",
+    "체험료는 중학생 이상 일반 25,000원, 우대 20,000원이다. 우대 대상에는 초등학생, 미성년 자녀가 2명 이상인 다자녀 가족, 만 65세 이상, 장애인, 국가유공자, 국외 여권을 가진 외국인, 군장병 등이 포함되며 증명서를 지참해야 한다. 초등학생 미만은 보호자와 함께면 무료다. 유료 체험객에게는 15,000원 상당의 농특산물 교환권 또는 화천사랑상품권이 하루씩 번갈아 제공된다. 상품권을 모두 쓰면 일반은 실부담 1만 원, 외국 여권 소지자는 5,000원 수준이다. 잡은 산천어는 유료 입장객 1인당 최대 4마리까지 가져갈 수 있고, 축제장 회센터나 구이터에서 회·구이로 먹을 수 있다. 운영 시간은 평일 오전 9시~오후 6시(접수 오전 8시 30분~오후 5시), 주말 오전 8시 30분~오후 6시(접수 오전 7시~오후 5시)이며 야간 낚시는 오후 6시~9시에 이어진다. 맨손잡기는 만 14세 이상만 참여할 수 있다.",
+    "새 콘텐츠는 '북유럽 겨울'이다. 화천군과 재단은 올해 산천어 코타와 핀란드 사우나를 새로 선보인다. 핀란드 전통 오두막에서 착안한 산천어 코타 5동은 구이 시설과 좌석을 갖추고 2시간에 2만 원(화천사랑상품권 1만 원 제공)으로 현장 접수한다. 핀란드 사우나는 스노우펀파크 뒤편에 들어서 30분에 1만 원(화천사랑상품권 1만 원 제공)이며, 산천어 맨손잡기 참가자는 무료로 이용할 수 있다. 12월 26일 개장한 실내얼음조각광장은 2027년 2월 9일까지 열린다. 중국 하얼빈 기술진이 참여해 1,700㎡ 공간에 얼음 조각 8,500여 개를 쓴 세계 최대 규모로, 회전 얼음썰매 체험도 마련됐다. 화천읍 중앙로 선등거리에는 지역 어르신들이 1년간 손수 만든 산천어등이 불을 밝힌다. 축제 기간 매주 토요일 밤(1월 9·16·23·30일) 선등거리는 차 없는 거리로 바뀌어 관광객과 주민이 함께 공연을 즐긴다.",
+    "변수는 얼음이다. 재단법인 나라는 12월 21일 공지에서 최근 이상고온과 강우로 축제장 결빙 상황을 주의 깊게 살피고 있다며 기상 및 결빙 여건에 따라 축제 일정이 조정될 수 있다고 밝혔다. 예매 일정도 시스템 준비 상황과 운영 여건에 따라 변경될 수 있다. 화천군도 결빙 상황에 따라 일정이 조정될 수 있으니 방문 전 공식 누리집 공지사항을 확인해 달라고 안내했다. 겨울 산간 도로는 결빙이 잦아 대중교통이나 단체 차량을 이용하는 편이 안전하다. 화천사랑상품권은 화천 지역 식당·숙박·소매점 등에서 현금처럼 쓸 수 있으나 다른 축제 체험비에는 쓸 수 없다. 주말 낮은 인파가 가장 몰리는 시간대여서 예약과 주차 계획을 미리 세워 두는 것이 좋다.",
+    "실용 정보: 2027 화천산천어축제는 1월 9일(토)~31일(일) 23일간 화천군 화천읍 화천천과 읍내 일대에서 열린다. 예약 얼음낚시 온라인 예매는 12월 31일(목) 오후 3시 우리은행 2TM(투더문) 홈페이지(2tm.co.kr)·앱에서 시작하며, 예매는 회원가입 뒤 이용일을 고르는 방식이어서 미리 가입해 두면 편하다. 예매 후에는 당일 현장 발권과 본인 확인이 필요하고, 취소·변경 규정은 예매처 안내를 확인해야 한다. 체험료는 일반 25,000원, 우대 20,000원(외국 여권 소지자 포함), 상품권·교환권 15,000원 상당 환급이다. 운영은 평일 09:00~18:00(접수 08:30~17:00), 주말 08:30~18:00(접수 07:00~17:00), 야간 18:00~21:00. 문의는 재단법인 나라 1688-3005, 공식 누리집 narafestival.com. 일정과 예매 시각은 기상·결빙 여건에 따라 바뀔 수 있으므로 출발 전 공지를 확인해야 한다. 강원 겨울축제 일정과 지역 여행은 mantomankorea.com 국내 여행(#domestic)·글로벌 라이프관(#living)에서, 기업·단체 견적은 멤버스투어 기업·단체 전용관(/corp/)에서 상담할 수 있으며, 자세한 소식은 Korea Pass에서 이어 볼 수 있다. (출처: 2026.12.29 보도, 재단법인 나라 공지)"
+   ],
+   "en": [
+    "The Hwacheon Stream in Gangwon is turning back into an ice festival ground. Hwacheon County and the Nara Foundation will hold the 2027 Ice Country Hwacheon Sancheoneo Ice Festival for 23 days from Saturday 9 January to Sunday 31 January at the Hwacheon Stream and around Hwacheon-eup (79 Sancheoneo-gil), Hwacheon County, Gangwon. More than a million people visit each year; CNN named it one of the seven winter wonders in 2011. Entry to the festival ground is free, with fees only for individual activities such as ice fishing, bare-hand catching and sledding. Ahead of the main event, the lantern street was lit and the world's largest indoor ice sculpture plaza opened on 26 December. On the opening night of 9 January, a media show combining drones and lasers replaces the fireworks that used to start the festival.",
+    "Online booking for reserved ice fishing opens at 3 p.m. on Thursday 31 December on Woori Bank's 2TM (To the Moon) official website (2tm.co.kr) and app. It covers the reserved fishing area upstream (below Baemeori Bridge to Baemeori weir), which takes up to 5,400 people at once. People who book must still collect a ticket at the reserved desk on the day after checking their booking and identity; if one person booked for a group, that person must arrive for the group's tickets to be issued. Unsold places are sold on site that day. The walk-in fishing area downstream (first tunnel to Gadongbo weir) takes up to 8,000 at once, first come first served, and often closes by morning at weekends. The reserved area operates two sites at weekends and one on weekdays. The booking schedule may change with system preparation and operating conditions.",
+    "The fee is KRW 25,000 for general visitors from middle school upward and KRW 20,000 at the reduced rate. The reduced rate covers elementary pupils, families with two or more minor children, people aged 65 or over, people with disabilities, national merit awardees, foreign visitors holding a foreign passport, serving conscripts and others, with proof required. Children under elementary school age enter free with a guardian. Paying visitors receive the equivalent of KRW 15,000 in local farm-produce vouchers or Hwacheon Sarang gift certificates, alternating by day. If the vouchers are fully used, the net cost is about KRW 10,000 for general visitors and about KRW 5,000 for foreign passport holders. Paying entrants may take home up to four trout each and can eat them raw or grilled at the festival's sashimi centre or grill area. Hours are 9 a.m.–6 p.m. on weekdays (registration 8:30 a.m.–5 p.m.) and 8:30 a.m.–6 p.m. at weekends (registration 7 a.m.–5 p.m.); night fishing runs 6–9 p.m. Bare-hand catching is open to people aged 14 or over only.",
+    "The new theme is “Nordic winter”. Hwacheon County and the foundation are introducing Sancheoneo Kota huts and a Finnish sauna. Five Sancheoneo Kota huts modelled on traditional Finnish cabins, with grilling facilities and seating, are booked on site at KRW 20,000 for two hours (KRW 10,000 back in Hwacheon Sarang gift certificates). The Finnish sauna behind Snow Fun Park costs KRW 10,000 for 30 minutes (KRW 10,000 back in gift certificates), and participants in bare-hand trout catching use it free. The indoor ice sculpture plaza that opened on 26 December runs to 9 February 2027; built with craftsmen from Harbin, China, who used about 8,500 ice sculptures for a 1,700 m² space, it is the world's largest and includes a spinning ice sled ride. Along the lantern street on Jungang-ro in Hwacheon-eup, trout lanterns hand-made over a year by local elders are lit. On Saturday nights during the festival (9, 16, 23 and 30 January) the lantern street becomes a car-free street where visitors and residents enjoy performances.",
+    "The variable is ice. In a notice on 21 December the Nara Foundation said it was closely watching ice conditions on the festival ground after unseasonably warm weather and rain, and that the festival schedule may be adjusted depending on weather and ice conditions. The booking schedule may also change with system preparation and operating conditions. Hwacheon County also advised visitors to check the official website's notices before travelling because dates may be adjusted for ice conditions. Winter mountain roads freeze often, so public transport or group vehicles are safer. Hwacheon Sarang gift certificates can be used like cash at local restaurants, lodgings and shops but not for other festival activities. Weekend daytime is the busiest period, so plan bookings and parking in advance.",
+    "Practical notes: The 2027 Hwacheon Sancheoneo Ice Festival runs 9–31 January at the Hwacheon Stream and around Hwacheon-eup, Hwacheon County. Online booking for reserved ice fishing opens at 3 p.m. on Thursday 31 December on Woori Bank 2TM (2tm.co.kr) and the app; the booking process chooses a date after signing up, so registering in advance helps. After booking, collect the ticket on site with identity verification; check the booking site for cancellation and change rules. Fees: KRW 25,000 general, KRW 20,000 reduced (including foreign passport holders), with KRW 15,000 back in vouchers. Hours: weekdays 09:00–18:00 (registration 08:30–17:00), weekends 08:30–18:00 (registration 07:00–17:00), night fishing 18:00–21:00. Inquiries: Nara Foundation 1688-3005; official website narafestival.com. Dates and booking times can change with weather and ice conditions, so check notices before setting out. Gangwon winter festival schedules and local travel continue at mantomankorea.com's domestic travel (#domestic) and Global Living (#living); corporate and group quotes at MEMBERS Tour's corporate desk (/corp/); more on Korea Pass. (Sources: reports of 29 December 2026 and Nara Foundation notices)"
+   ],
+   "ja": [
+    "江原・華川川が再び氷の祭り会場に変わる。華川郡と財団法人ナラは2027年1月9日（土）から1月31日（日）までの23日間、江原特別自治道華川郡華川邑サンチョノ路79の華川川と邑内一帯で「2027 氷の国・華川サンチョノ（ヤマメ）氷祭り」を開く。毎年100万人以上が訪れる冬祭りで、2011年に米CNNが選んだ「冬の七不思議」の一つだ。会場への入場は無料で、氷釣り・素手捕り・雪そりなど個別体験にのみ料金がかかる。祭りに先立ち、12月26日に提灯通りの点灯式とともに世界最大規模の屋内氷像広場がオープンし、シーズンが始まった。開幕日の1月9日の夜には、これまで祭りの始まりを知らせてきた花火に代わり、ドローンとレーザーを組み合わせたメディアショーが行われる。",
+    "予約制の氷釣りのオンライン販売は12月31日（木）午後3時に始まる。販売窓口はウリ銀行2TM（トゥ・ザ・ムーン）の公式サイト（2tm.co.kr）とアプリ。対象は会場上流（ペモリ橋下～ペモリ堰）の予約制氷釣りで、同時に最大5,400人が入場できる。予約者も利用日の当日に予約窓口で予約内容と本人確認を経て券を受け取る必要があり、1人が同行者分まで予約した場合はその本人が到着しないと同行者の券も出ない。予約されなかった残席は当日現地で販売する。会場下流（第1トンネル～可動堰）の現場受付釣り場は同時最大8,000人で先着順、週末は午前中に締め切られることが多い。予約釣り場は週末2か所、平日1か所を開く。販売日程はシステム準備や運営事情により変わる場合がある。",
+    "体験料は中学生以上が一般25,000ウォン、優待20,000ウォン。優待対象は小学生、未成年の子どもが2人以上の多子世帯、満65歳以上、障害者、国家有功者、海外旅券を持つ外国人、軍兵士などで、証明書の持参が必要だ。小学生未満は保護者同伴なら無料。有料体験者には15,000ウォン相当の農特産物交換券または華川サランバウチャーが日替わりで交互に渡される。商品券をすべて使えば、一般は実質1万ウォン、海外旅券所持者は5,000ウォン程度になる。釣ったサンチョノは有料入場者1人につき最大4匹まで持ち帰ることができ、会場の刺身センターや焼き場で刺身・焼き魚として食べられる。運営時間は平日午前9時～午後6時（受付午前8時30分～午後5時）、週末午前8時30分～午後6時（受付午前7時～午後5時）、夜釣りは午後6時～9時まで続く。素手捕りは満14歳以上のみ参加できる。",
+    "新しいコンテンツは「北欧の冬」だ。華川郡と財団は今年、サンチョノ・コタとフィンランド式サウナを新たに披露する。フィンランドの伝統的な小屋に着想したサンチョノ・コタ5棟は焼き場と席を備え、2時間2万ウォン（華川サランバウチャー1万ウォン還元）で当日現地受付だ。フィンランド式サウナはスノーファンパーク裏手に設けられ、30分1万ウォン（華川サランバウチャー1万ウォン還元）で、サンチョノの素手捕り参加者は無料で利用できる。12月26日に開場した屋内氷像広場は2027年2月9日まで開かれる。中国ハルビンの技術陣が参加し、1,700㎡の空間に氷像約8,500個を使った世界最大規模で、回転する氷そり体験も用意された。華川邑中央路の提灯通りでは、地域の年配者たちが1年かけて手作りしたサンチョノ灯が明かりをともす。祭り期間中の毎週土曜の夜（1月9・16・23・30日）、提灯通りは車のない通りに変わり、観光客と住民が一緒に公演を楽しむ。",
+    "変数は氷だ。財団法人ナラは12月21日の告知で、最近の異常高温と降雨により会場の結氷状況を注意深く見ているとして、気象・結氷状況によって祭りの日程が調整される場合があると明らかにした。販売日程もシステム準備状況や運営事情により変わる場合がある。華川郡も結氷状況により日程が調整される場合があるため、訪問前に公式サイトのお知らせを確認するよう案内した。冬の山間道路は凍結しやすいため、公共交通や団体車両の利用が安全だ。華川サランバウチャーは地域の食堂・宿泊・小売店などで現金のように使えるが、他の祭り体験費には使えない。週末の昼間は人出が最も多い時間帯のため、予約と駐車の計画を前もって立てておきたい。",
+    "実用情報：2027華川サンチョノ氷祭りは1月9日（土）～31日（日）の23日間、華川郡華川邑の華川川と邑内一帯で開かれる。予約氷釣りのオンライン販売は12月31日（木）午後3時にウリ銀行2TM（トゥ・ザ・ムーン）公式サイト（2tm.co.kr）・アプリで始まり、会員登録後に利用日を選ぶ方式のため、事前の登録が便利だ。予約後は当日、現地での発券と本人確認が必要で、キャンセル・変更規定は販売窓口の案内を確認したい。料金は一般25,000ウォン、優待20,000ウォン（海外旅券所持者を含む）、商品券・交換券15,000ウォン相当還元。運営は平日09:00～18:00（受付08:30～17:00）、週末08:30～18:00（受付07:00～17:00）、夜間18:00～21:00。問い合わせは財団法人ナラ 1688-3005、公式サイト narafestival.com。日程と販売時刻は気象・結氷状況により変わる場合があるため、出発前にお知らせを確認する必要がある。江原の冬祭りの日程と地域旅行はmantomankorea.comの国内旅行（#domestic）・グローバルライフ館（#living）で、企業・団体の見積もりはメンバースツアーの企業・団体専用館（/corp/）で相談でき、詳しい情報はKorea Passで続けて見られる。（出典：2026年12月29日の報道、財団法人ナラの告知）"
+   ],
+   "zh": [
+    "江原华川川再次变身为冰雪节庆会场。华川郡与财团法人Nara将于2027年1月9日（周六）至1月31日（周日）在江原特别自治道华川郡华川邑山鳟鱼路79的华川川及邑内一带举行为期23天的“2027冰之国·华川山鳟鱼冰节”。该冬季节庆每年吸引逾百万人，2011年被美国CNN列为“冬季七大奇观”之一。进入会场免费，仅冰钓、徒手抓鱼、雪橇等个别体验项目收费。节庆前夕，12月26日灯笼街点亮仪式与世界最大室内冰雕广场同步开放，拉开冬季序幕。开幕日1月9日晚，将以无人机与激光结合的媒体秀取代以往宣告节庆开始的烟花表演。",
+    "预约制冰钓的线上预售于12月31日（周四）下午3时开启，预售平台为友利银行2TM（To The Moon）官网（2tm.co.kr）及App。预售对象为会场上游（培头桥下至培头堰）的预约制冰钓，同时最多容纳5,400人。预约者也须在利用日当天在预约窗口核对预约信息与本人身份后领取门票；一人为同行者预订时，须该人到场才能领取同行者门票。未预约的剩余名额于当天现场出售。会场下游（第1隧道至可动堰）的现场受理钓场同时最多容纳8,000人，先到先得，周末多在上午截止。预约钓场周末开放2处、平日开放1处。预售日程可能因系统准备与运营情况而调整。",
+    "体验费为初中生以上普通25,000韩元、优惠20,000韩元。优惠对象包括小学生、有2名以上未成年子女的多子女家庭、65岁以上、残障人士、国家有功者、持外国护照的外国人、现役军人等，须携带证明。小学以下儿童在监护人陪同下免费。付费体验者可隔日交替获得价值15,000韩元的农特产品兑换券或华川爱心商品券。若商品券全部用尽，普通实际负担约1万韩元，持外国护照者约5,000韩元。付费入场者每人最多可带走4条山鳟鱼，并可在会场生鱼片中心或烤鱼区做成生鱼片、烤鱼享用。运营时间为平日09:00—18:00（受理08:30—17:00）、周末08:30—18:00（受理07:00—17:00），夜间冰钓18:00—21:00。徒手抓鱼仅限满14岁者参加。",
+    "新内容是“北欧之冬”。华川郡与财团今年全新推出山鳟鱼Kota木屋与芬兰桑拿。借鉴芬兰传统木屋的山鳟鱼Kota共5栋，配有烤制设施与座位，现场受理，2小时2万韩元（返还1万韩元华川爱心商品券）。芬兰桑拿设在Snow Fun Park后方，30分钟1万韩元（返还1万韩元华川爱心商品券），参加徒手抓山鳟鱼者可免费使用。12月26日开放的室内冰雕广场将开放至2027年2月9日；中国哈尔滨技术团队参与，用约8,500件冰雕打造1,700平方米空间，规模为世界最大，还设有旋转冰橇体验。华川邑中央路灯笼街上，当地长者用一年时间亲手制作的山鳟鱼灯点亮夜色。节庆期间每周六晚（1月9、16、23、30日），灯笼街变为无车街区，游客与居民一同欣赏演出。",
+    "变数是冰。财团法人Nara在12月21日公告中表示，受近期异常高温与降雨影响，正密切关注会场结冰情况，节庆日程可能随气象与结冰条件调整。预售日程也可能因系统准备与运营情况变动。华川郡也提示日程可能随结冰情况调整，出行前请查看官网公告。冬季山区道路易结冰，乘坐公共交通或团体车辆更安全。华川爱心商品券可在当地餐厅、住宿、零售店等像现金一样使用，但不能用于其他节庆体验项目。周末白天人流最集中，建议提前安排预约与停车。",
+    "实用信息：2027华川山鳟鱼冰节于1月9日（周六）至31日（周日）在江原华川郡华川邑华川川及邑内一带举行，为期23天。预约冰钓线上预售于12月31日（周四）下午3时在友利银行2TM（To The Moon）官网（2tm.co.kr）及App开启，采取注册会员后选择利用日的方式，提前注册更便利。预约后须当天现场取票并核验本人身份，取消·变更规定请查看预售平台说明。费用：普通25,000韩元、优惠20,000韩元（含持外国护照者），返还价值15,000韩元商品券·兑换券。运营：平日09:00—18:00（受理08:30—17:00）、周末08:30—18:00（受理07:00—17:00）、夜间18:00—21:00。咨询：财团法人Nara 1688-3005，官网 narafestival.com。日程与预售时间可能随气象·结冰情况变化，出发前请确认公告。江原冬季节庆日程与当地旅行可在mantomankorea.com国内旅行（#domestic）·全球生活馆（#living）查看，企业·团体报价请在MEMBERS Tour企业·团体专用馆（/corp/）咨询，更多消息见Korea Pass。（来源：2026年12月29日报道、财团法人Nara公告）"
+   ]
+  },
+  "pass": {
+   "city": {
+    "ko": "강원 화천",
+    "en": "Hwacheon, Gangwon",
+    "ja": "江原・華川",
+    "zh": "江原华川"
+   },
+   "kind": "korea",
+   "note": {
+    "ko": "강원 겨울축제 일정·화천 지역 여행 상담은 맨투맨 국내 여행(#domestic)·글로벌 라이프관(#living), 기업·단체 견적은 /corp/ 기업·단체 전용관에서. 축제 소식은 Korea Pass에서.",
+    "en": "For Gangwon winter festival schedules and Hwacheon travel, see MAN TO MAN Korea's domestic travel (#domestic) and Global Living (#living); corporate and group quotes at the corporate desk, /corp/. Festival news continues on Korea Pass.",
+    "ja": "江原の冬祭りの日程・華川の地域旅行の相談はマントゥマンの国内旅行（#domestic）・グローバルライフ館（#living）、企業・団体の見積もりは/corp/企業・団体専用館で。祭りのニュースはKorea Passで。",
+    "zh": "江原冬季节庆日程与华川当地旅行咨询请在ManToMan Korea国内旅行（#domestic）·全球生活馆（#living），企业·团体报价请在/corp/企业·团体专用馆。节庆消息见Korea Pass。"
+   }
+  }
+ },
+ {
   "id": "kto-5050-regional-tourism-yangyang-shanghai",
   "cat": "korea",
   "featured": "hero",

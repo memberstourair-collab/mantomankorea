@@ -103,3 +103,12 @@ SL 휴먼타임즈(SL Human Times) 프로토타입의 사진은 위키미디어 
 ## 2026-12-29 — SL 휴먼타임즈 12/29 기사 2편 사진 재사용
 
 - 새 사진을 추가하지 않고 기존 사진을 재사용했습니다 — yangyang.jpg(대표)·shanghai.jpg(본문) : 한국관광공사 지역관광·양양~상하이 기사 / incheon.jpg(대표)·hiroshima.jpg(본문) : 2027 새해 여행 트렌드·유류할증료·진에어 호찌민 기사. 네 장 모두 위 표의 Wikimedia Commons 자유 라이선스 자료사진입니다.
+
+## 2026-12-30 — SL 휴먼타임즈 12/30 기사 2편 사진 (신규 1장 · 재사용 3장)
+
+| 파일 | 설명 | Commons 파일 문서 | 저작자 | 라이선스 |
+|---|---|---|---|---|
+| hwacheon_eup.jpg | 화천읍 전경 (한국학중앙연구원 향토문화전자대전) | https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Hwacheon-eup.jpg | Academy of Korean Studies | KOGL Type 1 (공공누리 제1유형 출처표시) |
+
+- 라이선스 문서: KOGL 제1유형 https://www.kogl.or.kr/info/licenseType1.do · 원본(한국학중앙연구원)을 880px JPEG(880×594)로 다시 저장해 사이트 안에 넣었습니다. (화천산천어축제 기사 본문 사진)
+- 새 사진을 추가하지 않고 기존 사진을 재사용했습니다 — incheon.jpg(대표)·cheongju.jpg(본문) : 2027 인·아웃바운드 전망 기사 / hwacheon_sancheoneo.jpg(대표) : 화천산천어축제 기사. 세 장 모두 위 표의 Wikimedia Commons 자유 라이선스 자료사진입니다.

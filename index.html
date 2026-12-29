@@ -2774,6 +2774,124 @@ html[lang^="zh"] .ins-page .lvh-step b,html[lang^="zh"] .ins-page .lvh-step p,ht
 #bohun .bhn-note{margin:8px 0 0;font-size:10.5px;line-height:1.55;color:var(--muted);
   word-break:keep-all;overflow-wrap:anywhere}
 html[dir="rtl"] #bohun .bhn-cta .t{text-align:right}
+
+/* ===== 2026-12-29 · 보훈 탭(여행 혜택 · 위탁병원 리스트 · 2027 보상금) ===== */
+#bohun .bhn-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;margin-top:12px;padding:4px;border-radius:16px;background:#F8F1E3;border:1px solid #EBD9B8}
+#bohun .bhn-tab{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:48px;padding:7px 4px;border-radius:12px;border:1px solid transparent;background:transparent;color:#6B5324;font-size:11.5px;font-weight:800;line-height:1.25;letter-spacing:-.01em;text-align:center;word-break:keep-all;overflow-wrap:anywhere;transition:background .15s,color .15s,box-shadow .15s}
+#bohun .bhn-tab .ic{font-size:15px;line-height:1}
+#bohun .bhn-tab:hover{background:rgba(255,255,255,.7)}
+#bohun .bhn-tab[aria-selected="true"]{background:linear-gradient(135deg,#0B8C86 0%,#075E5B 100%);color:#FFF9EC;box-shadow:0 10px 18px -14px rgba(7,94,91,.75)}
+#bohun .bhn-tab:focus-visible{outline:2px solid #0FA3A0;outline-offset:1px}
+#bohun .bhn-panel{margin-top:12px}
+#bohun .bhn-panel[hidden]{display:none!important}
+#bohun .bhn-panel .bhn-grid{margin-top:0}
+
+/* 🏥 위탁병원 리스트 */
+#bohun .bhn-hosp-top{display:flex;flex-wrap:wrap;align-items:center;gap:6px 7px}
+#bohun .bhn-chip{display:inline-flex;align-items:center;gap:4px;padding:3px 9px;border-radius:999px;font-size:10.5px;font-weight:800;line-height:1.4;background:#FFF8EA;border:1px solid #F1DCB4;color:#8A5B0E;white-space:nowrap}
+#bohun .bhn-chip.teal{background:var(--teal-soft);border-color:var(--teal-line);color:#0B6B67}
+#bohun .bhn-chip b{font-size:11.5px;font-weight:800}
+#bohun .bhn-src{font-size:10.5px;line-height:1.45;color:var(--muted);word-break:keep-all;overflow-wrap:anywhere}
+#bohun .bhn-warn{margin:8px 0 0;padding:8px 10px;border-radius:10px;background:#FFFBF2;border:1px dashed #EBD3A3;font-size:11px;line-height:1.5;color:#7A5A1C;word-break:keep-all;overflow-wrap:anywhere}
+#bohun .bhn-filters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px 8px;margin-top:9px}
+#bohun .bhn-f{display:flex;flex-direction:column;gap:3px;min-width:0}
+#bohun .bhn-f.full{grid-column:1/-1}
+#bohun .bhn-f label{font-size:10.5px;font-weight:800;color:var(--ink2);letter-spacing:.01em}
+#bohun .bhn-selwrap{position:relative;display:block;min-width:0}
+#bohun .bhn-selwrap::after{content:"▾";position:absolute;right:11px;top:50%;transform:translateY(-50%);font-size:11px;color:#0A7C78;pointer-events:none;line-height:1}
+#bohun .bhn-sel,#bohun .bhn-inp{width:100%;min-height:40px;padding:8px 11px;border-radius:11px;border:1.5px solid #D5E9E4;background-color:#fff;color:var(--ink);font-family:inherit;font-size:12.5px;font-weight:700;line-height:1.3;box-sizing:border-box}
+#bohun .bhn-sel{padding:8px 26px 8px 10px;-webkit-appearance:none;appearance:none;text-overflow:ellipsis}
+#bohun .bhn-inp::placeholder{color:#8FA8A5;font-weight:600}
+#bohun .bhn-sel:focus,#bohun .bhn-inp:focus{outline:none;border-color:#0FA3A0;box-shadow:0 0 0 3px rgba(15,163,160,.14)}
+#bohun .bhn-resbar{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin-top:10px;min-height:28px}
+#bohun .bhn-res{font-size:12px;font-weight:800;color:var(--ink);line-height:1.4}
+#bohun .bhn-res b{color:#0B7C79;font-size:13.5px}
+#bohun .bhn-reset{margin-left:auto;padding:5px 10px;border-radius:999px;border:1px solid var(--teal-line);background:#F1FAF8;color:#0B6B67;font-size:11px;font-weight:800;white-space:nowrap}
+#bohun .bhn-reset:hover{background:#E3F6F3;border-color:#0FA3A0}
+#bohun .bhn-hlist{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;margin-top:8px}
+#bohun .bhn-hc{display:flex;flex-direction:column;gap:5px;padding:11px 12px;border-radius:14px;background:var(--paper);border:1px solid var(--line);box-shadow:0 6px 16px -14px rgba(10,90,88,.35);min-width:0}
+#bohun .bhn-hc-hd{display:flex;align-items:flex-start;gap:6px;min-width:0}
+#bohun .bhn-hc-hd b{font-size:13px;line-height:1.35;letter-spacing:-.01em;min-width:0;word-break:keep-all;overflow-wrap:anywhere}
+#bohun .bhn-bd{flex:0 0 auto;display:inline-block;margin-top:1px;padding:2px 7px;border-radius:6px;font-size:10px;font-weight:800;line-height:1.4;white-space:nowrap}
+#bohun .bhn-bd.k1{background:#E7F1FF;color:#1A4F8B}
+#bohun .bhn-bd.k2{background:#E4F6F4;color:#0A6E6A}
+#bohun .bhn-bd.k3{background:#FFF4DE;color:#8A5B0E}
+#bohun .bhn-bd.k4{background:#EEF3EA;color:#3F6435}
+#bohun .bhn-bd.k5{background:#F1EDF9;color:#5B3A8A}
+#bohun .bhn-hc-addr{margin:0;font-size:11.5px;line-height:1.45;color:var(--ink2);word-break:keep-all;overflow-wrap:anywhere}
+#bohun .bhn-hc-ft{display:flex;flex-wrap:wrap;align-items:center;gap:5px 8px;margin-top:1px}
+#bohun .bhn-hc-meta{font-size:10.5px;color:var(--muted);font-weight:700;line-height:1.4}
+#bohun .bhn-tel{margin-left:auto;display:inline-flex;align-items:center;gap:4px;min-height:32px;padding:0 11px;border-radius:999px;border:1px solid #BFE6E1;background:#F1FAF8;color:#0B6B67;font-size:11.5px;font-weight:800;white-space:nowrap;text-decoration:none}
+#bohun .bhn-tel:hover{background:#E3F6F3;border-color:#0FA3A0}
+#bohun .bhn-tel:active{transform:scale(.98)}
+#bohun .bhn-more{display:flex;justify-content:center;margin-top:10px}
+#bohun .bhn-more[hidden]{display:none}
+#bohun .bhn-more button{min-height:42px;padding:0 20px;border-radius:999px;border:1.5px solid #0FA3A0;background:#fff;color:#075E5B;font-size:12.5px;font-weight:800;box-shadow:0 6px 14px -12px rgba(10,120,116,.55)}
+#bohun .bhn-more button:hover{background:#F1FAF8}
+#bohun .bhn-more button:active{transform:scale(.98)}
+#bohun .bhn-state{margin:0;padding:16px 12px;border-radius:14px;background:#F7FCFB;border:1px dashed var(--teal-line);font-size:12px;line-height:1.6;color:var(--ink2);text-align:center;word-break:keep-all;overflow-wrap:anywhere}
+#bohun .bhn-state button{margin-top:8px;min-height:36px;padding:0 14px;border-radius:999px;border:1px solid var(--teal-line);background:#fff;color:#0B6B67;font-size:11.5px;font-weight:800}
+
+/* 💰 2027 보상금 · 혜택 */
+#bohun .bhn-pay-hd{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin-bottom:9px}
+#bohun .bhn-kpis{display:grid;grid-template-columns:minmax(0,1fr);gap:8px}
+#bohun .bhn-kpi{padding:12px 13px;border-radius:14px;border:1px solid #EADFC8;background:linear-gradient(150deg,#FFFDF8 0%,#FFF6E4 100%);min-width:0}
+#bohun .bhn-kpi.teal{border-color:var(--teal-line);background:linear-gradient(150deg,#F4FCFB 0%,#E7F8F5 100%)}
+#bohun .bhn-kpi small{display:block;font-size:10.5px;font-weight:800;color:#7A5A1C;letter-spacing:.01em}
+#bohun .bhn-kpi.teal small{color:#0B6B67}
+#bohun .bhn-kpi b{display:block;margin-top:3px;font-size:21px;line-height:1.2;letter-spacing:-.03em;color:#0D2E2C;word-break:keep-all}
+#bohun .bhn-kpi .sub{display:block;margin-top:5px;font-size:11px;line-height:1.5;color:var(--ink2);font-weight:700;word-break:keep-all;overflow-wrap:anywhere}
+#bohun .bhn-kpi .sub b{display:inline;font-size:11px;margin:0;letter-spacing:0;color:#075E5B}
+#bohun .bhn-pay-sec{margin-top:14px}
+#bohun .bhn-pay-h{display:flex;align-items:center;gap:6px;margin:0 0 7px;font-size:13px;font-weight:800;letter-spacing:-.01em;color:#0D2E2C;line-height:1.35}
+#bohun .bhn-pay-h::before{content:"";flex:0 0 4px;width:4px;height:14px;border-radius:2px;background:linear-gradient(180deg,#0FA3A0,#F4A32B)}
+#bohun .bhn-tbl{width:100%;border-collapse:separate;border-spacing:0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff;font-size:12px}
+#bohun .bhn-tbl th{background:#F3FBF9;color:#0B5F5C;font-size:11px;font-weight:800;text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
+#bohun .bhn-tbl td{padding:9px 10px;border-bottom:1px solid #EDF7F5;vertical-align:top;line-height:1.45;color:var(--ink2)}
+#bohun .bhn-tbl tbody tr:last-child td{border-bottom:0}
+#bohun .bhn-tbl td.t-name{font-weight:800;color:var(--ink)}
+#bohun .bhn-tbl td.t-name small{display:block;margin-top:2px;font-size:10.5px;font-weight:600;color:var(--muted);line-height:1.4}
+#bohun .bhn-tbl td.t-old{color:var(--muted);white-space:nowrap}
+#bohun .bhn-tbl td.t-new{font-weight:800;color:#075E5B;white-space:nowrap}
+#bohun .bhn-tbl td.t-rate{white-space:nowrap}
+#bohun .bhn-rate{display:inline-block;padding:2px 7px;border-radius:6px;background:#FFF4DE;color:#8A5B0E;font-size:10.5px;font-weight:800;line-height:1.45;white-space:nowrap}
+#bohun .bhn-rate.hot{background:#E4F6F4;color:#0A6E6A}
+#bohun .bhn-pay-fine{margin:7px 0 0;font-size:10.5px;line-height:1.55;color:var(--muted);word-break:keep-all;overflow-wrap:anywhere}
+#bohun .bhn-pts{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:minmax(0,1fr);gap:7px}
+#bohun .bhn-pts li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px;align-items:start;padding:10px 11px;border-radius:13px;background:var(--paper);border:1px solid var(--line);box-shadow:0 6px 16px -14px rgba(10,90,88,.35);min-width:0}
+#bohun .bhn-pts li .ic{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:9px;background:#FFF8EA;border:1px solid #F1DCB4;font-size:14px;line-height:1}
+#bohun .bhn-pts li b{display:block;font-size:12.5px;line-height:1.35;letter-spacing:-.01em;color:var(--ink);word-break:keep-all;overflow-wrap:anywhere}
+#bohun .bhn-pts li small{display:block;margin-top:2px;font-size:11.5px;line-height:1.5;color:var(--ink2);word-break:keep-all;overflow-wrap:anywhere}
+#bohun .bhn-pay-note{margin:10px 0 0;padding:9px 11px;border-radius:11px;background:#F7FCFB;border:1px dashed var(--teal-line);font-size:10.5px;line-height:1.55;color:var(--muted);word-break:keep-all;overflow-wrap:anywhere}
+
+@media(min-width:640px){
+  #bohun .bhn-kpis{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(min-width:760px){
+  #bohun .bhn-tab{flex-direction:row;gap:5px;font-size:12.5px;min-height:44px;padding:8px 8px}
+  #bohun .bhn-filters{grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr) minmax(0,1.6fr)}
+  #bohun .bhn-f.full{grid-column:auto}
+  #bohun .bhn-hlist{grid-template-columns:repeat(2,minmax(0,1fr))}
+  #bohun .bhn-pts{grid-template-columns:repeat(2,minmax(0,1fr))}
+  #bohun .bhn-pts li:last-child:nth-child(odd){grid-column:1/-1}
+}
+@media(max-width:759px){
+  #bohun .bhn-tbl,#bohun .bhn-tbl tbody,#bohun .bhn-tbl tr,#bohun .bhn-tbl td{display:block;width:100%}
+  #bohun .bhn-tbl{border:0;background:transparent;border-radius:0;font-size:12px}
+  #bohun .bhn-tbl thead{display:none}
+  #bohun .bhn-tbl tr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4px 8px;margin-bottom:7px;padding:10px 11px;border-radius:13px;border:1px solid var(--line);background:#fff;box-shadow:0 6px 16px -14px rgba(10,90,88,.35)}
+  #bohun .bhn-tbl tbody tr:last-child{margin-bottom:0}
+  #bohun .bhn-tbl td{padding:0;border:0;min-width:0;word-break:keep-all;overflow-wrap:anywhere}
+  #bohun .bhn-tbl td.t-name{grid-column:1/-1;font-size:12.5px;padding-bottom:1px}
+  #bohun .bhn-tbl td.t-old,#bohun .bhn-tbl td.t-new{white-space:normal;font-size:12px}
+  #bohun .bhn-tbl td.t-old::before{content:"2026년";display:block;font-size:10px;font-weight:800;color:var(--muted);line-height:1.4}
+  #bohun .bhn-tbl td.t-new::before{content:"2027년";display:block;font-size:10px;font-weight:800;color:#0B7C79;line-height:1.4}
+  #bohun .bhn-tbl td.t-rate{grid-column:1/-1;padding-top:3px;white-space:normal}
+}
+html[dir="rtl"] #bohun .bhn-tab,html[dir="rtl"] #bohun .bhn-pay-h,html[dir="rtl"] #bohun .bhn-pts li{text-align:right}
+html[dir="rtl"] #bohun .bhn-selwrap::after{right:auto;left:11px}
+html[dir="rtl"] #bohun .bhn-sel{padding:8px 10px 8px 26px}
+html[dir="rtl"] #bohun .bhn-reset,html[dir="rtl"] #bohun .bhn-tel{margin-left:0;margin-right:auto}
 </style>
 
 <style id="mm-tf-style">
@@ -2833,7 +2951,7 @@ html[dir="rtl"] .tf-pax span,html[dir="rtl"] .cx-g b,html[dir="rtl"] .cx-g span{
 html[dir="rtl"] .pay-opt,html[dir="rtl"] .ag-ck{text-align:right}
 </style>
 
-  <!-- 🎖️ 국가유공자·보훈대상자 우대 안내 (2026-12-09) -->
+  <!-- 🎖️ 국가유공자·보훈대상자 우대 안내 (2026-12-09 · 2026-12-29 위탁병원 리스트 · 2027 보상금 추가) -->
   <section class="sec mm-extra" id="bohun">
     <div class="wrap">
       <div class="sec-h">
@@ -2843,12 +2961,132 @@ html[dir="rtl"] .pay-opt,html[dir="rtl"] .ag-ck{text-align:right}
           <p class="bhn-lead">국가를 위해 헌신하신 분들과 그 가족의 여행을 함께 준비합니다. 국내 열차·고궁·입장권 우대를 안내하고, 보훈단체 국내 단체여행은 전담 담당자가 기획합니다.</p>
         </div>
       </div>
-      <div class="bhn-grid">
-        <div class="bhn-c"><span class="ic" aria-hidden="true">🚄</span><b>KTX · SRT · 국내 열차 우대</b><p>코레일 KTX·SRT와 새마을·무궁화, 지하철·공항철도까지 국가유공자 우대가 있습니다. 감면 대상과 할인율은 등급에 따라 달라 예약 전에 담당자가 확인해 드립니다.</p></div>
-        <div class="bhn-c"><span class="ic" aria-hidden="true">🎫</span><b>고궁 · 박물관 · 입장권 우대</b><p>경복궁 등 고궁·능원은 국가유공자 본인 무료 입장, 국립박물관·미술관은 상시 무료입니다. 국립공원·공공 관광지 감면도 방문 전에 확인해 드립니다.</p></div>
-        <div class="bhn-c"><span class="ic" aria-hidden="true">✈️</span><b>국내선 항공 보훈 할인</b><p>대한항공·아시아나 등 국내선은 국가유공자·보훈대상자 할인이 있습니다. 공항이용료 감면까지 예약 시 담당자가 확인해 드립니다.</p></div>
-        <div class="bhn-c"><span class="ic" aria-hidden="true">🚌</span><b>보훈단체 · 국내 전우회 맞춤</b><p>전세버스·열차를 연계한 국내 단체 일정과 현충시설·전적지 답사를 전담 기획합니다. 인원·일정에 맞춰 차량·가이드·식사를 한 번에 준비합니다.</p></div>
+
+      <div class="bhn-tabs" role="tablist" aria-label="보훈 안내 구분">
+        <button type="button" class="bhn-tab" role="tab" id="bhnTabTravel" data-bhn-tab="travel" aria-controls="bhnPanelTravel" aria-selected="true"><span class="ic" aria-hidden="true">🎖️</span><span>보훈 우대 · 여행 혜택</span></button>
+        <button type="button" class="bhn-tab" role="tab" id="bhnTabHosp" data-bhn-tab="hosp" aria-controls="bhnPanelHosp" aria-selected="false" tabindex="-1"><span class="ic" aria-hidden="true">🏥</span><span>위탁병원 리스트</span></button>
+        <button type="button" class="bhn-tab" role="tab" id="bhnTabPay" data-bhn-tab="pay" aria-controls="bhnPanelPay" aria-selected="false" tabindex="-1"><span class="ic" aria-hidden="true">💰</span><span>2027 보상금 · 혜택</span></button>
       </div>
+
+      <!-- 1) 보훈 우대 · 여행 혜택 (기존 4카드 유지) -->
+      <div class="bhn-panel" id="bhnPanelTravel" data-bhn-panel="travel" role="tabpanel" aria-labelledby="bhnTabTravel">
+        <div class="bhn-grid">
+          <div class="bhn-c"><span class="ic" aria-hidden="true">🚄</span><b>KTX · SRT · 국내 열차 우대</b><p>코레일 KTX·SRT와 새마을·무궁화, 지하철·공항철도까지 국가유공자 우대가 있습니다. 감면 대상과 할인율은 등급에 따라 달라 예약 전에 담당자가 확인해 드립니다.</p></div>
+          <div class="bhn-c"><span class="ic" aria-hidden="true">🎫</span><b>고궁 · 박물관 · 입장권 우대</b><p>경복궁 등 고궁·능원은 국가유공자 본인 무료 입장, 국립박물관·미술관은 상시 무료입니다. 국립공원·공공 관광지 감면도 방문 전에 확인해 드립니다.</p></div>
+          <div class="bhn-c"><span class="ic" aria-hidden="true">✈️</span><b>국내선 항공 보훈 할인</b><p>대한항공·아시아나 등 국내선은 국가유공자·보훈대상자 할인이 있습니다. 공항이용료 감면까지 예약 시 담당자가 확인해 드립니다.</p></div>
+          <div class="bhn-c"><span class="ic" aria-hidden="true">🚌</span><b>보훈단체 · 국내 전우회 맞춤</b><p>전세버스·열차를 연계한 국내 단체 일정과 현충시설·전적지 답사를 전담 기획합니다. 인원·일정에 맞춰 차량·가이드·식사를 한 번에 준비합니다.</p></div>
+        </div>
+      </div>
+
+      <!-- 2) 🏥 전국 보훈의료 위탁병원 리스트 — 국가보훈부 2026.12.01 명단 (탭 열 때 지연 로드) -->
+      <div class="bhn-panel" id="bhnPanelHosp" data-bhn-panel="hosp" role="tabpanel" aria-labelledby="bhnTabHosp" hidden>
+        <div class="bhn-hosp-top">
+          <span class="bhn-chip">📅 기준일 2026.12.01</span>
+          <span class="bhn-chip teal">🏥 전국 <b id="bhnTotal">1,154</b>곳</span>
+          <span class="bhn-src">출처: 국가보훈부 보훈의료재활과 위탁병원 명단(2026.12.01 기준)</span>
+        </div>
+        <p class="bhn-warn">국가보훈부 안내: 이용 전 진료가능여부(위탁병원) · 이용대상여부(보훈관서) 등을 꼭 확인하고 진료받으시길 바랍니다. 전화 버튼을 누르면 바로 전화를 걸 수 있습니다.</p>
+        <div class="bhn-filters">
+          <div class="bhn-f"><label for="bhnSido">시/도</label><span class="bhn-selwrap"><select id="bhnSido" class="bhn-sel" aria-label="시/도 선택"><option value="">전체 시/도</option></select></span></div>
+          <div class="bhn-f"><label for="bhnGugun">시/군/구</label><span class="bhn-selwrap"><select id="bhnGugun" class="bhn-sel" aria-label="시/군/구 선택"><option value="">전체 시/군/구</option></select></span></div>
+          <div class="bhn-f"><label for="bhnKind">종별</label><span class="bhn-selwrap"><select id="bhnKind" class="bhn-sel" aria-label="종별 선택"><option value="">전체 종별</option></select></span></div>
+          <div class="bhn-f full"><label for="bhnQ">검색어</label><input id="bhnQ" class="bhn-inp" type="search" inputmode="search" autocomplete="off" placeholder="병원명 · 주소 검색 (예: 평창, 내과)" aria-label="병원명 또는 주소 검색"></div>
+        </div>
+        <div class="bhn-resbar">
+          <span class="bhn-res" id="bhnRes" aria-live="polite">위탁병원 명단을 불러오는 중…</span>
+          <button type="button" class="bhn-reset" data-bhn-reset hidden>필터 초기화</button>
+        </div>
+        <div class="bhn-hlist" id="bhnHospList"></div>
+        <div class="bhn-more" id="bhnMoreWrap" hidden><button type="button" data-bhn-more id="bhnMore">더보기</button></div>
+      </div>
+
+      <!-- 3) 💰 2027년 보상금 · 혜택 — 2026.12.03 국회 최종 확정본 (정부안 9.2 아님) -->
+      <div class="bhn-panel" id="bhnPanelPay" data-bhn-panel="pay" role="tabpanel" aria-labelledby="bhnTabPay" hidden>
+        <div class="bhn-pay-hd">
+          <span class="bhn-chip teal">✅ 2026.12.03 국회 최종 확정</span>
+          <span class="bhn-src">국가보훈부 「2027년도 예산 7조 2,941억원 확정」 보도자료(2026.12.03) 기준 · 정부안(9.2)이 아닌 국회 확정본</span>
+        </div>
+
+        <div class="bhn-kpis">
+          <div class="bhn-kpi">
+            <small>2027년 국가보훈부 총 예산</small>
+            <b>7조 2,941억 원</b>
+            <span class="sub">전년(6조 6,870억 원) 대비 <b>+6,070억 원 · +9.1%</b><br>국회 심사에서 +750억 원 추가 증액 · 역대 최대 증액</span>
+          </div>
+          <div class="bhn-kpi teal">
+            <small>보훈의료복지 예산</small>
+            <b>1조 220억 원</b>
+            <span class="sub">'26년 8,397억 원 대비 <b>+1,823억 원</b><br>사상 최초 1조 원 돌파</span>
+          </div>
+          <div class="bhn-kpi">
+            <small>상이군경 7급 보상금 (월)</small>
+            <b>76.8만 원</b>
+            <span class="sub">'26년 70.8만 원 → 기본 <b>+5.0%</b> · 7급 <b>+3.5%p</b> 추가</span>
+          </div>
+        </div>
+
+        <div class="bhn-pay-sec">
+          <h3 class="bhn-pay-h">2026년 → 2027년 월지급액 비교</h3>
+          <table class="bhn-tbl">
+            <thead>
+              <tr><th scope="col">구분</th><th scope="col">2026년</th><th scope="col">2027년</th><th scope="col">인상</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="t-name">국가·독립유공자 보상금<small>19만여 명</small></td>
+                <td class="t-old">월 45.2만~792.4만 원</td>
+                <td class="t-new">월 47.2만~871.6만 원</td>
+                <td class="t-rate"><span class="bhn-rate">기본 +5.0%</span></td>
+              </tr>
+              <tr>
+                <td class="t-name">상이군경 7급 보상금<small>기본 인상 + 추가 인상</small></td>
+                <td class="t-old">월 70.8만 원</td>
+                <td class="t-new">월 76.8만 원</td>
+                <td class="t-rate"><span class="bhn-rate hot">기본 +5% + 추가 +3.5%p</span></td>
+              </tr>
+              <tr>
+                <td class="t-name">6·25 신규승계자녀수당<small>기본 인상 + 추가 인상</small></td>
+                <td class="t-old">월 65.7만 원</td>
+                <td class="t-new">월 74.7만 원</td>
+                <td class="t-rate"><span class="bhn-rate">기본 +8.7%p 추가</span></td>
+              </tr>
+              <tr>
+                <td class="t-name">참전명예수당<small>8.5만여 명</small></td>
+                <td class="t-old">월 49만 원</td>
+                <td class="t-new">월 59만 원</td>
+                <td class="t-rate"><span class="bhn-rate hot">월 +10만 원</span></td>
+              </tr>
+              <tr>
+                <td class="t-name">무공영예수당<small>훈격별</small></td>
+                <td class="t-old">월 55~57만 원</td>
+                <td class="t-new">월 65~67만 원</td>
+                <td class="t-rate"><span class="bhn-rate">월 +10만 원</span></td>
+              </tr>
+              <tr>
+                <td class="t-name">4·19혁명공로수당</td>
+                <td class="t-old">월 50.1만 원</td>
+                <td class="t-new">월 60.1만 원</td>
+                <td class="t-rate"><span class="bhn-rate">월 +10만 원</span></td>
+              </tr>
+            </tbody>
+          </table>
+          <p class="bhn-pay-fine">※ 7급 월액(76.8만 원)·6·25 신규승계자녀수당(74.7만 원)은 국회 확정 전 정부안(2026.09.02)에 명시된 금액이고, 12.03 확정 보도자료에는 7급 ‘기본 +5% · 추가 +3.5%p’, 6·25 ‘+8.7%p 추가’ 인상률이 확정되었습니다. 2027년 등급별 월지급액은 시행령 개정과 국가보훈부 공지로 최종 확정됩니다.</p>
+        </div>
+
+        <div class="bhn-pay-sec">
+          <h3 class="bhn-pay-h">2027년 변경 핵심 포인트</h3>
+          <ul class="bhn-pts">
+            <li><span class="ic" aria-hidden="true">🎖️</span><div><b>보상금 기본 +5.0% 인상</b><small>국가·독립유공자 19만여 명. 7급 상이자 +3.5%p, 독립유공자 본인 +5%p · 유족 +3%p 추가 인상.</small></div></li>
+            <li><span class="ic" aria-hidden="true">🌿</span><div><b>독립유공자 후손 최소 2대(代) 보상</b><small>2027년 1월 1일부터 시행 · 2,500여 명 신규 지원.</small></div></li>
+            <li><span class="ic" aria-hidden="true">🏥</span><div><b>4·19혁명공로자 보훈병원 진료비 감면 60% → 90%</b><small>2027년부터 적용. 보훈의료복지 예산 최초 1조 원 돌파(1조 220억 원).</small></div></li>
+            <li><span class="ic" aria-hidden="true">🪖</span><div><b>청년 제대군인 실손보험 가입 지원</b><small>전역과 동시에 1년 6개월간 지원 · 2027년 하반기 시행 예정.</small></div></li>
+            <li><span class="ic" aria-hidden="true">💰</span><div><b>참전명예수당 역대 최대 인상 (월 +10만 원)</b><small>정부안 5만 원 + 국회 5만 원 = 10만 원 인상 · 8.5만여 명에게 월 59만 원.</small></div></li>
+          </ul>
+        </div>
+
+        <p class="bhn-pay-note">출처: 국가보훈부 「2027년도 예산 7조 2,941억원 확정」 보도자료(2026.12.03) · 실제 지급액은 급수·훈격·가족수당 등에 따라 다르며, 정확한 개인별 금액은 국가보훈부 상담센터(1577-0606, 유료 · 평일 09:00~18:00) 또는 정부민원안내(110, 무료)로 확인하실 수 있습니다.</p>
+      </div>
+
       <div class="bhn-cta">
         <div class="t"><b>보훈 우대 상담</b><small>증빙 확인 · 할인 적용 · 단체 일정까지 한 번에 안내합니다.</small></div>
         <button type="button" class="btn btn-primary" data-act="bohun-inquiry">보훈 우대 상담하기</button>
@@ -2856,6 +3094,222 @@ html[dir="rtl"] .pay-opt,html[dir="rtl"] .ag-ck{text-align:right}
       <p class="bhn-note">할인율과 적용 대상은 항공사·코레일·문화재청·지자체 정책에 따라 달라질 수 있습니다. 방문·예약 전에 담당자가 확인해 드립니다.</p>
     </div>
   </section>
+
+  <script id="mm-bohun-js-20261229">
+  /* ===== 🎖️ #bohun — 탭 전환 · 전국 보훈의료 위탁병원 찾기 (2026-12-29) =====
+     · data/bohun-hospitals.json (국가보훈부 2026.12.01 위탁병원 명단) 은 #bohun이 보이거나
+       「위탁병원 리스트」 탭을 누를 때만 내려받습니다. 외부 링크 없음 · 전화(tel:) · 내부 상담만 사용. */
+  (function () {
+    var sec = document.getElementById('bohun');
+    if (!sec || sec.dataset.bhnInit) return;
+    sec.dataset.bhnInit = '1';
+    var DATA_URL = 'data/bohun-hospitals.json?v=20261201';
+    var PAGE = 20;
+    var ALL = null, GMAP = null;
+    var st = { s: '', g: '', k: '', q: '', shown: PAGE, loaded: false, loading: false, fail: false };
+    var $ = function (id) { return document.getElementById(id); };
+    var tabEls = sec.querySelectorAll('[data-bhn-tab]');
+    var panelEls = sec.querySelectorAll('[data-bhn-panel]');
+    var elSido = $('bhnSido'), elGugun = $('bhnGugun'), elKind = $('bhnKind'), elQ = $('bhnQ');
+    var elRes = $('bhnRes'), elList = $('bhnHospList'), elMoreWrap = $('bhnMoreWrap'), elMore = $('bhnMore');
+    var elReset = sec.querySelector('.bhn-reset');
+    var elTotal = $('bhnTotal');
+    if (!elSido || !elList) return;
+    var KIND_CLASS = { '상급종합병원': 'k1', '종합병원': 'k2', '병원': 'k3', '요양병원': 'k4', '의원': 'k5' };
+    var KIND_ORDER = ['상급종합병원', '종합병원', '병원', '요양병원', '의원'];
+    var SIDO_ORDER = ['서울', '부산', '대구', '인천', '광주', '대전', '울산', '세종', '경기', '강원', '충북', '충남', '전북', '전남', '경북', '경남', '제주'];
+
+    function esc(v) {
+      return String(v == null ? '' : v).replace(/[&<>"']/g, function (c) {
+        return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+      });
+    }
+    function num(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ','); }
+
+    /* --- 탭 전환 --- */
+    function activate(name, focus) {
+      for (var i = 0; i < tabEls.length; i++) {
+        var on = tabEls[i].getAttribute('data-bhn-tab') === name;
+        tabEls[i].setAttribute('aria-selected', on ? 'true' : 'false');
+        tabEls[i].setAttribute('tabindex', on ? '0' : '-1');
+        if (on && focus) tabEls[i].focus();
+      }
+      for (var j = 0; j < panelEls.length; j++) {
+        var show = panelEls[j].getAttribute('data-bhn-panel') === name;
+        if (show) panelEls[j].removeAttribute('hidden'); else panelEls[j].setAttribute('hidden', '');
+      }
+      if (name === 'hosp') ensureLoad();
+    }
+    for (var ti = 0; ti < tabEls.length; ti++) {
+      tabEls[ti].addEventListener('keydown', function (e) {
+        if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft' && e.key !== 'Home' && e.key !== 'End') return;
+        var cur = Array.prototype.indexOf.call(tabEls, this);
+        var next = e.key === 'ArrowRight' ? (cur + 1) % tabEls.length : e.key === 'ArrowLeft' ? (cur - 1 + tabEls.length) % tabEls.length : e.key === 'Home' ? 0 : tabEls.length - 1;
+        e.preventDefault();
+        activate(tabEls[next].getAttribute('data-bhn-tab'), true);
+      });
+    }
+
+    /* --- 데이터 지연 로드 --- */
+    function ensureLoad() {
+      if (st.loaded || st.loading) return;
+      st.loading = true; st.fail = false;
+      renderState();
+      fetch(DATA_URL, { cache: 'no-cache' }).then(function (r) {
+        if (!r.ok) throw new Error('HTTP ' + r.status);
+        return r.json();
+      }).then(function (d) {
+        if (!d || !Array.isArray(d.items) || !d.items.length) throw new Error('empty');
+        ALL = d.items;
+        for (var i = 0; i < ALL.length; i++) {
+          var h = ALL[i];
+          h._q = (h.n + ' ' + h.s + ' ' + h.g + ' ' + h.a + ' ' + h.k + ' ' + (h.t || '')).toLowerCase().replace(/\s+/g, ' ');
+        }
+        st.loading = false; st.loaded = true;
+        if (elTotal) elTotal.textContent = num(ALL.length);
+        buildFilters();
+        renderState();
+      }).catch(function () {
+        st.loading = false; st.fail = true;
+        renderState();
+      });
+    }
+
+    function buildFilters() {
+      var cnt = {}, gmap = {}, kcnt = {};
+      for (var i = 0; i < ALL.length; i++) {
+        var h = ALL[i];
+        cnt[h.s] = (cnt[h.s] || 0) + 1;
+        if (!gmap[h.s]) gmap[h.s] = { order: [], seen: {} };
+        if (!gmap[h.s].seen[h.g]) { gmap[h.s].seen[h.g] = 1; gmap[h.s].order.push(h.g); }
+        kcnt[h.k] = (kcnt[h.k] || 0) + 1;
+      }
+      GMAP = gmap;
+      var sidos = SIDO_ORDER.filter(function (x) { return cnt[x]; })
+        .concat(Object.keys(cnt).filter(function (x) { return SIDO_ORDER.indexOf(x) === -1; }));
+      var sh = '<option value="">전체 시/도</option>';
+      sidos.forEach(function (s) { sh += '<option value="' + esc(s) + '">' + esc(s) + ' (' + num(cnt[s]) + ')</option>'; });
+      elSido.innerHTML = sh;
+      var kinds = KIND_ORDER.filter(function (k) { return kcnt[k]; })
+        .concat(Object.keys(kcnt).filter(function (k) { return KIND_ORDER.indexOf(k) === -1; }));
+      var kh = '<option value="">전체 종별</option>';
+      kinds.forEach(function (k) { kh += '<option value="' + esc(k) + '">' + esc(k) + ' (' + num(kcnt[k]) + ')</option>'; });
+      elKind.innerHTML = kh;
+    }
+
+    function fillGugun() {
+      var html = '<option value="">전체 시/군/구</option>';
+      if (st.s && GMAP && GMAP[st.s]) {
+        var c = {};
+        for (var i = 0; i < ALL.length; i++) if (ALL[i].s === st.s) c[ALL[i].g] = (c[ALL[i].g] || 0) + 1;
+        GMAP[st.s].order.forEach(function (x) { html += '<option value="' + esc(x) + '">' + esc(x) + ' (' + num(c[x] || 0) + ')</option>'; });
+        elGugun.disabled = false;
+      } else {
+        elGugun.disabled = true;
+      }
+      elGugun.innerHTML = html;
+      elGugun.value = '';
+      st.g = '';
+    }
+
+    function filtered() {
+      if (!ALL) return [];
+      var terms = st.q.trim().toLowerCase().split(/\s+/).filter(Boolean);
+      var out = [];
+      for (var i = 0; i < ALL.length; i++) {
+        var h = ALL[i];
+        if (st.s && h.s !== st.s) continue;
+        if (st.g && h.g !== st.g) continue;
+        if (st.k && h.k !== st.k) continue;
+        var ok = true;
+        for (var t = 0; t < terms.length; t++) { if (h._q.indexOf(terms[t]) === -1) { ok = false; break; } }
+        if (ok) out.push(h);
+      }
+      return out;
+    }
+
+    function renderState() {
+      if (st.loading) {
+        elRes.textContent = '위탁병원 명단을 불러오는 중…';
+        elReset.hidden = true; elMoreWrap.hidden = true;
+        elList.innerHTML = '<p class="bhn-state">전국 보훈의료 위탁병원 명단(기준일 2026.12.01)을 불러오는 중입니다…</p>';
+        return;
+      }
+      if (st.fail) {
+        elRes.textContent = '명단을 불러오지 못했습니다';
+        elReset.hidden = true; elMoreWrap.hidden = true;
+        elList.innerHTML = '<p class="bhn-state">위탁병원 명단을 불러오지 못했습니다. 잠시 후 다시 시도해 주세요.<br><button type="button" data-bhn-retry>다시 불러오기</button></p>';
+        return;
+      }
+      if (!st.loaded) {
+        elRes.textContent = '위탁병원 명단을 불러오는 중…';
+        elReset.hidden = true; elMoreWrap.hidden = true; elList.innerHTML = '';
+        return;
+      }
+      var list = filtered();
+      var hasFilter = !!(st.s || st.g || st.k || st.q.trim());
+      var total = ALL.length;
+      if (hasFilter) elRes.innerHTML = '검색 결과 <b>' + num(list.length) + '</b>곳 <span style="font-weight:600;color:#62807D">/ 전체 ' + num(total) + '곳</span>';
+      else elRes.innerHTML = '전국 위탁병원 <b>' + num(total) + '</b>곳';
+      elReset.hidden = !hasFilter;
+      if (!list.length) {
+        elList.innerHTML = '<p class="bhn-state">조건에 맞는 위탁병원이 없습니다.<br>시/도·시/군/구·종별을 「전체」로 바꾸거나 다른 검색어를 입력해 보세요.<br><button type="button" data-bhn-reset>필터 초기화</button></p>';
+        elMoreWrap.hidden = true;
+        return;
+      }
+      var shown = Math.min(st.shown, list.length);
+      var html = '';
+      for (var i = 0; i < shown; i++) {
+        var h = list[i];
+        var kc = KIND_CLASS[h.k] || 'k5';
+        var meta = '진료과 ' + (h.d || 0) + '개' + (h.b > 0 ? ' · 병상 ' + h.b + '개' : '');
+        html += '<article class="bhn-hc">'
+          + '<div class="bhn-hc-hd"><span class="bhn-bd ' + kc + '">' + esc(h.k) + '</span><b>' + esc(h.n) + '</b></div>'
+          + '<p class="bhn-hc-addr">' + esc(h.s + ' ' + h.g + ' ' + h.a) + '</p>'
+          + '<div class="bhn-hc-ft"><span class="bhn-hc-meta">' + esc(meta) + '</span>'
+          + (h.p ? '<a class="bhn-tel" href="tel:' + esc(h.p) + '" aria-label="' + esc(h.n + ' 전화 걸기 ' + h.t) + '">📞 전화 ' + esc(h.t) + '</a>' : '<span class="bhn-tel" style="opacity:.55">전화번호 없음</span>')
+          + '</div></article>';
+      }
+      elList.innerHTML = html;
+      var rest = list.length - shown;
+      if (rest > 0) { elMore.textContent = '더보기 (남은 ' + num(rest) + '곳)'; elMoreWrap.hidden = false; }
+      else { elMoreWrap.hidden = true; }
+    }
+
+    function resetFilters() {
+      st.s = ''; st.g = ''; st.k = ''; st.q = ''; st.shown = PAGE;
+      elSido.value = ''; elKind.value = ''; elQ.value = '';
+      fillGugun();
+      renderState();
+    }
+
+    sec.addEventListener('click', function (e) {
+      var tab = e.target.closest('[data-bhn-tab]');
+      if (tab && sec.contains(tab)) { activate(tab.getAttribute('data-bhn-tab')); return; }
+      if (e.target.closest('[data-bhn-more]')) { st.shown += PAGE; renderState(); return; }
+      if (e.target.closest('[data-bhn-reset]')) { resetFilters(); return; }
+      if (e.target.closest('[data-bhn-retry]')) { st.fail = false; st.loading = false; ensureLoad(); return; }
+    });
+    elSido.addEventListener('change', function () { st.s = elSido.value; fillGugun(); st.shown = PAGE; renderState(); });
+    elGugun.addEventListener('change', function () { st.g = elGugun.value; st.shown = PAGE; renderState(); });
+    elKind.addEventListener('change', function () { st.k = elKind.value; st.shown = PAGE; renderState(); });
+    var qTimer = null;
+    elQ.addEventListener('input', function () {
+      clearTimeout(qTimer);
+      qTimer = setTimeout(function () { st.q = elQ.value; st.shown = PAGE; renderState(); }, 120);
+    });
+
+    /* 지연 로드: #bohun 섹션이 화면에 보이거나(메뉴·해시 진입) 「위탁병원 리스트」 탭을 누를 때 */
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (ents) {
+        for (var i = 0; i < ents.length; i++) if (ents[i].isIntersecting) { ensureLoad(); io.disconnect(); break; }
+      }, { rootMargin: '120px' });
+      io.observe(sec);
+    } else {
+      window.addEventListener('load', function () { setTimeout(ensureLoad, 800); });
+    }
+  })();
+  </script>
 
   <section class="sec" id="livingHub" hidden aria-hidden="true"></section>
   <section class="sec" id="sangjoHub" hidden aria-hidden="true"></section>

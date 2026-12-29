@@ -2776,7 +2776,7 @@ html[lang^="zh"] .ins-page .lvh-step b,html[lang^="zh"] .ins-page .lvh-step p,ht
 html[dir="rtl"] #bohun .bhn-cta .t{text-align:right}
 
 /* ===== 2026-12-29 · 보훈 탭(여행 혜택 · 위탁병원 리스트 · 2027 보상금) ===== */
-#bohun .bhn-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;margin-top:12px;padding:4px;border-radius:16px;background:#F8F1E3;border:1px solid #EBD9B8}
+#bohun .bhn-tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;margin-top:12px;padding:4px;border-radius:16px;background:#F8F1E3;border:1px solid #EBD9B8}
 #bohun .bhn-tab{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:48px;padding:7px 4px;border-radius:12px;border:1px solid transparent;background:transparent;color:#6B5324;font-size:11.5px;font-weight:800;line-height:1.25;letter-spacing:-.01em;text-align:center;word-break:keep-all;overflow-wrap:anywhere;transition:background .15s,color .15s,box-shadow .15s}
 #bohun .bhn-tab .ic{font-size:15px;line-height:1}
 #bohun .bhn-tab:hover{background:rgba(255,255,255,.7)}
@@ -2864,10 +2864,70 @@ html[dir="rtl"] #bohun .bhn-cta .t{text-align:right}
 #bohun .bhn-pts li small{display:block;margin-top:2px;font-size:11.5px;line-height:1.5;color:var(--ink2);word-break:keep-all;overflow-wrap:anywhere}
 #bohun .bhn-pay-note{margin:10px 0 0;padding:9px 11px;border-radius:11px;background:#F7FCFB;border:1px dashed var(--teal-line);font-size:10.5px;line-height:1.55;color:var(--muted);word-break:keep-all;overflow-wrap:anywhere}
 
+/* ===== 2026-12-30 · 4번째 탭 — 복지포털 · 와몰(Wa-Mall) · 군 영외마트(PX) 검색 ===== */
+#bohun .bhn-msec{margin-top:14px}
+#bohun .bhn-msec:first-child{margin-top:0}
+#bohun .bhn-mh{display:flex;align-items:center;gap:6px;margin:0 0 8px;font-size:13.5px;font-weight:800;letter-spacing:-.01em;color:#0D2E2C;line-height:1.35;word-break:keep-all;overflow-wrap:anywhere}
+#bohun .bhn-mh::before{content:"";flex:0 0 4px;width:4px;height:14px;border-radius:2px;background:linear-gradient(180deg,#0FA3A0,#F4A32B)}
+#bohun .bhn-mh .ic{font-size:15px;line-height:1}
+#bohun .bhn-pgrid{display:grid;grid-template-columns:minmax(0,1fr);gap:8px}
+#bohun .bhn-pc{display:flex;flex-direction:column;gap:5px;padding:11px 12px;border-radius:14px;background:var(--paper);border:1px solid var(--line);box-shadow:0 6px 16px -14px rgba(10,90,88,.35);min-width:0}
+#bohun .bhn-pc-hd{display:flex;align-items:center;gap:6px;min-width:0}
+#bohun .bhn-pc-hd .ic{display:inline-grid;place-items:center;flex:0 0 26px;width:26px;height:26px;border-radius:8px;background:var(--teal-soft);font-size:13px;line-height:1}
+#bohun .bhn-pc-hd b{font-size:13px;line-height:1.3;letter-spacing:-.01em;word-break:keep-all;overflow-wrap:anywhere}
+#bohun .bhn-pc-d{margin:0;font-size:12px;line-height:1.5;color:var(--ink2);word-break:keep-all;overflow-wrap:anywhere}
+#bohun .bhn-pc-d b{font-weight:800;color:#075E5B}
+#bohun .bhn-pc-url{display:flex;flex-wrap:wrap;align-items:center;gap:5px 7px;margin-top:1px}
+#bohun .bhn-url{flex:1 1 150px;min-width:0;display:block;padding:5px 8px;border-radius:8px;background:#F3FBF9;border:1px solid var(--teal-line);font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;line-height:1.35;color:#0B5F5C;word-break:break-all;overflow-wrap:anywhere;-webkit-user-select:all;user-select:all}
+#bohun .bhn-copy{flex:0 0 auto;min-height:32px;padding:0 10px;border-radius:999px;border:1px solid #BFE6E1;background:#fff;color:#0B6B67;font-family:inherit;font-size:11px;font-weight:800;white-space:nowrap;cursor:pointer}
+#bohun .bhn-copy:hover{background:#F1FAF8;border-color:#0FA3A0}
+#bohun .bhn-copy:active{transform:scale(.98)}
+#bohun .bhn-copy:focus-visible{outline:2px solid #0FA3A0;outline-offset:1px}
+#bohun .bhn-copy.ok{background:#0B8C86;border-color:#0B8C86;color:#FFF9EC}
+#bohun .bhn-pc-ft{display:flex;flex-wrap:wrap;align-items:center;gap:5px 8px;margin-top:1px}
+#bohun .bhn-pc-hr{font-size:10.5px;font-weight:700;line-height:1.45;color:var(--muted);word-break:keep-all;overflow-wrap:anywhere}
+#bohun .bhn-pc .bhn-tel{margin-left:auto}
+#bohun .bhn-wm{display:grid;grid-template-columns:minmax(0,1fr);gap:8px}
+#bohun .bhn-wcard{padding:11px 12px;border-radius:14px;background:linear-gradient(150deg,#F4FCFB 0%,#E9F8F5 100%);border:1px solid var(--teal-line);min-width:0}
+#bohun .bhn-wcard.gold{background:linear-gradient(150deg,#FFFDF8 0%,#FFF4DE 100%);border-color:#EBD9B8}
+#bohun .bhn-wcard h4{display:flex;align-items:center;gap:5px;margin:0 0 5px;font-size:12.5px;font-weight:800;color:#0B5B58;line-height:1.35;word-break:keep-all;overflow-wrap:anywhere}
+#bohun .bhn-wcard.gold h4{color:#7A5A1C}
+#bohun .bhn-wcard p{margin:0;font-size:11.5px;line-height:1.55;color:var(--ink2);word-break:keep-all;overflow-wrap:anywhere}
+#bohun .bhn-wcard ul{margin:5px 0 0;padding-left:15px;display:grid;gap:3px}
+#bohun .bhn-wcard li{font-size:11.5px;line-height:1.55;color:var(--ink2);word-break:keep-all;overflow-wrap:anywhere}
+#bohun .bhn-wcard b{font-weight:800;color:#0D2E2C}
+#bohun .bhn-igrid{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;margin-top:8px}
+#bohun .bhn-ic{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px;align-items:start;padding:10px 11px;border-radius:13px;background:var(--paper);border:1px solid var(--line);box-shadow:0 6px 16px -14px rgba(10,90,88,.35);min-width:0}
+#bohun .bhn-ic .ic{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:8px;background:#FFF8EA;border:1px solid #F1DCB4;font-size:13px;line-height:1}
+#bohun .bhn-ic > div > b{display:block;font-size:12.5px;line-height:1.35;letter-spacing:-.01em;color:var(--ink);word-break:keep-all;overflow-wrap:anywhere}
+#bohun .bhn-ic p{margin:2px 0 0;font-size:11.5px;line-height:1.55;color:var(--ink2);word-break:keep-all;overflow-wrap:anywhere}
+#bohun .bhn-ic p b{display:inline;font-size:inherit;font-weight:800;color:#0D2E2C;letter-spacing:0}
+#bohun .bhn-ic em{font-style:normal;font-weight:800;color:#A33B1E}
+#bohun .bhn-mtop{display:flex;flex-wrap:wrap;align-items:center;gap:6px 7px}
+#bohun .bhn-mhours{display:flex;flex-wrap:wrap;gap:4px 5px;margin-top:1px}
+#bohun .bhn-mh-chip{display:inline-flex;align-items:center;gap:4px;padding:2px 7px;border-radius:7px;background:#F4FAF9;border:1px solid #DCEFE9;font-size:10.5px;font-weight:700;line-height:1.5;color:#355B58;white-space:nowrap}
+#bohun .bhn-mh-chip i{font-style:normal;font-weight:800;color:#0B7C79;font-size:10px}
+#bohun .bhn-mh-chip.off{color:#8E9D9B;background:#F7F9F9;border-color:#E6ECEC}
+#bohun .bhn-mh-chip.sun{background:#FFF8EA;border-color:#F1DCB4;color:#8A5B0E}
+#bohun .bhn-mh-chip.sun i{color:#8A5B0E}
+#bohun .bhn-mnote{margin:1px 0 0;padding:6px 8px;border-radius:9px;background:#FFF6F2;border:1px dashed #F0C9BB;font-size:10.5px;line-height:1.5;color:#8A3A1C;word-break:keep-all;overflow-wrap:anywhere}
+#bohun .bhn-mnote.sun{background:#FFFBF2;border-color:#EBD3A3;color:#7A5A1C}
+#bohun .bhn-bd.sp{background:#FDECE8;color:#A33B1E}
+#bohun .bhn-bd.sun{background:#FFF4DE;color:#8A5B0E}
+#bohun .bhn-msrc{margin:8px 0 0;font-size:10.5px;line-height:1.5;color:var(--muted);word-break:keep-all;overflow-wrap:anywhere}
+.bhn-toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,8px);z-index:9999;padding:9px 15px;border-radius:999px;background:#0D2E2C;color:#FFF9EC;font-size:12px;font-weight:800;line-height:1.3;box-shadow:0 12px 26px -12px rgba(0,0,0,.5);opacity:0;pointer-events:none;transition:opacity .18s,transform .18s;white-space:nowrap;max-width:calc(100vw - 32px);overflow:hidden;text-overflow:ellipsis}
+.bhn-toast.on{opacity:1;transform:translate(-50%,0)}
 @media(min-width:640px){
   #bohun .bhn-kpis{grid-template-columns:repeat(3,minmax(0,1fr))}
+  #bohun .bhn-pgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  #bohun .bhn-wm{grid-template-columns:repeat(2,minmax(0,1fr))}
+  #bohun .bhn-igrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(min-width:1024px){
+  #bohun .bhn-pgrid{grid-template-columns:repeat(3,minmax(0,1fr))}
 }
 @media(min-width:760px){
+  #bohun .bhn-tabs{grid-template-columns:repeat(4,minmax(0,1fr))}
   #bohun .bhn-tab{flex-direction:row;gap:5px;font-size:12.5px;min-height:44px;padding:8px 8px}
   #bohun .bhn-filters{grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr) minmax(0,1.6fr)}
   #bohun .bhn-f.full{grid-column:auto}
@@ -2966,6 +3026,7 @@ html[dir="rtl"] .pay-opt,html[dir="rtl"] .ag-ck{text-align:right}
         <button type="button" class="bhn-tab" role="tab" id="bhnTabTravel" data-bhn-tab="travel" aria-controls="bhnPanelTravel" aria-selected="true"><span class="ic" aria-hidden="true">🎖️</span><span>보훈 우대 · 여행 혜택</span></button>
         <button type="button" class="bhn-tab" role="tab" id="bhnTabHosp" data-bhn-tab="hosp" aria-controls="bhnPanelHosp" aria-selected="false" tabindex="-1"><span class="ic" aria-hidden="true">🏥</span><span>위탁병원 리스트</span></button>
         <button type="button" class="bhn-tab" role="tab" id="bhnTabPay" data-bhn-tab="pay" aria-controls="bhnPanelPay" aria-selected="false" tabindex="-1"><span class="ic" aria-hidden="true">💰</span><span>2027 보상금 · 혜택</span></button>
+        <button type="button" class="bhn-tab" role="tab" id="bhnTabMart" data-bhn-tab="mart" aria-controls="bhnPanelMart" aria-selected="false" tabindex="-1"><span class="ic" aria-hidden="true">🛒</span><span>복지포털 · 군마트</span></button>
       </div>
 
       <!-- 1) 보훈 우대 · 여행 혜택 (기존 4카드 유지) -->
@@ -3087,6 +3148,110 @@ html[dir="rtl"] .pay-opt,html[dir="rtl"] .ag-ck{text-align:right}
         <p class="bhn-pay-note">출처: 국가보훈부 「2027년도 예산 7조 2,941억원 확정」 보도자료(2026.12.03) · 실제 지급액은 급수·훈격·가족수당 등에 따라 다르며, 정확한 개인별 금액은 국가보훈부 상담센터(1577-0606, 유료 · 평일 09:00~18:00) 또는 정부민원안내(110, 무료)로 확인하실 수 있습니다.</p>
       </div>
 
+      <!-- 4) 🛒 복지포털 · 군마트 — 보훈·군 복지포털 6곳 · 와몰(Wa-Mall) 이용 안내 · 전국 군 영외마트(PX) 검색 (2026-12-30) -->
+      <div class="bhn-panel" id="bhnPanelMart" data-bhn-panel="mart" role="tabpanel" aria-labelledby="bhnTabMart" hidden>
+
+        <!-- 4-1) 보훈 · 군 복지포털 6곳 (외부 링크 없음 · 주소 복사 + tel: 전화) -->
+        <div class="bhn-msec">
+          <h3 class="bhn-mh"><span class="ic" aria-hidden="true">🏛️</span>보훈 · 군 복지포털 바로 안내</h3>
+          <div class="bhn-pgrid">
+            <article class="bhn-pc">
+              <div class="bhn-pc-hd"><span class="ic" aria-hidden="true">🏛️</span><b>국가보훈부</b></div>
+              <p class="bhn-pc-d">예우 · 보상 · 지원안내 · 협약콘도</p>
+              <div class="bhn-pc-url"><code class="bhn-url">https://www.mpva.go.kr</code><button type="button" class="bhn-copy" data-bhn-copy="https://www.mpva.go.kr" aria-label="국가보훈부 주소 복사">주소 복사</button></div>
+              <div class="bhn-pc-ft"><span class="bhn-pc-hr">평일 09:00~18:00 · 유료</span><a class="bhn-tel" href="tel:15770606" aria-label="국가보훈부 전화 걸기 1577-0606">📞 1577-0606</a></div>
+            </article>
+            <article class="bhn-pc">
+              <div class="bhn-pc-hd"><span class="ic" aria-hidden="true">🙋</span><b>나만의예우</b></div>
+              <p class="bhn-pc-d">생애주기별 보훈 혜택 조회 · 온라인 민원</p>
+              <div class="bhn-pc-url"><code class="bhn-url">https://pmp.mpva.go.kr</code><button type="button" class="bhn-copy" data-bhn-copy="https://pmp.mpva.go.kr" aria-label="나만의예우 주소 복사">주소 복사</button></div>
+              <div class="bhn-pc-ft"><span class="bhn-pc-hr">보훈 상담센터</span><a class="bhn-tel" href="tel:15770606" aria-label="보훈 상담센터 전화 걸기 1577-0606">📞 1577-0606</a></div>
+            </article>
+            <article class="bhn-pc">
+              <div class="bhn-pc-hd"><span class="ic" aria-hidden="true">🏥</span><b>한국보훈복지의료공단</b></div>
+              <p class="bhn-pc-d">보훈병원 · 보훈요양원(전국 8곳) · 보훈원 · 보훈복지타운</p>
+              <div class="bhn-pc-url"><code class="bhn-url">https://www.bohun.or.kr</code><button type="button" class="bhn-copy" data-bhn-copy="https://www.bohun.or.kr" aria-label="한국보훈복지의료공단 주소 복사">주소 복사</button></div>
+              <div class="bhn-pc-ft"><span class="bhn-pc-hr">보훈의료 · 요양 안내</span></div>
+            </article>
+            <article class="bhn-pc">
+              <div class="bhn-pc-hd"><span class="ic" aria-hidden="true">🏡</span><b>보훈휴양원 (충주)</b></div>
+              <p class="bhn-pc-d">국가유공자 · 유가족 <b>37,000~72,000원/박</b> (비수기 5박6일 · 성수기 3박4일, 참전유공자 배우자 등 일부 제외 안내)</p>
+              <div class="bhn-pc-url"><code class="bhn-url">https://condo.bohun.or.kr</code><button type="button" class="bhn-copy" data-bhn-copy="https://condo.bohun.or.kr" aria-label="보훈휴양원 주소 복사">주소 복사</button></div>
+              <div class="bhn-pc-ft"><span class="bhn-pc-hr">충주 · 예약 문의</span><a class="bhn-tel" href="tel:0438542121" aria-label="보훈휴양원 전화 걸기 043-854-2121">📞 043-854-2121</a></div>
+            </article>
+            <article class="bhn-pc">
+              <div class="bhn-pc-hd"><span class="ic" aria-hidden="true">🎖️</span><b>국군복지포털</b></div>
+              <p class="bhn-pc-d">영외마트 공지 · 국방모바일 사진등록 증명 · 와몰 회원가입</p>
+              <div class="bhn-pc-url"><code class="bhn-url">https://www.welfare.mil.kr</code><button type="button" class="bhn-copy" data-bhn-copy="https://www.welfare.mil.kr" aria-label="국군복지포털 주소 복사">주소 복사</button></div>
+              <div class="bhn-pc-ft"><span class="bhn-pc-hr">국군복지단 상담</span><a class="bhn-tel" href="tel:15779800" aria-label="국군복지포털 전화 걸기 1577-9800">📞 1577-9800</a></div>
+            </article>
+            <article class="bhn-pc">
+              <div class="bhn-pc-hd"><span class="ic" aria-hidden="true">🛒</span><b>국군복지단 와몰(Wa-Mall)</b></div>
+              <p class="bhn-pc-d">온라인 폐쇄몰 · 회원가입은 국군복지포털에서 먼저</p>
+              <div class="bhn-pc-url"><code class="bhn-url">https://wamall.welfare.mil.kr</code><button type="button" class="bhn-copy" data-bhn-copy="https://wamall.welfare.mil.kr" aria-label="국군복지단 와몰 주소 복사">주소 복사</button></div>
+              <div class="bhn-pc-ft"><span class="bhn-pc-hr">평일 13:00~16:00 · 주말·공휴일 휴무</span><a class="bhn-tel" href="tel:15882115" aria-label="국군복지단 와몰 전화 걸기 1588-2115">📞 1588-2115</a></div>
+            </article>
+          </div>
+          <p class="bhn-note">주소는 외부 이동 링크가 아닙니다. 「주소 복사」를 누른 뒤 브라우저 주소창에 붙여 넣어 이용해 주세요.</p>
+        </div>
+
+        <!-- 4-2) 와몰(Wa-Mall · 와마트) 이용 핵심 안내 -->
+        <div class="bhn-msec">
+          <h3 class="bhn-mh"><span class="ic" aria-hidden="true">🛍️</span>와몰(Wa-Mall · 와마트) 이용 핵심 안내</h3>
+          <div class="bhn-wm">
+            <div class="bhn-wcard">
+              <h4><span aria-hidden="true">🛒</span>온라인 — 와몰(Wa-Mall)</h4>
+              <p>국군복지단이 운영하는 <b>온라인 폐쇄몰</b>입니다. 흔히 부르는 ‘와마트’는 온라인 <b>와몰</b>과 오프라인 <b>군 영외마트(PX)</b>로 나뉩니다.</p>
+              <ul>
+                <li><b>회원가입 · 아이디/비밀번호 찾기</b>는 와몰이 아니라 <b>국군복지포털</b>에서 먼저 진행한 뒤, 이용 자격 확인 후 로그인합니다.</li>
+                <li>고객문의: 쇼핑몰관리과 <b>1588-2115</b> — 평일 <b>13:00~16:00</b>만 운영(주말·공휴일 휴무).</li>
+              </ul>
+            </div>
+            <div class="bhn-wcard gold">
+              <h4><span aria-hidden="true">🏪</span>오프라인 — 군 영외마트(PX)</h4>
+              <p>부대 밖에서 국군복지단이 운영하는 군마트입니다. 국가유공자 · 유족 · 보훈대상자와 그 가족이 이용합니다.</p>
+              <ul>
+                <li>전국 <b>122곳</b>(2026.11.01 기준) · 제주에는 직영 마트가 없습니다.</li>
+                <li>부대 안 <b>영내마트</b>에는 입장할 수 없습니다.</li>
+                <li>아래 검색에서 내 주변 마트의 주소 · 운영시간 · 전화번호를 찾아보세요.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="bhn-igrid">
+            <div class="bhn-ic"><span class="ic" aria-hidden="true">📱</span><div><b>아이폰 이용 제한 공지</b><p>와몰 공식 로그인 화면에 Apple 정책으로 <em>아이폰에서 와몰 이용이 제한</em>된다는 안내가 있습니다. PC 등 지원 환경에서 이용하시고, 현 시스템의 일부 서비스가 원활하지 않을 수 있습니다.</p></div></div>
+            <div class="bhn-ic"><span class="ic" aria-hidden="true">🗓️</span><div><b>2028년 신규 시스템 개편 예정</b><p>와몰 공식 안내에 <em>2028년 신규 개발 시스템</em> 운영 예정이 공지되어 있습니다. 회원 · 이용 방법 변경은 국군복지포털 공지사항을 확인해 주세요.</p></div></div>
+            <div class="bhn-ic"><span class="ic" aria-hidden="true">🪪</span><div><b>본인 신분확인 (국가유공자 · 유족)</b><p>국가유공자증(유족증) 또는 <b>국방모바일 사진등록 증명</b>(앱 화면 직접 제시 · 캡처 불가).</p></div></div>
+            <div class="bhn-ic"><span class="ic" aria-hidden="true">👪</span><div><b>가족이 방문할 때</b><p>① 유공자증(유족증) <b>복사본</b>(휴대폰 사진 불가) ② <b>가족관계증명서 원본</b>(공지 기준 12개월 이내 · 현장 안전상 6개월 이내 권장) ③ 방문 가족 본인 신분증.</p></div></div>
+            <div class="bhn-ic"><span class="ic" aria-hidden="true">🤝</span><div><b>가족 범위</b><p>배우자, 본인·배우자의 직계존비속. <em>며느리 · 사위 · 형제자매는 제외</em>됩니다.</p></div></div>
+            <div class="bhn-ic"><span class="ic" aria-hidden="true">⚠️</span><div><b>꼭 확인하세요</b><p>영내마트(부대 안) 입장 불가 · <b>군인연금증서 불가</b> · <b>월 1회 재물조사</b>(보통 3·4주차 또는 마지막 주 수요일 오후 개장) · <b>신분별 분리운영 마트 19곳</b>은 현역 전용 시간을 피해 방문하세요.</p></div></div>
+          </div>
+        </div>
+
+        <!-- 4-3) 전국 군 영외마트(PX) 리스트 검색 — data/military-marts.json 은 이 탭을 누를 때만 지연 로드 -->
+        <div class="bhn-msec">
+          <h3 class="bhn-mh"><span class="ic" aria-hidden="true">🏪</span>전국 군 영외마트(PX) 리스트 검색</h3>
+          <div class="bhn-mtop">
+            <span class="bhn-chip">📅 기준일 2026.11.01</span>
+            <span class="bhn-chip teal">🏪 전국 <b id="bhnMTotal">122</b>곳</span>
+            <span class="bhn-src">출처: 국군복지단 영외마트 운영현황(2026.11.01) · 국방부 공공데이터포털 교차 확인</span>
+          </div>
+          <p class="bhn-warn">운영시간과 휴점일은 마트 사정에 따라 달라집니다. 방문 전 전화로 꼭 확인하세요. 전화 버튼을 누르면 바로 전화를 걸 수 있습니다.</p>
+          <div class="bhn-filters">
+            <div class="bhn-f"><label for="bhnMSido">시/도</label><span class="bhn-selwrap"><select id="bhnMSido" class="bhn-sel" aria-label="시/도 선택"><option value="">전체 시/도</option></select></span></div>
+            <div class="bhn-f"><label for="bhnMGugun">시/군/구</label><span class="bhn-selwrap"><select id="bhnMGugun" class="bhn-sel" aria-label="시/군/구 선택" disabled><option value="">전체 시/군/구</option></select></span></div>
+            <div class="bhn-f"><label for="bhnMKind">구분</label><span class="bhn-selwrap"><select id="bhnMKind" class="bhn-sel" aria-label="마트 구분 선택"><option value="">전체</option><option value="normal">일반 영외마트</option><option value="split">신분별 분리운영</option><option value="sun">일요일 운영 콘도</option></select></span></div>
+            <div class="bhn-f full"><label for="bhnMQ">검색어</label><input id="bhnMQ" class="bhn-inp" type="search" inputmode="search" autocomplete="off" placeholder="마트명 · 주소 검색 (예: 강릉, 동성)" aria-label="마트명 또는 주소 검색"></div>
+          </div>
+          <div class="bhn-resbar">
+            <span class="bhn-res" id="bhnMRes" aria-live="polite">영외마트 명단을 불러오는 중…</span>
+            <button type="button" class="bhn-reset" data-bhn-mreset hidden>필터 초기화</button>
+          </div>
+          <div class="bhn-hlist" id="bhnMList"></div>
+          <div class="bhn-more" id="bhnMMoreWrap" hidden><button type="button" data-bhn-mmore id="bhnMMore">더보기</button></div>
+          <p class="bhn-msrc">출처: 국군복지단 「26년 11월 영외마트 운영현황」(2026.11.01 기준) · 방문 전 전화 확인 권장. 이 목록은 외부로 이동하지 않으며 전화(tel:) 연결만 제공합니다.</p>
+        </div>
+      </div>
+
       <div class="bhn-cta">
         <div class="t"><b>보훈 우대 상담</b><small>증빙 확인 · 할인 적용 · 단체 일정까지 한 번에 안내합니다.</small></div>
         <button type="button" class="btn btn-primary" data-act="bohun-inquiry">보훈 우대 상담하기</button>
@@ -3139,6 +3304,7 @@ html[dir="rtl"] .pay-opt,html[dir="rtl"] .ag-ck{text-align:right}
         if (show) panelEls[j].removeAttribute('hidden'); else panelEls[j].setAttribute('hidden', '');
       }
       if (name === 'hosp') ensureLoad();
+      if (name === 'mart' && typeof window.__bhnMartLoad === 'function') window.__bhnMartLoad();
     }
     for (var ti = 0; ti < tabEls.length; ti++) {
       tabEls[ti].addEventListener('keydown', function (e) {
@@ -3307,6 +3473,233 @@ html[dir="rtl"] .pay-opt,html[dir="rtl"] .ag-ck{text-align:right}
       io.observe(sec);
     } else {
       window.addEventListener('load', function () { setTimeout(ensureLoad, 800); });
+    }
+  })();
+  </script>
+
+  <script id="mm-bohun-mart-js-20261230">
+  /* ===== 🛒 #bohun 4번째 탭 — 복지포털 · 와몰(Wa-Mall) · 전국 군 영외마트(PX) 찾기 (2026-12-30) =====
+     · data/military-marts.json (국군복지단 영외마트 운영현황 2026.11.01 · 122곳) 은
+       「복지포털 · 군마트」 탭을 누를 때만 1회 내려받습니다.
+     · 위탁병원 탭과 독립 동작 · 외부 링크 없음(주소 복사 · tel: 전화) · 개인정보 없음. */
+  (function () {
+    var panel = document.getElementById('bhnPanelMart');
+    if (!panel || panel.dataset.bhnMInit) return;
+    panel.dataset.bhnMInit = '1';
+    var DATA_URL = 'data/military-marts.json?v=20261230';
+    var PAGE = 20;
+    var ALL = null, GMAP = null;
+    var st = { s: '', g: '', k: '', q: '', shown: PAGE, loaded: false, loading: false, fail: false };
+    var $ = function (id) { return document.getElementById(id); };
+    var elSido = $('bhnMSido'), elGugun = $('bhnMGugun'), elKind = $('bhnMKind'), elQ = $('bhnMQ');
+    var elRes = $('bhnMRes'), elList = $('bhnMList'), elMoreWrap = $('bhnMMoreWrap'), elMore = $('bhnMMore');
+    var elReset = panel.querySelector('[data-bhn-mreset]'), elTotal = $('bhnMTotal');
+    if (!elSido || !elList) return;
+    var SIDO_ORDER = ['서울', '부산', '대구', '인천', '광주', '대전', '울산', '세종', '경기', '강원', '충북', '충남', '전북', '전남', '경북', '경남', '제주'];
+    var SIDO_CLASS = { '서울': 'k1', '인천': 'k1', '경기': 'k1', '강원': 'k2', '대전': 'k3', '세종': 'k3', '충북': 'k3', '충남': 'k3', '대구': 'k4', '경북': 'k4', '부산': 'k4', '울산': 'k4', '경남': 'k4', '광주': 'k5', '전북': 'k5', '전남': 'k5', '제주': 'k5' };
+
+    function esc(v) {
+      return String(v == null ? '' : v).replace(/[&<>"']/g, function (c) {
+        return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+      });
+    }
+    function num(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ','); }
+
+    /* --- 데이터 지연 로드 (탭 클릭 시 1회) --- */
+    function ensureLoad() {
+      if (st.loaded || st.loading) return;
+      st.loading = true; st.fail = false;
+      renderState();
+      fetch(DATA_URL, { cache: 'no-cache' }).then(function (r) {
+        if (!r.ok) throw new Error('HTTP ' + r.status);
+        return r.json();
+      }).then(function (d) {
+        if (!d || !Array.isArray(d.items) || !d.items.length) throw new Error('empty');
+        ALL = d.items;
+        for (var i = 0; i < ALL.length; i++) {
+          var m = ALL[i];
+          m._q = (m.n + ' ' + m.s + ' ' + m.g + ' ' + m.a + ' ' + (m.pd || '')).toLowerCase().replace(/\s+/g, ' ');
+        }
+        st.loading = false; st.loaded = true;
+        if (elTotal) elTotal.textContent = num(ALL.length);
+        buildFilters();
+        renderState();
+      }).catch(function () {
+        st.loading = false; st.fail = true;
+        renderState();
+      });
+    }
+    window.__bhnMartLoad = ensureLoad;
+
+    function buildFilters() {
+      var cnt = {}, gmap = {};
+      for (var i = 0; i < ALL.length; i++) {
+        var m = ALL[i];
+        cnt[m.s] = (cnt[m.s] || 0) + 1;
+        if (!gmap[m.s]) gmap[m.s] = { order: [], seen: {} };
+        if (!gmap[m.s].seen[m.g]) { gmap[m.s].seen[m.g] = 1; gmap[m.s].order.push(m.g); }
+      }
+      GMAP = gmap;
+      var sidos = SIDO_ORDER.filter(function (x) { return cnt[x]; })
+        .concat(Object.keys(cnt).filter(function (x) { return SIDO_ORDER.indexOf(x) === -1; }));
+      var sh = '<option value="">전체 시/도</option>';
+      sidos.forEach(function (s) { sh += '<option value="' + esc(s) + '">' + esc(s) + ' (' + num(cnt[s]) + ')</option>'; });
+      elSido.innerHTML = sh;
+    }
+
+    function fillGugun() {
+      var html = '<option value="">전체 시/군/구</option>';
+      if (st.s && GMAP && GMAP[st.s]) {
+        var c = {};
+        for (var i = 0; i < ALL.length; i++) if (ALL[i].s === st.s) c[ALL[i].g] = (c[ALL[i].g] || 0) + 1;
+        GMAP[st.s].order.forEach(function (x) { html += '<option value="' + esc(x) + '">' + esc(x) + ' (' + num(c[x] || 0) + ')</option>'; });
+        elGugun.disabled = false;
+      } else {
+        elGugun.disabled = true;
+      }
+      elGugun.innerHTML = html;
+      elGugun.value = '';
+      st.g = '';
+    }
+
+    function filtered() {
+      if (!ALL) return [];
+      var terms = st.q.trim().toLowerCase().split(/\s+/).filter(Boolean);
+      var out = [];
+      for (var i = 0; i < ALL.length; i++) {
+        var m = ALL[i];
+        if (st.s && m.s !== st.s) continue;
+        if (st.g && m.g !== st.g) continue;
+        if (st.k === 'split' && !m.d) continue;
+        if (st.k === 'sun' && !m.sun) continue;
+        if (st.k === 'normal' && (m.d || m.sun)) continue;
+        var ok = true;
+        for (var t = 0; t < terms.length; t++) { if (m._q.indexOf(terms[t]) === -1) { ok = false; break; } }
+        if (ok) out.push(m);
+      }
+      return out;
+    }
+
+    function isOff(v) { return (v === '미운영' || v === '공지에 표기 없음') ? ' off' : ''; }
+
+    function renderState() {
+      if (st.loading) {
+        elRes.textContent = '영외마트 명단을 불러오는 중…';
+        elReset.hidden = true; elMoreWrap.hidden = true;
+        elList.innerHTML = '<p class="bhn-state">전국 군 영외마트(PX) 명단(기준일 2026.11.01 · 122곳)을 불러오는 중입니다…</p>';
+        return;
+      }
+      if (st.fail) {
+        elRes.textContent = '명단을 불러오지 못했습니다';
+        elReset.hidden = true; elMoreWrap.hidden = true;
+        elList.innerHTML = '<p class="bhn-state">영외마트 명단을 불러오지 못했습니다. 잠시 후 다시 시도해 주세요.<br><button type="button" data-bhn-mretry>다시 불러오기</button></p>';
+        return;
+      }
+      if (!st.loaded) {
+        elRes.textContent = '영외마트 명단을 불러오는 중…';
+        elReset.hidden = true; elMoreWrap.hidden = true; elList.innerHTML = '';
+        return;
+      }
+      var list = filtered();
+      var hasFilter = !!(st.s || st.g || st.k || st.q.trim());
+      var total = ALL.length;
+      if (hasFilter) elRes.innerHTML = '검색 결과 <b>' + num(list.length) + '</b>곳 <span style="font-weight:600;color:#62807D">/ 전체 ' + num(total) + '곳</span>';
+      else elRes.innerHTML = '전국 군 영외마트 <b>' + num(total) + '</b>곳';
+      elReset.hidden = !hasFilter;
+      if (!list.length) {
+        elList.innerHTML = '<p class="bhn-state">조건에 맞는 영외마트가 없습니다.<br>시/도·시/군/구·구분을 「전체」로 바꾸거나 다른 검색어를 입력해 보세요.<br><button type="button" data-bhn-mreset>필터 초기화</button></p>';
+        elMoreWrap.hidden = true;
+        return;
+      }
+      var shown = Math.min(st.shown, list.length);
+      var html = '';
+      for (var i = 0; i < shown; i++) {
+        var m = list[i];
+        var sc = SIDO_CLASS[m.s] || 'k2';
+        html += '<article class="bhn-hc">'
+          + '<div class="bhn-hc-hd"><span class="bhn-bd ' + sc + '">' + esc(m.s) + '</span>'
+          + (m.d ? '<span class="bhn-bd sp">분리운영</span>' : '')
+          + (m.sun ? '<span class="bhn-bd sun">일요일 운영</span>' : '')
+          + '<b>' + esc(m.n) + '</b></div>'
+          + '<p class="bhn-hc-addr">' + esc(m.a) + '</p>'
+          + '<div class="bhn-mhours">'
+          + '<span class="bhn-mh-chip' + isOff(m.w) + '"><i>평일</i> ' + esc(m.w) + '</span>'
+          + '<span class="bhn-mh-chip' + isOff(m.t) + '"><i>토</i> ' + esc(m.t) + '</span>'
+          + (m.sun ? '<span class="bhn-mh-chip sun"><i>일</i> ' + esc(m.t) + '</span>' : '')
+          + '</div>'
+          + (m.dn ? '<p class="bhn-mnote">' + esc(m.dn) + '</p>' : (m.d ? '<p class="bhn-mnote">신분별 분리운영 마트입니다. 현역·현역가족 전용 시간에는 국가유공자·예비역이 입장할 수 없으니 방문 전 전화로 확인하세요.</p>' : ''))
+          + (m.sun ? '<p class="bhn-mnote sun">일요일에도 운영하는 콘도 안 마트입니다. 대신 평일에 쉬는 날이 있으니 방문 전 확인하세요.</p>' : '')
+          + '<div class="bhn-hc-ft"><span class="bhn-hc-meta">' + esc(m.g) + '</span>'
+          + (m.p ? '<a class="bhn-tel" href="tel:' + esc(m.p) + '" aria-label="' + esc(m.n + ' 전화 걸기 ' + m.pd) + '">📞 전화 ' + esc(m.pd) + '</a>' : '<span class="bhn-tel" style="opacity:.55">전화번호 없음</span>')
+          + '</div></article>';
+      }
+      elList.innerHTML = html;
+      var rest = list.length - shown;
+      if (rest > 0) { elMore.textContent = '더보기 (남은 ' + num(rest) + '곳)'; elMoreWrap.hidden = false; }
+      else { elMoreWrap.hidden = true; }
+    }
+
+    function resetFilters() {
+      st.s = ''; st.g = ''; st.k = ''; st.q = ''; st.shown = PAGE;
+      elSido.value = ''; elKind.value = ''; elQ.value = '';
+      fillGugun();
+      renderState();
+    }
+
+    panel.addEventListener('click', function (e) {
+      if (e.target.closest('[data-bhn-mmore]')) { st.shown += PAGE; renderState(); return; }
+      if (e.target.closest('[data-bhn-mreset]')) { resetFilters(); return; }
+      if (e.target.closest('[data-bhn-mretry]')) { st.fail = false; st.loading = false; ensureLoad(); return; }
+      var cp = e.target.closest('[data-bhn-copy]');
+      if (cp && panel.contains(cp)) { doCopy(cp); }
+    });
+    elSido.addEventListener('change', function () { st.s = elSido.value; fillGugun(); st.shown = PAGE; renderState(); });
+    elGugun.addEventListener('change', function () { st.g = elGugun.value; st.shown = PAGE; renderState(); });
+    elKind.addEventListener('change', function () { st.k = elKind.value; st.shown = PAGE; renderState(); });
+    var qTimer = null;
+    elQ.addEventListener('input', function () {
+      clearTimeout(qTimer);
+      qTimer = setTimeout(function () { st.q = elQ.value; st.shown = PAGE; renderState(); }, 120);
+    });
+
+    /* --- 주소 복사 + 토스트 피드백 (외부 이동 링크 없음) --- */
+    var toastEl = null, toastTimer = null;
+    function toast(msg) {
+      if (!toastEl) { toastEl = document.createElement('div'); toastEl.className = 'bhn-toast'; toastEl.setAttribute('role', 'status'); toastEl.setAttribute('aria-live', 'polite'); document.body.appendChild(toastEl); }
+      toastEl.textContent = msg;
+      toastEl.classList.add('on');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(function () { toastEl.classList.remove('on'); }, 1800);
+    }
+    function legacyCopy(t) {
+      var ta = document.createElement('textarea');
+      ta.value = t; ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed'; ta.style.left = '-9999px'; ta.style.top = '0';
+      document.body.appendChild(ta); ta.focus(); ta.select();
+      var ok = false;
+      try { ok = document.execCommand('copy'); } catch (err) { ok = false; }
+      document.body.removeChild(ta);
+      return ok;
+    }
+    function copyText(t) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        return navigator.clipboard.writeText(t).then(function () { return true; }, function () { return legacyCopy(t); });
+      }
+      return Promise.resolve(legacyCopy(t));
+    }
+    function doCopy(btn) {
+      var text = btn.getAttribute('data-bhn-copy') || '';
+      if (!text) return;
+      copyText(text).then(function (ok) {
+        if (ok) {
+          btn.classList.add('ok'); btn.textContent = '복사됨 ✓';
+          clearTimeout(btn._t);
+          btn._t = setTimeout(function () { btn.classList.remove('ok'); btn.textContent = '주소 복사'; }, 1600);
+          toast('주소가 복사되었습니다');
+        } else {
+          toast('주소를 길게 눌러 선택한 뒤 복사해 주세요');
+        }
+      });
     }
   })();
   </script>

@@ -24,12 +24,15 @@
 <link rel="canonical" href="https://mantomankorea.com/news/">
 <link rel="icon" type="image/png" sizes="64x64" href="assets/sl-favicon-64.png">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/sl-apple-touch-180.png">
-<link rel="stylesheet" href="assets/news.css?v=20261229a">
+<link rel="stylesheet" href="assets/news.css?v=20261229b">
 <link rel="preload" href="assets/fonts/hlt-serif-ko.woff2" as="font" type="font/woff2" crossorigin>
 </head>
 <body>
 <a class="skip" href="#stream" data-i18n="skip">본문으로 바로 가기</a>
 
+<!-- 2026-12-29 — 스크롤 떨림 수정: 헤더를 fixed 로 두고 자리(.head-slot) 높이를 펼친 헤더 높이로 고정.
+     sticky + 높이 전환(is-compact)이 문서 흐름·스크롤 앵커링을 흔들어 scrollY 90px 경계에서 왕복 떨림이 나던 문제 제거 -->
+<div class="head-slot" id="headSlot">
 <header class="site-head" id="siteHead">
   <div class="head-inner">
     <div class="head-top">
@@ -72,6 +75,8 @@
     <nav class="hubnav" id="hubNav" aria-label="SL 휴먼타임즈 허브 코너" data-i18n-aria="hubNavAria"></nav>
   </div>
 </header>
+</div>
+<script>/* 헤더 자리 높이 1차 측정 — news.js initHead()·폰트 로드·리사이즈 때 갱신 */(function(){var s=document.getElementById('headSlot'),h=document.getElementById('siteHead');if(s&&h)s.style.height=Math.ceil(h.getBoundingClientRect().height)+'px';})();</script>
 
 <div class="ticker" id="ticker" aria-label="속보" data-i18n-aria="tickerAria">
   <div class="ticker-inner">
@@ -388,6 +393,6 @@
 
 <script src="assets/articles.js?v=20261229a"></script>
 <script src="assets/hubs-data.js?v=20261227c"></script>
-<script src="assets/news.js?v=20261229c"></script>
+<script src="assets/news.js?v=20261229d"></script>
 </body>
 </html>

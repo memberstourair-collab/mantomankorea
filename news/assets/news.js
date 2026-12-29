@@ -2101,12 +2101,50 @@
       }
     });
 
+  }
+
+  /* ------------------------------------------------------------------ header
+     2026-12-29 — 스크롤 떨림 수정.
+     기존: sticky 헤더가 scrollY > 90 에서 .is-compact 로 높이 368→298(모바일)/346→202(PC) 로 변하며
+     문서 scrollHeight 와 스크롤 앵커링이 매 프레임 보정 → 90px 경계에서 scrollY 105↔160 왕복 + 헤더 높이 연쇄 진동.
+     이제: 헤더는 fixed(흐름 밖), 자리(.head-slot)는 펼친 높이 고정 → 컴팩트 전환이 문서 흐름에 영향 없음.
+     + 히스테리시스(내릴 때 96px 초과 → 컴팩트 / 올릴 때 48px 미만 → 펼침) + rAF 스로틀. */
+  var headRaf = false, headMeasureT = 0;
+  function measureHead() {
+    var head = $('#siteHead'), slot = $('#headSlot');
+    if (!head || !slot) return;
+    if (head.classList.contains('is-compact')) return;   /* 컴팩트로 줄어든 높이는 재지 않음 */
+    var h = Math.ceil(head.getBoundingClientRect().height);
+    if (h > 0) slot.style.height = h + 'px';
+  }
+  function scheduleMeasure() {
+    clearTimeout(headMeasureT);
+    headMeasureT = setTimeout(measureHead, 260);   /* .masthead/.mast-logo 0.2s 전환 종료 뒤 재측정 */
+  }
+  function syncHead() {
+    headRaf = false;
     var head = $('#siteHead');
-    var onScroll = function () {
-      head.classList.toggle('is-compact', window.scrollY > 90);
-    };
-    window.addEventListener('scroll', onScroll, { passive: true });
-    onScroll();
+    if (!head) return;
+    var y = window.scrollY || window.pageYOffset || 0;
+    var on = head.classList.contains('is-compact');
+    if (!on && y > 96) { head.classList.add('is-compact'); }
+    else if (on && y < 48) { head.classList.remove('is-compact'); scheduleMeasure(); }
+  }
+  function onHeadScroll() {
+    if (headRaf) return;
+    headRaf = true;
+    if (window.requestAnimationFrame) window.requestAnimationFrame(syncHead);
+    else setTimeout(syncHead, 16);
+  }
+  function initHead() {
+    var head = $('#siteHead');
+    measureHead();
+    window.addEventListener('scroll', onHeadScroll, { passive: true });
+    window.addEventListener('resize', function () { measureHead(); onHeadScroll(); });
+    window.addEventListener('load', measureHead);
+    if (document.fonts && document.fonts.ready && document.fonts.ready.then) document.fonts.ready.then(measureHead);
+    if (window.ResizeObserver && head) { new ResizeObserver(scheduleMeasure).observe(head); }
+    syncHead();
   }
 
   /* ------------------------------------------------------------------ init */
@@ -2118,5 +2156,6 @@
   if (hDeep) { state.hub = hDeep; renderHubNav(); renderLead(); renderCards(); renderHub(); }
   var deep = currentHashId();
   if (deep) openArticle(deep);
+  initHead();
   window.HLT = { state: state, setLang: setLang, openArticle: openArticle, articles: allArticles };
 })();

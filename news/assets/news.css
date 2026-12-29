@@ -60,10 +60,13 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .skip:focus{left:8px;top:8px}
 
 /* ---------------------------------------------------------------- header */
+/* 2026-12-29 — 스크롤 떨림 수정: 헤더를 fixed 로 분리하고 자리(.head-slot) 높이를 펼친 헤더 높이로 고정.
+   (기존 sticky + .is-compact 높이 전환은 문서 scrollHeight·스크롤 앵커링을 흔들어 90px 경계에서 scrollY 왕복 떨림) */
+.head-slot{height:0}            /* news.js measureHead() 가 펼친 헤더 높이(px)로 채움 */
 .site-head{
   background:#ffffff;           /* 순백 신문 마스터헤드 */
   border-bottom:1px solid var(--line);
-  position:sticky;top:0;z-index:40;
+  position:fixed;top:0;left:0;right:0;width:100%;z-index:40;
   box-shadow:0 1px 0 rgba(0,77,69,.06);
 }
 /* 2026-12-26 — 맨 위 딥틸 × 샴페인 골드 에디토리얼 액센트 띠 */

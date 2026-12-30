@@ -696,7 +696,9 @@
     hubTabOrgs: { ko: '유관기관 · 전문지', en: 'Related orgs · press', ja: '関連機関・専門紙', zh: '相关机构·专业媒体' },
     hubTabOrgsAria: { ko: '하단 유관기관 · 여행 전문지 바로가기', en: 'Jump to related organizations and travel press at the bottom', ja: '下部の関連機関・旅行専門紙へ移動', zh: '跳转到页面底部的相关机构与旅游专业媒体' },
     dcAria: { ko: '매일 고정 코너', en: 'Daily corners', ja: '毎日の定番コーナー', zh: '每日固定栏目' },
-    dcPron: { ko: '발음', en: 'Say', ja: '発音', zh: '发音' }
+    dcPron: { ko: '발음', en: 'Say', ja: '発音', zh: '发音' },
+    dcCopy: { ko: '문구 복사', en: 'Copy text', ja: '文句をコピー', zh: '复制句子' },
+    dcCopied: { ko: '문구를 복사했습니다.', en: 'Text copied.', ja: '文句をコピーしました。', zh: '已复制句子。' }
   };
   Object.keys(T_DAILY).forEach(function (k) { T[k] = T_DAILY[k]; });
 
@@ -1146,7 +1148,8 @@
   /* =========================================================================
      2026-12-30 — 매일 고정 코너 2종 (오늘의 명언 한마디 · 오늘의 여행 회화 한마디)
      데이터: assets/daily-corners.js (window.HLT_CORNERS) — 매일 이 데이터만 교체
-     · 데스크톱: 2열 카드(펼침) · 모바일(≤720px): 슬림 아코디언 2장(접힘)
+     · 2026-12-30 v192 슬림화: 데스크톱 = 한 줄 2열 컴팩트 바 · 모바일 = 초슬림 미니 스트립
+       (둘 다 기본 접힘 · 클릭/탭하면 해설·발음·4개 국어 펼침 · 펼침 상태는 언어 전환에도 유지)
      ========================================================================= */
   function renderCorners() {
     var host = $('#dailyCorners');
@@ -1181,13 +1184,19 @@
     var selfLine = null;
     for (var i = 0; i < (p.lines || []).length; i++) if (p.lines[i].code === lang) { selfLine = p.lines[i]; break; }
     if (!selfLine) selfLine = (p.lines || [])[0] || {};
+    /* 2026-12-30 v192 — 재렌더(언어 전환) 때 펼침 상태 유지 */
+    var wasOpen = {};
+    $$('.dc-card', host).forEach(function (el) {
+      wasOpen[el.classList.contains('dc-card--phrase') ? 'phrase' : 'quote'] = el.open;
+    });
+    var copyTxt = selfLine.text || '';
     host.innerHTML =
       '<div class="daily-hd">' +
         '<h2 class="daily-title">' + esc(L(C.title)) + '</h2>' +
         '<span class="daily-date">' + esc(dateTxt) + '</span>' +
       '</div>' +
       '<div class="daily-grid">' +
-        '<details class="dc-card dc-card--quote">' +
+        '<details class="dc-card dc-card--quote"' + (wasOpen.quote ? ' open' : '') + '>' +
           '<summary class="dc-sum">' +
             '<span class="dc-kick"><span class="dc-ic" aria-hidden="true">❝</span>' + esc(L(q.label)) + '</span>' +
             '<span class="dc-head">' + esc(L(q.head)) + '</span>' +
@@ -1196,19 +1205,20 @@
           '</summary>' +
           '<div class="dc-body"><p class="dc-quote-body">' + esc(L(q.body)) + '</p></div>' +
         '</details>' +
-        '<details class="dc-card dc-card--phrase">' +
+        '<details class="dc-card dc-card--phrase"' + (wasOpen.phrase ? ' open' : '') + '>' +
           '<summary class="dc-sum">' +
-            '<span class="dc-kick"><span class="dc-ic" aria-hidden="true">🗣</span>' + esc(L(p.label)) + ' <span class="dc-topic">' + esc(L(p.topic)) + '</span></span>' +
+            '<span class="dc-kick"><span class="dc-ic" aria-hidden="true">🗣</span>' + esc(L(p.label)) + '</span>' +
+            '<span class="dc-topic">' + esc(L(p.topic)) + '</span>' +
             '<span class="dc-head" lang="' + esc(selfLine.code || lang) + '">' + esc(selfLine.text || '') + '</span>' +
             '<span class="dc-ar" aria-hidden="true"></span>' +
           '</summary>' +
-          '<div class="dc-body"><ul class="dc-lines">' + lineHTML + '</ul></div>' +
+          '<div class="dc-body"><ul class="dc-lines">' + lineHTML + '</ul>' +
+            '<div class="dc-foot"><button type="button" class="dc-copy" data-dc-copy="' + esc(copyTxt) + '">' + esc(t('dcCopy')) + '</button></div>' +
+          '</div>' +
         '</details>' +
       '</div>';
     host.setAttribute('aria-label', t('dcAria'));
     host.hidden = !!state.hub;
-    var wide = !!(window.matchMedia && window.matchMedia('(min-width:721px)').matches);
-    $$('.dc-card', host).forEach(function (el) { el.open = wide; });
   }
 
   function hubChips(labelKey, group, items, cur) {
@@ -2152,6 +2162,14 @@
         persistSaved();
         renderDeskList(); renderCards(); renderLead(); renderTicker(); renderChips();
         toast(t('toastDeleted'));
+        return;
+      }
+
+      /* 2026-12-30 v192 — 매일 고정 코너: 오늘의 회화 문구 복사 */
+      var dcCopyBtn = e.target.closest('[data-dc-copy]');
+      if (dcCopyBtn) {
+        var dcTxt = dcCopyBtn.getAttribute('data-dc-copy') || '';
+        if (dcTxt) copyText(dcTxt).then(function (ok) { toast(ok ? t('dcCopied') : dcTxt); });
         return;
       }
 

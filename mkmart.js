@@ -6,20 +6,24 @@
   https://mantomankorea.com/rights.html
 */
 /* ==========================================================================
-   MK MART — 멤버스코리아 마트 (해외직구 · 국내유통 · 수출입 도소매)
+   엠샵 (M-Shop · 멤버스샵) — 여행 기어 · K-뷰티·특산물 · 남대문·동대문 · 전통시장 · 바우처 · B2E
+   (2026-12-30 엠샵 전환 · MEMBERS GOLD(#gold)는 별도 독립 채널)
    Self-contained shop module shared by both sites.
-     · memberstourkorea.com  → renders inside <section id="view-mkmart"> (tab #mkmart)
-     · mantomankorea.com    → opens as a full-screen overlay (#mkmart deep link)
+     · mantomankorea.com    → consumer shop, full-screen overlay (#mshop · #mkmart legacy · #mkkfood)
+     · memberstourkorea.com → partner seller centre (엠샵 상품 등록 · 입점), overlay (#mshop · #mkmart)
    All DOM hooks are data-mk* attributes, so nothing collides with either site's
    own handlers. Cart / seller products / applications are kept in localStorage
    and, when the Supabase tables exist, in the shared database as well
    (mart_products · mart_sellers · mart_orders). The local copy is the fallback,
    so the shop keeps working before the SQL has been run.
-   v20261215a — 2026-12-15 🍜 K-FOOD MALL 전용관(국내 배달 · 해외 직구 EMS · 13개 국어)
+   v20261230mshop — 엠샵 전환: 6개 특화관(여행 기어 · K-뷰티·특산물 · 남대문·동대문 · 전통시장·도매시장 ·
+     모바일 바우처·체험권 · 회원·기업(B2E) 특가관) · 배송 방식 배지(국내택배/숙소 배송/공항 수령/해외 직배송) ·
+     엠샵 입점 · 상품 등록(사업자등록번호·통신판매업 신고번호 확인 · 배송 방식 선택 · 4개 국어 노출 안내) ·
+     통신판매중개 고지 · #mshop/#mkmart 호환 · window.MSHOP 별칭 · 🍜 K-FOOD MALL 전용관 유지
    ========================================================================== */
 (function () {
   'use strict';
-  if (window.MKMART && window.MKMART.v === '20261215a') return;
+  if (window.MKMART && window.MKMART.v === '20261230mshop') return;
 
   var IMG = 'images/mkmart/';
   var K = { cart: 'mk_cart_v1', mine: 'mk_seller_v1', join: 'mk_join_v1', order: 'mk_order_v1' };
@@ -53,7 +57,7 @@
   function rowToProduct(r) {
     if (!r || !r.id) return null;
     return {
-      id: String(r.id), name: r.name || '', seller: r.seller || 'MK MART',
+      id: String(r.id), name: r.name || '', seller: r.seller || '엠샵',
       cat: r.cat || 'etc', ship: r.ship || '국내배송', origin: r.origin || '대한민국',
       price: Number(r.price) || 0, list: Number(r.list_price) || 0, whole: Number(r.whole_price) || 0,
       moq: Number(r.moq) || 1, delivery: r.delivery || '', desc: r.description || '',
@@ -62,7 +66,7 @@
   }
   function productToRow(p) {
     return {
-      id: String(p.id), name: p.name, seller: p.seller || 'MK MART', seller_ref: p.sellerRef || null,
+      id: String(p.id), name: p.name, seller: p.seller || '엠샵', seller_ref: p.sellerRef || null,
       cat: p.cat || 'etc', ship: p.ship || '국내배송', origin: p.origin || '대한민국',
       price: Number(p.price) || 0, list_price: Number(p.list) || 0, whole_price: Number(p.whole) || 0,
       moq: Number(p.moq) || 1, delivery: p.delivery || '', description: p.desc || '',
@@ -81,13 +85,60 @@
     { id: 'dome', label: '수출입 도소매' },
     { id: 'beauty', label: '뷰티·건강' },
     { id: 'food', label: '국내 특산·식품' },
-    { id: 'life', label: '생활·가전' }
+    { id: 'life', label: '생활·가전' },
+    { id: 'gear', label: '🧳 여행 기어' },
+    { id: 'kbeauty', label: '💄 K-뷰티·특산물' },
+    { id: 'namdaemun', label: '👕 남대문·동대문' },
+    { id: 'market', label: '🎪 전통시장·도매시장' },
+    { id: 'voucher', label: '🎟️ 바우처·체험권' },
+    { id: 'b2e', label: '🏢 회원·기업 B2E' }
   ];
-  var CAT_LABEL = { beauty: '뷰티·건강', food: '국내 특산·식품', life: '생활·가전', etc: '기타' };
+  var CAT_LABEL = {
+    beauty: '뷰티·건강', food: '국내 특산·식품', life: '생활·가전', etc: '기타', gear: '여행 기어',
+    fashion: 'K-패션·잡화', kbeauty: 'K-뷰티·특산물', namdaemun: '남대문·동대문 특화관',
+    market: '전통시장·도매시장관', voucher: '모바일 바우처·체험권', b2e: '회원·기업(B2E) 특가관'
+  };
   var SHIP_CLASS = { '해외직구': 'jikgu', '국내배송': 'kuknae', '수출입도매': 'dome' };
+  /* 배송 방식 배지 — 국내택배 / 숙소 배송 / 공항 수령 / 해외 직배송 (+ 모바일 발송) */
+  var SHIPMODES = {
+    kuknae: { label: '국내택배', ic: '🚚' },
+    sukbak: { label: '숙소 배송', ic: '🏨' },
+    gonghang: { label: '공항 수령', ic: '🛫' },
+    jikgu: { label: '해외 직배송', ic: '✈️' },
+    mobile: { label: '모바일 발송', ic: '📱' }
+  };
+  var SHIP_DELIVERY = {
+    kuknae: '국내 택배 · 1~2일', sukbak: '숙소 배송 · 1~2일', gonghang: '인천공항 수령 · 1~2일',
+    jikgu: '해외 직배송 · 7~14일', mobile: '모바일 발송 · 즉시'
+  };
+  function shipModeOf(p) {
+    if (p && p.shipMode && SHIPMODES[p.shipMode]) return p.shipMode;
+    if (!p) return 'kuknae';
+    if (p.ship === '해외직구') return 'jikgu';
+    if (p.ship === '국내배송') return 'kuknae';
+    return '';
+  }
+  function shipModeLabel(p) {
+    var sm = shipModeOf(p);
+    if (sm) return SHIPMODES[sm].ic + ' ' + SHIPMODES[sm].label;
+    return p && p.ship ? p.ship : '국내택배';
+  }
+  /* 엠샵 6개 특화관 — 카테고리 칩과 연결되는 대표 트랙 */
+  var HALLS = [
+    { id: 'gear', ic: '🧳', t: '여행 기어', s: 'eSIM · 어댑터 · 캐리어 · 촬영용품' },
+    { id: 'kbeauty', ic: '💄', t: 'K-뷰티 · 특산물', s: '숙소 배송 · 공항 수령 · 해외 직배송' },
+    { id: 'namdaemun', ic: '👕', t: '남대문 · 동대문 특화관', s: '아동복 · 액세서리 · K-패션 · 잡화' },
+    { id: 'market', ic: '🎪', t: '전통시장 · 도매시장관', s: '광장시장 · 망원시장 · 부산 국제시장' },
+    { id: 'voucher', ic: '🎟️', t: '모바일 바우처 · 체험권', s: 'eSIM · 한복 · 쿠킹클래스 · 리무진' },
+    { id: 'b2e', ic: '🏢', t: '회원 · 기업체(B2E) 특가관', s: '단체 웰컴키트 · 명절 선물세트' }
+  ];
+  var TRACK_BADGE = {
+    gear: '🧳 여행 기어', kbeauty: '💄 K-뷰티·특산물', namdaemun: '👕 남대문·동대문',
+    market: '🎪 전통시장', voucher: '🎟️ 바우처·체험권', b2e: '🏢 B2E 특가'
+  };
 
   var SEED = [
-    { id: 'p01', name: '데일리 멀티비타민 500정 (미국 정품 직구)', seller: 'MK GLOBAL · 미국',
+    { id: 'p01', name: '데일리 멀티비타민 500정 (미국 정품 직구)', seller: '엠샵 글로벌 · 미국',
       cat: 'beauty', ship: '해외직구', origin: '미국', price: 29900, list: 39900, moq: 1,
       delivery: '미국 발송 · 7~10일', img: IMG + 'p01.jpg',
       desc: '하루 한 정으로 챙기는 종합 비타민·미네랄 23종. 미국 현지 정품 매장 발송 후 국내 검수 없이 직배송되며, 통관 시 개인통관고유부호가 필요합니다.' },
@@ -112,21 +163,87 @@
       delivery: '국내 택배 · 1~2일', img: IMG + 'p06.jpg',
       desc: '횡성 한우 사골을 12시간 고아낸 진한 곰탕. 1팩 400g, 10팩 세트로 데우기만 하면 됩니다. 방부제·MSG 무첨가입니다.' },
     { id: 'p07', name: '제주 유채꿀 500g (무농약)', seller: '제주벌꿀농원',
-      cat: 'food', ship: '국내배송', origin: '대한민국', price: 18500, list: 24000, moq: 1,
+      cat: 'food', tracks: ['kbeauty'], ship: '국내배송', origin: '대한민국', price: 18500, list: 24000, moq: 1,
       delivery: '국내 택배 · 1~2일', img: IMG + 'p07.jpg',
       desc: '제주 4월 유채꽃에서 딴 단일 화종 꿀. 향이 은은하고 단맛이 깔끔해 차·요거트에 잘 어울립니다. 무농약 재배지에서 채밀했습니다.' },
     { id: 'p08', name: '완도 활전복 1kg (당일 손질 · 8~10미)', seller: '완도바다수산',
-      cat: 'food', ship: '국내배송', origin: '대한민국', price: 39000, list: 52000, moq: 1,
+      cat: 'food', tracks: ['kbeauty'], ship: '국내배송', origin: '대한민국', price: 39000, list: 52000, moq: 1,
       delivery: '국내 택배 · 1일(새벽)', img: IMG + 'p08.jpg',
       desc: '완도 청정해역에서 자란 활전복을 주문 당일 손질해 아이스팩으로 보냅니다. 1kg 기준 8~10미, 회·구이·죽 모두 좋습니다.' },
     { id: 'p09', name: 'K-뷰티 저자극 세럼 2종 세트 (수출용 · MOQ 30)', seller: 'K-뷰티랩',
-      cat: 'beauty', ship: '수출입도매', origin: '대한민국', price: 12500, list: 19000, moq: 30,
+      cat: 'beauty', tracks: ['kbeauty'], ship: '수출입도매', origin: '대한민국', price: 12500, list: 19000, moq: 30,
       delivery: '국내 출고 · 해외 선적 7~12일', img: IMG + 'p09.jpg',
       desc: '히알루론산·나이아신아마이드 세럼 2종 세트. 해외 유통사·면세 채널 공급용으로 영어·중국어 라벨과 수출 서류를 함께 준비합니다.' },
     { id: 'p10', name: '국내산 홍삼 스틱 30포 (6년근)', seller: '금산인삼영농',
-      cat: 'beauty', ship: '국내배송', origin: '대한민국', price: 26900, list: 38000, moq: 1,
+      cat: 'beauty', tracks: ['kbeauty'], ship: '국내배송', origin: '대한민국', price: 26900, list: 38000, moq: 1,
       delivery: '국내 택배 · 1~2일', img: IMG + 'p10.jpg',
-      desc: '6년근 금산 홍삼 농축액을 한 포에 담았습니다. 물 없이 바로 먹는 스틱형 30포, 선물 포장도 가능합니다.' }
+      desc: '6년근 금산 홍삼 농축액을 한 포에 담았습니다. 물 없이 바로 먹는 스틱형 30포, 선물 포장도 가능합니다.' },
+
+    /* ---- 엠샵 특화관 데모 라인업 (2026-12-30) · 실제 입점 셀러 상품으로 순차 교체 ---- */
+    { id: 'g01', name: '한국 eSIM 5일 무제한 데이터 (QR 즉시 발송)', seller: '엠샵 디지털 라운지',
+      cat: 'gear', tracks: ['gear', 'voucher'], ship: '국내배송', shipMode: 'mobile', origin: '대한민국', price: 17900, list: 24900, moq: 1,
+      delivery: '주문 접수 후 QR · 설치 안내 발송', img: '', emoji: '📱', tint: '#EAF6FF',
+      desc: '인천공항 도착 즉시 쓸 수 있는 한국 eSIM 5일 무제한 데이터입니다. QR 코드로 바로 설치하며, 주문·상담 접수 후 담당자가 설치 안내를 보내드립니다.' },
+    { id: 'g02', name: '여행용 멀티 어댑터 65W USB-C (한·미·영·EU)', seller: '엠샵 트래블 기어',
+      cat: 'gear', tracks: ['gear'], ship: '국내배송', shipMode: 'kuknae', origin: '대한민국', price: 21900, list: 32000, moq: 1,
+      delivery: '국내 택배 · 1~2일', img: '', emoji: '🔌', tint: '#FFF4E3',
+      desc: '65W PD 고속충전을 지원하는 4구 멀티 어댑터. 한국·미국·영국·유럽형 플러그를 한 몸에 담아 노트북·스마트폰을 동시에 충전합니다.' },
+    { id: 'g03', name: '접이식 하드 캐리어 20인치 (기내 반입)', seller: '엠샵 트래블 기어',
+      cat: 'gear', tracks: ['gear'], ship: '국내배송', shipMode: 'kuknae', origin: '대한민국', price: 89000, list: 129000, moq: 1,
+      delivery: '국내 택배 · 1~2일', img: '', emoji: '🧳', tint: '#EEF9EC',
+      desc: '기내 반입 규격 20인치 하드 캐리어. TSA 잠금장치와 360° 저소음 바퀴, 접이식 손잡이를 갖춰 보관이 간편합니다.' },
+    { id: 'g04', name: '스마트폰 짐벌 셀카봉 4단 삼각대', seller: '엠샵 트래블 기어',
+      cat: 'gear', tracks: ['gear'], ship: '국내배송', shipMode: 'sukbak', origin: '대한민국', price: 34900, list: 49000, moq: 1,
+      delivery: '서울 숙소 배송 · 1~2일', img: '', emoji: '📸', tint: '#F3F0FF',
+      desc: '여행 브이로그용 4단 접이식 짐벌 셀카봉. 블루투스 리모컨과 삼각대를 기본 포함하고, 숙소 주소로 바로 받아볼 수 있습니다.' },
+    { id: 'kb01', name: 'K-뷰티 데일리 시트마스크 10매 (숙소 배송)', seller: 'K-뷰티랩',
+      cat: 'beauty', tracks: ['kbeauty'], ship: '국내배송', shipMode: 'sukbak', origin: '대한민국', price: 14900, list: 22000, moq: 1,
+      delivery: '서울 숙소 배송 · 1~2일', img: '', emoji: '🧴', tint: '#EAF6FF',
+      desc: '히알루론산 수분 시트마스크 10매 세트. 호텔 프런트·에어비앤비로 배송되어 여행 중에도 매일 촉촉하게 케어할 수 있습니다.' },
+    { id: 'nd01', name: '남대문 아동복 상하 세트 (2~7세)', seller: '남대문 키즈마켓',
+      cat: 'fashion', tracks: ['namdaemun'], ship: '국내배송', shipMode: 'sukbak', origin: '대한민국', price: 18900, list: 26000, moq: 1,
+      delivery: '서울 숙소 배송 · 1~2일', img: '', emoji: '🧸', tint: '#FFF0F3',
+      desc: '남대문 도소매 브랜드의 아동복 상하 세트입니다. 면 100% 소재로 부드럽고, 외국인 여행객은 숙소 배송·공항 수령 중 선택할 수 있습니다.' },
+    { id: 'nd02', name: '동대문 K-패션 니트 가디건 (남녀공용)', seller: '동대문 패션랩',
+      cat: 'fashion', tracks: ['namdaemun'], ship: '해외직구', shipMode: 'jikgu', origin: '대한민국', price: 32900, list: 45000, moq: 1,
+      delivery: '해외 직배송 · 7~10일', img: '', emoji: '🧥', tint: '#F2F7FF',
+      desc: '동대문 도매 브랜드의 남녀공용 니트 가디건. 해외 바이어·여행객 모두 주문할 수 있고 해외 직배송으로 보내드립니다.' },
+    { id: 'nd03', name: '남대문 액세서리 5종 세트 (헤어핀·귀걸이)', seller: '남대문 액세서리상회',
+      cat: 'fashion', tracks: ['namdaemun'], ship: '국내배송', shipMode: 'gonghang', origin: '대한민국', price: 12900, list: 18000, moq: 1,
+      delivery: '인천공항 수령 · 1~2일', img: '', emoji: '💍', tint: '#FFF7E3',
+      desc: '남대문 도소매 상회의 헤어핀·귀걸이 5종 세트. 출국 전 인천공항 수령 데스크에서 찾아 갈 수 있어 짐이 늘지 않습니다.' },
+    { id: 'mk01', name: '광장시장 전통 유기그릇 2인 세트', seller: '광장시장 상인회',
+      cat: 'food', tracks: ['market'], ship: '국내배송', shipMode: 'sukbak', origin: '대한민국', price: 34900, list: 46000, moq: 1,
+      delivery: '서울 숙소 배송 · 1~2일', img: '', emoji: '🍚', tint: '#F5F1E8',
+      desc: '광장시장 상인회가 고른 전통 유기그릇 2인 세트(밥그릇·국그릇·반찬그릇). 안전 포장 후 숙소로 배송됩니다.' },
+    { id: 'mk02', name: '망원시장 수제 떡볶이 밀키트 2인분', seller: '망원시장 상회',
+      cat: 'food', tracks: ['market'], ship: '국내배송', shipMode: 'kuknae', origin: '대한민국', price: 11900, list: 15000, moq: 1,
+      delivery: '국내 택배 · 1~2일', img: '', emoji: '🌶️', tint: '#FFEFEC',
+      desc: '망원시장 인기 떡볶이집 레시피를 그대로 담은 2인분 밀키트. 떡·어묵·양념이 함께 들어 있어 냄비 하나면 완성됩니다.' },
+    { id: 'mk03', name: '부산 국제시장 수제 어묵 모둠 1kg (냉동)', seller: '부산 국제시장',
+      cat: 'food', tracks: ['market'], ship: '국내배송', shipMode: 'kuknae', origin: '대한민국', price: 19900, list: 27000, moq: 1,
+      delivery: '국내 택배 · 1~2일 (아이스팩)', img: '', emoji: '🍢', tint: '#EAF6FF',
+      desc: '부산 국제시장 수제 어묵 5종을 모둠으로 담았습니다. 냉동 아이스팩 포장으로 신선하게 도착합니다.' },
+    { id: 'vc01', name: '한복 대여 체험권 (2시간 · 경복궁 인근)', seller: '엠샵 체험단',
+      cat: 'voucher', tracks: ['voucher'], ship: '국내배송', shipMode: 'mobile', origin: '대한민국', price: 25000, list: 35000, moq: 1,
+      delivery: '모바일 바우처 · 주문 후 발송', img: '', emoji: '👘', tint: '#FFF0F3',
+      desc: '경복궁 인근 대여점에서 2시간 동안 한복을 빌릴 수 있는 모바일 체험권입니다. 주문 접수 후 바우처 코드를 보내드립니다.' },
+    { id: 'vc02', name: 'K-푸드 쿠킹클래스 체험권 (김치·김밥 2인)', seller: '엠샵 체험단',
+      cat: 'voucher', tracks: ['voucher'], ship: '국내배송', shipMode: 'mobile', origin: '대한민국', price: 59000, list: 79000, moq: 1,
+      delivery: '모바일 바우처 · 주문 후 발송', img: '', emoji: '🍳', tint: '#FFF7E3',
+      desc: '외국인 여행객을 위한 K-푸드 쿠킹클래스 2인 체험권(김치·김밥). 한국어·영어 진행, 주문 접수 후 일정을 확정합니다.' },
+    { id: 'vc03', name: '인천공항 리무진 왕복 모바일 바우처', seller: '엠샵 디지털 라운지',
+      cat: 'voucher', tracks: ['voucher'], ship: '국내배송', shipMode: 'mobile', origin: '대한민국', price: 22000, list: 30000, moq: 1,
+      delivery: '모바일 바우처 · 주문 후 발송', img: '', emoji: '🚌', tint: '#EAF6FF',
+      desc: '인천공항과 서울 시내를 오가는 리무진 왕복 모바일 바우처입니다. 주문 접수 후 탑승 방법과 바우처 코드를 보내드립니다.' },
+    { id: 'be01', name: '기업·단체 웰컴 키트 (K-스낵·머그컵)', seller: '엠샵 B2E 파트너',
+      cat: 'b2e', tracks: ['b2e'], ship: '국내배송', shipMode: 'kuknae', origin: '대한민국', price: 15900, list: 21000, moq: 20,
+      delivery: '국내 택배 · 수량별 일정 협의', img: '', emoji: '🎁', tint: '#F3F0FF',
+      desc: '기업체·단체 행사용 웰컴 키트. K-스낵·머그컵·안내 카드를 한 박스에 담았고, 20세트부터 주문할 수 있습니다.' },
+    { id: 'be02', name: '회원 전용 K-FOOD 선물세트 (홍삼·김·전통차)', seller: '엠샵 B2E 파트너',
+      cat: 'b2e', tracks: ['b2e'], ship: '국내배송', shipMode: 'kuknae', origin: '대한민국', price: 45900, list: 62000, moq: 1,
+      delivery: '국내 택배 · 1~2일', img: '', emoji: '🎀', tint: '#FFF1E4',
+      desc: '회원·기업체 전용 K-FOOD 선물세트. 홍삼 스틱·김·전통차를 고급 보자기에 담아 명절·답례품으로 보내기 좋습니다.' }
   ];
 
   /* ========================================================== 🍜 K-FOOD MALL
@@ -624,6 +741,7 @@
     if (chip === 'all') return true;
     if (chip === 'jikgu') return p.ship === '해외직구';
     if (chip === 'dome') return p.ship === '수출입도매';
+    if (p.tracks && p.tracks.indexOf(chip) >= 0) return true;
     return p.cat === chip;
   }
 
@@ -643,20 +761,25 @@
   /* ------------------------------------------------------------------ html */
   function imgHTML(p, cls) {
     if (p.img) return '<img src="' + esc(p.img) + '" alt="' + esc(p.name) + '" decoding="async"' + (cls ? ' class="' + cls + '"' : '') + '>';
+    if (p.emoji) return '<span class="mk-noimg mk-emoji' + (cls ? ' ' + cls : '') + '" style="--mk-tint:' + esc(p.tint || '#EAF6FF') + '" aria-hidden="true">' + p.emoji + '</span>';
     return '<span class="mk-noimg" aria-hidden="true">🛍️</span>';
   }
 
   function cardHTML(p) {
     var o = off(p);
-    var badge = '<span class="mk-badge ' + (SHIP_CLASS[p.ship] || 'kuknae') + '">' + esc(p.ship) + '</span>';
+    var sm = shipModeOf(p);
+    var badge = sm
+      ? '<span class="mk-badge ' + sm + '">' + SHIPMODES[sm].ic + ' ' + SHIPMODES[sm].label + '</span>'
+      : '<span class="mk-badge ' + (SHIP_CLASS[p.ship] || 'kuknae') + '">' + esc(p.ship) + '</span>';
+    var hallTag = (p.tracks && p.tracks.length && TRACK_BADGE[p.tracks[0]]) ? '<span class="mk-halltag">' + TRACK_BADGE[p.tracks[0]] + '</span>' : '';
     return '<article class="mk-card' + (p.fresh ? ' fresh' : '') + '" data-pid="' + esc(p.id) + '">' +
       '<button type="button" class="mk-ph" data-mk="detail" data-id="' + esc(p.id) + '" aria-label="' + esc(p.name) + ' 상세 보기">' +
-        imgHTML(p) + badge +
+        imgHTML(p) + badge + hallTag +
         (o ? '<span class="mk-off">-' + o + '%</span>' : '') +
         (p.mine ? '<span class="mk-newtag">셀러 신규등록</span>' : '') +
       '</button>' +
       '<div class="mk-bd">' +
-        '<span class="mk-seller">' + esc(p.seller || 'MK MART') + '</span>' +
+        '<span class="mk-seller">' + esc(p.seller || '엠샵') + '</span>' +
         '<h3>' + esc(p.name) + '</h3>' +
         '<span class="mk-meta">' + esc(p.origin || '대한민국') + ' · ' + esc(p.delivery || '') + '</span>' +
         '<span class="mk-price"><b>' + won(p.price) + '</b>' + (p.list > p.price ? '<s>' + won(p.list) + '</s>' : '') +
@@ -671,7 +794,7 @@
 
   function gridHTML() {
     var list = allProducts().filter(function (p) { return matchChip(p, S.chip); });
-    if (!list.length) return '<div class="mk-empty">이 카테고리에 상품이 아직 없습니다. <b>📦 셀러 상품등록</b>에서 첫 상품을 올려 보세요.</div>';
+    if (!list.length) return '<div class="mk-empty">이 카테고리에 상품이 아직 없습니다. <b>📦 엠샵 상품 등록 · 입점</b>에서 첫 상품을 올려 보세요.</div>';
     return list.map(cardHTML).join('');
   }
 
@@ -679,6 +802,31 @@
     return CATS.map(function (c) {
       return '<button type="button" class="mk-chip' + (S.chip === c.id ? ' on' : '') + '" data-mk="chip" data-chip="' + c.id + '">' + c.label + '</button>';
     }).join('');
+  }
+
+  function hallsInner() {
+    return HALLS.map(function (h) {
+      var n = allProducts().filter(function (p) { return matchChip(p, h.id); }).length;
+      return '<button type="button" class="mk-hall' + (S.chip === h.id ? ' on' : '') + '" data-mk="chip" data-chip="' + h.id + '">' +
+        '<span class="mk-hall-ic" aria-hidden="true">' + h.ic + '</span>' +
+        '<b>' + h.t + '</b><small>' + h.s + '</small>' +
+        '<span class="mk-hall-n">' + n + '종</span></button>';
+    }).join('');
+  }
+  function hallsHTML() {
+    return '<section class="mk-halls-wrap" aria-label="엠샵 특화관">' +
+      '<div class="mk-halls-h"><b>🛍️ 엠샵 특화관</b><small>특화관을 누르면 해당 상품만 모아서 보여드려요</small></div>' +
+      '<div class="mk-halls" data-mk-halls>' + hallsInner() + '</div>' +
+    '</section>';
+  }
+  function shipLegend() {
+    return '<div class="ms-shiprow" role="note" aria-label="배송 방식 안내">' +
+      '<span class="ms-shiprow-h">🚚 배송 방식</span>' +
+      '<span class="ms-ship kuknae">🚚 국내택배</span>' +
+      '<span class="ms-ship sukbak">🏨 숙소 배송</span>' +
+      '<span class="ms-ship gonghang">🛫 공항 수령</span>' +
+      '<span class="ms-ship jikgu">✈️ 해외 직배송</span>' +
+    '</div>';
   }
 
   function cartCount() {
@@ -704,9 +852,12 @@
     return '<section class="mk-pane" data-pane="shop"' + (S.pane === 'shop' ? '' : ' hidden') + ' role="tabpanel" aria-label="상품 쇼핑">' +
       '<div class="mk-wrap">' +
         kfPromo() +
-        '<div class="mk-shop-head"><h2>지금 MK MART에서</h2><p data-mk-shop-count>' + allProducts().length + '개 상품 · 실시간 갱신</p></div>' +
+        hallsHTML() +
+        shipLegend() +
+        '<div class="mk-shop-head"><h2>지금 엠샵 (M-Shop)에서</h2><p data-mk-shop-count>' + allProducts().length + '개 상품 · 실시간 갱신</p></div>' +
         '<div class="mk-chips" role="group" aria-label="카테고리">' + chipsHTML() + '</div>' +
-        '<p class="mk-note"><i>ⓘ</i><span>※ 데모 상품가이며, 입점 셀러 실제 상품으로 순차 교체됩니다. 결제·배송은 데모로 동작합니다.</span></p>' +
+        '<p class="mk-note"><i>ⓘ</i><span>※ 데모 상품가입니다. 실제 결제(PG)는 오픈 준비 중이며, 장바구니·주문·입점은 접수 후 담당자가 안내드립니다. 입점 셀러의 실제 상품으로 순차 교체됩니다.</span></p>' +
+        '<p class="mk-note mk-comm"><i>ⓘ</i><span>엠샵은 통신판매중개자이며, 상품의 판매·배송·환불 책임은 입점 판매자에게 있습니다. 입점사는 사업자등록번호·통신판매업 신고번호 확인 후 게시됩니다.</span></p>' +
         '<div class="mk-grid" data-mk-grid>' + gridHTML() + '</div>' +
       '</div>' +
     '</section>';
@@ -723,26 +874,46 @@
   }
 
   function sellerPane() {
-    return '<section class="mk-pane" data-pane="seller"' + (S.pane === 'seller' ? '' : ' hidden') + ' role="tabpanel" aria-label="셀러 상품 등록">' +
+    return '<section class="mk-pane" data-pane="seller"' + (S.pane === 'seller' ? '' : ' hidden') + ' role="tabpanel" aria-label="엠샵 상품 등록 · 입점">' +
       '<div class="mk-wrap">' +
         assistBanner() +
         '<div class="mk-sec">' +
-          '<h3><i>📦</i>셀러 상품 등록</h3>' +
-          '<p class="mk-sub">등록하면 <b>MK MART 목록에 즉시 반영</b>됩니다. 입점 전에도 상품 초안을 만들어 둘 수 있어요. (데모 저장소 · 이 기기에만 저장)</p>' +
+          '<h3><i>📦</i>엠샵 상품 등록 · 입점</h3>' +
+          '<p class="mk-sub">등록하면 <b>엠샵 (M-Shop) 목록에 즉시 반영</b>됩니다. 입점 전에도 상품 초안을 만들어 둘 수 있어요. (데모 저장소 · 이 기기에만 저장 · 실제 결제는 오픈 준비 중)</p>' +
+          '<div class="mk-verify">' +
+            '<b>🔎 입점사 확인 항목</b>' +
+            '<ul>' +
+              '<li><b>사업자등록번호</b> — 국세청 진위확인 후 게시 (입점 신청 탭에서 제출)</li>' +
+              '<li><b>통신판매업 신고번호</b> — 관할 구청 신고 완료분 확인</li>' +
+              '<li><b>배송 방식</b> — 국내택배 · 숙소 배송 · 공항 수령 · 해외 직배송 중 선택</li>' +
+              '<li><b>4개 국어 번역</b> — 상품명·설명이 한·영·일·중 상품 페이지로 자동 노출(오픈 준비 중)</li>' +
+            '</ul>' +
+            '<button type="button" class="mk-btn sm mk-verify-go" data-mk="tab" data-pane="join">📝 엠샵 입점 신청서 작성 →</button>' +
+          '</div>' +
+          '<p class="mk-sub mk-comm">ⓘ 엠샵은 <b>통신판매중개자</b>입니다. 상품의 판매·배송·환불 책임은 입점 판매자에게 있으며, 사업자등록번호·통신판매업 신고번호 확인을 통과한 입점사만 판매합니다.</p>' +
           '<form class="mk-form" data-mk-form="seller" novalidate>' +
             '<div class="mk-field full"><label for="mkPName">상품명<em>*</em></label>' +
               '<input id="mkPName" name="name" type="text" maxlength="80" placeholder="예: 제주 감귤 초콜릿 20개입" autocomplete=" off">' +
               '<span class="mk-err">상품명을 입력해 주세요.</span></div>' +
-            '<div class="mk-field"><label for="mkPCat">카테고리<em>*</em></label>' +
+            '<div class="mk-field"><label for="mkPCat">카테고리 · 특화관<em>*</em></label>' +
               '<select id="mkPCat" name="cat">' +
                 '<option value="beauty">뷰티·건강</option><option value="food">국내 특산·식품</option>' +
-                '<option value="life">생활·가전</option><option value="etc">기타</option>' +
+                '<option value="life">생활·가전</option><option value="gear">🧳 여행 기어</option>' +
+                '<option value="kbeauty">💄 K-뷰티·특산물</option><option value="namdaemun">👕 남대문·동대문</option>' +
+                '<option value="market">🎪 전통시장·도매시장</option><option value="voucher">🎟️ 모바일 바우처·체험권</option>' +
+                '<option value="b2e">🏢 회원·기업(B2E) 특가</option><option value="etc">기타</option>' +
               '</select><span class="mk-err">카테고리를 선택해 주세요.</span></div>' +
             '<div class="mk-field"><label for="mkPShip">유통구분<em>*</em></label>' +
               '<select id="mkPShip" name="ship">' +
                 '<option value="해외직구">해외직구</option><option value="국내배송" selected>국내유통 (국내배송)</option>' +
                 '<option value="수출입도매">수출입도매</option>' +
               '</select><span class="mk-err">유통구분을 선택해 주세요.</span></div>' +
+            '<div class="mk-field"><label for="mkPShipMode">배송 방식<em>*</em></label>' +
+              '<select id="mkPShipMode" name="shipMode">' +
+                '<option value="kuknae" selected>🚚 국내택배</option><option value="sukbak">🏨 숙소 배송</option>' +
+                '<option value="gonghang">🛫 공항 수령</option><option value="jikgu">✈️ 해외 직배송</option>' +
+                '<option value="mobile">📱 모바일 발송 (eSIM·바우처)</option>' +
+              '</select><span class="mk-hint">고객이 받는 방식 — 카드에 배지로 표시됩니다</span><span class="mk-err">배송 방식을 선택해 주세요.</span></div>' +
             '<div class="mk-field"><label for="mkPPrice">판매가 (원)<em>*</em></label>' +
               '<input id="mkPPrice" name="price" type="number" inputmode="numeric" min="100" step="100" placeholder="29900">' +
               '<span class="mk-hint">손님이 사는 가격 · 부가세 포함</span><span class="mk-err">판매가를 100원 이상 입력해 주세요.</span></div>' +
@@ -755,14 +926,20 @@
             '<div class="mk-field"><label for="mkPOrigin">원산지</label>' +
               '<input id="mkPOrigin" name="origin" type="text" maxlength="30" value="대한민국" placeholder="대한민국 / 미국 / 베트남">' +
               '<span class="mk-err"></span></div>' +
-            '<div class="mk-field full"><label for="mkPDesc">상품 설명</label>' +
-              '<textarea id="mkPDesc" name="desc" maxlength="400" placeholder="중량·규격·배송기간·주의사항을 적어 주세요."></textarea>' +
+            '<div class="mk-field"><label for="mkPBiz">사업자등록번호</label>' +
+              '<input id="mkPBiz" name="biz" type="text" inputmode="numeric" maxlength="12" placeholder="123-45-67890">' +
+              '<span class="mk-hint">입점 심사에서 확인 · 입점 신청 탭에서도 제출</span><span class="mk-err">사업자등록번호 10자리를 확인해 주세요.</span></div>' +
+            '<div class="mk-field"><label for="mkPMail">통신판매업 신고번호</label>' +
+              '<input id="mkPMail" name="mailorder" type="text" maxlength="40" placeholder="제2026-서울중구-0000호">' +
+              '<span class="mk-hint">관할 구청 신고번호 · 심사에서 확인</span><span class="mk-err"></span></div>' +
+            '<div class="mk-field full"><label for="mkPDesc">상품 설명 <span class="mk-fl-note">— 한·영·일·중 4개 국어 자동 번역 노출</span></label>' +
+              '<textarea id="mkPDesc" name="desc" maxlength="400" placeholder="중량·규격·배송기간·주의사항을 적어 주세요. (4개 국어 번역은 오픈 준비 중)"></textarea>' +
               '<span class="mk-err"></span></div>' +
-            '<div class="mk-submit full"><button type="submit" class="mk-btn primary">📦 상품 등록하기</button>' +
+            '<div class="mk-submit full"><button type="submit" class="mk-btn primary">📦 엠샵 상품 등록하기</button>' +
               '<button type="reset" class="mk-btn ghost">입력 지우기</button></div>' +
           '</form>' +
           '<div class="mk-done" data-mk-done="seller"><span class="ic">✓</span><div>' +
-            '<b>상품이 등록되었습니다</b><p>MK MART 쇼핑 목록 맨 앞에 바로 올라갔습니다. 실제 판매 전에는 사업자·통신판매업 서류 심사가 필요합니다.</p>' +
+            '<b>상품이 등록되었습니다</b><p>엠샵 쇼핑 목록 맨 앞에 바로 올라갔습니다. 실제 판매 전에는 사업자·통신판매업 서류 심사가 필요하며, 결제는 오픈 준비 중입니다.</p>' +
             '<button type="button" class="mk-btn sm primary" data-mk="goto-shop" style="margin-top:8px">목록에서 보기 →</button>' +
           '</div></div>' +
         '</div>' +
@@ -781,32 +958,34 @@
     return mine.map(function (p) {
       return '<div class="mk-myitem" data-pid="' + esc(p.id) + '">' +
         (p.img ? '<img src="' + esc(p.img) + '" alt="">' : '<span class="mk-noimg" style="width:46px;height:46px;border-radius:9px;display:grid;place-items:center;background:#EAF5F3;font-size:20px">🛍️</span>') +
-        '<span class="tx"><b>' + esc(p.name) + '</b><small>' + esc(p.ship) + ' · ' + won(p.price) + ' · MOQ ' + (p.moq || 1) + '</small></span>' +
+        '<span class="tx"><b>' + esc(p.name) + '</b><small>' + esc(shipModeLabel(p)) + ' · ' + won(p.price) + ' · MOQ ' + (p.moq || 1) + '</small></span>' +
         '<button type="button" data-mk="del-mine" data-id="' + esc(p.id) + '" aria-label="삭제">✕</button>' +
       '</div>';
     }).join('');
   }
 
   function joinPane() {
-    return '<section class="mk-pane" data-pane="join"' + (S.pane === 'join' ? '' : ' hidden') + ' role="tabpanel" aria-label="입점 신청">' +
+    return '<section class="mk-pane" data-pane="join"' + (S.pane === 'join' ? '' : ' hidden') + ' role="tabpanel" aria-label="엠샵 입점 신청">' +
       '<div class="mk-wrap">' +
         '<div class="mk-sec">' +
-          '<h3><i>📝</i>MK MART 입점 신청</h3>' +
+          '<h3><i>📝</i>엠샵 입점 신청</h3>' +
           '<p class="mk-sub">입점비 <b>0원</b> · 월 고정비 <b>0원</b> · 판매 수수료 <b>6~8%</b>(카드 PG 포함). 서류 확인 후 <b>1~2 영업일</b> 안에 담당자가 연락드립니다. (데모 접수 · 실제 전송은 되지 않습니다)</p>' +
           '<form class="mk-form" data-mk-form="join" novalidate>' +
-            '<div class="mk-field"><label for="mkJCo">상호<em>*</em></label><input id="mkJCo" name="company" type="text" maxlength="60" placeholder="예: 멤버스코리아"><span class="mk-err">상호를 입력해 주세요.</span></div>' +
-            '<div class="mk-field"><label for="mkJBiz">사업자등록번호<em>*</em></label><input id="mkJBiz1" name="biz" type="text" inputmode="numeric" maxlength="12" placeholder="123-45-67890"><span class="mk-err">사업자등록번호를 입력해 주세요.</span></div>' +
-            '<div class="mk-field"><label for="mkJCeo">대표자명<em>*</em></label><input id="mkJCeo" name="ceo" type="text" maxlength="30" placeholder="이승우"><span class="mk-err">대표자명을 입력해 주세요.</span></div>' +
+            '<div class="mk-field"><label for="mkJCo">상호<em>*</em></label><input id="mkJCo" name="company" type="text" maxlength="60" placeholder="예: 엠샵 파트너" autocomplete="organization"><span class="mk-err">상호를 입력해 주세요.</span></div>' +
+            '<div class="mk-field"><label for="mkJBiz1">사업자등록번호<em>*</em></label><input id="mkJBiz1" name="biz" type="text" inputmode="numeric" maxlength="12" placeholder="123-45-67890"><span class="mk-err">사업자등록번호를 입력해 주세요.</span></div>' +
+            '<div class="mk-field"><label for="mkJCeo">대표자명<em>*</em></label><input id="mkJCeo" name="ceo" type="text" maxlength="30" placeholder="대표자 성명"><span class="mk-err">대표자명을 입력해 주세요.</span></div>' +
             '<div class="mk-field"><label for="mkJTel">통신판매업 신고번호<em>*</em></label><input id="mkJTel" name="tel" type="text" maxlength="40" placeholder="제2026-서울중구-0000호"><span class="mk-err">신고번호를 입력해 주세요.</span></div>' +
             '<div class="mk-field"><label for="mkJPhone">연락처<em>*</em></label><input id="mkJPhone" name="phone" type="tel" inputmode="tel" maxlength="20" placeholder="010-0000-0000"><span class="mk-err">연락처를 입력해 주세요.</span></div>' +
+            '<div class="mk-field"><label for="mkJShipMode">주력 배송 방식</label><select id="mkJShipMode" name="shipMode"><option value="kuknae">🚚 국내택배</option><option value="sukbak">🏨 숙소 배송</option><option value="gonghang">🛫 공항 수령</option><option value="jikgu">✈️ 해외 직배송</option><option value="mobile">📱 모바일 발송</option></select><span class="mk-err"></span></div>' +
             '<div class="mk-field"><label for="mkJAcct">정산 계좌<em>*</em></label><input id="mkJAcct" name="account" type="text" maxlength="60" placeholder="은행명 · 계좌번호 · 예금주"><span class="mk-err">정산 계좌를 입력해 주세요.</span></div>' +
-            '<div class="mk-field full"><label for="mkJItems">주력 품목<em>*</em></label><input id="mkJItems" name="items" type="text" maxlength="120" placeholder="예: 국내 특산품, 해외직구 건강기능식품"><span class="mk-err">주력 품목을 입력해 주세요.</span></div>' +
-            '<label class="mk-check full"><input type="checkbox" name="agree"><span>입점 조건(수수료 6~8% · 구매확정 후 영업일 +3일 정산 · 환불·반품 규정)을 확인했고, 사업자등록증·통신판매업 신고증을 제출할 수 있습니다.</span></label>' +
-            '<div class="mk-submit full"><button type="submit" class="mk-btn primary">입점 신청 접수하기</button></div>' +
+            '<div class="mk-field full"><label for="mkJItems">주력 품목<em>*</em></label><input id="mkJItems" name="items" type="text" maxlength="120" placeholder="예: 남대문·동대문 K-패션, 국내 특산품, 해외직구 건강기능식품"><span class="mk-err">주력 품목을 입력해 주세요.</span></div>' +
+            '<label class="mk-check full"><input type="checkbox" name="agree"><span>입점 조건(수수료 6~8% · 구매확정 후 영업일 +3일 정산 · 환불·반품 규정 · 통신판매중개 고지)을 확인했고, 사업자등록증·통신판매업 신고증을 제출할 수 있습니다.</span></label>' +
+            '<div class="mk-submit full"><button type="submit" class="mk-btn primary">📝 엠샵 입점 신청 접수하기</button></div>' +
           '</form>' +
           '<div class="mk-done" data-mk-done="join"><span class="ic">✓</span><div>' +
-            '<b>입점 신청이 접수되었습니다</b><p>담당자가 서류를 확인한 뒤 1~2 영업일 안에 연락드립니다. 접수번호를 보관해 주세요.</p>' +
+            '<b>엠샵 입점 신청이 접수되었습니다</b><p>담당자가 사업자등록번호·통신판매업 신고번호 서류를 확인한 뒤 1~2 영업일 안에 연락드립니다. 접수번호를 보관해 주세요.</p>' +
             '<span class="mk-ref" data-mk-join-ref></span></div></div>' +
+          '<p class="mk-comm">ⓘ <b>통신판매중개 고지</b> — 엠샵(M-Shop)은 통신판매중개자이며 상품의 판매·배송·환불 책임은 입점 판매자에게 있습니다. 입점사는 사업자등록번호·통신판매업 신고번호 확인 후 게시되며, 등록 상품은 한·영·일·중 4개 국어 상품 페이지로 자동 번역 노출됩니다(오픈 준비 중).</p>' +
         '</div>' +
         '<div class="mk-sec">' +
           '<h3><i>📄</i>가입 조건 · 제출 서류</h3>' +
@@ -825,11 +1004,11 @@
   }
 
   function docsPane() {
-    return '<section class="mk-pane" data-pane="docs"' + (S.pane === 'docs' ? '' : ' hidden') + ' role="tabpanel" aria-label="셀러 매뉴얼·정산·환불규정">' +
+    return '<section class="mk-pane" data-pane="docs"' + (S.pane === 'docs' ? '' : ' hidden') + ' role="tabpanel" aria-label="엠샵 셀러 매뉴얼·정산·환불규정">' +
       '<div class="mk-wrap">' +
         '<div class="mk-sec mk-doc">' +
-          '<h3><i>📖</i>셀러 매뉴얼 · 이용조건 · 정산 · 환불규정</h3>' +
-          '<p class="mk-sub">MK MART에 입점해 상품을 파는 셀러가 알아야 할 조건을 한 장에 정리했습니다. 계약 시 이 내용이 기준이 됩니다.</p>' +
+          '<h3><i>📖</i>엠샵 셀러 매뉴얼 · 이용조건 · 정산 · 환불규정</h3>' +
+          '<p class="mk-sub">엠샵 (M-Shop)에 입점해 상품을 파는 셀러가 알아야 할 조건을 한 장에 정리했습니다. 계약 시 이 내용이 기준이 됩니다.</p>' +
 
           '<h4><span>1</span>이용료 · 판매 수수료</h4>' +
           '<div class="mk-table-scroll"><table class="mk-table">' +
@@ -887,18 +1066,40 @@
             '<div class="mk-step"><i>3</i><b>상품 등록</b><small>셀러 상품등록 탭에서 바로 올리기</small></div>' +
             '<div class="mk-step"><i>4</i><b>판매 · 정산</b><small>구매확정 후 영업일 +3일 정산</small></div>' +
           '</div>' +
+          '<h4><span>7</span>배송 방식 · 4개 국어 노출</h4>' +
+          '<ul>' +
+            '<li><b>🚚 국내택배</b> — 전국 택배 · 1~2일</li>' +
+            '<li><b>🏨 숙소 배송</b> — 서울·수도권 숙소(호텔 프런트·에어비앤비)로 배송</li>' +
+            '<li><b>🛫 공항 수령</b> — 인천공항 수령 데스크에서 출국 전 픽업</li>' +
+            '<li><b>✈️ 해외 직배송</b> — 해외 고객에게 항공 직배송(EMS 등) · 개인통관고유부호 필요</li>' +
+            '<li><b>📱 모바일 발송</b> — eSIM·체험권·교통권은 QR·바우처 코드로 발송</li>' +
+            '<li><b>4개 국어</b> — 상품 페이지가 한국어·영어·일본어·중국어로 자동 번역 노출됩니다(오픈 준비 중).</li>' +
+          '</ul>' +
+
+          '<h4><span>8</span>통신판매중개 고지 · 판매자 책임</h4>' +
+          '<ul>' +
+            '<li><b>엠샵 (M-Shop)</b>은 입점 판매자와 구매자를 연결하는 <b>통신판매중개자</b>입니다.</li>' +
+            '<li><b>상품의 판매·배송·환불·교환</b>에 대한 책임은 입점 판매자에게 있습니다.</li>' +
+            '<li>입점사는 <b>사업자등록번호·통신판매업 신고번호</b>를 제출하고 심사·확인 후 게시됩니다.</li>' +
+            '<li><b>결제(PG)</b>는 오픈 준비 중이며, 현재는 주문·상담 접수 후 담당자가 안내드립니다.</li>' +
+            '<li>기존 여행업 약관과 별도로 엠샵 전용 <b>교환·환불 약관</b>이 적용됩니다.</li>' +
+          '</ul>' +
+
           '<hr class="mk-hr">' +
-          '<p style="font-size:11.5px;color:#7B96A1;font-weight:700">※ 위 조건은 2026-12-06 기준 데모 화면이며, 실제 입점 계약서의 조항이 우선합니다. 문의: memberstour@kakao.com · 070-7547-5947</p>' +
+          '<p style="font-size:11.5px;color:#7B96A1;font-weight:700">※ 위 조건은 2026-12-30 기준 데모 화면이며, 실제 입점 계약서의 조항이 우선합니다. 문의: memberstour@kakao.com · 070-7547-5947</p>' +
         '</div>' +
       '</div>' +
     '</section>';
   }
 
   function shell() {
+    var isMem = (SITE === 'members');
     return '<div class="mk-hero"><div class="mk-wrap"><div class="mk-hero-in"><div class="mk-hero-main">' +
-        '<span class="mk-kicker"><i>🛒</i>MK MART · 멤버스코리아 마트</span>' +
-        '<div class="mk-brand"><h1>MK MART</h1><span>직구 · 유통 · 수출입 도소매</span></div>' +
-        '<p class="mk-lead">알리·테무·쿠팡처럼 한눈에 보는 쇼핑몰. 해외직구부터 국내 특산품, 수출입 도매까지 — 입점 셀러의 실제 상품으로 순차 교체됩니다.</p>' +
+        '<span class="mk-kicker"><i>🛍️</i>' + (isMem ? '엠샵 파트너 센터 · M-Shop Partner' : '엠샵 (M-Shop) · 멤버스샵') + '</span>' +
+        '<div class="mk-brand"><h1>엠샵 (M-Shop)</h1><span>' + (isMem ? '파트너 셀러 상품 등록 · 입점' : '여행 기어 · K-뷰티·특산물 · 남대문·동대문 · 전통시장 · 바우처 · B2E') + '</span></div>' +
+        '<p class="mk-lead">' + (isMem
+          ? '파트너·판매사가 엠샵 상품을 등록하고 입점·정산을 관리하는 파트너 센터입니다. 등록한 상품은 맨투맨(mantomankorea.com) 엠샵 쇼핑관과 한·영·일·중 4개 국어 상품 페이지에 노출됩니다.'
+          : '여행 기어부터 K-뷰티·특산물, 남대문·동대문 특화관, 전통시장·도매시장, 모바일 바우처·체험권, 회원·기업(B2E) 특가까지 — 한눈에 보고 사이트 안에서 주문·상담까지 끝납니다.') + '</p>' +
         '<div class="mk-stats">' +
           '<div class="mk-stat"><b>' + allProducts().length + '종</b><small>진열 상품</small></div>' +
           '<div class="mk-stat"><b>0원</b><small>입점비·월 고정비</small></div>' +
@@ -907,9 +1108,9 @@
         '</div>' +
       '</div></div></div></div>' +
       '<div class="mk-bar"><div class="mk-wrap"><div class="mk-bar-in">' +
-        '<div class="mk-tabs" role="tablist" aria-label="MK MART 메뉴">' +
+        '<div class="mk-tabs" role="tablist" aria-label="엠샵 메뉴">' +
           tabBtn('shop', '🛍️', '상품 쇼핑', '상품') + tabBtn('kfood', '🍜', kT('tab'), 'K-FOOD') +
-          tabBtn('seller', '📦', '셀러 상품등록', '셀러') +
+          tabBtn('seller', '📦', '엠샵 상품 등록 · 입점', '상품등록') +
           tabBtn('join', '📝', '입점 신청', '입점') + tabBtn('docs', '📖', '셀러 매뉴얼·정산·환불규정', '매뉴얼') +
         '</div>' +
         '<button type="button" class="mk-cartbtn" data-mk="cart-open" aria-label="장바구니">🛒 <span class="mk-cart-lbl">장바구니</span> <b data-mk-cart-n>' + cartCount() + '</b></button>' +
@@ -936,17 +1137,18 @@
         '<div class="mk-sc-b">' +
           '<div class="mk-det-img">' + imgHTML(p) + '</div>' +
           '<div class="mk-det">' +
-            '<span class="mk-seller">' + esc(p.seller || 'MK MART') + ' · ' + esc(CAT_LABEL[p.cat] || '기타') + '</span>' +
+            '<span class="mk-seller">' + esc(p.seller || '엠샵') + ' · ' + esc(CAT_LABEL[p.cat] || '기타') + '</span>' +
             '<h3>' + esc(p.name) + '</h3>' +
             '<span class="mk-price"><b>' + won(p.price) + '</b>' + (p.list > p.price ? '<s>' + won(p.list) + '</s><em>' + o + '% 할인</em>' : '') + '</span>' +
             '<dl>' +
               '<dt>유통구분</dt><dd>' + esc(p.ship) + (p.moq > 1 ? ' · MOQ ' + p.moq + '개' : '') + '</dd>' +
+              '<dt>배송 방식</dt><dd>' + esc(shipModeLabel(p)) + '</dd>' +
               '<dt>원산지</dt><dd>' + esc(p.origin || '대한민국') + '</dd>' +
               '<dt>배송</dt><dd>' + esc(p.delivery || '국내 택배 · 1~2일') + '</dd>' +
-              '<dt>판매자</dt><dd>' + esc(p.seller || 'MK MART') + '</dd>' +
+              '<dt>판매자</dt><dd>' + esc(p.seller || '엠샵') + '</dd>' +
             '</dl>' +
             '<p class="mk-desc">' + esc(p.desc || '상품 설명이 준비 중입니다.') + '</p>' +
-            '<p class="mk-demo-line">※ 데모 상품가입니다. 실제 결제·배송은 이루어지지 않으며, 입점 셀러의 실제 상품으로 순차 교체됩니다.</p>' +
+            '<p class="mk-demo-line">※ 데모 상품가입니다. 실제 결제(PG)는 오픈 준비 중이며, 장바구니·주문 문의 접수 후 담당자가 견적·배송 일정을 안내드립니다.</p>' +
           '</div>' +
         '</div>' +
         '<div class="mk-sc-f">' +
@@ -988,7 +1190,7 @@
           (empty
             ? '<button type="button" class="mk-btn primary" data-mk="goto-shop">상품 보러 가기</button>'
             : '<button type="button" class="mk-btn" data-mk="sheet-close">계속 쇼핑</button>' +
-              '<button type="button" class="mk-btn" data-mk="to-mybook">🧺 내 예약에 담기</button>' +
+              (SITE === 'members' ? '' : '<button type="button" class="mk-btn" data-mk="to-mybook">🧺 내 예약에 담기</button>') +
               '<button type="button" class="mk-btn primary" data-mk="order-submit">주문 문의 보내기</button>') +
         '</div>' +
       '</div>' +
@@ -1003,7 +1205,7 @@
         '<div class="mk-sc-b"><div class="mk-det" style="text-align:center;padding:26px 18px">' +
           '<div style="width:56px;height:56px;border-radius:50%;background:#0FA36B;color:#fff;display:grid;place-items:center;font-size:26px;margin:0 auto 12px">✓</div>' +
           '<h3 style="text-align:center">문의가 접수되었습니다</h3>' +
-          '<p class="mk-desc" style="text-align:center">장바구니에 담긴 ' + order.qty + '개 상품(' + won(order.total) + ')으로 주문 문의를 남겼습니다.<br>담당자가 연락처로 견적·배송 일정을 안내드립니다. (데모 접수)</p>' +
+          '<p class="mk-desc" style="text-align:center">장바구니에 담긴 ' + order.qty + '개 상품(' + won(order.total) + ')으로 주문 문의를 남겼습니다.<br>실제 결제는 오픈 준비 중이며, 담당자가 연락처로 견적·배송 일정을 안내드립니다. (접수 후 안내)</p>' +
           '<span class="mk-ref">접수번호 ' + esc(order.ref) + '</span>' +
         '</div></div>' +
         '<div class="mk-sc-f"><button type="button" class="mk-btn primary" data-mk="sheet-close">확인</button></div>' +
@@ -1029,6 +1231,8 @@
   function renderGrid(el) {
     var g = el.querySelector('[data-mk-grid]');
     if (g) g.innerHTML = gridHTML();
+    var hs = el.querySelector('[data-mk-halls]');
+    if (hs) hs.innerHTML = hallsInner();
     var n = allProducts().length;
     var st = el.querySelectorAll('.mk-stat b');
     if (st && st[0]) st[0].textContent = n + '종';
@@ -1039,6 +1243,9 @@
   function renderChip(el) {
     var c = el.querySelector('.mk-chips');
     if (c) c.innerHTML = chipsHTML();
+    Array.prototype.forEach.call(el.querySelectorAll('.mk-hall'), function (b) {
+      b.classList.toggle('on', b.getAttribute('data-chip') === S.chip);
+    });
   }
 
   function mount(el) {
@@ -1132,21 +1339,29 @@
     check(nameF, !formValue(form, 'name'), '상품명을 입력해 주세요.');
     check(priceF, !(Number(formValue(form, 'price')) >= 100), '판매가를 100원 이상 입력해 주세요.');
     check(moqF, !(Number(formValue(form, 'moq')) >= 1), '1 이상의 숫자를 입력해 주세요.');
+    var bizV = formValue(form, 'biz').replace(/[^0-9]/g, '');
+    check(form.elements.biz, !!(bizV && bizV.length !== 10), '사업자등록번호 10자리를 확인해 주세요.');
     if (!ok) { if (firstBad) firstBad.focus(); return; }
 
+    var shipMode = formValue(form, 'shipMode') || 'kuknae';
+    var catV = formValue(form, 'cat') || 'etc';
+    var track = (catV === 'gear' || catV === 'kbeauty' || catV === 'namdaemun' || catV === 'market' || catV === 'voucher' || catV === 'b2e') ? [catV] : null;
     var p = {
       id: 'S' + Date.now(),
       name: formValue(form, 'name'),
       seller: '내 스토어 (셀러 등록)',
-      cat: formValue(form, 'cat') || 'etc',
+      cat: catV,
+      tracks: track,
       ship: formValue(form, 'ship') || '국내배송',
+      shipMode: shipMode,
       origin: formValue(form, 'origin') || '대한민국',
       price: Number(formValue(form, 'price')),
       whole: Number(formValue(form, 'whole')) || 0,
       list: 0,
       moq: Number(formValue(form, 'moq')) || 1,
-      delivery: (formValue(form, 'ship') === '해외직구') ? '해외 발송 · 7~14일'
-        : (formValue(form, 'ship') === '수출입도매') ? '선적 후 10~20일' : '국내 택배 · 1~2일',
+      delivery: SHIP_DELIVERY[shipMode] || '국내 택배 · 1~2일',
+      bizNo: formValue(form, 'biz'),
+      mailOrderNo: formValue(form, 'mailorder'),
       desc: formValue(form, 'desc'),
       img: '', mine: true, fresh: true
     };
@@ -1186,7 +1401,7 @@
     });
     if (!ok) { if (firstBad) firstBad.focus(); return; }
 
-    var app = { ref: ref('MKJ'), at: new Date().toISOString() };
+    var app = { ref: ref('MSJ'), at: new Date().toISOString(), shipMode: formValue(form, 'shipMode') || 'kuknae' };
     required.forEach(function (r) { app[r[0]] = formValue(form, r[0]); });
     var list = lsGet(K.join, []);
     list.unshift(app);
@@ -1219,7 +1434,7 @@
     });
     if (!ok) { if (firstBad) firstBad.focus(); return; }
     var order = {
-      ref: ref('MKO'), at: new Date().toISOString(),
+      ref: ref('MSO'), at: new Date().toISOString(),
       name: formValue(form, 'name'), phone: formValue(form, 'phone'), note: formValue(form, 'note'),
       items: S.cart.slice(), total: cartTotal(), qty: cartCount()
     };
@@ -1233,7 +1448,7 @@
       .catch(function () {
         /* mart_orders not created yet — 주문이 사라지지 않도록 공통 접수함에도 남긴다 */
         kfPostInquiry('mart_order', { name: order.name, contact: order.phone, lang: kfLang(), at: order.at },
-          '[MK MART ' + order.ref + '] ' + order.qty + '개 · ' + won(order.total) +
+          '[엠샵 ' + order.ref + '] ' + order.qty + '개 · ' + won(order.total) +
           ' · ' + (order.note || '') + ' · ' + order.items.map(function (i) { return i.id + ' x' + i.qty; }).join(', '))
           .catch(function () { });
       });
@@ -1416,7 +1631,7 @@
   function assistRequest() {
     var opened = false;
     var panel = document.getElementById('geniePanel');
-    if (panel) panel.style.zIndex = '1200';   /* 화면 위로 — MK MART 오버레이(z-index 1100)보다 위 */
+    if (panel) panel.style.zIndex = '1200';   /* 화면 위로 — 엠샵 오버레이(z-index 1100)보다 위 */
     try {
       if (window.MTA_GENIE && typeof window.MTA_GENIE.open === 'function') { window.MTA_GENIE.open(); opened = true; }
       else if (typeof window.genieOpen === 'function') { window.genieOpen(true); opened = true; }
@@ -1453,17 +1668,18 @@
       }).catch(function () { return false; });
   }
 
-  /* ------------------------------------------------------- overlay (manto) */
+  /* ------------------------------------------------------- overlay (manto · members) */
   function overlay() {
     var ov = document.getElementById('mkOverlay');
     if (ov) return ov;
+    var isMem = (SITE === 'members');
     ov = document.createElement('div');
     ov.id = 'mkOverlay';
     ov.className = 'mk-overlay';
     ov.setAttribute('role', 'dialog');
     ov.setAttribute('aria-modal', 'true');
-    ov.setAttribute('aria-label', 'MK MART');
-    ov.innerHTML = '<div class="mk-obar"><span class="ic">🛒</span><span class="tx"><b>MK MART</b><small>멤버스코리아 마트 · 직구/유통</small></span>' +
+    ov.setAttribute('aria-label', '엠샵 (M-Shop)');
+    ov.innerHTML = '<div class="mk-obar"><span class="ic">🛍️</span><span class="tx"><b>' + (isMem ? '엠샵 (M-Shop) 파트너 센터' : '엠샵 (M-Shop)') + '</b><small>' + (isMem ? '파트너 셀러 상품 등록 · 입점' : '멤버스샵 · 여행 기어 · K-뷰티·특산물 · 바우처') + '</small></span>' +
       '<button type="button" data-mk-close>닫기</button></div><div class="mk-obody"></div>';
     document.body.appendChild(ov);
     ov.addEventListener('click', function (e) {
@@ -1471,14 +1687,29 @@
     });
     return ov;
   }
+  function shopHashOf() {
+    var h = String(location.hash || '').toLowerCase();
+    if (h === '#mshop' || h === '#mkmart' || h === '#mkkfood') return h;
+    return '';
+  }
   function open(pane) {
     var ov = overlay();
     ov.classList.add('on');
+    /* 멤버스투어 입장 게이트(inert) 안에 있던 경우에도 엠샵 오버레이는 항상 열려야 한다 */
+    try { ov.removeAttribute('inert'); ov.removeAttribute('aria-hidden'); } catch (e) {}
+    if (SITE === 'members') { try { if (window.MTA_ENTRY && window.MTA_ENTRY.close) window.MTA_ENTRY.close(); } catch (e2) {} }
     document.documentElement.classList.add('mk-lock');
-    S.pane = (pane === 'kfood') ? 'kfood' : (pane || 'shop');
+    var def = (SITE === 'members') ? 'seller' : 'shop';
+    S.pane = (pane === 'kfood') ? 'kfood' : (pane || def);
     mount(ov.querySelector('.mk-obody'));
-    var hash = (S.pane === 'kfood') ? '#mkkfood' : '#mkmart';
-    try { if (location.hash !== hash) history.pushState({ mk: 1 }, '', hash); } catch (err) { location.hash = hash.slice(1); }
+    var hash = (S.pane === 'kfood') ? '#mkkfood' : '#mshop';
+    var cur = String(location.hash || '').toLowerCase();
+    try {
+      if (cur !== hash) {
+        if (cur === '#mkmart') history.replaceState({ mk: 1 }, '', hash);   /* 옛 북마크 주소는 #mshop 으로 정규화 */
+        else history.pushState({ mk: 1 }, '', hash);
+      }
+    } catch (err) { location.hash = hash.slice(1); }
     if (S.pane === 'kfood') {
       setTimeout(function () {
         var h = document.querySelector('#mkOverlay .kf-hero');
@@ -1491,12 +1722,18 @@
     if (ov) ov.classList.remove('on');
     document.documentElement.classList.remove('mk-lock');
     S.sheet = null;
-    if (location.hash === '#mkmart' || location.hash === '#mkkfood') {
+    if (shopHashOf()) {
       try { history.replaceState(null, '', location.pathname + location.search); } catch (e) { location.hash = ''; }
+    }
+    /* 멤버스투어(엠샵 파트너 센터) — 입장 선택 전이면 닫을 때 입장 화면을 띄운다 */
+    if (SITE === 'members') {
+      try {
+        if (!sessionStorage.getItem('mta_entry_v1') && window.MTA_ENTRY && window.MTA_ENTRY.open) window.MTA_ENTRY.open();
+      } catch (e) {}
     }
   }
   window.addEventListener('popstate', function () {
-    if (location.hash !== '#mkmart' && location.hash !== '#mkkfood') {
+    if (!shopHashOf()) {
       var ov = document.getElementById('mkOverlay');
       if (ov && ov.classList.contains('on')) {
         ov.classList.remove('on');
@@ -1505,13 +1742,13 @@
       }
     }
   });
-  /* the ☰ menu links to #mkmart / #mkkfood on hosts that use the overlay */
+  /* the ☰ menu links to #mshop / #mkmart / #mkkfood on hosts that use the overlay */
   window.addEventListener('hashchange', function () {
-    var h = location.hash;
-    if (h !== '#mkmart' && h !== '#mkkfood') return;
+    var h = shopHashOf();
+    if (!h) return;
     if (document.getElementById('view-mkmart')) return;
     var ov = document.getElementById('mkOverlay');
-    if (!ov || !ov.classList.contains('on')) open(h === '#mkkfood' ? 'kfood' : 'shop');
+    if (!ov || !ov.classList.contains('on')) open(h === '#mkkfood' ? 'kfood' : undefined);
     else if (h === '#mkkfood' && S.pane !== 'kfood') { S.pane = 'kfood'; mount(ov.querySelector('.mk-obody')); }
   });
   document.addEventListener('click', function (e) {
@@ -1521,15 +1758,17 @@
 
   /* ------------------------------------------------------------------ api */
   window.MKMART = {
-    v: '20261215a',
+    v: '20261230mshop',
     mount: mount,
     pull: sbPull,
     open: open,
     close: close,
     renderGrid: renderGrid,
     kfood: function () { open('kfood'); },
+    seller: function () { open('seller'); },
     state: S
   };
+  window.MSHOP = window.MKMART;   /* 엠샵 별칭 — window.MKMART 호환 유지 */
 
   /* 언어를 바꾸면 K-FOOD 전용관 라벨도 함께 바뀝니다 */
   document.addEventListener('click', function (e) {
@@ -1545,19 +1784,24 @@
     }, 320);
   }, true);
 
-  /* a host page that is opened with #mkmart opens the overlay by itself */
+  /* a host page that is opened with #mshop / #mkmart / #mkkfood opens the overlay by itself */
   function boot() {
     sbPull();
     var view = document.getElementById('view-mkmart');
     if (view) {
-      /* members site uses the tab; on a fresh load of #mkmart the site's router
-         has already run before this file, so paint the view here */
+      /* legacy host view (not used by the current portal) — paint inside the view section */
       if (location.hash.indexOf('#mkkfood') === 0) { S.pane = 'kfood'; mount(view); return; }
-      if (location.hash.indexOf('#mkmart') === 0) mount(view);
+      if (location.hash.indexOf('#mshop') === 0 || location.hash.indexOf('#mkmart') === 0) mount(view);
       return;
     }
-    if (location.hash === '#mkkfood') { open('kfood'); return; }
-    if (location.hash === '#mkmart') open();
+    var h = shopHashOf();
+    if (h) {
+      if (SITE === 'members') {
+        /* 멤버스투어 B2B 포털 — 엠샵 파트너 센터가 입장 선택 화면보다 먼저 열립니다 */
+        try { if (window.MTA_ENTRY && window.MTA_ENTRY.close) window.MTA_ENTRY.close(); } catch (e) {}
+      }
+      open(h === '#mkkfood' ? 'kfood' : undefined);
+    }
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
   else setTimeout(boot, 0);

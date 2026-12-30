@@ -159,8 +159,8 @@
         if (window.MM_NAV && MM_NAV.enter) MM_NAV.enter({ k: 'sec', id: 'sangjo' });
       } },
     { id: 'talk', ic: '💬', t: 'Mtalk (엠톡) — 여행 전용 메신저', te: 'Mtalk travel messenger', d: '투어 단체방 · 1:1 상담 · 글로벌 라이프관 · 코드로 입장', kw: '메신저 채팅 mtalk talk', url: '/talk.html' },
-    { id: 'mkmart', ic: '🛒', t: 'MK 쇼핑', te: 'MK Shopping', d: '멤버스코리아 마트 · 직구/유통', kw: '쇼핑 마트 쇼핑몰 mkmart', run: function () { if (window.MKMART && MKMART.open) MKMART.open(); } },
-    { id: 'kfood', ic: '🍜', t: 'K-FOOD MALL', te: 'K-FOOD MALL', d: '라면·김치·김·홍삼·장류·전통차 — 국내 배달 · 해외 직구 EMS', kw: '한국음식 식품 라면 김치 kfood', run: function () { if (window.MKMART && MKMART.open) MKMART.open('kfood'); } },
+    { id: 'mkmart', ic: '🛍️', t: '엠샵 (M-Shop)', te: 'M-Shop', d: '멤버스샵 · 여행 기어·K-뷰티·특산물·남대문·동대문·전통시장·바우처·B2E', kw: '쇼핑 마트 쇼핑몰 엠샵 mshop m-shop mk mart mkmart 엠케이마트 멤버스샵 멤버스코리아', run: function () { if (window.MSHOP && MSHOP.open) MSHOP.open(); else if (window.MKMART && MKMART.open) MKMART.open(); } },
+    { id: 'kfood', ic: '🍜', t: 'K-FOOD MALL', te: 'K-FOOD MALL', d: '라면·김치·김·홍삼·장류·전통차 — 국내 배달 · 해외 직구 EMS', kw: '한국음식 식품 라면 김치 kfood 엠샵 mshop', run: function () { if (window.MSHOP && MSHOP.kfood) MSHOP.kfood(); else if (window.MKMART && MKMART.open) MKMART.open('kfood'); } },
     { id: 'fare', ic: '🔔', t: '항공 특가 알림', te: 'Fare alert', d: '관심 노선 가격이 떨어지면 알려드려요', kw: '특가 알림 fare alert 가격', run: function () { if (typeof window.faOpen === 'function') window.faOpen({}); } },
     { id: 'mybook', ic: '🎫', t: '내 예약', te: 'My bookings', d: '예약·견적 진행 상황', kw: '예약 조회 my booking', run: function () { if (typeof window.openMyBookings === 'function') window.openMyBookings(); } },
     { id: 'wfx', ic: '🌤️', t: '오늘 날씨 · 환율', te: 'Weather & exchange rates', d: '현지 날씨 · 주요 통화 환율 · 계산기', kw: '날씨 환율 weather fx', run: function () { if (window.WFX && WFX.open) WFX.open(); } },

@@ -6,10 +6,10 @@
   https://mantomankorea.com/rights.html
 */
 /* ==========================================================================
-   MK MART — 멤버스코리아 마트 (해외직구 · 국내유통 · 수출입 도소매)
+   엠샵 (M-Shop · 멤버스샵) — 여행 기어 · K-뷰티·특산물 · 남대문·동대문 · 전통시장 · 바우처 · B2E
    Self-contained stylesheet. Every class is prefixed mk- so it never touches
    the travel site's own CSS. Light teal + white, clean shopping-mall tone.
-   v20261206
+   v20261230mshop
    ========================================================================== */
 .mk,.mk *{box-sizing:border-box}
 .mk{
@@ -296,7 +296,7 @@
 .mk-obody{flex:1 1 auto;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
 html.mk-lock,html.mk-lock body{overflow:hidden!important}
 
-/* the members site renders MK MART inside a .view section: no extra padding */
+/* legacy host view section (not used by the current portal): no extra padding */
 #view-mkmart{padding:0}
 
 /* ---------------- host: mantomankorea channel card ---------------- */
@@ -350,7 +350,7 @@ html.mk-lock,html.mk-lock body{overflow:hidden!important}
   .mk-assist .mk-btn{width:100%;min-height:40px;font-size:13px}
 }
 
-/* members site: the MK MART channel tile photograph (same 320×200 tiles as the other channels) */
+/* members site: the M-Shop channel tile photograph (same 320×200 tiles as the other channels) */
 .channel-item[data-channel='mkmart']{--tile:url("images/chan-mkmart.webp")}
 
 /* ============================================================================
@@ -502,3 +502,69 @@ html.mk-lock,html.mk-lock body{overflow:hidden!important}
   .kf-bag-row{grid-template-columns:auto minmax(0,1fr) auto;row-gap:6px}
   .kf-del{grid-column:3;grid-row:2;justify-self:end}
 }
+
+/* ============================================================================
+   🛍️ 엠샵 (M-Shop · 멤버스샵) — 2026-12-30 특화관 · 배송 방식 배지 · 입점 안내
+   ========================================================================== */
+/* 사진 없는 데모 상품 — 이모지 타일 */
+.mk-noimg{display:grid;place-items:center;font-size:34px;line-height:1;
+  background:linear-gradient(140deg,#EAF9F6,#DDF3F0)}
+.mk-ph .mk-noimg{position:absolute;inset:0}
+.mk-ph .mk-noimg.mk-emoji{background:radial-gradient(80% 80% at 50% 40%,#fff 0%,rgba(255,255,255,0) 72%),var(--mk-tint,#EAF6FF);
+  font-size:46px;filter:drop-shadow(0 6px 10px rgba(120,80,20,.14))}
+.mk-det-img .mk-noimg{position:absolute;inset:0}
+.mk-det-img .mk-noimg.mk-emoji{background:radial-gradient(80% 80% at 50% 40%,#fff 0%,rgba(255,255,255,0) 72%),var(--mk-tint,#EAF6FF);
+  font-size:64px}
+
+/* 배송 방식 배지 색 (카드 · 범례 · 상세 공용) */
+.mk-badge.sukbak,.ms-ship.sukbak{background:#B45309;color:#fff}
+.mk-badge.gonghang,.ms-ship.gonghang{background:#0E7490;color:#fff}
+.mk-badge.jikgu,.ms-ship.jikgu{background:#0E5FA8;color:#fff}
+.mk-badge.kuknae,.ms-ship.kuknae{background:#0F8A63;color:#fff}
+.mk-badge.mobile,.ms-ship.mobile{background:#6D28D9;color:#fff}
+
+/* 특화관 미니 태그 (사진 왼쪽 아래) */
+.mk-halltag{position:absolute;left:7px;bottom:7px;display:inline-flex;align-items:center;gap:3px;padding:3px 7px;
+  border-radius:999px;background:rgba(255,255,255,.94);color:#0B5A55;font-size:9.5px;font-weight:900;
+  letter-spacing:-.01em;white-space:nowrap;border:1px solid #CFEAE5;box-shadow:0 2px 6px rgba(6,40,50,.12)}
+
+/* 엠샵 특화관 6개 타일 */
+.mk-halls-wrap{margin:0 0 12px}
+.mk-halls-h{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin:0 0 8px}
+.mk-halls-h b{font-size:15px;font-weight:900;letter-spacing:-.03em;color:#0B2F3E}
+.mk-halls-h small{font-size:11px;font-weight:700;color:var(--mk-mut)}
+.mk-halls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+@media(min-width:640px){.mk-halls{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}}
+@media(min-width:1024px){.mk-halls{grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}}
+.mk-hall{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:3px;min-width:0;min-height:106px;
+  padding:11px 11px 10px;border-radius:15px;border:1.5px solid var(--mk-line);background:#fff;text-align:left;
+  cursor:pointer;font:inherit;color:var(--mk-ink);box-shadow:0 8px 18px -16px rgba(10,60,70,.5);
+  transition:transform .15s,border-color .15s,box-shadow .15s}
+.mk-hall:hover{transform:translateY(-2px);border-color:#A9DED7;box-shadow:0 14px 24px -16px rgba(10,60,70,.55)}
+.mk-hall.on{border-color:#0FA3A0;background:linear-gradient(160deg,#ECFAF7,#FFFFFF);box-shadow:0 0 0 2px rgba(15,163,160,.18)}
+.mk-hall-ic{font-size:21px;line-height:1}
+.mk-hall b{display:block;font-size:12.4px;line-height:1.3;font-weight:900;letter-spacing:-.025em;color:#0B2F3E;word-break:keep-all}
+.mk-hall small{display:block;font-size:10.2px;line-height:1.4;font-weight:700;color:var(--mk-mut);word-break:keep-all}
+.mk-hall-n{margin-top:auto;font-size:10px;font-weight:900;color:var(--mk-teal-d);background:var(--mk-teal-l);
+  border-radius:999px;padding:2px 7px}
+@media(max-width:380px){.mk-hall{padding:9px 9px 8px;min-height:98px}.mk-hall b{font-size:11.8px}}
+
+/* 배송 방식 범례 */
+.ms-shiprow{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:0 0 12px;padding:9px 11px;border-radius:12px;
+  background:#F4FBF9;border:1px solid var(--mk-line)}
+.ms-shiprow-h{font-size:11.5px;font-weight:900;color:#0B5A55;margin-right:2px;white-space:nowrap}
+.ms-ship{display:inline-flex;align-items:center;gap:3px;padding:3px 8px;border-radius:999px;font-size:10px;
+  font-weight:900;letter-spacing:-.01em;white-space:nowrap}
+
+/* 입점사 확인 · 통신판매중개 고지 */
+.mk-verify{margin:0 0 12px;padding:12px 13px;border-radius:13px;background:#F4FBF9;border:1px solid var(--mk-line)}
+.mk-verify>b{display:block;font-size:12.5px;font-weight:900;color:#0B3B46;letter-spacing:-.02em;margin-bottom:5px}
+.mk-verify ul{margin:0 0 9px;padding-left:17px;display:flex;flex-direction:column;gap:3px}
+.mk-verify li{font-size:11.8px;line-height:1.5;color:#335764;font-weight:600;word-break:keep-all}
+.mk-verify li b{color:#0B2F3E;font-weight:900}
+.mk-verify-go{width:auto}
+.mk-comm{margin:0 0 12px;padding:9px 11px;border-radius:11px;background:#F5F8FF;border:1px solid #D8E1F7;
+  color:#2F3F6B;font-size:11.6px;font-weight:700;line-height:1.55;word-break:keep-all}
+.mk-comm b{color:#1F2E5A}
+.mk-field>label .mk-fl-note{font-weight:700;color:#7B96A1;font-size:11px}
+@media(max-width:380px){.mk-halls{gap:7px}.ms-ship{font-size:9.5px;padding:3px 7px}}

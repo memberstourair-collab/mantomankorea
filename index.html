@@ -3058,20 +3058,22 @@ html[dir="rtl"] #bohun .bhn-reset,html[dir="rtl"] #bohun .bhn-tel{margin-left:0;
   font-size:11px;line-height:1.55;color:#3D5876;word-break:keep-all;overflow-wrap:anywhere}
 #teacher .tchr-grid{display:grid;gap:8px;margin-top:12px;grid-template-columns:1fr}
 @media(min-width:380px){#teacher .tchr-grid{grid-template-columns:1fr 1fr}}
-#teacher .tchr-c{display:grid;grid-template-columns:auto 1fr;grid-template-areas:"ic t" "p p";
-  align-items:center;gap:5px 7px;
+#teacher .tchr-c{display:flex;flex-direction:column;align-items:flex-start;gap:5px;
   background:var(--paper);border:1px solid #D7E5F2;border-radius:14px;padding:11px 12px;
   box-shadow:0 6px 16px -14px rgba(27,59,95,.4);min-width:0}
-#teacher .tchr-c .ic{grid-area:ic;display:inline-grid;place-items:center;width:26px;height:26px;border-radius:8px;
+#teacher .tchr-c-hd{display:flex;align-items:center;gap:7px;min-width:0;width:100%}
+#teacher .tchr-c .ic{flex:0 0 26px;display:inline-grid;place-items:center;width:26px;height:26px;border-radius:8px;
   background:#EBF3FA;font-size:13px;margin:0;line-height:1}
-#teacher .tchr-c > b{grid-area:t;display:block;font-size:13px;line-height:1.3;letter-spacing:-.01em;color:#122B4A;
+#teacher .tchr-c-hd b{display:block;min-width:0;font-size:13px;line-height:1.3;letter-spacing:-.01em;color:#122B4A;
   word-break:keep-all;overflow-wrap:anywhere}
-#teacher .tchr-c > p{grid-area:p;margin:0;font-size:12px;line-height:1.5;color:var(--ink2);
+#teacher .tchr-c > p{margin:0;font-size:12px;line-height:1.5;color:var(--ink2);
   word-break:keep-all;overflow-wrap:anywhere}
 #teacher .tchr-c > p b{font-weight:800;color:#1B3B5F}
-#teacher .tchr-link{display:inline-block;margin-top:3px;font-size:11.5px;font-weight:800;color:#1B3B5F;
-  text-decoration:underline;text-underline-offset:2px;white-space:nowrap}
+#teacher .tchr-link{display:inline-flex;align-items:center;max-width:100%;margin-top:auto;padding:6px 0 0;
+  font-family:inherit;font-size:11.5px;font-weight:800;line-height:1.35;color:#1B3B5F;text-align:left;
+  text-decoration:underline;text-underline-offset:2px;white-space:normal;background:none;border:0;cursor:pointer}
 #teacher .tchr-link:hover{color:#0F5A6B}
+#teacher .tchr-link:focus-visible{outline:2px solid #3B7CA8;outline-offset:2px;border-radius:4px}
 
 /* ===== 4탭 (모바일 2×2 · PC 4열) ===== */
 #teacher .tchr-tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;margin-top:12px;padding:4px;
@@ -3186,7 +3188,8 @@ html[dir="rtl"] #teacher .tchr-cta .t{text-align:right}
   #teacher .tchr-hgrid{grid-template-columns:repeat(3,minmax(0,1fr))}
   #teacher .tchr-hgrid > .tchr-hc:last-child:nth-child(odd){grid-column:auto}
 }
-html[dir="rtl"] #teacher .tchr-tab,html[dir="rtl"] #teacher .tchr-c > b,html[dir="rtl"] #teacher .tchr-kvr{text-align:right}
+html[dir="rtl"] #teacher .tchr-tab,html[dir="rtl"] #teacher .tchr-c-hd b,html[dir="rtl"] #teacher .tchr-kvr{text-align:right}
+html[dir="rtl"] #teacher .tchr-link{text-align:right}
 html[dir="rtl"] #teacher .tchr-tel,html[dir="rtl"] #teacher .tchr-hc .tchr-tel{margin-left:0;margin-right:auto}
 </style>
 
@@ -3958,13 +3961,29 @@ html[dir="rtl"] .pay-opt,html[dir="rtl"] .ag-ck{text-align:right}
         <button type="button" class="tchr-tab" role="tab" id="tchrTabWelfare" data-tchr-tab="welfare" aria-controls="tchrPanelWelfare" aria-selected="false" tabindex="-1"><span class="ic" aria-hidden="true">🎁</span><span>2026 주요 복지</span></button>
       </div>
 
-      <!-- 1) 🎒 여행 · 연수 혜택 (기본 활성) -->
+      <!-- 1) 🎒 여행 · 연수 혜택 (기본 활성) — 2026-12-31 v198: 4개 카드 모두 아래 CTA 로 우리 상품·채널·상담에 바로 연결 -->
       <div class="tchr-panel" id="tchrPanelTravel" data-tchr-panel="travel" role="tabpanel" aria-labelledby="tchrTabTravel">
         <div class="tchr-grid">
-          <div class="tchr-c"><span class="ic" aria-hidden="true">🏖️</span><b>방학 맞춤 가족여행</b><p>여름(7~8월)·겨울(1~2월) 방학 시즌 집중 출발. 가족 구성에 맞춘 항공·숙소·일정을 설계합니다.</p></div>
-          <div class="tchr-c"><span class="ic" aria-hidden="true">📚</span><b>교직원 연수 · 워크숍</b><p>학교·교육청·교직원회 단체 연수, 힐링 캠프, 해외 비교시찰·인문학 답사까지 맞춤 기획합니다.</p></div>
-          <div class="tchr-c"><span class="ic" aria-hidden="true">🎒</span><b>학단 · 수학여행 연계</b><p>체험학습·수학여행·수련회 전담 상담. 기존 학단 프로그램과 연계해 안내합니다.<br><a class="tchr-link" href="#school">학단 · 교육여행 테마관 보기 →</a></p></div>
-          <div class="tchr-c"><span class="ic" aria-hidden="true">🤝</span><b>교직원 우대 맞춤 상담</b><p>예약 전 대상·일정·인원을 남겨 주시면 전담 매니저가 일정표와 견적을 안내해 드립니다.</p></div>
+          <div class="tchr-c">
+            <div class="tchr-c-hd"><span class="ic" aria-hidden="true">🏖️</span><b>방학 맞춤 가족여행</b></div>
+            <p>여름(7~8월)·겨울(1~2월) 방학 시즌 집중 출발. 가족 구성에 맞춘 항공·숙소·일정을 설계합니다.</p>
+            <a class="tchr-link" href="#products" data-tchr-go="#products">방학 · 가족여행 상품 보기&nbsp;→</a>
+          </div>
+          <div class="tchr-c">
+            <div class="tchr-c-hd"><span class="ic" aria-hidden="true">📚</span><b>교직원 연수 · 워크숍</b></div>
+            <p>학교·교육청·교직원회 단체 연수, 힐링 캠프, 해외 비교시찰·인문학 답사까지 맞춤 기획합니다.</p>
+            <button type="button" class="tchr-link" data-tchr-go="group-workshop">연수 · 워크숍 맞춤 견적&nbsp;→</button>
+          </div>
+          <div class="tchr-c">
+            <div class="tchr-c-hd"><span class="ic" aria-hidden="true">🎒</span><b>학단 · 수학여행 연계</b></div>
+            <p>체험학습·수학여행·수련회 전담 상담. 기존 학단 프로그램과 연계해 안내합니다.</p>
+            <a class="tchr-link" href="#school" data-tchr-go="#school">학단 · 교육여행 테마관 보기&nbsp;→</a>
+          </div>
+          <div class="tchr-c">
+            <div class="tchr-c-hd"><span class="ic" aria-hidden="true">🤝</span><b>교직원 우대 맞춤 상담</b></div>
+            <p>예약 전 대상·일정·인원을 남겨 주시면 전담 매니저가 일정표와 견적을 안내해 드립니다.</p>
+            <button type="button" class="tchr-link" data-act="teacher-inquiry">맞춤 견적 · 상담 신청하기&nbsp;→</button>
+          </div>
         </div>
       </div>
 
@@ -4135,6 +4154,7 @@ html[dir="rtl"] .pay-opt,html[dir="rtl"] .ag-ck{text-align:right}
       if (!a || a.hasAttribute('data-mmmn-go')) return;
       e.preventDefault();
       var el = (window.MM_REVEAL && window.MM_REVEAL('#teacher')) || sec;
+      try { if (window.MM_RETURN && MM_RETURN.clear) MM_RETURN.clear(); } catch (errR) { }
       try { history.replaceState(null, '', '#teacher'); } catch (err) { }
       if (el) setTimeout(function () { try { el.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (err2) { el.scrollIntoView(); } }, 30);
     });
@@ -4181,6 +4201,94 @@ html[dir="rtl"] .pay-opt,html[dir="rtl"] .ag-ck{text-align:right}
     sec.addEventListener('click', function (e) {
       var cp = e.target.closest ? e.target.closest('[data-tchr-copy]') : null;
       if (cp && sec.contains(cp)) doCopy(cp);
+    });
+
+    /* ===== 🔙 v198 (2026-12-31) — #teacher 에서 들어간 화면의 뒤로가기 → 홈이 아니라 #teacher 복귀 =====
+       · 출발 기록: window.__mmReturnTo + sessionStorage('mm_return_to') = '#teacher'
+       · #school 테마관의 상단 뒤로가기 버튼(edBack)이 MM_RETURN.go('#teacher') 를 먼저 호출한다
+       · history.back() 으로 직전 #teacher 항목을 그대로 되돌린 뒤 해당 섭션 맨 위로 스크롤 */
+    var RET_KEY = 'mm_return_to';
+    function retGet() {
+      var v = '';
+      try { v = window.__mmReturnTo || ''; } catch (e0) { }
+      if (!v) { try { v = sessionStorage.getItem(RET_KEY) || ''; } catch (e1) { } }
+      return v;
+    }
+    function retSet(v) {
+      window.__mmReturnTo = v || '';
+      try { if (v) sessionStorage.setItem(RET_KEY, v); else sessionStorage.removeItem(RET_KEY); } catch (e2) { }
+    }
+    function scrollTeacherTop() {
+      var el = document.getElementById('teacher');
+      if (!el) return;
+      try { el.scrollIntoView({ behavior: 'auto', block: 'start' }); } catch (e3) { el.scrollIntoView(); }
+    }
+    function retGo(target) {
+      if (!target || retGet() !== target) return false;
+      retSet('');
+      if (target === '#teacher') {
+        var canBack = false;
+        try { canBack = !!(window.MM_NAV && MM_NAV.canGoBack && MM_NAV.canGoBack()); } catch (e4) { }
+        if (canBack) {
+          window.__mmReturnPending = true;
+          try { history.back(); return true; } catch (e5) { }
+          window.__mmReturnPending = false;
+        }
+        /* history 로 못 돌아가면 직접 복원 */
+        try { if (document.documentElement.classList.contains('ed-on') && typeof edHide === 'function') edHide(); } catch (e6) { }
+        var el = (window.MM_REVEAL && window.MM_REVEAL('#teacher')) || document.getElementById('teacher');
+        try { if (history.replaceState) history.replaceState(null, '', '#teacher'); } catch (e7) { }
+        if (el) { try { el.scrollIntoView({ behavior: 'auto', block: 'start' }); } catch (e8) { el.scrollIntoView(); } }
+        return true;
+      }
+      return false;
+    }
+    window.MM_RETURN = { get: retGet, set: retSet, clear: function () { retSet(''); }, go: retGo };
+
+    /* history.back() 복원(popstate) 뒤에 #teacher 섭션 맨 위로 — edHide(hashchange) 뒤에 실행되게 살짝 지연 */
+    window.addEventListener('popstate', function () {
+      if (!window.__mmReturnPending) return;
+      window.__mmReturnPending = false;
+      setTimeout(function () {
+        try { if (document.documentElement.classList.contains('ed-on') && typeof edHide === 'function') edHide(); } catch (e9) { }
+        scrollTeacherTop();
+      }, 80);
+    });
+
+    function tchrGo(target) {
+      if (!target) return;
+      if (target === 'group-workshop') {
+        /* 교직원 연수 · 워크숍 → 단체·맞춤 문의(행사 유형 「워크숍·기업 연수」 · 요청 유형 「인센티브·단체」 프리셋) */
+        try { openGroupInquiry({ label: '교직원 연수 · 워크숍' }); } catch (e10) { }
+        setTimeout(function () {
+          try { var ty = document.getElementById('gaiType'); if (ty) ty.value = 'workshop'; } catch (eA) { }
+          try { if (typeof gaiRRSetType === 'function') gaiRRSetType('incentive', false); } catch (eB) { }
+          try { var ta = document.getElementById('gaiText'); if (ta && !ta.value) ta.value = '교직원 연수 · 워크숍'; } catch (eC) { }
+          try { var gm = document.getElementById('gaiMsg'); if (gm && !gm.value) gm.value = '[교직원 연수 · 워크숍]'; } catch (eD) { }
+        }, 80);
+        return;
+      }
+      retSet('#teacher');
+      if (target === '#school') {
+        /* 학단·교육여행 테마관 — MM_REVEAL 이 MM_NAV.enter(pushState) + edShow 까지 수행 */
+        try { window.MM_REVEAL && window.MM_REVEAL('#school'); } catch (e11) { }
+        return;
+      }
+      if (target === '#products') {
+        /* 우리 상품 목록(#products) — 범위 탭(국내/해외)으로 바로 탐색 */
+        var p = null;
+        try { p = window.MM_REVEAL && window.MM_REVEAL('#products'); } catch (e12) { p = null; }
+        p = p || document.getElementById('products');
+        if (p) setTimeout(function () { try { p.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e13) { p.scrollIntoView(); } }, 60);
+        return;
+      }
+      try { location.hash = target; } catch (e14) { }
+    }
+    document.addEventListener('click', function (e) {
+      var a = e.target && e.target.closest ? e.target.closest('#teacher .tchr-link[data-tchr-go]') : null;
+      if (!a) return;
+      e.preventDefault();
+      tchrGo(a.getAttribute('data-tchr-go'));
     });
   })();
   </script>
@@ -12323,7 +12431,7 @@ function edRender() {
   host.innerHTML =
     '<div class="ed-page">' +
       '<header class="lvh-hero ed-hero"><div class="lvh-hero-in">' +
-        '<button type="button" class="lvh-back" data-ed="back">' + esc(mmDict('홈으로')) + '</button>' +
+        '<button type="button" class="lvh-back" data-ed="back">' + esc(edBackLabel()) + '</button>' +
         '<span class="lvh-tag"><span aria-hidden="true">🎓</span> ' + esc(mmDict('국내 수학여행 · 해외 문화탐방 · 국제교류 · 이공계·진로 4대 영역')) + '</span>' +
         '<h1>' + esc(mmDict('학단·교육여행 테마관')) + '</h1>' +
         '<p>' + esc(mmDict('국내 수학여행 · 해외 문화탐방 · 국제교류 · 이공계·진로 4대 영역 12개 대표 프로그램을 모았습니다. 학교 일정·인원·예산에 맞춰 상담 후 확정합니다.')) + '</p>' +
@@ -12364,7 +12472,14 @@ function edHide() {
   if (host) host.setAttribute('aria-hidden', 'true');
 }
 function edRoute() { if (location.hash === '#school') edShow(); else edHide(); }
+function edBackLabel() {
+  /* 🎓 2026-12-31 v198 — #teacher 에서 들어온 경우 라벨도 「교직원 전용관으로」 */
+  if (window.MM_RETURN && MM_RETURN.get && MM_RETURN.get() === '#teacher' && String(typeof lang !== 'undefined' ? lang : 'ko').slice(0, 2) === 'ko') return '교직원 전용관으로';
+  return mmDict('홈으로');
+}
 function edBack() {
+  /* 🎓 2026-12-31 v198 — #teacher 에서 들어왔으면 홈이 아니라 교직원 · 교육가족 전용관(#teacher)으로 복귀 */
+  if (window.MM_RETURN && MM_RETURN.go && MM_RETURN.go('#teacher')) return;
   edHide();
   /* 해시(#school)를 먼저 지우고 홈 뷰로 — 뒤로가기 후에도 주소가 #school 로 남지 않게 */
   try { if (location.hash === '#school') history.replaceState(null, '', location.pathname + location.search); } catch (e) { }
@@ -13291,7 +13406,7 @@ var MM_NAV = (function () {
     closeHotelModal(); removeCorpTravel(); hideGolf(); hideLiving(); hideSangjo(); hideInsurance();
   }
 
-  function restoreHome(v) { resetBase(); clearForce(); try { if (typeof setScope === 'function') setScope('home'); } catch (e) { } scrollDoc(v && v.y); }
+  function restoreHome(v) { resetBase(); clearForce(); try { if (window.MM_RETURN && MM_RETURN.clear) MM_RETURN.clear(); } catch (eR0) { } try { if (typeof setScope === 'function') setScope('home'); } catch (e) { } scrollDoc(v && v.y); }
 
   function restoreProducts(v) {
     resetBase(); clearForce();
@@ -13327,6 +13442,11 @@ var MM_NAV = (function () {
     if (v.id === 'honeymoon') { try { if (typeof hmShow === 'function') hmShow(); } catch (e) { } return; }
     if (v.id === 'kculture') { try { if (typeof kcShow === 'function') kcShow(); } catch (e) { } return; }
     if (v.id === 'insurance') { try { if (typeof insShow === 'function') insShow(); } catch (e) { } return; }
+    /* 🎓 #teacher 복귀(2026-12-31 v198) — 상품 목록(#products)을 거쳐 돌아와도 홈처럼 상품 섭션을 접고 전용관만 연다 */
+    if (v.id === 'teacher') {
+      try { if (window.MM_RETURN && MM_RETURN.clear) MM_RETURN.clear(); } catch (eT0) { }
+      try { if (typeof setScope === 'function' && typeof state !== 'undefined' && state && state.scope !== 'home') setScope('home'); } catch (eT1) { }
+    }
     var el = null;
     try { el = v.id ? document.getElementById(v.id) : null; } catch (e0) { el = null; }
     if (!el) { restoreHome({}); return; }
@@ -13470,6 +13590,7 @@ window.MM_NAV = MM_NAV;
 /* ---- 로고 → 메인 홈 : 해시를 지우고 맨 위로 (2026-12-06) ---- */
 function goHome() {
   try { if (typeof sjHide === 'function') sjHide(); } catch (e00) { }
+  try { if (window.MM_RETURN && MM_RETURN.clear) MM_RETURN.clear(); } catch (e00r) { }
   if (window.MM_NAV && MM_NAV.enter) MM_NAV.enter({ k: 'home' });
   closeSheet();
   try { if (window.MKMART && window.MKMART.close) window.MKMART.close(); } catch (e) {}
@@ -13502,6 +13623,10 @@ function goHome() {
 /* ---- ☰·해시로 숨겨 둔 여행 외 섹션 열기 (호텔 실시간 · 브랜드 · 보훈 등) ---- */
 function mmReveal(hash) {
   if (!hash || String(hash).charAt(0) !== '#') return null;
+  /* 🎓 #teacher 복귀 흐름 밖의 해시로 이동하면 출발 기록을 지운다 (2026-12-31 v198) */
+  if (hash !== '#teacher' && hash !== '#school' && hash !== '#products') {
+    try { if (window.MM_RETURN && MM_RETURN.clear) MM_RETURN.clear(); } catch (eRc) { }
+  }
   /* 2026-12-23 — 판매사(#sellers)·파트너 제휴관(#partner)은 멤버스투어(B2B)로 이전 — 그쪽 해시로 연결 (무반응 방지) */
   if (hash === '#sellers' || hash === '#partner') {
     try { location.replace('https://memberstourkorea.com/' + hash); } catch (e) {}

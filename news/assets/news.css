@@ -323,18 +323,21 @@ html[lang^="zh"] .mast-title{letter-spacing:.1em;font-size:clamp(13px,1.4vw,17px
 .foot-logo-name{display:block;font-size:22px}
 .foot-logo-sub{display:block;margin-top:6px;font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold-2);font-weight:600}
 .foot-slogan{margin:0;font-size:12.5px;color:#9dbbb4}
-/* 2026-12-29 — 유관기관 · 여행 전문지 정보 참고 링크 박스 (텍스트 버튼 · 로고 미사용 · 상업 제휴 아님) */
-.foot-orgs{margin:0 0 20px;padding:14px 16px 13px;border:1px solid rgba(201,162,39,.32);border-radius:8px;background:rgba(255,255,255,.035)}
-.foot-orgs-hd{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;margin:0 0 10px}
-.foot-orgs-title{margin:0;font-size:12.5px;font-weight:800;letter-spacing:.08em;color:var(--gold-2);line-height:1.4;word-break:keep-all}
-.foot-orgs-note{margin:0;font-size:10.5px;line-height:1.55;color:#8fa9a2;word-break:keep-all;overflow-wrap:anywhere}
-.foot-orgs-grp{margin:9px 0 0}
-.foot-orgs-sub{margin:0 0 6px;font-size:10.5px;font-weight:700;letter-spacing:.06em;color:#8cb0a8;line-height:1.4;word-break:keep-all}
-.foot-orgs-links{display:flex;flex-wrap:wrap;gap:6px 7px}
-.org-link{display:inline-flex;align-items:center;gap:4px;max-width:100%;min-width:0;padding:6px 10px;border:1px solid rgba(207,226,221,.28);border-radius:6px;background:rgba(255,255,255,.05);color:#e6f1ee;font-size:11.5px;font-weight:700;line-height:1.3;text-decoration:none;word-break:keep-all;overflow-wrap:anywhere;transition:border-color .15s,background .15s,color .15s}
-.org-link:hover,.org-link:focus-visible{border-color:var(--gold-2);background:rgba(201,162,39,.16);color:#fff;outline:none}
-.org-link .org-ext{flex:none;font-size:10px;color:var(--gold-2);line-height:1}
-.foot-orgs-help{margin:11px 0 0;padding-top:9px;border-top:1px dashed rgba(201,162,39,.25);font-size:11px;font-weight:700;line-height:1.55;color:#cfe2dd;word-break:keep-all;overflow-wrap:anywhere}
+/* 2026-12-29 — 유관기관 · 여행 전문지 정보 참고 링크 박스 (텍스트 버튼 · 로고 미사용 · 상업 제휴 아님)
+   2026-12-30 — 가독성·대비 강화(WCAG AA 이상 · 아이보리/화이트) · 버튼 톤 밝게 분리 · 모바일 전문지 4개 2×2 균일 정렬 */
+.foot-orgs{margin:0 0 20px;padding:16px 16px 15px;border:1px solid rgba(212,178,74,.55);border-radius:10px;background:rgba(255,255,255,.07)}
+.foot-orgs.is-jump{animation:footOrgsPulse 1.6s ease-out 1}
+@keyframes footOrgsPulse{0%{box-shadow:0 0 0 0 rgba(212,178,74,.85);border-color:#f6e3a1}70%{box-shadow:0 0 0 10px rgba(212,178,74,0);border-color:#f6e3a1}100%{box-shadow:0 0 0 0 rgba(212,178,74,0)}}
+.foot-orgs-hd{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;margin:0 0 12px}
+.foot-orgs-title{margin:0;font-size:14.5px;font-weight:800;letter-spacing:.06em;color:#f6e3a1;line-height:1.4;word-break:keep-all}
+.foot-orgs-note{margin:0;font-size:12px;line-height:1.6;color:#e6f0ec;word-break:keep-all;overflow-wrap:anywhere}
+.foot-orgs-grp{margin:11px 0 0}
+.foot-orgs-sub{margin:0 0 8px;font-size:12.5px;font-weight:800;letter-spacing:.04em;color:#f2dd97;line-height:1.4;word-break:keep-all}
+.foot-orgs-links{display:flex;flex-wrap:wrap;gap:8px}
+.org-link{display:inline-flex;align-items:center;gap:6px;max-width:100%;min-width:0;padding:9px 13px;border:1px solid rgba(236,246,243,.55);border-radius:8px;background:rgba(255,255,255,.16);color:#ffffff;font-size:12.8px;font-weight:700;line-height:1.35;text-decoration:none;word-break:keep-all;overflow-wrap:anywhere;transition:border-color .15s,background .15s,color .15s}
+.org-link:hover,.org-link:focus-visible{border-color:var(--gold-2);background:rgba(212,178,74,.3);color:#ffffff;outline:none}
+.org-link .org-ext{flex:none;font-size:11px;color:#f6e3a1;line-height:1}
+.foot-orgs-help{margin:13px 0 0;padding-top:10px;border-top:1px dashed rgba(212,178,74,.4);font-size:12px;font-weight:700;line-height:1.55;color:#e6f0ec;word-break:keep-all;overflow-wrap:anywhere}
 .foot-legal{
   margin:0 0 18px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 30px;
   border-top:1px solid rgba(201,162,39,.28);border-bottom:1px solid rgba(201,162,39,.28);padding:16px 0;font-size:12.5px;
@@ -554,8 +557,12 @@ html[lang^="zh"] .mast-title{letter-spacing:.1em;font-size:clamp(13px,1.4vw,17px
   .page{padding:18px 14px 6px}
   .ticker-inner{padding:0 14px}
   .foot-inner{padding:28px 14px 34px}
-  .foot-orgs{padding:12px 12px 11px;margin-bottom:16px}
-  .org-link{padding:6px 8px;font-size:11px}
+  .foot-orgs{padding:14px 12px 13px;margin-bottom:16px}
+  .org-link{padding:10px 10px;font-size:12px}
+  /* 2026-12-30 — 모바일 390px: 대표 여행 · 항공 전문지 4개 버튼 2×2 균일 정렬 */
+  #footOrgsPress{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:1fr;gap:8px}
+  #footOrgsPress .org-link{display:flex;width:100%;justify-content:space-between;text-align:left}
+  #footOrgsPress .org-link > span:first-child{min-width:0}
   .head-top{flex-wrap:wrap;gap:8px}
   .head-back{order:0;height:38px;padding:0 12px;font-size:12.5px}
   .head-meta{order:1;flex:1 1 0;min-width:0;white-space:normal;flex-wrap:wrap;row-gap:1px;font-size:11px;line-height:1.35}
@@ -898,4 +905,59 @@ html[lang^="zh"] .mast-title{letter-spacing:.1em;font-size:clamp(13px,1.4vw,17px
   .tip-steps{grid-template-columns:minmax(0,1fr);gap:8px}
   .hub-cta-btns{width:100%}
   .hub-cta-btns .btn-gold{flex:1 1 auto;width:auto}
+}
+
+/* =========================================================================
+   2026-12-30 — hubNav 「유관기관 · 전문지」 바로가기 칩 (첫 화면에서 하단 #footOrgs 로 이동)
+   ========================================================================= */
+.hubnav button.hubnav-orgs{border-color:rgba(201,162,39,.8);background:var(--gold-tint);color:#6a5206;font-weight:800}
+.hubnav button.hubnav-orgs:hover{border-color:var(--gold);background:#f5e5b0;color:#4f3d04}
+.hubnav button.hubnav-orgs span{font-size:11px}
+
+/* =========================================================================
+   2026-12-30 — 매일 고정 코너 2종 (오늘의 명언 한마디 · 오늘의 여행 회화 한마디)
+   · 데이터: assets/daily-corners.js (window.HLT_CORNERS)
+   · 데스크톱: 2열 카드(펼침) · 모바일(≤720px): 슬림 아코디언 2장(접힘)
+   ========================================================================= */
+.daily{margin:0 0 18px;padding:14px 16px 15px;background:linear-gradient(120deg,#f0f9f7 0%,#ffffff 52%,#fdf8e6 100%);border:1px solid #cfe0db;border-top:3px solid var(--gold);border-radius:6px;box-shadow:0 12px 26px -22px rgba(0,77,69,.5)}
+.daily[hidden]{display:none}
+.daily-hd{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;margin:0 0 10px}
+.daily-title{margin:0;font-family:var(--serif);font-size:16px;font-weight:700;letter-spacing:-.01em;color:var(--teal);line-height:1.3}
+.daily-date{font-size:11.5px;font-weight:700;color:var(--gold-deep);letter-spacing:.02em;padding-left:8px;border-left:2px solid var(--gold);line-height:1.3}
+.daily-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.dc-card{position:relative;min-width:0;background:#fff;border:1px solid var(--line);border-radius:6px;box-shadow:0 8px 18px -18px rgba(0,77,69,.5)}
+.dc-card--quote{border-top:2px solid var(--teal)}
+.dc-card--phrase{border-top:2px solid var(--gold)}
+.dc-sum{display:flex;flex-direction:column;gap:2px;list-style:none;cursor:pointer;padding:11px 36px 11px 13px;position:relative;min-width:0}
+.dc-sum::-webkit-details-marker{display:none}
+.dc-kick{display:flex;align-items:center;flex-wrap:wrap;gap:4px 6px;font-size:10.5px;font-weight:800;letter-spacing:.07em;color:var(--gold-deep);line-height:1.4;word-break:keep-all}
+.dc-ic{font-size:12px;line-height:1;color:var(--teal-2)}
+.dc-topic{display:inline-block;padding:1px 7px;border-radius:999px;background:var(--teal-tint);border:1px solid #bfe1dc;color:var(--teal);font-size:10.5px;font-weight:800;letter-spacing:0}
+.dc-head{font-family:var(--serif);font-size:18px;font-weight:700;color:var(--ink);line-height:1.34;letter-spacing:-.015em;word-break:keep-all;overflow-wrap:anywhere}
+.dc-card--phrase .dc-head{color:var(--teal)}
+.dc-sub{font-size:12px;color:var(--ink-2);line-height:1.5;word-break:keep-all;overflow-wrap:anywhere}
+.dc-ar{position:absolute;right:12px;top:50%;width:20px;height:20px;margin-top:-10px;border-radius:50%;border:1px solid var(--line-2);background:#fff}
+.dc-ar::before{content:"";position:absolute;left:50%;top:50%;width:6px;height:6px;margin:-4px 0 0 -3px;border-right:1.8px solid var(--teal);border-bottom:1.8px solid var(--teal);transform:rotate(45deg);transition:transform .18s}
+.dc-card[open] .dc-ar::before{transform:rotate(225deg);margin-top:-1px}
+.dc-body{padding:10px 13px 12px;border-top:1px dashed var(--line)}
+.dc-quote-body{margin:0;font-size:12.8px;line-height:1.65;color:var(--ink-2);word-break:keep-all;overflow-wrap:anywhere}
+.dc-lines{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+.dc-line{display:flex;align-items:flex-start;gap:8px;min-width:0;padding:6px 9px;border-radius:5px;background:var(--paper)}
+.dc-line--self{background:var(--teal-tint);border:1px solid #bfe1dc}
+.dc-lang{flex:0 0 28px;font-size:10px;font-weight:800;letter-spacing:.04em;color:var(--teal);line-height:1.9}
+.dc-line-tx{min-width:0;display:flex;flex-direction:column;gap:1px}
+.dc-tx{font-size:13.5px;font-weight:700;color:var(--ink);line-height:1.45;word-break:keep-all;overflow-wrap:anywhere}
+.dc-line--self .dc-tx{font-size:15.5px;font-family:var(--serif);color:var(--teal)}
+.dc-pron{font-size:11.5px;color:var(--muted);line-height:1.45;word-break:keep-all;overflow-wrap:anywhere}
+@media (max-width:720px){
+  .daily{padding:11px 11px 12px;margin-bottom:14px}
+  .daily-hd{margin-bottom:8px}
+  .daily-title{font-size:14.5px}
+  .daily-date{font-size:11px}
+  .daily-grid{grid-template-columns:minmax(0,1fr);gap:8px}
+  .dc-sum{padding:9px 36px 9px 11px}
+  .dc-head{font-size:16px}
+  .dc-sub{font-size:11.5px}
+  .dc-body{padding:9px 11px 11px}
+  .dc-tx{font-size:13px}
 }

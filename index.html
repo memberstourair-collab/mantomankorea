@@ -22,6 +22,7 @@
 <meta property="og:url" content="https://mantomankorea.com/">
 <link rel="alternate" hreflang="zh-Hans" href="https://mantomankorea.com/?lang=zh">
 <link rel="alternate" hreflang="ko" href="https://mantomankorea.com/">
+<link rel="canonical" href="https://mantomankorea.com/">
 <script>
 /* ===== 언어 링크 (?lang=zh · zh-CN · zh_CN) — 위챗 공식계정 메뉴·공유 카드용 (2026-12-15) =====
    본문 스크립트가 localStorage('mm_lang')를 가장 먼저 읽기 때문에, 머리에서 먼저 저장해
@@ -2287,6 +2288,93 @@ html[lang^="ja"] .ins-tcard h3,html[lang^="ja"] .ins-tcard p,html[lang^="ja"] .i
 html[lang^="ja"] .ins-page .lvh-step b,html[lang^="ja"] .ins-page .lvh-step p,html[lang^="ja"] .ins-page .ins-sec-hd p,html[lang^="ja"] .ins-page .ins-stnote,
 html[lang^="zh"] .ins-page .lvh-step b,html[lang^="zh"] .ins-page .lvh-step p,html[lang^="zh"] .ins-page .ins-sec-hd p,html[lang^="zh"] .ins-page .ins-stnote{word-break:normal}
 </style>
+<!-- 2026-12-30 — GEO·SEO 구조화 데이터: TravelAgency · Organization · FAQPage (기존 골프 채널 안내 문구 기준) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://mantomankorea.com/#organization",
+      "name": "맨투맨코리아",
+      "alternateName": ["MAN TO MAN Korea", "멤버스투어", "MEMBERS Tour"],
+      "url": "https://mantomankorea.com/",
+      "logo": { "@type": "ImageObject", "url": "https://mantomankorea.com/images/logo-mark.png" },
+      "telephone": "+82-70-7547-5947",
+      "email": "memberstour@kakao.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "세종대로21길 49, 오양수산빌딩 별관 317호",
+        "addressLocality": "중구",
+        "addressRegion": "서울특별시",
+        "addressCountry": "KR"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+82-70-7547-5947",
+        "email": "memberstour@kakao.com",
+        "contactType": "customer service",
+        "areaServed": "Worldwide",
+        "availableLanguage": ["ko", "en", "zh-Hans", "zh-Hant", "ja", "ru", "es", "vi", "th", "id", "fr", "ar", "hi", "el", "he"]
+      }
+    },
+    {
+      "@type": "TravelAgency",
+      "@id": "https://mantomankorea.com/#travelagency",
+      "name": "맨투맨코리아 (MAN TO MAN Korea)",
+      "url": "https://mantomankorea.com/",
+      "logo": "https://mantomankorea.com/images/logo-mark.png",
+      "image": "https://mantomankorea.com/images/og-cover.jpg",
+      "description": "사람과 사람을 이어주는 매칭 여행, 맨투맨코리아. 국내여행·해외여행·골프·스키캠프·맛집투어·단체 맞춤까지 한 곳에서. 항공·호텔·입장권 실시간 예약.",
+      "telephone": "+82-70-7547-5947",
+      "email": "memberstour@kakao.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "세종대로21길 49, 오양수산빌딩 별관 317호",
+        "addressLocality": "중구",
+        "addressRegion": "서울특별시",
+        "addressCountry": "KR"
+      },
+      "parentOrganization": { "@id": "https://mantomankorea.com/#organization" },
+      "areaServed": { "@type": "Place", "name": "Worldwide" },
+      "availableLanguage": ["ko", "en", "zh-Hans", "zh-Hant", "ja", "ru", "es", "vi", "th", "id", "fr", "ar", "hi", "el", "he"],
+      "priceRange": "₩₩",
+      "openingHours": "Mo-Fr 09:00-18:00"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://mantomankorea.com/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "2명만 가도 되나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "네. 2인 출발 가능 여부와 조인 라운드(다른 팀과 같은 조) 여부를 상담 시 확인해 안내합니다. 8인 이상 단체는 전용 차량과 조인 라운드 방지로 맞춰 드립니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "초보 골퍼도 괜찮나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "네. 코스 난이도와 티타임을 상담으로 조정할 수 있고, 상품별 카트·캐디 포함 여부를 상세에서 확인할 수 있습니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "표시 가격에 포함되지 않은 비용은 무엇인가요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "상품마다 다르지만 보통 중식, 캐디팁, 미팅·샌딩비, 싱글룸 추가 요금, 개인 경비는 불포함입니다. 각 상품 상세의 「불포함」 항목을 확인해 주세요." }
+        },
+        {
+          "@type": "Question",
+          "name": "유튜버·인플루언서·동호회 특전은 어떻게 받나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "견적 폼에서 문의 유형을 고르고 유입 채널·전용 코드를 적어 주세요. 특전 카드의 상담 버튼을 누르면 해당 유형이 자동으로 선택됩니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "취소·환불 규정은 어떻게 되나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "항공·시즌·골프장 규정에 따라 상품별로 다릅니다. 예약 전에 취소·환불 규정과 우천 시 그린피 환불 기준을 안내합니다." }
+        }
+      ]
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <!-- 정식 오픈 전 관계자 전용 입장 잠금 (2026-12-15) · lock-gate.js -->

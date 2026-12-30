@@ -50,3 +50,4 @@ OG 이미지(`sl-og-1200x630.png` — 1200×630 · 상하 딥틸 액센트 바) 
 - 기사 송고 데모는 브라우저 localStorage(`hlt.savedArticles.v1`)에만 저장됩니다. 서버 전송은 없습니다.
 - 다국어 전환은 UI와 기사 제목·요약·본문에 모두 적용되며, 편집국에서 송고한 기사는 한국어 원문으로 표시됩니다.
 - 발행·운영: 멤버스투어 (MEMBERS Tour) · 대표/편집: 이승우 · 문의 memberstour@kakao.com
+- **2026-12-30 매일 고정 코너 2종** — 파트너 배너 아래 `#dailyCorners` (오늘의 명언 한마디 · 오늘의 여행 회화 한마디, KO/EN/JA/ZH · 데스크톱 2열 카드(펼침) / 모바일 ≤720px 슬림 아코디언(접힘)). 데이터는 `assets/daily-corners.js`의 `window.HLT_CORNERS` — 매일 이 파일의 데이터(date·quote·phrase)만 바꾸면 갱신됩니다. 루트 `mm/llms.txt`, `news/rss.xml`(최신 39편), JSON-LD(`NewsMediaOrganization`·`WebSite`), `hreflang`(ko/en/ja/zh-Hans/x-default, `?lang=` 쿼리로 실제 언어 전환), `<link rel="alternate" type="application/rss+xml">`. `#hubNav`에 「유관기관 · 전문지 ↓」 칩 — 하단 `#footOrgs`로 부드럽게 이동(고정 헤더 높이 보정). `#footOrgs` 고대비(WCAG AA 이상)·버튼 톤 분리·모바일 전문지 4개 2×2 균일 정렬. `news.css?v=20261230b` · `news.js?v=20261230b` · `daily-corners.js?v=20261230b` · `mantoman-v189`.

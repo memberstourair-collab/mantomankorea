@@ -685,6 +685,18 @@
   };
   Object.keys(T_HUB2).forEach(function (k) { T[k] = T_HUB2[k]; });
 
+  /* =========================================================================
+     2026-12-30 — 매일 고정 코너(오늘의 명언 한마디 · 오늘의 여행 회화 한마디) +
+     hubNav 「유관기관 · 전문지」 바로가기 칩 (KO/EN/JA/ZH — EN 화면 한글 누수 0)
+     ========================================================================= */
+  var T_DAILY = {
+    hubTabOrgs: { ko: '유관기관 · 전문지', en: 'Related orgs · press', ja: '関連機関・専門紙', zh: '相关机构·专业媒体' },
+    hubTabOrgsAria: { ko: '하단 유관기관 · 여행 전문지 바로가기', en: 'Jump to related organizations and travel press at the bottom', ja: '下部の関連機関・旅行専門紙へ移動', zh: '跳转到页面底部的相关机构与旅游专业媒体' },
+    dcAria: { ko: '매일 고정 코너', en: 'Daily corners', ja: '毎日の定番コーナー', zh: '每日固定栏目' },
+    dcPron: { ko: '발음', en: 'Say', ja: '発音', zh: '发音' }
+  };
+  Object.keys(T_DAILY).forEach(function (k) { T[k] = T_DAILY[k]; });
+
   var INFO = {
     youth: {
       title: { ko: '청소년보호정책', en: 'Youth protection policy', ja: '青少年保護方針', zh: '青少年保护政策' },
@@ -806,6 +818,19 @@
     try { localStorage.setItem(STORE_KEY, JSON.stringify(state.saved)); } catch (e) { /* quota / private mode */ }
   }
   function loadLang() {
+    /* 2026-12-30 — ?lang=en|ja|zh (hreflang 대응): 쿼리의 언어를 우선 적용하고 저장한다 */
+    try {
+      var lm = /[?&]lang=([^&#]+)/.exec(location.search || '');
+      if (lm) {
+        var lv = decodeURIComponent(lm[1]).toLowerCase().replace(/_/g, '-');
+        var lq = null;
+        if (lv === 'ko' || lv.indexOf('ko-') === 0 || lv === 'kr') lq = 'ko';
+        else if (lv.indexOf('en') === 0) lq = 'en';
+        else if (lv.indexOf('ja') === 0 || lv === 'jp') lq = 'ja';
+        else if (lv.indexOf('zh') === 0 || lv === 'cn') lq = 'zh';
+        if (lq) { try { localStorage.setItem(LANG_KEY, lq); } catch (e0) { /* ignore */ } return lq; }
+      }
+    } catch (e1) { /* ignore */ }
     var l = null;
     try { l = localStorage.getItem(LANG_KEY); } catch (e) { /* ignore */ }
     if (!l) {
@@ -848,6 +873,7 @@
     $$('#headBack,#artBack').forEach(function (b) { b.setAttribute('aria-label', t('backAria')); });
     $$('[data-i18n-aria]').forEach(function (el) { el.setAttribute('aria-label', t(el.getAttribute('data-i18n-aria'))); });
     reorderOrgs(lang);
+    renderCorners();
     var mastName = $('#mastName'); if (mastName) mastName.textContent = BRAND[lang].name;
     var mastLogo = $('#mastLogo'); if (mastLogo) mastLogo.alt = BRAND[lang].alt;
     var footBrand = $('#footBrand'); if (footBrand) footBrand.textContent = BRAND[lang].name;
@@ -975,6 +1001,8 @@
 
   function renderLead() {
     var lead = $('#lead');
+    var dc = $('#dailyCorners');
+    if (dc) dc.hidden = !!state.hub || !window.HLT_CORNERS;
     if (state.hub) { lead.hidden = true; lead.innerHTML = ''; return; }
     var list = allArticles();
     var hero = null, tops = [];
@@ -1097,7 +1125,77 @@
     nav.innerHTML = items.map(function (it) {
       var on = (state.hub || '') === it.id;
       return '<button type="button" data-hub="' + it.id + '" aria-pressed="' + (on ? 'true' : 'false') + '">' + esc(t(it.k)) + '</button>';
+    }).join('') +
+      /* 2026-12-30 — 노출 위치 상향: 첫 화면에서 하단 「유관기관 · 여행 전문지」(#footOrgs)로 바로 이동 */
+      '<button type="button" class="hubnav-orgs" data-orgs-jump="1" aria-label="' + esc(t('hubTabOrgsAria')) + '">' + esc(t('hubTabOrgs')) + ' <span aria-hidden="true">↓</span></button>';
+  }
+
+  /* =========================================================================
+     2026-12-30 — 매일 고정 코너 2종 (오늘의 명언 한마디 · 오늘의 여행 회화 한마디)
+     데이터: assets/daily-corners.js (window.HLT_CORNERS) — 매일 이 데이터만 교체
+     · 데스크톱: 2열 카드(펼침) · 모바일(≤720px): 슬림 아코디언 2장(접힘)
+     ========================================================================= */
+  function renderCorners() {
+    var host = $('#dailyCorners');
+    if (!host) return;
+    var C = window.HLT_CORNERS;
+    if (!C) { host.hidden = true; host.innerHTML = ''; return; }
+    var lang = state.lang;
+    function L(o) { return o ? (o[lang] || o.ko || o.en || '') : ''; }
+    var dateTxt = C.date || '';
+    try {
+      var dd = C.date ? new Date(C.date + 'T00:00:00') : new Date();
+      dateTxt = new Intl.DateTimeFormat(LOCALE[lang], { year: 'numeric', month: 'long', day: 'numeric', weekday: 'short' }).format(dd);
+    } catch (e) { /* date string as-is */ }
+    var q = C.quote || {};
+    var p = C.phrase || {};
+    var lines = (p.lines || []).slice().sort(function (a, b) {
+      return (a.code === lang ? 0 : 1) - (b.code === lang ? 0 : 1);
+    });
+    var lineHTML = lines.map(function (ln) {
+      var isSelf = ln.code === lang;
+      var pron = ln.pron && ln.pron[lang] ? ln.pron[lang] : '';
+      var tx = ln.text || '';
+      var txLang = ln.code || '';
+      /* EN/JA/ZH 화면: 한국어 예문은 한글 대신 현지 표기의 발음으로 (한글 누수 0) */
+      if (ln.code === 'ko' && lang !== 'ko' && pron) { tx = pron; pron = ''; txLang = lang; }
+      return '<li class="dc-line' + (isSelf ? ' dc-line--self' : '') + '">' +
+        '<span class="dc-lang" aria-hidden="true">' + esc(String(ln.code || '').toUpperCase()) + '</span>' +
+        '<span class="dc-line-tx"><span class="dc-tx" lang="' + esc(txLang) + '">' + esc(tx) + '</span>' +
+        (pron && !isSelf ? '<small class="dc-pron">' + esc(t('dcPron')) + ' ' + esc(pron) + '</small>' : '') +
+        '</span></li>';
     }).join('');
+    var selfLine = null;
+    for (var i = 0; i < (p.lines || []).length; i++) if (p.lines[i].code === lang) { selfLine = p.lines[i]; break; }
+    if (!selfLine) selfLine = (p.lines || [])[0] || {};
+    host.innerHTML =
+      '<div class="daily-hd">' +
+        '<h2 class="daily-title">' + esc(L(C.title)) + '</h2>' +
+        '<span class="daily-date">' + esc(dateTxt) + '</span>' +
+      '</div>' +
+      '<div class="daily-grid">' +
+        '<details class="dc-card dc-card--quote">' +
+          '<summary class="dc-sum">' +
+            '<span class="dc-kick"><span class="dc-ic" aria-hidden="true">❝</span>' + esc(L(q.label)) + '</span>' +
+            '<span class="dc-head">' + esc(L(q.head)) + '</span>' +
+            '<span class="dc-sub">' + esc(L(q.sub)) + '</span>' +
+            '<span class="dc-ar" aria-hidden="true"></span>' +
+          '</summary>' +
+          '<div class="dc-body"><p class="dc-quote-body">' + esc(L(q.body)) + '</p></div>' +
+        '</details>' +
+        '<details class="dc-card dc-card--phrase">' +
+          '<summary class="dc-sum">' +
+            '<span class="dc-kick"><span class="dc-ic" aria-hidden="true">🗣</span>' + esc(L(p.label)) + ' <span class="dc-topic">' + esc(L(p.topic)) + '</span></span>' +
+            '<span class="dc-head" lang="' + esc(selfLine.code || lang) + '">' + esc(selfLine.text || '') + '</span>' +
+            '<span class="dc-ar" aria-hidden="true"></span>' +
+          '</summary>' +
+          '<div class="dc-body"><ul class="dc-lines">' + lineHTML + '</ul></div>' +
+        '</details>' +
+      '</div>';
+    host.setAttribute('aria-label', t('dcAria'));
+    host.hidden = !!state.hub;
+    var wide = !!(window.matchMedia && window.matchMedia('(min-width:721px)').matches);
+    $$('.dc-card', host).forEach(function (el) { el.open = wide; });
   }
 
   function hubChips(labelKey, group, items, cur) {
@@ -1966,6 +2064,37 @@
         return;
       }
       /* 2026-12-27 — 허브 탭·칩·상담 버튼 */
+      /* 2026-12-30 — hubNav 「유관기관 · 전문지」 칩 → 하단 #footOrgs 로 부드럽게 이동
+         (스크롤 후 컴팩트 헤더로 줄어든 높이를 다시 재어 정확히 맞춘다) */
+      var orgJump = e.target.closest('[data-orgs-jump]');
+      if (orgJump) {
+        var fo = $('#footOrgs');
+        if (fo) {
+          var jumpGo = function (behavior) {
+            var hdr = $('#siteHead');
+            var hh = hdr ? hdr.getBoundingClientRect().height : 0;
+            var foTop = fo.getBoundingClientRect().top + (window.scrollY || window.pageYOffset || 0) - (hh + 12);
+            window.scrollTo({ top: Math.max(0, foTop), behavior: behavior });
+          };
+          jumpGo('smooth');
+          var jTries = 0, jLast = -1;
+          var jTimer = setInterval(function () {
+            jTries++;
+            var y = Math.round(window.scrollY || 0);
+            if ((y === jLast && jTries > 3) || jTries > 24) {
+              clearInterval(jTimer);
+              jumpGo('auto');
+              return;
+            }
+            jLast = y;
+          }, 80);
+          fo.classList.remove('is-jump');
+          void fo.offsetWidth;
+          fo.classList.add('is-jump');
+          setTimeout(function () { fo.classList.remove('is-jump'); }, 2000);
+        }
+        return;
+      }
       var hubBtn = e.target.closest('[data-hub]');
       if (hubBtn) {
         setHub(hubBtn.getAttribute('data-hub') || null);

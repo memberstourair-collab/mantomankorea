@@ -22,10 +22,53 @@
 <meta name="twitter:description" content="SKY · ♥ · LAND — 하늘과 땅을 잇는 사람 중심의 트래블 타임즈. 푸른 하늘(Sky)과 골드 땅(Land)을 잇는 시선으로 전하는 글로벌 여행 뉴스.">
 <meta name="twitter:image" content="https://mantomankorea.com/news/assets/sl-og-1200x630.png?v=20261227a">
 <link rel="canonical" href="https://mantomankorea.com/news/">
+<!-- 2026-12-30 — RSS 피드 · 다국어 hreflang (같은 URL + ?lang= 쿼리로 실제 언어 전환됨) -->
+<link rel="alternate" type="application/rss+xml" title="SL 휴먼타임즈 · SL Human Times RSS" href="https://mantomankorea.com/news/rss.xml">
+<link rel="alternate" hreflang="ko" href="https://mantomankorea.com/news/">
+<link rel="alternate" hreflang="en" href="https://mantomankorea.com/news/?lang=en">
+<link rel="alternate" hreflang="ja" href="https://mantomankorea.com/news/?lang=ja">
+<link rel="alternate" hreflang="zh-Hans" href="https://mantomankorea.com/news/?lang=zh">
+<link rel="alternate" hreflang="x-default" href="https://mantomankorea.com/news/">
 <link rel="icon" type="image/png" sizes="64x64" href="assets/sl-favicon-64.png">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/sl-apple-touch-180.png">
-<link rel="stylesheet" href="assets/news.css?v=20261229b">
+<link rel="stylesheet" href="assets/news.css?v=20261230b">
 <link rel="preload" href="assets/fonts/hlt-serif-ko.woff2" as="font" type="font/woff2" crossorigin>
+<!-- 2026-12-30 — SL 휴먼타임즈 구조화 데이터: NewsMediaOrganization · WebSite (발행처·연락처만 기재 — 등록증 실물 수령 전이라 임시·예시 번호와 등록일은 넣지 않음) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "NewsMediaOrganization",
+      "@id": "https://mantomankorea.com/news/#organization",
+      "name": "SL 휴먼타임즈",
+      "alternateName": ["SL Human Times", "SL ヒューマンタイムズ", "SL 人类时报"],
+      "url": "https://mantomankorea.com/news/",
+      "logo": { "@type": "ImageObject", "url": "https://mantomankorea.com/news/assets/sl-logo-horizontal.png", "width": 955, "height": 251 },
+      "image": "https://mantomankorea.com/news/assets/sl-og-1200x630.png",
+      "description": "하늘과 땅을 잇는 사람 중심의 트래블 타임즈 — 한국 로컬, 글로벌 로컬, 축제·미식, 관광 산업, 현장 포토·영상. 멤버스투어(MEMBERS Tour)가 발행·운영하는 글로벌 여행 신문.",
+      "telephone": "+82-70-7547-5947",
+      "email": "memberstour@kakao.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "세종대로21길 49, 오양수산빌딩 별관 317호",
+        "addressLocality": "중구",
+        "addressRegion": "서울특별시",
+        "addressCountry": "KR"
+      },
+      "parentOrganization": { "@type": "Organization", "name": "멤버스투어 (MEMBERS Tour)", "url": "https://mantomankorea.com/" }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://mantomankorea.com/news/#website",
+      "name": "SL 휴먼타임즈 · SL Human Times",
+      "url": "https://mantomankorea.com/news/",
+      "inLanguage": ["ko", "en", "ja", "zh-Hans"],
+      "publisher": { "@id": "https://mantomankorea.com/news/#organization" }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <a class="skip" href="#stream" data-i18n="skip">본문으로 바로 가기</a>
@@ -110,6 +153,9 @@
       <span class="partner-go"><span data-i18n="partnerHunetGo">구경하기</span> <span aria-hidden="true">↗</span></span>
     </a>
   </div>
+
+  <!-- 2026-12-30 — 매일 고정 코너 2종 (오늘의 명언 한마디 · 오늘의 여행 회화 한마디) — news.js renderCorners() 가 window.HLT_CORNERS(assets/daily-corners.js) 로그림 -->
+  <section class="daily" id="dailyCorners" aria-label="매일 고정 코너" hidden></section>
 
   <!-- 2026-12-27 — 1차 3대 허브(관광청·대사관 / 입출국·경보 / 행사 캘린더): 허브 탭이 켜지면 이 패널만 보이고 주요 기사·기사 목록은 숨는다 -->
   <section class="hub" id="hubPanel" hidden aria-live="polite"></section>
@@ -199,7 +245,7 @@
       <div><dt data-i18n="legalEditor">대표 · 편집</dt><dd data-i18n="legalEditorV">이승우</dd></div>
       <div><dt data-i18n="legalOffice">발행소</dt><dd data-i18n="legalOfficeV">서울특별시 중구 세종대로21길 49, 오양수산빌딩 별관 317호</dd></div>
       <div><dt data-i18n="legalContact">문의 · 제보</dt><dd data-i18n="legalContactV">070-7547-5947 · memberstour@kakao.com — 상단 ‘기사 송고(편집국)’에서도 보내실 수 있습니다</dd></div>
-      <!-- 2026-12-29 — 인터넷신문 등록 완료(2027-01-18 예정) 후: 아래 「등록 진행 중」을 실제 등록번호·등록일·발행인·편집인·청소년보호책임자 실값으로 교체합니다. 가짜 등록번호·날짜는 넣지 않습니다. -->
+      <!-- 2026-12-29 — 인터넷신문 등록증 실물 수령 후: 아래 「등록 진행 중」을 실제 등록번호·등록일·발행인·편집인·청소년보호책임자 실값으로 교체합니다. 가짜 등록번호·날짜는 넣지 않습니다. -->
       <div><dt data-i18n="legalReg">인터넷신문 등록</dt><dd id="legalRegV" data-i18n="legalRegV">등록 진행 중</dd></div>
       <div><dt data-i18n="legalLayout">기사 배열 방침</dt><dd data-i18n="legalLayoutV">주요 기사 상단 우선 · 최신 기사 최신순 배열</dd></div>
     </dl>
@@ -392,7 +438,8 @@
 </div>
 
 <script src="assets/articles.js?v=20261230a"></script>
+<script src="assets/daily-corners.js?v=20261230b"></script>
 <script src="assets/hubs-data.js?v=20261227c"></script>
-<script src="assets/news.js?v=20261230a"></script>
+<script src="assets/news.js?v=20261230b"></script>
 </body>
 </html>

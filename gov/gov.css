@@ -239,3 +239,13 @@ img,svg{display:block;max-width:100%}
 .gov-hint>span[aria-hidden="true"]{flex:0 0 auto;line-height:1.45}
 #govRegionField select{border-color:var(--gold);background-color:#FFFDF6}
 #govRegionField{min-width:0}
+
+/* ================= ⚡ 30초 간편 견적 바로가기 (v199 · 2026-12-31) ================= */
+.gov-quick{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:0 0 14px;padding:13px 16px;background:linear-gradient(135deg,#EAF8F5 0%,#FBF6E3 100%);border:1px solid var(--teal-line);border-radius:16px}
+.gov-quick-tx{min-width:0;flex:1 1 260px}
+.gov-quick-tx b{display:block;font-size:14px;font-weight:800;color:var(--teal-d);letter-spacing:-.02em;word-break:keep-all}
+.gov-quick-tx small{display:block;margin-top:3px;font-size:11.8px;font-weight:600;color:var(--ink2);line-height:1.5;word-break:keep-all;overflow-wrap:anywhere}
+.gov-quick-btn{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 18px;border:0;border-radius:12px;background:linear-gradient(135deg,#14857E 0%,#0F6B66 62%,#0C5C58 100%);color:#fff;font-size:13.2px;font-weight:800;letter-spacing:-.02em;box-shadow:0 12px 22px -15px rgba(15,107,102,.95);transition:transform .1s, filter .14s}
+.gov-quick-btn:hover{filter:brightness(1.05)}
+.gov-quick-btn:active{transform:scale(.985)}
+@media(max-width:520px){.gov-quick-btn{width:100%}}

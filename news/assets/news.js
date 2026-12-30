@@ -1638,6 +1638,23 @@
     openSheet('inquiry');
   }
   function openInquiryFor(kind, id) {
+    /* ⚡ 2026-12-31 v199 — 행사 캘린더 카드 「이 행사 단체·출장 견적 문의」 → 통합 30초 모듈형 견적
+       (행사명 · 장소 · 날짜 프리필 · MICE 행사는 기업·출장 채널). 폴백은 기존 허브 문의 시트. */
+    if (kind === 'event' && window.openUnifiedQuote) {
+      var ev = byId(HUBS.calendar, id);
+      if (ev) {
+        var flds = ev.fields || [];
+        var isCorp = flds.indexOf('mice') >= 0;
+        var start = ev.start || '';
+        try { if (start && start < new Date().toISOString().slice(0, 10)) start = ''; } catch (e0) { start = ''; }
+        window.openUnifiedQuote({
+          channel: isCorp ? 'corp' : 'group', source: 'news', lang: state.lang,
+          event_title: loc(ev.title),
+          preset: { dest: loc(ev.place), date: start, memo: loc(ev.title) + ' (' + loc(ev.period) + ')' }
+        });
+        return;
+      }
+    }
     var ctx = inquiryContext(kind, id);
     if (ctx) showInquirySheet(ctx);
   }

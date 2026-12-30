@@ -1700,10 +1700,22 @@
         travelShow('flight');
       }
       else if (a === 'interp') { e.preventDefault(); interpSheet(); }
-      else if (a === 'quote') { e.preventDefault(); quoteSheet(); }
+      else if (a === 'quote') {
+        e.preventDefault();
+        /* ⚡ 2026-12-31 v199 — 「📋 출장 견적 요청」 → 통합 30초 모듈형 견적(기업·출장 채널 · /corp/) */
+        if (window.openUnifiedQuote) {
+          window.openUnifiedQuote({ channel: 'corp', source: 'corp', corpCode: CORP.cfg.corp_code, preset: { company: tl(CORP.cfg.company_name) } });
+        } else quoteSheet();
+      }
       else if (a === 'products') { e.preventDefault(); productsSheet(); }
       else if (a === 'golf') { e.preventDefault(); golfSheet(); }
-      else if (a === 'mice') { e.preventDefault(); miceSheet(); }
+      else if (a === 'mice') {
+        e.preventDefault();
+        /* ⚡ 2026-12-31 v199 — 「MICE 30초 RFP」 → 통합 30초 모듈형 견적(기업·출장 채널 · 행사명 MICE 프리필) */
+        if (window.openUnifiedQuote) {
+          window.openUnifiedQuote({ channel: 'corp', source: 'corp', corpCode: CORP.cfg.corp_code, event_title: 'MICE · 기업행사', preset: { company: tl(CORP.cfg.company_name), memo: tl('MICE · 기업행사 맞춤 견적(RFP) 문의') } });
+        } else miceSheet();
+      }
       else if (a === 'quote-visa') {
         e.preventDefault();
         var vt = b.getAttribute('data-visa') || 'K-ETA';

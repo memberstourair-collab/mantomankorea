@@ -1639,6 +1639,15 @@
     paint();
   }
   function openQuote(opt) {
+    /* ⚡ 2026-12-31 v199 — Korea/World Pass 「단체 견적」 타일 → 통합 30초 모듈형 견적(일반·특수단체 채널 · source:'pass')
+       · 옛 단체·워크숍 견적 시트(openQuote)는 폴백으로 남깁니다. */
+    if (window.openUnifiedQuote) {
+      var pre = {};
+      if (opt && opt.pax) pre.pax = opt.pax;
+      if (S.open) { try { close(); } catch (e0) { } }
+      window.openUnifiedQuote({ channel: 'group', source: 'pass', preset: pre });
+      return;
+    }
     ensureShell();
     S.lang = siteLang();
     S.open = 'qt';

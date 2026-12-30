@@ -1625,6 +1625,7 @@ html[dir="rtl"] .wfx-c-wx, html[dir="rtl"] .wfx-c-fx { text-align: right; }
 <link rel="stylesheet" href="pass.css?v=20261217b">
 <link rel="stylesheet" href="pp-tools.css?v=20261230a">
 <link rel="stylesheet" href="checklist.css?v=20261230a">
+<link rel="stylesheet" href="unified-quote.css?v=20261231b">
 <style id="wrap-cjk-2026-12-16">
 /* 2026-12-16 — 일본어·중국어는 띄어쓰기가 없어 word-break:keep-all 이면 한 줄이 끊기지 않습니다.
    그 긴 줄이 카드 폭을 밀어내 문서 폭이 510px 까지 벌어지던 문제(맨투맨 ?lang=ja)를 막습니다. */
@@ -4258,7 +4259,12 @@ html[dir="rtl"] .pay-opt,html[dir="rtl"] .ag-ck{text-align:right}
     function tchrGo(target) {
       if (!target) return;
       if (target === 'group-workshop') {
-        /* 교직원 연수 · 워크숍 → 단체·맞춤 문의(행사 유형 「워크숍·기업 연수」 · 요청 유형 「인센티브·단체」 프리셋) */
+        /* ⚡ 2026-12-31 v199 — 교직원 연수·워크숍 → 통합 30초 견적(교직원·학단 채널 · 행사명 프리필) */
+        if (window.openUnifiedQuote) {
+          try { window.openUnifiedQuote({ channel: 'teacher', source: 'teacher', event_title: '교직원 연수 · 워크숍', preset: { memo: '교직원 연수 · 워크숍' } }); } catch (eUq0) { }
+          return;
+        }
+        /* (폴백) 교직원 연수 · 워크숍 → 단체·맞춤 문의(행사 유형 「워크숍·기업 연수」 · 요청 유형 「인센티브·단체」 프리셋) */
         try { openGroupInquiry({ label: '교직원 연수 · 워크숍' }); } catch (e10) { }
         setTimeout(function () {
           try { var ty = document.getElementById('gaiType'); if (ty) ty.value = 'workshop'; } catch (eA) { }
@@ -4826,7 +4832,7 @@ html.mm-sheet-open #mbkFab,html.mm-sheet-open .genie-fab,html.mm-sheet-open .pt-
 <script src="mm-pass-data.js?v=20261216a"></script>
 <script src="pass.js?v=20261223a"></script>
 <script src="pp-tools-data.js?v=20261230a"></script>
-<script src="pp-tools.js?v=20261230a"></script>
+<script src="pp-tools.js?v=20261230b"></script>
 <style id="mm-detail-20261215">
 /* ---- 상품 상세 4탭 (하나투어·모두투어형) — 상세일정 · 호텔 · 식사 · 포함 ---- */
 .mdt{margin:16px 0 6px}
@@ -9657,6 +9663,17 @@ function gaiApplyHmMeta(hm) {
   }
 }
 function openGroupInquiry(preset) {
+  /* ⚡ 2026-12-31 v199 — 통합 30초 모듈형 견적 시트(unified-quote.js)로 위임.
+     기존 호출부(상품·골프·허니문·성지순례·학단·지역 프리셋)는 그대로 두고,
+     인자 프리셋(채널·목적지·행사명·메모·인원·일정)을 통합 견적 폼에 매핑합니다. */
+  if (window.openUnifiedQuote) {
+    var pre = (preset && typeof preset === 'object') ? preset : {};
+    var ch = (String(pre.etype || '').toLowerCase() === 'school' || pre.school) ? 'teacher' : 'group';
+    var uqOpts = { channel: ch, source: pre.source || 'inquiry', preset: pre };
+    if (pre.event_title || pre.eventTitle) uqOpts.event_title = pre.event_title || pre.eventTitle;
+    window.openUnifiedQuote(uqOpts);
+    return;
+  }
   /* 2026-12-20 — 시트가 이미 단체·맞춤 문의로 열려 있으면 다시 그리지 않는다.
      같은 탭이 두 번 들어오거나 다른 경로가 다시 불러도 쓰던 입력값·스크롤을 지우지 않습니다. */
   var curForm = document.getElementById('inqForm');
@@ -13742,6 +13759,19 @@ function mmReveal(hash) {
   return el;
 }
 window.MM_REVEAL = mmReveal;
+/* 🎖️ 2026-12-31 v199 — 푸터 앵커(#bohun · #about)가 열리지 않던 버그 수정.
+   앵커 클릭 → popstate(null) → justRestored() 가 hashchange(MM_REVEAL)를 건너뛰어
+   숨은 섹션(.mm-extra)이 display:none 그대로 남았습니다. #teacher 와 같은 방식으로
+   preventDefault → MM_REVEAL 직접 호출 → 해시만 replaceState → 스크롤. */
+document.addEventListener('click', function (e) {
+  var a = e.target && e.target.closest ? e.target.closest('a[href="#bohun"], a[href="#about"]') : null;
+  if (!a || a.hasAttribute('data-mmmn-go')) return;
+  e.preventDefault();
+  var hash = a.getAttribute('href');
+  var el = (window.MM_REVEAL && window.MM_REVEAL(hash)) || document.querySelector(hash);
+  try { history.replaceState(null, '', hash); } catch (err) { }
+  if (el) setTimeout(function () { try { el.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (err2) { el.scrollIntoView(); } }, 30);
+});
 window.addEventListener('hashchange', function () {
   if (window.MM_NAV && MM_NAV.justRestored && MM_NAV.justRestored()) return;   /* 🔙 popstate 복원으로 인한 해시 변화는 건너뛴다 */
   var el = mmReveal(location.hash);
@@ -13866,7 +13896,12 @@ document.addEventListener('click', function (e) {
   }
   else if (act === 'partner-inquiry') { openInquiry('partner'); }
   else if (act === 'bohun-inquiry') { e.preventDefault(); openInquiry('bohun'); }
-  else if (act === 'teacher-inquiry') { e.preventDefault(); openInquiry('teacher'); }
+  else if (act === 'teacher-inquiry') {
+    e.preventDefault();
+    /* ⚡ 2026-12-31 v199 — 교직원 맞춤 상담 → 통합 30초 견적(교직원·학단 채널) */
+    if (window.openUnifiedQuote) window.openUnifiedQuote({ channel: 'teacher', source: 'teacher' });
+    else openInquiry('teacher');
+  }
   else if (act === 'pickup-inquiry') { e.preventDefault(); openInquiry('pickup'); }
   else if (act === 'insurance-inquiry') { e.preventDefault(); openInquiry('insurance'); }
   else if (act === 'insurance-hub') { e.preventDefault(); try { closeSheet(); } catch (e0) { } insOpen(); }
@@ -13899,7 +13934,12 @@ document.addEventListener('click', function (e) {
   else if (act === 'ai-tr-in') { e.preventDefault(); if (window.PPTOOLS && PPTOOLS.translator) PPTOOLS.translator({ mode: 'in' }); }
   else if (act === 'ai-tr-out') { e.preventDefault(); if (window.PPTOOLS && PPTOOLS.translator) PPTOOLS.translator({ mode: 'out' }); }
   /* 실속 3대 기능 — 단체·워크숍 견적 · 택스리펀드 계산기 · 24시간 긴급 SOS */
-  else if (act === 'group-quote') { e.preventDefault(); if (window.PPTOOLS && PPTOOLS.quote) PPTOOLS.quote({ mode: state.scope === 'out' ? 'out' : 'in', pax: 20 }); }
+  else if (act === 'group-quote') {
+    e.preventDefault();
+    /* ⚡ 2026-12-31 v199 — 하단 탭 「단체견적」 → 통합 30초 견적(일반·특수단체 채널). 폴백은 기존 Pass 견적 시트 */
+    if (window.openUnifiedQuote) window.openUnifiedQuote({ channel: 'group', source: 'tab' });
+    else if (window.PPTOOLS && PPTOOLS.quote) PPTOOLS.quote({ mode: state.scope === 'out' ? 'out' : 'in', pax: 20 });
+  }
   else if (act === 'tax-calc') { e.preventDefault(); if (window.PPTOOLS && PPTOOLS.tax) PPTOOLS.tax(); }
   else if (act === 'sos-in') { e.preventDefault(); if (window.PPTOOLS && PPTOOLS.sos) PPTOOLS.sos({ mode: 'in' }); }
   else if (act === 'sos-out') { e.preventDefault(); if (window.PPTOOLS && PPTOOLS.sos) PPTOOLS.sos({ mode: 'out' }); }
@@ -15207,7 +15247,7 @@ faInit();
 </script>
 <!-- 🏢 화이트라벨 (2026-12-18) — /amen/ 등 여행사 주소·?agency=AGT-XXX 로 들어오면 로고·회사명·연락처 브랜딩 + 판매사 코드 자동 태깅 -->
 <script src="mm-whitelabel.js?v=20261228a" defer></script>
-<script src="mm-corp.js?v=20261229a" defer></script>
+<script src="mm-corp.js?v=20261229b" defer></script>
 <!-- 🧺 「내 예약」 통합 장바구니 · 지니 AI 추천 카드 (2026-12-16) -->
 <script>window.MTA_BOOK_SITE = 'mm';</script>
 <!-- 👤 회원가입·소셜 로그인 · ⭐ 상품 후기/별점 · 🤝 판매사 코드 추적 (2026-12-16) -->
@@ -15579,6 +15619,8 @@ html[dir="rtl"] .mm-back-btn .arr{transform:scaleX(-1)}
 html[dir="rtl"] .hl-m-back{left:auto;right:10px}
 @media(max-width:420px){.mm-back-btn{padding:0 13px;font-size:13px}.mm-sheet-nav .mm-back-btn{padding:0 14px}}
 </style>
+<!-- ⚡ 통합 30초 모듈형 견적 시트 (unified-quote.js · 2026-12-31 v199) — 4채널 탭 × 6모듈 칩 × 공통 4칸 -->
+<script src="unified-quote.js?v=20261231b" defer></script>
 <!-- ✅ 여행 서류 체크리스트 자동 생성기 (#checklist · 2026-12-30) — checklist.css / checklist.js (두 사이트 바이트 동일) -->
 <script src="checklist.js?v=20261230a" defer></script>
 </body>

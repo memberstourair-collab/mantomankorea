@@ -1,0 +1,465 @@
+/*
+  MAN TO MAN Korea / MEMBERS Tour — proprietary file: unified-quote.css
+  © 2026 MAN TO MAN Korea · MEMBERS Tour. All rights reserved.
+  https://mantomankorea.com/rights.html
+
+  ⚡ 통합 30초 모듈형 견적 시트 (v20261231a · mantoman-v199) — 2026-12-31
+  · unified-quote.js 와 한 쌍 · 클래스 접두사 uq-
+  · 딥 틸(#0F6B66) · 시그니처 틸(#0E8A84) · 골드(#C9A84C) · 민트 화이트(#F6FAF9/#FFFFFF)
+  · 라운드 카드 16px · 세그먼트 탭 · 큰 터치 버튼 44~46px · 모바일 390px 우선
+  ========================================================================== */
+
+html.uq-lock, html.uq-lock body { overflow: hidden !important; }
+
+.uq-overlay{
+  --uq-bg:#F3FAF8;
+  --uq-card:#FFFFFF;
+  --uq-line:#DCEFEA;
+  --uq-line-2:#E9F5F2;
+  --uq-ink:#0D2E2C;
+  --uq-ink2:#355552;
+  --uq-mut:#62807D;
+  --uq-teal:#0F6B66;
+  --uq-teal-2:#12A79E;
+  --uq-teal-3:#12B7B0;
+  --uq-teal-soft:#E8F7F4;
+  --uq-teal-line:#C6ECE6;
+  --uq-gold:#C9A84C;
+  --uq-gold-d:#8A6A1F;
+  --uq-gold-soft:#FBF3DD;
+  --uq-gold-line:#EAD9A8;
+  --uq-r:16px;
+  position:fixed; inset:0; z-index:2147483100; display:none; flex-direction:column;
+  background:var(--uq-bg); color:var(--uq-ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Malgun Gothic","Noto Sans KR","Helvetica Neue",Arial,sans-serif;
+  font-size:14px; line-height:1.5; -webkit-font-smoothing:antialiased;
+  direction:ltr; text-align:left; word-break:keep-all;
+  overflow:hidden;
+}
+.uq-overlay.on{display:flex}
+.uq-overlay *,.uq-overlay *::before,.uq-overlay *::after{box-sizing:border-box}
+.uq-overlay :where(button){font:inherit;color:inherit;background:none;border:0;cursor:pointer;-webkit-tap-highlight-color:transparent;padding:0;margin:0;text-align:inherit}
+.uq-overlay [hidden]{display:none !important}
+.uq-overlay[data-uq-lang="ja"],.uq-overlay[data-uq-lang="zh"]{word-break:normal;overflow-wrap:anywhere}
+.uq-sr{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* ---------- 상단 미니멀 헤더 ---------- */
+.uq-top{
+  flex:0 0 auto; display:flex; align-items:center; justify-content:space-between; gap:10px;
+  min-height:54px; padding:8px 14px; padding-top:calc(8px + env(safe-area-inset-top,0px));
+  background:rgba(255,255,255,.92); border-bottom:1px solid var(--uq-line);
+  -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px);
+}
+.uq-top-l{display:flex; align-items:center; gap:7px; min-width:0}
+.uq-top-star{color:var(--uq-gold); font-size:15px; line-height:1}
+.uq-top-l b{font-size:13.5px; font-weight:800; letter-spacing:-.02em; color:var(--uq-ink); white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.uq-top-l small{font-size:9px; font-weight:800; letter-spacing:.14em; color:var(--uq-gold-d); background:var(--uq-gold-soft); border:1px solid var(--uq-gold-line); border-radius:999px; padding:2px 7px; white-space:nowrap}
+.uq-close{
+  flex:0 0 auto; width:40px; height:40px; border-radius:50%; display:grid; place-items:center;
+  background:#fff; border:1px solid var(--uq-line) !important; color:var(--uq-ink2); font-size:15px; font-weight:700;
+  box-shadow:0 2px 6px rgba(10,90,88,.06); transition:border-color .15s, background .15s;
+}
+.uq-close:hover{border-color:var(--uq-teal-3) !important; background:var(--uq-teal-soft)}
+.uq-overlay button:focus{outline:none}
+.uq-overlay button:focus-visible{outline:2px solid var(--uq-teal); outline-offset:2px}
+
+/* ---------- 스크롤 본문 ---------- */
+.uq-scroll{
+  flex:1 1 auto; overflow-y:auto; -webkit-overflow-scrolling:touch; overscroll-behavior:contain;
+  background:
+    radial-gradient(820px 340px at 88% -140px, rgba(201,168,76,.15), transparent 62%),
+    radial-gradient(720px 360px at 4% -180px, rgba(18,183,176,.13), transparent 62%),
+    var(--uq-bg);
+}
+.uq-wrap{max-width:760px; margin:0 auto; padding:18px 14px calc(40px + env(safe-area-inset-bottom,0px))}
+
+/* ---------- 히어로 ---------- */
+.uq-hero{padding:4px 4px 2px}
+.uq-kicker{display:inline-flex; align-items:center; gap:5px; font-size:10.5px; font-weight:900; letter-spacing:.14em; color:var(--uq-gold-d)}
+.uq-hero h1{margin:8px 0 0; font-size:clamp(25px, 6.4vw, 36px); line-height:1.2; font-weight:800; letter-spacing:-.04em; color:#123331}
+.uq-hero p{margin:9px 0 0; font-size:13px; line-height:1.6; color:var(--uq-mut); max-width:52ch; font-weight:500}
+
+/* ---------- 4개 채널 세그먼트 탭 ---------- */
+.uq-tabs{
+  display:grid; grid-template-columns:1fr 1fr; gap:5px; margin:16px 0 12px; padding:4px;
+  background:#E6F3F0; border:1px solid var(--uq-teal-line); border-radius:16px;
+}
+.uq-tab{
+  display:inline-flex; align-items:center; justify-content:center; gap:6px;
+  min-height:46px; padding:6px 8px; border-radius:12px;
+  font-size:12.9px; font-weight:800; letter-spacing:-.02em; color:#4E7370; line-height:1.2;
+  word-break:keep-all; transition:background .16s, color .16s, box-shadow .16s;
+}
+.uq-tab-e{font-size:15px; line-height:1}
+.uq-tab:hover{color:var(--uq-teal)}
+.uq-tab.on{
+  background:#fff; color:var(--uq-teal);
+  box-shadow:0 1px 2px rgba(10,90,88,.10), 0 8px 16px -12px rgba(10,90,88,.55), inset 0 0 0 1px rgba(15,107,102,.22);
+}
+.uq-tab.on::after{content:""; width:6px; height:6px; border-radius:50%; background:var(--uq-gold); flex:0 0 6px}
+@media (min-width:640px){
+  .uq-tabs{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+
+/* 행사 프리필 안내 바 (뉴스 행사 카드 등) */
+.uq-eventbar{
+  display:flex; align-items:center; gap:7px; margin:0 0 12px; padding:10px 12px;
+  background:var(--uq-gold-soft); border:1px solid var(--uq-gold-line); border-radius:13px;
+  font-size:12.5px; font-weight:800; color:var(--uq-gold-d); line-height:1.45;
+}
+.uq-eventbar b{font-weight:800; min-width:0; overflow-wrap:anywhere}
+
+/* ---------- 카드 공통 ---------- */
+.uq-card{
+  background:var(--uq-card); border:1px solid var(--uq-line); border-radius:var(--uq-r);
+  box-shadow:0 1px 2px rgba(10,90,88,.04), 0 16px 32px -26px rgba(10,90,88,.5);
+  padding:15px 14px 14px; margin:0 0 12px;
+}
+.uq-card-hd{display:flex; align-items:baseline; justify-content:space-between; gap:8px; flex-wrap:wrap; margin:0 0 11px}
+.uq-card-hd b{display:inline-flex; align-items:center; gap:7px; font-size:14px; font-weight:800; letter-spacing:-.025em; color:#123331}
+.uq-card-hd small{font-size:11px; font-weight:700; color:var(--uq-mut)}
+.uq-num{
+  flex:0 0 19px; width:19px; height:19px; border-radius:50%; display:grid; place-items:center;
+  font-size:10px; font-weight:900; color:var(--uq-gold-d); background:var(--uq-gold-soft); border:1px solid var(--uq-gold-line);
+}
+
+/* ---------- 모듈 칩 6종 ---------- */
+.uq-mods{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px}
+@media (min-width:520px){ .uq-mods{grid-template-columns:repeat(3,minmax(0,1fr))} }
+@media (min-width:760px){ .uq-mods{grid-template-columns:repeat(6,minmax(0,1fr))} }
+.uq-chip{
+  position:relative; display:flex; align-items:center; gap:6px; min-height:46px; width:100%; min-width:0;
+  padding:7px 10px; border-radius:13px; border:1.5px solid var(--uq-line) !important; background:#FCFEFD;
+  font-size:12.9px; font-weight:800; line-height:1.25; color:#3A5653; letter-spacing:-.02em;
+  transition:border-color .14s, background .14s, box-shadow .14s, transform .1s;
+}
+.uq-chip-e{flex:0 0 auto; font-size:16px; line-height:1}
+.uq-chip-t{flex:1 1 auto; min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+.uq-chip-ck{
+  flex:0 0 17px; width:17px; height:17px; border-radius:50%; display:grid; place-items:center;
+  font-size:10px; font-weight:900; color:transparent; border:1.5px solid #BFD9D4; background:#fff;
+  transition:background .14s, border-color .14s, color .14s;
+}
+.uq-chip:hover{border-color:#8FD8CF !important; background:#F6FCFB}
+.uq-chip:active{transform:scale(.985)}
+.uq-chip.on{
+  border-color:var(--uq-teal) !important; background:var(--uq-teal-soft); color:#0A4F4B;
+  box-shadow:inset 0 0 0 1px var(--uq-teal), 0 8px 16px -14px rgba(15,107,102,.75);
+}
+.uq-chip.on .uq-chip-ck{background:var(--uq-teal); border-color:var(--uq-teal); color:#fff}
+.uq-chip.off{opacity:.5; cursor:default}
+.uq-chip.off:hover{border-color:var(--uq-line) !important; background:#FCFEFD}
+.uq-chip-sub{display:block; position:absolute; right:8px; bottom:-16px; font-style:normal; font-size:9.5px; font-weight:800; color:var(--uq-gold-d); white-space:nowrap}
+.uq-ownbadge{
+  margin:10px 0 0; padding:9px 11px; border-radius:11px; background:var(--uq-gold-soft);
+  border:1px solid var(--uq-gold-line); color:var(--uq-gold-d); font-size:12px; font-weight:800; line-height:1.45;
+}
+
+/* ---------- 입력 공통 ---------- */
+.uq-extra{display:grid; grid-template-columns:1fr; gap:10px}
+.uq-two{display:grid; grid-template-columns:1fr; gap:10px}
+@media (min-width:560px){
+  .uq-extra{grid-template-columns:1fr 1fr; align-items:end}
+  .uq-two{grid-template-columns:1fr 1fr}
+}
+.uq-fld{display:block; min-width:0; margin:0 0 10px}
+.uq-extra .uq-fld{margin:0}
+.uq-two .uq-fld{margin:0 0 10px}
+.uq-fld > span{display:block; margin:0 0 5px; font-size:11.5px; font-weight:800; color:#5C7B77; letter-spacing:-.01em}
+.uq-fld-dest{margin:0 0 8px}
+.uq-glb{display:flex; align-items:center; gap:6px; margin:4px 0 7px; font-size:12px; font-weight:800; color:var(--uq-teal)}
+.uq-grp{margin:0 0 14px}
+.uq-grp:last-of-type{margin-bottom:4px}
+.uq-input{
+  width:100%; height:46px; padding:0 12px; border-radius:12px; border:1.5px solid var(--uq-line) !important;
+  background:#FCFEFD; color:var(--uq-ink); font-family:inherit; font-size:14px; font-weight:700; letter-spacing:-.01em;
+  -webkit-appearance:none; appearance:none; outline:none; transition:border-color .14s, box-shadow .14s;
+}
+.uq-input::placeholder{color:#9FB6B2; font-weight:600}
+.uq-input:focus{border-color:var(--uq-teal) !important; box-shadow:0 0 0 3px rgba(15,107,102,.14)}
+.uq-input-lg{font-size:15px; font-weight:800}
+.uq-select{padding-right:30px; background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%230F6B66' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"); background-repeat:no-repeat; background-position:right 12px center}
+.uq-ta{height:auto; min-height:66px; padding:10px 12px; line-height:1.5; resize:vertical}
+
+.uq-when{display:grid; grid-template-columns:1.4fr .8fr .8fr; gap:8px}
+.uq-when .uq-fld{margin:0}
+.uq-fld-num .uq-input{padding:0 8px; text-align:center}
+.uq-paxrow{display:flex; align-items:flex-end; gap:8px; flex-wrap:wrap}
+.uq-fld-pax{flex:0 0 96px; margin:0}
+.uq-qchips{display:flex; flex-wrap:wrap; gap:6px}
+.uq-qchips-pax{flex:1 1 auto; min-width:0}
+.uq-qchip{
+  display:inline-flex; align-items:center; justify-content:center; min-height:38px; padding:0 12px;
+  border-radius:999px; border:1.5px solid var(--uq-teal-line) !important; background:#FBFEFD;
+  font-size:12.2px; font-weight:800; color:#2E5B57; letter-spacing:-.01em; white-space:nowrap;
+  transition:border-color .14s, background .14s, color .14s;
+}
+.uq-qchip:hover{border-color:var(--uq-teal-3) !important; background:var(--uq-teal-soft); color:var(--uq-teal)}
+
+/* ---------- 체크박스 ---------- */
+.uq-ck{
+  display:flex; align-items:flex-start; gap:9px; position:relative; cursor:pointer;
+  min-height:44px; padding:8px 2px; font-size:12.8px; font-weight:700; color:#1D3B38; line-height:1.45;
+}
+.uq-ck input{position:absolute; opacity:0; width:1px; height:1px; pointer-events:none}
+.uq-ck-box{
+  flex:0 0 24px; width:24px; height:24px; margin-top:1px; border-radius:8px; display:grid; place-items:center;
+  border:1.5px solid #BFD9D4; background:#FBFEFD; color:transparent; font-size:13px; font-weight:900; line-height:1;
+  transition:background .16s, border-color .16s, color .16s, box-shadow .16s;
+}
+.uq-ck input:checked + .uq-ck-box{
+  background:linear-gradient(140deg, #15918A 0%, #0F6B66 100%); border-color:var(--uq-teal); color:#fff;
+  box-shadow:0 6px 12px -8px rgba(15,107,102,.9);
+}
+.uq-ck input:checked + .uq-ck-box::after{content:"✓"}
+.uq-ck input:focus-visible + .uq-ck-box{outline:2px solid var(--uq-teal); outline-offset:2px}
+.uq-ck-tx{flex:1 1 auto; min-width:0; padding-top:1px}
+.uq-ck-tx b{display:block; font-weight:800; letter-spacing:-.015em}
+.uq-ck-tx small{display:block; margin-top:2px; font-size:11px; font-weight:600; color:var(--uq-mut); line-height:1.4}
+.uq-ck-tx a{color:var(--uq-teal); font-weight:800; text-decoration:underline; text-underline-offset:2px}
+.uq-ck-card{border:1.5px dashed var(--uq-line) !important; border-radius:12px; padding:10px 12px; background:#FCFEFD; align-items:center}
+.uq-ck-own{border:1.5px solid var(--uq-line) !important; border-radius:12px; padding:10px 12px; background:#FCFEFD; align-items:center}
+.uq-ck-own:has(input:checked){border-color:var(--uq-gold) !important; background:var(--uq-gold-soft)}
+.uq-ck-agree{margin:2px 0 4px; border-top:1px solid var(--uq-line-2); padding-top:10px}
+
+/* ---------- 오류 · 제출 ---------- */
+.uq-err{
+  display:flex; flex-direction:column; gap:2px; margin:2px 0 10px; padding:10px 12px; border-radius:12px;
+  background:#FDF1EE; border:1px solid #F3C8BF; color:#8E2F22; font-size:12.3px; font-weight:700; line-height:1.45;
+}
+.uq-err b{font-weight:800}
+.uq-btn{
+  display:inline-flex; align-items:center; justify-content:center; gap:6px; min-height:46px; padding:6px 14px;
+  border-radius:13px; border:1.5px solid var(--uq-teal-line) !important; background:#fff; color:#1E4643;
+  font-size:13px; font-weight:800; letter-spacing:-.02em; line-height:1.25; text-align:center; white-space:nowrap;
+  transition:transform .1s, border-color .14s, background .14s, box-shadow .14s;
+}
+.uq-btn:hover{border-color:#7FD3C9 !important; background:#F6FCFB}
+.uq-btn:active{transform:scale(.985)}
+.uq-btn-primary{
+  border-color:transparent !important; color:#fff !important;
+  background:linear-gradient(135deg, #14857E 0%, #0F6B66 62%, #0C5C58 100%);
+  box-shadow:0 12px 22px -15px rgba(15,107,102,.95), inset 0 1px 0 rgba(255,255,255,.18);
+}
+.uq-btn-primary:hover{filter:brightness(1.04); background:linear-gradient(135deg, #14857E 0%, #0F6B66 62%, #0C5C58 100%) !important; color:#fff !important; border-color:transparent !important}
+.uq-btn-ghost:hover{background:#FFF8E4 !important}
+.uq-btn-ghost{color:#8A6A1F; border-color:var(--uq-gold-line) !important; background:#FFFDF7}
+.uq-btn[disabled]{opacity:.65; cursor:default}
+.uq-submit{width:100%; min-height:50px; font-size:15.5px; letter-spacing:-.01em; margin:4px 0 0}
+.uq-fine{margin:9px 0 0; font-size:10.8px; font-weight:600; color:#849E9A; line-height:1.5}
+.uq-spin{
+  width:15px; height:15px; border-radius:50%; display:inline-block; vertical-align:-2px;
+  border:2.5px solid rgba(255,255,255,.4); border-top-color:#fff; animation:uq-spin .8s linear infinite;
+}
+@keyframes uq-spin{to{transform:rotate(360deg)}}
+
+/* ---------- 접수 완료 카드 ---------- */
+.uq-done{padding:8px 2px 0; text-align:center}
+.uq-done-ic{
+  width:62px; height:62px; margin:10px auto 0; border-radius:50%; display:grid; place-items:center;
+  font-size:29px; font-weight:900; color:#fff;
+  background:linear-gradient(140deg, #15918A 0%, #0F6B66 100%);
+  box-shadow:0 16px 28px -18px rgba(15,107,102,.95), inset 0 1px 0 rgba(255,255,255,.25);
+  animation:uq-pop .28s cubic-bezier(.2,.9,.3,1.2);
+}
+@keyframes uq-pop{0%{transform:scale(.8)}60%{transform:scale(1.08)}100%{transform:scale(1)}}
+.uq-done-kick{margin:14px 0 0; font-size:10px; font-weight:900; letter-spacing:.16em; color:var(--uq-gold-d)}
+.uq-done h2{margin:6px 0 0; font-size:clamp(21px, 5.6vw, 27px); font-weight:800; letter-spacing:-.035em; color:#123331}
+.uq-done-sub{margin:8px auto 0; max-width:44ch; font-size:12.8px; font-weight:600; color:var(--uq-mut); line-height:1.6}
+.uq-code{
+  display:inline-flex; align-items:center; gap:10px; margin:15px auto 0; padding:10px 18px;
+  background:#fff; border:1.5px solid var(--uq-teal-line); border-radius:14px;
+  box-shadow:0 12px 24px -22px rgba(10,90,88,.6);
+}
+.uq-code span{font-size:11.5px; font-weight:800; color:var(--uq-mut)}
+.uq-code b{font-size:clamp(17px, 4.6vw, 21px); font-weight:900; letter-spacing:.01em; color:var(--uq-teal); font-variant-numeric:tabular-nums}
+.uq-sum{margin:14px 0 0; padding:14px 13px 12px; text-align:left; background:#fff; border:1px solid var(--uq-line); border-radius:var(--uq-r); box-shadow:0 1px 2px rgba(10,90,88,.04), 0 16px 32px -26px rgba(10,90,88,.5)}
+.uq-sum-hd{display:flex; align-items:center; justify-content:space-between; gap:8px}
+.uq-sum-hd b{font-size:13.5px; font-weight:800; color:#123331; letter-spacing:-.02em}
+.uq-sum-mods{display:flex; flex-wrap:wrap; gap:6px; margin:9px 0 0}
+.uq-mchip{display:inline-flex; align-items:center; gap:4px; padding:5px 10px; border-radius:999px; background:var(--uq-teal-soft); border:1px solid var(--uq-teal-line); color:var(--uq-teal); font-size:11.8px; font-weight:800}
+.uq-sum-dl{margin:11px 0 0; padding:0; border:0}
+.uq-sum-dl > div{display:flex; gap:10px; padding:7px 0; border-top:1px solid var(--uq-line-2); font-size:12.4px; line-height:1.5}
+.uq-sum-dl dt{flex:0 0 76px; margin:0; font-weight:800; color:var(--uq-mut)}
+.uq-sum-dl dd{flex:1 1 auto; margin:0; min-width:0; font-weight:700; color:#1D3B38; overflow-wrap:anywhere}
+.uq-route{margin:12px 0 0; padding:12px 13px; text-align:left; border-radius:14px; background:var(--uq-gold-soft); border:1px solid var(--uq-gold-line)}
+.uq-route b{display:block; font-size:12px; font-weight:900; color:var(--uq-gold-d); letter-spacing:-.01em}
+.uq-route p{margin:5px 0 0; font-size:12.4px; font-weight:700; color:#6B5115; line-height:1.55}
+.uq-done-acts{display:grid; grid-template-columns:1fr 1fr; gap:8px; margin:14px 0 0}
+.uq-done-acts .uq-btn-primary{grid-column:1 / -1}
+
+/* ---------- 토스트 ---------- */
+.uq-toast{
+  position:fixed; left:50%; bottom:calc(26px + env(safe-area-inset-bottom,0px)); transform:translate(-50%, 18px);
+  max-width:calc(100vw - 32px); padding:10px 16px; border-radius:999px; z-index:2147483200;
+  background:rgba(13,46,44,.94); color:#fff; font-size:12.6px; font-weight:800; line-height:1.4; text-align:center;
+  opacity:0; pointer-events:none; transition:opacity .18s, transform .18s;
+}
+.uq-toast.on{opacity:1; transform:translate(-50%, 0)}
+
+/* ---------- 데스크톱 ---------- */
+@media (min-width:760px){
+  .uq-wrap{padding:26px 18px 48px}
+  .uq-card{padding:18px 18px 16px}
+  .uq-done{padding:26px 4px 0}
+  .uq-done-acts{grid-template-columns:1fr 1fr 1fr}
+  .uq-done-acts .uq-btn-primary{grid-column:auto}
+}
+
+/* ==========================================================================
+   v199 스티어링 추가 — ✨ AI 자동 채우기 · 🗺 지역 칩(접기/펼치기) · 🔔 접수 안내
+   미리보기 · 🎁 추천 상품 · 📋 내 견적서(v1→v2→v3 수정·재요청)
+   ========================================================================== */
+.uq-top-r{display:flex; align-items:center; gap:7px; flex:0 0 auto}
+.uq-mybtn{
+  display:inline-flex; align-items:center; gap:5px; height:38px; padding:0 12px; border-radius:999px;
+  background:var(--uq-teal-soft) !important; border:1px solid var(--uq-teal-line) !important; color:var(--uq-teal) !important;
+  font-size:12.2px; font-weight:800; white-space:nowrap;
+}
+.uq-mybtn:hover{border-color:var(--uq-teal-3) !important; background:#DFF5F1 !important}
+.uq-mybtn em{
+  display:inline-grid; place-items:center; min-width:18px; height:18px; padding:0 5px; border-radius:999px;
+  background:var(--uq-teal); color:#fff; font-size:10.5px; font-style:normal; font-weight:900;
+}
+
+/* ---------- ✨ AI 카드 ---------- */
+.uq-ai{
+  margin:0 0 10px; background:#fff; border:1.5px solid var(--uq-teal-line); border-radius:var(--uq-r);
+  box-shadow:0 1px 2px rgba(10,90,88,.04), 0 18px 34px -28px rgba(10,90,88,.5); overflow:hidden;
+}
+.uq-ai > summary{list-style:none; cursor:pointer; display:flex; align-items:center; gap:10px; padding:12px 13px; min-height:46px}
+.uq-ai > summary::-webkit-details-marker{display:none}
+.uq-ai-ic{
+  flex:0 0 auto; width:34px; height:34px; border-radius:12px; display:grid; place-items:center; font-size:16px;
+  background:linear-gradient(140deg, #E8F7F4, #FBF3DD); border:1px solid var(--uq-teal-line);
+}
+.uq-ai-t{flex:1 1 auto; min-width:0; display:flex; flex-direction:column; gap:1px}
+.uq-ai-t b{font-size:13.2px; font-weight:900; color:#123331; letter-spacing:-.02em}
+.uq-ai-t small{font-size:11.4px; font-weight:600; color:var(--uq-mut); line-height:1.45}
+.uq-ai > summary:after{content:"▾"; flex:0 0 auto; font-size:12px; color:var(--uq-teal); transition:transform .15s}
+.uq-ai[open] > summary:after{transform:rotate(180deg)}
+.uq-ai[open] > summary{border-bottom:1px solid var(--uq-line-2); background:#FBFEFD}
+.uq-ai-body{padding:11px 13px 13px}
+.uq-ai-row{display:flex; flex-wrap:wrap; gap:8px; margin-top:8px}
+.uq-ai-file{
+  flex:1 1 190px; min-height:46px; display:flex; align-items:center; gap:8px; padding:7px 12px; cursor:pointer;
+  background:var(--uq-teal-soft); border:1.5px dashed var(--uq-teal-line); border-radius:12px; color:var(--uq-teal);
+  font-size:12.4px; font-weight:800;
+}
+.uq-ai-file:hover{border-color:var(--uq-teal-3)}
+.uq-ai-file-t{display:flex; flex-direction:column; min-width:0}
+.uq-ai-file-t small{font-size:10.6px; font-weight:600; color:var(--uq-mut)}
+.uq-ai-go{flex:0 0 auto; min-height:46px; padding:0 14px; border-radius:12px !important; font-size:12.6px; font-weight:900; white-space:nowrap}
+.uq-ai-hint{margin:8px 0 0; font-size:11.2px; font-weight:600; color:var(--uq-mut); line-height:1.5}
+.uq-ai-files{margin-top:8px}
+.uq-fchip{
+  display:inline-flex; align-items:center; gap:6px; max-width:100%; padding:6px 11px; border-radius:999px;
+  background:#F2FBF9; border:1px solid var(--uq-teal-line); font-size:11.8px; font-weight:700; color:#234744;
+}
+.uq-fchip b{max-width:200px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; font-weight:800}
+.uq-fchip i{font-style:normal; color:var(--uq-mut); font-weight:600}
+.uq-fchip.err{background:#FFF5F4; border-color:#F3C9C4; color:#8A2F2F}
+.uq-ai-status{margin-top:8px; font-size:11.8px; font-weight:700; color:var(--uq-mut); line-height:1.5}
+.uq-ai-status.on{display:flex; flex-wrap:wrap; align-items:center; gap:5px; padding:8px 10px; border-radius:12px; background:#F4FBF9; border:1px solid var(--uq-line)}
+.uq-ai-status.err{color:#8A2F2F}
+.uq-ai-chip{display:inline-flex; align-items:center; padding:3px 9px; border-radius:999px; background:#fff; border:1px solid var(--uq-teal-line); color:var(--uq-teal); font-size:11.4px; font-weight:800}
+.uq-ai-msg{flex:1 1 100%; font-size:11.4px; font-weight:600; color:var(--uq-mut)}
+
+/* ---------- 🗺 지역 선택 배지 · 칩 피커 ---------- */
+.uq-rrsel{
+  display:flex; align-items:center; gap:8px; margin-top:8px; padding:8px 10px 8px 12px; border-radius:12px;
+  background:var(--uq-teal-soft); border:1px solid var(--uq-teal-line); min-height:44px;
+}
+.uq-rrpath{flex:1 1 auto; min-width:0; font-size:12.8px; font-weight:900; color:var(--uq-teal); letter-spacing:-.01em; overflow-wrap:anywhere}
+.uq-rrchg{
+  flex:0 0 auto; min-height:32px; padding:4px 11px; border-radius:999px; background:#fff !important;
+  border:1px solid var(--uq-teal-line) !important; color:var(--uq-teal) !important; font-size:11.6px; font-weight:800; white-space:nowrap;
+}
+.uq-rropen{
+  display:flex; align-items:center; gap:6px; width:100%; min-height:44px; margin-top:8px; padding:8px 12px; border-radius:12px;
+  background:#fff !important; border:1.5px dashed var(--uq-teal-line) !important; color:var(--uq-teal) !important;
+  font-size:12.4px; font-weight:800; justify-content:center;
+}
+.uq-rropen:hover{border-color:var(--uq-teal-3) !important; background:var(--uq-teal-soft) !important}
+.uq-rrwrap{margin-top:8px; padding:10px; border-radius:12px; border:1px solid var(--uq-teal-line); background:#fff}
+.uq-rrwrap .rrv2{font-size:12.4px}
+.uq-rrwrap .rrv2-chip{min-height:34px; font-size:12px; border-color:var(--uq-teal-line); color:#234}
+.uq-rrwrap .rrv2-chip.on{background:var(--uq-teal); border-color:var(--uq-teal); color:#fff}
+.uq-rrwrap .rrv2-chip:hover{border-color:var(--uq-teal-3); color:var(--uq-teal)}
+.uq-rrwrap .rrv2-chip.on,.uq-rrwrap .rrv2-chip.on:hover{background:var(--uq-teal) !important; border-color:var(--uq-teal) !important; color:#fff !important}
+.uq-rrwrap .rrv2-res button{min-height:40px}
+.uq-rrwrap .rrv2-res .hd{color:var(--uq-ink)}
+.uq-rrwrap .rrv2-crumbs .path{color:var(--uq-teal)}
+/* 3단계(도시) 칩이 30개 넘게 벽처럼 펼쳐지지 않게 — 영역을 제한하고 안에서 스크롤 */
+.uq-rrwrap .rrv2-rows .rrv2-row:nth-child(3) .rrv2-chips{max-height:168px; overflow-y:auto; padding-right:2px; -webkit-overflow-scrolling:touch}
+
+/* ---------- 🔔 접수 안내 미리보기 ---------- */
+.uq-remark{
+  margin-top:9px; padding:10px 11px 11px; border-radius:12px; border-left:4px solid var(--uq-teal);
+  background:#F4FBF9; border-top:1px solid var(--uq-line); border-right:1px solid var(--uq-line); border-bottom:1px solid var(--uq-line);
+}
+.uq-remark-h{display:block; font-size:11.4px; font-weight:900; color:var(--uq-teal); letter-spacing:-.01em; margin-bottom:4px}
+.uq-remark p{margin:0; font-size:12.2px; font-weight:700; color:#1D3B38; line-height:1.55; word-break:keep-all}
+.uq-remark p.nt{margin-top:4px; color:#8A2F2F; font-weight:800}
+.uq-overlay[data-uq-lang="en"] .uq-remark p,.uq-overlay[data-uq-lang="ja"] .uq-remark p,.uq-overlay[data-uq-lang="zh"] .uq-remark p{word-break:normal; overflow-wrap:anywhere}
+
+/* ---------- 🎁 이 지역 추천 상품 [담기] ---------- */
+.uq-recs{margin-top:9px; padding:10px 10px 6px; border-radius:12px; background:#fff; border:1px solid var(--uq-line)}
+.uq-rechd{display:flex; flex-wrap:wrap; align-items:baseline; gap:6px; padding:0 2px 6px}
+.uq-rechd b{font-size:12.4px; font-weight:900; color:#123331}
+.uq-rechd small{font-size:11px; font-weight:600; color:var(--uq-mut)}
+.uq-rec{display:flex; align-items:center; gap:8px; padding:7px 2px; border-top:1px solid var(--uq-line-2)}
+.uq-rec-th{flex:0 0 auto; width:46px; height:38px; border-radius:9px; object-fit:cover; background:var(--uq-teal-soft)}
+.uq-rec-tx{flex:1 1 auto; min-width:0; display:flex; flex-direction:column}
+.uq-rec-tx b{font-size:12.2px; font-weight:800; color:#1D3B38; overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+.uq-rec-tx i{font-style:normal; font-size:11px; font-weight:600; color:var(--uq-mut)}
+.uq-rec-b{
+  flex:0 0 auto; min-height:34px; padding:4px 12px; border-radius:999px; background:var(--uq-teal-soft) !important;
+  border:1px solid var(--uq-teal-line) !important; color:var(--uq-teal) !important; font-size:11.6px; font-weight:800; white-space:nowrap;
+}
+.uq-rec-b.on{background:var(--uq-teal) !important; border-color:var(--uq-teal) !important; color:#fff !important}
+.uq-recnone{margin:2px 2px 4px; font-size:11.6px; font-weight:600; color:var(--uq-mut); line-height:1.5}
+
+/* ---------- 📋 내 견적서 · 수정·재요청 ---------- */
+.uq-editbar{
+  display:flex; align-items:center; flex-wrap:wrap; gap:6px; margin:0 0 10px; padding:9px 12px; border-radius:12px;
+  background:var(--uq-gold-soft); border:1px solid var(--uq-gold-line); font-size:12.2px; font-weight:700; color:#6B5115;
+}
+.uq-editbar code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:11.6px; font-weight:800; color:var(--uq-gold-d)}
+.uq-vbadge{
+  display:inline-flex; align-items:center; padding:2px 8px; border-radius:999px; font-size:11px; font-weight:900;
+  background:var(--uq-teal-soft); border:1px solid var(--uq-teal-line); color:var(--uq-teal); letter-spacing:.01em; white-space:nowrap;
+}
+.uq-vbadge.on{background:var(--uq-teal); border-color:var(--uq-teal); color:#fff}
+.uq-diff{
+  margin:12px 0 0; padding:11px 12px; text-align:left; border-radius:14px; background:#F4FBF9;
+  border:1px solid var(--uq-teal-line);
+}
+.uq-diff b{display:block; font-size:12.2px; font-weight:900; color:var(--uq-teal)}
+.uq-diff ul{margin:6px 0 0; padding:0 0 0 16px}
+.uq-diff li{font-size:12.2px; font-weight:700; color:#1D3B38; line-height:1.65}
+.uq-diff p.nt{margin:6px 0 0; font-size:12px; font-weight:700; color:var(--uq-mut)}
+.uq-myview{padding-top:2px}
+.uq-mylist{display:flex; flex-direction:column; gap:9px}
+.uq-mycard{
+  padding:13px 13px 12px; background:#fff; border:1px solid var(--uq-line); border-radius:var(--uq-r);
+  box-shadow:0 1px 2px rgba(10,90,88,.04), 0 16px 32px -26px rgba(10,90,88,.5);
+}
+.uq-mycard-hd{display:flex; align-items:center; justify-content:space-between; gap:8px}
+.uq-mycard-hd b{font-size:14.2px; font-weight:900; color:var(--uq-teal); letter-spacing:.01em; font-variant-numeric:tabular-nums; overflow-wrap:anywhere}
+.uq-mycard-ch{margin-top:3px; font-size:12.4px; font-weight:800; color:#1D3B38}
+.uq-mycard-meta{margin:7px 0 0; font-size:12px; font-weight:700; color:var(--uq-mut); line-height:1.55}
+.uq-myedit{width:100%; min-height:46px; margin-top:10px; border-radius:12px !important; font-size:13px; font-weight:900}
+.uq-emptymy{padding:22px 14px; text-align:center; border-radius:var(--uq-r); background:#fff; border:1px dashed var(--uq-teal-line); font-size:12.8px; font-weight:700; color:var(--uq-mut); line-height:1.6}
+
+@media (min-width:760px){
+  .uq-ai-row{flex-wrap:nowrap}
+  .uq-ai-go{padding:0 18px}
+  .uq-mybtn{height:40px}
+  .uq-mylist{display:grid; grid-template-columns:1fr 1fr; gap:12px}
+}
+@media (max-width:430px){
+  .uq-top-l small{display:none}
+  .uq-top-l b{font-size:12.6px}
+  .uq-mybtn{padding:0 10px; font-size:11.6px}
+}

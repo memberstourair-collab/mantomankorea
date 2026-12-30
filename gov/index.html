@@ -35,7 +35,9 @@
 <meta property="og:description" content="방한 VIP 의전 · 해외 VIP 의전·수행 · 공무국외출장·정책연수 · 지자체 행사·팸투어 · 수의계약·서류 요청 — 공공·외교 의전 전문 데스크.">
 <meta property="og:url" content="https://mantomankorea.com/gov/">
 <meta property="og:locale" content="ko_KR">
-<link rel="stylesheet" href="gov.css?v=20261231a">
+<link rel="stylesheet" href="gov.css?v=20261231b">
+<!-- ⚡ 통합 30초 모듈형 견적 시트 (unified-quote.css · 2026-12-31 v199) — 관공서·의전 채널 -->
+<link rel="stylesheet" href="/unified-quote.css?v=20261231b">
 </head>
 <body>
 <a class="skip" href="#main" data-i18n="skip">본문으로 바로 가기</a>
@@ -271,6 +273,15 @@
       <h2 id="govFormTitle" data-i18n="formTitle">내부 맞춤 상담 · RFP · 의전 요청</h2>
       <p class="gov-sec-sub" data-i18n="formSub">아래 내용을 남겨 주시면 담당자가 영업일 기준 1일 안에 연락드립니다. 접수 내용은 맨투맨·멤버스투어 상담 접수함으로 전달됩니다.</p>
 
+      <!-- ⚡ 2026-12-31 v199 — 통합 30초 모듈형 견적(관공서·의전 채널) 바로가기 · 기존 수의계약·서류용 상세 폼은 그대로 유지 -->
+      <div class="gov-quick" id="govQuick">
+        <div class="gov-quick-tx">
+          <b data-i18n="quickTitle">⚡ 30초 간편 견적</b>
+          <small data-i18n="quickSub">차량·가이드 등 필요한 모듈만 골라 빠르게 요청할 수 있어요. 접수는 관공서·의전 채널로 전달됩니다.</small>
+        </div>
+        <button type="button" class="gov-quick-btn" id="govQuickBtn" data-i18n="quickBtn">30초 간편 견적 열기</button>
+      </div>
+
       <div class="gov-form-card">
         <div class="gov-form-hd">
           <div class="gov-part-ind">
@@ -386,6 +397,8 @@
   </div>
 </footer>
 
-<script src="gov.js?v=20261231a"></script>
+<script src="/region-routing-v2.js?v=20261225b"></script>
+<script src="/unified-quote.js?v=20261231b"></script>
+<script src="gov.js?v=20261231b"></script>
 </body>
 </html>

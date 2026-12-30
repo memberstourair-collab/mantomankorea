@@ -293,6 +293,10 @@
     },
     fSend: { ko: "의전 · 상담 요청 보내기", en: "Send protocol · consultation request", ja: "儀典・ご相談を送信", zh: "提交礼宾 · 咨询申请" },
     fSending: { ko: "접수 중…", en: "Sending…", ja: "送信中…", zh: "提交中…" },
+    /* ⚡ 2026-12-31 v199 — 통합 30초 모듈형 견적(관공서·의전 채널) 바로가기 */
+    quickTitle: { ko: "⚡ 30초 간편 견적", en: "⚡ 30-second quick quote", ja: "⚡ 30秒かんたん見積", zh: "⚡ 30秒便捷报价" },
+    quickSub: { ko: "차량·가이드 등 필요한 모듈만 골라 빠르게 요청할 수 있어요. 접수는 관공서·의전 채널로 전달됩니다.", en: "Pick only the modules you need — vehicle, guide and more — and send a quick request. It goes to the public & protocol desk.", ja: "車両・ガイドなど必要なモジュールだけを選んで、すばやくご依頼いただけます。受付は官公庁・儀典チャンネルへ届きます。", zh: "只选车辆、导游等所需模块即可快速提交，受理后转入机关·礼宾渠道。" },
+    quickBtn: { ko: "30초 간편 견적 열기", en: "Open 30-second quote", ja: "30秒見積を開く", zh: "打开30秒报价" },
 
     errOrg: { ko: "기관명을 입력해 주세요.", en: "Please enter the institution name.", ja: "機関名をご入力ください。", zh: "请输入机构名称。" },
     errName: { ko: "담당자 이름을 입력해 주세요.", en: "Please enter the contact person's name.", ja: "担当者のお名前をご入力ください。", zh: "请输入负责人姓名。" },
@@ -812,6 +816,13 @@
     });
     var reset = document.getElementById('govDoneReset');
     if (reset) reset.addEventListener('click', resetForm);
+
+    /* ⚡ 2026-12-31 v199 — 「30초 간편 견적」 → 통합 30초 모듈형 견적 시트(관공서·의전 채널 · 현재 언어 물려줌) */
+    var qb = document.getElementById('govQuickBtn');
+    if (qb) qb.addEventListener('click', function () {
+      if (window.openUnifiedQuote) window.openUnifiedQuote({ channel: 'gov', source: 'gov', lang: state.lang });
+      else { var sec = document.getElementById('request'); if (sec) sec.scrollIntoView(); }
+    });
 
     /* 해시 #request 로 들어오면 요청 폼으로 */
     if (location.hash === '#request') {

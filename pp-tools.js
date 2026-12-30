@@ -14,7 +14,7 @@
 */
 (function () {
   'use strict';
-  if (window.PPTOOLS && window.PPTOOLS.v === '20261221b') return;
+  if (window.PPTOOLS && window.PPTOOLS.v === '20261230a') return;
 
   var D = window.PP_TOOLS_DATA;
   if (!D) return;
@@ -833,6 +833,10 @@
   /* 2026-12-21 — 대표 휴대폰 번호 삭제. SOS는 나라별 현지 경찰·구급·대사관·영사안전콜센터 전용 */
   var SOS_CONS_TEL = '+82-2-3210-0404';
   var SOS_KAKAO = 'https://pf.kakao.com/_Uxjjen';
+  /* 2026-12-30 v193 — 복지위기 알림(129) 공익 안내: 행정안전부 · 보건복지부
+     · tel:129 바로 전화 + 앱 이름(공식 한국어 '복지위기 알림') 복사만 — 외부 이동 링크 없음 */
+  var WF_TEL = '129';
+  var WF_APP_NAME = '복지위기 알림';
   var LS_SOS_CONSENT = 'pp_sos_consent_v1';
   var SOS_BCP = { ko: 'ko-KR', en: 'en-US', zh: 'zh-CN', 'zh-TW': 'zh-TW', ja: 'ja-JP', ru: 'ru-RU', es: 'es-ES', vi: 'vi-VN', th: 'th-TH', id: 'id-ID', fr: 'fr-FR', de: 'de-DE', ar: 'ar-SA', hi: 'hi-IN', el: 'el-GR', he: 'he-IL' };
   var SOS_HELP = {
@@ -1532,6 +1536,16 @@
       '</div>' +
       '<div class="pt-sos">' + rows + '</div>' +
       '<p class="pt-note">' + esc(t('sos.note')) + '</p>' +
+      /* ⑤ 복지위기 알림 (행정안전부 · 보건복지부) — 공익 안내 · tel:129 + 앱 이름 복사만, 외부 이동 링크 없음 */
+      '<div class="pt-sos-card wf" id="ptSosWelfare">' +
+      '<div class="pt-sos-h"><b>💛 ' + esc(t('wf.title')) + '</b><span>' + esc(t('wf.sub')) + '</span></div>' +
+      '<p class="pt-wf-lead">' + esc(t('wf.lead')) + '</p>' +
+      '<a class="pt-sos-big wf129" href="tel:' + WF_TEL + '"><span class="em" aria-hidden="true">☎</span>' +
+      '<span class="tx"><b>' + WF_TEL + '</b><small>' + esc(t('wf.callSub')) + '</small></span>' +
+      '<span class="go" aria-hidden="true">›</span></a>' +
+      '<button type="button" class="pt-wf-copy" data-pt-sos-wfcopy>⧉ ' + esc(t('wf.copyBtn')) + '</button>' +
+      '<p class="pt-wf-hint">' + esc(t('wf.hint')) + '</p>' +
+      '</div>' +
       /* 비긴급 문의 — 전화번호 없이 카카오톡 채널 / Mtalk 로 */
       '<div class="pt-sos-card alt">' +
       '<div class="pt-sos-h"><b>💬 ' + esc(t('sos.altTitle')) + '</b></div>' +
@@ -1665,7 +1679,7 @@
 
   /* --------------------------------------------------------------- 이벤트 */
   function onDoc(e) {
-    var el = e.target && e.target.closest ? e.target.closest('[data-pt-close],[data-pt-lang],[data-pt-cat],[data-pt-speak],[data-pt-big],[data-pt-full-close],[data-pt-mode],[data-pt-dest],[data-pt-dur],[data-pt-style],[data-pt-pax],[data-pt-build],[data-pt-addp],[data-pt-pl-addall],[data-pt-pl-talk],[data-pt-pl-copy],[data-pt-pl-again],[data-pt-card],[data-pt-ask],[data-pt-qt-area],[data-pt-qt-os],[data-pt-qt-dur],[data-pt-qt-pax],[data-pt-qt-doc],[data-pt-qt-print],[data-pt-qt-copy],[data-pt-qt-send],[data-pt-sos-mode],[data-pt-sos-copy],[data-pt-sos-locate],[data-pt-sos-send],[data-pt-sos-copymsg],[data-pt-qrroom]') : null;
+    var el = e.target && e.target.closest ? e.target.closest('[data-pt-close],[data-pt-lang],[data-pt-cat],[data-pt-speak],[data-pt-big],[data-pt-full-close],[data-pt-mode],[data-pt-dest],[data-pt-dur],[data-pt-style],[data-pt-pax],[data-pt-build],[data-pt-addp],[data-pt-pl-addall],[data-pt-pl-talk],[data-pt-pl-copy],[data-pt-pl-again],[data-pt-card],[data-pt-ask],[data-pt-qt-area],[data-pt-qt-os],[data-pt-qt-dur],[data-pt-qt-pax],[data-pt-qt-doc],[data-pt-qt-print],[data-pt-qt-copy],[data-pt-qt-send],[data-pt-sos-mode],[data-pt-sos-copy],[data-pt-sos-locate],[data-pt-sos-send],[data-pt-sos-copymsg],[data-pt-sos-wfcopy],[data-pt-qrroom]') : null;
     if (!el) return;
     var at;
 
@@ -1779,6 +1793,7 @@
       return;
     }
     if (el.hasAttribute('data-pt-sos-copymsg')) { e.preventDefault(); copyText(sosText()); toast(t('sos.copiedMsg')); return; }
+    if (el.hasAttribute('data-pt-sos-wfcopy')) { e.preventDefault(); copyText(WF_APP_NAME); toast(t('wf.copied')); return; }
     if (el.hasAttribute('data-pt-sos-send')) { e.preventDefault(); sosSend(); return; }
   }
 
@@ -1956,7 +1971,7 @@
   else boot();
 
   window.PPTOOLS = {
-    v: '20261221b',
+    v: '20261230a',
     translator: openTranslator,
     planner: openPlanner,
     quote: openQuote,

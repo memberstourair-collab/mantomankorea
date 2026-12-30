@@ -31,7 +31,7 @@
 <link rel="alternate" hreflang="x-default" href="https://mantomankorea.com/news/">
 <link rel="icon" type="image/png" sizes="64x64" href="assets/sl-favicon-64.png">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/sl-apple-touch-180.png">
-<link rel="stylesheet" href="assets/news.css?v=20261230d">
+<link rel="stylesheet" href="assets/news.css?v=20261230e">
 <link rel="preload" href="assets/fonts/hlt-serif-ko.woff2" as="font" type="font/woff2" crossorigin>
 <!-- 2026-12-30 — SL 휴먼타임즈 구조화 데이터: NewsMediaOrganization · WebSite (발행처·연락처만 기재 — 등록증 실물 수령 전이라 임시·예시 번호와 등록일은 넣지 않음) -->
 <script type="application/ld+json">
@@ -211,6 +211,23 @@
       <p class="foot-logo"><span class="foot-logo-name" id="footBrand">SL 휴먼타임즈</span> <span class="foot-logo-sub" data-i18n="footSub">SKY · LAND · SL Human Times</span></p>
       <p class="foot-slogan" data-i18n="tagline">SKY · ♥ · LAND — 하늘과 땅을 잇는 사람 중심의 트래블 타임즈</p>
     </div>
+
+    <!-- 2026-12-30 v193 — 복지위기 알림(129) 공익 안내 바 (행정안전부 · 보건복지부 배너를 따뜻하게 정리)
+         하단 #footOrgs 바로 위 · KO/EN/JA/ZH · 외부 이동 링크 없음(tel:129 + 앱 이름 복사만) · news.js T_WELFARE + [data-wf-copy] -->
+    <section class="welfare-bar" id="welfareBar" aria-labelledby="wfTitle">
+      <div class="wf-main">
+        <span class="wf-badge" data-i18n="wfBadge">공익 안내</span>
+        <div class="wf-tx">
+          <h2 class="wf-title" id="wfTitle" data-i18n="wfTitle">도움이 필요한 순간</h2>
+          <p class="wf-lead" data-i18n="wfLead">나와 이웃의 경제적 어려움, 건강 문제, 고립&#8288;·&#8288;고독 등 복지위기 상황을 알려주세요.</p>
+        </div>
+      </div>
+      <div class="wf-acts">
+        <a class="wf-call" href="tel:129"><span class="wf-ic" aria-hidden="true">☎</span><span class="wf-call-tx"><b>129</b><small data-i18n="wfCallSub">보건복지상담 — 바로 전화</small></span></a>
+        <button type="button" class="wf-copy" id="wfCopyBtn" data-wf-copy><span aria-hidden="true">⧉</span><span data-i18n="wfCopy">복지위기 알림 앱 이름 복사</span></button>
+      </div>
+      <p class="wf-foot"><span class="wf-hint" data-i18n="wfHint">복지위기 알림 앱 — 구글 플레이&#8288;·&#8288;앱스토어에서 앱 이름 검색 · 읍&#8288;·&#8288;면&#8288;·&#8288;동 행정복지센터 전화&#8288;·&#8288;방문</span><span class="wf-org" data-i18n="wfOrg">행정안전부 · 보건복지부</span></p>
+    </section>
 
     <!-- 2026-12-29 — 유관기관 · 여행 전문지 정보 참고 링크 (공공·협회·언론 공식 홈페이지 · 로고 미사용 · 상업 제휴 아님)
          EN/JA/ZH 에서는 VISITKOREA(영문) 가 먼저 오도록 news.js reorderOrgs() 가 순서를 바꿉니다 -->
@@ -444,6 +461,6 @@
 <script src="assets/daily-corners.js?v=20261230b"></script>
 <script src="assets/field-reports.js?v=20261230a"></script>
 <script src="assets/hubs-data.js?v=20261227c"></script>
-<script src="assets/news.js?v=20261230d"></script>
+<script src="assets/news.js?v=20261230e"></script>
 </body>
 </html>

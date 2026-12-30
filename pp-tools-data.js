@@ -924,11 +924,20 @@
     'sos.needConsent': { ko: '먼저 위치 이용에 동의해 주세요', en: 'Please agree to location use first', zh: '请先同意位置使用', ja: '先に位置情報の利用に同意してください', el: 'Συμφωνήστε πρώτα στη χρήση θέσης', he: 'יש קודם להסכים לשימוש במיקום' },
     'sos.allTitle': { ko: '전체 번호', en: 'All numbers', zh: '全部号码', ja: 'すべての番号', el: 'Όλοι οι αριθμοί', he: 'כל המספרים' },
     'sos.privacy': { ko: '개인정보처리방침', en: 'Privacy Policy', zh: '隐私政策', ja: 'プライバシーポリシー', el: 'Πολιτική απορρήτου', he: 'מדיניות פרטיות' },
-    'sos.ref': { ko: '접수번호', en: 'Ref', zh: '受理编号', ja: '受付番号', el: 'Αρ. αίτησης', he: 'מספר אסמכתא' }
+    'sos.ref': { ko: '접수번호', en: 'Ref', zh: '受理编号', ja: '受付番号', el: 'Αρ. αίτησης', he: 'מספר אסמכתא' },
+
+    /* 2026-12-30 v193 — 복지위기 알림(129) 공익 안내 (행정안전부 · 보건복지부 · tel:129 · 앱 이름 복사) */
+    'wf.title': { ko: '도움이 필요한 순간', en: 'When you need help', zh: '需要帮助的时候', 'zh-TW': '需要幫助的時候', ja: '助けが必要なとき', el: 'Όταν χρειάζεστε βοήθεια', he: 'כשצריך עזרה' },
+    'wf.sub': { ko: '복지위기 알림 · 행정안전부 · 보건복지부', en: 'Welfare Crisis Notification · Ministry of the Interior and Safety · Ministry of Health and Welfare', zh: '福利危机提醒 · 行政安全部 · 保健福祉部', 'zh-TW': '福利危機提醒 · 行政安全部 · 保健福祉部', ja: '福祉危機お知らせ · 行政安全部 · 保健福祉部', el: 'Ειδοποίηση κρίσης πρόνοιας · Υπουργείο Εσωτερικών · Υπουργείο Υγείας και Πρόνοιας', he: 'התראת משבר רווחה · משרד הפנים · משרד הבריאות והרווחה' },
+    'wf.lead': { ko: '나와 이웃의 경제적 어려움, 건강 문제, 고립\u2060·\u2060고독 등 복지위기 상황을 알려주세요.', en: 'If you or a neighbour faces financial hardship, a health problem, or isolation and loneliness, please tell someone — welfare crisis support is here.', zh: '如您或邻里正面临经济困难、健康问题、孤立与孤独等福利危机，请告诉我们。', 'zh-TW': '如您或鄰里正面臨經濟困難、健康問題、孤立與孤獨等福利危機，請告訴我們。', ja: '自分や隣人の経済的な困難、健康問題、孤立・孤独などの福祉危機の状況をお知らせください。', el: 'Αν εσείς ή ένας γείτονας αντιμετωπίζετε οικονομικές δυσκολίες, πρόβλημα υγείας ή απομόνωση και μοναξιά, ενημερώστε μας — η υποστήριξη σε κρίση πρόνοιας είναι εδώ.', he: 'אם אתם או שכן מתמודדים עם קושי כלכלי, בעיה בריאותית או בדידות והסתגרות, ספרו לנו — תמיכה במצבי משבר רווחה נמצאת כאן.' },
+    'wf.callSub': { ko: '보건복지상담 — 바로 전화', en: 'Welfare counselling — call now', zh: '保健福利咨询 — 立即致电', 'zh-TW': '保健福祉諮詢 — 立即致電', ja: '保健福祉相談 — すぐに電話', el: 'Συμβουλευτική πρόνοιας — καλέστε τώρα', he: 'ייעוץ רווחה — התקשרו עכשיו' },
+    'wf.copyBtn': { ko: '복지위기 알림 앱 이름 복사', en: 'Copy app name', zh: '复制应用名称', 'zh-TW': '複製應用名稱', ja: 'アプリ名をコピー', el: 'Αντιγραφή ονόματος εφαρμογής', he: 'העתקת שם האפליקציה' },
+    'wf.copied': { ko: '앱 이름(복지위기 알림)을 복사했습니다', en: 'App name copied (Welfare Crisis Notification)', zh: '已复制应用名称（福利危机提醒）', 'zh-TW': '已複製應用名稱（福利危機提醒）', ja: 'アプリ名をコピーしました', el: 'Το όνομα της εφαρμογής αντιγράφηκε', he: 'שם האפליקציה הועתק' },
+    'wf.hint': { ko: '복지위기 알림 앱 — 구글 플레이\u2060·\u2060앱스토어에서 앱 이름 검색 · 읍\u2060·\u2060면\u2060·\u2060동 행정복지센터 전화\u2060·\u2060방문', en: 'Welfare Crisis Notification app — search the copied name in Google Play / App Store · or call or visit your local administrative welfare centre (eup·myeon·dong)', zh: '复制应用名称后在 Google Play·App Store 搜索 · 或致电、到访邑·面·洞行政福利中心', 'zh-TW': '複製應用名稱後在 Google Play·App Store 搜尋 · 或致電、到訪邑·面·洞行政福利中心', ja: 'コピーしたアプリ名を Google Play・App Store で検索 · 邑・面・洞の行政福祉センターへ電話・訪問', el: 'Εφαρμογή Ειδοποίηση κρίσης πρόνοιας — αναζητήστε το όνομα που αντιγράψατε στο Google Play / App Store · ή καλέστε / επισκεφθείτε το τοπικό κέντρο πρόνοιας (eup·myeon·dong)', he: 'אפליקציית התראת משבר רווחה — חפשו את השם שהועתק ב-Google Play / App Store · או התקשרו / בקרו במרכז הרווחה המקומי (eup·myeon·dong)' }
   });
 
   window.PP_TOOLS_DATA = {
-    v: '20261221a',
+    v: '20261230a',
     LANGS: LANGS, LNAME: LNAME, LFLAG: LFLAG, TTS: TTS,
     I: I, PHRASES: P, CATS: CATS,
     DEST_IN: DEST_IN, STYLE_IN: STYLE_IN,

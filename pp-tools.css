@@ -417,3 +417,24 @@ html[dir="rtl"] .pt-sos-big .tx,html[dir="rtl"] .pt-sos-consent span{text-align:
   box-shadow:0 8px 16px -10px rgba(10,107,105,.9); white-space:nowrap}
 .pt-live-go:active{transform:scale(.97)}
 @media (max-width:420px){ .pt-live{flex-wrap:wrap} .pt-live-tx{flex:1 1 calc(100% - 50px)} .pt-live-go{width:100%} }
+
+/* ======================================================================
+   2026-12-30 v193 — 복지위기 알림(129) 공익 안내 (SOS 시트 · 행정안전부 · 보건복지부)
+   따뜻한 아이보리·골드 카드 · tel:129 바로 전화 + 「복지위기 알림」 앱 이름 복사(토스트)
+   외부 이동 링크 없음 · 16개 국어(없는 언어는 영어 폴백)
+   ====================================================================== */
+.pt-sos-card.wf{background:linear-gradient(180deg,#FFFBF0,#FFFFFF); border-color:#F0E1B8}
+.pt-sos-card.wf .pt-sos-h{margin:0 0 6px}
+.pt-wf-lead{margin:0 0 9px; font-size:11.8px; font-weight:700; line-height:1.55; color:#3B5452; word-break:keep-all; overflow-wrap:anywhere}
+.pt-sos-big.wf129{margin:0 0 7px; border-color:#F0C9B4; background:#FFFDFA}
+.pt-sos-big.wf129:active{background:#FFF5EC}
+.pt-sos-big.wf129 .em{background:#FFE8D6}
+.pt-sos-big.wf129 .tx b{color:#D4571F}
+.pt-sos-big.wf129 .go{color:#D9A98F}
+.pt-wf-copy{display:flex; align-items:center; justify-content:center; gap:5px; width:100%; min-height:44px; padding:0 11px;
+  border-radius:12px; border:1.5px solid #EFDCAA; background:#FFF8E4; color:#7A5A10;
+  font:800 12.5px/1.3 inherit; font-family:inherit; cursor:pointer; text-align:center; word-break:keep-all}
+.pt-wf-copy:active{transform:scale(.985); background:#FFF1CC}
+.pt-wf-hint{margin:8px 0 0; font-size:11px; font-weight:700; line-height:1.55; color:#6C7C79; word-break:keep-all; overflow-wrap:anywhere}
+html[dir="rtl"] .pt-sos-big.wf129{flex-direction:row-reverse}
+html[dir="rtl"] .pt-sos-big.wf129 .tx{text-align:right}

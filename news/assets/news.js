@@ -702,6 +702,33 @@
   };
   Object.keys(T_DAILY).forEach(function (k) { T[k] = T_DAILY[k]; });
 
+  /* =========================================================================
+     2026-12-30 v193 — 복지위기 알림(129) 공익 안내 바 (행정안전부 · 보건복지부)
+     · KO/EN/JA/ZH — EN/JA/ZH 화면 한글 누수 0 (복사되는 값만 공식 앱 이름 '복지위기 알림')
+     · 외부 이동 링크 없음 — tel:129 바로 전화 + 앱 이름 복사(토스트)만
+     ========================================================================= */
+  var T_WELFARE = {
+    wfBadge: { ko: '공익 안내', en: 'Public notice', ja: '公益のご案内', zh: '公益提示' },
+    wfTitle: { ko: '도움이 필요한 순간', en: 'When you need help', ja: '助けが必要なとき', zh: '需要帮助的时候' },
+    wfLead: {
+      ko: '나와 이웃의 경제적 어려움, 건강 문제, 고립\u2060·\u2060고독 등 복지위기 상황을 알려주세요.',
+      en: 'If you or a neighbour faces financial hardship, a health problem, or isolation and loneliness, please tell someone — welfare crisis support is here.',
+      ja: '自分や隣人の経済的な困難、健康問題、孤立・孤独などの福祉危機の状況をお知らせください。',
+      zh: '如您或邻里正面临经济困难、健康问题、孤立与孤独等福利危机，请告诉我们。'
+    },
+    wfCallSub: { ko: '보건복지상담 — 바로 전화', en: 'Welfare counselling — call now', ja: '保健福祉相談 — すぐに電話', zh: '保健福利咨询 — 立即致电' },
+    wfCopy: { ko: '복지위기 알림 앱 이름 복사', en: 'Copy app name', ja: 'アプリ名をコピー', zh: '复制应用名称' },
+    wfCopied: { ko: '앱 이름(복지위기 알림)을 복사했습니다.', en: 'App name copied.', ja: 'アプリ名をコピーしました。', zh: '已复制应用名称。' },
+    wfHint: {
+      ko: '복지위기 알림 앱 — 구글 플레이\u2060·\u2060앱스토어에서 앱 이름 검색 · 읍\u2060·\u2060면\u2060·\u2060동 행정복지센터 전화\u2060·\u2060방문',
+      en: 'Welfare Crisis Notification app — search the copied name in Google Play / App Store · or call or visit your local administrative welfare centre (eup·myeon·dong)',
+      ja: 'アプリ名をコピーして Google Play・App Store で検索 · 邑・面・洞の行政福祉センターへ電話・訪問',
+      zh: '复制应用名称后在 Google Play·App Store 搜索 · 或致电、到访邑·面·洞行政福利中心'
+    },
+    wfOrg: { ko: '행정안전부 · 보건복지부', en: 'Ministry of the Interior and Safety · Ministry of Health and Welfare', ja: '行政安全部 · 保健福祉部', zh: '行政安全部 · 保健福祉部' }
+  };
+  Object.keys(T_WELFARE).forEach(function (k) { T[k] = T_WELFARE[k]; });
+
   var INFO = {
     youth: {
       title: { ko: '청소년보호정책', en: 'Youth protection policy', ja: '青少年保護方針', zh: '青少年保护政策' },
@@ -2170,6 +2197,13 @@
       if (dcCopyBtn) {
         var dcTxt = dcCopyBtn.getAttribute('data-dc-copy') || '';
         if (dcTxt) copyText(dcTxt).then(function (ok) { toast(ok ? t('dcCopied') : dcTxt); });
+        return;
+      }
+
+      /* 2026-12-30 v193 — 복지위기 알림(129) 공익 안내: 앱 이름(공식 한국어 이름) 복사 */
+      var wfCopyBtn = e.target.closest('[data-wf-copy]');
+      if (wfCopyBtn) {
+        copyText('복지위기 알림').then(function (ok) { toast(ok ? t('wfCopied') : '복지위기 알림'); });
         return;
       }
 

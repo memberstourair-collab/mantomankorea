@@ -3,7 +3,13 @@
   © 2026 MAN TO MAN Korea · MEMBERS Tour. All rights reserved.
   https://mantomankorea.com/rights.html
 
-  ⚡ 통합 30초 모듈형 견적 시트 (v20261231a · mantoman-v199) — 2026-12-31
+  ⚡ 통합 30초 모듈형 견적 시트 (v20261231b · mantoman-v200) — 2026-12-31
+  · 🔐 v200 — 내 견적서 전용 링크(?quote=Q-XXXX-YYMMDD-XXXX) · 접수번호 + 연락처 끝 4자리로
+      서버(Supabase RPC lookup_unified_quote)에서 최신 rev 견적을 불러와 ✏️ 수정하기 → v2/v3 재요청
+      · 링크 자동 감지 → 인증 모달 · 「내 견적서」 상단 컴팩트 조회 카드 · 완료 카드/요약 복사/DB 메타에
+        「내 예약에서 확인 · 수정하기: https://mantomankorea.com/?quote={quote_code}」 자동 포함
+      · 조회 실패·RPC 미적용은 “일치하는 견적서를 찾지 못했거나 서버 조회 준비 중입니다” 한 문구로 통일
+      · 교직원 「숙소 제외」 배지 겹침 수정(칩 안쪽 인라인 배지)
   · 「한 맥락 · 하나의 폼 · 선택형 모듈」 — 4개 채널 탭 × 6개 모듈 칩 × 공통 4칸
       1) ✈️ 기업·출장   (corp    · Q-CORP- · 기본: 항공 + 호텔)
       2) 🏛️ 관공서·의전 (gov     · Q-GOV-  · 기본: 차량 + 가이드)
@@ -19,9 +25,9 @@
   ========================================================================== */
 (function () {
   'use strict';
-  if (window.UQ && window.UQ.v === '20261231a') return;
+  if (window.UQ && window.UQ.v === '20261231b') return;
 
-  var VERSION = '20261231a';
+  var VERSION = '20261231b';
   var DB = {
     url: 'https://bbrdnbmhdpkxvzoqtbjs.supabase.co',
     key: 'sb_publishable_KRQt77DpmURpjOVdbA8Qpg_plVaDsHT'
@@ -260,6 +266,32 @@
     resendLabel: { ko: '재요청', en: 'Re-request', ja: '再依頼', zh: '再次请求' },
     reqLine: { ko: '수정 요청 사유', en: 'Reason for change', ja: '修正依頼の理由', zh: '修改原因' },
 
+    /* 🔐 내 견적서 전용 링크 · 접수번호 + 연락처 끝 4자리 조회 (v200) */
+    lkTitle: { ko: '내 견적서 불러오기', en: 'Load my quote', ja: 'マイ見積書を読み込む', zh: '加载我的报价单' },
+    lkKick: { ko: 'MEMBERS TOUR · MY QUOTE', en: 'MEMBERS TOUR · MY QUOTE', ja: 'MEMBERS TOUR · MY QUOTE', zh: 'MEMBERS TOUR · MY QUOTE' },
+    lkSub: { ko: '접수번호와 연락처 끝 4자리를 넣으면 다른 기기에서도 내 견적서를 불러와 ✏️ 수정하고 다시 요청할 수 있어요.', en: 'Enter your quote no. and the last 4 digits of your phone to load your quote on another device, edit it and request again.', ja: '受付番号と電話番号の下4桁を入力すると、ほかの端末でもマイ見積書を読み込んで編集・再依頼できます。', zh: '输入受理编号和联系电话后4位，即可在其他设备加载您的报价单，修改后再次提交。' },
+    lkCardTitle: { ko: '다른 기기에서 접수번호로 불러오기', en: 'Load by quote no. from another device', ja: '別の端末で受付番号から読み込む', zh: '在其他设备用受理编号加载' },
+    lkCardSub: { ko: '카톡·메일로 받은 접수번호와 연락처 끝 4자리를 넣어 주세요.', en: 'Enter the quote no. you received and the last 4 digits of your phone.', ja: 'カカオ・メールで受け取った受付番号と電話番号の下4桁を入力してください。', zh: '请输入收到的受理编号与联系电话后4位。' },
+    lkCode: { ko: '접수번호', en: 'Quote no.', ja: '受付番号', zh: '受理编号' },
+    lkCodePh: { ko: 'Q-TCHR-261231-XXXX', en: 'Q-TCHR-261231-XXXX', ja: 'Q-TCHR-261231-XXXX', zh: 'Q-TCHR-261231-XXXX' },
+    lkLast4: { ko: '연락처 끝 4자리', en: 'Last 4 digits of phone', ja: '電話番号の下4桁', zh: '联系电话后4位' },
+    lkLast4Ph: { ko: '예: 1234', en: 'e.g. 1234', ja: '例：1234', zh: '例：1234' },
+    lkGo: { ko: '불러오기', en: 'Load', ja: '読み込む', zh: '加载' },
+    lkBusy: { ko: '불러오는 중…', en: 'Loading…', ja: '読み込み中…', zh: '加载中…' },
+    lkBadInput: { ko: '접수번호와 연락처 끝 4자리를 확인해 주세요.', en: 'Please check the quote no. and the last 4 digits.', ja: '受付番号と電話番号の下4桁を確認してください。', zh: '请检查受理编号和联系电话后4位。' },
+    lkNotFound: { ko: '일치하는 견적서를 찾지 못했거나 서버 조회 준비 중입니다.', en: 'We could not find a matching quote, or quote lookup is being prepared on the server.', ja: '一致する見積書が見つからないか、サーバーの照会準備中です。', zh: '未找到匹配的报价单，或服务器查询功能正在准备中。' },
+    lkOk: { ko: '견적서를 불러왔어요.', en: 'Quote loaded.', ja: '見積書を読み込みました。', zh: '已加载报价单。' },
+    lkDetailTitle: { ko: '불러온 내 견적서', en: 'My loaded quote', ja: '読み込んだマイ見積書', zh: '已加载的我的报价单' },
+    lkDetailSub: { ko: '최신 수정본을 불러왔어요. ✏️ 수정하기를 누르면 같은 접수번호로 다음 버전을 요청합니다.', en: 'The latest revision is loaded. Tap ✏️ Edit to request the next version with the same quote no.', ja: '最新の修正版を読み込みました。✏️ 修正を押すと同じ受付番号で次の版を依頼します。', zh: '已加载最新修订版。点 ✏️ 修改即可用同一受理编号提交下一版本。' },
+    lkAnother: { ko: '다른 접수번호로 불러오기', en: 'Load another quote no.', ja: '別の受付番号で読み込む', zh: '用其他受理编号加载' },
+    lkLoadOk: { ko: '불러온 견적', en: 'Loaded quote', ja: '読み込んだ見積', zh: '已加载的报价单' },
+    lkLinkLb: { ko: '내 예약에서 확인 · 수정하기', en: 'View & edit in My bookings', ja: 'マイ予約で確認・修正', zh: '在我的预约中查看·修改' },
+    lkCopyLink: { ko: '🔗 전용 링크 복사', en: '🔗 Copy link', ja: '🔗 専用リンクをコピー', zh: '🔗 复制专属链接' },
+    lkLinkCopied: { ko: '전용 링크를 복사했어요', en: 'Link copied', ja: '専用リンクをコピーしました', zh: '已复制专属链接' },
+    lkLinkNote: { ko: '링크를 받은 사람은 접수번호와 연락처 끝 4자리를 넣어야 열립니다.', en: 'Whoever opens the link must enter the quote no. and the last 4 digits of the phone.', ja: 'リンクを開いた人は受付番号と電話番号の下4桁を入力する必要があります。', zh: '打开链接的人须输入受理编号与联系电话后4位。' },
+    lkNote: { ko: '접수번호와 연락처 끝 4자리가 모두 맞아야 열립니다. 다른 사람의 견적서는 보이지 않아요.', en: 'Both the quote no. and the last 4 digits must match. Other people’s quotes are never shown.', ja: '受付番号と下4桁の両方が一致した場合のみ開きます。他人の見積書は表示されません。', zh: '受理编号与后4位都一致才能打开，不会显示他人的报价单。' },
+    sumAttach: { ko: '첨부 파일', en: 'Attachment', ja: '添付ファイル', zh: '附件' },
+
     d_jeju: { ko: '제주', en: 'Jeju', ja: '済州', zh: '济州' },
     d_busan: { ko: '부산', en: 'Busan', ja: '釜山', zh: '釜山' },
     d_japan: { ko: '일본', en: 'Japan', ja: '日本', zh: '日本' },
@@ -296,7 +328,9 @@
     channel: 'group', mods: {}, f: blankF(), ownHotel: false, forcedLang: false,
     source: 'tab', sourcePage: '', eventTitle: '', corpCode: '', code: '', crid: '',
     done: null, fail: null, lastPayload: null,
-    view: 'form',           /* form | done | list */
+    view: 'form',           /* form | done | list | lookup | detail */
+    lookup: { code: '', last4: '', busy: false, error: '', from: '' },
+    detailCode: '',
     myQuotes: [],           /* localStorage mm_my_quotes */
     editCode: '', editRev: 0,  /* 수정 중인 기존 견적 */
     regionCode: '', rrOpen: false, rrPicker: null,
@@ -387,8 +421,7 @@
         (blocked ? ' aria-disabled="true"' : '') + ' data-uq-mod="' + m + '">' +
         '<span class="uq-chip-e" aria-hidden="true">' + MOD_EMO[m] + '</span>' +
         '<span class="uq-chip-t">' + esc(t('mod_' + m)) + '</span>' +
-        (blocked ? '<em class="uq-chip-sub">' + esc(t('ownChip')) + '</em>' : '') +
-        '<span class="uq-chip-ck" aria-hidden="true">✓</span></button>';
+        (blocked ? '<em class="uq-chip-sub">' + esc(t('ownChip')) + '</em>' : '<span class="uq-chip-ck" aria-hidden="true">✓</span>') + '</button>';
     }).join('');
   }
   function ownBadgeHTML() {
@@ -1085,11 +1118,227 @@
       '<button type="button" class="uq-btn uq-btn-primary uq-myedit" data-uq-edit="' + esc(it.code) + '">' + esc(t('myEdit')) + '</button>' +
       '</article>';
   }
+  /* ---------------------------------------------------------------- 🔐 접수번호 + 연락처 끝 4자리로 내 견적서 불러오기 (v200) */
+  var UQ_CODE_RE = /^Q-(CORP|GOV|TCHR|GRP)-[0-9]{6}-[A-Z0-9]{4}$/;
+  function quoteLink(code) { return 'https://mantomankorea.com/?quote=' + encodeURIComponent(String(code || '')); }
+  function quoteLinkLine(code) { return t('lkLinkLb') + ': ' + quoteLink(code); }
+  function normQuoteCode(v) { return String(v == null ? '' : v).toUpperCase().replace(/[^A-Z0-9-]/g, '').slice(0, 24); }
+
+  function uqPickName(code) {
+    var PR = window.PRODUCTS || [];
+    for (var i = 0; i < PR.length; i++) {
+      if (PR[i] && PR[i].code === code) return (typeof window.pName === 'function') ? window.pName(PR[i]) : (PR[i].ko || PR[i].en || code);
+    }
+    return code;
+  }
+
+  /* RPC lookup_unified_quote 가 돌려준 견적 요약 1건 → mm_my_quotes 저장 모양으로 변환 */
+  function itemFromQuote(q) {
+    q = q || {};
+    var ch = CH[q.channel] ? q.channel : 'group';
+    var mods = [];
+    (Array.isArray(q.modules) ? q.modules : []).forEach(function (m) { if (MODS.indexOf(m) >= 0 && mods.indexOf(m) < 0) mods.push(m); });
+    if (!mods.length) mods = defaultMods(ch);
+    var f = blankF(); var src = q.f || {};
+    Object.keys(f).forEach(function (k) {
+      if (src[k] == null) return;
+      if (k === 'card') f.card = !!src[k]; else f[k] = String(src[k]);
+    });
+    if (q.dest && !f.dest) f.dest = String(q.dest);
+    if (q.date && !f.date) f.date = String(q.date);
+    if (q.nights != null && q.nights !== '' && !f.nights) f.nights = String(q.nights);
+    if (q.days != null && q.days !== '' && !f.days) f.days = String(q.days);
+    if (q.pax != null && q.pax !== '' && !f.pax) f.pax = String(q.pax);
+    if (f.level && ['normal', 'proto', 'vip'].indexOf(f.level) < 0) f.level = 'normal';
+    f.agree = true;
+    var pick = null;
+    if (q.pick) {
+      if (typeof q.pick === 'string') pick = { code: q.pick, name: uqPickName(q.pick) };
+      else if (q.pick.code) pick = { code: String(q.pick.code), name: q.pick.name || uqPickName(q.pick.code) };
+    }
+    var att = (q.attach && q.attach.name) ? { name: String(q.attach.name), kind: String(q.attach.kind || ''), chars: Number(q.attach.chars) || 0, summary: String(q.attach.summary || '') } : null;
+    return {
+      code: String(q.code || q.quote_code || ''), rev: Number(q.rev) > 0 ? Number(q.rev) : 1, channel: ch, modules: mods, own_hotel: !!q.own_hotel,
+      event_title: String(q.event_title || ''), region_code: String(q.region_code || ''), region_path: String(q.region_path || ''),
+      f: f, ai_type: String(q.event_type || q.ai_type || ''), ai_extras: (Array.isArray(q.extras) ? q.extras : []).slice(),
+      ai_budget: String(q.budget || ''), ai_hotel: String(q.hotel || ''), pick: pick, attach: att, ai_memo: '',
+      created_at: String(q.created_at || q.at || ''), updated_at: String(q.updated_at || q.at || new Date().toISOString()),
+      source: String(q.source || 'lookup'), last_diff: Array.isArray(q.diff) ? q.diff.slice(0, 12) : [], loaded_from: 'server'
+    };
+  }
+
+  function findMyQuote(code) {
+    for (var i = 0; i < (S.myQuotes || []).length; i++) if (S.myQuotes[i] && S.myQuotes[i].code === code) return S.myQuotes[i];
+    return null;
+  }
+  function mergeMyQuote(item) {
+    loadMyQuotes();
+    var idx = -1;
+    for (var i = 0; i < S.myQuotes.length; i++) if (S.myQuotes[i].code === item.code) { idx = i; break; }
+    var prev = idx >= 0 ? S.myQuotes[idx] : null;
+    item.created_at = (prev && prev.created_at) ? prev.created_at : (item.created_at || new Date().toISOString());
+    if (!item.updated_at) item.updated_at = new Date().toISOString();
+    if (idx >= 0) S.myQuotes.splice(idx, 1);
+    S.myQuotes.unshift(item);
+    storeMyQuotes();
+  }
+
+  /* 서버(Supabase RPC) 조회 — 실패·미적용·불일치는 모두 {ok:false} (존재 여부 비노출) */
+  function lookupQuoteRemote(code, last4) {
+    var url = DB.url.replace(/\/+$/, '') + '/rest/v1/rpc/lookup_unified_quote';
+    return fetch(url, {
+      method: 'POST',
+      headers: { 'apikey': DB.key, 'Authorization': 'Bearer ' + DB.key, 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      body: JSON.stringify({ p_quote_code: code, p_phone_last4: last4 })
+    }).then(function (r) {
+      if (!r.ok) return { ok: false, status: r.status };
+      return r.json().then(function (d) {
+        if (d && d.ok === true && d.quote && d.quote.code) return { ok: true, quote: d.quote };
+        return { ok: false, status: r.status };
+      }, function () { return { ok: false, status: r.status }; });
+    }).catch(function () { return { ok: false, status: 0 }; });
+  }
+
+  function runLookup() {
+    if (!S.lookup) S.lookup = { code: '', last4: '', busy: false, error: '', from: '' };
+    var L = S.lookup;
+    if (L.busy) return;
+    var cEl = $('uqLkCode'), lEl = $('uqLkLast');
+    if (cEl) L.code = normQuoteCode(cEl.value);
+    if (lEl) L.last4 = String(lEl.value || '').replace(/[^0-9]/g, '').slice(0, 4);
+    if (!UQ_CODE_RE.test(L.code) || !/^[0-9]{4}$/.test(L.last4)) {
+      L.error = 'bad'; paintAll(); return;
+    }
+    L.busy = true; L.error = '';
+    paintAll();
+    lookupQuoteRemote(L.code, L.last4).then(function (res) {
+      L.busy = false;
+      if (res && res.ok && res.quote) {
+        var item = itemFromQuote(res.quote);
+        mergeMyQuote(item);
+        S.detailCode = item.code;
+        S.done = null;
+        S.view = 'detail';
+        L.error = '';
+        paintAll();
+        toast(t('lkOk'));
+        try { window.dispatchEvent(new CustomEvent('uq:lookup', { detail: { code: item.code, rev: item.rev } })); } catch (e0) { }
+      } else {
+        L.error = 'notfound';
+        paintAll();
+      }
+    });
+  }
+
+  function lookupFormHTML(mini) {
+    var L = S.lookup || {};
+    var err = L.error ? (L.error === 'bad' ? t('lkBadInput') : t('lkNotFound')) : '';
+    return '<form id="uqLkForm" class="uq-lkform' + (mini ? ' uq-lkform-mini' : '') + '" novalidate autocomplete="off">' +
+      '<div class="uq-lkfields">' +
+        '<label class="uq-fld uq-lkf-code"><span>' + esc(t('lkCode')) + '</span>' +
+          '<input class="uq-input uq-input-lg" id="uqLkCode" data-uq-lk="code" type="text" inputmode="text" autocapitalize="characters" autocorrect="off" spellcheck="false" maxlength="24" value="' + esc(L.code || '') + '" placeholder="' + esc(t('lkCodePh')) + '"></label>' +
+        '<label class="uq-fld uq-lkf-last"><span>' + esc(t('lkLast4')) + '</span>' +
+          '<input class="uq-input uq-input-lg" id="uqLkLast" data-uq-lk="last4" type="tel" inputmode="numeric" maxlength="4" value="' + esc(L.last4 || '') + '" placeholder="' + esc(t('lkLast4Ph')) + '"></label>' +
+        '<button type="submit" class="uq-btn uq-btn-primary uq-lkgo" id="uqLkGo" data-uq-lk-go' + (L.busy ? ' disabled aria-busy="true"' : '') + '>' + (L.busy ? '<span class="uq-spin" aria-hidden="true"></span> ' + esc(t('lkBusy')) : '🔓 ' + esc(t('lkGo'))) + '</button>' +
+      '</div>' +
+      '<div class="uq-lk-err" id="uqLkErr" role="alert"' + (err ? '' : ' hidden') + '>⚠️ ' + esc(err) + '</div>' +
+    '</form>';
+  }
+
+  function lookupHTML() {
+    var L = S.lookup || {};
+    return '<div class="uq-myview uq-lkview">' +
+      '<div class="uq-hero"><span class="uq-kicker">' + esc(t('lkKick')) + '</span><h1 id="uqH1">🔐 ' + esc(t('lkTitle')) + '</h1><p>' + esc(t('lkSub')) + '</p></div>' +
+      '<div class="uq-card uq-lkcard">' +
+        lookupFormHTML(false) +
+        '<p class="uq-lk-note">🔒 ' + esc(t('lkNote')) + '</p>' +
+      '</div>' +
+      '<div class="uq-done-acts">' +
+        '<button type="button" class="uq-btn" data-uq-my>📋 ' + esc(t('myQuotes')) + '</button>' +
+        '<button type="button" class="uq-btn uq-btn-ghost" data-uq-close>' + esc(t('closeBtn')) + '</button>' +
+      '</div>' +
+    '</div>';
+  }
+
+  function detailRows(it) {
+    var ch = CH[it.channel] ? it.channel : 'group';
+    var f = it.f || {};
+    var rows = [];
+    rows.push([t('sumChannel'), CH[ch].emo + ' ' + chLabel(ch)]);
+    if (it.modules && it.modules.length) rows.push([t('sumMods'), modLabelsOf(it.modules).join(' · ')]);
+    if (ch === 'teacher') rows.push([t('sumOwn'), it.own_hotel ? t('yes') : t('no')]);
+    if (it.event_title) rows.push([t('sumEvent'), it.event_title]);
+    var rp = it.region_path || (it.region_code ? uqCodePath(it.region_code) : '');
+    if (rp) rows.push([t('sumRegion'), rp]);
+    if (f.dest) rows.push([t('sumDest'), f.dest]);
+    if (f.date || f.nights || f.days) rows.push([t('sumWhen'), whenText(f)]);
+    if (f.pax) rows.push([t('sumPax'), t('paxUnit').replace('{n}', f.pax)]);
+    if (it.ai_type) rows.push([t('sumType'), t('t_' + it.ai_type)]);
+    if (it.ai_extras && it.ai_extras.length) rows.push([t('requestLb'), it.ai_extras.map(function (x) { return t('x_' + x); }).join(', ')]);
+    if (it.ai_budget) rows.push([t('budgetLb'), it.ai_budget]);
+    if (ch === 'corp' && f.company) rows.push([t('f_company'), f.company]);
+    if (ch === 'corp' && f.card) rows.push([t('c_card'), t('yes')]);
+    if (ch === 'gov' && f.org) rows.push([t('f_org'), f.org]);
+    if (ch === 'gov') {
+      var lv = t('lv_normal');
+      for (var i = 0; i < LEVEL_KEYS.length; i++) if (LEVEL_KEYS[i][0] === f.level) lv = t(LEVEL_KEYS[i][1]);
+      rows.push([t('f_level'), lv]);
+    }
+    if (ch === 'teacher' && f.school) rows.push([t('f_school'), f.school]);
+    if (ch === 'group') {
+      if (f.gtype) { var gt = f.gtype; for (var j = 0; j < GTYPE_KEYS.length; j++) if (GTYPE_KEYS[j][0] === f.gtype) gt = t(GTYPE_KEYS[j][1]); rows.push([t('f_gtype'), gt]); }
+      if (f.hgrade) { var hg = f.hgrade; for (var k = 0; k < HGRADE_KEYS.length; k++) if (HGRADE_KEYS[k][0] === f.hgrade) hg = t(HGRADE_KEYS[k][1]); rows.push([t('f_hgrade'), hg]); }
+    }
+    if (it.pick && it.pick.code) rows.push([t('sumPicked'), it.pick.name + ' (' + it.pick.code + ')']);
+    if (it.attach && it.attach.name) rows.push([t('sumAttach'), it.attach.name]);
+    if (it.last_diff && it.last_diff.length && Number(it.rev) > 1) rows.push([t('diffTitle'), it.last_diff.join(' / ')]);
+    if (f.name) rows.push([t('f_name'), f.name]);
+    if (f.phone) rows.push([t('f_phone'), f.phone]);
+    if (f.email) rows.push([t('f_email'), f.email]);
+    return rows;
+  }
+
+  function detailHTML() {
+    loadMyQuotes();
+    var it = findMyQuote(S.detailCode) || (S.myQuotes || [])[0];
+    if (!it) return lookupHTML();
+    var ch = CH[it.channel] ? it.channel : 'group';
+    var rev = Number(it.rev) || 1;
+    var mods = (it.modules || []).map(function (m) { return '<span class="uq-mchip">' + MOD_EMO[m] + ' ' + esc(t('mod_' + m)) + '</span>'; }).join('');
+    var rows = detailRows(it);
+    var f = it.f || {};
+    var memoLb = t('f_memo').replace(/\s*[\(（].*[\)）]\s*$/, '');
+    return '<div class="uq-myview uq-detailview">' +
+      '<div class="uq-hero"><span class="uq-kicker">' + esc(t('lkKick')) + '</span><h1 id="uqH1">🗂️ ' + esc(t('lkDetailTitle')) + '</h1><p>' + esc(t('lkDetailSub')) + '</p></div>' +
+      '<article class="uq-mycard uq-detailcard" id="uqDetailCard" data-uq-mycode="' + esc(it.code) + '">' +
+        '<div class="uq-mycard-hd"><b>' + esc(it.code) + '</b><span class="uq-vbadge on">v' + esc(String(rev)) + '</span></div>' +
+        '<div class="uq-mycard-ch">' + CH[ch].emo + ' ' + esc(chLabel(ch)) + (it.own_hotel ? ' · ' + esc(t('ownChip')) : '') +
+          (it.loaded_from === 'server' ? ' <span class="uq-vbadge">☁ ' + esc(t('lkLoadOk')) + '</span>' : '') + '</div>' +
+        '<div class="uq-sum-mods">' + mods + '</div>' +
+        '<dl class="uq-sum-dl">' + rows.map(function (r) {
+          return '<div><dt>' + esc(r[0]) + '</dt><dd>' + esc(r[1]) + '</dd></div>';
+        }).join('') + '</dl>' +
+        (f.memo ? '<div class="uq-detail-memo"><b>' + esc(memoLb) + '</b><p>' + esc(f.memo) + '</p></div>' : '') +
+        '<button type="button" class="uq-btn uq-btn-primary uq-myedit" data-uq-edit="' + esc(it.code) + '">' + esc(t('myEdit')) + '</button>' +
+      '</article>' +
+      '<div class="uq-done-acts">' +
+        '<button type="button" class="uq-btn" data-uq-my>📋 ' + esc(t('myQuotes')) + '</button>' +
+        '<button type="button" class="uq-btn" data-uq-open-lookup>🔐 ' + esc(t('lkAnother')) + '</button>' +
+        '<button type="button" class="uq-btn uq-btn-ghost" data-uq-close>' + esc(t('closeBtn')) + '</button>' +
+      '</div>' +
+    '</div>';
+  }
+
   function listHTML() {
     loadMyQuotes();
     var list = S.myQuotes || [];
     return '<div class="uq-myview">' +
       '<div class="uq-hero"><span class="uq-kicker">' + esc(t('kicker')) + '</span><h1 id="uqH1">📋 ' + esc(t('myTitle')) + '</h1><p>' + esc(t('mySub')) + '</p></div>' +
+      '<section class="uq-card uq-lkcard uq-lkcard-mini" id="uqLkCard">' +
+        '<div class="uq-card-hd"><b>🔐 ' + esc(t('lkCardTitle')) + '</b><small>' + esc(t('lkCardSub')) + '</small></div>' +
+        lookupFormHTML(true) +
+        '<p class="uq-lk-note">🔒 ' + esc(t('lkNote')) + '</p>' +
+      '</section>' +
       (list.length
         ? '<div class="uq-mylist">' + list.map(myQuoteCardHTML).join('') + '</div>'
         : '<div class="uq-emptymy">📭 ' + esc(t('myEmpty')) + '</div>') +
@@ -1239,6 +1488,11 @@
           }).join('') + '</dl>' +
         '</div>' +
         '<div class="uq-route"><b>🧭 ' + esc(t('routeLabel')) + '</b><p>' + esc(t(CH[ch].route)) + '</p></div>' +
+        '<div class="uq-linkbox" id="uqLinkBox">' +
+          '<p class="uq-linkline" id="uqLinkLine">🔗 ' + esc(quoteLinkLine(d.code || '')) + '</p>' +
+          '<div class="uq-linkacts"><button type="button" class="uq-btn" data-uq-copy-link>' + esc(t('lkCopyLink')) + '</button></div>' +
+          '<p class="uq-linknote">🔒 ' + esc(t('lkLinkNote')) + '</p>' +
+        '</div>' +
         '<div class="uq-done-acts">' +
           '<button type="button" class="uq-btn uq-btn-primary" data-uq-copy>📋 ' + esc(t('copyBtn')) + '</button>' +
           '<button type="button" class="uq-btn" data-uq-my>📋 ' + esc(t('myQuotes')) + '</button>' +
@@ -1290,6 +1544,8 @@
     var host = $('uqContent'); if (!host) return;
     S.rrPicker = null;
     if (S.view === 'list') host.innerHTML = listHTML();
+    else if (S.view === 'lookup') host.innerHTML = lookupHTML();
+    else if (S.view === 'detail') host.innerHTML = detailHTML();
     else if (S.done) host.innerHTML = doneHTML();
     else host.innerHTML = formHTML();
     if (S.view === 'form' && !S.done) { try { paintRegion(); } catch (e0) { } }
@@ -1305,6 +1561,8 @@
     S.aiBusy = false; S.aiType = ''; S.aiExtras = []; S.aiBudget = ''; S.aiHotel = ''; S.attach = null;
     S.aiOpen = false; S.aiMemo = '';
     S.pick = null;
+    S.lookup = { code: '', last4: '', busy: false, error: '', from: '' };
+    S.detailCode = '';
   }
 
   function mapRegionText(preset) {
@@ -1415,9 +1673,79 @@
     S.open = false;
   }
 
+  /* 🔐 v200 — 전용 링크(?quote=CODE) 자동 감지 · 「내 예약 › 내 견적서」 진입 */
+  function openLookupView(code, from) {
+    resetState();
+    S.lang = detectLang();
+    loadMyQuotes();
+    S.view = 'lookup';
+    S.source = 'lookup'; S.sourcePage = (location.pathname || '/') + (location.search || '');
+    S.lookup = { code: normQuoteCode(code || ''), last4: '', busy: false, error: '', from: from || 'link' };
+    try {
+      var dr = document.getElementById('mmMenuDrawer');
+      if (dr && dr.classList.contains('on')) { var mc = document.getElementById('mmMenuClose'); if (mc) mc.click(); }
+    } catch (e3) { }
+    var ov = ensureOverlay();
+    S.open = true;
+    paintAll();
+    ov.classList.add('on');
+    ov.removeAttribute('aria-hidden');
+    document.documentElement.classList.add('uq-lock');
+    var sc = $('uqScroll'); if (sc) sc.scrollTop = 0;
+    return ov;
+  }
+  function openMyView(opts) {
+    opts = opts || {};
+    resetState();
+    S.lang = opts.lang ? normLang(opts.lang) : detectLang();
+    S.channel = CH[opts.channel] ? opts.channel : 'group';
+    S.source = opts.source ? String(opts.source) : 'mybookings';
+    try { S.sourcePage = (location.pathname || '/') + (location.hash || ''); } catch (e0) { S.sourcePage = '/'; }
+    loadMyQuotes();
+    S.view = 'list';
+    S.lookup = { code: '', last4: '', busy: false, error: '', from: 'mybookings' };
+    try {
+      var dr = document.getElementById('mmMenuDrawer');
+      if (dr && dr.classList.contains('on')) { var mc = document.getElementById('mmMenuClose'); if (mc) mc.click(); }
+    } catch (e3) { }
+    var ov = ensureOverlay();
+    S.open = true;
+    paintAll();
+    ov.classList.add('on');
+    ov.removeAttribute('aria-hidden');
+    document.documentElement.classList.add('uq-lock');
+    var sc = $('uqScroll'); if (sc) sc.scrollTop = 0;
+    return ov;
+  }
+  function quoteFromUrl() {
+    try {
+      var m = String(location.search || '').match(/[?&]quote=([^&#]*)/i);
+      if (!m) return '';
+      return normQuoteCode(trim(decodeURIComponent(m[1].replace(/\+/g, ' '))));
+    } catch (e) { return ''; }
+  }
+  var LINK_OPENED = false;
+  function maybeOpenQuoteLink() {
+    if (LINK_OPENED) return; LINK_OPENED = true;
+    var q = quoteFromUrl();
+    if (!q) return;
+    openLookupView(q, 'link');
+  }
+
   /* ------------------------------------------------------------ 입력 처리 */
   function onInput(e) {
     var el = e.target; if (!el || !el.getAttribute) return;
+    if (el.getAttribute('data-uq-lk')) {
+      var lk = el.getAttribute('data-uq-lk');
+      if (!S.lookup) S.lookup = { code: '', last4: '', busy: false, error: '', from: '' };
+      if (lk === 'last4') {
+        var d4 = String(el.value || '').replace(/[^0-9]/g, '').slice(0, 4);
+        if (el.value !== d4) el.value = d4;
+        S.lookup.last4 = d4;
+      } else { S.lookup.code = normQuoteCode(el.value); }
+      if (S.lookup.error) { S.lookup.error = ''; var eb = $('uqLkErr'); if (eb) eb.hidden = true; }
+      return;
+    }
     if (el.id === 'uqAiText') { S.aiMemo = el.value; return; }
     var k = el.getAttribute('data-uq-f'); if (!k) return;
     if (el.type === 'checkbox') return;
@@ -1455,12 +1783,23 @@
   }
 
   function onClick(e) {
-    var tEl = e.target && e.target.closest ? e.target.closest('[data-uq-close],[data-uq-tab],[data-uq-mod],[data-uq-dest],[data-uq-pax],[data-uq-copy],[data-uq-new],[data-uq-rr-toggle],[data-uq-rec],[data-uq-my],[data-uq-myback],[data-uq-edit],#uqAiGo') : null;
+    var tEl = e.target && e.target.closest ? e.target.closest('[data-uq-close],[data-uq-tab],[data-uq-mod],[data-uq-dest],[data-uq-pax],[data-uq-copy],[data-uq-copy-link],[data-uq-open-lookup],[data-uq-new],[data-uq-rr-toggle],[data-uq-rec],[data-uq-my],[data-uq-myback],[data-uq-edit],#uqAiGo') : null;
     if (!tEl) return;
     if (tEl.id === 'uqAiGo') { e.preventDefault(); try { uqAiRun(); } catch (eA) { } return; }
     if (tEl.hasAttribute('data-uq-close')) { e.preventDefault(); close(); return; }
     if (tEl.hasAttribute('data-uq-new')) { e.preventDefault(); var ch = S.channel, src = S.source, sp = S.sourcePage; var lg = S.lang; resetState(); S.channel = ch; S.source = src; S.sourcePage = sp; S.lang = lg; paintAll(); return; }
     if (tEl.hasAttribute('data-uq-copy')) { e.preventDefault(); copySummary(); return; }
+    if (tEl.hasAttribute('data-uq-copy-link')) {
+      e.preventDefault();
+      var lcCode = (S.done && S.done.code) || S.detailCode || '';
+      copyText(quoteLink(lcCode), function () { toast(t('lkLinkCopied')); });
+      return;
+    }
+    if (tEl.hasAttribute('data-uq-open-lookup')) {
+      e.preventDefault();
+      S.lookup = { code: '', last4: '', busy: false, error: '', from: 'detail' };
+      S.view = 'lookup'; paintAll(); return;
+    }
     /* 📋 내 견적서 목록 ↔ 폼/완료 */
     if (tEl.hasAttribute('data-uq-my')) {
       e.preventDefault();
@@ -1603,7 +1942,8 @@
       modules: mods, own_hotel: ch === 'teacher' ? !!S.ownHotel : false,
       event_title: S.eventTitle || '', source: S.source, source_page: S.sourcePage,
       dest: trim(f.dest), date: trim(f.date), nights: f.nights ? Number(f.nights) : null, days: f.days ? Number(f.days) : null,
-      pax: f.pax ? Number(f.pax) : null, lang: S.lang, at: at
+      pax: f.pax ? Number(f.pax) : null, lang: S.lang, at: at,
+      link: quoteLink(code)
     };
     if (S.corpCode) meta.corp_code = S.corpCode;
     if (S.regionCode) { meta.region_code = S.regionCode; meta.region_path = uqCodePathKo(S.regionCode); }
@@ -1613,10 +1953,17 @@
     if (S.pick) meta.pick = S.pick.code;
     if (S.attach && S.attach.status === 'ok') meta.attach = { name: S.attach.name, kind: S.attach.kind, chars: S.attach.chars };
     if (rev > 1 && diff && diff.length) meta.diff = diff.slice();
+    /* 🔐 v200 — 다른 기기에서 접수번호 + 연락처 끝 4자리로 불러올 때 입력값을 그대로 복원할 스냅샷 */
+    meta.snap = {
+      memo: trim(f.memo).slice(0, 800), company: trim(f.company).slice(0, 60), card: !!f.card,
+      org: trim(f.org).slice(0, 80), level: f.level || 'normal', school: trim(f.school).slice(0, 80),
+      gtype: f.gtype || '', hgrade: f.hgrade || ''
+    };
 
     var L = [];
     L.push('[통합견적 · ' + chL + (rev > 1 ? ' · 수정 v' + rev : '') + '] ' + code + (anchor ? ' · ' + anchor : ''));
     L.push('접수번호: ' + code);
+    L.push(quoteLinkLine(code));
     if (rev > 1) L.push('수정 버전: v' + rev + ' (같은 접수번호로 재요청)');
     L.push('채널: ' + chL + ' (' + ch + ')');
     L.push('선택 모듈: ' + (modLabels.length ? modLabels.join(', ') : '-'));
@@ -1669,6 +2016,7 @@
     var ch = d.channel || S.channel;
     var L = [];
     L.push('[통합견적] ' + (d.code || '') + ' · v' + (d.rev || 1));
+    if (d.code) L.push(quoteLinkLine(d.code));
     L.push('채널: ' + chLabel(ch));
     if (d.modules && d.modules.length) L.push('모듈: ' + modLabelsOf(d.modules).join(' + '));
     if (ch === 'teacher') L.push('자체 숙소: ' + (d.own_hotel ? t('yes') : t('no')));
@@ -1681,21 +2029,23 @@
     if (d.diff && d.diff.length) L.push('변경 내역: ' + d.diff.join(' / '));
     return L.join('\n');
   }
-  function copySummary() {
-    var txt = summarize();
+  function copyText(txt, okFn) {
     function fallback() {
       try {
         var ta = document.createElement('textarea');
         ta.value = txt; ta.style.position = 'fixed'; ta.style.left = '-9999px';
         document.body.appendChild(ta); ta.select(); document.execCommand('copy'); document.body.removeChild(ta);
       } catch (e0) { }
-      toast(t('copied'));
+      if (okFn) okFn();
     }
     try {
       if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(txt).then(function () { toast(t('copied')); }).catch(fallback);
+        navigator.clipboard.writeText(txt).then(function () { if (okFn) okFn(); }).catch(fallback);
       } else fallback();
     } catch (e1) { fallback(); }
+  }
+  function copySummary() {
+    copyText(summarize(), function () { toast(t('copied')); });
   }
 
   /* ------------------------------------------------------------ 제출 */
@@ -1710,6 +2060,8 @@
   }
 
   function onSubmit(e) {
+    if (e.target && e.target.id === 'uqLkForm') { e.preventDefault(); try { runLookup(); } catch (eL) { } return; }
+    if (!e.target || e.target.id !== 'uqForm') return;
     e.preventDefault();
     if (S.busy) return;
     var f = S.f, ch = S.channel;
@@ -1823,6 +2175,9 @@
     v: VERSION,
     open: open,
     close: close,
+    openMyQuotes: openMyView,
+    openLookup: function (code) { return openLookupView(code || '', 'link'); },
+    link: quoteLink,
     state: S,
     lang: function () { return S.lang; },
     t: t
@@ -1835,6 +2190,8 @@
       var lg = detectLang();
       if (lg !== S.lang) { S.lang = lg; paintAll(); }
     }, 900);
+    /* 🔐 v200 — 전용 링크 ?quote=Q-XXXX-YYMMDD-XXXX 로 들어오면 인증 모달 자동 열기 */
+    setTimeout(function () { try { maybeOpenQuoteLink(); } catch (eQ) { } }, 50);
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
   else boot();

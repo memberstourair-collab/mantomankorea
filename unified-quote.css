@@ -3,7 +3,9 @@
   © 2026 MAN TO MAN Korea · MEMBERS Tour. All rights reserved.
   https://mantomankorea.com/rights.html
 
-  ⚡ 통합 30초 모듈형 견적 시트 (v20261231a · mantoman-v199) — 2026-12-31
+  ⚡ 통합 30초 모듈형 견적 시트 (v20261231b · mantoman-v200) — 2026-12-31
+  · v200 — 🔐 전용 링크 인증 모달 · 접수번호 + 연락처 끝 4자리 조회 카드 · 불러온 견적 상세 · 전용 링크 박스
+    · 교직원 「숙소 제외」 배지 인라인화(아래 가이드 칩과 겹침 제거)
   · unified-quote.js 와 한 쌍 · 클래스 접두사 uq-
   · 딥 틸(#0F6B66) · 시그니처 틸(#0E8A84) · 골드(#C9A84C) · 민트 화이트(#F6FAF9/#FFFFFF)
   · 라운드 카드 16px · 세그먼트 탭 · 큰 터치 버튼 44~46px · 모바일 390px 우선
@@ -149,7 +151,10 @@ html.uq-lock, html.uq-lock body { overflow: hidden !important; }
 .uq-chip.on .uq-chip-ck{background:var(--uq-teal); border-color:var(--uq-teal); color:#fff}
 .uq-chip.off{opacity:.5; cursor:default}
 .uq-chip.off:hover{border-color:var(--uq-line) !important; background:#FCFEFD}
-.uq-chip-sub{display:block; position:absolute; right:8px; bottom:-16px; font-style:normal; font-size:9.5px; font-weight:800; color:var(--uq-gold-d); white-space:nowrap}
+.uq-chip.off .uq-chip-t{flex:0 1 auto}
+/* v200 — 「숙소 제외」 배지를 칩 밖(absolute bottom:-16px)에 두지 않고 칩 안쪽 인라인 배지로 — 아래 가이드 칩과의 2px 겹침 제거 */
+.uq-chip-sub{flex:0 0 auto; margin-left:auto; display:inline-flex; align-items:center; padding:2px 6px; border-radius:999px; background:var(--uq-gold-soft); border:1px solid var(--uq-gold-line); font-style:normal; font-size:9.5px; font-weight:800; line-height:1.25; color:var(--uq-gold-d); white-space:nowrap}
+.uq-chip.off .uq-chip-sub{background:#fff}
 .uq-ownbadge{
   margin:10px 0 0; padding:9px 11px; border-radius:11px; background:var(--uq-gold-soft);
   border:1px solid var(--uq-gold-line); color:var(--uq-gold-d); font-size:12px; font-weight:800; line-height:1.45;
@@ -451,6 +456,40 @@ html.uq-lock, html.uq-lock body { overflow: hidden !important; }
 .uq-mycard-meta{margin:7px 0 0; font-size:12px; font-weight:700; color:var(--uq-mut); line-height:1.55}
 .uq-myedit{width:100%; min-height:46px; margin-top:10px; border-radius:12px !important; font-size:13px; font-weight:900}
 .uq-emptymy{padding:22px 14px; text-align:center; border-radius:var(--uq-r); background:#fff; border:1px dashed var(--uq-teal-line); font-size:12.8px; font-weight:700; color:var(--uq-mut); line-height:1.6}
+
+/* ==========================================================================
+   v200 추가 — 🔐 전용 링크 인증 모달 · 접수번호 + 끝 4자리 조회 · 불러온 견적 상세 · 전용 링크 박스
+   ========================================================================== */
+.uq-lkfields{display:grid; grid-template-columns:1fr; gap:8px}
+.uq-lkfields .uq-fld{margin:0}
+.uq-lkf-code .uq-input{letter-spacing:.02em; text-transform:uppercase; font-variant-numeric:tabular-nums}
+.uq-lkf-last .uq-input{letter-spacing:.2em; font-variant-numeric:tabular-nums}
+.uq-lkgo{width:100%; min-height:48px; font-size:14px; border-radius:12px !important}
+.uq-lk-err{margin:9px 0 0; padding:9px 12px; border-radius:11px; background:#FDF1EE; border:1px solid #F3C8BF; color:#8E2F22; font-size:12.2px; font-weight:800; line-height:1.5}
+.uq-lk-note{margin:10px 0 0; font-size:11px; font-weight:600; color:var(--uq-mut); line-height:1.55}
+.uq-lkcard{margin:0 0 12px}
+.uq-lkcard-mini .uq-card-hd small{flex:1 1 100%}
+.uq-lkcard-mini .uq-lkfields{grid-template-columns:minmax(0,1fr) 92px; gap:8px}
+.uq-lkcard-mini .uq-lkgo{grid-column:1 / -1}
+
+.uq-linkbox{margin:12px 0 0; padding:11px 12px 10px; text-align:left; border-radius:14px; background:#F4FBF9; border:1px solid var(--uq-teal-line)}
+.uq-linkline{margin:0; font-size:12.2px; font-weight:800; color:var(--uq-teal); line-height:1.55; overflow-wrap:anywhere; word-break:break-all}
+.uq-linkacts{display:flex; gap:8px; margin:9px 0 0}
+.uq-linkacts .uq-btn{min-height:42px; font-size:12.4px}
+.uq-linknote{margin:8px 0 0; font-size:10.8px; font-weight:600; color:var(--uq-mut); line-height:1.5}
+
+.uq-detailcard{margin:0 0 12px}
+.uq-detailview .uq-sum-dl{margin-top:10px}
+.uq-detail-memo{margin:10px 0 0; padding:10px 12px; border-radius:12px; background:#F8FCFB; border:1px solid var(--uq-line)}
+.uq-detail-memo b{display:block; font-size:11.6px; font-weight:800; color:var(--uq-mut); margin-bottom:4px}
+.uq-detail-memo p{margin:0; font-size:12.6px; font-weight:700; color:#1D3B38; line-height:1.6; white-space:pre-wrap; overflow-wrap:anywhere}
+
+@media (min-width:560px){
+  .uq-lkfields{grid-template-columns:1.5fr .8fr auto; align-items:end}
+  .uq-lkfields .uq-lkgo{width:auto; padding:6px 18px}
+  .uq-lkcard-mini .uq-lkfields{grid-template-columns:1.4fr .8fr auto}
+  .uq-lkcard-mini .uq-lkgo{grid-column:auto}
+}
 
 @media (min-width:760px){
   .uq-ai-row{flex-wrap:nowrap}

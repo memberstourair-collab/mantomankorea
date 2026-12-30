@@ -373,6 +373,16 @@ ul.list li:before{content:"";position:absolute;left:2px;top:8px;width:5px;height
 .tabs{display:flex;gap:6px;padding:14px 18px 0}
 .tabs button{flex:1;height:38px;border-radius:11px;background:var(--sand);font-size:12.5px;font-weight:800;color:var(--ink2)}
 .tabs button.on{background:var(--ink);color:#fff}
+/* 🔐 v200 — 내 예약 상단 「📋 내 견적서 (조회 · 수정하기)」 진입 카드 */
+.mm-mq-entry{display:flex;align-items:center;gap:10px;width:100%;margin:12px 0 0;padding:12px 13px;border-radius:15px;text-align:left;background:linear-gradient(135deg,#E8F7F4 0%,#FBF3DD 100%);border:1.5px solid var(--teal-line);color:var(--ink)}
+.mm-mq-entry:active{transform:scale(.99)}
+.mm-mq-ic{flex:0 0 auto;width:38px;height:38px;border-radius:12px;display:grid;place-items:center;font-size:19px;background:#fff;border:1px solid var(--teal-line)}
+.mm-mq-tx{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;gap:2px}
+.mm-mq-tx b{font-size:13.8px;font-weight:800;letter-spacing:-.02em;color:var(--teal-deep)}
+.mm-mq-tx b em{font-style:normal;font-weight:800;color:var(--teal)}
+.mm-mq-tx small{font-size:11.2px;font-weight:600;color:var(--ink2);line-height:1.4}
+.mm-mq-cnt{flex:0 0 auto;display:inline-grid;place-items:center;min-width:22px;height:22px;padding:0 6px;border-radius:999px;background:var(--teal-deep);color:#fff;font-size:11px;font-style:normal;font-weight:800}
+.mm-mq-go{flex:0 0 auto;font-size:18px;font-weight:700;color:var(--teal)}
 .exp{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px dashed var(--line);font-size:13px}
 .exp small{color:var(--muted);font-size:11px}
 .sum{display:flex;justify-content:space-between;align-items:center;background:var(--ivory);border-radius:12px;padding:11px 13px;margin:12px 0;font-size:13px}
@@ -1625,7 +1635,7 @@ html[dir="rtl"] .wfx-c-wx, html[dir="rtl"] .wfx-c-fx { text-align: right; }
 <link rel="stylesheet" href="pass.css?v=20261217b">
 <link rel="stylesheet" href="pp-tools.css?v=20261230a">
 <link rel="stylesheet" href="checklist.css?v=20261230a">
-<link rel="stylesheet" href="unified-quote.css?v=20261231c">
+<link rel="stylesheet" href="unified-quote.css?v=20261231d">
 <style id="wrap-cjk-2026-12-16">
 /* 2026-12-16 — 일본어·중국어는 띄어쓰기가 없어 word-break:keep-all 이면 한 줄이 끊기지 않습니다.
    그 긴 줄이 카드 폭을 밀어내 문서 폭이 510px 까지 벌어지던 문제(맨투맨 ?lang=ja)를 막습니다. */
@@ -7658,12 +7668,23 @@ function finishBooking(b) {
 }
 
 /* ---- my bookings / group expenses -------------------------------------- */
+function mmMyQuotesCount() {
+  try { var a = JSON.parse(localStorage.getItem('mm_my_quotes') || '[]'); return Array.isArray(a) ? a.filter(function (x) { return x && x.code; }).length : 0; } catch (e) { return 0; }
+}
 function openMyBookings(tab) {
   tab = tab || 'lookup';
   if (window.MM_NAV && MM_NAV.enter) MM_NAV.enter({ k: 'sheet', fn: 'openMyBookings', args: [tab] });
+  var mqN = mmMyQuotesCount();
+  var mqCard = '<button type="button" class="mm-mq-entry" data-act="myquotes-open">' +
+    '<span class="mm-mq-ic" aria-hidden="true">📋</span>' +
+    '<span class="mm-mq-tx"><b>내 견적서 <em>(조회 · 수정하기)</em></b><small>접수번호 · 연락처 끝 4자리로 불러와 ✏️ 수정 · 재요청 (v2 · v3)</small></span>' +
+    (mqN ? '<em class="mm-mq-cnt" aria-label="내 견적서 ' + mqN + '건">' + mqN + '</em>' : '') +
+    '<span class="mm-mq-go" aria-hidden="true">›</span>' +
+  '</button>';
   var html = '<button class="close" data-act="close-sheet" aria-label="닫기">✕</button>' +
     '<div class="body" style="padding-top:20px"><h3>내 예약</h3>' +
     '<p class="note" style="margin-top:2px">예약번호로 접수한 예약의 진행 상황을 확인합니다. 예약은 서버에 접수되며, 결제 연동 전 단계에서는 접수 완료 · 담당자 확인 중으로 표시되고 담당자가 상담으로 확정합니다.</p>' +
+    mqCard +
     '<div class="tabs" style="padding:14px 0 0"><button data-tab="lookup" class="' + (tab === 'lookup' ? 'on' : '') + '">예약 조회</button>' +
     '<button data-tab="expense" class="' + (tab === 'expense' ? 'on' : '') + '">공동경비</button></div>' +
     '<div id="mbBody"></div></div>';
@@ -13886,6 +13907,11 @@ document.addEventListener('click', function (e) {
   else if (act === 'copy') { copyProduct(el.dataset.code); }
   else if (act === 'guide-print') { e.preventDefault(); mmGuidePrint(el.dataset.code); }
   else if (act === 'mybookings') { e.preventDefault(); openMyBookings(); }
+  else if (act === 'myquotes-open') {
+    /* 🔐 v200 — 내 예약 › 「📋 내 견적서 (조회 · 수정하기)」 → 통합 견적 「내 견적서」 목록 + 접수번호/끝 4자리 조회 + ✏️ 수정 · 재요청 */
+    e.preventDefault();
+    try { if (window.UQ && UQ.openMyQuotes) UQ.openMyQuotes({ source: 'mybookings' }); else if (window.openUnifiedQuote) window.openUnifiedQuote({ source: 'mybookings' }); } catch (eMq) { }
+  }
   else if (act === 'inquiry') { e.preventDefault(); openInquiry('general'); }
   else if (act === 'group-inquiry') {
     e.preventDefault();
@@ -15255,7 +15281,7 @@ faInit();
 <script src="mta-reviews.js?v=20261217a" defer></script>
 <script src="mta-notify.js?v=20261221a" defer></script>
 <script src="mta-seller.js?v=20261228a" defer></script>
-<script src="mta-book.js?v=20261228a" defer></script>
+<script src="mta-book.js?v=20261231a" defer></script>
 <script src="mm-book-hooks.js?v=20261216a" defer></script>
 <!-- 📺 엠라이브 (M-Live) · 엠튜브 쇼핑관 — 라이브쇼핑 영상 + 바로 예약 / 장바구니 (2026-12-19) -->
 <script src="mm-live.js?v=20261219c" defer></script>
@@ -15620,7 +15646,7 @@ html[dir="rtl"] .hl-m-back{left:auto;right:10px}
 @media(max-width:420px){.mm-back-btn{padding:0 13px;font-size:13px}.mm-sheet-nav .mm-back-btn{padding:0 14px}}
 </style>
 <!-- ⚡ 통합 30초 모듈형 견적 시트 (unified-quote.js · 2026-12-31 v199) — 4채널 탭 × 6모듈 칩 × 공통 4칸 -->
-<script src="unified-quote.js?v=20261231c" defer></script>
+<script src="unified-quote.js?v=20261231d" defer></script>
 <!-- ✅ 여행 서류 체크리스트 자동 생성기 (#checklist · 2026-12-30) — checklist.css / checklist.js (두 사이트 바이트 동일) -->
 <script src="checklist.js?v=20261230a" defer></script>
 </body>

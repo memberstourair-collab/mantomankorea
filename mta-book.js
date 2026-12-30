@@ -14,7 +14,7 @@
 */
 (function () {
   'use strict';
-  var V = '20261225b';
+  var V = '20261231a';
   if (window.MTA_BOOK && window.MTA_BOOK.v === V) return;
 
   var DS = document.documentElement.getAttribute('data-site') ||
@@ -638,6 +638,32 @@
     return '<div class="mbk-agent" style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;background:#F5FAF9;border:1px solid #DDF0EC;border-radius:11px;padding:8px 10px;margin:0 0 8px;font-size:11.5px;font-weight:800;color:#0D6E6B">🔗 ' +
       (LANG === 'ko' ? (/^CORP-/.test(ag) ? '기업 코드' : '판매사 코드') : (/^CORP-/.test(ag) ? 'Corporate code' : 'Seller code')) + ' <b style="color:#0B8F8C">' + esc(ag) + '</b></div>';
   }
+  /* 📋 v200 — 「내 예약」 상단 「내 견적서 (조회 · 수정하기)」 진입 카드 (mm_my_quotes 보관 건수 배지) */
+  function mqCount() {
+    try {
+      var a = JSON.parse(localStorage.getItem('mm_my_quotes') || '[]');
+      return Array.isArray(a) ? a.filter(function (x) { return x && x.code; }).length : 0;
+    } catch (e) { return 0; }
+  }
+  function quoteEntryHTML() {
+    var n = mqCount();
+    var l = String(LANG || 'ko');
+    var ko = l.indexOf('ko') === 0;
+    var ja = l.indexOf('ja') === 0;
+    var zh = l.indexOf('zh') === 0;
+    var lb = ko ? '내 견적서' : (ja ? 'マイ見積書' : (zh ? '我的报价单' : 'My quotes'));
+    var lb2 = ko ? '(조회 · 수정하기)' : (ja ? '（照会・修正）' : (zh ? '（查询·修改）' : '(view · edit)'));
+    var sub = ko ? '접수번호 · 연락처 끝 4자리로 불러와 ✏️ 수정 · 재요청 (v2 · v3)'
+      : (ja ? '受付番号と電話番号の下4桁で読み込み、修正・再依頼（v2・v3）'
+      : (zh ? '用受理编号和联系电话后4位加载，修改并重新提交（v2·v3）'
+      : 'Load with quote no. + last 4 digits of phone, then edit & request again (v2 · v3)'));
+    return '<button type="button" class="mbk-mq" data-mbk-quotes>' +
+      '<span class="mbk-mq-ic" aria-hidden="true">📋</span>' +
+      '<span class="mbk-mq-tx"><b>' + esc(lb) + ' <em>' + esc(lb2) + '</em></b><small>' + esc(sub) + '</small></span>' +
+      (n ? '<em class="mbk-mq-n" aria-label="' + n + '">' + n + '</em>' : '') +
+      '<span class="mbk-mq-go" aria-hidden="true">›</span></button>';
+  }
+
   function panelHTML() {
     if (S.view === 'done') return doneHTML();
     var h = '<div class="mbk-head"><div class="mbk-h-tx"><b>🧺 ' + esc(T('myBook')) +
@@ -647,6 +673,7 @@
       '</select>' +
       '<button type="button" class="mbk-x" data-mbk-close aria-label="' + esc(T('close')) + '">✕</button></div>';
     h += agentLine();
+    h += quoteEntryHTML();
 
     if (!S.cart.length) {
       h += '<div class="mbk-empty"><span>🧺</span><b>' + esc(T('cartEmpty')) + '</b><p>' + esc(T('cartEmptySub')) + '</p></div>';
@@ -717,6 +744,14 @@
       '.mbk-h-tx{flex:1;min-width:0}.mbk-h-tx b{display:block;font-size:16px;letter-spacing:-.02em}.mbk-h-tx small{color:#6B7E8A;font-size:11px}',
       '.mbk-lang{border:1px solid var(--mbk-line);border-radius:9px;font-size:11px;padding:5px 6px;background:#fff;color:#3B5462;max-width:104px}',
       '.mbk-x{border:0;background:var(--mbk-soft);width:30px;height:30px;border-radius:999px;font-size:15px;color:#557;cursor:pointer}',
+      '.mbk-mq{display:flex;align-items:center;gap:9px;width:100%;margin:10px 0 4px;padding:11px 12px;border-radius:14px;text-align:left;background:linear-gradient(135deg,#E8F7F4 0%,#FBF3DD 100%);border:1.5px solid #C6ECE6;color:var(--mbk-ink);cursor:pointer;font:inherit}',
+      '.mbk-mq-ic{flex:0 0 auto;width:36px;height:36px;border-radius:11px;display:grid;place-items:center;font-size:18px;background:#fff;border:1px solid #C6ECE6}',
+      '.mbk-mq-tx{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;gap:1px}',
+      '.mbk-mq-tx b{font-size:13.4px;font-weight:800;letter-spacing:-.02em;color:var(--mbk-deep)}',
+      '.mbk-mq-tx b em{font-style:normal;font-weight:800;color:#0C8E88}',
+      '.mbk-mq-tx small{font-size:10.8px;font-weight:600;color:#3B5462;line-height:1.4}',
+      '.mbk-mq-n{flex:0 0 auto;display:inline-grid;place-items:center;min-width:22px;height:22px;padding:0 6px;border-radius:999px;background:var(--mbk-deep);color:#fff;font-size:11px;font-style:normal;font-weight:900}',
+      '.mbk-mq-go{flex:0 0 auto;font-size:18px;font-weight:700;color:#0C8E88}',
       '.mbk-empty{text-align:center;padding:26px 8px}.mbk-empty span{font-size:30px}.mbk-empty b{display:block;margin:6px 0 2px;font-size:14px}.mbk-empty p{color:#6B7E8A;font-size:12px;margin:0}',
       '.mbk-list{display:grid;gap:8px;margin:10px 0}',
       '.mbk-it{border:1px solid var(--mbk-line);border-radius:14px;padding:9px 11px;background:#fff}',
@@ -878,6 +913,12 @@
     var t = e.target;
     var hit = function (sel) { return t && t.closest ? t.closest(sel) : null; };
     var a;
+    if (hit('[data-mbk-quotes]')) {
+      /* 📋 v200 — 내 예약 › 내 견적서 (조회 · 수정하기) → 통합 견적 「내 견적서」 목록 + 접수번호/끝 4자리 조회 + ✏️ 수정 · 재요청 */
+      e.preventDefault();
+      try { if (window.UQ && UQ.openMyQuotes) UQ.openMyQuotes({ source: 'mybookings' }); else if (window.openUnifiedQuote) window.openUnifiedQuote({ source: 'mybookings' }); } catch (e0) { }
+      return;
+    }
     if (hit('[data-mbk-close]')) { close(); return; }
     if (hit('[data-mbk-clear]')) { clearAll(); return; }
     if ((a = hit('[data-mbk-del]'))) { remove(a.getAttribute('data-mbk-del')); return; }

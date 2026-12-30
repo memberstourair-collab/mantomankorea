@@ -124,3 +124,13 @@ SL 휴먼타임즈(SL Human Times) 프로토타입의 사진은 위키미디어 
 ## 2026-12-30 — 대한항공·아시아나 통합 마일리지 가이드 기사 사진 (신규 0장 · 기존 사진 재사용 2장)
 
 - 새 사진을 추가하지 않고 기존 사진을 재사용했습니다 — incheon.jpg(대표)·gimhae.jpg(본문) : 대한항공·아시아나 통합 마일리지 가이드 기사. 두 장 모두 위 표의 Wikimedia Commons 자유 라이선스 자료사진입니다.
+
+## 2026-12-31 — SL 휴먼타임즈 12/31 기사 2편 사진 (신규 2장 · 재사용 2장)
+
+| 파일 | 설명 | Commons 파일 문서 | 저작자 | 라이선스 |
+|---|---|---|---|---|
+| marathon_seoul.jpg | 2014 서울 국제마라톤 결승선 (U.S. Army photo) | https://commons.wikimedia.org/wiki/File:Leisure_%E2%80%93_Steel_team_runs_Seoul_International_Marathon_140316-A-ME210-077.jpg | Capt. Kelly Pickett (U.S. Army) | Public domain (미국 정부 저작물) |
+| marathon_tokyo.jpg | 2020 도쿄마라톤 히비야도리 | https://commons.wikimedia.org/wiki/File:Tokyo_Marathon_2020_(Hibiya-dori).JPG | Abasaa | Public domain (기권) |
+
+- 위키미디어 공용 원본을 880px 폭 JPEG로 다시 저장해 사이트 안에 넣었습니다. (marathon_seoul · marathon_tokyo: 2027 런트립 가이드 기사)
+- 새 사진을 추가하지 않고 기존 사진을 재사용했습니다 — incheon.jpg(대표)·gimhae.jpg(본문) : 2027년 1월 1일부터 바뀌는 여행·비자 규칙 기사. 두 장 모두 위 표의 Wikimedia Commons 자유 라이선스 자료사진입니다.

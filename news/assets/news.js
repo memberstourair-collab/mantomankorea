@@ -221,10 +221,10 @@
     tickerTag: { ko: '현장', en: 'FIELD', ja: '現場', zh: '现场' },
     tickerNew: { ko: '오늘', en: 'TODAY', ja: '今日', zh: '今日' },
     tickerText: {
-      ko: '대한항공·아시아나 마일리지 통합 시행… 기존 아시아나 마일리지 10년간 그대로, 스카이패스 전환 탑승 1:1·제휴 0.82 … 중구상공회, 1월 13일 오전 11시 신년인사회',
-      en: 'Korean Air–Asiana mileage integration in effect — Asiana mileage kept separate for 10 years; SKYPASS conversion 1:1 for flights, 0.82 for partners … Jung-gu Chamber of Commerce New Year Reception on 13 January, 11 a.m.',
-      ja: '大韓航空・アシアナ航空のマイレージ統合スタート… アシアナマイルは10年間そのまま、スカイパス移行は搭乗1対1・提携1対0.82 … 中区商工会、1月13日午前11時に新年の集い',
-      zh: '大韩航空·韩亚航空里程整合正式实施……韩亚里程保留10年，转SKYPASS乘机1:1、合作1:0.82……中区商工会议所1月13日上午11时举行新年迎春会'
+      ko: '2027년 1월 1일부터 보조배터리 100Wh·말레이시아 건강신고·싱가포르 SAF·K-ETA 면제 연장… 2027 런트립 가이드 — 대구 2/28·서울 3/21·도쿄 3/7, 골드코스트는 1월 8일 추첨 마감',
+      en: 'From 1 January 2027: 100Wh power banks, Malaysia health declaration, Singapore SAF levy, K-ETA waiver extended … 2027 run-trip guide — Daegu Feb 28, Seoul Mar 21, Tokyo Mar 7; Gold Coast ballot closes Jan 8',
+      ja: '2027年1月1日からモバイルバッテリー100Wh・マレーシア健康申告・シンガポールSAF・K-ETA免除延長… 2027ラン・トリップガイド——大邱2/28・ソウル3/21・東京3/7、ゴールドコーストは1月8日抽選締切',
+      zh: '2027年1月1日起充电宝100Wh·马来西亚健康申报·新加坡SAF·K-ETA免签延长……2027跑步旅行指南——大邱2/28·首尔3/21·东京3/7，黄金海岸抽签1月8日截止'
     }
   };
 

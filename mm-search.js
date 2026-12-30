@@ -172,6 +172,7 @@
     { id: 'inquiry', ic: '💌', t: '문의하기', te: 'Contact us', d: '카톡 · 메일 · 전화 상담', kw: '문의 상담 카톡 inquiry contact', run: function () { if (typeof window.openInquiry === 'function') window.openInquiry('general'); } },
     { id: 'genie', ic: '✨', t: '지니 AI 상담', te: 'Genie AI chat', d: '상품 추천 · 일정 상담', kw: 'AI 상담 챗봇 지니 genie', run: function () { var b = document.getElementById('genieFab'); if (b) b.click(); } },
     { id: 'bohun', ic: '🎖️', t: '국가유공자 · 보훈 우대', te: 'Veterans benefits', d: 'KTX·철도 · 고궁·입장권 우대 · 보훈단체 맞춤', kw: '보훈 국가유공자 우대 bohun', run: function () { goReveal('#bohun'); } },
+    { id: 'teacher', ic: '🎓', t: '교직원 · 교육가족 전용관', te: 'Teachers & education families', d: '방학 맞춤 · 연수·학단 · 복지포털 안내', kw: '교직원 교육가족 교원공제 더케이 학단 수학여행 방학여행 교직원연수 teacher', run: function () { goReveal('#teacher'); } },
     { id: 'brand', ic: '🏛️', t: 'MEMBERS TOUR GROUP', te: 'MEMBERS TOUR GROUP', d: '모체 + 5개 브랜드 · 브랜드 섹션', kw: '브랜드 그룹 brand members', run: function () { goReveal('#brand'); } },
     { id: 'about', ic: '📘', t: '브랜드 스토리', te: 'Brand story', d: 'About · 모체 정의 · 슬로건 · 그룹 구조', kw: '브랜드 스토리 소개 about', run: function () { goReveal('#about'); } },
     { id: 'members', ic: '🤝', t: '멤버스투어 B2B', te: 'MEMBERS TOUR B2B', d: 'memberstourkorea.com · 인바운드 여행 DMC · B2B', kw: '멤버스투어 b2b memberstour', url: 'https://memberstourkorea.com' },

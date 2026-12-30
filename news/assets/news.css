@@ -338,6 +338,15 @@ html[lang^="zh"] .mast-title{letter-spacing:.1em;font-size:clamp(13px,1.4vw,17px
 .org-link:hover,.org-link:focus-visible{border-color:var(--gold-2);background:rgba(212,178,74,.3);color:#ffffff;outline:none}
 .org-link .org-ext{flex:none;font-size:11px;color:#f6e3a1;line-height:1}
 .foot-orgs-help{margin:13px 0 0;padding-top:10px;border-top:1px dashed rgba(212,178,74,.4);font-size:12px;font-weight:700;line-height:1.55;color:#e6f0ec;word-break:keep-all;overflow-wrap:anywhere}
+/* 2026-12-30 v195 — 지역 상공회 카드: (사)서울특별시 중구상공회 (외부 이탈 0% · 외부 <a href> 없음 · 공식 홈페이지 주소 복사 + tel: 사무국 전화만) */
+.org-card{display:flex;flex-direction:column;gap:8px;padding:11px 12px 10px;border:1px solid rgba(246,227,161,.45);border-radius:9px;background:rgba(0,0,0,.18)}
+.org-card-hd{display:flex;flex-wrap:wrap;align-items:baseline;gap:3px 10px}
+.org-card-name{font-size:13.4px;font-weight:800;color:#ffffff;line-height:1.4;word-break:keep-all;overflow-wrap:anywhere}
+.org-card-meta{font-size:12px;font-weight:600;color:#e6f0ec;line-height:1.5;word-break:keep-all;overflow-wrap:anywhere}
+.org-link.org-copy,.org-link.org-tel{cursor:pointer;font-family:inherit;appearance:none;-webkit-appearance:none;text-align:left}
+.org-link .org-num{flex:none;margin-left:2px;color:#f6e3a1;font-variant-numeric:tabular-nums}
+.org-card-url{margin:0;font-size:12px;line-height:1.5;color:#e6f0ec;word-break:break-all}
+.org-card-url code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11.6px;color:#f6e3a1}
 .foot-legal{
   margin:0 0 18px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 30px;
   border-top:1px solid rgba(201,162,39,.28);border-bottom:1px solid rgba(201,162,39,.28);padding:16px 0;font-size:12.5px;

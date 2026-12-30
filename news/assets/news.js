@@ -113,6 +113,14 @@
     orgKata: { ko: '한국여행업협회 (KATA)', en: 'KATA (Korea Travel Agents)', ja: '韓国旅行業協会 (KATA)', zh: '韩国旅行业协会 (KATA)' },
     orgKta: { ko: '한국관광협회중앙회 (KTA)', en: 'KTA (Korea Tourism Association)', ja: '韓国観光協会中央会 (KTA)', zh: '韩国观光协会中央会 (KTA)' },
     orgBizinfo: { ko: '기업마당 (지원사업 포털)', en: 'Bizinfo (SME Support)', ja: 'Bizinfo（中小企業支援事業）', zh: 'Bizinfo（中小企业扶持）' },
+    /* 2026-12-30 v195 — 지역 상공회 카드: (사)서울특별시 중구상공회 (외부 링크 없음 · 공식 홈페이지 주소 복사 + tel: 사무국 전화) */
+    orgsLocal: { ko: '지역 상공회', en: 'Local Chamber of Commerce', ja: '地域商工会', zh: '地方商工会议所' },
+    orgJunggu: { ko: '(사)서울특별시 중구상공회', en: 'Jung-gu Chamber of Commerce, Seoul (Inc.)', ja: '（社）ソウル特別市中区商工会', zh: '（社）首尔特别市中区商工会议所' },
+    orgJungguMeta: { ko: '중구구민회관 1층 · 동대문역사문화공원역 13·14번 출구', en: '1F Jung-gu Community Center · Dongdaemun History & Culture Park Stn. exits 13–14', ja: '中区民会館 1階 · 東大門歴史文化公園駅 13・14番出口', zh: '中区民会馆1层 · 东大门历史文化公园站13·14号出口' },
+    orgJungguCopy: { ko: '공식 홈페이지 주소 복사', en: 'Copy website address', ja: '公式サイトの住所をコピー', zh: '复制官网地址' },
+    orgJungguCopied: { ko: '중구상공회 공식 홈페이지 주소를 복사했습니다.', en: 'Jung-gu Chamber of Commerce website address copied.', ja: '中区商工会公式サイトの住所をコピーしました。', zh: '已复制中区商工会议所官网地址。' },
+    orgJungguTel: { ko: '사무국 전화', en: 'Secretariat', ja: '事務局電話', zh: '事务局电话' },
+    orgJungguUrlLbl: { ko: '공식 홈페이지', en: 'Official website', ja: '公式サイト', zh: '官网' },
     orgTraveltimes: { ko: '여행신문', en: 'Travel Times', ja: '旅行新聞 (Travel Times)', zh: '旅行新闻 (Travel Times)' },
     orgGtn: { ko: '세계여행신문', en: 'Global Travel News (GTN)', ja: '世界旅行新聞 (GTN)', zh: '世界旅行新闻 (GTN)' },
     orgTravelinfo: { ko: '여행정보신문', en: 'Travel Info News', ja: '旅行情報新聞', zh: '旅行信息新闻' },
@@ -213,10 +221,10 @@
     tickerTag: { ko: '현장', en: 'FIELD', ja: '現場', zh: '现场' },
     tickerNew: { ko: '오늘', en: 'TODAY', ja: '今日', zh: '今日' },
     tickerText: {
-      ko: '2027년 방한객 2,608만·해외여행 3,105만 명 \'역대 최대\' 전망… 한·중 하늘길·지방공항·해외카드 결제가 관건 … 2027 화천산천어축제 1월 9일 개막·예약 얼음낚시 예매 내일(31일) 오후 3시',
-      en: '2027 forecast: 26.08 million inbound visitors and 31.05 million outbound trips, both record highs — Korea–China skies, local airports and overseas card payments are the test … Hwacheon Sancheoneo Ice Festival opens 9 January, reserved ice-fishing booking tomorrow (31st) at 3 p.m.',
-      ja: '2027年は訪韓客2,608万人・海外旅行3,105万人で過去最多の見通し——韓中航空路・地方空港・海外カード決済が鍵 … 2027華川サンチョノ氷祭り1月9日開幕・予約氷釣り販売は明日31日午後3時',
-      zh: '2027年访韩游客2,608万、海外旅行3,105万人均创历史新高——韩中航线、地方机场与海外银行卡支付成关键……2027华川山鳟鱼冰节1月9日开幕·预约冰钓预售明日（31日）下午3时'
+      ko: '중구상공회, 1월 13일 오전 11시 신년인사회… 1~3월 연말정산·AI·정책자금 무료 실무교육 … 2027년 방한객 2,608만·해외여행 3,105만 명 \'역대 최대\' 전망',
+      en: 'Jung-gu Chamber of Commerce New Year Reception on 13 January, 11 a.m. … free hands-on courses on year-end tax, AI and policy funding from January to March … 2027 forecast: 26.08 million inbound visitors and 31.05 million outbound trips, both record highs',
+      ja: '中区商工会、1月13日午前11時に新年の集い… 1〜3月は年末精算・AI・政策資金の無料実務研修 … 2027年は訪韓客2,608万人・海外旅行3,105万人で過去最多の見通し',
+      zh: '中区商工会议所1月13日上午11时举行新年迎春会……1—3月年末结算、AI、政策资金免费实务培训……2027年访韩游客2,608万、海外旅行3,105万人均创历史新高'
     }
   };
 
@@ -2204,6 +2212,14 @@
       var wfCopyBtn = e.target.closest('[data-wf-copy]');
       if (wfCopyBtn) {
         copyText('복지위기 알림').then(function (ok) { toast(ok ? t('wfCopied') : '복지위기 알림'); });
+        return;
+      }
+
+      /* 2026-12-30 v195 — (사)서울특별시 중구상공회 카드: 공식 홈페이지 주소 복사 (외부 링크 없음 · 주소 복사 + tel: 만) */
+      var jgCopyBtn = e.target.closest('[data-org-copy]');
+      if (jgCopyBtn) {
+        var jgUrl = jgCopyBtn.getAttribute('data-org-copy') || '';
+        if (jgUrl) copyText(jgUrl).then(function (ok) { toast(ok ? t('orgJungguCopied') : jgUrl); });
         return;
       }
 

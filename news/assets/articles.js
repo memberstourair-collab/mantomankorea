@@ -1,6 +1,107 @@
 /* SL Human Times — sample articles (창간 준비호 샘플 콘텐츠) */
 window.HLT_ARTICLES = [
  {
+  "id": "junggu-chamber-2026-review-2027-newyear-programs",
+  "cat": "korea",
+  "date": "2026-12-30T18:30:00+09:00",
+  "read": 8,
+  "byline": {
+   "ko": "SL 휴먼타임즈 서울·비즈니스 취재팀 / 사진 자료사진",
+   "en": "Reporting by SL Human Times Seoul & Business desk / Photos: file",
+   "ja": "取材・文 SL ヒューマンタイムズ ソウル・ビジネス取材班／写真＝資料",
+   "zh": "采访·文 SL 人类时报 首尔·商业采访组／照片＝资料"
+  },
+  "place": {
+   "ko": "서울 중구",
+   "en": "Jung-gu, Seoul",
+   "ja": "ソウル・中区",
+   "zh": "首尔·中区"
+  },
+  "title": {
+   "ko": "사단법인 출범 원년 넘은 중구상공회, 1월 13일 신년인사회·AI·정책자금 실무교육으로 2027년 연다",
+   "en": "Jung-gu Chamber of Commerce, past its first year as an incorporated association, opens 2027 with a 13 January New Year Reception and hands-on AI and policy-funding courses",
+   "ja": "社団法人としての初年度を越えた中区商工会、1月13日の新年の集いとAI・政策資金の実務教育で2027年を開く",
+   "zh": "走完社团法人首个年头的首尔中区商工会议所，以1月13日新年迎春会和AI、政策资金实务培训开启2027年"
+  },
+  "dek": {
+   "ko": "사단법인 서울특별시 중구상공회가 2027년 1월 13일(수) 오전 11시 중구상공회 교육장에서 '2027년 정미년(丁未年) 중구상공회 신년인사회'를 연다. 참석 대상은 상공회 임원이며, 11시부터 11시 40분까지 신년인사회를 연 뒤 11시 40분부터 오후 1시까지 점심 식사를 한다. 2001년 11월 창립해 2025년 12월 14일 사단법인으로 전환 출범한 중구상공회는 2026년 법인 전환 뒤 첫 정기총회(3월 25일)에서 약 2억 9천만 원 규모의 예산을 확정하고, 제22기 최고경영자과정(CEO아카데미)을 4월 9일 개강해 6월 12일 수료식까지 이어 갔다. 2027년 1~3월에는 연말정산·AI 업무 자동화·숏폼 홍보영상·AI 검색 마케팅·정책자금을 다루는 무료·실무 교육이 이어진다. 사무국 02-752-0604, 공식 홈페이지 jung-gu.seoulcci.korcham.net.",
+   "en": "The Jung-gu Chamber of Commerce, Seoul, an incorporated association, holds its 2027 Jeongmi-year (Year of the Goat) New Year Reception at 11 a.m. on Wednesday 13 January 2027 in its lecture room on the first floor of the Jung-gu Community Center, at exits 13 and 14 of Dongdaemun History & Culture Park Station. Attendance is for chamber executives: the reception runs 11:00–11:40, followed by lunch from 11:40 to 13:00. Founded in November 2001 and incorporated on 14 December 2025, the chamber approved a budget of about KRW 290 million at its first general meeting as a corporation (25 March 2026) and ran its 22nd CEO Academy from 9 April to the closing ceremony on 12 June. From January to March 2027 it offers free, hands-on courses on year-end tax settlement, AI office automation, short-form promo video, AI search marketing and policy funding. Secretariat 02-752-0604; official website jung-gu.seoulcci.korcham.net.",
+   "ja": "社団法人ソウル特別市中区商工会は2027年1月13日（水）午前11時、中区商工会の研修室で「2027年丁未年 中区商工会 新年の集い」を開く。研修室は東大門歴史文化公園駅13・14番出口すぐの中区民会館1階にある。対象は商工会の役員で、11時から11時40分まで新年の集い、11時40分から午後1時まで昼食を行う。2001年11月に創立し、2025年12月14日に社団法人へ移行して発足した中区商工会は、法人化後初の定期総会（3月25日）で約2億9,000万ウォンの予算を確定し、第22期最高経営者課程（CEOアカデミー）を4月9日に開講して6月12日の修了式につなげた。2027年1〜3月には年末精算・AI業務自動化・ショート動画・AI検索マーケティング・政策資金を扱う無料・実務研修が続く。事務局 02-752-0604、公式サイト jung-gu.seoulcci.korcham.net。",
+   "zh": "社团法人首尔特别市中区商工会议所将于2027年1月13日（周三）上午11时，在中区商工会议所培训室举行“2027丁未年中区商工会议所新年迎春会”。培训室位于东大门历史文化公园站13、14号出口旁的中区民会馆1层。参加对象为商工会议所理事：11:00—11:40举行新年迎春会，11:40—13:00共进午餐。中区商工会议所2001年11月创立，2025年12月14日转为社团法人；2026年法人化后的首次定期总会（3月25日）确定了约2.9亿韩元预算，第22期最高经营者课程（CEO学院）4月9日开班、6月12日举行结业式。2027年1—3月还将举办年末结算、AI办公自动化、短视频、AI搜索营销、政策资金等免费实务培训。事务局 02-752-0604，官网 jung-gu.seoulcci.korcham.net。"
+  },
+  "img": {
+   "src": "assets/img/deoksugung_wall.jpg",
+   "cap": {
+    "ko": "덕수궁 돌담길. 중구상공회는 2026년 11월 11~13일 이 길에서 행복나눔 판매전을 열었다. (자료사진)",
+    "en": "The Deoksugung Palace stone-wall road. From 11 to 13 November 2026 the Jung-gu Chamber of Commerce held its Happiness-Sharing Sale here. (File photo)",
+    "ja": "徳寿宮の石垣道。中区商工会は2026年11月11〜13日、この道で幸せ分かち合い販売会を開いた。（資料写真）",
+    "zh": "德寿宫石墙路。中区商工会议所于2026年11月11—13日在此举办“幸福分享”展销会。（资料照片）"
+   }
+  },
+  "inline": {
+   "src": "assets/img/myeongdong.jpg",
+   "cap": {
+    "ko": "명동 거리. 중구는 명동·남대문·동대문역사문화공원·덕수궁 등 서울 도심 상권을 품고 있다. (자료사진)",
+    "en": "Myeongdong street. Jung-gu is home to Myeongdong, Namdaemun, Dongdaemun History & Culture Park and Deoksugung. (File photo)",
+    "ja": "明洞の街路。中区には明洞・南大門・東大門歴史文化公園・徳寿宮などソウルの都心商圏がある。（資料写真）",
+    "zh": "明洞街景。中区拥有明洞、南大门、东大门历史文化公园、德寿宫等首尔市中心商圈。（资料照片）"
+   }
+  },
+  "pass": {
+   "city": {
+    "ko": "서울 중구",
+    "en": "Jung-gu, Seoul",
+    "ja": "ソウル・中区",
+    "zh": "首尔·中区"
+   },
+   "kind": "korea",
+   "note": {
+    "ko": "서울 중구 도심과 덕수궁·동대문 일대 여행 상담은 맨투맨 국내 여행(#domestic)·글로벌 라이프관(#living), 기업·단체 일정은 /corp/ 기업·단체 전용관에서. 서울 소식은 Korea Pass에서.",
+    "en": "For travel in central Jung-gu, Deoksugung and Dongdaemun, see MAN TO MAN Korea domestic travel (#domestic) and Global Living (#living); corporate and group itineraries at the corporate desk, /corp/. Seoul news continues on Korea Pass.",
+    "ja": "ソウル中区の都心・徳寿宮・東大門一帯の旅行相談はマントゥマンの国内旅行（#domestic）・グローバルライフ館（#living）、企業・団体の日程は/corp/企業・団体専用館で。ソウルのニュースはKorea Passで。",
+    "zh": "首尔中区市中心与德寿宫、东大门一带的旅行咨询请在ManToMan Korea国内旅行（#domestic）·全球生活馆（#living），企业·团体行程请在/corp/企业·团体专用馆。首尔消息见Korea Pass。"
+   }
+  },
+  "body": {
+   "ko": [
+    "사단법인 서울특별시 중구상공회가 2027년 1월 13일(수) 오전 11시 중구상공회 교육장에서 '2027년 정미년(丁未年) 중구상공회 신년인사회'를 개최한다. 교육장은 동대문역사문화공원역 13·14번 출구에서 바로 닿는 중구구민회관 1층에 있다. 이번 신년인사회의 참석 대상은 상공회 임원이며, 11시부터 11시 40분까지 신년인사회를 연 뒤 11시 40분부터 오후 1시까지 점심 식사를 한다. 중구상공회는 2001년 11월 창립해 중구 상공업계를 대표하는 단체로 활동해 왔고, 2025년 12월 14일 사단법인으로 전환해 새 출발을 했다. 이창환 회장이 이끌고 있다.",
+    "2026년은 중구상공회가 사단법인으로 출범한 뒤 첫해였다. 3월 25일 정기총회는 법인 전환 이후 처음 열린 총회로, 약 2억 9천만 원 규모의 예산을 확정했다. 4월 9일에는 제22기 최고경영자과정(CEO아카데미)을 88명이 개강했고, 6월 12일 수료식에는 97명이 자리했다. 상반기가 총회와 교육으로 문을 열었다면 하반기는 회원·임원이 함께하는 행사로 채워졌다. 9월 5일 임원 힐링여행은 대부도·제부도에서 73명이 참석했고, 11월 4일 제10회 중구상공회장배 골프대회는 포천힐마루CC에서 48명이 겨뤘다.",
+    "11월은 일정이 특히 촘촘했다. 11월 11일부터 13일까지 사흘간 덕수궁 돌담길에서 2026 행복나눔 판매전을 열었고, 11월 19일부터 23일까지는 임원 19명이 라오스로 임원 해외 워크숍을 다녀왔다. 12월 4일에는 송년회로 한 해를 마무리했다. 중구상공회는 골프회·산우회·아우름 봉사단·컬처클럽 등 4개 산하 단체도 운영한다. 골프·등산·봉사·문화를 각각의 축으로 회원 간 교류를 이어 가는 단체들이다.",
+    "2027년의 문을 여는 행사는 신년인사회다. 임원들이 한자리에 모여 새해 인사를 나누는 자리로, 이어지는 1~3월에는 무료·실무 교육이 공식 홈페이지에 공고됐다. 1월 5일과 7일에는 '2026 오류 ZERO 연말정산 마스터'(입문·실무)가 열린다. 1월 21일 'AI를 활용한 엑셀 업무 자동화', 2월 16일 '15초 완성! 매출을 부르는 숏폼 홍보영상 제작', 2월 18일 'AI가 먼저 추천하는 우리 회사 만들기 TIP(GEO 전략)'가 뒤를 잇는다. 3월에는 9일 '2027년도 정책자금 100% 활용하기', 16일 'ChatGPT·Gemini 시대, AI 검색 마케팅 실전전략'이 열린다.",
+    "연말정산과 엑셀 자동화 같은 사무 실무부터 숏폼 영상, AI 검색 마케팅, 정책자금까지 회원사 실무에 바로 적용할 수 있는 주제로 짜였다. 중구상공회의 활동 무대는 중구 도심이다. 명동과 남대문, 동대문역사문화공원, 덕수궁이 모두 중구에 있다. 2026년 행복나눔 판매전을 덕수궁 돌담길에서 연 것도 이 안에서였다.",
+    "문의는 중구상공회 사무국(02-752-0604)이나 공식 홈페이지(jung-gu.seoulcci.korcham.net)에서 하면 된다. 신년인사회는 임원 참석 행사이고, 1~3월 교육의 신청 방법과 일정은 공식 홈페이지 공고를 확인해야 한다.",
+    "실용 정보: 2027년 정미년(丁未年) 중구상공회 신년인사회는 2027년 1월 13일(수) 오전 11시부터 중구상공회 교육장(동대문역사문화공원역 13·14번 출구, 중구구민회관 1층)에서 열린다. 참석 대상은 상공회 임원, 식순은 11:00~11:40 신년인사회·11:40~13:00 점심 식사다. 이어지는 2027년 1~3월 무료·실무 교육은 ▲1월 5일·7일 2026 오류 ZERO 연말정산 마스터(입문·실무) ▲1월 21일 AI를 활용한 엑셀 업무 자동화 ▲2월 16일 15초 완성! 매출을 부르는 숏폼 홍보영상 제작 ▲2월 18일 AI가 먼저 추천하는 우리 회사 만들기 TIP(GEO 전략) ▲3월 9일 2027년도 정책자금 100% 활용하기 ▲3월 16일 ChatGPT·Gemini 시대, AI 검색 마케팅 실전전략이다. 장소와 일정은 중구상공회 공식 홈페이지(jung-gu.seoulcci.korcham.net) 공고를 확인하면 된다. 사무국 02-752-0604. 서울 중구 도심 여행과 단체 일정 상담은 맨투맨코리아(mantomankorea.com) 국내 여행(#domestic)·글로벌 라이프관(#living), 기업·단체 일정은 /corp/ 기업·단체 전용관에서 할 수 있다. (출처: 중구상공회 공식 홈페이지 공고)"
+   ],
+   "en": [
+    "The Jung-gu Chamber of Commerce, Seoul — an incorporated association — will hold the 2027 Jeongmi-year (Year of the Goat) New Year Reception at 11:00 on Wednesday 13 January 2027 in the chamber's lecture room, on the first floor of the Jung-gu Community Center at exits 13 and 14 of Dongdaemun History & Culture Park Station. Attendance is for the chamber's executives: the reception runs from 11:00 to 11:40, followed by lunch from 11:40 to 13:00. The chamber was founded in November 2001 to represent businesses and industry in Jung-gu, and became an incorporated association on 14 December 2025. It is led by chairman Lee Chang-hwan.",
+    "2026 was the chamber's first year as an incorporated association. The general meeting on 25 March, the first since incorporation, approved a budget of about KRW 290 million. On 9 April the 22nd CEO Academy opened with 88 participants, and 97 attended the closing ceremony on 12 June. If the first half opened with the general meeting and the academy, the second half was filled with events shared by members and executives. The executive healing trip on 5 September drew 73 people to Daebudo and Jebudo, and the 10th Jung-gu Chamber of Commerce President's Cup Golf Tournament on 4 November drew 48 players at Pocheon Hillmaru Country Club.",
+    "November was particularly busy. From 11 to 13 November the chamber held the 2026 Happiness-Sharing Sale on the Deoksugung Palace stone-wall road, and from 19 to 23 November 19 executives travelled to Laos for an overseas workshop. A year-end party on 4 December closed the year. The chamber also runs four sub-groups — the golf club, the hiking club, the Aureum volunteer corps and the Culture Club — which keep members in touch through golf, hiking, volunteering and culture.",
+    "The event that opens 2027 is the New Year Reception, where executives gather to exchange New Year greetings. For January to March, a schedule of free, hands-on courses has been posted on the official website. '2026 Year-End Tax Settlement Master — Zero Errors (introductory · practical)' runs on 5 and 7 January. 'Excel work automation with AI' follows on 21 January, 'Finished in 15 seconds! Making short-form promo videos that bring in sales' on 16 February, and 'Tips for making your company the one AI recommends first (GEO strategy)' on 18 February. In March come 'Making 100% use of 2027 policy funding' on 9 March and 'In the age of ChatGPT and Gemini: practical AI search marketing strategies' on 16 March.",
+    "The programme ranges from office basics such as year-end tax settlement and Excel automation to short-form video, AI search marketing and policy funding — subjects staff at member companies can put to use at once. The chamber's stage is central Jung-gu: Myeongdong, Namdaemun, Dongdaemun History & Culture Park and Deoksugung all lie in the district, and the 2026 Happiness-Sharing Sale on the Deoksugung stone-wall road was held there too.",
+    "Inquiries go to the chamber's secretariat on 02-752-0604 or through the official website, jung-gu.seoulcci.korcham.net. The New Year Reception is for executives; for the January–March courses, check the notices on the official website for how to apply and the latest schedule.",
+    "Practical notes: The 2027 Jeongmi-year Jung-gu Chamber of Commerce New Year Reception takes place from 11:00 on Wednesday 13 January 2027 in the chamber's lecture room (1F, Jung-gu Community Center; exits 13–14, Dongdaemun History & Culture Park Station). It is for chamber executives; the order of the day is the reception 11:00–11:40 and lunch 11:40–13:00. The January–March 2027 free, hands-on courses are: 5 & 7 January, 2026 Year-End Tax Settlement Master — Zero Errors (introductory · practical); 21 January, Excel work automation with AI; 16 February, Finished in 15 seconds! Making short-form promo videos that bring in sales; 18 February, Tips for making your company the one AI recommends first (GEO strategy); 9 March, Making 100% use of 2027 policy funding; 16 March, ChatGPT and Gemini era: practical AI search marketing strategies. Venue and schedule are on the chamber's official website (jung-gu.seoulcci.korcham.net); secretariat 02-752-0604. For travel in central Jung-gu and group itineraries, contact MAN TO MAN Korea (mantomankorea.com) domestic travel (#domestic) and Global Living (#living), or the corporate desk (/corp/). (Source: Jung-gu Chamber of Commerce official website notices)"
+   ],
+   "ja": [
+    "社団法人ソウル特別市中区商工会は2027年1月13日（水）午前11時、中区商工会の研修室で「2027年丁未年 中区商工会 新年の集い」を開く。会場は東大門歴史文化公園駅13・14番出口からすぐの中区民会館1階。対象は商工会の役員で、11時から11時40分まで新年の集い、11時40分から午後1時まで昼食をとる。中区商工会は2001年11月に創立され、中区の商工業を代表する団体として活動してきた。2025年12月14日に社団法人へ移行して新たな出発をしている。会長はイ・チャンファン氏。",
+    "2026年は社団法人として発足してからの最初の一年だった。3月25日の定期総会は法人化後初の総会で、約2億9,000万ウォンの予算を確定した。4月9日には第22期最高経営者課程（CEOアカデミー）を88人が開講し、6月12日の修了式には97人が出席した。上期が総会と研修で幕を開けたのに対し、下期は会員・役員がともに集う行事で埋まった。9月5日の役員ヒーリング旅行は大阜島・済扶島で73人が参加し、11月4日の第10回中区商工会長杯ゴルフ大会は抱川ヒルマルCCで48人が競った。",
+    "11月は日程がとくに詰まっていた。11月11日から13日までの三日間、徳寿宮の石垣道で2026幸せ分かち合い販売会を開き、11月19日から23日までは役員19人がラオスへ役員海外ワークショップに出かけた。12月4日には忘年会で一年を締めくくった。中区商工会はゴルフ会・山友会・アウルム奉仕団・カルチャークラブの4つの傘下団体も運営する。ゴルフ、登山、奉仕、文化をそれぞれの軸に、会員同士の交流を続ける団体だ。",
+    "2027年の幕を開ける行事は新年の集いで、役員が一堂に会して新年のあいさつを交わす。続く1〜3月には無料・実務研修が公式サイトに公示された。1月5日と7日には「2026 間違いゼロ年末精算マスター（入門・実務）」が開かれる。1月21日「AIを活用したExcel業務の自動化」、2月16日「15秒で完成！売上を呼ぶショート動画プロモーション制作」、2月18日「AIが先に推薦するわが社づくりのヒント（GEO戦略）」が続く。3月は9日「2027年度政策資金を100%活用する」、16日「ChatGPT・Gemini時代のAI検索マーケティング実践戦略」が開かれる。",
+    "年末精算やExcel自動化といった事務の実務から、ショート動画、AI検索マーケティング、政策資金まで、会員企業の実務にすぐ応用できるテーマで組まれている。中区商工会の舞台は中区の都心だ。明洞、南大門、東大門歴史文化公園、徳寿宮はすべて中区にある。2026年の幸せ分かち合い販売会も徳寿宮の石垣道で開かれた。",
+    "問い合わせは中区商工会の事務局（02-752-0604）または公式サイト（jung-gu.seoulcci.korcham.net）で受け付ける。新年の集いは役員対象の行事で、1〜3月の研修の申込方法や日程は公式サイトの公示で確認したい。",
+    "実用情報：2027年丁未年 中区商工会 新年の集いは2027年1月13日（水）午前11時から、中区商工会の研修室（東大門歴史文化公園駅13・14番出口、中区民会館1階）で開かれる。対象は商工会の役員、次第は11:00〜11:40 新年の集い、11:40〜13:00 昼食。続く2027年1〜3月の無料・実務研修は、1月5日・7日「2026 間違いゼロ年末精算マスター（入門・実務）」、1月21日「AIを活用したExcel業務の自動化」、2月16日「15秒で完成！売上を呼ぶショート動画プロモーション制作」、2月18日「AIが先に推薦するわが社づくりのヒント（GEO戦略）」、3月9日「2027年度政策資金を100%活用する」、3月16日「ChatGPT・Gemini時代のAI検索マーケティング実践戦略」。会場と日程は中区商工会の公式サイト（jung-gu.seoulcci.korcham.net）の公示を確認。事務局 02-752-0604。ソウル中区の都心旅行や団体日程の相談はマントゥマンコリア（mantomankorea.com）の国内旅行（#domestic）・グローバルライフ館（#living）、企業・団体の日程は/corp/企業・団体専用館で。（出典：中区商工会公式サイト公示）"
+   ],
+   "zh": [
+    "社团法人首尔特别市中区商工会议所将于2027年1月13日（周三）上午11时，在中区商工会议所培训室举行“2027丁未年中区商工会议所新年迎春会”。会场位于东大门历史文化公园站13、14号出口旁的中区民会馆1层。参加对象为商工会议所理事：11:00—11:40举行新年迎春会，11:40—13:00共进午餐。中区商工会议所2001年11月创立，长期代表中区工商业界开展活动，2025年12月14日转为社团法人，迈出新的一步。会长为李昌焕。",
+    "2026年是中区商工会议所作为社团法人的第一个年头。3月25日的定期总会是法人化后的首次总会，确定了约2.9亿韩元预算。4月9日第22期最高经营者课程（CEO学院）有88人开班，6月12日结业式时有97人出席。上半年以总会和培训开场，下半年则安排了会员与理事共同参与的各项活动：9月5日理事疗愈之旅前往大阜岛、济扶岛，73人参加；11月4日第10届中区商工会议所长杯高尔夫大会在抱川Hillmaru CC举行，48人参赛。",
+    "11月的日程格外密集。11月11日至13日，在德寿宫石墙路举办2026“幸福分享”展销会；11月19日至23日，19名理事赴老挝参加理事海外研讨会；12月4日以送年会为一年收尾。中区商工会议所还运营高尔夫会、山友会、“Aureum”志愿团、文化俱乐部4个下属团体，分别以高尔夫、登山、志愿服务和文化活动为纽带，延续会员之间的交流。",
+    "为2027年拉开序幕的活动是新年迎春会，理事们齐聚一堂互致新年问候。紧接着的1—3月，官网公布了免费实务培训日程：1月5日、7日“2026 零差错年末结算大师（入门·实务）”，1月21日“利用AI实现Excel办公自动化”，2月16日“15秒完成！打造带来销售额的短视频宣传片”，2月18日“让AI优先推荐我们公司的秘诀（GEO战略）”，3月9日“100%活用2027年度政策资金”，3月16日“ChatGPT·Gemini时代，AI搜索营销实战战略”。",
+    "课程主题从年末结算、Excel自动化等办公实务，到短视频、AI搜索营销、政策资金，都是会员企业员工可以直接用上的内容。中区商工会议所的舞台是中区市中心：明洞、南大门、东大门历史文化公园、德寿宫都在中区，2026年的“幸福分享”展销会也是在德寿宫石墙路举办的。",
+    "咨询请联系中区商工会议所事务局（02-752-0604）或访问官网（jung-gu.seoulcci.korcham.net）。新年迎春会是理事参加的活动，1—3月培训的报名方式和日程请留意官网公告。",
+    "实用信息：2027丁未年中区商工会议所新年迎春会将于2027年1月13日（周三）上午11时在中区商工会议所培训室（东大门历史文化公园站13、14号出口，中区民会馆1层）举行，参加对象为中区商工会议所理事，流程为11:00—11:40新年迎春会、11:40—13:00午餐。随后2027年1—3月的免费实务培训为：1月5日、7日“2026 零差错年末结算大师（入门·实务）”；1月21日“利用AI实现Excel办公自动化”；2月16日“15秒完成！打造带来销售额的短视频宣传片”；2月18日“让AI优先推荐我们公司的秘诀（GEO战略）”；3月9日“100%活用2027年度政策资金”；3月16日“ChatGPT·Gemini时代，AI搜索营销实战战略”。场地和日程请查阅中区商工会议所官网（jung-gu.seoulcci.korcham.net）公告，事务局 02-752-0604。首尔中区市中心旅游与团体行程咨询，可在ManToMan Korea（mantomankorea.com）国内旅行（#domestic）·全球生活馆（#living），企业·团体行程请在/corp/企业·团体专用馆。（来源：中区商工会议所官网公告）"
+   ]
+  }
+ },
+ {
   "id": "yanolja-research-2027-inbound-outbound-forecast",
   "cat": "industry",
   "featured": "hero",

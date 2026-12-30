@@ -112,3 +112,11 @@ SL 휴먼타임즈(SL Human Times) 프로토타입의 사진은 위키미디어 
 
 - 라이선스 문서: KOGL 제1유형 https://www.kogl.or.kr/info/licenseType1.do · 원본(한국학중앙연구원)을 880px JPEG(880×594)로 다시 저장해 사이트 안에 넣었습니다. (화천산천어축제 기사 본문 사진)
 - 새 사진을 추가하지 않고 기존 사진을 재사용했습니다 — incheon.jpg(대표)·cheongju.jpg(본문) : 2027 인·아웃바운드 전망 기사 / hwacheon_sancheoneo.jpg(대표) : 화천산천어축제 기사. 세 장 모두 위 표의 Wikimedia Commons 자유 라이선스 자료사진입니다.
+
+## 2026-12-30 — 중구상공회 특집 기사 사진 (신규 1장 · 재사용 1장)
+
+| 파일 | 설명 | Commons 파일 문서 | 저작자 | 라이선스 |
+|---|---|---|---|---|
+| deoksugung_wall.jpg | 밤의 덕수궁 돌담길 (2009년 가을밤) | https://commons.wikimedia.org/wiki/File:%EB%B0%A4%EC%9D%98_%EB%8D%95%EC%88%98%EA%B6%81_%EB%8F%8C%EB%8B%B4%EA%B8%B8.jpg | Sungslim | CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) |
+
+- 원본 4256×2832 JPEG를 880×586 JPEG로 줄여 사이트 안에 넣었습니다(바깥 이미지 URL을 불러오지 않음). 본문 사진은 기존 `myeongdong.jpg`(명동 · 공용 자유 라이선스)를 재사용했습니다.

@@ -31,7 +31,7 @@
 <link rel="alternate" hreflang="x-default" href="https://mantomankorea.com/news/">
 <link rel="icon" type="image/png" sizes="64x64" href="assets/sl-favicon-64.png">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/sl-apple-touch-180.png">
-<link rel="stylesheet" href="assets/news.css?v=20261230b">
+<link rel="stylesheet" href="assets/news.css?v=20261230c">
 <link rel="preload" href="assets/fonts/hlt-serif-ko.woff2" as="font" type="font/woff2" crossorigin>
 <!-- 2026-12-30 — SL 휴먼타임즈 구조화 데이터: NewsMediaOrganization · WebSite (발행처·연락처만 기재 — 등록증 실물 수령 전이라 임시·예시 번호와 등록일은 넣지 않음) -->
 <script type="application/ld+json">
@@ -156,6 +156,9 @@
 
   <!-- 2026-12-30 — 매일 고정 코너 2종 (오늘의 명언 한마디 · 오늘의 여행 회화 한마디) — news.js renderCorners() 가 window.HLT_CORNERS(assets/daily-corners.js) 로그림 -->
   <section class="daily" id="dailyCorners" aria-label="매일 고정 코너" hidden></section>
+
+  <!-- 2026-12-30 — 실시간 현지상황(현장 리포트) 진입 밴드 — field-reports.js bandHTML() · 1차 자동 예비 검수 + 편집국 2차 사람 승인 후 게시 (자동 게시 없음) -->
+  <section class="fr-band" id="fieldReportsBand" hidden></section>
 
   <!-- 2026-12-27 — 1차 3대 허브(관광청·대사관 / 입출국·경보 / 행사 캘린더): 허브 탭이 켜지면 이 패널만 보이고 주요 기사·기사 목록은 숨는다 -->
   <section class="hub" id="hubPanel" hidden aria-live="polite"></section>
@@ -439,7 +442,8 @@
 
 <script src="assets/articles.js?v=20261230a"></script>
 <script src="assets/daily-corners.js?v=20261230b"></script>
+<script src="assets/field-reports.js?v=20261230a"></script>
 <script src="assets/hubs-data.js?v=20261227c"></script>
-<script src="assets/news.js?v=20261230b"></script>
+<script src="assets/news.js?v=20261230c"></script>
 </body>
 </html>

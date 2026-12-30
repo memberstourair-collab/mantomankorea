@@ -603,6 +603,8 @@
       zh: '可通过顶部“投稿”按钮或上方类型卡片直接发送到编辑部。'
     },
     hubTipsCtaBtn: { ko: '기사 송고 열기', en: 'Open the submission form', ja: '記事投稿を開く', zh: '打开投稿表单' },
+    /* 2026-12-30 — 실시간 현지상황(현장 리포트) 허브로 바로가기 */
+    hubTipsFieldLink: { ko: '🛡️ 실시간 현장 리포트 보기 · 1분 제보', en: '🛡️ View live field reports · one-minute tip', ja: '🛡️ リアルタイム現地レポートを見る・1分投稿', zh: '🛡️ 查看实时现场报告 · 1分钟爆料' },
 
     /* ------------------------------------------------ 편집국 모달 확장 (현지 파트너 제보·현지의 사람 추천) */
     edType: { ko: '송고 유형', en: 'Submission type', ja: '投稿種別', zh: '投稿类型' },
@@ -690,6 +692,7 @@
      hubNav 「유관기관 · 전문지」 바로가기 칩 (KO/EN/JA/ZH — EN 화면 한글 누수 0)
      ========================================================================= */
   var T_DAILY = {
+    hubTabReports: { ko: '현장 리포트', en: 'Field reports', ja: '現地レポート', zh: '现场报告' },
     hubTabOrgs: { ko: '유관기관 · 전문지', en: 'Related orgs · press', ja: '関連機関・専門紙', zh: '相关机构·专业媒体' },
     hubTabOrgsAria: { ko: '하단 유관기관 · 여행 전문지 바로가기', en: 'Jump to related organizations and travel press at the bottom', ja: '下部の関連機関・旅行専門紙へ移動', zh: '跳转到页面底部的相关机构与旅游专业媒体' },
     dcAria: { ko: '매일 고정 코너', en: 'Daily corners', ja: '毎日の定番コーナー', zh: '每日固定栏目' },
@@ -741,7 +744,7 @@
   };
 
   var state = { lang: 'ko', cat: 'all', place: null, query: '', saved: [], hub: null, chipsOpen: false };
-  var HUB_IDS = ['agencies', 'entry', 'calendar', 'human', 'routes', 'tips'];
+  var HUB_IDS = ['agencies', 'entry', 'calendar', 'human', 'routes', 'tips', 'reports'];
   var HUB_F = { reg: 'all', type: 'all', ent: 'all', month: 'all', field: 'all', rfrom: 'all' };
   var HUB_ACTIVE = null;   /* renderHub 가 채우는 현재 허브 id (이벤트 위임용) */
   var INQ = { ctx: null, busy: false };
@@ -1003,6 +1006,15 @@
     var lead = $('#lead');
     var dc = $('#dailyCorners');
     if (dc) dc.hidden = !!state.hub || !window.HLT_CORNERS;
+    /* 2026-12-30 — 실시간 현지상황(현장 리포트) 진입 밴드 */
+    var fb = $('#fieldReportsBand');
+    if (fb) {
+      fb.hidden = !!state.hub || !window.HLT_FIELD_REPORTS;
+      if (!fb.hidden) {
+        fb.innerHTML = window.HLT_FIELD_REPORTS.bandHTML(state.lang);
+        fb.setAttribute('aria-label', t('hubTabReports'));
+      }
+    }
     if (state.hub) { lead.hidden = true; lead.innerHTML = ''; return; }
     var list = allArticles();
     var hero = null, tops = [];
@@ -1120,7 +1132,8 @@
       { id: 'calendar', k: 'hubTabCalendar' },
       { id: 'human', k: 'hubTabHuman' },
       { id: 'routes', k: 'hubTabRoutes' },
-      { id: 'tips', k: 'hubTabTips' }
+      { id: 'tips', k: 'hubTabTips' },
+      { id: 'reports', k: 'hubTabReports' }
     ];
     nav.innerHTML = items.map(function (it) {
       var on = (state.hub || '') === it.id;
@@ -1228,6 +1241,11 @@
     else if (state.hub === 'calendar') panel.innerHTML = calendarHTML();
     else if (state.hub === 'human') panel.innerHTML = humanHTML();
     else if (state.hub === 'routes') panel.innerHTML = routesHTML();
+    else if (state.hub === 'reports') {
+      /* 2026-12-30 — 실시간 현지상황(현장 리포트): 1차 자동 예비 검수 + 편집국 2차 사람 승인 후 게시 */
+      panel.innerHTML = window.HLT_FIELD_REPORTS ? window.HLT_FIELD_REPORTS.html(state.lang) : '<p class="empty">' + esc(t('hubTabReports')) + '</p>';
+      if (window.HLT_FIELD_REPORTS) window.HLT_FIELD_REPORTS.mount(panel, state.lang);
+    }
     else panel.innerHTML = tipsHTML();
   }
 
@@ -1490,6 +1508,7 @@
         '<h2 class="hub-title">' + esc(t('hubTipsTitle')) + '</h2>' +
         '<p class="hub-sub">' + esc(t('hubTipsSub')) + '</p></div>' +
       '<div class="tip-types">' + types + '</div>' +
+      '<div class="fr-tip-link"><button type="button" class="hcard-ask" data-hub="reports">' + esc(t('hubTipsFieldLink')) + '</button></div>' +
       '<section class="hu-sec"><h3 class="hu-sec-h">' + esc(t('hubTipsStepsTitle')) + '</h3><ol class="tip-steps">' + steps + '</ol></section>' +
       '<div class="hub-note"><b>' + esc(t('edSafe')) + '</b></div>' +
       '<div class="hub-note">' + esc(t('hubTipsNote')) + '</div>' +

@@ -3,7 +3,9 @@
   © 2026 MAN TO MAN Korea · MEMBERS Tour. All rights reserved.
   https://mantomankorea.com/rights.html
 
-  ⚡ 통합 30초 모듈형 견적 시트 (v20261231b · mantoman-v200) — 2026-12-31
+  ⚡ 통합 30초 모듈형 견적 시트 (v20261231b · mantoman-v201) — 2026-12-31
+  · 🔐 v201 — 입장 잠금(#mmGate · lock-gate.js) 중에는 ?quote= 자동 모달을 게이트 위에 띄우지 않고
+      게이트를 통과한 뒤에 연다 (게이트가 body 자식에 inert 를 걸어 입력·버튼이 모두 막히던 버그 수정)
   · 🔐 v200 — 내 견적서 전용 링크(?quote=Q-XXXX-YYMMDD-XXXX) · 접수번호 + 연락처 끝 4자리로
       서버(Supabase RPC lookup_unified_quote)에서 최신 rev 견적을 불러와 ✏️ 수정하기 → v2/v3 재요청
       · 링크 자동 감지 → 인증 모달 · 「내 견적서」 상단 컴팩트 조회 카드 · 완료 카드/요약 복사/DB 메타에
@@ -1731,6 +1733,36 @@
     if (!q) return;
     openLookupView(q, 'link');
   }
+  /* 🔐 v201 — 정식 오픈 전 입장 잠금(#mmGate · lock-gate.js)이 켜져 있는 동안에는
+     lock-gate.js 가 body 의 다른 자식(견적 모달 포함)에 inert 를 걸어 입력·버튼이 모두 막힌다.
+     게이트 위에 떠 있는 '죽은 모달'(z-index 2147483100 > 게이트 2147483000)이 되지 않도록,
+     잠금 중이면 게이트를 통과한 뒤에 연다. */
+  function gateLocked() {
+    return !!(document.getElementById('mmGate') || document.documentElement.classList.contains('mm-locked'));
+  }
+  function openQuoteLinkWhenUnlocked() {
+    if (!quoteFromUrl()) return;
+    if (!gateLocked()) { maybeOpenQuoteLink(); return; }
+    var started = false;
+    var mo = null, tm = 0;
+    function finish() {
+      if (started || gateLocked()) return;
+      started = true;
+      try { if (mo) mo.disconnect(); } catch (e0) { }
+      try { if (tm) clearInterval(tm); } catch (e1) { }
+      try { document.removeEventListener('visibilitychange', finish); } catch (e2) { }
+      try { window.removeEventListener('pageshow', finish); } catch (e3) { }
+      maybeOpenQuoteLink();
+    }
+    try {
+      mo = new MutationObserver(finish);
+      mo.observe(document.documentElement, { attributes: true, attributeFilter: ['class'] });
+      mo.observe(document.body, { childList: true });
+    } catch (e4) { mo = null; }
+    tm = setInterval(finish, 300);
+    document.addEventListener('visibilitychange', finish);
+    window.addEventListener('pageshow', finish);
+  }
 
   /* ------------------------------------------------------------ 입력 처리 */
   function onInput(e) {
@@ -2190,8 +2222,9 @@
       var lg = detectLang();
       if (lg !== S.lang) { S.lang = lg; paintAll(); }
     }, 900);
-    /* 🔐 v200 — 전용 링크 ?quote=Q-XXXX-YYMMDD-XXXX 로 들어오면 인증 모달 자동 열기 */
-    setTimeout(function () { try { maybeOpenQuoteLink(); } catch (eQ) { } }, 50);
+    /* 🔐 v200 — 전용 링크 ?quote=Q-XXXX-YYMMDD-XXXX 로 들어오면 인증 모달 자동 열기
+       🔐 v201 — 입장 잠금(#mmGate) 중이면 게이트 통과 후에 연다 */
+    setTimeout(function () { try { openQuoteLinkWhenUnlocked(); } catch (eQ) { } }, 50);
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
   else boot();

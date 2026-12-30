@@ -221,10 +221,10 @@
     tickerTag: { ko: '현장', en: 'FIELD', ja: '現場', zh: '现场' },
     tickerNew: { ko: '오늘', en: 'TODAY', ja: '今日', zh: '今日' },
     tickerText: {
-      ko: '중구상공회, 1월 13일 오전 11시 신년인사회… 1~3월 연말정산·AI·정책자금 무료 실무교육 … 2027년 방한객 2,608만·해외여행 3,105만 명 \'역대 최대\' 전망',
-      en: 'Jung-gu Chamber of Commerce New Year Reception on 13 January, 11 a.m. … free hands-on courses on year-end tax, AI and policy funding from January to March … 2027 forecast: 26.08 million inbound visitors and 31.05 million outbound trips, both record highs',
-      ja: '中区商工会、1月13日午前11時に新年の集い… 1〜3月は年末精算・AI・政策資金の無料実務研修 … 2027年は訪韓客2,608万人・海外旅行3,105万人で過去最多の見通し',
-      zh: '中区商工会议所1月13日上午11时举行新年迎春会……1—3月年末结算、AI、政策资金免费实务培训……2027年访韩游客2,608万、海外旅行3,105万人均创历史新高'
+      ko: '대한항공·아시아나 마일리지 통합 시행… 기존 아시아나 마일리지 10년간 그대로, 스카이패스 전환 탑승 1:1·제휴 0.82 … 중구상공회, 1월 13일 오전 11시 신년인사회',
+      en: 'Korean Air–Asiana mileage integration in effect — Asiana mileage kept separate for 10 years; SKYPASS conversion 1:1 for flights, 0.82 for partners … Jung-gu Chamber of Commerce New Year Reception on 13 January, 11 a.m.',
+      ja: '大韓航空・アシアナ航空のマイレージ統合スタート… アシアナマイルは10年間そのまま、スカイパス移行は搭乗1対1・提携1対0.82 … 中区商工会、1月13日午前11時に新年の集い',
+      zh: '大韩航空·韩亚航空里程整合正式实施……韩亚里程保留10年，转SKYPASS乘机1:1、合作1:0.82……中区商工会议所1月13日上午11时举行新年迎春会'
     }
   };
 

@@ -6,13 +6,22 @@
     <atom:link href="https://mantomankorea.com/news/rss.xml" rel="self" type="application/rss+xml"/>
     <description>SKY · ♥ · LAND — 하늘과 땅을 잇는 사람 중심의 트래블 타임즈. 한국 로컬, 글로벌 로컬, 축제·미식, 관광 산업, 현장 포토·영상. 멤버스투어(MEMBERS Tour)가 발행·운영하는 글로벌 여행 신문 SL 휴먼타임즈의 최신 기사 피드입니다.</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 30 Dec 2026 18:30:00 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 22:20:00 +0900</lastBuildDate>
     <copyright>© 2026 SL 휴먼타임즈 · SL Human Times · Published by MEMBERS Tour. All rights reserved.</copyright>
     <image>
       <url>https://mantomankorea.com/news/assets/sl-logo-horizontal.png</url>
       <title>SL 휴먼타임즈 · SL Human Times</title>
       <link>https://mantomankorea.com/news/</link>
     </image>
+    <item>
+      <title>대한항공·아시아나 마일리지 통합 시행 — 아시아나 마일리지 10년간 그대로, 스카이패스 전환은 탑승 1:1·제휴 0.82</title>
+      <link>https://mantomankorea.com/news/#/article/korean-air-asiana-mileage-merger-guide-2026</link>
+      <guid isPermaLink="false">https://mantomankorea.com/news/#/article/korean-air-asiana-mileage-merger-guide-2026</guid>
+      <pubDate>Wed, 30 Dec 2026 22:20:00 +0900</pubDate>
+      <category>관광 산업</category>
+      <description>대한항공과 아시아나항공의 마일리지가 2026년 12월 17일 통합 대한항공 출범과 함께 하나의 계정에서 통합 운영에 들어갔다. 공정거래위원회는 9월 14일 양사 마일리지 통합방안을 최종 승인했고, 통합일부터 새로 적립되는 마일리지는 대한항공 스카이패스로 일괄 적립된다. 기존 아시아나 마일리지는 기존 보유량과 유효기간 그대로 스카이패스 계정 안에 '아시아나 마일리지'로 이관돼 10년간 별도로 운영된다. 스카이패스로 전환하면 탑승 적립은 1:1, 제휴 적립은 1:0.82 비율이 적용되고, 보유분 전량만 신청할 수 있으며 전환 후에는 취소할 수 없다. 아시아나 우수회원 5개 등급은 대한항공 등급으로 자동 매칭된다.</description>
+      <enclosure url="https://mantomankorea.com/news/assets/img/incheon.jpg" type="image/jpeg" length="268753"/>
+    </item>
     <item>
       <title>사단법인 출범 원년 넘은 중구상공회, 1월 13일 신년인사회·AI·정책자금 실무교육으로 2027년 연다</title>
       <link>https://mantomankorea.com/news/#/article/junggu-chamber-2026-review-2027-newyear-programs</link>

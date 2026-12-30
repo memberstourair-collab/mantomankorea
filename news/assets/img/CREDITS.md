@@ -120,3 +120,7 @@ SL 휴먼타임즈(SL Human Times) 프로토타입의 사진은 위키미디어 
 | deoksugung_wall.jpg | 밤의 덕수궁 돌담길 (2009년 가을밤) | https://commons.wikimedia.org/wiki/File:%EB%B0%A4%EC%9D%98_%EB%8D%95%EC%88%98%EA%B6%81_%EB%8F%8C%EB%8B%B4%EA%B8%B8.jpg | Sungslim | CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) |
 
 - 원본 4256×2832 JPEG를 880×586 JPEG로 줄여 사이트 안에 넣었습니다(바깥 이미지 URL을 불러오지 않음). 본문 사진은 기존 `myeongdong.jpg`(명동 · 공용 자유 라이선스)를 재사용했습니다.
+
+## 2026-12-30 — 대한항공·아시아나 통합 마일리지 가이드 기사 사진 (신규 0장 · 기존 사진 재사용 2장)
+
+- 새 사진을 추가하지 않고 기존 사진을 재사용했습니다 — incheon.jpg(대표)·gimhae.jpg(본문) : 대한항공·아시아나 통합 마일리지 가이드 기사. 두 장 모두 위 표의 Wikimedia Commons 자유 라이선스 자료사진입니다.

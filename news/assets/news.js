@@ -814,6 +814,10 @@
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
     });
   }
+  /* 2026-12-31 v204 — 제목 안 날짜 토큰(2/28 · 12/31 등)이 "/" 뒤에서 줄바꿈되지 않도록 nowrap 스팬으로 감싼다 */
+  function escTitle(s) {
+    return esc(s).replace(/(\d{1,4}\s*\/\s*\d{1,2})/g, function (m) { return '<span class="nw">' + m + '</span>'; });
+  }
   function t(key, vars) {
     var v = T[key];
     var s = v ? (v[state.lang] || v.ko) : key;
@@ -986,7 +990,7 @@
     var items = [];
     items.push('<span class="ticker-item"><b>' + esc(t('tickerNew')) + '</b>' + esc(t('tickerText')) + '</span>');
     allArticles().slice(0, 6).forEach(function (a) {
-      items.push('<span class="ticker-item"><b>' + esc(catLabel(articleCat(a))) + '</b>' + esc(pick(a.title, state.lang)) + '</span>');
+      items.push('<span class="ticker-item"><b>' + esc(catLabel(articleCat(a))) + '</b>' + escTitle(pick(a.title, state.lang)) + '</span>');
     });
     var html = items.join('');
     /* 2026-12-28 — 끝없이 흐르는 속보를 위해 두 번째 사본은 스크린리더가 무시하도록 aria-hidden */
@@ -1026,7 +1030,7 @@
       '<a href="#/article/' + esc(a.id) + '" data-open="' + esc(a.id) + '">' +
       thumbHTML(a) +
       '<div class="story-body">' + kickerHTML(a) +
-      '<h2>' + esc(pick(a.title, state.lang)) + '</h2>' +
+      '<h2>' + escTitle(pick(a.title, state.lang)) + '</h2>' +
       '<p class="story-dek">' + esc(pick(a.dek, state.lang)) + '</p>' +
       metaHTML(a, true) +
       '</div></a></article>';
@@ -1037,7 +1041,7 @@
       '<a href="#/article/' + esc(a.id) + '" data-open="' + esc(a.id) + '">' +
       thumbHTML(a) +
       '<div class="story-body">' + kickerHTML(a) +
-      '<h3>' + esc(pick(a.title, state.lang)) + '</h3>' +
+      '<h3>' + escTitle(pick(a.title, state.lang)) + '</h3>' +
       '<p class="story-dek">' + esc(pick(a.dek, state.lang)) + '</p>' +
       metaHTML(a, false) +
       '</div></a></article>';
@@ -1047,7 +1051,7 @@
     return '<article class="card' + (a.isUser ? ' card--desk' : '') + '">' +
       '<a href="#/article/' + esc(a.id) + '" data-open="' + esc(a.id) + '">' +
       thumbHTML(a, '', true) + kickerHTML(a) +
-      '<h3>' + esc(pick(a.title, state.lang)) + '</h3>' +
+      '<h3>' + escTitle(pick(a.title, state.lang)) + '</h3>' +
       '<p class="card-dek">' + esc(pick(a.dek, state.lang)) + '</p>' +
       metaHTML(a, false) +
       '</a></article>';
@@ -1132,7 +1136,7 @@
     var list = allArticles().slice(0, 5);
     $('#rankList').innerHTML = list.map(function (a) {
       return '<li><a href="#/article/' + esc(a.id) + '" data-open="' + esc(a.id) + '">' +
-        esc(pick(a.title, state.lang)) +
+        escTitle(pick(a.title, state.lang)) +
         '<span class="rank-place">' + esc(pick(a.place, state.lang)) + ' · ' + esc(t('rankPick')) + '</span></a></li>';
     }).join('');
   }
@@ -1486,7 +1490,7 @@
       fieldCards += '<a class="hcard hucard" href="#/article/' + esc(a.id) + '" data-open="' + esc(a.id) + '">' + th +
         '<span class="hucard-body"><span class="hucard-badges"><span class="hb hb--human">' + esc(t('hubHumanBadge')) + '</span>' +
         '<span class="hb hb--field">' + esc(t('hubHumanFieldBadge')) + '</span></span>' +
-        '<strong class="hucard-title">' + esc(pick(a.title, state.lang)) + '</strong>' +
+        '<strong class="hucard-title">' + escTitle(pick(a.title, state.lang)) + '</strong>' +
         '<small class="hucard-meta">' + esc(pick(a.place, state.lang)) + ' · ' + esc(fmtDate(a.date)) + '</small></span></a>';
     });
     var types = [1, 2, 3, 4].map(function (n) {
@@ -1773,7 +1777,7 @@
     var tags = [pick(a.place, lang), catLabel(articleCat(a))].filter(Boolean);
 
     return '<div class="art-head">' +
-      '<h2 class="art-title" id="aTitle">' + esc(pick(a.title, lang)) + '</h2>' +
+      '<h2 class="art-title" id="aTitle">' + escTitle(pick(a.title, lang)) + '</h2>' +
       '<p class="art-dek">' + esc(pick(a.dek, lang)) + '</p>' +
       '<div class="art-byline">' +
       '<b>' + esc(a.isUser ? (a.author || t('deskRead')) : pick(a.byline, lang)) + '</b>' +
@@ -1793,7 +1797,7 @@
           ? '<img src="' + esc(x.img.src) + '" alt="' + esc(pick(x.title, lang)) + '" width="300" height="188" decoding="async">'
           : '<span class="story-thumb story-thumb--text"><span>SL</span></span>';
         return '<a class="related-item" href="#/article/' + esc(x.id) + '" data-open="' + esc(x.id) + '">' + th +
-          '<strong>' + esc(pick(x.title, lang)) + '</strong><small>' + esc(fmtDate(x.date)) + '</small></a>';
+          '<strong>' + escTitle(pick(x.title, lang)) + '</strong><small>' + esc(fmtDate(x.date)) + '</small></a>';
       }).join('') + '</div></div>';
   }
 
@@ -1953,7 +1957,7 @@
       var tag = a.pending
         ? '<span class="hb hb--st hb--st-scheduled ed-pending">' + esc(t('edPending')) + '</span> ' + esc(t('edType_' + (a.tipType || 'partner'))) + ' · '
         : '';
-      return '<li data-id="' + esc(a.id) + '"><span class="ed-li-txt"><b>' + esc(pick(a.title, 'ko')) + '</b>' +
+      return '<li data-id="' + esc(a.id) + '"><span class="ed-li-txt"><b>' + escTitle(pick(a.title, 'ko')) + '</b>' +
         '<small>' + tag + esc(catLabel(a.cat)) + ' · ' + esc(a.author || '') + ' · ' + esc(fmtDate(a.date, true)) + '</small></span>' +
         '<button type="button" class="ed-del" data-del="' + esc(a.id) + '">' + esc(t('edDel')) + '</button></li>';
     }).join('');

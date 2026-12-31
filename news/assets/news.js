@@ -45,16 +45,39 @@
       ja: 'SL ヒューマンタイムズ — 空と大地をつなぐ、人中心のトラベルタイムズ',
       zh: 'SL 人类时报 — 连接天与地、以人为本的旅行时报'
     },
-    legalPublisher: { ko: '발행·운영', en: 'Publisher', ja: '発行・運営', zh: '发行·运营' },
+    /* 2026-12-31 v203 — 인터넷신문 등록 정보(서울특별시 등록번호 서울, 아56990 · 등록연월일 2026-12-29) · 신문법 시행령 필요적 게재사항 (KO/EN/JA/ZH)
+       고유 제호·등록번호는 법정 표기 그대로 병기, 라벨·설명·주소·성명은 해당 언어로 표기 */
+    legalNoticeTitle: { ko: '인터넷신문 등록 정보 · 법정 게재사항', en: 'Online newspaper registration · Statutory notice', ja: 'インターネット新聞 登録情報・法定記載事項', zh: '网络报纸登记信息 · 法定刊载事项' },
+    legalNoticeNote: {
+      ko: '「신문 등의 진흥에 관한 법률」 시행령에 따라 아래 사항을 게재합니다.',
+      en: 'Published in accordance with the Enforcement Decree of the Act on the Promotion of Newspapers.',
+      ja: '「新聞等の振興に関する法律」施行令に基づき、以下の事項を記載します。',
+      zh: '依据《新闻等振兴法》施行令，刊载以下事项。'
+    },
+    legalRegNo: { ko: '등록번호', en: 'Registration No.', ja: '登録番号', zh: '登记编号' },
+    legalRegNoV: { ko: '서울, 아56990', en: '서울, 아56990', ja: '서울, 아56990', zh: '서울, 아56990' },
+    legalRegDate: { ko: '등록연월일', en: 'Registered on', ja: '登録年月日', zh: '登记年月日' },
+    legalRegDateV: { ko: '2026-12-29', en: '2026-12-29', ja: '2026-12-29', zh: '2026-12-29' },
+    legalPublisherName: { ko: '발행인', en: 'Publisher', ja: '発行人', zh: '发行人' },
+    legalPublisherNameV: { ko: '이승우', en: 'Lee Seung-woo', ja: 'イ・スンウ', zh: '李承佑' },
+    legalEditorName: { ko: '편집인', en: 'Editor', ja: '編集人', zh: '编辑人' },
+    legalEditorNameV: { ko: '이승우', en: 'Lee Seung-woo', ja: 'イ・スンウ', zh: '李承佑' },
+    legalYouth: { ko: '청소년보호책임자', en: 'Youth Protection Officer', ja: '青少年保護責任者', zh: '青少年保护负责人' },
+    legalYouthV: {
+      ko: '이승우 · 070-7547-5947 · memberstour@kakao.com',
+      en: 'Lee Seung-woo · 070-7547-5947 · memberstour@kakao.com',
+      ja: 'イ・スンウ · 070-7547-5947 · memberstour@kakao.com',
+      zh: '李承佑 · 070-7547-5947 · memberstour@kakao.com'
+    },
+    legalUpdated: { ko: '발행일자 · 최종 갱신일', en: 'Published · Last updated', ja: '発行日・最終更新日', zh: '发行日期 · 最终更新日期' },
+    legalPublisher: { ko: '발행·운영', en: 'Published by', ja: '発行・運営', zh: '发行·运营' },
     legalPublisherV: { ko: '멤버스투어 (MEMBERS Tour)', en: 'MEMBERS Tour', ja: 'MEMBERS Tour', zh: 'MEMBERS Tour' },
-    legalEditor: { ko: '대표 · 편집', en: 'Editor-in-chief', ja: '代表・編集', zh: '代表·编辑' },
-    legalEditorV: { ko: '이승우', en: 'Lee Seung-woo', ja: 'イ・スンウ', zh: '李承佑' },
-    legalOffice: { ko: '발행소', en: 'Address', ja: '発行所', zh: '报社地址' },
+    legalOffice: { ko: '발행소', en: 'Address of publication', ja: '発行所', zh: '报社地址' },
     legalOfficeV: {
-      ko: '서울특별시 중구 세종대로21길 49, 오양수산빌딩 별관 317호',
-      en: '317, Oyang Fisheries Bldg. Annex, 49 Sejong-daero 21-gil, Jung-gu, Seoul, Republic of Korea',
-      ja: 'ソウル特別市 中区 世宗大路21ギル 49 オヤン水産ビル別館 317号',
-      zh: '大韩民国 首尔特别市中区 世宗大路21街 49号 317室'
+      ko: '(우)04519 서울 중구 세종대로21길 49, 3층 317호 (태평로1가, 오양수산빌딩)',
+      en: '3F, 317, 49 Sejong-daero 21-gil, Jung-gu, Seoul 04519, Republic of Korea (Oyang Fisheries Bldg.)',
+      ja: '（郵便番号04519）ソウル特別市 中区 世宗大路21キル 49 オヤン水産ビル 3階 317号（太平路1街）',
+      zh: '（邮编04519）大韩民国 首尔特别市中区 世宗大路21街 49号 3层 317室（太平路1街，五洋水产大厦）'
     },
     legalContact: { ko: '문의 · 제보', en: 'Contact', ja: 'お問い合わせ・情報提供', zh: '咨询·爆料' },
     legalContactV: {
@@ -131,8 +154,6 @@
       ja: '観光通訳・苦情相談 1330 | 旅行不便処理センター（KATA）1588-8692',
       zh: '旅游翻译·投诉咨询 1330 | 旅行不便处理中心（KATA）1588-8692'
     },
-    legalReg: { ko: '인터넷신문 등록', en: 'Online newspaper registration', ja: 'インターネット新聞登録', zh: '网络报纸登记' },
-    legalRegV: { ko: '등록 진행 중', en: 'Registration in progress', ja: '登録手続き中', zh: '登记进行中' },
     legalLayout: { ko: '기사 배열 방침', en: 'Story arrangement policy', ja: '記事配置方針', zh: '报道编排方针' },
     legalLayoutV: {
       ko: '주요 기사 상단 우선 · 최신 기사 최신순 배열',
@@ -741,10 +762,10 @@
     youth: {
       title: { ko: '청소년보호정책', en: 'Youth protection policy', ja: '青少年保護方針', zh: '青少年保护政策' },
       body: {
-        ko: ['SL 휴먼타임즈는 청소년이 유해한 정보에 노출되지 않도록 다음과 같이 운영합니다.', '청소년 유해 매체물은 게재하지 않으며, 제보·송고된 기사도 게재 전 같은 기준으로 확인합니다.', '청소년보호책임자는 이승우이며, 관련 신고는 편집국 메일로 접수합니다.'],
-        en: ['SL Human Times operates so that young readers are not exposed to harmful material.', 'We publish no material harmful to youth, and stories submitted through the desk are checked against the same standard before publication.', 'The youth protection officer is Lee Seung-woo; reports go to the newsroom mailbox.'],
-        ja: ['SL ヒューマンタイムズは青少年が有害情報に触れないよう運営します。', '青少年に有害な資料は掲載せず、投稿記事も掲載前に同じ基準で確認します。', '青少年保護責任者はイ・スンウで、通報は編集局のメールで受け付けます。'],
-        zh: ['SL 人类时报确保青少年不接触有害信息。', '不刊载对青少年有害的内容，投稿也会按同一标准在刊发前审核。', '青少年保护负责人为李承佑，举报请发送至编辑部邮箱。']
+        ko: ['SL 휴먼타임즈는 청소년이 유해한 정보에 노출되지 않도록 다음과 같이 운영합니다.', '청소년 유해 매체물은 게재하지 않으며, 제보·송고된 기사도 게재 전 같은 기준으로 확인합니다.', '청소년보호책임자는 이승우이며, 관련 신고는 편집국 메일(memberstour@kakao.com)과 대표전화(070-7547-5947)로 접수합니다.'],
+        en: ['SL Human Times operates so that young readers are not exposed to harmful material.', 'We publish no material harmful to youth, and stories submitted through the desk are checked against the same standard before publication.', 'The youth protection officer is Lee Seung-woo; reports go to the newsroom mailbox (memberstour@kakao.com) or the main line (070-7547-5947).'],
+        ja: ['SL ヒューマンタイムズは青少年が有害情報に触れないよう運営します。', '青少年に有害な資料は掲載せず、投稿記事も掲載前に同じ基準で確認します。', '青少年保護責任者はイ・スンウで、通報は編集局のメール（memberstour@kakao.com）または代表電話（070-7547-5947）で受け付けます。'],
+        zh: ['SL 人类时报确保青少年不接触有害信息。', '不刊载对青少年有害的内容，投稿也会按同一标准在刊发前审核。', '青少年保护负责人为李承佑，举报请发送至编辑部邮箱（memberstour@kakao.com）或致电代表电话（070-7547-5947）。']
       }
     },
     ethics: {
@@ -845,6 +866,12 @@
       return fmtDate(d.toISOString());
     }
   }
+  /* 2026-12-31 v203 — 푸터 「발행일자 · 최종 갱신일」 표기 (YYYY-MM-DD · 모든 언어 공통) */
+  function isoToday() {
+    var d = new Date();
+    var p = function (n) { return (n < 10 ? '0' : '') + n; };
+    return d.getFullYear() + '-' + p(d.getMonth() + 1) + '-' + p(d.getDate());
+  }
 
   /* ------------------------------------------------------------- storage */
   function loadSaved() {
@@ -919,6 +946,8 @@
     var footBrand = $('#footBrand'); if (footBrand) footBrand.textContent = BRAND[lang].name;
     var mastHead = $('.masthead'); if (mastHead) mastHead.setAttribute('aria-label', BRAND[lang].name);
     $('#issueDate').textContent = todayLine();
+    /* 2026-12-31 v203 — 법정 게재사항 「발행일자 · 최종 갱신일」 */
+    var legalUpd = $('#legalUpdatedV'); if (legalUpd) legalUpd.textContent = isoToday();
 
     $$('#langSwitch button').forEach(function (b) {
       b.setAttribute('aria-pressed', b.getAttribute('data-lang') === lang ? 'true' : 'false');

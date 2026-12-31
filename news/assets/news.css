@@ -347,13 +347,18 @@ html[lang^="zh"] .mast-title{letter-spacing:.1em;font-size:clamp(13px,1.4vw,17px
 .org-link .org-num{flex:none;margin-left:2px;color:#f6e3a1;font-variant-numeric:tabular-nums}
 .org-card-url{margin:0;font-size:12px;line-height:1.5;color:#e6f0ec;word-break:break-all}
 .org-card-url code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11.6px;color:#f6e3a1}
+/* 2026-12-31 v203 — 인터넷신문 등록 정보 · 법정 게재사항 박스 (제호 · 등록번호 · 등록연월일 · 발행소 · 발행인 · 편집인 · 청소년보호책임자 · 발행일자/최종 갱신일) */
+.foot-legal-box{margin:0 0 18px;padding:15px 16px 14px;border:1px solid rgba(201,162,39,.45);border-radius:10px;background:rgba(255,255,255,.05)}
+.foot-legal-hd{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;margin:0 0 10px}
+.foot-legal-title{margin:0;font-size:13.5px;font-weight:800;letter-spacing:.04em;color:#f6e3a1;line-height:1.4;word-break:keep-all}
+.foot-legal-note{margin:0;font-size:11.5px;line-height:1.55;color:#c6dcd6;word-break:keep-all;overflow-wrap:anywhere}
 .foot-legal{
-  margin:0 0 18px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 30px;
-  border-top:1px solid rgba(201,162,39,.28);border-bottom:1px solid rgba(201,162,39,.28);padding:16px 0;font-size:12.5px;
+  margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 30px;
+  border-top:1px solid rgba(201,162,39,.28);padding:12px 0 0;font-size:12.5px;
 }
 .foot-legal > div{display:flex;gap:10px;min-width:0}
-.foot-legal dt{flex:0 0 96px;color:#8cb0a8}
-.foot-legal dd{margin:0;color:#e6f1ee;min-width:0;overflow-wrap:anywhere}
+.foot-legal dt{flex:0 0 158px;color:#a9c7bf;font-weight:600;word-break:keep-all}
+.foot-legal dd{margin:0;color:#eef6f4;min-width:0;overflow-wrap:anywhere}
 .foot-law{margin:0 0 14px;font-size:11.5px;line-height:1.7;color:#8fa9a2;max-width:78ch}
 .foot-links{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:12px;color:#729188}
 .foot-links .link-btn{color:#cfe2dd}
@@ -623,8 +628,11 @@ html[lang^="zh"] .mast-title{letter-spacing:.1em;font-size:clamp(13px,1.4vw,17px
   .related-item small{grid-column:2}
   .pass{flex-wrap:wrap;gap:10px;padding:14px}
   .pass-go{width:100%;justify-content:center}
-  .foot-legal{grid-template-columns:minmax(0,1fr);gap:5px}
-  .foot-legal dt{flex-basis:80px}
+  .foot-legal-box{padding:13px 12px 12px;margin-bottom:16px}
+  .foot-legal{grid-template-columns:minmax(0,1fr);gap:8px;padding-top:11px}
+  .foot-legal > div{flex-direction:column;gap:1px}
+  .foot-legal dt{flex-basis:auto;font-size:11.5px}
+  .foot-legal dd{font-size:12.5px;line-height:1.55}
   .field-row{grid-template-columns:minmax(0,1fr)}
   .ed-title{font-size:22px}
   .toast{bottom:18px;font-size:13px}

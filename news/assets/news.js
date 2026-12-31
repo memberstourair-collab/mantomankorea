@@ -242,10 +242,10 @@
     tickerTag: { ko: '현장', en: 'FIELD', ja: '現場', zh: '现场' },
     tickerNew: { ko: '오늘', en: 'TODAY', ja: '今日', zh: '今日' },
     tickerText: {
-      ko: '2027년 1월 1일부터 보조배터리 100Wh·말레이시아 건강신고·싱가포르 SAF·K-ETA 면제 연장… 2027 런트립 가이드 — 대구 2/28·서울 3/21·도쿄 3/7, 골드코스트는 1월 8일 추첨 마감',
-      en: 'From 1 January 2027: 100Wh power banks, Malaysia health declaration, Singapore SAF levy, K-ETA waiver extended … 2027 run-trip guide — Daegu Feb 28, Seoul Mar 21, Tokyo Mar 7; Gold Coast ballot closes Jan 8',
-      ja: '2027年1月1日からモバイルバッテリー100Wh・マレーシア健康申告・シンガポールSAF・K-ETA免除延長… 2027ラン・トリップガイド——大邱2/28・ソウル3/21・東京3/7、ゴールドコーストは1月8日抽選締切',
-      zh: '2027年1月1日起充电宝100Wh·马来西亚健康申报·新加坡SAF·K-ETA免签延长……2027跑步旅行指南——大邱2/28·首尔3/21·东京3/7，黄金海岸抽签1月8日截止'
+      ko: '2027년 새해부터 이렇게 달라집니다 — 반값여행·노동자 휴가지원·위탁병원 65세… 1월의 산은 한라산·태백산·홋카이도 아사히다케',
+      en: 'What changes from 2027: half-price travel, worker vacation support, entrusted hospitals from 65 … January peaks: Hallasan, Taebaeksan, Hokkaido\'s Asahidake',
+      ja: '2027年から変わる制度——半額旅行・労働者休暇支援・委託病院65歳に… 1月の山は漢拏山・太白山・北海道旭岳',
+      zh: '2027年起这些将改变——半价旅行·劳动者休假支援·委托医院降至65岁……1月之山：汉拿山·太白山·北海道旭岳'
     }
   };
 

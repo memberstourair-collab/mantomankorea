@@ -134,3 +134,14 @@ SL 휴먼타임즈(SL Human Times) 프로토타입의 사진은 위키미디어 
 
 - 위키미디어 공용 원본을 880px 폭 JPEG로 다시 저장해 사이트 안에 넣었습니다. (marathon_seoul · marathon_tokyo: 2027 런트립 가이드 기사)
 - 새 사진을 추가하지 않고 기존 사진을 재사용했습니다 — incheon.jpg(대표)·gimhae.jpg(본문) : 2027년 1월 1일부터 바뀌는 여행·비자 규칙 기사. 두 장 모두 위 표의 Wikimedia Commons 자유 라이선스 자료사진입니다.
+
+
+## 2027-01-01 — SL 휴먼타임즈 신년 특집 2편 사진 (신규 2장 · 재사용 2장)
+
+| 파일 | 설명 | Commons 파일 문서 | 저작자 | 라이선스 |
+|---|---|---|---|---|
+| hallasan_winter.jpg | 한라산 정상 기상관측소의 상고대 (2019년 11월) | https://commons.wikimedia.org/wiki/File:Winter_Hallasan_Summit.jpg | Jaccoob23 | CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) |
+| asahidake_winter.jpg | 눈에 덮인 대설산 아사히 다케(설산), 로프웨이 즈미역 부근에서 (2023년 4월) | https://commons.wikimedia.org/wiki/File:Mount_Asahi_(Daisetsuzan)_under_snow,_April_2023_01.jpg | Calistemon | CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) |
+
+- 위키미디어 공용 원본을 880px 폭 JPEG로 다시 저장해 사이트 안에 넣었습니다. (hallasan_winter: 2027년 1월 「이달의 산을 찾아서」 한라산 기사)
+- 새 사진을 추가하지 않고 기존 사진을 재사용했습니다 — hwacheon_eup.jpg(대표)·deoksugung_wall.jpg(본문): 2027년부터 이렇게 달라집니다 신년 특집 기사. 두 장 모두 위 표의 자유 라이선스(Commons·KOGL 제1유형) 자료사진입니다.

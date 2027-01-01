@@ -19,6 +19,9 @@
       - 상세 보기 → 기존 openProduct(code) 시트 (일정·포함사항·맞춤 견적·예약 문의)
       - 견적 요청 / 채널 하단 CTA → 기존 단체·맞춤 문의(openGroupInquiry)에 골프 조건을 채워 엽니다.
   · 라벨은 전부 mmDict() 로 그려 15개 국어(mm-i18n-data.js)로 바뀌며, 언어가 바뀌면 MM_I18N_RERENDER 로 다시 그립니다.
+  · 2027-01-02 v208 — #golf 채널 최상단에 「국내 골프 티타임 · 조인 · 1박2일 전용 예약관」 배너(#golfResBanner · reserve link
+    /golf/ + 링크 복사)를 보여 준다. 파크골프 채널에서는 숨김(paint 에서 hidden 토글). [data-golf-copy-link] →
+    https://mantomankorea.com/golf/ 클립보드 복사 + 토스트.
 */
 (function () {
   'use strict';
@@ -411,6 +414,9 @@
     var nG = cn.golf.dom + cn.golf.ovs, nP = cn.parkgolf.dom + cn.parkgolf.ovs;
 
     if (crumb) crumb.textContent = G.ch === 'parkgolf' ? '🏌️ PARK GOLF CHANNEL' : '⛳ GOLF CHANNEL';
+    /* v208 — 상단 「국내 골프 전용 예약관」 배너는 골프 채널에서만 (파크골프 채널에서는 숨김) */
+    var resBanner = document.getElementById('golfResBanner');
+    if (resBanner) resBanner.hidden = (G.ch !== 'golf');
     if (headHost) headHost.innerHTML = G.ch === 'golf' ? heroHTML(cn.golf.dom, cn.golf.ovs) : pgHeadHTML();
     if (listHeadHost) listHeadHost.innerHTML = listHeadHTML(G.ch, nAll);
 
@@ -697,6 +703,35 @@
     '</div>';
   }
 
+  /* ---------------------------------------------------------------- v208 — /golf/ 예약관 링크 복사 */
+  var GOLF_RES_URL = 'https://mantomankorea.com/golf/';
+  function copyGolfResLink() {
+    var done = function (ok) {
+      var msg = ok ? '🔗 국내 골프 예약관 링크를 복사했습니다.' : '링크를 복사하지 못했습니다. 주소창의 주소를 복사해 주세요.';
+      try { if (typeof window.toast === 'function') window.toast(msg); else window.alert(msg); } catch (e0) { }
+    };
+    var fb = function () {
+      var ok = false;
+      try {
+        var ta = document.createElement('textarea');
+        ta.value = GOLF_RES_URL; ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed'; ta.style.top = '-1000px'; ta.style.opacity = '0';
+        document.body.appendChild(ta); ta.select();
+        try { ta.setSelectionRange(0, GOLF_RES_URL.length); } catch (e1) { }
+        try { ok = document.execCommand('copy'); } catch (e2) { ok = false; }
+        document.body.removeChild(ta);
+      } catch (e3) { ok = false; }
+      done(ok);
+    };
+    try {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(GOLF_RES_URL).then(function () { done(true); }, fb);
+        return;
+      }
+    } catch (e4) { }
+    fb();
+  }
+
   /* ---------------------------------------------------------------- 이벤트 */
   function onOpenProduct(code) {
     if (!code) return;
@@ -707,6 +742,11 @@
     var t = e.target;
     if (!t || !t.closest) return;
     var el;
+    if ((el = t.closest('[data-golf-copy-link]'))) {
+      e.preventDefault();
+      copyGolfResLink();
+      return;
+    }
     if ((el = t.closest('[data-golf-back]'))) {
       e.preventDefault();
       /* 2026-12-22 — 🔙 뒤로가기: 직전 화면(메인 · 기업 전용관 등)으로 한 단계 복귀 */
@@ -852,7 +892,7 @@
   else boot();
 
   window.MM_GOLF = {
-    v: '20261222b',
+    v: '20270102a',
     open: open,
     close: close,
     paint: paint,

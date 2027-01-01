@@ -13,6 +13,9 @@
                (추후 Supabase golf_teetimes / golf_requests / golf_joins / golf_packages 실연동 + 솔라피 알림톡 자리)
     · 외부 이탈 0% (외부 <a href> 없음 · 모든 신청·상담은 화면 안 모달 접수) · 개인 휴대폰/입장코드/관리자 비밀번호 하드코딩 없음
     · 맨투맨코리아 브랜드 톤 : 딥 틸 #0f766e ~ 시그니처 틸 #0d9488 · 화이트 · 슬레이트 · 모바일 우선
+
+  ⛳ 2027-01-02 v208 — 누구나 1탭으로 찾고 공유 — 헤더 「공유」 버튼(Web Share API → 미지원 시 링크 복사 + 토스트)
+               · 파트너 관리 상단 「손님용 예약 링크 복사」 버튼 · 공유 주소 https://mantomankorea.com/golf/
 -->
 <html lang="ko">
 <head>
@@ -31,7 +34,7 @@
 <meta property="og:description" content="전국 골프 티타임 예약 요청 · 라운드 조인 · 1박2일 패키지 · 기업 접대/외국인 인바운드 상담 — 화면 안에서 접수까지.">
 <meta property="og:url" content="https://mantomankorea.com/golf/">
 <meta property="og:locale" content="ko_KR">
-<link rel="stylesheet" href="golf.css?v=20270102b">
+<link rel="stylesheet" href="golf.css?v=20270102c">
 </head>
 <body>
 <a class="g-skip" href="#main">본문으로 바로 가기</a>
@@ -46,10 +49,17 @@
         <small>MAN TO MAN KOREA · GOLF DESK</small>
       </span>
     </a>
-    <a class="g-home" href="/" aria-label="맨투맨코리아 홈으로">
-      <span aria-hidden="true">←</span>
-      <span class="g-home-tx">맨투맨 홈<small>mantomankorea.com</small></span>
-    </a>
+    <div class="g-top-acts">
+      <!-- v208 — 공유(Web Share API 지원 시 공유 시트 · 미지원 시 링크 복사 + 토스트) -->
+      <button type="button" class="g-share" id="gShareBtn" data-act="share" aria-label="국내 골프 예약관 공유 — 공유 시트 열기 또는 링크 복사">
+        <span class="g-share-ic" aria-hidden="true">↗</span>
+        <span class="g-share-tx">공유</span>
+      </button>
+      <a class="g-home" href="/" aria-label="맨투맨코리아 홈으로">
+        <span aria-hidden="true">←</span>
+        <span class="g-home-tx">맨투맨 홈<small>mantomankorea.com</small></span>
+      </a>
+    </div>
   </div>
 </header>
 
@@ -153,6 +163,15 @@
       <div class="g-modebar" role="note">
         <b>🛠️ 프로토타입 시연 모드</b>
         <p>지금 입력한 구장·티타임·예약 요청은 <b>이 브라우저(localStorage)</b>에만 저장됩니다. 실제 오픈 시 <b>파트너 계정 권한</b>과 <b>Supabase DB</b>(<code>golf_teetimes</code> · <code>golf_requests</code> · <code>golf_joins</code> · <code>golf_packages</code>)로 연결됩니다. 이 시연 화면에는 관리자 비밀번호가 없습니다.</p>
+      </div>
+
+      <!-- v208 — 파트너가 손님에게 바로 전달하는 예약 링크 복사 -->
+      <div class="g-linkbar" role="note">
+        <div class="g-linkbar-tx">
+          <b>🔗 손님용 예약 링크</b>
+          <small>https://mantomankorea.com/golf/</small>
+        </div>
+        <button type="button" class="g-btn g-btn-soft g-btn-sm" id="gPartnerShareBtn" data-act="copy-link">손님용 예약 링크 복사</button>
       </div>
 
       <section class="g-pcard" aria-labelledby="pAddT">
@@ -266,6 +285,6 @@
 
 <noscript><p class="g-noscript">이 페이지는 자바스크립트가 필요합니다. 브라우저 설정에서 자바스크립트를 허용해 주세요.</p></noscript>
 
-<script src="golf.js?v=20270102b"></script>
+<script src="golf.js?v=20270102c"></script>
 </body>
 </html>

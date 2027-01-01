@@ -4,12 +4,14 @@
   © 2026 MAN TO MAN Korea · MEMBERS Tour. All rights reserved.
   https://mantomankorea.com/rights.html
 
-  ⛳ /golf/ 국내 골프 전용 예약관 — 독립 번들 (2027-01-02 · v20270102b · v207)
+  ⛳ /golf/ 국내 골프 전용 예약관 — 독립 번들 (2027-01-02 · v20270102c · v208)
   · 1단계 : 티타임 예약(지역·날짜·인원·시간대·정렬 · 예약 요청 모달 · 접수번호 GOLF-YYMMDD-XXXX)
             라운드 조인(모집 목록 · 조인 신청 · 조인 모집 글쓰기)
             1박2일·단체(패키지 4종 · 기업 접대/외국인 인바운드 결합 상담)
   · 3단계 : 파트너(구장) 관리 — 티타임 직접 등록(예약 탭 즉시 반영) · 판매중↔마감 토글 ·
             가격·잔여 팀 인라인 수정 · 삭제 · 신규 예약 요청 확정/보류 · 시연 초기화
+  · v208 : 헤더 「공유」 (Web Share API → 미지원 시 클립보드 복사 + 토스트) · 파트너 관리 「손님용 예약 링크 복사」
+           공유 주소 https://mantomankorea.com/golf/
   · 저장 : 브라우저 localStorage 시연 (mm_golf_* v1)
            실제 실시간 재고 API 연결 전이므로 「예시 티타임 · 예약 접수 후 담당자 확정」 을 명시하고
            가짜 결제 완료·즉시 확정처럼 보이는 문구를 쓰지 않는다.
@@ -22,7 +24,9 @@
 (function () {
   'use strict';
 
-  var VERSION = '20270102b';
+  var VERSION = '20270102c';
+  var SHARE_URL = 'https://mantomankorea.com/golf/';
+  var SHARE_TITLE = '⛳ 국내 골프 전용 예약관 | 맨투맨코리아 · 멤버스투어';
   var K = {
     tt: 'mm_golf_teetimes_v1',
     jn: 'mm_golf_joins_v1',
@@ -1146,12 +1150,63 @@
     toast('시연 데이터를 초기 상태로 되돌렸습니다.');
   }
 
+  /* ---------- v208 — 공유 · 링크 복사 ---------- */
+  function legacyCopyLink() {
+    var ok = false;
+    try {
+      var ta = document.createElement('textarea');
+      ta.value = SHARE_URL; ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed'; ta.style.top = '-1000px'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      try { ta.setSelectionRange(0, SHARE_URL.length); } catch (e0) { }
+      try { ok = document.execCommand('copy'); } catch (e1) { ok = false; }
+      document.body.removeChild(ta);
+    } catch (e2) { ok = false; }
+    return ok;
+  }
+  function copyLinkMsg(msg) {
+    var done = function (ok) {
+      if (ok) toast(msg || '🔗 국내 골프 예약관 링크를 복사했습니다.');
+      else toast('링크를 복사하지 못했습니다. 주소창의 주소를 복사해 주세요.');
+    };
+    var fb = function () { done(legacyCopyLink()); };
+    try {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(SHARE_URL).then(function () { done(true); }, fb);
+        return;
+      }
+    } catch (e) { }
+    fb();
+  }
+  function shareGolf() {
+    /* Web Share API 지원 시 공유 시트, 미지원 시 링크 복사 + 토스트 */
+    if (navigator.share) {
+      try {
+        var p = navigator.share({
+          title: SHARE_TITLE,
+          text: '국내 골프 티타임 · 조인 · 1박2일 전용 예약관',
+          url: SHARE_URL
+        });
+        if (p && p.then) {
+          p.then(function () { toast('공유했습니다.'); }, function (err) {
+            if (err && err.name === 'AbortError') return;   /* 공유 시트 닫기만 함 */
+            copyLinkMsg('공유 시트를 열 수 없어 링크를 복사했습니다.');
+          });
+        }
+        return;
+      } catch (e) { /* 아래 링크 복사로 */ }
+    }
+    copyLinkMsg('🔗 국내 골프 예약관 링크를 복사했습니다.');
+  }
+
   /* ---------- 이벤트 처리 (위임) ---------- */
   function handleAct(el) {
     var act = el.getAttribute('data-act');
     var id = el.getAttribute('data-id');
     var v = el.getAttribute('data-v');
     switch (act) {
+      case 'share': shareGolf(); break;
+      case 'copy-link': copyLinkMsg('🔗 손님용 예약 링크를 복사했습니다.'); break;
       case 'open-tee': openTeeReq(id); break;
       case 'open-myreq': openMyReq(); break;
       case 'open-joinwrite': openJoinWrite(); break;
@@ -1256,6 +1311,9 @@
   /* 디버그·점검용 읽기 전용 핸들 (개인정보·비밀값 없음) */
   window.MM_GOLF = {
     version: VERSION,
+    shareUrl: SHARE_URL,
+    share: shareGolf,
+    copyLink: copyLinkMsg,
     keys: K,
     seededOn: function () { return S.meta && S.meta.seeded; },
     counts: function () { return { teetimes: S.tt.length, joins: S.jn.length, requests: S.rq.length, joinReqs: S.jr.length, pkgs: S.pk.length }; }

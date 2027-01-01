@@ -2535,6 +2535,15 @@ html[lang^="zh"] .ins-page .lvh-step b,html[lang^="zh"] .ins-page .lvh-step p,ht
             </a>
           </div>
         </section>
+        <!-- ⛳ 국내 골프 예약관 — 1탭 입구 (2027-01-02 · v208) · 독립 예약관 /golf/ 로 바로 이동 -->
+        <a class="golf-res-bar" id="golfReserveBar" href="/golf/" aria-label="⛳ 국내 골프 예약관 열기 — 티타임 · 조인 · 1박2일 · 파트너 등록">
+          <span class="grb-ic" aria-hidden="true">⛳</span>
+          <span class="grb-tx">
+            <b>국내 골프 예약관</b>
+            <small>티타임 · 조인 · 1박2일 · 파트너 등록</small>
+          </span>
+          <span class="grb-go">예약관 열기 <i aria-hidden="true">→</i></span>
+        </a>
         <span class="kicker"><i></i> 사람과 사람을 이어주는 매칭 여행</span>
         <h1>여행은<br><em>여기 다 있다!</em></h1>
         <p class="lead">새로운 만남, 설레는 만남. <b>맨투맨</b>이 항공·호텔·입장권부터 단체 맞춤 일정까지 한 번에 준비합니다.</p>
@@ -2677,6 +2686,18 @@ html[lang^="zh"] .ins-page .lvh-step b,html[lang^="zh"] .ins-page .lvh-step p,ht
       <div class="gft-top">
         <button type="button" class="gft-back" data-golf-back aria-label="뒤로가기"><span aria-hidden="true">←</span> <span>뒤로가기</span></button>
         <span class="gft-crumb" data-golf-crumb>⛳ GOLF CHANNEL</span>
+      </div>
+      <!-- ⛳ v208 — 국내 골프 전용 예약관(/golf/) 1탭 입구 배너 (golf 채널 전용 · parkgolf에서는 mm-golf.js 가 숨김) -->
+      <div class="gft-resbar" id="golfResBanner" role="region" aria-label="국내 골프 전용 예약관 바로가기">
+        <span class="gft-resbar-ic" aria-hidden="true">⛳</span>
+        <div class="gft-resbar-tx">
+          <b>국내 골프 티타임 · 조인 · 1박2일 전용 예약관</b>
+          <span class="gft-resbar-sub"><i aria-hidden="true">●</i> 예시 티타임 · 예약 접수 후 담당자 확정</span>
+        </div>
+        <div class="gft-resbar-acts">
+          <a class="gft-resbar-open" href="/golf/">예약관 열기 <span aria-hidden="true">→</span></a>
+          <button type="button" class="gft-resbar-copy" data-golf-copy-link><span aria-hidden="true">🔗</span> 링크 복사</button>
+        </div>
       </div>
       <div id="golfHead"></div>
       <div class="gft-ch" id="golfChannelTabs" role="tablist" aria-label="⛳ 골프 · 🏌️ 파크골프"></div>
@@ -4373,6 +4394,7 @@ html[dir="rtl"] .pay-opt,html[dir="rtl"] .ag-ck{text-align:right}
     <button type="button" class="mmmn-i" data-mmmn-scope="in"><span class="ic">🇰🇷</span><span class="tx"><b>국내(인바운드) 상품</b><small>방한 시장 권역 칩 · 국내 여행 상품</small></span><span class="go">›</span></button>
     <button type="button" class="mmmn-i" data-mmmn-scope="out"><span class="ic">✈️</span><span class="tx"><b>해외(아웃바운드) 상품</b><small>국가 · 세부지역 칩 · 해외 여행 상품</small></span><span class="go">›</span></button>
     <button type="button" class="mmmn-i" data-mmmn-act="golf"><span class="ic">⛳</span><span class="tx"><b>골프 채널</b><small>국내 골프 · 해외 골프 — 그린피·카트·캐디</small></span><span class="go">›</span></button>
+    <a class="mmmn-i" href="/golf/" data-mmmn-go="/golf/"><span class="ic">⛳</span><span class="tx"><b>국내 골프 예약관</b><small>티타임 · 조인 · 1박2일 · 파트너 등록</small></span><span class="go">›</span></a>
     <button type="button" class="mmmn-i" data-mmmn-act="parkgolf"><span class="ic">🏌️</span><span class="tx"><b>파크골프 채널</b><small>국내 파크골프 · 해외 파크골프 — 동호회·시니어</small></span><span class="go">›</span></button>
     <a class="mmmn-i" href="#channels" data-mmmn-go="#channels"><span class="ic">🧭</span><span class="tx"><b>한 번에 예약</b><small>항공 · 호텔 · 입장권 · 단체</small></span><span class="go">›</span></a>
     <a class="mmmn-i" href="/talk.html"><span class="ic">💬</span><span class="tx"><b>Mtalk (엠톡) — 전용 메신저</b><small>손님·가이드·인솔자 · 15개 국어 · 코드로 입장</small></span><span class="go">›</span></a>
@@ -14593,7 +14615,7 @@ faInit();
   });
 })();
 </script>
-<script src="mm-i18n-data.js?v=20261230teacher"></script>
+<script src="mm-i18n-data.js?v=20270102golf"></script>
 <script src="mm-pass-i18n.js?v=20261216a"></script>
 <script src="brand-i18n.js?v=20261230mshop"></script>
 <script src="mm-i18n.js?v=20261218b" defer></script>
@@ -15289,9 +15311,9 @@ faInit();
 <script src="mm-spot-finder.js?v=20261219b" defer></script>
 <script src="mm-finance.js?v=20261228a" defer></script>
 <!-- ⛳ 골프 · 🏌️ 파크골프 채널 (2026-12-21) — 채널 탭 · 카드 · 견적 프리필 -->
-<script src="mm-golf.js?v=20261225a" defer></script>
+<script src="mm-golf.js?v=20270102a" defer></script>
 <!-- 🔎 통합 검색 — 상품·골프·파크골프·채널·여행사 + 한글 초성 (2026-12-22) -->
-<script src="mm-search.js?v=20261230teacher" defer></script>
+<script src="mm-search.js?v=20270102golf" defer></script>
 <script id="ui-tidy-js-20261216">
 /* 2026-12-16 · 첫 화면 정돈 — 떠 있는 「내 예약」 알약(mbkFab)이 히어로·본문을 가리지 않도록
    맨 위(스크롤 전)에서는 숨기고, 조금 내리면 다시 보입니다. 기능·장바구니는 그대로입니다. */
@@ -15619,6 +15641,50 @@ html.gft-on #golf{display:block!important;padding:14px 0 26px}
   .gft-ben{padding:14px}
   .gft-faq-i summary{font-size:12.5px;padding:13px 13px}
   .gft-faq-i .a{padding:0 13px 13px 44px}
+}
+/* ============================================================================
+   2027-01-02 v208 — ⛳ 국내 골프 예약관(/golf/) 1탭 입구 : 홈 바로가기 바 + #golf 채널 상단 배너
+   ========================================================================== */
+.golf-res-bar{display:flex;align-items:center;gap:11px;width:100%;margin:8px 0 4px;padding:10px 12px;border-radius:18px;min-width:0;text-decoration:none;color:#fff;
+  background:radial-gradient(420px 160px at 94% -30%,rgba(125,232,219,.4),transparent 70%),linear-gradient(105deg,#0B4F4A 0%,#0F766E 56%,#0D9488 100%);
+  border:1px solid rgba(255,255,255,.14);box-shadow:0 14px 28px -18px rgba(8,80,78,.85);transition:transform .15s,box-shadow .15s}
+.golf-res-bar:hover{transform:translateY(-1px);box-shadow:0 18px 32px -18px rgba(8,80,78,.9)}
+.golf-res-bar:active{transform:scale(.995)}
+.golf-res-bar .grb-ic{flex:0 0 38px;width:38px;height:38px;border-radius:12px;display:grid;place-items:center;font-size:20px;line-height:1;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.24)}
+.golf-res-bar .grb-tx{display:flex;flex-direction:column;min-width:0;flex:1 1 auto;line-height:1.28}
+.golf-res-bar .grb-tx b{font-size:14px;font-weight:800;letter-spacing:-.02em;color:#fff;word-break:keep-all}
+.golf-res-bar .grb-tx small{font-size:11px;font-weight:600;color:#C8F3EC;margin-top:2px;word-break:keep-all;text-wrap:balance}
+.golf-res-bar .grb-go{flex:0 0 auto;display:inline-flex;align-items:center;gap:4px;height:32px;padding:0 12px;border-radius:999px;background:#fff;color:#0B4F4A;font-size:11.5px;font-weight:800;white-space:nowrap}
+.golf-res-bar .grb-go i{font-style:normal}
+@media (min-width:760px){
+  .golf-res-bar{padding:12px 15px;gap:13px}
+  .golf-res-bar .grb-ic{flex-basis:44px;width:44px;height:44px;font-size:23px}
+  .golf-res-bar .grb-tx b{font-size:15.5px}
+  .golf-res-bar .grb-tx small{font-size:12px}
+  .golf-res-bar .grb-go{height:36px;padding:0 15px;font-size:12.5px}
+}
+@media (max-width:400px){ .golf-res-bar{padding:10px 11px;gap:9px} .golf-res-bar .grb-go{padding:0 10px} }
+
+/* #golf 채널 상단 — 국내 골프 전용 예약관 배너 */
+.gft-resbar{display:flex;align-items:center;gap:11px;flex-wrap:wrap;margin:0 0 12px;padding:11px 13px;border-radius:18px;border:1.5px solid #9FE0DA;
+  background:linear-gradient(105deg,#ECFBF8 0%,#FFFFFF 58%,#F2FBF5 100%);box-shadow:0 12px 26px -22px rgba(8,120,116,.7);min-width:0}
+.gft-resbar .gft-resbar-ic{flex:0 0 38px;width:38px;height:38px;border-radius:12px;display:grid;place-items:center;font-size:20px;line-height:1;background:linear-gradient(140deg,#0B6B62,#0D9488);color:#fff;box-shadow:0 8px 14px -8px rgba(8,120,116,.7)}
+.gft-resbar .gft-resbar-tx{flex:1 1 220px;min-width:0;display:flex;flex-direction:column;gap:2px;line-height:1.3}
+.gft-resbar .gft-resbar-tx b{font-size:14px;font-weight:800;letter-spacing:-.02em;color:#0B3E3A;word-break:keep-all}
+.gft-resbar .gft-resbar-sub{display:inline-flex;align-items:center;gap:5px;font-size:11.5px;font-weight:700;color:#5E7C79;word-break:keep-all}
+.gft-resbar .gft-resbar-sub i{font-style:normal;font-size:6px;color:#D97706;line-height:1}
+.gft-resbar .gft-resbar-acts{display:flex;align-items:center;gap:6px;flex:0 0 auto;flex-wrap:wrap}
+.gft-resbar-open,.gft-resbar-copy{display:inline-flex;align-items:center;justify-content:center;gap:4px;min-height:38px;padding:0 14px;border-radius:11px;font:inherit;font-size:12.5px;font-weight:800;text-decoration:none;white-space:nowrap;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.gft-resbar-open{border:0;background:linear-gradient(135deg,#12B7B0,#06807D);color:#fff;box-shadow:0 8px 16px -10px rgba(8,148,144,.85)}
+.gft-resbar-copy{border:1.5px solid #BFE8DC;background:#fff;color:#0A7D78}
+.gft-resbar-copy:hover{border-color:#12B7B0;background:#F1FBFA}
+.gft-resbar-open:active,.gft-resbar-copy:active{transform:scale(.97)}
+@media (max-width:640px){
+  .gft-resbar{padding:10px 11px;gap:8px 9px;border-radius:16px}
+  .gft-resbar .gft-resbar-ic{flex-basis:34px;width:34px;height:34px;font-size:18px;border-radius:11px}
+  .gft-resbar .gft-resbar-tx{flex:1 1 calc(100% - 43px)}
+  .gft-resbar .gft-resbar-acts{flex:1 1 100%}
+  .gft-resbar-open,.gft-resbar-copy{flex:1 1 0;min-height:42px}
 }
 </style>
 

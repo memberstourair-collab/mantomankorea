@@ -528,6 +528,28 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fo
 /* ---------- 반응형 (모바일 우선 → 태블릿/데스크톱) ---------- */
 @media (max-width: 759px) {
   body { padding-bottom: calc(var(--botnav-h) + env(safe-area-inset-bottom, 0px)); }
+  /* v207 — 모바일 필터 잘림 수정: 인원·시간대·정렬 3그룹을 한 줄 가로스크롤로 밀어넣지 않고
+     2줄 배치(위 인원 + 정렬 / 아래 시간대 전체 폭)로 모든 글자가 잘림 없이 보이게 함 */
+  .g-finline-wrap {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    grid-template-areas: "pax sort" "tod tod";
+    align-items: start;
+    gap: 9px 12px;
+    overflow: visible;
+    padding-bottom: 0;
+  }
+  .g-finline-wrap > .g-finline:nth-child(1) { grid-area: pax; }
+  .g-finline-wrap > .g-finline:nth-child(2) { grid-area: tod; }
+  .g-finline-wrap > .g-finline:nth-child(3) { grid-area: sort; }
+  .g-finline-wrap .g-seg { max-width: 100%; }
+}
+@media (max-width: 363px) {
+  /* 364px 미만(구형 소형폰)에서는 인원 + 정렬 한 줄이 부족하므로 3줄로 세로 배치 */
+  .g-finline-wrap {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "pax" "tod" "sort";
+  }
 }
 @media (min-width: 640px) {
   .g-list.g-ttlist { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; align-items: stretch; }

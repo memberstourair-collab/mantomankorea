@@ -4,7 +4,7 @@
   © 2026 MAN TO MAN Korea · MEMBERS Tour. All rights reserved.
   https://mantomankorea.com/rights.html
 
-  ⛳ /golf/ 국내 골프 전용 예약관 — 독립 번들 (2027-01-02 · v20270102a)
+  ⛳ /golf/ 국내 골프 전용 예약관 — 독립 번들 (2027-01-02 · v20270102b · v207)
   · 1단계 : 티타임 예약(지역·날짜·인원·시간대·정렬 · 예약 요청 모달 · 접수번호 GOLF-YYMMDD-XXXX)
             라운드 조인(모집 목록 · 조인 신청 · 조인 모집 글쓰기)
             1박2일·단체(패키지 4종 · 기업 접대/외국인 인바운드 결합 상담)
@@ -22,7 +22,7 @@
 (function () {
   'use strict';
 
-  var VERSION = '20270102a';
+  var VERSION = '20270102b';
   var K = {
     tt: 'mm_golf_teetimes_v1',
     jn: 'mm_golf_joins_v1',
@@ -281,8 +281,11 @@
     S.tab = tab;
     renderTabs();
     if (changed) {
-      try { window.history.replaceState(null, '', '#' + tab); } catch (e) { }
-      if (fromUser) { try { window.scrollTo(0, 0); } catch (e) { } }
+      if (fromUser) {
+        /* v207 — 사용자가 탭을 옮기면 history 에 쌓아 브라우저 뒤로가기로 이전 탭 복귀 */
+        try { window.history.pushState({ golfTab: tab }, '', '#' + tab); } catch (e) { }
+        try { window.scrollTo(0, 0); } catch (e) { }
+      }
     }
   }
 
@@ -611,10 +614,13 @@
   }
 
   /* ---------- 모달 ---------- */
-  var mo, moBody, moTitle, lastFocus = null;
+  var mo, moBody, moTitle, lastFocus = null, moPushed = false, moSkipPop = 0;
   function openModal(title, html) {
     if (mo.hidden) {
       try { lastFocus = document.activeElement; } catch (e) { lastFocus = null; }
+      /* v207 — 모달을 history 항목으로 올려 휴대폰·브라우저 뒤로가기로 닫히게 함 */
+      moPushed = false;
+      try { window.history.pushState({ golfModal: 1 }, '', window.location.href); moPushed = true; } catch (e) { moPushed = false; }
     }
     moTitle.textContent = title;
     moBody.innerHTML = html;
@@ -628,13 +634,21 @@
       if (f && f.focus) { try { f.focus({ preventScroll: true }); } catch (e) { try { f.focus(); } catch (e2) { } } }
     }, 40);
   }
-  function closeModal() {
+  function closeModal(fromPop) {
     if (!mo || mo.hidden) return;
     mo.hidden = true;
     document.body.classList.remove('g-lock');
     moBody.innerHTML = '';
+    moBody.scrollTop = 0;
     if (lastFocus && lastFocus.focus) { try { lastFocus.focus({ preventScroll: true }); } catch (e) { } }
     lastFocus = null;
+    if (fromPop) {
+      moPushed = false;
+    } else if (moPushed) {
+      moPushed = false;
+      moSkipPop++;
+      try { window.history.back(); } catch (e) { moSkipPop = Math.max(0, moSkipPop - 1); }
+    }
   }
 
   function showErr(form, msg) {
@@ -713,7 +727,7 @@
       '<label class="g-ck"><input type="checkbox" name="agree" required><span>[필수] 개인정보 수집·이용 동의 <a href="/privacy.html" target="_blank" rel="noopener">방침 보기</a></span></label>' +
       '<p class="g-mo-note">입력하신 정보는 예약 요청 접수 및 회신 목적으로만 사용합니다. 지금은 프로토타입이라 <b>이 브라우저에만 저장</b>되며, 실제 오픈 시 <b>Supabase 저장 + 알림톡</b>으로 연결됩니다.</p>' +
       '<p class="g-err" role="alert" data-err hidden></p>' +
-      '<button type="submit" class="g-btn g-btn-primary g-block">예약 요청 접수</button>' +
+      '<div class="g-mo-actions"><button type="button" class="g-btn g-btn-line" data-close="1">취소</button><button type="submit" class="g-btn g-btn-primary">예약 요청 접수</button></div>' +
     '</form>';
     openModal('⛳ 티타임 예약 요청', html);
   }
@@ -821,7 +835,7 @@
       '<label class="g-f"><span>한 줄 소개</span><textarea name="memo" maxlength="80" placeholder="예: 주말 오전 라운드 함께하실 분! 초보 환영입니다."></textarea></label>' +
       '<p class="g-mo-note">등록한 모집 글은 <b>이 브라우저에 저장</b>되며, 실제 오픈 시 Supabase <code>golf_joins</code>에 저장됩니다.</p>' +
       '<p class="g-err" role="alert" data-err hidden></p>' +
-      '<button type="submit" class="g-btn g-btn-primary g-block">조인 모집 글 등록</button>' +
+      '<div class="g-mo-actions"><button type="button" class="g-btn g-btn-line" data-close="1">취소</button><button type="submit" class="g-btn g-btn-primary">조인 모집 글 등록</button></div>' +
     '</form>';
     openModal('✍️ 조인 모집 글쓰기', html);
   }
@@ -879,7 +893,7 @@
       '<label class="g-f"><span>한마디(선택)</span><input type="text" name="memo" maxlength="60" placeholder="예: 중급이고 차분하게 칩니다."></label>' +
       '<label class="g-ck"><input type="checkbox" name="agree" required><span>[필수] 개인정보 수집·이용 동의 <a href="/privacy.html" target="_blank" rel="noopener">방침 보기</a></span></label>' +
       '<p class="g-err" role="alert" data-err hidden></p>' +
-      '<button type="submit" class="g-btn g-btn-primary g-block">조인 신청 접수</button>' +
+      '<div class="g-mo-actions"><button type="button" class="g-btn g-btn-line" data-close="1">취소</button><button type="submit" class="g-btn g-btn-primary">조인 신청 접수</button></div>' +
     '</form>';
     openModal('🤝 조인 신청', html);
   }
@@ -955,7 +969,7 @@
       '<label class="g-f"><span>요청사항</span><textarea name="memo" maxlength="200" placeholder="예: 기업 VIP 접대 8인 · 인천공항 픽업 · 영어 통역 희망"></textarea></label>' +
       '<label class="g-ck"><input type="checkbox" name="agree" required><span>[필수] 개인정보 수집·이용 동의 <a href="/privacy.html" target="_blank" rel="noopener">방침 보기</a></span></label>' +
       '<p class="g-err" role="alert" data-err hidden></p>' +
-      '<button type="submit" class="g-btn g-btn-primary g-block">상담 요청 접수</button>' +
+      '<div class="g-mo-actions"><button type="button" class="g-btn g-btn-line" data-close="1">취소</button><button type="submit" class="g-btn g-btn-primary">상담 요청 접수</button></div>' +
     '</form>';
     openModal('🏨 1박2일 · 단체 상담 요청', html);
   }
@@ -1208,6 +1222,19 @@
       if (e.key === 'Escape' && mo && !mo.hidden) { closeModal(); }
     });
 
+    /* v207 — 브라우저·휴대폰 뒤로가기: 열린 모달은 닫고, 해시(#tab)에 맞는 탭으로 복귀 */
+    function syncFromHistory() {
+      if (mo && !mo.hidden) closeModal(true);
+      var h = String(window.location.hash || '').replace('#', '');
+      var tab = TABS.indexOf(h) >= 0 ? h : 'tee';
+      if (tab !== S.tab) switchTab(tab, false);
+    }
+    window.addEventListener('popstate', function () {
+      if (moSkipPop > 0) { moSkipPop--; return; }
+      syncFromHistory();
+    });
+    window.addEventListener('hashchange', syncFromHistory);
+
     /* 입력 중 에러 문구 자동 숨김 */
     document.addEventListener('input', function (e) {
       var f = e.target && e.target.closest ? e.target.closest('form[data-form]') : null;
@@ -1220,6 +1247,7 @@
     initData();
     var h = String(window.location.hash || '').replace('#', '');
     if (TABS.indexOf(h) >= 0) S.tab = h;
+    try { window.history.replaceState({ golfTab: S.tab }, '', '#' + S.tab); } catch (e) { }
     var df = document.querySelector('form[data-form="addtt"] input[name="date"]');
     if (df && !df.value) df.value = addDays(todayYmd(), 1);
     renderAll();

@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<!--
+  MAN TO MAN Korea / MEMBERS Tour — proprietary page: /golf/ (국내 골프 전용 예약관)
+  Origin: MTM-ORIGIN-20261209-CAB98972 — https://mantomankorea.com/rights.html
+  © 2026 MAN TO MAN Korea · MEMBERS Tour. All rights reserved.
+  Unauthorized reproduction, distribution or automated collection is prohibited.
+
+  ⛳ 2027-01-02 — 국내 골프 전용 예약관 /golf/ (독립 페이지 · 1단계 + 3단계 라이브 프로토타입)
+    · 1단계 : 티타임 예약(지역·날짜·인원·시간대·정렬) · 라운드 조인(모집 글쓰기 포함) · 1박2일·단체(기업 접대/외국인 인바운드 결합)
+    · 3단계 : 파트너(구장) 관리 — 티타임 직접 등록(예약 탭 즉시 반영) · 판매중↔마감 토글 · 가격·잔여팀 인라인 수정 · 삭제
+               · 신규 예약 요청 확인 및 확정/보류 상태 변경
+    · 데이터 : 실제 실시간 재고 API 연결 전 「예시 티타임 · 예약 접수 후 담당자 확정」 — 모든 저장은 브라우저 localStorage 시연
+               (추후 Supabase golf_teetimes / golf_requests / golf_joins / golf_packages 실연동 + 솔라피 알림톡 자리)
+    · 외부 이탈 0% (외부 <a href> 없음 · 모든 신청·상담은 화면 안 모달 접수) · 개인 휴대폰/입장코드/관리자 비밀번호 하드코딩 없음
+    · 맨투맨코리아 브랜드 톤 : 딥 틸 #0f766e ~ 시그니처 틸 #0d9488 · 화이트 · 슬레이트 · 모바일 우선
+-->
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f766e">
+<title>⛳ 국내 골프 전용 예약관 | 맨투맨코리아 · 멤버스투어</title>
+<meta name="description" content="맨투맨코리아 국내 골프 전용 예약관 — 전국 구장 예시 티타임 예약 요청, 라운드 조인 모집·신청, 1박2일 골프 패키지와 기업 접대·외국인 인바운드 결합 상담까지 한 화면에서 접수합니다. 외부 예약 사이트로 이동하지 않습니다.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://mantomankorea.com/golf/">
+<link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192.png">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="맨투맨코리아 · 국내 골프 전용 예약관">
+<meta property="og:title" content="⛳ 국내 골프 전용 예약관 | 맨투맨코리아 · 멤버스투어">
+<meta property="og:description" content="전국 골프 티타임 예약 요청 · 라운드 조인 · 1박2일 패키지 · 기업 접대/외국인 인바운드 상담 — 화면 안에서 접수까지.">
+<meta property="og:url" content="https://mantomankorea.com/golf/">
+<meta property="og:locale" content="ko_KR">
+<link rel="stylesheet" href="golf.css?v=20270102a">
+</head>
+<body>
+<a class="g-skip" href="#main">본문으로 바로 가기</a>
+
+<!-- ===== 상단 헤더 ===== -->
+<header class="g-top">
+  <div class="g-top-in g-wrap">
+    <a class="g-brand" href="/golf/" aria-label="국내 골프 전용 예약관">
+      <span class="g-emblem" aria-hidden="true">⛳</span>
+      <span class="g-brand-tx">
+        <b>국내 골프 예약관</b>
+        <small>MAN TO MAN KOREA · GOLF DESK</small>
+      </span>
+    </a>
+    <a class="g-home" href="/" aria-label="맨투맨코리아 홈으로">
+      <span aria-hidden="true">←</span>
+      <span class="g-home-tx">맨투맨 홈<small>mantomankorea.com</small></span>
+    </a>
+  </div>
+</header>
+
+<!-- ===== 히어로 ===== -->
+<section class="g-hero" aria-labelledby="gHeroTitle">
+  <div class="g-wrap">
+    <p class="g-kicker">DOMESTIC GOLF RESERVATION</p>
+    <h1 id="gHeroTitle">국내 골프 <em>티타임 · 조인 · 1박2일</em></h1>
+    <p class="g-lead">전국 구장의 예시 티타임을 한 화면에서 비교하고, 예약 요청 · 조인 신청 · 단체 상담까지 화면 안에서 끝냅니다.</p>
+    <p class="g-badgeline">
+      <span class="g-demo-badge"><span aria-hidden="true">●</span> 예시 티타임 · 예약 접수 후 담당자 확정</span>
+    </p>
+  </div>
+</section>
+
+<!-- ===== 데스크톱 탭 ===== -->
+<nav class="g-tabs" role="tablist" aria-label="골프 예약관 메뉴" id="gTabs">
+  <div class="g-wrap g-tabs-in">
+    <button type="button" class="g-tab is-on" role="tab" id="tab-tee" aria-controls="panel-tee" aria-selected="true" data-tab="tee"><span aria-hidden="true">⛳</span> 티타임 예약</button>
+    <button type="button" class="g-tab" role="tab" id="tab-join" aria-controls="panel-join" aria-selected="false" data-tab="join"><span aria-hidden="true">🤝</span> 라운드 조인</button>
+    <button type="button" class="g-tab" role="tab" id="tab-pkg" aria-controls="panel-pkg" aria-selected="false" data-tab="pkg"><span aria-hidden="true">🏨</span> 1박2일·단체</button>
+    <button type="button" class="g-tab" role="tab" id="tab-partner" aria-controls="panel-partner" aria-selected="false" data-tab="partner"><span aria-hidden="true">🛠️</span> 파트너 관리</button>
+  </div>
+</nav>
+
+<main id="main" class="g-main">
+  <div class="g-wrap">
+
+    <!-- ============ 1. 티타임 예약 ============ -->
+    <section id="panel-tee" class="g-panel" role="tabpanel" aria-labelledby="tab-tee" data-panel="tee">
+      <div class="g-bar">
+        <p class="g-count" id="teeCount" aria-live="polite">티타임을 불러오는 중…</p>
+        <button type="button" class="g-btn g-btn-soft g-btn-sm" data-act="open-myreq">📋 내 접수 내역 <span class="g-cnt" id="myReqN">0</span></button>
+      </div>
+
+      <div class="g-filters" aria-label="티타임 검색 조건">
+        <div class="g-fgroup">
+          <span class="g-flabel">지역</span>
+          <div class="g-chips g-scroll" id="regionChips" role="group" aria-label="지역 선택"></div>
+        </div>
+        <div class="g-fgroup">
+          <span class="g-flabel">날짜</span>
+          <div class="g-chips g-scroll" id="dateChips" role="group" aria-label="날짜 선택"></div>
+        </div>
+        <div class="g-fgroup g-finline-wrap">
+          <div class="g-finline">
+            <span class="g-flabel">인원</span>
+            <div class="g-seg" id="paxSeg" role="group" aria-label="인원 선택"></div>
+          </div>
+          <div class="g-finline">
+            <span class="g-flabel">시간대</span>
+            <div class="g-seg" id="todSeg" role="group" aria-label="시간대 선택"></div>
+          </div>
+          <div class="g-finline">
+            <span class="g-flabel">정렬</span>
+            <div class="g-seg" id="sortSeg" role="group" aria-label="정렬 선택"></div>
+          </div>
+        </div>
+      </div>
+
+      <p class="g-notice-line"><span aria-hidden="true">ℹ️</span> 표시된 요금·잔여 팀은 <b>예시 데이터</b>입니다. 예약 요청 접수 후 담당자가 실제 재고와 요금을 확인해 확정하며, 결제는 확정 안내 후 진행됩니다.</p>
+
+      <div id="teeList" class="g-list g-ttlist"></div>
+    </section>
+
+    <!-- ============ 2. 라운드 조인 ============ -->
+    <section id="panel-join" class="g-panel" role="tabpanel" aria-labelledby="tab-join" data-panel="join" hidden>
+      <div class="g-bar">
+        <p class="g-count" id="joinCount" aria-live="polite">모집 중인 조인</p>
+        <button type="button" class="g-btn g-btn-primary g-btn-sm" data-act="open-joinwrite">✍️ 조인 모집 글쓰기</button>
+      </div>
+      <p class="g-notice-line"><span aria-hidden="true">🤝</span> 조인 모집 글은 <b>이 브라우저에 저장되는 시연 글</b>입니다. 조인 신청은 화면 안에서 접수되며 작성자 확인 후 확정 안내됩니다.</p>
+      <div id="joinList" class="g-list"></div>
+    </section>
+
+    <!-- ============ 3. 1박2일·단체 ============ -->
+    <section id="panel-pkg" class="g-panel" role="tabpanel" aria-labelledby="tab-pkg" data-panel="pkg" hidden>
+      <div class="g-bar">
+        <p class="g-count" id="pkgCount" aria-live="polite">1박2일 골프 패키지</p>
+      </div>
+      <p class="g-notice-line"><span aria-hidden="true">🏨</span> 패키지 요금은 <b>예시가</b>이며, 출발일·인원·호텔 등급에 따라 담당자가 맞춤 견적을 안내합니다.</p>
+      <div id="pkgList" class="g-list g-pkglist"></div>
+
+      <article class="g-corp-card">
+        <span class="g-region">기업 접대 · 외국인 인바운드</span>
+        <h3>라운드에 전용차량 · 통역 · 호텔 · 여행자보험을 결합</h3>
+        <p>기업 접대 라운딩, 방한 외국인 골퍼, 동호회 단체까지 — 라운드 하나만이 아니라 공항 픽업부터 숙소·식사·통역까지 한 번에 준비합니다.</p>
+        <ul class="g-checkview" aria-label="결합 가능 옵션">
+          <li>🚐 전용차량</li>
+          <li>🗣️ 통역</li>
+          <li>🏨 호텔</li>
+          <li>🛡️ 여행자보험</li>
+          <li>🍽️ 식사·관광</li>
+        </ul>
+        <button type="button" class="g-btn g-btn-primary g-block" data-act="open-pkg" data-pkg="corp">기업 · 인바운드 맞춤 상담 요청</button>
+      </article>
+    </section>
+
+    <!-- ============ 4. 파트너(구장) 관리 [3단계] ============ -->
+    <section id="panel-partner" class="g-panel" role="tabpanel" aria-labelledby="tab-partner" data-panel="partner" hidden>
+      <div class="g-modebar" role="note">
+        <b>🛠️ 프로토타입 시연 모드</b>
+        <p>지금 입력한 구장·티타임·예약 요청은 <b>이 브라우저(localStorage)</b>에만 저장됩니다. 실제 오픈 시 <b>파트너 계정 권한</b>과 <b>Supabase DB</b>(<code>golf_teetimes</code> · <code>golf_requests</code> · <code>golf_joins</code> · <code>golf_packages</code>)로 연결됩니다. 이 시연 화면에는 관리자 비밀번호가 없습니다.</p>
+      </div>
+
+      <section class="g-pcard" aria-labelledby="pAddT">
+        <h2 class="g-h2" id="pAddT">① 티타임 등록</h2>
+        <p class="g-sub">등록한 티타임은 <b>⛳ 티타임 예약 탭</b>에 즉시 반영됩니다.</p>
+        <form class="g-form g-fgrid" data-form="addtt" novalidate autocomplete="off">
+          <label class="g-f g-span2"><span>구장명 <em>*</em></span><input type="text" name="course" maxlength="30" placeholder="예: 청록CC" required></label>
+          <label class="g-f"><span>지역 <em>*</em></span>
+            <select name="region" required>
+              <option value="경기·수도권">경기·수도권</option>
+              <option value="강원">강원</option>
+              <option value="충청">충청</option>
+              <option value="전라">전라</option>
+              <option value="경상">경상</option>
+              <option value="제주">제주</option>
+            </select>
+          </label>
+          <label class="g-f"><span>날짜 <em>*</em></span><input type="date" name="date" required></label>
+          <label class="g-f"><span>티오프 시간 <em>*</em></span><input type="time" name="time" value="08:00" required></label>
+          <label class="g-f"><span>그린피(1인·원) <em>*</em></span><input type="number" name="price" inputmode="numeric" min="0" step="1000" placeholder="예: 89000" required></label>
+          <label class="g-f"><span>잔여 팀 <em>*</em></span><input type="number" name="slots" inputmode="numeric" min="0" max="20" value="2" required></label>
+          <label class="g-f"><span>코스 / 홀</span><input type="text" name="info" maxlength="24" placeholder="예: 18홀 · 동코스"></label>
+          <label class="g-f"><span>캐디</span>
+            <select name="caddie">
+              <option value="별도">캐디 별도</option>
+              <option value="포함">캐디 포함</option>
+              <option value="노캐디">노캐디</option>
+            </select>
+          </label>
+          <label class="g-f"><span>예약 가능 인원</span>
+            <select name="maxPax">
+              <option value="4">4인까지</option>
+              <option value="3">3인까지</option>
+              <option value="2">2인 한정</option>
+            </select>
+          </label>
+          <label class="g-f g-span2"><span>메모(선택)</span><input type="text" name="memo" maxlength="40" placeholder="예: 주말 그린피 · 2인 한정 특가"></label>
+          <label class="g-ck g-span2"><input type="checkbox" name="cart" checked><span>카트 포함</span></label>
+          <div class="g-span2">
+            <p class="g-err" role="alert" data-err hidden></p>
+            <button type="submit" class="g-btn g-btn-primary g-block">티타임 등록 → 예약 탭에 즉시 반영</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="g-pcard" aria-labelledby="pReqT">
+        <h2 class="g-h2" id="pReqT">② 예약 요청 관리 <span class="g-cnt" id="reqN">0</span></h2>
+        <p class="g-sub">신규 접수된 예약 요청을 확인하고 <b>확정 / 보류</b> 상태로 바꿀 수 있습니다. (시연 · 상태는 접수 내역에만 반영됩니다)</p>
+        <div id="reqList" class="g-reqlist"></div>
+      </section>
+
+      <section class="g-pcard" aria-labelledby="pPkgT">
+        <h2 class="g-h2" id="pPkgT">③ 패키지 · 단체 상담 접수 <span class="g-cnt" id="pkgReqN">0</span></h2>
+        <div id="pkgReqList" class="g-reqlist"></div>
+      </section>
+
+      <section class="g-pcard" aria-labelledby="pTtmT">
+        <div class="g-hrow">
+          <h2 class="g-h2" id="pTtmT">④ 등록 티타임 관리 <span class="g-cnt" id="ttmN">0</span></h2>
+          <button type="button" class="g-btn g-btn-danger g-btn-sm" data-act="reset-all">↺ 시연 초기화</button>
+        </div>
+        <p class="g-sub">판매 상태를 원터치로 바꾸고, 가격·잔여 팀을 바로 수정하거나 삭제할 수 있습니다.</p>
+        <div class="g-chips g-scroll" id="pFilterChips" role="group" aria-label="판매 상태 필터"></div>
+        <div id="ttmList" class="g-ttmlist"></div>
+      </section>
+    </section>
+
+  </div>
+</main>
+
+<!-- ===== 푸터 ===== -->
+<footer class="g-foot">
+  <div class="g-wrap">
+    <div class="g-foot-top">
+      <p class="g-foot-brand"><span aria-hidden="true">⛳</span> 국내 골프 전용 예약관 <small>MAN TO MAN KOREA · MEMBERS TOUR</small></p>
+      <nav class="g-foot-links" aria-label="바닥글 이동">
+        <a href="/">← 맨투맨코리아 홈</a>
+        <a href="/corp/">기업 전용관</a>
+        <a href="/gov/">관공서·의전</a>
+        <a href="/privacy.html">개인정보처리방침</a>
+        <a href="/terms.html">이용약관</a>
+      </nav>
+    </div>
+    <p class="g-foot-biz">주식회사 에이맨컴퍼니 · 멤버스투어 · 관광사업등록 제2024-000075호 / 제2019-000075호 · 대표전화 070-7547-5947 · memberstour@kakao.com</p>
+    <p class="g-foot-copy">© 2026 MAN TO MAN Korea · MEMBERS Tour. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- ===== 모바일 하단 탭 ===== -->
+<nav class="g-botnav" aria-label="골프 예약관 하단 메뉴" id="gBotNav">
+  <button type="button" class="g-bn is-on" data-tab="tee" aria-pressed="true"><span class="g-bn-ic" aria-hidden="true">⛳</span><span>티타임</span></button>
+  <button type="button" class="g-bn" data-tab="join" aria-pressed="false"><span class="g-bn-ic" aria-hidden="true">🤝</span><span>조인</span></button>
+  <button type="button" class="g-bn" data-tab="pkg" aria-pressed="false"><span class="g-bn-ic" aria-hidden="true">🏨</span><span>1박2일</span></button>
+  <button type="button" class="g-bn" data-tab="partner" aria-pressed="false"><span class="g-bn-ic" aria-hidden="true">🛠️</span><span>파트너</span></button>
+</nav>
+
+<!-- ===== 공용 모달 ===== -->
+<div class="g-mo" id="gMo" hidden>
+  <div class="g-mo-bg" data-close="1"></div>
+  <div class="g-mo-box" role="dialog" aria-modal="true" aria-labelledby="gMoTitle">
+    <div class="g-mo-head">
+      <h2 id="gMoTitle"></h2>
+      <button type="button" class="g-mo-x" data-close="1" aria-label="닫기">✕</button>
+    </div>
+    <div class="g-mo-body" id="gMoBody"></div>
+  </div>
+</div>
+
+<!-- 토스트 -->
+<div class="g-toast" id="gToast" role="status" aria-live="polite" hidden></div>
+
+<noscript><p class="g-noscript">이 페이지는 자바스크립트가 필요합니다. 브라우저 설정에서 자바스크립트를 허용해 주세요.</p></noscript>
+
+<script src="golf.js?v=20270102a"></script>
+</body>
+</html>

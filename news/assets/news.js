@@ -242,10 +242,10 @@
     tickerTag: { ko: '현장', en: 'FIELD', ja: '現場', zh: '现场' },
     tickerNew: { ko: '오늘', en: 'TODAY', ja: '今日', zh: '今日' },
     tickerText: {
-      ko: '2027년 새해부터 이렇게 달라집니다 — 반값여행·노동자 휴가지원·위탁병원 65세… 1월의 산은 한라산·태백산·홋카이도 아사히다케',
-      en: 'What changes from 2027: half-price travel, worker vacation support, entrusted hospitals from 65 … January peaks: Hallasan, Taebaeksan, Hokkaido\'s Asahidake',
-      ja: '2027年から変わる制度——半額旅行・労働者休暇支援・委託病院65歳に… 1月の山は漢拏山・太白山・北海道旭岳',
-      zh: '2027年起这些将改变——半价旅行·劳动者休假支援·委托医院降至65岁……1月之山：汉拿山·太白山·北海道旭岳'
+      ko: '청주~마쓰야마 새 하늘길 열렸다 — 에어로케이 시코쿠 첫 정기편 주 3회… 1월 겨울 골프, 전국 62곳 무휴장·57곳 휴장',
+      en: 'New Cheongju–Matsuyama route opens — Aero K\'s first scheduled Shikoku flights three times a week … Winter golf in January: 62 courses open, 57 closed nationwide',
+      ja: '清州～松山に新たな空路——エアロK初の四国定期便が週3往復… 1月の冬ゴルフ、全国62コース無休・57コース休場',
+      zh: '清州—松山新航线开通——Aero K首条四国定期航线每周3班……1月冬季高尔夫：全国62家无休、57家休场'
     }
   };
 

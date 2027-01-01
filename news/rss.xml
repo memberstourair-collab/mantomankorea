@@ -6,13 +6,31 @@
     <atom:link href="https://mantomankorea.com/news/rss.xml" rel="self" type="application/rss+xml"/>
     <description>SKY · ♥ · LAND — 하늘과 땅을 잇는 사람 중심의 트래블 타임즈. 한국 로컬, 글로벌 로컬, 축제·미식, 관광 산업, 현장 포토·영상. 멤버스투어(MEMBERS Tour)가 발행·운영하는 글로벌 여행 신문 SL 휴먼타임즈의 최신 기사 피드입니다.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 01 Jan 2027 08:30:00 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 08:30:00 +0900</lastBuildDate>
     <copyright>© 2027 SL 휴먼타임즈 · SL Human Times · Published by MEMBERS Tour. All rights reserved.</copyright>
     <image>
       <url>https://mantomankorea.com/news/assets/sl-logo-horizontal.png</url>
       <title>SL 휴먼타임즈 · SL Human Times</title>
       <link>https://mantomankorea.com/news/</link>
     </image>
+    <item>
+      <title>청주~마쓰야마 새 하늘길 열렸다 — 에어로케이 시코쿠 첫 정기편, 주 3회·1시간 35분</title>
+      <link>https://mantomankorea.com/news/#/article/cheongju-matsuyama-aerok-2027</link>
+      <guid isPermaLink="false">https://mantomankorea.com/news/#/article/cheongju-matsuyama-aerok-2027</guid>
+      <pubDate>Sat, 02 Jan 2027 08:30:00 +0900</pubDate>
+      <category>관광 산업</category>
+      <description>에어로케이가 2027년 1월 2일 청주국제공항과 일본 에히메현 마쓰야마공항을 잇는 정기노선을 처음 열었다. 매주 화·목·토 주 3회 왕복으로 청주에서 오후 2시 50분 출발해 마쓰야마에 오후 4시 25분 도착하고, 귀국편은 오후 5시 25분 출발해 오후 7시 청주에 닿는다. 비행시간은 약 1시간 35분이다. 청주공항~마쓰야마 첫 정기편이자 에어로케이의 첫 일본 시코쿠 정기노선이다. 앞서 6월 부정기편은 평균 탑승률 99.4%를 기록했고, 에히메현은 이 노선의 연간 경제효과를 약 13억 엔으로 추산했다. 청주시는 여행사 인센티브 확대, 개별 관광객 항공권·숙박 할인, 관광 테마패스 개발 등으로 일본인 관광객 유치에 나선다. 1월에는 청주~오비히로 재개(1월 1일), 부산~시즈오카·나가사키, 인천~센다이·다낭 등 지방공항 신규·증편 노선이 잇따른다.</description>
+      <enclosure url="https://mantomankorea.com/news/assets/img/cheongju.jpg" type="image/jpeg" length="107780"/>
+    </item>
+    <item>
+      <title>2027년 1월 겨울 골프 — 전국 62곳 무휴장·57곳 휴장, 1월 4일부터 문 닫는 곳 쏟아진다</title>
+      <link>https://mantomankorea.com/news/#/article/winter-golf-2027-january-open-closed</link>
+      <guid isPermaLink="false">https://mantomankorea.com/news/#/article/winter-golf-2027-january-open-closed</guid>
+      <pubDate>Sat, 02 Jan 2027 08:00:00 +0900</pubDate>
+      <category>한국 로컬</category>
+      <description>한국골프장경영협회가 2026년 12월 15일 발표한 ‘2026~2027년 동계 휴·개장 현황’에 따르면 회원사 119곳 가운데 62곳이 겨울철 휴장 없이 운영하고 57곳이 휴장한다. 이 가운데 28곳은 한 달 이상 장기 휴장이다. 골프클럽Q·아난티중앙·이포·송추·사우스스프링스·페럼·한성·솔모로 등은 1월 1일부터 문을 닫았고, 남여주·뉴코리아·제일·파인크리크·핀크스·태광 등은 1월 4일부터 휴장에 들어간다. 1월 1일 제주에는 강풍과 많은 눈이 내려 제주공항 항공편 최소 112편이 결항하고 173편이 지연됐다. 강풍·급변풍 특보는 2일 오후 8시까지로 연장됐고, 2일 오전 8시 30분 기준 대설주의보는 전북 고창·정읍·부안, 전남 담양·장성·화순·함평·영광, 제주도산지 등에 내려져 있다. 무휴장 골프장도 폭설·강추위에는 탄력적으로 운영하므로 방문 전 골프장에 확인해야 한다.</description>
+      <enclosure url="https://mantomankorea.com/news/assets/img/uiryeong_golf.jpg" type="image/jpeg" length="200113"/>
+    </item>
     <item>
       <title>2027년부터 이렇게 달라집니다 — 여행·소상공인·보훈 핵심 7선</title>
       <link>https://mantomankorea.com/news/#/article/2027-policy-changes-top7</link>

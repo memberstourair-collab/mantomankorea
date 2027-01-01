@@ -145,3 +145,13 @@ SL 휴먼타임즈(SL Human Times) 프로토타입의 사진은 위키미디어 
 
 - 위키미디어 공용 원본을 880px 폭 JPEG로 다시 저장해 사이트 안에 넣었습니다. (hallasan_winter: 2027년 1월 「이달의 산을 찾아서」 한라산 기사)
 - 새 사진을 추가하지 않고 기존 사진을 재사용했습니다 — hwacheon_eup.jpg(대표)·deoksugung_wall.jpg(본문): 2027년부터 이렇게 달라집니다 신년 특집 기사. 두 장 모두 위 표의 자유 라이선스(Commons·KOGL 제1유형) 자료사진입니다.
+
+## 2027-01-02 — SL 휴먼타임즈 1월 2일 기사 2편 사진 (신규 2장 · 재사용 2장)
+
+| 파일 | 설명 | Commons 파일 문서 | 저작자 | 라이선스 |
+|---|---|---|---|---|
+| matsuyama_castle.jpg | 마쓰야마성 (일본 에히메현 마쓰야마, 2009년 1월) | https://commons.wikimedia.org/wiki/File:Matsuyama_Castle_Main.jpg | Urashimataro | Public domain (저작자가 전 세계 퍼블릭 도메인으로 공여) |
+| uiryeong_golf.jpg | 의령친환경골프장 전경 (경남 의령, 2021년 10월) | https://commons.wikimedia.org/wiki/File:%EC%9D%98%EB%A0%B9%EC%B9%9C%ED%99%98%EA%B2%BD%EA%B3%A8%ED%94%84%EC%9E%A5_%EC%A0%84%EA%B2%BD.jpg | Hahaha2337 | CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) |
+
+- 위키미디어 공용 원본을 880px 폭 JPEG로 다시 저장해 사이트 안에 넣었습니다. (matsuyama_castle: 청주~마쓰야마 취항 기사 본문 사진 / uiryeong_golf: 2027년 1월 겨울 골프장 휴·개장 기사 대표 사진)
+- 새 사진을 추가하지 않고 기존 사진을 재사용했습니다 — cheongju.jpg(대표): 청주~마쓰야마 취항 기사 / hallasan_winter.jpg(본문): 겨울 골프장 휴·개장 기사(제주 강풍·대설). 두 장 모두 위 표의 자유 라이선스 자료사진입니다.

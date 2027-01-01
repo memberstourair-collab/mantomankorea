@@ -1,6 +1,214 @@
 /* SL Human Times — sample articles (창간 준비호 샘플 콘텐츠) */
 window.HLT_ARTICLES = [
  {
+  "id": "cheongju-matsuyama-aerok-2027",
+  "cat": "industry",
+  "date": "2027-01-02T08:30:00+09:00",
+  "read": 9,
+  "featured": "hero",
+  "byline": {
+   "ko": "SL 휴먼타임즈 항공·지방 취재팀 / 사진 자료사진",
+   "en": "Reporting by SL Human Times aviation & regional desk / Photos: file",
+   "ja": "取材・文 SL ヒューマンタイムズ 航空・地域取材班／写真＝資料",
+   "zh": "采访·文 SL 人类时报 航空与地方采访组／照片＝资料"
+  },
+  "place": {
+   "ko": "충북 청주 · 일본 에히메 마쓰야마",
+   "en": "Cheongju, Korea · Matsuyama, Ehime, Japan",
+   "ja": "忠北・清州／愛媛・松山",
+   "zh": "忠北清州·日本爱媛松山"
+  },
+  "title": {
+   "ko": "청주~마쓰야마 새 하늘길 열렸다 — 에어로케이 시코쿠 첫 정기편, 주 3회·1시간 35분",
+   "en": "A new Cheongju–Matsuyama skyway opens — Aero K’s first scheduled Shikoku service, three times a week in 1 hour 35 minutes",
+   "ja": "清州～松山に新たな空路——エアロK初の四国定期便、週3便・1時間35分",
+   "zh": "清州—松山新航线开通——Aero K首条四国定期航线，每周3班·1小时35分"
+  },
+  "dek": {
+   "ko": "에어로케이가 2027년 1월 2일 청주국제공항과 일본 에히메현 마쓰야마공항을 잇는 정기노선을 처음 열었다. 매주 화·목·토 주 3회 왕복으로 청주에서 오후 2시 50분 출발해 마쓰야마에 오후 4시 25분 도착하고, 귀국편은 오후 5시 25분 출발해 오후 7시 청주에 닿는다. 비행시간은 약 1시간 35분이다. 청주공항~마쓰야마 첫 정기편이자 에어로케이의 첫 일본 시코쿠 정기노선이다. 앞서 6월 부정기편은 평균 탑승률 99.4%를 기록했고, 에히메현은 이 노선의 연간 경제효과를 약 13억 엔으로 추산했다. 청주시는 여행사 인센티브 확대, 개별 관광객 항공권·숙박 할인, 관광 테마패스 개발 등으로 일본인 관광객 유치에 나선다. 1월에는 청주~오비히로 재개(1월 1일), 부산~시즈오카·나가사키, 인천~센다이·다낭 등 지방공항 신규·증편 노선이 잇따른다.",
+   "en": "Aero K opened its first scheduled service between Cheongju International Airport and Matsuyama Airport in Ehime Prefecture, Japan, on 2 January 2027. The route flies round trips three times a week on Tuesdays, Thursdays and Saturdays, leaving Cheongju at 2:50 p.m. and arriving in Matsuyama at 4:25 p.m.; the return flight leaves at 5:25 p.m. and reaches Cheongju at 7:00 p.m. Flight time is about 1 hour 35 minutes. It is the first scheduled service between Cheongju and Matsuyama and Aero K’s first scheduled route to Japan’s Shikoku region. A charter service in June averaged a 99.4% load factor, and Ehime Prefecture estimates the route’s annual economic impact at about 1.3 billion yen. Cheongju City is moving to attract Japanese visitors by expanding incentives for travel agencies, offering flight and accommodation discounts for individual travellers and developing tourism theme passes. In January local airports add more routes: Cheongju–Obihiro resumes on 1 January, while Busan–Shizuoka, Busan–Nagasaki, Incheon–Sendai and Incheon–Da Nang also start or add flights.",
+   "ja": "エアロK（エアロケイ）航空が2027年1月2日、清州国際空港と日本の愛媛県・松山空港を結ぶ定期路線を初めて開いた。毎週火・木・土の週3往復で、清州を午後2時50分に出発し松山に午後4時25分に到着、帰国便は午後5時25分に出発して午後7時に清州に着く。飛行時間は約1時間35分だ。清州空港～松山の初の定期便であり、エアロKにとって初の日本の四国地域の定期路線となる。6月の不定期便は平均搭乗率99.4%を記録し、愛媛県はこの路線の年間経済効果を約13億円と試算した。清州市は旅行会社へのインセンティブ拡大、個人観光客向けの航空券・宿泊割引、観光テーマパスの開発などで日本人観光客の誘致に乗り出す。1月には清州～帯広の再開（1月1日）、釜山～静岡・長崎、仁川～仙台・ダナンなど地方空港の新規・増便路線が相次ぐ。",
+   "zh": "Aero K航空于2027年1月2日首次开通清州国际机场与日本爱媛县松山机场之间的定期航线。该航线每周二、四、六往返3班，清州14:50起飞、松山16:25到达，回程17:25起飞、19:00抵达清州，飞行时间约1小时35分。这是清州机场—松山首条定期航线，也是Aero K在日本四国地区的首条定期航线。此前6月的包机平均客座率达99.4%，爱媛县推算该航线的年经济效益约13亿日元。清州市将扩大旅行社奖励、为个人游客提供机票·住宿折扣、开发旅游主题通票等，着力吸引日本游客。1月还将迎来清州—带广复航（1月1日）以及釜山—静冈·长崎、仁川—仙台·岘港等地方机场新增·增班航线。"
+  },
+  "img": {
+   "src": "assets/img/cheongju.jpg",
+   "cap": {
+    "ko": "청주국제공항 여객터미널. 에어로케이가 1월 2일 청주~일본 마쓰야마 정기노선을 열고 화·목·토 주 3회 왕복 운항을 시작했다. (자료사진)",
+    "en": "The passenger terminal at Cheongju International Airport. On 2 January Aero K opened its scheduled Cheongju–Matsuyama route in Japan, with round trips three days a week on Tuesdays, Thursdays and Saturdays. (File photo)",
+    "ja": "清州国際空港の旅客ターミナル。エアロKは1月2日、清州～日本の松山定期路線を開設し、火・木・土の週3往復の運航を始めた。（資料写真）",
+    "zh": "清州国际机场客运航站楼。Aero K于1月2日开通清州—日本松山定期航线，开始每周二、四、六3个往返班次运营。（资料照片）"
+   }
+  },
+  "inline": {
+   "src": "assets/img/matsuyama_castle.jpg",
+   "cap": {
+    "ko": "일본 에히메현 마쓰야마성. 에어로케이가 1월 2일 청주~마쓰야마 정기노선을 열었다. (자료사진)",
+    "en": "Matsuyama Castle in Ehime Prefecture, Japan. Aero K opened the Cheongju–Matsuyama scheduled route on 2 January. (File photo)",
+    "ja": "日本の愛媛県・松山城。エアロKは1月2日、清州～松山の定期路線を開設した。（資料写真）",
+    "zh": "日本爱媛县松山城。Aero K于1月2日开通清州—松山定期航线。（资料照片）"
+   }
+  },
+  "body": {
+   "ko": [
+    "2027년 새해 둘째 날, 충북 청주국제공항과 일본 시코쿠의 에히메현 마쓰야마공항을 잇는 새 하늘길이 열렸다. 에어로케이항공이 1월 2일 청주~마쓰야마 정기노선 첫 편을 띄웠다. 청주시는 이날 노선 취항을 계기로 일본인 관광객 유치에 본격 나선다고 밝혔다. 이장섭 청주시장은 마쓰야마공항에서 열린 취항 기념식에 나카무라 도키히로 에히메현 지사 등과 함께 참석해 공동 관광상품 개발과 홍보 방안을 논의했다. 시장은 1월 1일부터 3일까지 2박 3일 일정으로 일본을 방문해 에히메현과 관광 협력 방안을 논의하고 에히메신문·마이니치신문 등 현지 언론과 인터뷰하며 청주의 역사·문화·먹거리를 소개했다.",
+    "노선은 매주 화·목·토요일 주 3회 왕복 운항한다. 청주국제공항에서 오후 2시 50분에 출발해 마쓰야마공항에 오후 4시 25분 도착하고, 귀국편은 마쓰야마에서 오후 5시 25분에 출발해 오후 7시 청주에 닿는다. 비행시간은 약 1시간 35분이다. 청주공항에서 마쓰야마를 잇는 첫 정기편이자 에어로케이의 첫 일본 시코쿠 지역 정기노선이다. 에어로케이는 지난해 11월부터 에히메현과 정기노선 개설을 협의해 왔고, 2026년 6월 첫 부정기편(평균 탑승률 99.4%)과 10월 일본인 여행객까지 판매를 넓힌 부정기편 6왕복으로 수요를 확인한 뒤 정기노선으로 전환했다. 에히메현은 이번 정기노선 개설에 따른 연간 경제효과를 약 13억 엔으로 추산했다. 채정훈 에어로케이 영업운송본부장은 “마쓰야마를 충청권 여행객에게는 가까운 일본으로, 에히메 주민에게는 한국 중부로 들어오는 관문으로 키우겠다”고 말했다.",
+    "청주시의 목표는 인바운드다. 시는 2027년 해외 관광객 유치를 위해 △청주 관광상품을 기획·운영하는 여행사 인센티브 지원 확대 △개별 관광객 대상 항공권·숙박 할인 지원 △관광 테마패스 개발 △청주 특화 관광콘텐츠 육성을 추진한다. 문체부의 ‘지방공항 중심 관광권 육성사업’에 참여하는 지자체이자 청주국제공항 소재 도시로서 관광권 내 지자체·기관과 협력을 넓히겠다는 구상이다. 초정약수를 활용한 웰니스 관광, K-POP 댄스 체험, 전통시장과 지역 먹거리를 잇는 K-푸드 체험도 청주만의 콘텐츠로 키운다. 한국관광공사 오사카지사가 추진하는 일본 인플루언서 초청 청주 팸투어에도 힘을 싣는다.",
+    "청주공항의 일본 하늘길은 최근 한 달 사이 눈에 띄게 넓어졌다. 에어로케이는 2026년 12월 22일 청주~구마모토(월·수·금 주 3회), 12월 24일 청주~고베(화·목·토·일 주 4회, 3월 27일까지)에 잇따라 취항했고, 2027년 1월 1일에는 청주~오비히로 운항을 약 4개월 만에 재개했다. 오비히로는 홋카이도 동부 도카치 지역의 관문으로, 3월 1일까지 월·수·금·일 주 4회 운항한다(청주 오후 2시 출발→오비히로 오후 4시 25분 도착, 오비히로 오후 6시 10분 출발→청주 오후 9시 20분 도착). 에어로케이는 또 2월 12~27일 목·금·토 저녁편 8회와 3월 5~14일 금·일 오후편 4회 등 청주~후쿠오카 노선을 왕복 12회 증편한다. 2월 저녁편은 청주 오후 6시 25분 출발·후쿠오카 오후 9시 출발, 3월 오후편은 청주 오후 1시 30분 출발·후쿠오카 오후 3시 45분 출발이다.",
+    "부산과 인천에서도 1월 새 일정이 이어진다. 에어부산은 부산~시즈오카를 1월 3일부터 2월 28일까지 주 3회에서 주 5회(월·수·목·토·일)로 늘리고, 부산~나가사키 부정기편을 1월 5일부터 2월 28일까지 주 3회(화·금·일) 재운항한다. 나가사키 노선은 부산을 오전 9시 50분에 출발해 오전 11시 10분 나가사키에 도착하고, 오후 12시 40분 나가사키를 출발해 오후 2시 부산에 돌아온다. 제주항공은 1월 8일부터 인천~센다이에 주 3회(수·금·일) 신규 취항한다. 인천을 오전 8시 35분에 출발해 오전 10시 30분 센다이에 도착하고, 귀국편은 오전 11시 30분 출발·오후 2시 40분 인천 도착이다. 일본 도호쿠 지방을 잇는 첫 저비용항공사(LCC) 정기편이자 제주항공의 14번째 일본 취항 도시다. 베트남 썬그룹 계열 썬푸꾸옥항공은 1월 15일 다낭~인천(매일·다낭 오후 11시 15분 출발→다음 날 오전 5시 30분 인천 도착)을 열고, 인천발 첫 편은 1월 16일 오전 7시에 출발해 오전 10시 10분 다낭에 도착한다.",
+    "항공사 사정과 정부 인가에 따라 운항일과 시각은 달라질 수 있으므로 예약 전 각 항공사 공식 홈페이지에서 최신 시간표를 확인하는 것이 좋다. 충청권 여행객은 마쓰야마를 거점으로 마쓰야마성과 도고온천, 시코쿠 88개소 순례길 등을 묶은 시코쿠 여행을 짜기 좋고, 일본 여행객에게는 청주·충북의 로컬 일정을 제안할 수 있다. 멤버스투어·맨투맨코리아는 항공과 호텔, 현지 이동을 묶은 맞춤 일정을 ‘상담 후 확정가’로 받는다.",
+    "실용 정보: 2027년 1월 지방공항 주요 신규·증편 노선 — ① 청주~마쓰야마(에어로케이): 1월 2일 취항, 화·목·토 주 3회, 청주 14:50→마쓰야마 16:25, 마쓰야마 17:25→청주 19:00 ② 청주~오비히로(에어로케이): 1월 1일~3월 1일, 월·수·금·일 주 4회, 청주 14:00→오비히로 16:25 ③ 청주~후쿠오카(에어로케이): 2월 12~27일 목·금·토 저녁편(청주 18:25·후쿠오카 21:00) 8회, 3월 5~14일 금·일 오후편(청주 13:30·후쿠오카 15:45) 4회 증편 ④ 부산~시즈오카(에어부산): 1월 3일~2월 28일 주 5회 ⑤ 부산~나가사키(에어부산): 1월 5일~2월 28일 주 3회(화·금·일), 부산 09:50→나가사키 11:10 / 12:40→14:00 ⑥ 인천~센다이(제주항공): 1월 8일 취항, 수·금·일 주 3회, 인천 08:35→센다이 10:30 / 11:30→14:40 ⑦ 다낭~인천(썬푸꾸옥항공): 1월 15일 취항 매일, 다낭 23:15→인천 05:30, 인천발은 1월 16일부터 07:00→10:10. 청주·충북의 로컬 일정은 Korea Pass, 일본·베트남 등 해외 일정은 World Pass에서 확인할 수 있고, 단체·기업 인바운드·연수 상담은 기업·단체 전용관(/corp/), 여행 서류는 /#checklist, 내 견적서는 /?quote=접수번호에서 확인하면 된다."
+   ],
+   "en": [
+    "On the second day of 2027 a new skyway opened between Cheongju International Airport in North Chungcheong Province and Matsuyama Airport in Ehime Prefecture on Japan’s Shikoku island. Aero K flew the first scheduled Cheongju–Matsuyama service on 2 January. Cheongju City said it would use the new route as a springboard to attract Japanese visitors. Mayor Lee Jang-seop attended the inauguration ceremony at Matsuyama Airport with Ehime Governor Tokihiro Nakamura and others to discuss joint tourism products and promotion. The mayor is visiting Japan from 1 to 3 January on a two-night, three-day trip to discuss tourism cooperation with Ehime Prefecture and gave interviews to local outlets including the Ehime Shimbun and Mainichi Shimbun on Cheongju’s history, culture and food.",
+    "The route operates round trips three times a week, on Tuesdays, Thursdays and Saturdays. It leaves Cheongju International Airport at 2:50 p.m. and reaches Matsuyama at 4:25 p.m.; the return flight leaves Matsuyama at 5:25 p.m. and arrives in Cheongju at 7:00 p.m. Flight time is about 1 hour 35 minutes. It is the first scheduled service linking Cheongju and Matsuyama and Aero K’s first scheduled route in Japan’s Shikoku region. Aero K had discussed opening a scheduled route with Ehime Prefecture since November last year and confirmed demand through its first charter in June 2026 (average load factor 99.4%) and six charter round trips in October, when sales were extended to Japanese travellers, before converting the service to a scheduled route. Ehime Prefecture estimates the route’s annual economic impact at about 1.3 billion yen. Chae Jeong-hoon, head of Aero K’s sales and transport division, said: “We will grow Matsuyama into a nearby Japan for travellers from the Chungcheong region and a gateway to central Korea for Ehime residents.”",
+    "Cheongju City’s aim is inbound tourism. For 2027 it will expand incentives for travel agencies that plan and operate Cheongju tour products, support flight and accommodation discounts for individual visitors, develop tourism theme passes and foster tourism content unique to Cheongju. As a local government taking part in the culture ministry’s regional airport-centred tourism zone programme and the city hosting Cheongju International Airport, it plans to widen cooperation with local governments and bodies in the zone. Wellness tourism built around Chojeong mineral water, K-pop dance experiences and K-food experiences linking traditional markets and local food are also being developed as Cheongju-specific content. The city will also support a Cheongju fam tour for Japanese influencers run by the Korea Tourism Organization’s Osaka office.",
+    "Cheongju Airport’s Japan network has widened noticeably in the past month. Aero K launched Cheongju–Kumamoto (three times a week, Monday, Wednesday and Friday) on 22 December 2026 and Cheongju–Kobe (four times a week, Tuesday, Thursday, Saturday and Sunday, until 27 March) on 24 December, then resumed Cheongju–Obihiro on 1 January 2027 after about four months. Obihiro is the gateway to the Tokachi region of eastern Hokkaido and is served four times a week, Monday, Wednesday, Friday and Sunday, until 1 March (Cheongju 2:00 p.m. to Obihiro 4:25 p.m.; Obihiro 6:10 p.m. to Cheongju 9:20 p.m.). Aero K will also add 12 round trips on Cheongju–Fukuoka: eight evening flights on Thursdays, Fridays and Saturdays from 12 to 27 February, and four afternoon flights on Fridays and Sundays from 5 to 14 March. The February evening flights leave Cheongju at 6:25 p.m. and Fukuoka at 9:00 p.m.; the March afternoon flights leave Cheongju at 1:30 p.m. and Fukuoka at 3:45 p.m.",
+    "Busan and Incheon also have new January schedules. Air Busan will increase Busan–Shizuoka from three to five flights a week (Monday, Wednesday, Thursday, Saturday and Sunday) from 3 January to 28 February, and resume its Busan–Nagasaki charter service three times a week (Tuesday, Friday and Sunday) from 5 January to 28 February. The Nagasaki flight leaves Busan at 9:50 a.m. and arrives at 11:10 a.m.; the return leaves Nagasaki at 12:40 p.m. and reaches Busan at 2:00 p.m. Jeju Air will launch Incheon–Sendai three times a week (Wednesday, Friday and Sunday) from 8 January: Incheon 8:35 a.m. to Sendai 10:30 a.m.; Sendai 11:30 a.m. to Incheon 2:40 p.m. It is the first low-cost carrier scheduled service linking Korea and Japan’s Tohoku region and Jeju Air’s 14th Japanese city. Vietnam’s Sun PhuQuoc Airways, part of Sun Group, will open Da Nang–Incheon daily from 15 January (Da Nang 11:15 p.m. to Incheon 5:30 a.m. the next day); the first Incheon departure is on 16 January at 7:00 a.m., arriving in Da Nang at 10:10 a.m.",
+    "Schedules and times may change with airline decisions and government approval, so check the latest timetable on each airline’s official website before booking. Travellers from the Chungcheong region can base a Shikoku trip on Matsuyama, combining Matsuyama Castle, Dogo Onsen and the 88-temple Shikoku pilgrimage, while Japanese visitors can be offered local itineraries in Cheongju and North Chungcheong. MEMBERS Tour and MAN TO MAN Korea arrange custom itineraries linking flights, hotels and local transport at prices confirmed after consultation.",
+    "Practical notes: new and added local-airport routes in January 2027 — (1) Cheongju–Matsuyama (Aero K): launched 2 January, three times a week on Tuesday, Thursday and Saturday; Cheongju 14:50 to Matsuyama 16:25, Matsuyama 17:25 to Cheongju 19:00. (2) Cheongju–Obihiro (Aero K): 1 January to 1 March, Monday, Wednesday, Friday and Sunday; Cheongju 14:00 to Obihiro 16:25. (3) Cheongju–Fukuoka (Aero K): eight evening flights on Thursday, Friday and Saturday from 12 to 27 February (Cheongju 18:25, Fukuoka 21:00) and four afternoon flights on Friday and Sunday from 5 to 14 March (Cheongju 13:30, Fukuoka 15:45). (4) Busan–Shizuoka (Air Busan): five times a week from 3 January to 28 February. (5) Busan–Nagasaki (Air Busan): three times a week (Tuesday, Friday and Sunday) from 5 January to 28 February; Busan 09:50 to Nagasaki 11:10, Nagasaki 12:40 to Busan 14:00. (6) Incheon–Sendai (Jeju Air): launched 8 January, Wednesday, Friday and Sunday; Incheon 08:35 to Sendai 10:30, Sendai 11:30 to Incheon 14:40. (7) Da Nang–Incheon (Sun PhuQuoc Airways): daily from 15 January, Da Nang 23:15 to Incheon 05:30; from Incheon daily from 16 January, 07:00 to 10:10. Local itineraries in Cheongju and North Chungcheong are on Korea Pass and overseas itineraries in Japan and Vietnam on World Pass; group and corporate inbound or training enquiries at the corporate and group desk (/corp/), travel documents at /#checklist and quote lookup at /?quote=reference number."
+   ],
+   "ja": [
+    "2027年の新年2日目、忠北・清州国際空港と日本の四国・愛媛県の松山空港を結ぶ新たな空路が開かれた。エアロK航空が1月2日、清州～松山定期便の第1便を運航した。清州市はこの路線の開設を機に、日本人観光客の誘致に本格的に乗り出すと明らかにした。イ・ジャンソプ清州市長は松山空港で開かれた就航記念式に、中村時広・愛媛県知事らとともに出席し、共同観光商品の開発や広報の方案を協議した。市長は1月1日から3日までの2泊3日の日程で日本を訪問し、愛媛県と観光協力の方案を話し合うほか、愛媛新聞・毎日新聞など現地メディアのインタビューに応じて清州の歴史・文化・食を紹介した。",
+    "路線は毎週火・木・土の週3往復で運航する。清州国際空港を午後2時50分に出発し、松山空港に午後4時25分に到着。帰国便は松山を午後5時25分に出発し、午後7時に清州に着く。飛行時間は約1時間35分だ。清州空港と松山を結ぶ初の定期便であり、エアロKにとって初の日本の四国地域の定期路線となる。エアロKは昨年11月から愛媛県と定期路線の開設を協議してきた。2026年6月の初の不定期便（平均搭乗率99.4%）と、10月に日本人旅行者まで販売対象を広げた不定期便6往復で需要を確認したうえで、定期路線に切り替えた。愛媛県は今回の定期路線開設による年間経済効果を約13億円と試算している。エアロKのチェ・ジョンフン営業輸送本部長は「松山を、忠清圏の旅行者にとっては近い日本へ、愛媛の住民にとっては韓国中部へ入る玄関口として育てたい」と述べた。",
+    "清州市が狙うのはインバウンドだ。市は2027年の外国人観光客誘致に向けて、①清州観光商品を企画・運営する旅行会社へのインセンティブ支援拡大 ②個人観光客向けの航空券・宿泊割引支援 ③観光テーマパスの開発 ④清州独自の観光コンテンツの育成――を推進する。文化体育観光部の「地方空港中心の観光圏育成事業」に参加する自治体であり、清州国際空港を擁する都市として、観光圏内の自治体・機関との協力を広げる考えだ。チョジョン薬水を活かしたウェルネス観光、K-POPダンス体験、伝統市場と地域の食をつなぐKフード体験も清州ならではのコンテンツとして育てる。韓国観光公社大阪支社が進める日本人インフルエンサー招請の清州ファムツアーも後押しする。",
+    "清州空港の日本路線はここ1か月で目に見えて広がった。エアロKは2026年12月22日に清州～熊本（月・水・金の週3便）、24日に清州～神戸（火・木・土・日の週4便、3月27日まで）に相次いで就航し、2027年1月1日には清州～帯広の運航を約4か月ぶりに再開した。帯広は北海道東部・十勝地域の玄関口で、3月1日まで月・水・金・日の週4便を運航する（清州午後2時発→帯広午後4時25分着、帯広午後6時10分発→清州午後9時20分着）。エアロKはさらに、2月12～27日の木・金・土の夜便8便と、3月5～14日の金・日の午後便4便、計12往復を清州～福岡線に増便する。2月の夜便は清州午後6時25分発・福岡午後9時発、3月の午後便は清州午後1時30分発・福岡午後3時45分発だ。",
+    "釜山と仁川でも1月の新ダイヤが続く。エアブサンは釜山～静岡を1月3日から2月28日まで週3便から週5便（月・水・木・土・日）に増やし、釜山～長崎の不定期便を1月5日から2月28日まで週3便（火・金・日）で再開する。長崎線は釜山を午前9時50分に出発して午前11時10分に長崎に着き、午後12時40分に長崎を出発して午後2時に釜山へ戻る。チェジュ航空は1月8日から仁川～仙台に週3便（水・金・日）で新規就航する。仁川を午前8時35分に出発して午前10時30分に仙台に着き、帰国便は午前11時30分発・午後2時40分仁川着だ。日本の東北地方と結ぶ初の低コスト航空会社（LCC）定期便で、チェジュ航空にとって14都市目の日本就航地となる。ベトナムのサングループ傘下サンフーコック航空は1月15日、ダナン～仁川（毎日、ダナン午後11時15分発→翌日午前5時30分仁川着）を開設し、仁川発の第1便は1月16日午前7時に出発して午前10時10分にダナンに着く。",
+    "航空会社の事情や政府の認可によって運航日・時刻は変わりうるため、予約前に各航空会社の公式ホームページで最新の時刻表を確認したい。忠清圏の旅行者は松山を拠点に、松山城や道後温泉、四国八十八か所の遍路道などを組み合わせた四国旅行を計画しやすく、日本の旅行者には清州・忠北のローカルな日程を提案できる。メンバーズツアーとマントゥマンコリアは、航空券・ホテル・現地移動を組み合わせたオーダーメイドの日程を「相談後に確定した価格」で受け付けている。",
+    "実用情報：2027年1月の地方空港の主な新規・増便路線 — ①清州～松山（エアロK）：1月2日就航、火・木・土の週3便、清州14:50→松山16:25、松山17:25→清州19:00 ②清州～帯広（エアロK）：1月1日～3月1日、月・水・金・日の週4便、清州14:00→帯広16:25 ③清州～福岡（エアロK）：2月12～27日の木・金・土の夜便（清州18:25・福岡21:00）8便、3月5～14日の金・日の午後便（清州13:30・福岡15:45）4便を増便 ④釜山～静岡（エアブサン）：1月3日～2月28日の週5便 ⑤釜山～長崎（エアブサン）：1月5日～2月28日の週3便（火・金・日）、釜山09:50→長崎11:10／12:40→14:00 ⑥仁川～仙台（チェジュ航空）：1月8日就航、水・金・日の週3便、仁川08:35→仙台10:30／11:30→14:40 ⑦ダナン～仁川（サンフーコック航空）：1月15日就航・毎日、ダナン23:15→仁川05:30、仁川発は1月16日から07:00→10:10。清州・忠北の地域日程はKorea Pass、日本・ベトナムなど海外の日程はWorld Passで確認でき、団体・企業のインバウンドや研修の相談は企業・団体専用館（/corp/）、旅行書類は/#checklist、マイ見積もりは/?quote=受付番号で確認できる。"
+   ],
+   "zh": [
+    "2027年新年第二天，忠北清州国际机场与日本四国爱媛县松山机场之间的新航线开通。Aero K航空于1月2日执飞清州—松山定期航线首班。清州市表示，将以新航线开通为契机，正式着手吸引日本游客。李章燮清州市长当天出席在松山机场举行的通航仪式，与爱媛县知事中村时广等讨论共同开发旅游产品和宣传方案。市长自1月1日至3日对日本进行为期三天两夜的访问，与爱媛县商讨旅游合作，并接受爱媛新闻、每日新闻等当地媒体采访，介绍清州的历史、文化与美食。",
+    "该航线每周二、四、六往返3班。清州国际机场14:50起飞，松山机场16:25到达；回程17:25从松山起飞，19:00抵达清州，飞行时间约1小时35分。这是清州机场—松山首条定期航线，也是Aero K在日本四国地区的首条定期航线。Aero K自去年11月起与爱媛县协商开通定期航线，在确认2026年6月首班包机（平均客座率99.4%）以及10月面向日本旅客扩大销售的6个往返包机需求后转为定期航线。爱媛县推算此次定期航线开通带来的年经济效益约13亿日元。Aero K营业运输本部长蔡正勋表示“将把松山培养成忠清圈旅客近在咫尺的日本、爱媛居民进入韩国中部的大门”。",
+    "清州市的目标是入境游。为在2027年吸引海外游客，该市将扩大对策划运营清州旅游产品的旅行社的奖励支援，为个人游客提供机票·住宿折扣，开发旅游主题通票，并培育清州特色旅游内容。作为参与文化体育观光部“以地方机场为中心的旅游圈培育事业”的地方政府及清州国际机场所在地城市，清州计划扩大与旅游圈内地方政府和机构的合作。依托椒井矿泉（Chojeong）的康养旅游、K-POP舞蹈体验、串联传统市场与地方美食的K-Food体验也将作为清州特色内容加以培育。清州市还将支持韩国观光公社大阪支社邀请日本网红进行的清州踩线团。",
+    "清州机场的日本航线近一个月明显增多。Aero K于2026年12月22日开通清州—熊本（周一、三、五每周3班），12月24日开通清州—神户（周二、四、六、日每周4班，至3月27日），2027年1月1日又在约4个月后恢复清州—带广航线。带广是北海道东部十胜地区的门户，至3月1日每周一、三、五、日执飞4班（清州14:00→带广16:25，带广18:10→清州21:20）。Aero K还将为清州—福冈航线增加12个往返：2月12—27日周四、五、六晚间航班8班（清州18:25·福冈21:00），3月5—14日周五、周日下午航班4班（清州13:30·福冈15:45）。",
+    "釜山和仁川1月也迎来新时刻。釜山航空自1月3日至2月28日将釜山—静冈由每周3班增至5班（周一、三、四、六、日）；自1月5日至2月28日以每周3班（周二、五、日）恢复釜山—长崎不定期航班。长崎航线釜山09:50起飞11:10抵达长崎，12:40从长崎起飞14:00回到釜山。济州航空自1月8日起新开仁川—仙台航线，每周3班（周三、五、日），仁川08:35起飞10:30抵达仙台，回程11:30起飞14:40抵达仁川。这是连接韩国与日本东北地区的首条低成本航空公司（LCC）定期航线，也是济州航空第14个日本通航城市。越南太阳集团旗下Sun PhuQuoc航空于1月15日开通岘港—仁川每日航班（岘港23:15→次日05:30仁川），仁川出发首班为1月16日07:00起飞、10:10抵达岘港。",
+    "航班日期和时间可能随航空公司安排和政府批准而变动，预订前请在各大航空公司官网确认最新时刻表。忠清圈旅客可以松山为据点，组合松山城、道后温泉、四国八十八所遍路等规划四国之旅；日本旅客则可选择清州·忠北的地方行程。MEMBERS Tour与MAN TO MAN Korea以“咨询后确定价”承接串联机票、酒店和当地交通的定制行程。",
+    "实用信息：2027年1月地方机场主要新增·增班航线——① 清州—松山（Aero K）：1月2日开通，周二、四、六每周3班，清州14:50→松山16:25，松山17:25→清州19:00 ② 清州—带广（Aero K）：1月1日至3月1日，周一、三、五、日每周4班，清州14:00→带广16:25 ③ 清州—福冈（Aero K）：2月12—27日周四、五、六晚间航班（清州18:25·福冈21:00）8班，3月5—14日周五、周日下午航班（清州13:30·福冈15:45）4班增班 ④ 釜山—静冈（釜山航空）：1月3日至2月28日每周5班 ⑤ 釜山—长崎（釜山航空）：1月5日至2月28日每周3班（周二、五、日），釜山09:50→长崎11:10／12:40→14:00 ⑥ 仁川—仙台（济州航空）：1月8日开通，周三、五、日每周3班，仁川08:35→仙台10:30／11:30→14:40 ⑦ 岘港—仁川（Sun PhuQuoc航空）：1月15日开通每日航班，岘港23:15→仁川05:30，仁川出发自1月16日起07:00→10:10。清州·忠北的地方行程可在Korea Pass查看，日本、越南等海外行程可在World Pass查看；团体·企业入境游与研修咨询请至企业·团体专用馆（/corp/），旅行文件见/#checklist，我的报价见/?quote=受理编号。"
+   ]
+  },
+  "pass": {
+   "city": {
+    "ko": "충북 청주 · 일본 에히메 마쓰야마",
+    "en": "Cheongju, Korea · Matsuyama, Ehime, Japan",
+    "ja": "忠北・清州／愛媛・松山",
+    "zh": "忠北清州·日本爱媛松山"
+   },
+   "kind": "korea",
+   "note": {
+    "ko": "청주·충북의 로컬 일정은 Korea Pass에서, 일본·베트남 등 해외 일정은 World Pass에서 확인하세요.",
+    "en": "Local itineraries in Cheongju and North Chungcheong are on Korea Pass; overseas itineraries in Japan and Vietnam on World Pass.",
+    "ja": "清州・忠北の地域日程はKorea Pass、日本・ベトナムなど海外の日程はWorld Passで確認してください。",
+    "zh": "清州·忠北的地方行程请在Korea Pass查看，日本、越南等海外行程请在World Pass查看。"
+   }
+  }
+ },
+ {
+  "id": "winter-golf-2027-january-open-closed",
+  "cat": "korea",
+  "date": "2027-01-02T08:00:00+09:00",
+  "read": 9,
+  "featured": "top",
+  "byline": {
+   "ko": "SL 휴먼타임즈 레저·로컬 취재팀 / 사진 자료사진",
+   "en": "Reporting by SL Human Times leisure & local desk / Photos: file",
+   "ja": "取材・文 SL ヒューマンタイムズ レジャー・ローカル取材班／写真＝資料",
+   "zh": "采访·文 SL 人类时报 休闲与本地采访组／照片＝资料"
+  },
+  "place": {
+   "ko": "전국 골프장 · 제주",
+   "en": "Golf courses nationwide · Jeju, Korea",
+   "ja": "全国のゴルフ場・済州",
+   "zh": "全国高尔夫球场·济州"
+  },
+  "title": {
+   "ko": "2027년 1월 겨울 골프 — 전국 62곳 무휴장·57곳 휴장, 1월 4일부터 문 닫는 곳 쏟아진다",
+   "en": "Winter golf in January 2027 — 62 courses open all winter, 57 closed, with a wave of closures from 4 January",
+   "ja": "2027年1月の冬ゴルフ——全国62コースが無休・57コースが休場、1月4日から休場が相次ぐ",
+   "zh": "2027年1月冬季高尔夫——全国62家无休、57家休场，1月4日起集中闭场"
+  },
+  "dek": {
+   "ko": "한국골프장경영협회가 2026년 12월 15일 발표한 ‘2026~2027년 동계 휴·개장 현황’에 따르면 회원사 119곳 가운데 62곳이 겨울철 휴장 없이 운영하고 57곳이 휴장한다. 이 가운데 28곳은 한 달 이상 장기 휴장이다. 골프클럽Q·아난티중앙·이포·송추·사우스스프링스·페럼·한성·솔모로 등은 1월 1일부터 문을 닫았고, 남여주·뉴코리아·제일·파인크리크·핀크스·태광 등은 1월 4일부터 휴장에 들어간다. 1월 1일 제주에는 강풍과 많은 눈이 내려 제주공항 항공편 최소 112편이 결항하고 173편이 지연됐다. 강풍·급변풍 특보는 2일 오후 8시까지로 연장됐고, 2일 오전 8시 30분 기준 대설주의보는 전북 고창·정읍·부안, 전남 담양·장성·화순·함평·영광, 제주도산지 등에 내려져 있다. 무휴장 골프장도 폭설·강추위에는 탄력적으로 운영하므로 방문 전 골프장에 확인해야 한다.",
+   "en": "According to the Korea Golf Course Business Association’s winter opening and closure survey released on 15 December 2026, 62 of its 119 member courses will stay open through the winter and 57 will close, 28 of them for a month or longer. Golf Club Q, Ananti Central, Ipo, Songchu, South Springs, Ferrum, Hanseong and Solmoro closed from 1 January, while Namyeoju, New Korea, Jeil, Pine Creek, Pinex and Taekwang close from 4 January. On 1 January strong winds and heavy snow in Jeju cancelled at least 112 flights and delayed 173 at Jeju airport; the strong-wind and wind-shear advisories were extended to 8 p.m. on 2 January. As of 8:30 a.m. on 2 January, heavy snow advisories covered Gochang, Jeongeup and Buan in North Jeolla, Damyang, Jangseong, Hwasun, Hampyeong and Yeonggwang in South Jeolla, and the Jeju mountains. Even open courses adjust operations in heavy snow or severe cold, so golfers should check with the course before visiting.",
+   "ja": "韓国ゴルフ場経営協会が2026年12月15日に発表した「2026～2027年 冬季休・開場状況」によると、会員119コースのうち62コースが冬の間も休まず営業し、57コースが休場する。このうち28コースは1か月以上の長期休場だ。ゴルフクラブQ・アナンティ中央・イポ・ソンチュ・サウススプリングス・フェラム・ハンソン・ソルモロなどは1月1日から閉鎖し、ナムヨジュ・ニューコリア・ジェイル・パインクリーク・フィネックス・テグァンなどは1月4日から休場に入る。1月1日の済州は強風と多くの雪で、済州空港の航空便が少なくとも112便欠航し173便が遅延した。強風・ウインドシア特報は2日午後8時まで延長され、2日午前8時30分現在、大雪注意報は全北の高敞・井邑・扶安、全南の潭陽・長城・和順・咸平・霊光、済州道山地などに出ている。無休のゴルフ場も大雪・厳寒時には弾力的に運営するため、訪問前にゴルフ場へ確認する必要がある。",
+   "zh": "据韩国高尔夫球场经营协会2026年12月15日发布的《2026—2027年冬季休·开场情况》，119家会员球场中有62家冬季不休照常营业，57家休场，其中28家休场一个月以上。高尔夫俱乐部Q、Ananti中央、Ipo、Songchu、South Springs、Ferrum、Hanseong、Solmoro等自1月1日起关闭，Namyeoju、New Korea、Jeil、Pine Creek、Pinex、Taekwang等自1月4日起休场。1月1日济州出现强风与大量降雪，济州机场至少112班航班取消、173班延误；强风·风切变特报延长至2日晚8时。以2日上午8时30分为准，大雪注意报覆盖全北高敞·井邑·扶安，全南潭阳·长城·和顺·咸平·灵光以及济州岛山地等。无休球场在暴雪·严寒时也会弹性运营，访问前须向球场确认。"
+  },
+  "img": {
+   "src": "assets/img/uiryeong_golf.jpg",
+   "cap": {
+    "ko": "경남 의령친환경골프장 전경. 겨울철에는 무휴장 골프장도 폭설과 강추위에 따라 탄력적으로 운영한다. (자료사진)",
+    "en": "Uiryeong Eco Golf Club in South Gyeongsang Province. Even courses that stay open in winter adjust operations in heavy snow and severe cold. (File photo)",
+    "ja": "慶南・宜寧（ウィリョン）環境にやさしいゴルフ場の全景。冬場は無休のゴルフ場も大雪や厳寒に応じて弾力的に運営する。（資料写真）",
+    "zh": "庆南宜宁环保高尔夫球场全景。冬季即使是正常营业的球场，也会根据暴雪和严寒弹性运营。（资料照片）"
+   }
+  },
+  "inline": {
+   "src": "assets/img/hallasan_winter.jpg",
+   "cap": {
+    "ko": "눈과 상고대에 덮인 한라산 정상. 새해 첫날 제주에는 강풍과 많은 눈이 내려 제주공항 항공편 112편이 결항했다. (자료사진)",
+    "en": "The summit of Hallasan covered in snow and rime. Strong winds and heavy snow on New Year’s Day cancelled 112 flights at Jeju airport. (File photo)",
+    "ja": "雪と霧氷に覆われた漢拏山の頂上。元日の済州は強風と多くの雪で、済州空港の航空便112便が欠航した。（資料写真）",
+    "zh": "被积雪和雾凇覆盖的汉拿山顶。元旦济州强风大雪，济州机场112班航班取消。（资料照片）"
+   }
+  },
+  "body": {
+   "ko": [
+    "새해 들어 국내 골프장 절반 가까이가 겨울잠에 들어갔다. 한국골프장경영협회(회장 최동호)가 2026년 12월 15일 발표한 ‘2026~2027년 동계 혹한기 휴·개장 현황’을 보면 전국 회원사 119곳 가운데 62곳은 겨울철 휴장 없이 운영하고, 57곳은 일정 기간 문을 닫는다. 이 중 28곳은 한 달 이상 장기 휴장이고, 29곳은 하루에서 10일 이상 짧게 쉰다. 협회는 당시 “휴·개장 계획이 미정인 골프장이 많다”며 “일정을 확정한 곳도 폭설과 강추위 등 기상 여건에 따라 탄력적으로 운영할 계획”이라고 밝혔다.",
+    "1월 들어 문을 닫는 곳은 새해 첫날부터 쏟아진다. 골프클럽Q(1월 1~28일), 아난티중앙(옛 에머슨·1월 1~28일), 이포(1월 1~31일), 송추(1월 1일~2월 9일), 사우스스프링스(1월 1일~2월 11일), 페럼(1월 1일~2월 11일), 한성(1월 1~15일), 솔모로(1월 1~15일), 비에이비스타(1월 1~15일), 에딘버러(1월 1일 하루)가 1월 1일부터 휴장에 들어갔다. 1월 4일에는 남여주(1월 4~15일), 뉴코리아(1월 4~24일), 제일(1월 4~29일), 파인크리크(1월 4일~2월 10일), 핀크스(1월 4~17일), 태광(1월 4~8일, 11·18·25일)이 합류한다. 이어 서원밸리(1월 8~22일), 에이치원클럽(옛 덕평·1월 10일~2월 4일), 크리스밸리(1월 10~20일), 샌드파인(1월 11~24일), 문경(1월 18~31일), 코리아(1월 18~29일·주말 제외 평일만), 해비치 제주(1월 18~21일·25~28일), 에스지아름다운(1월 25일~2월 7일)이 뒤를 잇는다.",
+    "12월부터 이미 문을 닫은 곳도 많다. 더스타휴(12월 1일~2월 26일), 여주클래식(12월 7일~2월 28일), 휘닉스평창(12월 14일~2월 28일), 천룡(12월 14일~2월 24일), 카스카디아(12월 14일~2월 11일), 프리스틴밸리(12월 14일~2월 26일), 가평베네스트(12월 21일~2월 11일), 마이다스밸리청평(12월 21일~2월 18일), 블루헤런(12월 21일~2월 12일), 신안(12월 21일~2월 18일), 우정힐스(12월 21일~2월 19일), 양주(12월 21일~1월 29일), 센추리21(12월 21일~1월 21일), 일동레이크(12월 21일~2월 18일), 지산(12월 21일~2월 7일), 해비치 서울(12월 21일~2월 25일), 휘슬링락(12월 21일~2월 19일), 아시아나(12월 24일~1월 29일), 잭니클라우스(12월 27일~2월 11일), 레이크우드(12월 28일~2월 10일), 블루원용인(12월 28일~1월 14일), 스카이밸리(12월 28일~1월 20일), 화산(12월 28일~1월 8일), 루트52(12월 31일~1월 14일) 등이다. 금강(12월 21일~개장 미정)과 신원(1월 4~29일)도 명단에 올랐고, 레이크사이드·마론·안성베네스트는 연말 휴장을 마쳤다.",
+    "반대로 겨울 내내 문을 여는 62곳도 있다. 수도권에서는 기흥·수원·발리오스·은화삼·써닝포인트·인천국제·화성상록·한양 등이, 지방에서는 가야·경주신라·동부산·설해원·해운대·롯데스카이힐제주·중문·테디밸리 등이 휴장 없이 운영한다. 이 밖에 도고·부곡·천안상록·화순·담양레이나·고창·무등산·대구·구미·울산·마우나오션·동원썬밸리·해운대비치·크라운·올데이로얄포레·올데이임페리얼레이크·올데이옥스필드·마이다스레이크이천·플라자CC설악 등이 명단에 있다. 다만 무휴장 골프장도 폭설이나 강추위가 닥치면 일시적으로 운영을 중단하거나 개장 시간을 조정할 수 있다.",
+    "겨울 골프의 가장 큰 변수는 날씨다. 새해 첫날인 1월 1일 제주에는 강풍과 많은 눈이 내려 제주국제공항에서 출발 55편·도착 57편 등 최소 112편이 결항했고, 실제 운항한 389편 가운데 44.5%인 173편이 지연됐다. 1시간 이상 늦어진 항공편은 36편, 2시간 이상은 12편이었으며 가장 긴 지연은 난징행 준야오항공 HO1632편의 7시간 43분이었다. 지연의 64.7%는 앞선 운항이 늦어진 항공기 연결 때문이었다. 항공기상청은 제주공항의 강풍특보와 이륙·착륙 양방향 급변풍특보 종료 예정 시각을 당초 1일 오후 9시에서 2일 오후 8시로 23시간 연장했다. 2일 오전에도 군산·김해를 잇는 3편이 결항했다.",
+    "기상청은 2일 오전 8시 30분 기준 대설주의보를 전북 고창·정읍·부안(군산옥도면 어청도 제외), 전남 담양·장성·화순·함평·영광(낙월면 제외)·나주·곡성·무안, 제주도산지, 울릉도·독도 등에, 강풍주의보를 강원 동해안·산지, 경북 영덕·포항·울진·경주 등과 제주, 전남 거문도·초도·완도여서도·흑산도·홍도에 발령했다. 강풍경보는 울릉도·독도에 내려졌다. 제주도산지에는 2~3일 오전까지 5~10cm의 눈이 더 내릴 것으로 예보됐다. 대설주의보가 내려진 고창·담양·화순 지역에는 무휴장 골프장(고창CC·담양레이나CC·화순CC)이 있어 눈과 빙판길, 항공·여객선 운항 여부를 출발 전에 확인해야 한다.",
+    "예약 전에는 티타임과 그린피뿐 아니라 카트비 등 부대비용, 기상 악화에 따른 취소·환불 규정도 확인하는 것이 좋다. 골프장별 휴·개장 현황과 변동 사항은 한국골프장경영협회 누리집(kgba.or.kr)에서 확인할 수 있지만, 확정된 일정도 폭설·강추위에는 바뀔 수 있어 해당 골프장에 직접 문의하는 것이 가장 정확하다. 맨투맨코리아의 국내 골프 예약관(/golf/)에서는 티타임 예약과 라운드 조인, 1박 2일·단체 예약을 접수하고 있으며, 예약 요청은 접수 후 담당자가 확정한다. 기업·단체 라운딩이나 골프 워크숍 일정은 기업·단체 전용관(/corp/)의 맞춤 문의에서 함께 상담할 수 있다.",
+    "실용 정보: 2027년 1월 겨울 골프 체크리스트 — ① 1월 1일부터 휴장: 골프클럽Q(1/1~28), 아난티중앙(1/1~28), 이포(1/1~31), 송추(1/1~2/9), 사우스스프링스(1/1~2/11), 페럼(1/1~2/11), 한성(1/1~15), 솔모로(1/1~15), 비에이비스타(1/1~15), 에딘버러(1/1) ② 1월 4일부터: 남여주(1/4~15), 뉴코리아(1/4~24), 제일(1/4~29), 파인크리크(1/4~2/10), 핀크스(1/4~17), 태광(1/4~8·11·18·25) ③ 1월 중순 이후: 서원밸리(1/8~22), 에이치원클럽(1/10~2/4), 크리스밸리(1/10~20), 샌드파인(1/11~24), 문경(1/18~31), 코리아(1/18~29·평일만), 해비치 제주(1/18~21·25~28), 에스지아름다운(1/25~2/7) ④ 무휴장 62곳(예: 기흥·수원·인천국제·발리오스·은화삼·화성상록·한양·가야·경주신라·동부산·설해원·해운대·롯데스카이힐제주·중문·테디밸리·도고·부곡·천안상록·화순·고창) ⑤ 2일 오전 8시 30분 기준 대설주의보: 전북 고창·정읍·부안, 전남 담양·장성·화순·함평·영광 등, 제주도산지 / 강풍주의보: 강원 동해안·경북 동해안·제주 등 ⑥ 확인처: 한국골프장경영협회(kgba.or.kr), 각 골프장 예약실. 국내 골프 예약은 /golf/, 기업·단체 라운딩은 /corp/, 여행 서류는 /#checklist에서."
+   ],
+   "en": [
+    "Nearly half of Korea’s golf courses have gone into winter hibernation with the new year. Under the Korea Golf Course Business Association’s winter opening and closure survey released on 15 December 2026, 62 of 119 member courses nationwide will operate without a winter break, while 57 will close for a set period. Of those, 28 shut for a month or longer and 29 close for a day to 10 days. At the time the association said many courses had yet to fix plans and that even those with set dates would adjust operations flexibly for heavy snow and severe cold.",
+    "Course closures pour in from New Year’s Day. From 1 January, Golf Club Q (1–28 January), Ananti Central (formerly Emerson; 1–28 January), Ipo (1–31 January), Songchu (1 January–9 February), South Springs (1 January–11 February), Ferrum (1 January–11 February), Hanseong (1–15 January), Solmoro (1–15 January), BA Vista (1–15 January) and Edinburgh (1 January only) are closed. On 4 January they are joined by Namyeoju (4–15 January), New Korea (4–24 January), Jeil (4–29 January), Pine Creek (4 January–10 February), Pinex (4–17 January) and Taekwang (4–8 January, and 11, 18 and 25 January). Seowon Valley (8–22 January), H1 Club (formerly Deokpyeong; 10 January–4 February), Chris Valley (10–20 January), Sandpine (11–24 January), Mungyeong (18–31 January), Korea (18–29 January, weekdays only), Haevichi Jeju (18–21 and 25–28 January) and SG Areumdaun (25 January–7 February) follow.",
+    "Many courses have already been closed since December: The Star Hue (1 December–26 February), Yeoju Classic (7 December–28 February), Phoenix Pyeongchang (14 December–28 February), Cheonyong (14 December–24 February), Cascadia (14 December–11 February), Pristine Valley (14 December–26 February), Gapyeong Benest (21 December–11 February), Midas Valley Cheongpyeong (21 December–18 February), Blue Heron (21 December–12 February), Sinan (21 December–18 February), Woojeong Hills (21 December–19 February), Yangju (21 December–29 January), Century 21 (21 December–21 January), Ildong Lake (21 December–18 February), Jisan (21 December–7 February), Haevichi Seoul (21 December–25 February), Whistling Rock (21 December–19 February), Asiana (24 December–29 January), Jack Nicklaus (27 December–11 February), Lakewood (28 December–10 February), Blue One Yongin (28 December–14 January), Sky Valley (28 December–20 January), Hwasan (28 December–8 January) and Route 52 (31 December–14 January). Geumgang (from 21 December, reopening undecided) and Sinwon (4–29 January) are also on the list, while Lakeside, Marron and Anseong Benest have finished their year-end closures.",
+    "On the other side, 62 courses stay open all winter. In the capital region these include Giheung, Suwon, Balios, Eunhwasam, Sunning Point, Incheon International, Hwaseong Sangnok and Hanyang; elsewhere Gaya, Gyeongju Silla, Dongbusan, Seolhaewon, Haeundae, Lotte Skyhill Jeju, Jungmun and Teddy Valley operate without a break. Dogo, Bugok, Cheonan Sangnok, Hwasun, Damyang Reina, Gochang, Mudeungsan, Daegu, Gumi, Ulsan, Mauna Ocean, Dongwon Sun Valley, Haeundae Beach, Crown, All Day Royal Foret, All Day Imperial Lake, All Day Ox Field, Midas Lake Icheon and Plaza CC Seorak are also on the list. Even courses without a winter break may suspend play temporarily or adjust opening hours in heavy snow or severe cold.",
+    "Weather is the biggest variable in winter golf. On New Year’s Day, 1 January, strong winds and heavy snow in Jeju cancelled at least 112 flights at Jeju International Airport — 55 departures and 57 arrivals — and delayed 173 of the 389 flights that did operate, 44.5%. Thirty-six flights were delayed by an hour or more and 12 by two hours or more; the longest delay was 7 hours 43 minutes on Juneyao Airlines HO1632 to Nanjing. Aircraft connection delays accounted for 64.7% of the late flights. The aviation meteorological office extended the end of the strong-wind and two-way wind-shear advisories for Jeju airport by 23 hours, from 9 p.m. on 1 January to 8 p.m. on 2 January. On the morning of 2 January three more flights to Gunsan and Gimhae were cancelled.",
+    "As of 8:30 a.m. on 2 January the Korea Meteorological Administration had heavy snow advisories in effect for Gochang, Jeongeup and Buan in North Jeolla (excluding Eocheongdo in Gunsan’s Okdo-myeon), Damyang, Jangseong, Hwasun, Hampyeong, Yeonggwang (excluding Nakwol-myeon), Naju, Gokseong and Muan in South Jeolla, the Jeju mountains, and Ulleungdo and Dokdo; strong-wind advisories covered the Gangwon east coast and mountains, Yeongdeok, Pohang, Uljin and Gyeongju in North Gyeongsang and elsewhere, Jeju, and Geomundo, Chodo, Wando Yeoseodo, Heuksando and Hongdo in South Jeolla. A strong-wind warning was in effect for Ulleungdo and Dokdo. Another 5–10 cm of snow was forecast for the Jeju mountains until the morning of 2–3 January. Gochang, Damyang and Hwasun, under heavy snow advisories, are home to open courses — Gochang CC, Damyang Reina CC and Hwasun CC — so golfers should check snow, icy roads and whether flights and ferries are running before setting out.",
+    "Before booking, check not only tee times and green fees but also cart fees and other extras, and cancellation and refund rules for bad weather. Course-by-course winter status and changes are posted on the Korea Golf Course Business Association website (kgba.or.kr), but even fixed schedules can change in heavy snow or severe cold, so asking the course directly is most reliable. MAN TO MAN Korea’s domestic golf reservation desk (/golf/) takes tee-time bookings, round-join listings and one-night, two-day or group reservations; requests are confirmed by a staff member after receipt. Corporate and group rounds or golf workshops can be discussed through the custom enquiry at the corporate and group desk (/corp/).",
+    "Practical notes: winter golf checklist for January 2027 — (1) Closed from 1 January: Golf Club Q (1–28 Jan), Ananti Central (1–28 Jan), Ipo (1–31 Jan), Songchu (1 Jan–9 Feb), South Springs (1 Jan–11 Feb), Ferrum (1 Jan–11 Feb), Hanseong (1–15 Jan), Solmoro (1–15 Jan), BA Vista (1–15 Jan), Edinburgh (1 Jan). (2) From 4 January: Namyeoju (4–15 Jan), New Korea (4–24 Jan), Jeil (4–29 Jan), Pine Creek (4 Jan–10 Feb), Pinex (4–17 Jan), Taekwang (4–8 Jan and 11, 18, 25 Jan). (3) Later in January: Seowon Valley (8–22 Jan), H1 Club (10 Jan–4 Feb), Chris Valley (10–20 Jan), Sandpine (11–24 Jan), Mungyeong (18–31 Jan), Korea (18–29 Jan, weekdays only), Haevichi Jeju (18–21 and 25–28 Jan), SG Areumdaun (25 Jan–7 Feb). (4) 62 courses open all winter (for example Giheung, Suwon, Incheon International, Balios, Eunhwasam, Hwaseong Sangnok, Hanyang, Gaya, Gyeongju Silla, Dongbusan, Seolhaewon, Haeundae, Lotte Skyhill Jeju, Jungmun, Teddy Valley, Dogo, Bugok, Cheonan Sangnok, Hwasun, Gochang). (5) Heavy snow advisories as of 8:30 a.m. on 2 January: Gochang, Jeongeup and Buan in North Jeolla; Damyang, Jangseong, Hwasun, Hampyeong and Yeonggwang in South Jeolla; the Jeju mountains. Strong-wind advisories: the Gangwon east coast, the North Gyeongsang east coast, Jeju and elsewhere. (6) Where to check: Korea Golf Course Business Association (kgba.or.kr) and each course’s reservation office. Domestic golf bookings at /golf/, corporate and group rounds at /corp/, travel documents at /#checklist."
+   ],
+   "ja": [
+    "新年を迎え、韓国のゴルフ場のほぼ半分が冬眠に入った。韓国ゴルフ場経営協会（会長チェ・ドンホ）が2026年12月15日に発表した「2026～2027年 冬季休・開場状況」によると、全国の会員119コースのうち62コースが冬の間も休まず営業し、57コースが一定期間休場する。このうち28コースが1か月以上の長期休場、29コースが1日から10日以上の短期休場だ。協会は当時、「休・開場の計画が未定のゴルフ場が多い」とし、「日程を決めたコースも大雪や厳しい寒さなど気象条件に応じて弾力的に運営する計画だ」と説明した。",
+    "1月に入って休場するコースは元日から相次ぐ。ゴルフクラブQ（1月1～28日）、アナンティ中央（旧エマーソン、1月1～28日）、イポ（1月1～31日）、ソンチュ（1月1日～2月9日）、サウススプリングス（1月1日～2月11日）、フェラム（1月1日～2月11日）、ハンソン（1月1～15日）、ソルモロ（1月1～15日）、BAビスタ（1月1～15日）、エディンバラ（1月1日のみ）が1月1日から休場に入った。1月4日にはナムヨジュ（1月4～15日）、ニューコリア（1月4～24日）、ジェイル（1月4～29日）、パインクリーク（1月4日～2月10日）、フィネックス（1月4～17日）、テグァン（1月4～8日、11・18・25日）が加わる。続いてソウォンバレー（1月8～22日）、H1クラブ（旧トクピョン、1月10日～2月4日）、クリスバレー（1月10～20日）、サンドパイン（1月11～24日）、ムンギョン（1月18～31日）、コリア（1月18～29日、週末を除く平日のみ）、ヘビチ済州（1月18～21日・25～28日）、SGアルムダウン（1月25日～2月7日）が後に続く。",
+    "12月からすでに閉鎖しているコースも多い。ザ・スターヒュー（12月1日～2月26日）、驪州クラシック（12月7日～2月28日）、フェニックス平昌（12月14日～2月28日）、チョンニョン（12月14日～2月24日）、カスカディア（12月14日～2月11日）、プリスティンバレー（12月14日～2月26日）、カピョン・ベネスト（12月21日～2月11日）、マイダスバレー清平（12月21日～2月18日）、ブルーヘロン（12月21日～2月12日）、シナン（12月21日～2月18日）、ウジョンヒルズ（12月21日～2月19日）、楊州（ヤンジュ、12月21日～1月29日）、センチュリー21（12月21日～1月21日）、イルドンレイク（12月21日～2月18日）、ジサン（12月21日～2月7日）、ヘビチ・ソウル（12月21日～2月25日）、ウィスリングロック（12月21日～2月19日）、アシアナ（12月24日～1月29日）、ジャック・ニクラウス（12月27日～2月11日）、レイクウッド（12月28日～2月10日）、ブルーワン龍仁（12月28日～1月14日）、スカイバレー（12月28日～1月20日）、ファサン（12月28日～1月8日）、ルート52（12月31日～1月14日）などだ。クムガン（12月21日～開場未定）とシンウォン（1月4～29日）も名を連ね、レイクサイド・マロン・安城ベネストは年末休場を終えた。",
+    "逆に冬の間ずっと営業する62コースもある。首都圏ではキフン・水原・バリオス・ウナサム・サニングポイント・仁川国際・華城常緑・ハニャンなどが、地方では伽倻（カヤ）・慶州新羅・東釜山・ソルヘウォン・海雲台・ロッテスカイヒル済州・中文（チュンムン）・テディバレーなどが休まず営業する。ほかに道高・釜谷・天安常緑・和順・潭陽レイナ・高敞・無等山・大邱・亀尾・蔚山・マウナオーシャン・東遠サンバレー・海雲台ビーチ・クラウン・オールデイロイヤルフォレ・オールデイインペリアルレイク・オールデイオックスフィールド・マイダスレイク利川・プラザCC雪岳などが名を連ねる。ただし無休のゴルフ場も大雪や厳寒時には一時的に営業を止めたり開場時間を調整したりすることがある。",
+    "冬ゴルフの最大の変数は天気だ。元日の1月1日、済州には強い風と多くの雪が降り、済州国際空港では出発55便・到着57便の計少なくとも112便が欠航、実際に運航した389便のうち44.5%にあたる173便が遅延した。1時間以上の遅れが36便、2時間以上が12便で、最も長い遅延は南京行き春秋航空（ジュンヤオ）HO1632便の7時間43分だった。遅延の64.7%は前の運航が遅れた航空機の連結によるものだった。航空気象庁は済州空港の強風特報と離着陸双方向のウインドシア（急変風）特報の終了予定時刻を、当初の1日午後9時から2日午後8時へ23時間延長した。2日の午前にも群山・金海を結ぶ3便が欠航した。",
+    "気象庁は2日午前8時30分現在、大雪注意報を全北の高敞・井邑・扶安（群山玉島面の於青島を除く）、全南の潭陽・長城・和順・咸平・霊光（落月面を除く）・羅州・谷城・務安、済州道山地、鬱陵島・独島などに出し、強風注意報を江原の東海岸・山地、慶北の盈徳・浦項・蔚珍・慶州などと済州、全南の巨文島・草島・莞島於西島・黒山島・紅島に出した。強風警報は鬱陵島・独島に発表された。済州道山地には2～3日の午前までさらに5～10cmの雪が降る見込みだ。高敞・潭陽・和順など大雪注意報の地域には無休のゴルフ場（高敞CC・潭陽レイナCC・和順CC）があり、雪や凍結した道路、航空機・旅客船の運航状況を出発前に確認する必要がある。",
+    "予約前にはティータイムやグリーンフィーだけでなく、カート代などの付帯費用、悪天候時のキャンセル・返金規定も確認したい。ゴルフ場ごとの休・開場状況と変更事項は韓国ゴルフ場経営協会のホームページ（kgba.or.kr）で確認できるが、確定した日程も大雪や厳寒で変わりうるため、該当のゴルフ場に直接問い合わせるのが最も確実だ。マントゥマンコリアの国内ゴルフ予約館（/golf/）ではティータイム予約とラウンド・ジョイン、1泊2日・団体予約を受け付けており、予約リクエストは受付後に担当者が確定する。企業・団体のラウンドやゴルフ研修の日程は企業・団体専用館（/corp/）のカスタム相談で一緒に相談できる。",
+    "実用情報：2027年1月 冬ゴルフのチェックリスト — ①1月1日から休場：ゴルフクラブQ（1/1～28）、アナンティ中央（1/1～28）、イポ（1/1～31）、ソンチュ（1/1～2/9）、サウススプリングス（1/1～2/11）、フェラム（1/1～2/11）、ハンソン（1/1～15）、ソルモロ（1/1～15）、BAビスタ（1/1～15）、エディンバラ（1/1） ②1月4日から：ナムヨジュ（1/4～15）、ニューコリア（1/4～24）、ジェイル（1/4～29）、パインクリーク（1/4～2/10）、フィネックス（1/4～17）、テグァン（1/4～8・11・18・25） ③1月中旬以降：ソウォンバレー（1/8～22）、H1クラブ（1/10～2/4）、クリスバレー（1/10～20）、サンドパイン（1/11～24）、ムンギョン（1/18～31）、コリア（1/18～29・平日のみ）、ヘビチ済州（1/18～21・25～28）、SGアルムダウン（1/25～2/7） ④無休62コース（例：キフン・水原・仁川国際・バリオス・ウナサム・華城常緑・ハニャン・伽倻・慶州新羅・東釜山・ソルヘウォン・海雲台・ロッテスカイヒル済州・中文・テディバレー・道高・釜谷・天安常緑・和順・高敞） ⑤2日午前8時30分現在の大雪注意報：全北の高敞・井邑・扶安、全南の潭陽・長城・和順・咸平・霊光など、済州道山地／強風注意報：江原東海岸・慶北東海岸・済州など ⑥確認先：韓国ゴルフ場経営協会（kgba.or.kr）、各ゴルフ場の予約室。国内ゴルフ予約は/golf/、企業・団体のラウンドは/corp/、旅行書類は/#checklistで。"
+   ],
+   "zh": [
+    "新年伊始，韩国近半数高尔夫球场进入冬歇。据韩国高尔夫球场经营协会（会长崔东浩）2026年12月15日发布的《2026—2027年冬季休·开场情况》，全国119家会员球场中有62家冬季不休照常营业，57家将休场一段时间。其中28家休场一个月以上，29家休场一天至十天以上。协会当时表示“不少球场尚未确定休·开场计划”，“已确定日程的球场也将根据暴雪、严寒等天气情况弹性运营”。",
+    "进入1月，休场球场从元旦起集中出现。高尔夫俱乐部Q（1月1—28日）、Ananti中央（原Emerson，1月1—28日）、Ipo（1月1—31日）、Songchu（1月1日—2月9日）、South Springs（1月1日—2月11日）、Ferrum（1月1日—2月11日）、Hanseong（1月1—15日）、Solmoro（1月1—15日）、BA Vista（1月1—15日）、Edinburgh（仅1月1日）自1月1日起休场。1月4日起，Namyeoju（1月4—15日）、New Korea（1月4—24日）、Jeil（1月4—29日）、Pine Creek（1月4日—2月10日）、Pinex（1月4—17日）、Taekwang（1月4—8日及11、18、25日）加入。随后Seowon Valley（1月8—22日）、H1 Club（原德坪，1月10日—2月4日）、Chris Valley（1月10—20日）、Sandpine（1月11—24日）、闻庆（1月18—31日）、Korea（1月18—29日，仅平日）、Haevichi济州（1月18—21日、25—28日）、SG Areumdaun（1月25日—2月7日）相继休场。",
+    "还有不少球场从12月起就已关闭：The Star Hue（12月1日—2月26日）、骊州Classic（12月7日—2月28日）、Phoenix平昌（12月14日—2月28日）、Cheonyong（12月14日—2月24日）、Cascadia（12月14日—2月11日）、Pristine Valley（12月14日—2月26日）、加平Benest（12月21日—2月11日）、Midas Valley清平（12月21日—2月18日）、Blue Heron（12月21日—2月12日）、Sinan（12月21日—2月18日）、Woojeong Hills（12月21日—2月19日）、杨州（12月21日—1月29日）、Century 21（12月21日—1月21日）、Ildong Lake（12月21日—2月18日）、Jisan（12月21日—2月7日）、Haevichi首尔（12月21日—2月25日）、Whistling Rock（12月21日—2月19日）、Asiana（12月24日—1月29日）、Jack Nicklaus（12月27日—2月11日）、Lakewood（12月28日—2月10日）、Blue One龙仁（12月28日—1月14日）、Sky Valley（12月28日—1月20日）、Hwasan（12月28日—1月8日）、Route 52（12月31日—1月14日）等。Geumgang（12月21日起，重开未定）和Sinwon（1月4—29日）也在名单中；Lakeside、Marron、安城Benest已结束年末休场。",
+    "相反，也有62家球场整个冬季营业。首都圈有Giheung、水原、Balios、Eunhwasam、Sunning Point、仁川国际、华城常绿、Hanyang等；地方有Gaya、庆州新罗、东釜山、Seolhaewon、海云台、乐天Skyhill济州、中文、Teddy Valley等不休场运营。此外还有道高、釜谷、天安常绿、和顺、潭阳Reina、高敞、无等山、大邱、龟尾、蔚山、Mauna Ocean、Dongwon Sun Valley、海云台Beach、Crown、All Day Royal Foret、All Day Imperial Lake、All Day Ox Field、Midas Lake利川、Plaza CC雪岳等。不过，无休球场在暴雪或严寒时也可能暂停营业或调整开场时间。",
+    "天气是冬季高尔夫最大的变数。元旦1月1日，济州出现强风和大量降雪，济州国际机场出发55班、到达57班共至少112班取消，实际运行的389班中有44.5%即173班延误。延误1小时以上36班、2小时以上12班，最长延误为飞往南京的吉祥航空HO1632航班，晚7小时43分。64.7%的延误源于前序航班延误造成的飞机衔接问题。韩国航空气象厅将济州机场强风特报及起降双向风切变特报的结束时间由原定1日晚9时延长23小时至2日晚8时。2日上午又有飞往群山、金海方向的3班取消。",
+    "气象厅以2日上午8时30分为准发布大雪注意报：全北高敞、井邑、扶安（群山玉岛面於青岛除外），全南潭阳、长城、和顺、咸平、灵光（落月面除外）、罗州、谷城、务安，济州岛山地，郁陵岛·独岛等；强风注意报：江原东海岸·山地，庆北盈德、浦项、蔚珍、庆州等与济州，全南巨文岛·草岛·莞岛於西岛·黑山岛·红岛。强风警报发布于郁陵岛·独岛。济州岛山地预计截至3日上午还将降雪5—10厘米。高敞、潭阳、和顺等大雪注意报地区有正常营业的球场（高敞CC、潭阳Reina CC、和顺CC），出发前请确认积雪、道路结冰及航班、客轮运行情况。",
+    "预订前不仅要确认发球时间与果岭费，还应查看球车费等附加费用，以及恶劣天气下的取消·退款规定。各球场的休·开场情况及变动可在韩国高尔夫球场经营协会网站（kgba.or.kr）查询，但已确定的日程也可能因暴雪严寒变化，直接向球场咨询最为准确。MAN TO MAN Korea的国内高尔夫预订馆（/golf/）受理发球时间预订、拼组和1晚2日·团体预订，预订请求受理后由负责人确认。企业·团体球聚或高尔夫研讨会日程可通过企业·团体专用馆（/corp/）的定制咨询一并商讨。",
+    "实用信息：2027年1月冬季高尔夫清单——① 1月1日起休场：高尔夫俱乐部Q（1/1—28）、Ananti中央（1/1—28）、Ipo（1/1—31）、Songchu（1/1—2/9）、South Springs（1/1—2/11）、Ferrum（1/1—2/11）、Hanseong（1/1—15）、Solmoro（1/1—15）、BA Vista（1/1—15）、Edinburgh（1/1） ② 1月4日起：Namyeoju（1/4—15）、New Korea（1/4—24）、Jeil（1/4—29）、Pine Creek（1/4—2/10）、Pinex（1/4—17）、Taekwang（1/4—8、11、18、25） ③ 1月中旬以后：Seowon Valley（1/8—22）、H1 Club（1/10—2/4）、Chris Valley（1/10—20）、Sandpine（1/11—24）、闻庆（1/18—31）、Korea（1/18—29·仅平日）、Haevichi济州（1/18—21、25—28）、SG Areumdaun（1/25—2/7） ④ 无休62家（例：Giheung、水原、仁川国际、Balios、Eunhwasam、华城常绿、Hanyang、Gaya、庆州新罗、东釜山、Seolhaewon、海云台、乐天Skyhill济州、中文、Teddy Valley、道高、釜谷、天安常绿、和顺、高敞） ⑤ 2日上午8时30分大雪注意报：全北高敞·井邑·扶安，全南潭阳·长城·和顺·咸平·灵光等，济州岛山地／强风注意报：江原东海岸·庆北东海岸·济州等 ⑥ 查询处：韩国高尔夫球场经营协会（kgba.or.kr）、各球场预订室。国内高尔夫预订见/golf/，企业·团体球聚见/corp/，旅行文件见/#checklist。"
+   ]
+  },
+  "pass": {
+   "city": {
+    "ko": "전국 골프장 · 제주",
+    "en": "Golf courses nationwide · Jeju, Korea",
+    "ja": "全国のゴルフ場・済州",
+    "zh": "全国高尔夫球场·济州"
+   },
+   "kind": "korea",
+   "note": {
+    "ko": "겨울 골프장 휴·개장 정보는 각 골프장과 한국골프장경영협회(kgba.or.kr)에서, 국내 골프 예약은 /golf/, 기업·단체 라운딩은 /corp/에서 확인하세요.",
+    "en": "For winter course status check each course or the Korea Golf Course Business Association (kgba.or.kr); domestic golf bookings at /golf/, corporate and group rounds at /corp/.",
+    "ja": "冬のゴルフ場の休・開場情報は各ゴルフ場と韓国ゴルフ場経営協会（kgba.or.kr）で、国内ゴルフ予約は/golf/、企業・団体のラウンドは/corp/で確認してください。",
+    "zh": "冬季球场休·开场信息请在球场及韩国高尔夫球场经营协会（kgba.or.kr）查询；国内高尔夫预订见/golf/，企业·团体球聚见/corp/。"
+   }
+  }
+ },
+ {
   "id": "2027-policy-changes-top7",
   "cat": "industry",
   "date": "2027-01-01T08:30:00+09:00",

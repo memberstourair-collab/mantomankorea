@@ -2743,6 +2743,47 @@ html[lang^="zh"] .ins-page .lvh-step b,html[lang^="zh"] .ins-page .lvh-step p,ht
         </span>
         <span style="font-size:12.5px;font-weight:800;background:rgba(255,255,255,.2);border-radius:999px;padding:7px 11px;white-space:nowrap">열기 →</span>
       </a>
+      <!-- 🎧 엠톡 가이드 (송수신기) — 1탭 입구 (2027-01-02 · v210) · /guide/ 로 바로 이동 -->
+      <div class="tkg-promo" id="talkGuidePromo">
+        <a href="/guide/" class="tkg-main" aria-label="🎧 엠톡 가이드 (송수신기) 열기 — 가이드 음성·문자 실시간 자막 · 손님은 QR로 1탭 입장">
+          <span class="tkg-ic" aria-hidden="true">🎧</span>
+          <span class="tkg-tx">
+            <b>엠톡 가이드 (송수신기)</b>
+            <small>가이드 음성·문자 실시간 자막 · 손님은 QR로 1탭 입장 · 15개 국어</small>
+          </span>
+          <span class="tkg-go">열기 →</span>
+        </a>
+        <button type="button" class="tkg-copy" id="talkGuideCopy" aria-label="엠톡 가이드 링크 복사"><span aria-hidden="true">🔗</span> <span>링크 복사</span></button>
+      </div>
+      <style id="talkGuideStyle20270102">
+        .tkg-promo{display:flex; align-items:stretch; gap:8px; margin:0 0 14px;}
+        .tkg-main{flex:1; min-width:0; display:flex; align-items:center; gap:12px; background:linear-gradient(135deg,#0b3b39 0%,#0a7c7a 100%); color:#fff; text-decoration:none; border-radius:18px; padding:13px 15px; box-shadow:0 14px 28px -20px rgba(6,64,62,.95); word-break:keep-all;}
+        .tkg-ic{font-size:22px; line-height:1; flex:0 0 auto;}
+        .tkg-tx{flex:1; min-width:0;}
+        .tkg-tx b{display:block; font-size:15px; letter-spacing:-.02em; word-break:keep-all;}
+        .tkg-tx small{display:block; font-size:12px; opacity:.92; margin-top:2px; line-height:1.4; word-break:keep-all;}
+        .tkg-go{flex:0 0 auto; font-size:12.5px; font-weight:800; background:rgba(255,255,255,.2); border-radius:999px; padding:7px 11px; white-space:nowrap; align-self:center;}
+        .tkg-copy{flex:0 0 auto; border:1px solid #cfe5e2; background:#fff; color:#0a7c7a; font-size:12px; font-weight:800; border-radius:14px; padding:0 12px; cursor:pointer; white-space:nowrap; line-height:1.15;}
+        @media (max-width:400px){ .tkg-promo{flex-direction:column;} .tkg-copy{padding:9px 12px; border-radius:12px;} }
+      </style>
+      <script id="talkGuideScript20270102">
+      (function(){
+        var b = document.getElementById('talkGuideCopy');
+        if(!b) return;
+        b.addEventListener('click', function(){
+          var url = 'https://mantomankorea.com/guide/';
+          var ok = function(){ if(typeof toast === 'function') toast('🎧 엠톡 가이드 링크를 복사했습니다.'); };
+          var fb = function(){
+            try{
+              var ta = document.createElement('textarea'); ta.value = url; ta.setAttribute('readonly',''); ta.style.position='fixed'; ta.style.top='-1000px'; ta.style.opacity='0';
+              document.body.appendChild(ta); ta.select(); var done = document.execCommand('copy'); document.body.removeChild(ta);
+              if(done) ok(); else if(typeof toast === 'function') toast('링크를 복사하지 못했습니다. 주소창의 주소를 복사해 주세요.');
+            }catch(e){}
+          };
+          if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(url).then(ok, fb); } else fb();
+        });
+      })();
+      </script>
       <div class="talk">
         <div class="talk-top"><b># 여행 라운지</b><span class="live">LIVE</span></div>
         <div class="msgs" id="msgs"></div>
@@ -4398,6 +4439,7 @@ html[dir="rtl"] .pay-opt,html[dir="rtl"] .ag-ck{text-align:right}
     <button type="button" class="mmmn-i" data-mmmn-act="parkgolf"><span class="ic">🏌️</span><span class="tx"><b>파크골프 채널</b><small>국내 파크골프 · 해외 파크골프 — 동호회·시니어</small></span><span class="go">›</span></button>
     <a class="mmmn-i" href="#channels" data-mmmn-go="#channels"><span class="ic">🧭</span><span class="tx"><b>한 번에 예약</b><small>항공 · 호텔 · 입장권 · 단체</small></span><span class="go">›</span></a>
     <a class="mmmn-i" href="/talk.html"><span class="ic">💬</span><span class="tx"><b>Mtalk (엠톡) — 전용 메신저</b><small>손님·가이드·인솔자 · 15개 국어 · 코드로 입장</small></span><span class="go">›</span></a>
+    <a class="mmmn-i" href="/guide/" data-mmmn-go="/guide/"><span class="ic">🎧</span><span class="tx"><b>엠톡 가이드 (송수신기)</b><small>가이드 송신 · 손님 QR 1탭 수신 · 실시간 자막 15개 국어</small></span><span class="go">›</span></a>
     <button type="button" class="mmmn-i" data-mmmn-act="inquiry"><span class="ic">📝</span><span class="tx"><b>단체 · 맞춤 문의</b><small>기업 · 골프 · 성지순례 · 학생단체</small></span><span class="go">›</span></button>
     <a class="mmmn-i" href="#bohun" data-mmmn-go="#bohun"><span class="ic">🎖️</span><span class="tx"><b>국가유공자 · 보훈 우대</b><small>KTX·철도 · 고궁·입장권 우대 · 보훈단체 맞춤</small></span><span class="go">›</span></a>
     <a class="mmmn-i" href="#teacher" data-mmmn-go="#teacher"><span class="ic">🎓</span><span class="tx"><b>교직원 · 교육가족 전용관</b><small>방학 맞춤 · 연수·학단 · 복지포털 안내</small></span><span class="go">›</span></a>

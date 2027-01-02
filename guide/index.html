@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<!--
+  MAN TO MAN Korea / MEMBERS Tour — proprietary page: /guide/ (🎧 엠톡 가이드 — 실시간 투어 송수신기)
+  Origin: MTM-ORIGIN-20261209-CAB98972 — https://mantomankorea.com/rights.html
+  © 2026 MAN TO MAN Korea · MEMBERS Tour. All rights reserved.
+  Unauthorized reproduction, distribution or automated collection is prohibited.
+
+  🎧 2027-01-02 v210 — 엠톡 가이드 실서버 송수신기 (mantoman-v210)
+    · 가이드 송신기 : 투어(방) 이름 · 지정/랜덤 방 코드(MTG-XXXX) · 새 방 만들기
+                     · 실제 스캔되는 로컬 SVG QR(https://mantomankorea.com/guide/?room=코드) · 링크 복사 · 공유(Web Share) · 새 탭 수신기 테스트
+                     · 🎤 마이크 방송(Web Speech Recognition ko-KR 실시간 자막 송출) / 빠른 멘트 4종 / 직접 입력 송출
+                     · 🚨 긴급 집결 공지 송출·해제 · 최근 송출 기록 · 손님 긴급 SOS 수신 알림
+    · 손님 QR 수신기 : ?room=코드 로 1탭 비회원 입장(로그인·설치 없음) · 15개 국어(아랍어 RTL)
+                     · 글씨 크기 보통/크게/특대 · 기본/고대비 · 🎧 이어폰 무료 듣기(speechSynthesis) On/Off + 다시 듣기
+                     · 하단 고정 1탭 바(오늘 일정 · 집결지 지도 · 24시간 SOS) 인앱 시트(외부 이탈 0%)
+    · 실시간 : Supabase Realtime Broadcast + Presence (기존 mantomankorea 프로젝트 publishable 키 · DB 테이블 생성/쓰기 0건)
+              채널 mtalk-guide:${roomCode} · 이벤트 caption / urgent / clear (+ hello · sos)
+              Presence 로 실제 접속 중인 손님 기기 수를 실시간 카운트(가짜 숫자 없음) · 연결 배지 정직 표시
+    · 번역   : 기존 genie-api /api/translate (실패 시 /api/chat 폴백) — 손님이 고른 언어만 캐시 번역
+              빠른 멘트 4종·기본 긴급 공지는 15개 국어 내장 번역(즉시) · 직접 입력 문장은 실시간 자동 번역 + 원문 동시 표시
+    · 개인 전화번호·입장/관리자 코드·금지 문구 없음 · 외부 이동 링크 없음(홈은 내부 /)
+-->
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0a7c7a">
+<title>🎧 엠톡 가이드 — 실시간 투어 송수신기 | 맨투맨코리아 · 멤버스투어</title>
+<meta name="description" content="엠톡 가이드 — 가이드의 음성·문자를 손님 기기로 실시간 자막 전송. 손님은 QR로 로그인·설치 없이 1탭 입장, 15개 국어 자동 번역 · 무료 듣기 · 오늘 일정·집결지 지도·24시간 SOS.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://mantomankorea.com/guide/">
+<link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192.png">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="맨투맨코리아 · 멤버스투어">
+<meta property="og:title" content="🎧 엠톡 가이드 — 실시간 투어 송수신기">
+<meta property="og:description" content="가이드가 말하거나 입력하면 손님 기기에 실시간 자막이 도착합니다. QR 1탭 비회원 입장 · 15개 국어 · 긴급 집결 공지.">
+<meta property="og:url" content="https://mantomankorea.com/guide/">
+<meta property="og:locale" content="ko_KR">
+<link rel="stylesheet" href="guide.css?v=20270102a">
+</head>
+<body data-role="guide">
+<a class="skip" href="#screen" style="position:absolute;left:-9999px;top:0" onfocus="this.style.left='8px';this.style.top='8px';this.style.zIndex='999';this.style.background='#fff';this.style.padding='8px 12px';this.style.borderRadius='8px'" onblur="this.style.left='-9999px'">본문으로 바로 가기</a>
+<div class="stage" id="stage">
+  <section class="app" id="app" aria-label="엠톡 가이드 — 실시간 투어 송수신기">
+    <div class="screen" id="screen">
+
+      <!-- appbar -->
+      <header class="appbar">
+        <a class="back-home" href="/" id="homeBtn" aria-label="맨투맨코리아 홈으로">← <span>홈으로</span></a>
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">🎧</span>
+          <span class="brand-tx"><b>엠톡 가이드</b><small id="brandSub">실시간 송수신기</small></span>
+        </div>
+        <span class="conn" id="connBadge" data-state="mid" role="status" aria-live="polite"><i aria-hidden="true"></i><b id="connText">연결 중…</b></span>
+      </header>
+
+      <!-- role switch -->
+      <div class="switch-wrap" id="roleSwitchWrap">
+        <div class="seg-role" id="roleSwitch" role="tablist" aria-label="화면 전환">
+          <button type="button" data-role="guide" role="tab" aria-selected="true" class="on">🎤 가이드 송신기</button>
+          <button type="button" data-role="guest" role="tab" aria-selected="false">🎧 손님 QR 수신기</button>
+        </div>
+      </div>
+
+      <!-- ================= GUIDE (송신기) ================= -->
+      <section class="view" id="view-guide" aria-label="가이드 송신기 화면">
+
+        <div class="sos-alert" id="guideSosAlert" role="alert" hidden>
+          <span class="sa-ico" aria-hidden="true">🆘</span>
+          <div><b>손님 긴급 SOS 요청</b><p id="guideSosText"></p></div>
+          <button type="button" id="guideSosDismiss">확인</button>
+        </div>
+
+        <div class="card tour-card">
+          <div class="tour-top">
+            <div class="tour-fields">
+              <label class="eyebrow" for="tourName">오늘의 투어 · 방 이름</label>
+              <input id="tourName" class="tour-title-in" type="text" maxlength="40" value="경복궁 · 북촌 오전 투어" autocomplete="off" aria-label="투어(방) 이름">
+            </div>
+            <div class="onair-pill" id="onairPill" data-on="false" aria-live="polite"><span class="dot" aria-hidden="true"></span><span id="onairText">대기 중</span></div>
+          </div>
+          <div class="tour-meta">
+            <label class="room-field" for="roomCode">
+              <span>방 코드</span>
+              <input id="roomCode" type="text" maxlength="14" spellcheck="false" autocomplete="off" autocapitalize="characters" aria-label="방 코드 (영문·숫자·하이픈)">
+            </label>
+            <button type="button" class="mini-btn" id="rollCodeBtn" aria-label="랜덤 방 코드 만들기" title="랜덤 방 코드">🎲</button>
+            <button type="button" class="mini-btn" id="copyCodeBtn">복사</button>
+            <span class="meta-chip guests" title="지금 실제로 접속 중인 손님 기기 수"><span class="guests-dot" id="guestsDot"></span>실시간 접속 <b id="guestCount">0</b>명</span>
+          </div>
+          <div class="tour-foot">
+            <label class="guide-field" for="guideName"><span>가이드</span><input id="guideName" type="text" maxlength="20" placeholder="이름(선택)" autocomplete="off"></label>
+            <button type="button" class="mini-btn ghost" id="newRoomBtn">＋ 새 방 만들기</button>
+          </div>
+        </div>
+
+        <div class="card qr-card">
+          <div class="qr-box" id="qrBox" aria-label="손님 접속용 QR 코드"></div>
+          <div class="qr-info">
+            <div class="qr-title">손님은 QR로 1탭 입장</div>
+            <div class="qr-sub">로그인·설치 없이 바로 자막을 받습니다</div>
+            <div class="qr-link" id="qrLink"></div>
+            <div class="qr-actions">
+              <button type="button" class="mini-btn solid" id="copyLinkBtn">링크 복사</button>
+              <button type="button" class="mini-btn" id="shareBtn">공유하기</button>
+              <button type="button" class="mini-btn" id="openGuestTabBtn">새 탭에서 수신기 테스트</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card tx-card">
+          <button type="button" class="mic-btn" id="micBtn"><span class="mic-ico" aria-hidden="true">🎤</span><span id="micLabel">마이크 방송 시작</span></button>
+          <div class="mic-note" id="micNote">탭하면 브라우저 음성인식으로 한국어 자막을 실시간 송출합니다.</div>
+
+          <div class="sec-label">원클릭 빠른 멘트</div>
+          <div class="phrase-grid" id="phraseGrid"></div>
+
+          <div class="sec-label">직접 입력 송출</div>
+          <div class="send-row">
+            <input id="manualInput" type="text" maxlength="160" placeholder="손님에게 보낼 안내문을 입력하세요" autocomplete="off" aria-label="직접 입력 송출 문장">
+            <button type="button" class="send-btn" id="sendBtn">송출</button>
+          </div>
+
+          <div class="sec-label">긴급 집결 공지</div>
+          <div class="send-row">
+            <input id="urgentInput" type="text" maxlength="120" value="오후 3시 정각, 정문 앞 집결입니다." autocomplete="off" aria-label="긴급 공지 문장">
+          </div>
+          <button type="button" class="sos-btn" id="emergencyBtn">🚨 긴급 집결 공지 송출</button>
+          <button type="button" class="clear-btn" id="clearEmergencyBtn" hidden>긴급 공지 해제</button>
+        </div>
+
+        <div class="card log-card">
+          <div class="log-head"><span class="sec-label">최근 송출 기록</span><span class="log-count" id="logCount">0건</span></div>
+          <ul class="log-list" id="logList"></ul>
+          <button type="button" class="clear-btn" id="clearLogBtn">기록 비우기 — 손님 자막도 지움</button>
+        </div>
+      </section>
+
+      <!-- ================= GUEST (수신기) ================= -->
+      <section class="view" id="view-guest" aria-label="손님 QR 수신기 화면" hidden>
+
+        <div class="emg-banner" id="emgBanner" role="alert" hidden>
+          <div class="emg-ico" aria-hidden="true">🚨</div>
+          <div class="emg-body">
+            <div class="emg-tag" id="emgTag">긴급 집결 공지</div>
+            <div class="emg-text" id="emgText"></div>
+          </div>
+          <button type="button" class="emg-close" id="emgDismiss" aria-label="긴급 공지 배너 닫기">✕</button>
+        </div>
+
+        <div class="gh">
+          <div class="gh-main"><span class="gh-live" aria-hidden="true"></span><span id="guestTour">엠톡 가이드</span></div>
+          <div class="gh-sub"><span id="guestSub">비회원 1탭 입장 · 로그인·설치 없음</span> · <span id="guestRoomCap">방 코드</span></div>
+        </div>
+
+        <div class="lang-cap"><span id="langCap" data-gk="langCap">🌐 자막 언어 선택 · 15개 국어</span><span><span data-gk="now">현재</span> <b id="langNow">한국어</b></span></div>
+        <div class="lang-row" id="langRow" role="tablist" aria-label="자막 언어 선택"></div>
+
+        <div class="subtitle-card" id="subtitleCard" data-size="md" data-theme="std">
+          <div class="sub-top">
+            <span class="sub-live"><i aria-hidden="true"></i><span data-gk="subLive">실시간 자막</span></span>
+            <span class="sub-lang" id="subLang">한국어</span>
+            <span class="sub-badge" id="subBadge" hidden>내장 번역</span>
+            <span class="sub-time" id="subTime"></span>
+          </div>
+          <div class="sub-text placeholder" id="subText" lang="ko">가이드가 방송을 시작하면 이곳에 실시간 자막이 표시됩니다.</div>
+          <div class="sub-foot">
+            <span class="sub-from" id="subFrom">🎙 가이드 원문 · 한국어</span>
+            <button type="button" class="replay-btn" id="replayBtn" data-gk="replay">🔊 다시 듣기</button>
+          </div>
+        </div>
+
+        <div class="card a11y-card">
+          <div class="a11y-row">
+            <span class="a11y-label" data-gk="sizeLabel">글씨 크기</span>
+            <div class="seg" id="sizeSeg" role="group" aria-label="글씨 크기">
+              <button type="button" data-size="sm" data-gk="sm">보통</button>
+              <button type="button" data-size="md" class="on" data-gk="md">크게</button>
+              <button type="button" data-size="lg" data-gk="lg">특대</button>
+            </div>
+          </div>
+          <div class="a11y-row">
+            <span class="a11y-label" data-gk="themeLabel">화면 대비</span>
+            <div class="seg" id="themeSeg" role="group" aria-label="화면 대비">
+              <button type="button" data-theme="std" class="on" data-gk="std">기본</button>
+              <button type="button" data-theme="hc" data-gk="hc">고대비</button>
+            </div>
+          </div>
+          <div class="a11y-row">
+            <span class="a11y-label" data-gk="ttsLabel">🎧 이어폰 무료 듣기</span>
+            <button type="button" class="switch" id="ttsToggle" role="switch" aria-checked="false" aria-label="이어폰 무료 듣기 켜기/끄기"><span class="knob"></span></button>
+          </div>
+          <div class="a11y-note" id="ttsNote" data-gk="ttsOff">브라우저 내장 음성으로 읽어 드립니다 · 별도 앱·요금 없음</div>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- bottom bar (guest only) -->
+    <nav class="bottombar" id="bottombar" aria-label="손님 빠른 메뉴" hidden>
+      <button type="button" data-sheet="schedule"><span class="bb-ico" aria-hidden="true">🗓️</span><span data-gk="barSchedule">오늘 일정</span></button>
+      <button type="button" data-sheet="map"><span class="bb-ico" aria-hidden="true">📍</span><span data-gk="barMap">집결지 지도</span></button>
+      <button type="button" data-sheet="sos" class="sos"><span class="bb-ico" aria-hidden="true">🆘</span><span data-gk="barSos">24시간 SOS</span></button>
+    </nav>
+  </section>
+
+  <!-- desktop side panel -->
+  <aside class="side" aria-label="엠톡 가이드 안내">
+    <div class="side-eyebrow">MEMBERS TOUR × MANTOMAN · 엠톡</div>
+    <h1>엠톡 가이드<span>가이드의 음성·문자를 손님 기기로 실시간 자막 전송<br>QR 1탭 입장 · 15개 국어 자동 번역 · 긴급 집결 공지</span></h1>
+    <ol class="steps">
+      <li>투어 이름과 <em>방 코드</em>를 확인하고 손님에게 <em>QR</em>을 보여 주세요. 손님은 로그인·설치 없이 바로 열립니다.</li>
+      <li><em>마이크 방송 시작</em>을 누르고 말하거나, <em>빠른 멘트 · 직접 입력</em>으로 안내문을 송출합니다. 손님 자막은 3초 안에 도착합니다.</li>
+      <li>긴급 상황에는 <em>긴급 집결 공지</em>를 송출하세요. 손님 화면 상단에 즉시 배너로 표시되고, 해제하면 바로 사라집니다.</li>
+    </ol>
+    <div class="side-actions">
+      <button type="button" class="side-btn primary" id="sideCopyLink">🔗 손님 접속 링크 복사</button>
+      <button type="button" class="side-btn" id="sideOpenGuest">🎧 새 탭에서 손님 화면 열기</button>
+    </div>
+    <div class="side-feats">
+      <span>🎤 실시간 음성 자막</span><span>🌐 15개 국어 자동 번역</span><span>👤 비회원 1탭 입장</span><span>🎧 이어폰 무료 듣기</span><span>🚨 긴급 공지</span><span>🔒 외부 이탈 0%</span>
+    </div>
+    <p class="side-foot">실시간 연결 Supabase Realtime(Broadcast + Presence) · 번역 멤버스투어 지니 API · 맨투맨코리아 · 멤버스투어</p>
+  </aside>
+</div>
+
+<!-- sheet -->
+<div class="overlay" id="overlay" hidden>
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+    <div class="sheet-grab" aria-hidden="true"></div>
+    <div class="sheet-head">
+      <h3 id="sheetTitle">안내</h3>
+      <button type="button" class="sheet-close" id="sheetClose" data-gk="close">닫기</button>
+    </div>
+    <div class="sheet-body" id="sheetBody"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="guide.js?v=20270102a"></script>
+</body>
+</html>
